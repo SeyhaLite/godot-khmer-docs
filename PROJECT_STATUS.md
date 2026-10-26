@@ -12,16 +12,16 @@
 | Message templates / string inventory (`locales/pot/`) | ✅ បានបង្កើត (see `locales/SYNC_INVENTORY.md`) |
 | Khmer translation catalogs (`locales/km/`) | 🟡 ចាប់ផ្ដើម 0% — រង់ចាំអ្នកបកប្រែ (human QA-first, no machine translation) |
 | Local build validation (gettext + km HTML) | ✅ ឆ្លងកាត់ (details below) |
-| GitHub PR for review | ⚠️ មិនទាន់បានបង្កើត — the provided PAT lacks `Pull requests: write` (API 403). Branch is pushed; open the PR manually: <https://github.com/SeyhaLite/godot-khmer-docs/pull/new/sync/upstream-baseline-2026-10-26> (prepared title/body in the sync discussion). **Do not auto-merge.** |
+| Release to `main` | ✅ **Released** 2026-10-26 — owner-approved merge (`30caf78`), tag `v4.7-baseline.1`, GitHub Release published |
 | Read the Docs project | ❌ **មិនទាន់មាន** — see §4 |
 
 ## 2. Branches
 
 | Branch | Purpose |
 | --- | --- |
-| `main` | Production branch. Currently holds the pre-sync placeholder; receives content only via reviewed PRs. |
+| `main` | Production branch. **Now holds the released baseline** (merge commit `30caf78`, tag `v4.7-baseline.1`). Receives content only via reviewed merges. |
 | `backup/pre-sync-2026-10-26` | Backup of `main` before the baseline sync (empty/placeholder state). |
-| `sync/upstream-baseline-2026-10-26` | Working branch: upstream baseline merge + Khmer infrastructure. Open as PR. |
+| `sync/upstream-baseline-2026-10-26` | Working branch of the baseline sync — **merged into `main`** (kept for history; no PR was possible because the automation PAT lacked `pull_requests:write`; owner approved the merge directly, Stage 5 part 2). |
 | `upstream` remote | `godotengine/godot-docs` — fetched for future syncs. |
 
 ## 3. Build validation (local, 2026-10-26)
@@ -97,7 +97,7 @@ project ត្រូវបានបង្កើត និង build ដោយជ�
 
 ## 6. Next steps
 
-1. Review & merge PR (human decision — no auto-merge).
+1. ~~Review & merge PR (human decision — no auto-merge).~~ ✅ Done 2026-10-26 — owner approved the release; merged to `main` (`30caf78`), tag `v4.7-baseline.1` + GitHub Release.
 2. Connect Read the Docs (steps in §4) and confirm a green build **on the platform**.
 3. Start translating priority sections (`getting_started/`, then `tutorials/`) per `PROGRESS.md`.
 4. Re-run `tools/sync_upstream.sh stable` after each upstream stable release.
