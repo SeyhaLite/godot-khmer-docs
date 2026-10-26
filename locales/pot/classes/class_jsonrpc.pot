@@ -1,0 +1,250 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_jsonrpc.rst:11
+msgid "JSONRPC"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:15
+msgid "**Inherited By:** :ref:`GDScriptLanguageProtocol<class_GDScriptLanguageProtocol>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:17
+msgid "A helper to handle dictionaries which look like JSONRPC documents."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:24
+msgid "`JSON-RPC <https://www.jsonrpc.org/>`__ is a standard which wraps a method call in a :ref:`JSON<class_JSON>` object. The object has a particular structure and identifies which method is called, the parameters to that function, and carries an ID to keep track of responses. This class implements that standard on top of :ref:`Dictionary<class_Dictionary>`; you will have to convert between a :ref:`Dictionary<class_Dictionary>` and :ref:`JSON<class_JSON>` with other functions."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:29
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:35
+#: ../../classes/class_jsonrpc.rst:37
+#: ../../classes/class_jsonrpc.rst:39
+#: ../../classes/class_jsonrpc.rst:41
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:35
+msgid ":ref:`make_notification<class_JSONRPC_method_make_notification>`\\ (\\ method\\: :ref:`String<class_String>`, params\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:37
+msgid ":ref:`make_request<class_JSONRPC_method_make_request>`\\ (\\ method\\: :ref:`String<class_String>`, params\\: :ref:`Variant<class_Variant>`, id\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:39
+msgid ":ref:`make_response<class_JSONRPC_method_make_response>`\\ (\\ result\\: :ref:`Variant<class_Variant>`, id\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:41
+msgid ":ref:`make_response_error<class_JSONRPC_method_make_response_error>`\\ (\\ code\\: :ref:`int<class_int>`, message\\: :ref:`String<class_String>`, id\\: :ref:`Variant<class_Variant>` = null\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:43
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:43
+msgid ":ref:`process_action<class_JSONRPC_method_process_action>`\\ (\\ action\\: :ref:`Variant<class_Variant>`, recurse\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:45
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:45
+msgid ":ref:`process_string<class_JSONRPC_method_process_string>`\\ (\\ action\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:47
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:47
+msgid ":ref:`set_method<class_JSONRPC_method_set_method>`\\ (\\ name\\: :ref:`String<class_String>`, callback\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:57
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:63
+msgid "enum **ErrorCode**: :ref:`🔗<enum_JSONRPC_ErrorCode>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:69
+msgid ":ref:`ErrorCode<enum_JSONRPC_ErrorCode>` **PARSE_ERROR** = ``-32700``"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:71
+msgid "The request could not be parsed as it was not valid by JSON standard (:ref:`JSON.parse()<class_JSON_method_parse>` failed)."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:77
+msgid ":ref:`ErrorCode<enum_JSONRPC_ErrorCode>` **INVALID_REQUEST** = ``-32600``"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:79
+msgid "A method call was requested but the request's format is not valid."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:85
+msgid ":ref:`ErrorCode<enum_JSONRPC_ErrorCode>` **METHOD_NOT_FOUND** = ``-32601``"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:87
+msgid "A method call was requested but no function of that name existed in the JSONRPC subclass."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:93
+msgid ":ref:`ErrorCode<enum_JSONRPC_ErrorCode>` **INVALID_PARAMS** = ``-32602``"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:95
+msgid "A method call was requested but the given method parameters are not valid. Not used by the built-in JSONRPC."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:101
+msgid ":ref:`ErrorCode<enum_JSONRPC_ErrorCode>` **INTERNAL_ERROR** = ``-32603``"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:103
+msgid "An internal error occurred while processing the request. Not used by the built-in JSONRPC."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:112
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:118
+msgid ":ref:`Dictionary<class_Dictionary>` **make_notification**\\ (\\ method\\: :ref:`String<class_String>`, params\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_JSONRPC_method_make_notification>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:120
+msgid "Returns a dictionary in the form of a JSON-RPC notification. Notifications are one-shot messages which do not expect a response."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:122
+#: ../../classes/class_jsonrpc.rst:138
+msgid "``method``: Name of the method being called."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:124
+#: ../../classes/class_jsonrpc.rst:140
+msgid "``params``: An array or dictionary of parameters being passed to the method."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:134
+msgid ":ref:`Dictionary<class_Dictionary>` **make_request**\\ (\\ method\\: :ref:`String<class_String>`, params\\: :ref:`Variant<class_Variant>`, id\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_JSONRPC_method_make_request>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:136
+msgid "Returns a dictionary in the form of a JSON-RPC request. Requests are sent to a server with the expectation of a response. The ID field is used for the server to specify which exact request it is responding to."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:142
+msgid "``id``: Uniquely identifies this request. The server is expected to send a response with the same ID."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:152
+msgid ":ref:`Dictionary<class_Dictionary>` **make_response**\\ (\\ result\\: :ref:`Variant<class_Variant>`, id\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_JSONRPC_method_make_response>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:154
+msgid "When a server has received and processed a request, it is expected to send a response. If you did not want a response then you need to have sent a Notification instead."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:156
+msgid "``result``: The return value of the function which was called."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:158
+msgid "``id``: The ID of the request this response is targeted to."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:168
+msgid ":ref:`Dictionary<class_Dictionary>` **make_response_error**\\ (\\ code\\: :ref:`int<class_int>`, message\\: :ref:`String<class_String>`, id\\: :ref:`Variant<class_Variant>` = null\\ ) |const| :ref:`🔗<class_JSONRPC_method_make_response_error>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:170
+msgid "Creates a response which indicates a previous reply has failed in some way."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:172
+msgid "``code``: The error code corresponding to what kind of error this is. See the :ref:`ErrorCode<enum_JSONRPC_ErrorCode>` constants."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:174
+msgid "``message``: A custom message about this error."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:176
+msgid "``id``: The request this error is a response to."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:186
+msgid ":ref:`Variant<class_Variant>` **process_action**\\ (\\ action\\: :ref:`Variant<class_Variant>`, recurse\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_JSONRPC_method_process_action>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:188
+msgid "Given a Dictionary which takes the form of a JSON-RPC request: unpack the request and run it. Methods are resolved by looking at the field called \"method\" and looking for an equivalently named function in the JSONRPC object. If one is found that method is called."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:190
+msgid "To add new supported methods extend the JSONRPC class and call :ref:`process_action()<class_JSONRPC_method_process_action>` on your subclass."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:192
+msgid "\\ ``action``: The action to be run, as a Dictionary in the form of a JSON-RPC request or notification."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:202
+msgid ":ref:`String<class_String>` **process_string**\\ (\\ action\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_JSONRPC_method_process_string>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:206
+msgid "There is currently no description for this method. Please help us by `contributing one <https://contributing.godotengine.org/en/latest/documentation/class_reference.html>`__!"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:216
+msgid "|void| **set_method**\\ (\\ name\\: :ref:`String<class_String>`, callback\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_JSONRPC_method_set_method>`"
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:218
+msgid "Registers a callback for the given method name."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:220
+msgid "``name``: The name that clients can use to access the callback."
+msgstr ""
+
+#: ../../classes/class_jsonrpc.rst:222
+msgid "``callback``: The callback which will handle the specified method."
+msgstr ""

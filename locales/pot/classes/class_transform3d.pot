@@ -1,0 +1,689 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_transform3d.rst:11
+msgid "Transform3D"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:13
+msgid "A 3×4 matrix representing a 3D transformation."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:18
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:20
+msgid "The **Transform3D** built-in :ref:`Variant<class_Variant>` type is a 3×4 matrix representing a transformation in 3D space. It contains a :ref:`Basis<class_Basis>`, which on its own can represent rotation, scale, and shear. Additionally, combined with its own :ref:`origin<class_Transform3D_property_origin>`, the transform can also represent a translation."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:22
+msgid "For a general introduction, see the :doc:`Matrices and transforms <../tutorials/math/matrices_and_transforms>` tutorial."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:24
+msgid "\\ **Note:** Godot uses a `right-handed coordinate system <https://en.wikipedia.org/wiki/Right-hand_rule>`__, which is a common standard. For directions, the convention for built-in types like :ref:`Camera3D<class_Camera3D>` is for -Z to point forward (+X is right, +Y is up, and +Z is back). Other objects may use different direction conventions. For more information, see the `3D asset direction conventions <../tutorials/assets_pipeline/importing_3d_scenes/model_export_considerations.html#d-asset-direction-conventions>`__ tutorial."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:26
+msgid "\\ **Note:** In a boolean context, a Transform3D will evaluate to ``false`` if it's equal to :ref:`IDENTITY<class_Transform3D_constant_IDENTITY>`. Otherwise, a Transform3D will always evaluate to ``true``."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:30
+msgid "There are notable differences when using this API with C#. See :ref:`doc_c_sharp_differences` for more information."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:35
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:37
+msgid ":doc:`Math documentation index <../tutorials/math/index>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:39
+msgid ":doc:`Matrices and transforms <../tutorials/math/matrices_and_transforms>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:41
+msgid ":doc:`Using 3D transforms <../tutorials/3d/using_transforms>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:43
+msgid "`Matrix Transform Demo <https://godotengine.org/asset-library/asset/2787>`__"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:45
+msgid "`3D Platformer Demo <https://godotengine.org/asset-library/asset/2748>`__"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:47
+msgid "`2.5D Game Demo <https://godotengine.org/asset-library/asset/2783>`__"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:52
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:58
+msgid ":ref:`Basis<class_Basis>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:58
+msgid ":ref:`basis<class_Transform3D_property_basis>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:58
+msgid "``Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)``"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:60
+#: ../../classes/class_transform3d.rst:138
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:60
+msgid ":ref:`origin<class_Transform3D_property_origin>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:60
+msgid "``Vector3(0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:66
+msgid "Constructors"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:72
+#: ../../classes/class_transform3d.rst:74
+#: ../../classes/class_transform3d.rst:76
+#: ../../classes/class_transform3d.rst:78
+#: ../../classes/class_transform3d.rst:80
+#: ../../classes/class_transform3d.rst:92
+#: ../../classes/class_transform3d.rst:94
+#: ../../classes/class_transform3d.rst:96
+#: ../../classes/class_transform3d.rst:102
+#: ../../classes/class_transform3d.rst:104
+#: ../../classes/class_transform3d.rst:106
+#: ../../classes/class_transform3d.rst:108
+#: ../../classes/class_transform3d.rst:110
+#: ../../classes/class_transform3d.rst:112
+#: ../../classes/class_transform3d.rst:114
+#: ../../classes/class_transform3d.rst:116
+#: ../../classes/class_transform3d.rst:136
+#: ../../classes/class_transform3d.rst:140
+#: ../../classes/class_transform3d.rst:142
+#: ../../classes/class_transform3d.rst:144
+#: ../../classes/class_transform3d.rst:146
+msgid ":ref:`Transform3D<class_Transform3D>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:72
+msgid ":ref:`Transform3D<class_Transform3D_constructor_Transform3D>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:74
+msgid ":ref:`Transform3D<class_Transform3D_constructor_Transform3D>`\\ (\\ from\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:76
+msgid ":ref:`Transform3D<class_Transform3D_constructor_Transform3D>`\\ (\\ basis\\: :ref:`Basis<class_Basis>`, origin\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:78
+msgid ":ref:`Transform3D<class_Transform3D_constructor_Transform3D>`\\ (\\ from\\: :ref:`Projection<class_Projection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:80
+msgid ":ref:`Transform3D<class_Transform3D_constructor_Transform3D>`\\ (\\ x_axis\\: :ref:`Vector3<class_Vector3>`, y_axis\\: :ref:`Vector3<class_Vector3>`, z_axis\\: :ref:`Vector3<class_Vector3>`, origin\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:86
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:92
+msgid ":ref:`affine_inverse<class_Transform3D_method_affine_inverse>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:94
+msgid ":ref:`interpolate_with<class_Transform3D_method_interpolate_with>`\\ (\\ xform\\: :ref:`Transform3D<class_Transform3D>`, weight\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:96
+msgid ":ref:`inverse<class_Transform3D_method_inverse>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:98
+#: ../../classes/class_transform3d.rst:100
+#: ../../classes/class_transform3d.rst:128
+#: ../../classes/class_transform3d.rst:148
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:98
+msgid ":ref:`is_equal_approx<class_Transform3D_method_is_equal_approx>`\\ (\\ xform\\: :ref:`Transform3D<class_Transform3D>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:100
+msgid ":ref:`is_finite<class_Transform3D_method_is_finite>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:102
+msgid ":ref:`looking_at<class_Transform3D_method_looking_at>`\\ (\\ target\\: :ref:`Vector3<class_Vector3>`, up\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 1, 0), use_model_front\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:104
+msgid ":ref:`orthonormalized<class_Transform3D_method_orthonormalized>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:106
+msgid ":ref:`rotated<class_Transform3D_method_rotated>`\\ (\\ axis\\: :ref:`Vector3<class_Vector3>`, angle\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:108
+msgid ":ref:`rotated_local<class_Transform3D_method_rotated_local>`\\ (\\ axis\\: :ref:`Vector3<class_Vector3>`, angle\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:110
+msgid ":ref:`scaled<class_Transform3D_method_scaled>`\\ (\\ scale\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:112
+msgid ":ref:`scaled_local<class_Transform3D_method_scaled_local>`\\ (\\ scale\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:114
+msgid ":ref:`translated<class_Transform3D_method_translated>`\\ (\\ offset\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:116
+msgid ":ref:`translated_local<class_Transform3D_method_translated_local>`\\ (\\ offset\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:122
+msgid "Operators"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:128
+msgid ":ref:`operator !=<class_Transform3D_operator_neq_Transform3D>`\\ (\\ right\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:130
+msgid ":ref:`AABB<class_AABB>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:130
+msgid ":ref:`operator *<class_Transform3D_operator_mul_AABB>`\\ (\\ right\\: :ref:`AABB<class_AABB>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:132
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:132
+msgid ":ref:`operator *<class_Transform3D_operator_mul_PackedVector3Array>`\\ (\\ right\\: :ref:`PackedVector3Array<class_PackedVector3Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:134
+msgid ":ref:`Plane<class_Plane>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:134
+msgid ":ref:`operator *<class_Transform3D_operator_mul_Plane>`\\ (\\ right\\: :ref:`Plane<class_Plane>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:136
+msgid ":ref:`operator *<class_Transform3D_operator_mul_Transform3D>`\\ (\\ right\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:138
+msgid ":ref:`operator *<class_Transform3D_operator_mul_Vector3>`\\ (\\ right\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:140
+msgid ":ref:`operator *<class_Transform3D_operator_mul_float>`\\ (\\ right\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:142
+msgid ":ref:`operator *<class_Transform3D_operator_mul_int>`\\ (\\ right\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:144
+msgid ":ref:`operator /<class_Transform3D_operator_div_float>`\\ (\\ right\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:146
+msgid ":ref:`operator /<class_Transform3D_operator_div_int>`\\ (\\ right\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:148
+msgid ":ref:`operator ==<class_Transform3D_operator_eq_Transform3D>`\\ (\\ right\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:158
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:164
+msgid "**IDENTITY** = ``Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)`` :ref:`🔗<class_Transform3D_constant_IDENTITY>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:166
+msgid "The identity **Transform3D**. This is a transform with no translation, no rotation, and a scale of :ref:`Vector3.ONE<class_Vector3_constant_ONE>`. Its :ref:`basis<class_Transform3D_property_basis>` is equal to :ref:`Basis.IDENTITY<class_Basis_constant_IDENTITY>`. This also means that:"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:168
+msgid "Its :ref:`Basis.x<class_Basis_property_x>` points right (:ref:`Vector3.RIGHT<class_Vector3_constant_RIGHT>`);"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:170
+msgid "Its :ref:`Basis.y<class_Basis_property_y>` points up (:ref:`Vector3.UP<class_Vector3_constant_UP>`);"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:172
+msgid "Its :ref:`Basis.z<class_Basis_property_z>` points back (:ref:`Vector3.BACK<class_Vector3_constant_BACK>`)."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:188
+msgid "If a :ref:`Vector3<class_Vector3>`, an :ref:`AABB<class_AABB>`, a :ref:`Plane<class_Plane>`, a :ref:`PackedVector3Array<class_PackedVector3Array>`, or another **Transform3D** is transformed (multiplied) by this constant, no transformation occurs."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:190
+msgid "\\ **Note:** In GDScript, this constant is equivalent to creating a :ref:`Transform3D<class_Transform3D_constructor_Transform3D>` without any arguments. It can be used to make your code clearer, and for consistency with C#."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:196
+msgid "**FLIP_X** = ``Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)`` :ref:`🔗<class_Transform3D_constant_FLIP_X>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:198
+msgid "**Transform3D** with mirroring applied perpendicular to the YZ plane. Its :ref:`basis<class_Transform3D_property_basis>` is equal to :ref:`Basis.FLIP_X<class_Basis_constant_FLIP_X>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:204
+msgid "**FLIP_Y** = ``Transform3D(1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)`` :ref:`🔗<class_Transform3D_constant_FLIP_Y>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:206
+msgid "**Transform3D** with mirroring applied perpendicular to the XZ plane. Its :ref:`basis<class_Transform3D_property_basis>` is equal to :ref:`Basis.FLIP_Y<class_Basis_constant_FLIP_Y>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:212
+msgid "**FLIP_Z** = ``Transform3D(1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)`` :ref:`🔗<class_Transform3D_constant_FLIP_Z>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:214
+msgid "**Transform3D** with mirroring applied perpendicular to the XY plane. Its :ref:`basis<class_Transform3D_property_basis>` is equal to :ref:`Basis.FLIP_Z<class_Basis_constant_FLIP_Z>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:223
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:229
+msgid ":ref:`Basis<class_Basis>` **basis** = ``Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)`` :ref:`🔗<class_Transform3D_property_basis>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:231
+msgid "The :ref:`Basis<class_Basis>` of this transform. It is composed by 3 axes (:ref:`Basis.x<class_Basis_property_x>`, :ref:`Basis.y<class_Basis_property_y>`, and :ref:`Basis.z<class_Basis_property_z>`). Together, these represent the transform's rotation, scale, and shear."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:241
+msgid ":ref:`Vector3<class_Vector3>` **origin** = ``Vector3(0, 0, 0)`` :ref:`🔗<class_Transform3D_property_origin>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:243
+msgid "The translation offset of this transform. In 3D space, this can be seen as the position."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:252
+msgid "Constructor Descriptions"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:258
+msgid ":ref:`Transform3D<class_Transform3D>` **Transform3D**\\ (\\ ) :ref:`🔗<class_Transform3D_constructor_Transform3D>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:260
+msgid "Constructs a **Transform3D** identical to :ref:`IDENTITY<class_Transform3D_constant_IDENTITY>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:262
+msgid "\\ **Note:** In C#, this constructs a **Transform3D** with its :ref:`origin<class_Transform3D_property_origin>` and the components of its :ref:`basis<class_Transform3D_property_basis>` set to :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:270
+msgid ":ref:`Transform3D<class_Transform3D>` **Transform3D**\\ (\\ from\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:272
+msgid "Constructs a **Transform3D** as a copy of the given **Transform3D**."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:280
+msgid ":ref:`Transform3D<class_Transform3D>` **Transform3D**\\ (\\ basis\\: :ref:`Basis<class_Basis>`, origin\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:282
+msgid "Constructs a **Transform3D** from a :ref:`Basis<class_Basis>` and :ref:`Vector3<class_Vector3>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:290
+msgid ":ref:`Transform3D<class_Transform3D>` **Transform3D**\\ (\\ from\\: :ref:`Projection<class_Projection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:292
+msgid "Constructs a **Transform3D** from a :ref:`Projection<class_Projection>`. Because **Transform3D** is a 3×4 matrix and :ref:`Projection<class_Projection>` is a 4×4 matrix, this operation trims the last row of the projection matrix (``from.x.w``, ``from.y.w``, ``from.z.w``, and ``from.w.w`` are not included in the new transform)."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:300
+msgid ":ref:`Transform3D<class_Transform3D>` **Transform3D**\\ (\\ x_axis\\: :ref:`Vector3<class_Vector3>`, y_axis\\: :ref:`Vector3<class_Vector3>`, z_axis\\: :ref:`Vector3<class_Vector3>`, origin\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:302
+msgid "Constructs a **Transform3D** from four :ref:`Vector3<class_Vector3>` values (also called matrix columns)."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:304
+msgid "The first three arguments are the :ref:`basis<class_Transform3D_property_basis>`'s axes (:ref:`Basis.x<class_Basis_property_x>`, :ref:`Basis.y<class_Basis_property_y>`, and :ref:`Basis.z<class_Basis_property_z>`)."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:313
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:319
+msgid ":ref:`Transform3D<class_Transform3D>` **affine_inverse**\\ (\\ ) |const| :ref:`🔗<class_Transform3D_method_affine_inverse>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:321
+msgid "Returns the inverted version of this transform. Unlike :ref:`inverse()<class_Transform3D_method_inverse>`, this method works with almost any :ref:`basis<class_Transform3D_property_basis>`, including non-uniform ones, but is slower. See also :ref:`Basis.inverse()<class_Basis_method_inverse>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:323
+msgid "\\ **Note:** For this method to return correctly, the transform's :ref:`basis<class_Transform3D_property_basis>` needs to have a determinant that is not exactly ``0.0`` (see :ref:`Basis.determinant()<class_Basis_method_determinant>`)."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:333
+msgid ":ref:`Transform3D<class_Transform3D>` **interpolate_with**\\ (\\ xform\\: :ref:`Transform3D<class_Transform3D>`, weight\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Transform3D_method_interpolate_with>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:335
+msgid "Returns the result of the linear interpolation between this transform and ``xform`` by the given ``weight``."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:337
+msgid "The ``weight`` should be between ``0.0`` and ``1.0`` (inclusive). Values outside this range are allowed and can be used to perform *extrapolation* instead."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:347
+msgid ":ref:`Transform3D<class_Transform3D>` **inverse**\\ (\\ ) |const| :ref:`🔗<class_Transform3D_method_inverse>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:349
+msgid "Returns the `inverted version of this transform <https://en.wikipedia.org/wiki/Invertible_matrix>`__. See also :ref:`Basis.inverse()<class_Basis_method_inverse>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:351
+msgid "\\ **Note:** For this method to return correctly, the transform's :ref:`basis<class_Transform3D_property_basis>` needs to be *orthonormal* (see :ref:`orthonormalized()<class_Transform3D_method_orthonormalized>`). That means the basis should only represent a rotation. If it does not, use :ref:`affine_inverse()<class_Transform3D_method_affine_inverse>` instead."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:361
+msgid ":ref:`bool<class_bool>` **is_equal_approx**\\ (\\ xform\\: :ref:`Transform3D<class_Transform3D>`\\ ) |const| :ref:`🔗<class_Transform3D_method_is_equal_approx>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:363
+msgid "Returns ``true`` if this transform and ``xform`` are approximately equal, by running :ref:`@GlobalScope.is_equal_approx()<class_@GlobalScope_method_is_equal_approx>` on each component."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:373
+msgid ":ref:`bool<class_bool>` **is_finite**\\ (\\ ) |const| :ref:`🔗<class_Transform3D_method_is_finite>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:375
+msgid "Returns ``true`` if this transform is finite, by calling :ref:`@GlobalScope.is_finite()<class_@GlobalScope_method_is_finite>` on each component."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:385
+msgid ":ref:`Transform3D<class_Transform3D>` **looking_at**\\ (\\ target\\: :ref:`Vector3<class_Vector3>`, up\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 1, 0), use_model_front\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Transform3D_method_looking_at>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:387
+msgid "Returns a copy of this transform rotated so that the forward axis (-Z) points towards the ``target`` position."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:389
+msgid "The up axis (+Y) points as close to the ``up`` vector as possible while staying perpendicular to the forward axis. The resulting transform is orthonormalized. The existing rotation, scale, and skew information from the original transform is discarded. The ``target`` and ``up`` vectors cannot be zero, cannot be parallel to each other, and are defined in global/parent space."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:391
+msgid "If ``use_model_front`` is ``true``, the +Z axis (asset front) is treated as forward (implies +X is left) and points toward the ``target`` position. By default, the -Z axis (camera forward) is treated as forward (implies +X is right)."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:401
+msgid ":ref:`Transform3D<class_Transform3D>` **orthonormalized**\\ (\\ ) |const| :ref:`🔗<class_Transform3D_method_orthonormalized>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:403
+msgid "Returns a copy of this transform with its :ref:`basis<class_Transform3D_property_basis>` orthonormalized. An orthonormal basis is both *orthogonal* (the axes are perpendicular to each other) and *normalized* (the axes have a length of ``1.0``), which also means it can only represent a rotation. See also :ref:`Basis.orthonormalized()<class_Basis_method_orthonormalized>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:413
+msgid ":ref:`Transform3D<class_Transform3D>` **rotated**\\ (\\ axis\\: :ref:`Vector3<class_Vector3>`, angle\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Transform3D_method_rotated>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:415
+#: ../../classes/class_transform3d.rst:433
+msgid "Returns a copy of this transform rotated around the given ``axis`` by the given ``angle`` (in radians)."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:417
+msgid "The ``axis`` must be a normalized vector (see :ref:`Vector3.normalized()<class_Vector3_method_normalized>`). If ``angle`` is positive, the basis is rotated counter-clockwise around the axis."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:419
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding rotation transform ``R`` from the left, i.e., ``R * X``."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:421
+#: ../../classes/class_transform3d.rst:455
+#: ../../classes/class_transform3d.rst:487
+msgid "This can be seen as transforming with respect to the global/parent frame."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:431
+msgid ":ref:`Transform3D<class_Transform3D>` **rotated_local**\\ (\\ axis\\: :ref:`Vector3<class_Vector3>`, angle\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Transform3D_method_rotated_local>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:435
+msgid "The ``axis`` must be a normalized vector in the transform's local coordinate system. For example, to rotate around the local X-axis, use :ref:`Vector3.RIGHT<class_Vector3_constant_RIGHT>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:437
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding rotation transform ``R`` from the right, i.e., ``X * R``."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:439
+#: ../../classes/class_transform3d.rst:471
+#: ../../classes/class_transform3d.rst:503
+msgid "This can be seen as transforming with respect to the local frame."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:449
+msgid ":ref:`Transform3D<class_Transform3D>` **scaled**\\ (\\ scale\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_Transform3D_method_scaled>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:451
+#: ../../classes/class_transform3d.rst:467
+msgid "Returns a copy of this transform scaled by the given ``scale`` factor."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:453
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding scaling transform ``S`` from the left, i.e., ``S * X``."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:465
+msgid ":ref:`Transform3D<class_Transform3D>` **scaled_local**\\ (\\ scale\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_Transform3D_method_scaled_local>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:469
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding scaling transform ``S`` from the right, i.e., ``X * S``."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:481
+msgid ":ref:`Transform3D<class_Transform3D>` **translated**\\ (\\ offset\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_Transform3D_method_translated>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:483
+#: ../../classes/class_transform3d.rst:499
+msgid "Returns a copy of this transform translated by the given ``offset``."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:485
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding translation transform ``T`` from the left, i.e., ``T * X``."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:497
+msgid ":ref:`Transform3D<class_Transform3D>` **translated_local**\\ (\\ offset\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_Transform3D_method_translated_local>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:501
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding translation transform ``T`` from the right, i.e., ``X * T``."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:512
+msgid "Operator Descriptions"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:518
+msgid ":ref:`bool<class_bool>` **operator !=**\\ (\\ right\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_Transform3D_operator_neq_Transform3D>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:520
+msgid "Returns ``true`` if the components of both transforms are not equal."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:522
+#: ../../classes/class_transform3d.rst:656
+msgid "\\ **Note:** Due to floating-point precision errors, consider using :ref:`is_equal_approx()<class_Transform3D_method_is_equal_approx>` instead, which is more reliable."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:532
+msgid ":ref:`AABB<class_AABB>` **operator ***\\ (\\ right\\: :ref:`AABB<class_AABB>`\\ ) :ref:`🔗<class_Transform3D_operator_mul_AABB>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:534
+msgid "Transforms (multiplies) the :ref:`AABB<class_AABB>` by this transformation matrix."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:544
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **operator ***\\ (\\ right\\: :ref:`PackedVector3Array<class_PackedVector3Array>`\\ ) :ref:`🔗<class_Transform3D_operator_mul_PackedVector3Array>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:546
+msgid "Transforms (multiplies) every :ref:`Vector3<class_Vector3>` element of the given :ref:`PackedVector3Array<class_PackedVector3Array>` by this transformation matrix."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:548
+msgid "On larger arrays, this operation is much faster than transforming each :ref:`Vector3<class_Vector3>` individually."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:558
+msgid ":ref:`Plane<class_Plane>` **operator ***\\ (\\ right\\: :ref:`Plane<class_Plane>`\\ ) :ref:`🔗<class_Transform3D_operator_mul_Plane>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:560
+msgid "Transforms (multiplies) the :ref:`Plane<class_Plane>` by this transformation matrix."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:570
+msgid ":ref:`Transform3D<class_Transform3D>` **operator ***\\ (\\ right\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_Transform3D_operator_mul_Transform3D>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:572
+msgid "Transforms (multiplies) this transform by the ``right`` transform."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:574
+msgid "This is the operation performed between parent and child :ref:`Node3D<class_Node3D>`\\ s."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:576
+msgid "\\ **Note:** If you need to only modify one attribute of this transform, consider using one of the following methods, instead:"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:578
+msgid "For translation, see :ref:`translated()<class_Transform3D_method_translated>` or :ref:`translated_local()<class_Transform3D_method_translated_local>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:580
+msgid "For rotation, see :ref:`rotated()<class_Transform3D_method_rotated>` or :ref:`rotated_local()<class_Transform3D_method_rotated_local>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:582
+msgid "For scale, see :ref:`scaled()<class_Transform3D_method_scaled>` or :ref:`scaled_local()<class_Transform3D_method_scaled_local>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:592
+msgid ":ref:`Vector3<class_Vector3>` **operator ***\\ (\\ right\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_Transform3D_operator_mul_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:594
+msgid "Transforms (multiplies) the :ref:`Vector3<class_Vector3>` by this transformation matrix."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:604
+msgid ":ref:`Transform3D<class_Transform3D>` **operator ***\\ (\\ right\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Transform3D_operator_mul_float>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:606
+msgid "Multiplies all components of the **Transform3D** by the given :ref:`float<class_float>`, including the :ref:`origin<class_Transform3D_property_origin>`. This affects the transform's scale uniformly, scaling the :ref:`basis<class_Transform3D_property_basis>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:616
+msgid ":ref:`Transform3D<class_Transform3D>` **operator ***\\ (\\ right\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Transform3D_operator_mul_int>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:618
+msgid "Multiplies all components of the **Transform3D** by the given :ref:`int<class_int>`, including the :ref:`origin<class_Transform3D_property_origin>`. This affects the transform's scale uniformly, scaling the :ref:`basis<class_Transform3D_property_basis>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:628
+msgid ":ref:`Transform3D<class_Transform3D>` **operator /**\\ (\\ right\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Transform3D_operator_div_float>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:630
+msgid "Divides all components of the **Transform3D** by the given :ref:`float<class_float>`, including the :ref:`origin<class_Transform3D_property_origin>`. This affects the transform's scale uniformly, scaling the :ref:`basis<class_Transform3D_property_basis>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:640
+msgid ":ref:`Transform3D<class_Transform3D>` **operator /**\\ (\\ right\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Transform3D_operator_div_int>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:642
+msgid "Divides all components of the **Transform3D** by the given :ref:`int<class_int>`, including the :ref:`origin<class_Transform3D_property_origin>`. This affects the transform's scale uniformly, scaling the :ref:`basis<class_Transform3D_property_basis>`."
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:652
+msgid ":ref:`bool<class_bool>` **operator ==**\\ (\\ right\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_Transform3D_operator_eq_Transform3D>`"
+msgstr ""
+
+#: ../../classes/class_transform3d.rst:654
+msgid "Returns ``true`` if the components of both transforms are exactly equal."
+msgstr ""

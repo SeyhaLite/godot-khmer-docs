@@ -1,0 +1,1162 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_tilemap.rst:-1
+msgid "gridmap"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:14
+msgid "TileMap"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:16
+msgid "**Deprecated:** Use multiple :ref:`TileMapLayer<class_TileMapLayer>` nodes instead. To convert a TileMap to a set of TileMapLayer nodes, open the TileMap bottom panel with the node selected, click the toolbox icon in the top-right corner and choose 'Extract TileMap layers as individual TileMapLayer nodes'."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:18
+msgid "**Inherits:** :ref:`Node2D<class_Node2D>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:20
+msgid "Node for 2D tile-based maps."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:25
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:27
+msgid "Node for 2D tile-based maps. Tilemaps use a :ref:`TileSet<class_TileSet>` which contain a list of tiles which are used to create grid-based maps. A TileMap may have several layers, layouting tiles on top of each other."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:29
+msgid "For performance reasons, all TileMap updates are batched at the end of a frame. Notably, this means that scene tiles from a :ref:`TileSetScenesCollectionSource<class_TileSetScenesCollectionSource>` may be initialized after their parent. This is only queued when inside the scene tree."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:31
+msgid "To force an update earlier on, call :ref:`update_internals()<class_TileMap_method_update_internals>`."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:33
+msgid "\\ **Note:** For performance and compatibility reasons, the coordinates serialized by **TileMap** are limited to 16-bit signed integers, i.e. the range for X and Y coordinates is from ``-32768`` to ``32767``. When saving tile data, tiles outside this range are wrapped."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:38
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:40
+msgid ":doc:`Using Tilemaps <../tutorials/2d/using_tilemaps>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:42
+msgid "`2D Platformer Demo <https://godotengine.org/asset-library/asset/2727>`__"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:44
+msgid "`2D Isometric Demo <https://godotengine.org/asset-library/asset/2718>`__"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:46
+msgid "`2D Hexagonal Demo <https://godotengine.org/asset-library/asset/2717>`__"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:48
+msgid "`2D Grid-based Navigation with AStarGrid2D Demo <https://godotengine.org/asset-library/asset/2723>`__"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:50
+msgid "`2D Role Playing Game (RPG) Demo <https://godotengine.org/asset-library/asset/2729>`__"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:52
+msgid "`2D Kinematic Character Demo <https://godotengine.org/asset-library/asset/2719>`__"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:54
+msgid "`2D Dynamic TileMap Layers Demo <https://godotengine.org/asset-library/asset/2713>`__"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:59
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:65
+#: ../../classes/class_tilemap.rst:87
+#: ../../classes/class_tilemap.rst:139
+#: ../../classes/class_tilemap.rst:141
+#: ../../classes/class_tilemap.rst:143
+#: ../../classes/class_tilemap.rst:145
+#: ../../classes/class_tilemap.rst:147
+#: ../../classes/class_tilemap.rst:149
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:65
+msgid ":ref:`collision_animatable<class_TileMap_property_collision_animatable>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:65
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:67
+#: ../../classes/class_tilemap.rst:69
+msgid ":ref:`VisibilityMode<enum_TileMap_VisibilityMode>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:67
+msgid ":ref:`collision_visibility_mode<class_TileMap_property_collision_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:67
+#: ../../classes/class_tilemap.rst:69
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:69
+msgid ":ref:`navigation_visibility_mode<class_TileMap_property_navigation_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:71
+#: ../../classes/class_tilemap.rst:101
+#: ../../classes/class_tilemap.rst:105
+#: ../../classes/class_tilemap.rst:111
+#: ../../classes/class_tilemap.rst:119
+#: ../../classes/class_tilemap.rst:121
+#: ../../classes/class_tilemap.rst:123
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:71
+msgid ":ref:`rendering_quadrant_size<class_TileMap_property_rendering_quadrant_size>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:71
+msgid "``16``"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:73
+msgid ":ref:`TileSet<class_TileSet>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:73
+msgid ":ref:`tile_set<class_TileMap_property_tile_set>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:79
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:85
+#: ../../classes/class_tilemap.rst:89
+#: ../../classes/class_tilemap.rst:91
+#: ../../classes/class_tilemap.rst:93
+#: ../../classes/class_tilemap.rst:95
+#: ../../classes/class_tilemap.rst:97
+#: ../../classes/class_tilemap.rst:99
+#: ../../classes/class_tilemap.rst:157
+#: ../../classes/class_tilemap.rst:159
+#: ../../classes/class_tilemap.rst:161
+#: ../../classes/class_tilemap.rst:163
+#: ../../classes/class_tilemap.rst:165
+#: ../../classes/class_tilemap.rst:167
+#: ../../classes/class_tilemap.rst:169
+#: ../../classes/class_tilemap.rst:171
+#: ../../classes/class_tilemap.rst:173
+#: ../../classes/class_tilemap.rst:175
+#: ../../classes/class_tilemap.rst:177
+#: ../../classes/class_tilemap.rst:179
+#: ../../classes/class_tilemap.rst:181
+#: ../../classes/class_tilemap.rst:183
+#: ../../classes/class_tilemap.rst:185
+#: ../../classes/class_tilemap.rst:187
+#: ../../classes/class_tilemap.rst:189
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:85
+msgid ":ref:`_tile_data_runtime_update<class_TileMap_private_method__tile_data_runtime_update>`\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, tile_data\\: :ref:`TileData<class_TileData>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:87
+msgid ":ref:`_use_tile_data_runtime_update<class_TileMap_private_method__use_tile_data_runtime_update>`\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:89
+msgid ":ref:`add_layer<class_TileMap_method_add_layer>`\\ (\\ to_position\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:91
+msgid ":ref:`clear<class_TileMap_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:93
+msgid ":ref:`clear_layer<class_TileMap_method_clear_layer>`\\ (\\ layer\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:95
+msgid ":ref:`erase_cell<class_TileMap_method_erase_cell>`\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:97
+msgid ":ref:`fix_invalid_tiles<class_TileMap_method_fix_invalid_tiles>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:99
+msgid ":ref:`force_update<class_TileMap_method_force_update>`\\ (\\ layer\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:101
+msgid ":ref:`get_cell_alternative_tile<class_TileMap_method_get_cell_alternative_tile>`\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:103
+#: ../../classes/class_tilemap.rst:109
+#: ../../classes/class_tilemap.rst:127
+#: ../../classes/class_tilemap.rst:151
+#: ../../classes/class_tilemap.rst:153
+msgid ":ref:`Vector2i<class_Vector2i>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:103
+msgid ":ref:`get_cell_atlas_coords<class_TileMap_method_get_cell_atlas_coords>`\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:105
+msgid ":ref:`get_cell_source_id<class_TileMap_method_get_cell_source_id>`\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:107
+msgid ":ref:`TileData<class_TileData>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:107
+msgid ":ref:`get_cell_tile_data<class_TileMap_method_get_cell_tile_data>`\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:109
+msgid ":ref:`get_coords_for_body_rid<class_TileMap_method_get_coords_for_body_rid>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:111
+msgid ":ref:`get_layer_for_body_rid<class_TileMap_method_get_layer_for_body_rid>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:113
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:113
+msgid ":ref:`get_layer_modulate<class_TileMap_method_get_layer_modulate>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:115
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:115
+msgid ":ref:`get_layer_name<class_TileMap_method_get_layer_name>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:117
+#: ../../classes/class_tilemap.rst:125
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:117
+msgid ":ref:`get_layer_navigation_map<class_TileMap_method_get_layer_navigation_map>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:119
+msgid ":ref:`get_layer_y_sort_origin<class_TileMap_method_get_layer_y_sort_origin>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:121
+msgid ":ref:`get_layer_z_index<class_TileMap_method_get_layer_z_index>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:123
+msgid ":ref:`get_layers_count<class_TileMap_method_get_layers_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:125
+msgid ":ref:`get_navigation_map<class_TileMap_method_get_navigation_map>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:127
+msgid ":ref:`get_neighbor_cell<class_TileMap_method_get_neighbor_cell>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`, neighbor\\: :ref:`CellNeighbor<enum_TileSet_CellNeighbor>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:129
+msgid ":ref:`TileMapPattern<class_TileMapPattern>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:129
+msgid ":ref:`get_pattern<class_TileMap_method_get_pattern>`\\ (\\ layer\\: :ref:`int<class_int>`, coords_array\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:131
+#: ../../classes/class_tilemap.rst:133
+#: ../../classes/class_tilemap.rst:135
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\]"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:131
+msgid ":ref:`get_surrounding_cells<class_TileMap_method_get_surrounding_cells>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:133
+msgid ":ref:`get_used_cells<class_TileMap_method_get_used_cells>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:135
+msgid ":ref:`get_used_cells_by_id<class_TileMap_method_get_used_cells_by_id>`\\ (\\ layer\\: :ref:`int<class_int>`, source_id\\: :ref:`int<class_int>` = -1, atlas_coords\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(-1, -1), alternative_tile\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:137
+msgid ":ref:`Rect2i<class_Rect2i>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:137
+msgid ":ref:`get_used_rect<class_TileMap_method_get_used_rect>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:139
+msgid ":ref:`is_cell_flipped_h<class_TileMap_method_is_cell_flipped_h>`\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:141
+msgid ":ref:`is_cell_flipped_v<class_TileMap_method_is_cell_flipped_v>`\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:143
+msgid ":ref:`is_cell_transposed<class_TileMap_method_is_cell_transposed>`\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:145
+msgid ":ref:`is_layer_enabled<class_TileMap_method_is_layer_enabled>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:147
+msgid ":ref:`is_layer_navigation_enabled<class_TileMap_method_is_layer_navigation_enabled>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:149
+msgid ":ref:`is_layer_y_sort_enabled<class_TileMap_method_is_layer_y_sort_enabled>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:151
+msgid ":ref:`local_to_map<class_TileMap_method_local_to_map>`\\ (\\ local_position\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:153
+msgid ":ref:`map_pattern<class_TileMap_method_map_pattern>`\\ (\\ position_in_tilemap\\: :ref:`Vector2i<class_Vector2i>`, coords_in_pattern\\: :ref:`Vector2i<class_Vector2i>`, pattern\\: :ref:`TileMapPattern<class_TileMapPattern>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:155
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:155
+msgid ":ref:`map_to_local<class_TileMap_method_map_to_local>`\\ (\\ map_position\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:157
+msgid ":ref:`move_layer<class_TileMap_method_move_layer>`\\ (\\ layer\\: :ref:`int<class_int>`, to_position\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:159
+msgid ":ref:`notify_runtime_tile_data_update<class_TileMap_method_notify_runtime_tile_data_update>`\\ (\\ layer\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:161
+msgid ":ref:`remove_layer<class_TileMap_method_remove_layer>`\\ (\\ layer\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:163
+msgid ":ref:`set_cell<class_TileMap_method_set_cell>`\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, source_id\\: :ref:`int<class_int>` = -1, atlas_coords\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(-1, -1), alternative_tile\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:165
+msgid ":ref:`set_cells_terrain_connect<class_TileMap_method_set_cells_terrain_connect>`\\ (\\ layer\\: :ref:`int<class_int>`, cells\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\], terrain_set\\: :ref:`int<class_int>`, terrain\\: :ref:`int<class_int>`, ignore_empty_terrains\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:167
+msgid ":ref:`set_cells_terrain_path<class_TileMap_method_set_cells_terrain_path>`\\ (\\ layer\\: :ref:`int<class_int>`, path\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\], terrain_set\\: :ref:`int<class_int>`, terrain\\: :ref:`int<class_int>`, ignore_empty_terrains\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:169
+msgid ":ref:`set_layer_enabled<class_TileMap_method_set_layer_enabled>`\\ (\\ layer\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:171
+msgid ":ref:`set_layer_modulate<class_TileMap_method_set_layer_modulate>`\\ (\\ layer\\: :ref:`int<class_int>`, modulate\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:173
+msgid ":ref:`set_layer_name<class_TileMap_method_set_layer_name>`\\ (\\ layer\\: :ref:`int<class_int>`, name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:175
+msgid ":ref:`set_layer_navigation_enabled<class_TileMap_method_set_layer_navigation_enabled>`\\ (\\ layer\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:177
+msgid ":ref:`set_layer_navigation_map<class_TileMap_method_set_layer_navigation_map>`\\ (\\ layer\\: :ref:`int<class_int>`, map\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:179
+msgid ":ref:`set_layer_y_sort_enabled<class_TileMap_method_set_layer_y_sort_enabled>`\\ (\\ layer\\: :ref:`int<class_int>`, y_sort_enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:181
+msgid ":ref:`set_layer_y_sort_origin<class_TileMap_method_set_layer_y_sort_origin>`\\ (\\ layer\\: :ref:`int<class_int>`, y_sort_origin\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:183
+msgid ":ref:`set_layer_z_index<class_TileMap_method_set_layer_z_index>`\\ (\\ layer\\: :ref:`int<class_int>`, z_index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:185
+msgid ":ref:`set_navigation_map<class_TileMap_method_set_navigation_map>`\\ (\\ layer\\: :ref:`int<class_int>`, map\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:187
+msgid ":ref:`set_pattern<class_TileMap_method_set_pattern>`\\ (\\ layer\\: :ref:`int<class_int>`, position\\: :ref:`Vector2i<class_Vector2i>`, pattern\\: :ref:`TileMapPattern<class_TileMapPattern>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:189
+msgid ":ref:`update_internals<class_TileMap_method_update_internals>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:199
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:205
+msgid "**changed**\\ (\\ ) :ref:`🔗<class_TileMap_signal_changed>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:207
+msgid "Emitted when the :ref:`TileSet<class_TileSet>` of this TileMap changes."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:216
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:222
+msgid "enum **VisibilityMode**: :ref:`🔗<enum_TileMap_VisibilityMode>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:228
+msgid ":ref:`VisibilityMode<enum_TileMap_VisibilityMode>` **VISIBILITY_MODE_DEFAULT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:230
+msgid "Use the debug settings to determine visibility."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:236
+msgid ":ref:`VisibilityMode<enum_TileMap_VisibilityMode>` **VISIBILITY_MODE_FORCE_HIDE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:238
+msgid "Always hide."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:244
+msgid ":ref:`VisibilityMode<enum_TileMap_VisibilityMode>` **VISIBILITY_MODE_FORCE_SHOW** = ``1``"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:246
+msgid "Always show."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:255
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:261
+msgid ":ref:`bool<class_bool>` **collision_animatable** = ``false`` :ref:`🔗<class_TileMap_property_collision_animatable>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:265
+msgid "|void| **set_collision_animatable**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:266
+msgid ":ref:`bool<class_bool>` **is_collision_animatable**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:268
+msgid "If enabled, the TileMap will see its collisions synced to the physics tick and change its collision type from static to kinematic. This is required to create TileMap-based moving platform."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:270
+msgid "\\ **Note:** Enabling :ref:`collision_animatable<class_TileMap_property_collision_animatable>` may have a small performance impact, only do it if the TileMap is moving and has colliding tiles."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:280
+msgid ":ref:`VisibilityMode<enum_TileMap_VisibilityMode>` **collision_visibility_mode** = ``0`` :ref:`🔗<class_TileMap_property_collision_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:284
+msgid "|void| **set_collision_visibility_mode**\\ (\\ value\\: :ref:`VisibilityMode<enum_TileMap_VisibilityMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:285
+msgid ":ref:`VisibilityMode<enum_TileMap_VisibilityMode>` **get_collision_visibility_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:287
+msgid "Show or hide the TileMap's collision shapes. If set to :ref:`VISIBILITY_MODE_DEFAULT<class_TileMap_constant_VISIBILITY_MODE_DEFAULT>`, this depends on the show collision debug settings."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:297
+msgid ":ref:`VisibilityMode<enum_TileMap_VisibilityMode>` **navigation_visibility_mode** = ``0`` :ref:`🔗<class_TileMap_property_navigation_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:301
+msgid "|void| **set_navigation_visibility_mode**\\ (\\ value\\: :ref:`VisibilityMode<enum_TileMap_VisibilityMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:302
+msgid ":ref:`VisibilityMode<enum_TileMap_VisibilityMode>` **get_navigation_visibility_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:304
+msgid "Show or hide the TileMap's navigation meshes. If set to :ref:`VISIBILITY_MODE_DEFAULT<class_TileMap_constant_VISIBILITY_MODE_DEFAULT>`, this depends on the show navigation debug settings."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:314
+msgid ":ref:`int<class_int>` **rendering_quadrant_size** = ``16`` :ref:`🔗<class_TileMap_property_rendering_quadrant_size>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:318
+msgid "|void| **set_rendering_quadrant_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:319
+msgid ":ref:`int<class_int>` **get_rendering_quadrant_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:321
+msgid "The TileMap's quadrant size. A quadrant is a group of tiles to be drawn together on a single canvas item, for optimization purposes. :ref:`rendering_quadrant_size<class_TileMap_property_rendering_quadrant_size>` defines the length of a square's side, in the map's coordinate system, that forms the quadrant. Thus, the default quadrant size groups together ``16 * 16 = 256`` tiles."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:323
+msgid "The quadrant size does not apply on Y-sorted layers, as tiles are grouped by Y position instead in that case."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:325
+msgid "\\ **Note:** As quadrants are created according to the map's coordinate system, the quadrant's \"square shape\" might not look like square in the TileMap's local coordinate system."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:335
+msgid ":ref:`TileSet<class_TileSet>` **tile_set** :ref:`🔗<class_TileMap_property_tile_set>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:339
+msgid "|void| **set_tileset**\\ (\\ value\\: :ref:`TileSet<class_TileSet>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:340
+msgid ":ref:`TileSet<class_TileSet>` **get_tileset**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:342
+msgid "The :ref:`TileSet<class_TileSet>` used by this **TileMap**. The textures, collisions, and additional behavior of all available tiles are stored here."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:351
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:357
+msgid "|void| **_tile_data_runtime_update**\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, tile_data\\: :ref:`TileData<class_TileData>`\\ ) |virtual| :ref:`🔗<class_TileMap_private_method__tile_data_runtime_update>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:359
+msgid "Called with a TileData object about to be used internally by the TileMap, allowing its modification at runtime."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:361
+msgid "This method is only called if :ref:`_use_tile_data_runtime_update()<class_TileMap_private_method__use_tile_data_runtime_update>` is implemented and returns ``true`` for the given tile ``coords`` and ``layer``."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:363
+msgid "\\ **Warning:** The ``tile_data`` object's sub-resources are the same as the one in the TileSet. Modifying them might impact the whole TileSet. Instead, make sure to duplicate those resources."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:365
+msgid "\\ **Note:** If the properties of ``tile_data`` object should change over time, use :ref:`notify_runtime_tile_data_update()<class_TileMap_method_notify_runtime_tile_data_update>` to notify the TileMap it needs an update."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:375
+msgid ":ref:`bool<class_bool>` **_use_tile_data_runtime_update**\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |virtual| :ref:`🔗<class_TileMap_private_method__use_tile_data_runtime_update>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:377
+msgid "Should return ``true`` if the tile at coordinates ``coords`` on layer ``layer`` requires a runtime update."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:379
+msgid "\\ **Warning:** Make sure this function only return ``true`` when needed. Any tile processed at runtime without a need for it will imply a significant performance penalty."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:381
+msgid "\\ **Note:** If the result of this function should changed, use :ref:`notify_runtime_tile_data_update()<class_TileMap_method_notify_runtime_tile_data_update>` to notify the TileMap it needs an update."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:391
+msgid "|void| **add_layer**\\ (\\ to_position\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TileMap_method_add_layer>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:393
+msgid "Adds a layer at the given position ``to_position`` in the array. If ``to_position`` is negative, the position is counted from the end, with ``-1`` adding the layer at the end of the array."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:403
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_TileMap_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:405
+msgid "Clears all cells."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:415
+msgid "|void| **clear_layer**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TileMap_method_clear_layer>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:417
+msgid "Clears all cells on the given layer."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:419
+#: ../../classes/class_tilemap.rst:433
+#: ../../classes/class_tilemap.rst:475
+#: ../../classes/class_tilemap.rst:491
+#: ../../classes/class_tilemap.rst:507
+#: ../../classes/class_tilemap.rst:521
+#: ../../classes/class_tilemap.rst:571
+#: ../../classes/class_tilemap.rst:585
+#: ../../classes/class_tilemap.rst:603
+#: ../../classes/class_tilemap.rst:617
+#: ../../classes/class_tilemap.rst:631
+#: ../../classes/class_tilemap.rst:683
+#: ../../classes/class_tilemap.rst:709
+#: ../../classes/class_tilemap.rst:727
+#: ../../classes/class_tilemap.rst:789
+#: ../../classes/class_tilemap.rst:815
+#: ../../classes/class_tilemap.rst:917
+#: ../../classes/class_tilemap.rst:933
+#: ../../classes/class_tilemap.rst:951
+#: ../../classes/class_tilemap.rst:967
+#: ../../classes/class_tilemap.rst:981
+#: ../../classes/class_tilemap.rst:995
+#: ../../classes/class_tilemap.rst:1025
+#: ../../classes/class_tilemap.rst:1041
+#: ../../classes/class_tilemap.rst:1057
+#: ../../classes/class_tilemap.rst:1071
+#: ../../classes/class_tilemap.rst:1099
+msgid "If ``layer`` is negative, the layers are accessed from the last one."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:429
+msgid "|void| **erase_cell**\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) :ref:`🔗<class_TileMap_method_erase_cell>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:431
+msgid "Erases the cell on layer ``layer`` at coordinates ``coords``."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:443
+msgid "|void| **fix_invalid_tiles**\\ (\\ ) :ref:`🔗<class_TileMap_method_fix_invalid_tiles>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:445
+msgid "Clears cells that do not exist in the tileset."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:455
+msgid "|void| **force_update**\\ (\\ layer\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TileMap_method_force_update>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:457
+msgid "**Deprecated:** Use :ref:`notify_runtime_tile_data_update()<class_TileMap_method_notify_runtime_tile_data_update>` and/or :ref:`update_internals()<class_TileMap_method_update_internals>` instead."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:459
+msgid "Forces the TileMap and the layer ``layer`` to update."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:469
+msgid ":ref:`int<class_int>` **get_cell_alternative_tile**\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_TileMap_method_get_cell_alternative_tile>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:471
+msgid "Returns the tile alternative ID of the cell on layer ``layer`` at ``coords``."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:473
+msgid "If ``use_proxies`` is ``false``, ignores the :ref:`TileSet<class_TileSet>`'s tile proxies, returning the raw alternative identifier. See :ref:`TileSet.map_tile_proxy()<class_TileSet_method_map_tile_proxy>`."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:485
+msgid ":ref:`Vector2i<class_Vector2i>` **get_cell_atlas_coords**\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_TileMap_method_get_cell_atlas_coords>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:487
+msgid "Returns the tile atlas coordinates ID of the cell on layer ``layer`` at coordinates ``coords``. Returns ``Vector2i(-1, -1)`` if the cell does not exist."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:489
+msgid "If ``use_proxies`` is ``false``, ignores the :ref:`TileSet<class_TileSet>`'s tile proxies, returning the raw atlas coordinate identifier. See :ref:`TileSet.map_tile_proxy()<class_TileSet_method_map_tile_proxy>`."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:501
+msgid ":ref:`int<class_int>` **get_cell_source_id**\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_TileMap_method_get_cell_source_id>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:503
+msgid "Returns the tile source ID of the cell on layer ``layer`` at coordinates ``coords``. Returns ``-1`` if the cell does not exist."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:505
+msgid "If ``use_proxies`` is ``false``, ignores the :ref:`TileSet<class_TileSet>`'s tile proxies, returning the raw source identifier. See :ref:`TileSet.map_tile_proxy()<class_TileSet_method_map_tile_proxy>`."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:517
+msgid ":ref:`TileData<class_TileData>` **get_cell_tile_data**\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_TileMap_method_get_cell_tile_data>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:519
+msgid "Returns the :ref:`TileData<class_TileData>` object associated with the given cell, or ``null`` if the cell does not exist or is not a :ref:`TileSetAtlasSource<class_TileSetAtlasSource>`."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:533
+msgid "If ``use_proxies`` is ``false``, ignores the :ref:`TileSet<class_TileSet>`'s tile proxies. See :ref:`TileSet.map_tile_proxy()<class_TileSet_method_map_tile_proxy>`."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:543
+msgid ":ref:`Vector2i<class_Vector2i>` **get_coords_for_body_rid**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_TileMap_method_get_coords_for_body_rid>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:545
+msgid "Returns the coordinates of the tile for given physics body RID. Such RID can be retrieved from :ref:`KinematicCollision2D.get_collider_rid()<class_KinematicCollision2D_method_get_collider_rid>`, when colliding with a tile."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:555
+msgid ":ref:`int<class_int>` **get_layer_for_body_rid**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_TileMap_method_get_layer_for_body_rid>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:557
+msgid "Returns the tilemap layer of the tile for given physics body RID. Such RID can be retrieved from :ref:`KinematicCollision2D.get_collider_rid()<class_KinematicCollision2D_method_get_collider_rid>`, when colliding with a tile."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:567
+msgid ":ref:`Color<class_Color>` **get_layer_modulate**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileMap_method_get_layer_modulate>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:569
+msgid "Returns a TileMap layer's modulate."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:581
+msgid ":ref:`String<class_String>` **get_layer_name**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileMap_method_get_layer_name>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:583
+msgid "Returns a TileMap layer's name."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:595
+msgid ":ref:`RID<class_RID>` **get_layer_navigation_map**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileMap_method_get_layer_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:597
+#: ../../classes/class_tilemap.rst:657
+msgid "Returns the :ref:`RID<class_RID>` of the :ref:`NavigationServer2D<class_NavigationServer2D>` navigation map assigned to the specified TileMap layer ``layer``."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:599
+#: ../../classes/class_tilemap.rst:1021
+msgid "By default the TileMap uses the default :ref:`World2D<class_World2D>` navigation map for the first TileMap layer. For each additional TileMap layer a new navigation map is created for the additional layer."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:601
+#: ../../classes/class_tilemap.rst:1023
+msgid "In order to make :ref:`NavigationAgent2D<class_NavigationAgent2D>` switch between TileMap layer navigation maps use :ref:`NavigationAgent2D.set_navigation_map()<class_NavigationAgent2D_method_set_navigation_map>` with the navigation map received from :ref:`get_layer_navigation_map()<class_TileMap_method_get_layer_navigation_map>`."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:613
+msgid ":ref:`int<class_int>` **get_layer_y_sort_origin**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileMap_method_get_layer_y_sort_origin>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:615
+msgid "Returns a TileMap layer's Y sort origin."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:627
+msgid ":ref:`int<class_int>` **get_layer_z_index**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileMap_method_get_layer_z_index>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:629
+msgid "Returns a TileMap layer's Z-index value."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:641
+msgid ":ref:`int<class_int>` **get_layers_count**\\ (\\ ) |const| :ref:`🔗<class_TileMap_method_get_layers_count>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:643
+msgid "Returns the number of layers in the TileMap."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:653
+msgid ":ref:`RID<class_RID>` **get_navigation_map**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileMap_method_get_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:655
+msgid "**Deprecated:** Use :ref:`get_layer_navigation_map()<class_TileMap_method_get_layer_navigation_map>` instead."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:667
+msgid ":ref:`Vector2i<class_Vector2i>` **get_neighbor_cell**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`, neighbor\\: :ref:`CellNeighbor<enum_TileSet_CellNeighbor>`\\ ) |const| :ref:`🔗<class_TileMap_method_get_neighbor_cell>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:669
+msgid "Returns the neighboring cell to the one at coordinates ``coords``, identified by the ``neighbor`` direction. This method takes into account the different layouts a TileMap can take."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:679
+msgid ":ref:`TileMapPattern<class_TileMapPattern>` **get_pattern**\\ (\\ layer\\: :ref:`int<class_int>`, coords_array\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\]\\ ) :ref:`🔗<class_TileMap_method_get_pattern>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:681
+msgid "Creates a new :ref:`TileMapPattern<class_TileMapPattern>` from the given layer and set of cells."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:693
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\] **get_surrounding_cells**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) :ref:`🔗<class_TileMap_method_get_surrounding_cells>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:695
+msgid "Returns the list of all neighbourings cells to the one at ``coords``."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:705
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\] **get_used_cells**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileMap_method_get_used_cells>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:707
+msgid "Returns a :ref:`Vector2i<class_Vector2i>` array with the positions of all cells containing a tile in the given layer. A cell is considered empty if its source identifier equals -1, its atlas coordinates identifiers is ``Vector2(-1, -1)`` and its alternative identifier is -1."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:719
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\] **get_used_cells_by_id**\\ (\\ layer\\: :ref:`int<class_int>`, source_id\\: :ref:`int<class_int>` = -1, atlas_coords\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(-1, -1), alternative_tile\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_TileMap_method_get_used_cells_by_id>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:721
+msgid "Returns a :ref:`Vector2i<class_Vector2i>` array with the positions of all cells containing a tile in the given layer. Tiles may be filtered according to their source (``source_id``), their atlas coordinates (``atlas_coords``) or alternative id (``alternative_tile``)."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:723
+msgid "If a parameter has its value set to the default one, this parameter is not used to filter a cell. Thus, if all parameters have their respective default value, this method returns the same result as :ref:`get_used_cells()<class_TileMap_method_get_used_cells>`."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:725
+msgid "A cell is considered empty if its source identifier equals -1, its atlas coordinates identifiers is ``Vector2(-1, -1)`` and its alternative identifier is -1."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:737
+msgid ":ref:`Rect2i<class_Rect2i>` **get_used_rect**\\ (\\ ) |const| :ref:`🔗<class_TileMap_method_get_used_rect>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:739
+msgid "Returns a rectangle enclosing the used (non-empty) tiles of the map, including all layers."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:749
+msgid ":ref:`bool<class_bool>` **is_cell_flipped_h**\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_TileMap_method_is_cell_flipped_h>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:751
+msgid "Returns ``true`` if the cell on layer ``layer`` at coordinates ``coords`` is flipped horizontally. The result is valid only for atlas sources."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:761
+msgid ":ref:`bool<class_bool>` **is_cell_flipped_v**\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_TileMap_method_is_cell_flipped_v>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:763
+msgid "Returns ``true`` if the cell on layer ``layer`` at coordinates ``coords`` is flipped vertically. The result is valid only for atlas sources."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:773
+msgid ":ref:`bool<class_bool>` **is_cell_transposed**\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, use_proxies\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_TileMap_method_is_cell_transposed>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:775
+msgid "Returns ``true`` if the cell on layer ``layer`` at coordinates ``coords`` is transposed. The result is valid only for atlas sources."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:785
+msgid ":ref:`bool<class_bool>` **is_layer_enabled**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileMap_method_is_layer_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:787
+msgid "Returns if a layer is enabled."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:799
+msgid ":ref:`bool<class_bool>` **is_layer_navigation_enabled**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileMap_method_is_layer_navigation_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:801
+msgid "Returns if a layer's built-in navigation regions generation is enabled."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:811
+msgid ":ref:`bool<class_bool>` **is_layer_y_sort_enabled**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileMap_method_is_layer_y_sort_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:813
+msgid "Returns if a layer Y-sorts its tiles."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:825
+msgid ":ref:`Vector2i<class_Vector2i>` **local_to_map**\\ (\\ local_position\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_TileMap_method_local_to_map>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:827
+msgid "Returns the map coordinates of the cell containing the given ``local_position``. If ``local_position`` is in global coordinates, consider using :ref:`Node2D.to_local()<class_Node2D_method_to_local>` before passing it to this method. See also :ref:`map_to_local()<class_TileMap_method_map_to_local>`."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:837
+msgid ":ref:`Vector2i<class_Vector2i>` **map_pattern**\\ (\\ position_in_tilemap\\: :ref:`Vector2i<class_Vector2i>`, coords_in_pattern\\: :ref:`Vector2i<class_Vector2i>`, pattern\\: :ref:`TileMapPattern<class_TileMapPattern>`\\ ) :ref:`🔗<class_TileMap_method_map_pattern>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:839
+msgid "Returns for the given coordinate ``coords_in_pattern`` in a :ref:`TileMapPattern<class_TileMapPattern>` the corresponding cell coordinates if the pattern was pasted at the ``position_in_tilemap`` coordinates (see :ref:`set_pattern()<class_TileMap_method_set_pattern>`). This mapping is required as in half-offset tile shapes, the mapping might not work by calculating ``position_in_tile_map + coords_in_pattern``."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:849
+msgid ":ref:`Vector2<class_Vector2>` **map_to_local**\\ (\\ map_position\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TileMap_method_map_to_local>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:851
+msgid "Returns the centered position of a cell in the TileMap's local coordinate space. To convert the returned value into global coordinates, use :ref:`Node2D.to_global()<class_Node2D_method_to_global>`. See also :ref:`local_to_map()<class_TileMap_method_local_to_map>`."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:853
+msgid "\\ **Note:** This may not correspond to the visual position of the tile, i.e. it ignores the :ref:`TileData.texture_origin<class_TileData_property_texture_origin>` property of individual tiles."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:863
+msgid "|void| **move_layer**\\ (\\ layer\\: :ref:`int<class_int>`, to_position\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TileMap_method_move_layer>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:865
+msgid "Moves the layer at index ``layer`` to the given position ``to_position`` in the array."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:875
+msgid "|void| **notify_runtime_tile_data_update**\\ (\\ layer\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TileMap_method_notify_runtime_tile_data_update>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:877
+msgid "Notifies the TileMap node that calls to :ref:`_use_tile_data_runtime_update()<class_TileMap_private_method__use_tile_data_runtime_update>` or :ref:`_tile_data_runtime_update()<class_TileMap_private_method__tile_data_runtime_update>` will lead to different results. This will thus trigger a TileMap update."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:879
+msgid "If ``layer`` is provided, only notifies changes for the given layer. Providing the ``layer`` argument (when applicable) is usually preferred for performance reasons."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:881
+msgid "\\ **Warning:** Updating the TileMap is computationally expensive and may impact performance. Try to limit the number of calls to this function to avoid unnecessary update."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:883
+msgid "\\ **Note:** This does not trigger a direct update of the TileMap, the update will be done at the end of the frame as usual (unless you call :ref:`update_internals()<class_TileMap_method_update_internals>`)."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:893
+msgid "|void| **remove_layer**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TileMap_method_remove_layer>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:895
+msgid "Removes the layer at index ``layer``."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:905
+msgid "|void| **set_cell**\\ (\\ layer\\: :ref:`int<class_int>`, coords\\: :ref:`Vector2i<class_Vector2i>`, source_id\\: :ref:`int<class_int>` = -1, atlas_coords\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(-1, -1), alternative_tile\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TileMap_method_set_cell>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:907
+msgid "Sets the tile identifiers for the cell on layer ``layer`` at coordinates ``coords``. Each tile of the :ref:`TileSet<class_TileSet>` is identified using three parts:"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:909
+msgid "The source identifier ``source_id`` identifies a :ref:`TileSetSource<class_TileSetSource>` identifier. See :ref:`TileSet.set_source_id()<class_TileSet_method_set_source_id>`,"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:911
+msgid "The atlas coordinates identifier ``atlas_coords`` identifies a tile coordinates in the atlas (if the source is a :ref:`TileSetAtlasSource<class_TileSetAtlasSource>`). For :ref:`TileSetScenesCollectionSource<class_TileSetScenesCollectionSource>` it should always be ``Vector2i(0, 0)``),"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:913
+msgid "The alternative tile identifier ``alternative_tile`` identifies a tile alternative in the atlas (if the source is a :ref:`TileSetAtlasSource<class_TileSetAtlasSource>`), and the scene for a :ref:`TileSetScenesCollectionSource<class_TileSetScenesCollectionSource>`."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:915
+msgid "If ``source_id`` is set to ``-1``, ``atlas_coords`` to ``Vector2i(-1, -1)`` or ``alternative_tile`` to ``-1``, the cell will be erased. An erased cell gets **all** its identifiers automatically set to their respective invalid values, namely ``-1``, ``Vector2i(-1, -1)`` and ``-1``."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:927
+msgid "|void| **set_cells_terrain_connect**\\ (\\ layer\\: :ref:`int<class_int>`, cells\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\], terrain_set\\: :ref:`int<class_int>`, terrain\\: :ref:`int<class_int>`, ignore_empty_terrains\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_TileMap_method_set_cells_terrain_connect>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:929
+msgid "Update all the cells in the ``cells`` coordinates array so that they use the given ``terrain`` for the given ``terrain_set``. If an updated cell has the same terrain as one of its neighboring cells, this function tries to join the two. This function might update neighboring tiles if needed to create correct terrain transitions."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:931
+#: ../../classes/class_tilemap.rst:949
+msgid "If ``ignore_empty_terrains`` is ``true``, empty terrains will be ignored when trying to find the best fitting tile for the given terrain constraints."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:935
+#: ../../classes/class_tilemap.rst:953
+msgid "\\ **Note:** To work correctly, this method requires the TileMap's TileSet to have terrains set up with all required terrain combinations. Otherwise, it may produce unexpected results."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:945
+msgid "|void| **set_cells_terrain_path**\\ (\\ layer\\: :ref:`int<class_int>`, path\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\], terrain_set\\: :ref:`int<class_int>`, terrain\\: :ref:`int<class_int>`, ignore_empty_terrains\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_TileMap_method_set_cells_terrain_path>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:947
+msgid "Update all the cells in the ``path`` coordinates array so that they use the given ``terrain`` for the given ``terrain_set``. The function will also connect two successive cell in the path with the same terrain. This function might update neighboring tiles if needed to create correct terrain transitions."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:963
+msgid "|void| **set_layer_enabled**\\ (\\ layer\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TileMap_method_set_layer_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:965
+msgid "Enables or disables the layer ``layer``. A disabled layer is not processed at all (no rendering, no physics, etc.)."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:977
+msgid "|void| **set_layer_modulate**\\ (\\ layer\\: :ref:`int<class_int>`, modulate\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_TileMap_method_set_layer_modulate>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:979
+msgid "Sets a layer's color. It will be multiplied by tile's color and TileMap's modulate."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:991
+msgid "|void| **set_layer_name**\\ (\\ layer\\: :ref:`int<class_int>`, name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TileMap_method_set_layer_name>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:993
+msgid "Sets a layer's name. This is mostly useful in the editor."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1005
+msgid "|void| **set_layer_navigation_enabled**\\ (\\ layer\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TileMap_method_set_layer_navigation_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1007
+msgid "Enables or disables a layer's built-in navigation regions generation. Disable this if you need to bake navigation regions from a TileMap using a :ref:`NavigationRegion2D<class_NavigationRegion2D>` node."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1017
+msgid "|void| **set_layer_navigation_map**\\ (\\ layer\\: :ref:`int<class_int>`, map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_TileMap_method_set_layer_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1019
+#: ../../classes/class_tilemap.rst:1085
+msgid "Assigns ``map`` as a :ref:`NavigationServer2D<class_NavigationServer2D>` navigation map for the specified TileMap layer ``layer``."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1035
+msgid "|void| **set_layer_y_sort_enabled**\\ (\\ layer\\: :ref:`int<class_int>`, y_sort_enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TileMap_method_set_layer_y_sort_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1037
+msgid "Enables or disables a layer's Y-sorting. If a layer is Y-sorted, the layer will behave as a CanvasItem node where each of its tile gets Y-sorted."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1039
+msgid "Y-sorted layers should usually be on different Z-index values than not Y-sorted layers, otherwise, each of those layer will be Y-sorted as whole with the Y-sorted one. This is usually an undesired behavior."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1051
+msgid "|void| **set_layer_y_sort_origin**\\ (\\ layer\\: :ref:`int<class_int>`, y_sort_origin\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TileMap_method_set_layer_y_sort_origin>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1053
+msgid "Sets a layer's Y-sort origin value. This Y-sort origin value is added to each tile's Y-sort origin value."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1055
+msgid "This allows, for example, to fake a different height level on each layer. This can be useful for top-down view games."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1067
+msgid "|void| **set_layer_z_index**\\ (\\ layer\\: :ref:`int<class_int>`, z_index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TileMap_method_set_layer_z_index>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1069
+msgid "Sets a layers Z-index value. This Z-index is added to each tile's Z-index value."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1081
+msgid "|void| **set_navigation_map**\\ (\\ layer\\: :ref:`int<class_int>`, map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_TileMap_method_set_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1083
+msgid "**Deprecated:** Use :ref:`set_layer_navigation_map()<class_TileMap_method_set_layer_navigation_map>` instead."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1095
+msgid "|void| **set_pattern**\\ (\\ layer\\: :ref:`int<class_int>`, position\\: :ref:`Vector2i<class_Vector2i>`, pattern\\: :ref:`TileMapPattern<class_TileMapPattern>`\\ ) :ref:`🔗<class_TileMap_method_set_pattern>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1097
+msgid "Paste the given :ref:`TileMapPattern<class_TileMapPattern>` at the given ``position`` and ``layer`` in the tile map."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1109
+msgid "|void| **update_internals**\\ (\\ ) :ref:`🔗<class_TileMap_method_update_internals>`"
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1111
+msgid "Triggers a direct update of the TileMap. Usually, calling this function is not needed, as TileMap node updates automatically when one of its properties or cells is modified."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1113
+msgid "However, for performance reasons, those updates are batched and delayed to the end of the frame. Calling this function will force the TileMap to update right away instead."
+msgstr ""
+
+#: ../../classes/class_tilemap.rst:1115
+msgid "\\ **Warning:** Updating the TileMap is computationally expensive and may impact performance. Try to limit the number of updates and how many tiles they impact."
+msgstr ""

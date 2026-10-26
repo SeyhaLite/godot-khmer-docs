@@ -1,0 +1,162 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_aescontext.rst:11
+msgid "AESContext"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:15
+msgid "Provides access to AES encryption/decryption of raw data."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:22
+msgid "This class holds the context information required for encryption and decryption operations with AES (Advanced Encryption Standard). Both AES-ECB and AES-CBC modes are supported."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:102
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:108
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:108
+msgid ":ref:`finish<class_AESContext_method_finish>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:110
+#: ../../classes/class_aescontext.rst:114
+msgid ":ref:`PackedByteArray<class_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:110
+msgid ":ref:`get_iv_state<class_AESContext_method_get_iv_state>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:112
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:112
+msgid ":ref:`start<class_AESContext_method_start>`\\ (\\ mode\\: :ref:`Mode<enum_AESContext_Mode>`, key\\: :ref:`PackedByteArray<class_PackedByteArray>`, iv\\: :ref:`PackedByteArray<class_PackedByteArray>` = PackedByteArray()\\ )"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:114
+msgid ":ref:`update<class_AESContext_method_update>`\\ (\\ src\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:124
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:130
+msgid "enum **Mode**: :ref:`🔗<enum_AESContext_Mode>`"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:136
+msgid ":ref:`Mode<enum_AESContext_Mode>` **MODE_ECB_ENCRYPT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:138
+msgid "AES electronic codebook encryption mode."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:144
+msgid ":ref:`Mode<enum_AESContext_Mode>` **MODE_ECB_DECRYPT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:146
+msgid "AES electronic codebook decryption mode."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:152
+msgid ":ref:`Mode<enum_AESContext_Mode>` **MODE_CBC_ENCRYPT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:154
+msgid "AES cipher block chaining encryption mode."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:160
+msgid ":ref:`Mode<enum_AESContext_Mode>` **MODE_CBC_DECRYPT** = ``3``"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:162
+msgid "AES cipher block chaining decryption mode."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:168
+msgid ":ref:`Mode<enum_AESContext_Mode>` **MODE_MAX** = ``4``"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:170
+msgid "Maximum value for the mode enum."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:179
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:185
+msgid "|void| **finish**\\ (\\ ) :ref:`🔗<class_AESContext_method_finish>`"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:187
+msgid "Close this AES context so it can be started again. See :ref:`start()<class_AESContext_method_start>`."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:197
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **get_iv_state**\\ (\\ ) :ref:`🔗<class_AESContext_method_get_iv_state>`"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:199
+msgid "Get the current IV state for this context (IV gets updated when calling :ref:`update()<class_AESContext_method_update>`). You normally don't need this function."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:201
+msgid "\\ **Note:** This function only makes sense when the context is started with :ref:`MODE_CBC_ENCRYPT<class_AESContext_constant_MODE_CBC_ENCRYPT>` or :ref:`MODE_CBC_DECRYPT<class_AESContext_constant_MODE_CBC_DECRYPT>`."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:211
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **start**\\ (\\ mode\\: :ref:`Mode<enum_AESContext_Mode>`, key\\: :ref:`PackedByteArray<class_PackedByteArray>`, iv\\: :ref:`PackedByteArray<class_PackedByteArray>` = PackedByteArray()\\ ) :ref:`🔗<class_AESContext_method_start>`"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:213
+msgid "Start the AES context in the given ``mode``. A ``key`` of either 16 or 32 bytes must always be provided, while an ``iv`` (initialization vector) of exactly 16 bytes, is only needed when ``mode`` is either :ref:`MODE_CBC_ENCRYPT<class_AESContext_constant_MODE_CBC_ENCRYPT>` or :ref:`MODE_CBC_DECRYPT<class_AESContext_constant_MODE_CBC_DECRYPT>`."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:223
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **update**\\ (\\ src\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_AESContext_method_update>`"
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:225
+msgid "Run the desired operation for this AES context. Will return a :ref:`PackedByteArray<class_PackedByteArray>` containing the result of encrypting (or decrypting) the given ``src``. See :ref:`start()<class_AESContext_method_start>` for mode of operation."
+msgstr ""
+
+#: ../../classes/class_aescontext.rst:227
+msgid "\\ **Note:** The size of ``src`` must be a multiple of 16. Apply some padding if needed."
+msgstr ""

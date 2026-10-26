@@ -1,0 +1,459 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_webrtcpeerconnection.rst:11
+msgid "WebRTCPeerConnection"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:15
+msgid "**Inherited By:** :ref:`WebRTCPeerConnectionExtension<class_WebRTCPeerConnectionExtension>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:17
+msgid "Interface to a WebRTC peer connection."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:24
+msgid "A WebRTC connection between the local computer and a remote peer. Provides an interface to connect, maintain, and monitor the connection."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:26
+msgid "Setting up a WebRTC connection between two peers may not seem a trivial task, but it can be broken down into 3 main steps:"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:28
+msgid "The peer that wants to initiate the connection (``A`` from now on) creates an offer and sends it to the other peer (``B`` from now on)."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:30
+msgid "``B`` receives the offer, generates an answer, and sends it to ``A``."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:32
+msgid "``A`` and ``B`` then generate and exchange ICE candidates with each other."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:34
+msgid "After these steps, the connection should be established. Refer to the linked tutorials for details."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:39
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:41
+msgid ":doc:`WebRTC documentation <../tutorials/networking/webrtc>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:43
+msgid ":doc:`High-level multiplayer <../tutorials/networking/high_level_multiplayer>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:48
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:54
+#: ../../classes/class_webrtcpeerconnection.rst:60
+#: ../../classes/class_webrtcpeerconnection.rst:68
+#: ../../classes/class_webrtcpeerconnection.rst:70
+#: ../../classes/class_webrtcpeerconnection.rst:74
+#: ../../classes/class_webrtcpeerconnection.rst:76
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:54
+msgid ":ref:`add_ice_candidate<class_WebRTCPeerConnection_method_add_ice_candidate>`\\ (\\ media\\: :ref:`String<class_String>`, index\\: :ref:`int<class_int>`, name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:56
+#: ../../classes/class_webrtcpeerconnection.rst:72
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:56
+msgid ":ref:`close<class_WebRTCPeerConnection_method_close>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:58
+msgid ":ref:`WebRTCDataChannel<class_WebRTCDataChannel>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:58
+msgid ":ref:`create_data_channel<class_WebRTCPeerConnection_method_create_data_channel>`\\ (\\ label\\: :ref:`String<class_String>`, options\\: :ref:`Dictionary<class_Dictionary>` = {}\\ )"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:60
+msgid ":ref:`create_offer<class_WebRTCPeerConnection_method_create_offer>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:62
+msgid ":ref:`ConnectionState<enum_WebRTCPeerConnection_ConnectionState>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:62
+msgid ":ref:`get_connection_state<class_WebRTCPeerConnection_method_get_connection_state>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:64
+msgid ":ref:`GatheringState<enum_WebRTCPeerConnection_GatheringState>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:64
+msgid ":ref:`get_gathering_state<class_WebRTCPeerConnection_method_get_gathering_state>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:66
+msgid ":ref:`SignalingState<enum_WebRTCPeerConnection_SignalingState>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:66
+msgid ":ref:`get_signaling_state<class_WebRTCPeerConnection_method_get_signaling_state>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:68
+msgid ":ref:`initialize<class_WebRTCPeerConnection_method_initialize>`\\ (\\ configuration\\: :ref:`Dictionary<class_Dictionary>` = {}\\ )"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:70
+msgid ":ref:`poll<class_WebRTCPeerConnection_method_poll>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:72
+msgid ":ref:`set_default_extension<class_WebRTCPeerConnection_method_set_default_extension>`\\ (\\ extension_class\\: :ref:`StringName<class_StringName>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:74
+msgid ":ref:`set_local_description<class_WebRTCPeerConnection_method_set_local_description>`\\ (\\ type\\: :ref:`String<class_String>`, sdp\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:76
+msgid ":ref:`set_remote_description<class_WebRTCPeerConnection_method_set_remote_description>`\\ (\\ type\\: :ref:`String<class_String>`, sdp\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:86
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:92
+msgid "**data_channel_received**\\ (\\ channel\\: :ref:`WebRTCDataChannel<class_WebRTCDataChannel>`\\ ) :ref:`🔗<class_WebRTCPeerConnection_signal_data_channel_received>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:94
+msgid "Emitted when a new in-band channel is received, i.e. when the channel was created with ``negotiated: false`` (default)."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:96
+msgid "The object will be an instance of :ref:`WebRTCDataChannel<class_WebRTCDataChannel>`. You must keep a reference of it or it will be closed automatically. See :ref:`create_data_channel()<class_WebRTCPeerConnection_method_create_data_channel>`."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:106
+msgid "**ice_candidate_created**\\ (\\ media\\: :ref:`String<class_String>`, index\\: :ref:`int<class_int>`, name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_WebRTCPeerConnection_signal_ice_candidate_created>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:108
+msgid "Emitted when a new ICE candidate has been created. The three parameters are meant to be passed to the remote peer over the signaling server."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:118
+msgid "**session_description_created**\\ (\\ type\\: :ref:`String<class_String>`, sdp\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_WebRTCPeerConnection_signal_session_description_created>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:120
+msgid "Emitted after a successful call to :ref:`create_offer()<class_WebRTCPeerConnection_method_create_offer>` or :ref:`set_remote_description()<class_WebRTCPeerConnection_method_set_remote_description>` (when it generates an answer). The parameters are meant to be passed to :ref:`set_local_description()<class_WebRTCPeerConnection_method_set_local_description>` on this object, and sent to the remote peer over the signaling server."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:129
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:135
+msgid "enum **ConnectionState**: :ref:`🔗<enum_WebRTCPeerConnection_ConnectionState>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:141
+msgid ":ref:`ConnectionState<enum_WebRTCPeerConnection_ConnectionState>` **STATE_NEW** = ``0``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:143
+msgid "The connection is new, data channels and an offer can be created in this state."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:149
+msgid ":ref:`ConnectionState<enum_WebRTCPeerConnection_ConnectionState>` **STATE_CONNECTING** = ``1``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:151
+msgid "The peer is connecting, ICE is in progress, none of the transports has failed."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:157
+msgid ":ref:`ConnectionState<enum_WebRTCPeerConnection_ConnectionState>` **STATE_CONNECTED** = ``2``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:159
+msgid "The peer is connected, all ICE transports are connected."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:165
+msgid ":ref:`ConnectionState<enum_WebRTCPeerConnection_ConnectionState>` **STATE_DISCONNECTED** = ``3``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:167
+msgid "At least one ICE transport is disconnected."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:173
+msgid ":ref:`ConnectionState<enum_WebRTCPeerConnection_ConnectionState>` **STATE_FAILED** = ``4``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:175
+msgid "One or more of the ICE transports failed."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:181
+msgid ":ref:`ConnectionState<enum_WebRTCPeerConnection_ConnectionState>` **STATE_CLOSED** = ``5``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:183
+msgid "The peer connection is closed (after calling :ref:`close()<class_WebRTCPeerConnection_method_close>` for example)."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:193
+msgid "enum **GatheringState**: :ref:`🔗<enum_WebRTCPeerConnection_GatheringState>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:199
+msgid ":ref:`GatheringState<enum_WebRTCPeerConnection_GatheringState>` **GATHERING_STATE_NEW** = ``0``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:201
+msgid "The peer connection was just created and hasn't done any networking yet."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:207
+msgid ":ref:`GatheringState<enum_WebRTCPeerConnection_GatheringState>` **GATHERING_STATE_GATHERING** = ``1``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:209
+msgid "The ICE agent is in the process of gathering candidates for the connection."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:215
+msgid ":ref:`GatheringState<enum_WebRTCPeerConnection_GatheringState>` **GATHERING_STATE_COMPLETE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:217
+msgid "The ICE agent has finished gathering candidates. If something happens that requires collecting new candidates, such as a new interface being added or the addition of a new ICE server, the state will revert to gathering to gather those candidates."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:227
+msgid "enum **SignalingState**: :ref:`🔗<enum_WebRTCPeerConnection_SignalingState>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:233
+msgid ":ref:`SignalingState<enum_WebRTCPeerConnection_SignalingState>` **SIGNALING_STATE_STABLE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:235
+msgid "There is no ongoing exchange of offer and answer underway. This may mean that the **WebRTCPeerConnection** is new (:ref:`STATE_NEW<class_WebRTCPeerConnection_constant_STATE_NEW>`) or that negotiation is complete and a connection has been established (:ref:`STATE_CONNECTED<class_WebRTCPeerConnection_constant_STATE_CONNECTED>`)."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:241
+msgid ":ref:`SignalingState<enum_WebRTCPeerConnection_SignalingState>` **SIGNALING_STATE_HAVE_LOCAL_OFFER** = ``1``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:243
+msgid "The local peer has called :ref:`set_local_description()<class_WebRTCPeerConnection_method_set_local_description>`, passing in SDP representing an offer (usually created by calling :ref:`create_offer()<class_WebRTCPeerConnection_method_create_offer>`), and the offer has been applied successfully."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:249
+msgid ":ref:`SignalingState<enum_WebRTCPeerConnection_SignalingState>` **SIGNALING_STATE_HAVE_REMOTE_OFFER** = ``2``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:251
+msgid "The remote peer has created an offer and used the signaling server to deliver it to the local peer, which has set the offer as the remote description by calling :ref:`set_remote_description()<class_WebRTCPeerConnection_method_set_remote_description>`."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:257
+msgid ":ref:`SignalingState<enum_WebRTCPeerConnection_SignalingState>` **SIGNALING_STATE_HAVE_LOCAL_PRANSWER** = ``3``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:259
+msgid "The offer sent by the remote peer has been applied and an answer has been created and applied by calling :ref:`set_local_description()<class_WebRTCPeerConnection_method_set_local_description>`. This provisional answer describes the supported media formats and so forth, but may not have a complete set of ICE candidates included. Further candidates will be delivered separately later."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:265
+msgid ":ref:`SignalingState<enum_WebRTCPeerConnection_SignalingState>` **SIGNALING_STATE_HAVE_REMOTE_PRANSWER** = ``4``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:267
+msgid "A provisional answer has been received and successfully applied in response to an offer previously sent and established by calling :ref:`set_local_description()<class_WebRTCPeerConnection_method_set_local_description>`."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:273
+msgid ":ref:`SignalingState<enum_WebRTCPeerConnection_SignalingState>` **SIGNALING_STATE_CLOSED** = ``5``"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:275
+msgid "The **WebRTCPeerConnection** has been closed."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:284
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:290
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **add_ice_candidate**\\ (\\ media\\: :ref:`String<class_String>`, index\\: :ref:`int<class_int>`, name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_WebRTCPeerConnection_method_add_ice_candidate>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:292
+msgid "Add an ice candidate generated by a remote peer (and received over the signaling server). See :ref:`ice_candidate_created<class_WebRTCPeerConnection_signal_ice_candidate_created>`."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:302
+msgid "|void| **close**\\ (\\ ) :ref:`🔗<class_WebRTCPeerConnection_method_close>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:304
+msgid "Close the peer connection and all data channels associated with it."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:306
+msgid "\\ **Note:** You cannot reuse this object for a new connection unless you call :ref:`initialize()<class_WebRTCPeerConnection_method_initialize>`."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:316
+msgid ":ref:`WebRTCDataChannel<class_WebRTCDataChannel>` **create_data_channel**\\ (\\ label\\: :ref:`String<class_String>`, options\\: :ref:`Dictionary<class_Dictionary>` = {}\\ ) :ref:`🔗<class_WebRTCPeerConnection_method_create_data_channel>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:318
+msgid "Returns a new :ref:`WebRTCDataChannel<class_WebRTCDataChannel>` (or ``null`` on failure) with given ``label`` and optionally configured via the ``options`` dictionary. This method can only be called when the connection is in state :ref:`STATE_NEW<class_WebRTCPeerConnection_constant_STATE_NEW>`."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:320
+msgid "There are two ways to create a working data channel: either call :ref:`create_data_channel()<class_WebRTCPeerConnection_method_create_data_channel>` on only one of the peer and listen to :ref:`data_channel_received<class_WebRTCPeerConnection_signal_data_channel_received>` on the other, or call :ref:`create_data_channel()<class_WebRTCPeerConnection_method_create_data_channel>` on both peers, with the same values, and the ``\"negotiated\"`` option set to ``true``."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:322
+msgid "Valid ``options`` are:"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:338
+msgid "\\ **Note:** You must keep a reference to channels created this way, or it will be closed."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:348
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **create_offer**\\ (\\ ) :ref:`🔗<class_WebRTCPeerConnection_method_create_offer>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:350
+msgid "Creates a new SDP offer to start a WebRTC connection with a remote peer. At least one :ref:`WebRTCDataChannel<class_WebRTCDataChannel>` must have been created before calling this method."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:352
+msgid "If this functions returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>`, :ref:`session_description_created<class_WebRTCPeerConnection_signal_session_description_created>` will be called when the session is ready to be sent."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:362
+msgid ":ref:`ConnectionState<enum_WebRTCPeerConnection_ConnectionState>` **get_connection_state**\\ (\\ ) |const| :ref:`🔗<class_WebRTCPeerConnection_method_get_connection_state>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:364
+msgid "Returns the connection state."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:374
+msgid ":ref:`GatheringState<enum_WebRTCPeerConnection_GatheringState>` **get_gathering_state**\\ (\\ ) |const| :ref:`🔗<class_WebRTCPeerConnection_method_get_gathering_state>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:376
+msgid "Returns the ICE :ref:`GatheringState<enum_WebRTCPeerConnection_GatheringState>` of the connection. This lets you detect, for example, when collection of ICE candidates has finished."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:386
+msgid ":ref:`SignalingState<enum_WebRTCPeerConnection_SignalingState>` **get_signaling_state**\\ (\\ ) |const| :ref:`🔗<class_WebRTCPeerConnection_method_get_signaling_state>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:388
+msgid "Returns the signaling state on the local end of the connection while connecting or reconnecting to another peer."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:398
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **initialize**\\ (\\ configuration\\: :ref:`Dictionary<class_Dictionary>` = {}\\ ) :ref:`🔗<class_WebRTCPeerConnection_method_initialize>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:400
+msgid "Re-initialize this peer connection, closing any previously active connection, and going back to state :ref:`STATE_NEW<class_WebRTCPeerConnection_constant_STATE_NEW>`. A dictionary of ``configuration`` options can be passed to configure the peer connection."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:402
+msgid "Valid ``configuration`` options are:"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:427
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **poll**\\ (\\ ) :ref:`🔗<class_WebRTCPeerConnection_method_poll>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:429
+msgid "Call this method frequently (e.g. in :ref:`Node._process()<class_Node_private_method__process>` or :ref:`Node._physics_process()<class_Node_private_method__physics_process>`) to properly receive signals."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:439
+msgid "|void| **set_default_extension**\\ (\\ extension_class\\: :ref:`StringName<class_StringName>`\\ ) |static| :ref:`🔗<class_WebRTCPeerConnection_method_set_default_extension>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:441
+msgid "Sets the ``extension_class`` as the default :ref:`WebRTCPeerConnectionExtension<class_WebRTCPeerConnectionExtension>` returned when creating a new **WebRTCPeerConnection**."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:451
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **set_local_description**\\ (\\ type\\: :ref:`String<class_String>`, sdp\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_WebRTCPeerConnection_method_set_local_description>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:453
+msgid "Sets the SDP description of the local peer. This should be called in response to :ref:`session_description_created<class_WebRTCPeerConnection_signal_session_description_created>`."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:455
+msgid "After calling this function the peer will start emitting :ref:`ice_candidate_created<class_WebRTCPeerConnection_signal_ice_candidate_created>` (unless an :ref:`Error<enum_@GlobalScope_Error>` different from :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` is returned)."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:465
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **set_remote_description**\\ (\\ type\\: :ref:`String<class_String>`, sdp\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_WebRTCPeerConnection_method_set_remote_description>`"
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:467
+msgid "Sets the SDP description of the remote peer. This should be called with the values generated by a remote peer and received over the signaling server."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:469
+msgid "If ``type`` is ``\"offer\"`` the peer will emit :ref:`session_description_created<class_WebRTCPeerConnection_signal_session_description_created>` with the appropriate answer."
+msgstr ""
+
+#: ../../classes/class_webrtcpeerconnection.rst:471
+msgid "If ``type`` is ``\"answer\"`` the peer will start emitting :ref:`ice_candidate_created<class_WebRTCPeerConnection_signal_ice_candidate_created>`."
+msgstr ""

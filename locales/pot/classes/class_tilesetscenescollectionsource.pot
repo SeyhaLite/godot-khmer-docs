@@ -1,0 +1,216 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:11
+msgid "TileSetScenesCollectionSource"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:13
+msgid "**Inherits:** :ref:`TileSetSource<class_TileSetSource>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:15
+msgid "Exposes a set of scenes as tiles for a :ref:`TileSet<class_TileSet>` resource."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:22
+msgid "When placed on a :ref:`TileMapLayer<class_TileMapLayer>`, tiles from **TileSetScenesCollectionSource** will automatically instantiate an associated scene at the cell's position in the TileMapLayer."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:24
+msgid "Scenes are instantiated as children of the :ref:`TileMapLayer<class_TileMapLayer>` after it enters the tree, at the end of the frame (their creation is deferred). If you add/remove a scene tile in the :ref:`TileMapLayer<class_TileMapLayer>` that is already inside the tree, the :ref:`TileMapLayer<class_TileMapLayer>` will automatically instantiate/free the scene accordingly."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:26
+msgid "\\ **Note:** Scene tiles all occupy one tile slot and instead use alternate tile ID to identify scene index. :ref:`TileSetSource.get_tiles_count()<class_TileSetSource_method_get_tiles_count>` will always return ``1``. Use :ref:`get_scene_tiles_count()<class_TileSetScenesCollectionSource_method_get_scene_tiles_count>` to get a number of scenes in a **TileSetScenesCollectionSource**."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:28
+msgid "Use this code if you want to find the scene path at a given tile in :ref:`TileMapLayer<class_TileMapLayer>`:"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:62
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:68
+#: ../../classes/class_tilesetscenescollectionsource.rst:70
+#: ../../classes/class_tilesetscenescollectionsource.rst:74
+#: ../../classes/class_tilesetscenescollectionsource.rst:78
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:68
+msgid ":ref:`create_scene_tile<class_TileSetScenesCollectionSource_method_create_scene_tile>`\\ (\\ packed_scene\\: :ref:`PackedScene<class_PackedScene>`, id_override\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:70
+msgid ":ref:`get_next_scene_tile_id<class_TileSetScenesCollectionSource_method_get_next_scene_tile_id>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:72
+#: ../../classes/class_tilesetscenescollectionsource.rst:80
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:72
+msgid ":ref:`get_scene_tile_display_placeholder<class_TileSetScenesCollectionSource_method_get_scene_tile_display_placeholder>`\\ (\\ id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:74
+msgid ":ref:`get_scene_tile_id<class_TileSetScenesCollectionSource_method_get_scene_tile_id>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:76
+msgid ":ref:`PackedScene<class_PackedScene>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:76
+msgid ":ref:`get_scene_tile_scene<class_TileSetScenesCollectionSource_method_get_scene_tile_scene>`\\ (\\ id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:78
+msgid ":ref:`get_scene_tiles_count<class_TileSetScenesCollectionSource_method_get_scene_tiles_count>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:80
+msgid ":ref:`has_scene_tile_id<class_TileSetScenesCollectionSource_method_has_scene_tile_id>`\\ (\\ id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:82
+#: ../../classes/class_tilesetscenescollectionsource.rst:84
+#: ../../classes/class_tilesetscenescollectionsource.rst:86
+#: ../../classes/class_tilesetscenescollectionsource.rst:88
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:82
+msgid ":ref:`remove_scene_tile<class_TileSetScenesCollectionSource_method_remove_scene_tile>`\\ (\\ id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:84
+msgid ":ref:`set_scene_tile_display_placeholder<class_TileSetScenesCollectionSource_method_set_scene_tile_display_placeholder>`\\ (\\ id\\: :ref:`int<class_int>`, display_placeholder\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:86
+msgid ":ref:`set_scene_tile_id<class_TileSetScenesCollectionSource_method_set_scene_tile_id>`\\ (\\ id\\: :ref:`int<class_int>`, new_id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:88
+msgid ":ref:`set_scene_tile_scene<class_TileSetScenesCollectionSource_method_set_scene_tile_scene>`\\ (\\ id\\: :ref:`int<class_int>`, packed_scene\\: :ref:`PackedScene<class_PackedScene>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:98
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:104
+msgid ":ref:`int<class_int>` **create_scene_tile**\\ (\\ packed_scene\\: :ref:`PackedScene<class_PackedScene>`, id_override\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TileSetScenesCollectionSource_method_create_scene_tile>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:106
+msgid "Creates a scene-based tile out of the given scene."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:108
+msgid "Returns a newly generated unique ID."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:118
+msgid ":ref:`int<class_int>` **get_next_scene_tile_id**\\ (\\ ) |const| :ref:`🔗<class_TileSetScenesCollectionSource_method_get_next_scene_tile_id>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:120
+msgid "Returns the scene ID a following call to :ref:`create_scene_tile()<class_TileSetScenesCollectionSource_method_create_scene_tile>` would return."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:130
+msgid ":ref:`bool<class_bool>` **get_scene_tile_display_placeholder**\\ (\\ id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileSetScenesCollectionSource_method_get_scene_tile_display_placeholder>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:132
+msgid "Returns whether the scene tile with ``id`` displays a placeholder in the editor."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:142
+msgid ":ref:`int<class_int>` **get_scene_tile_id**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TileSetScenesCollectionSource_method_get_scene_tile_id>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:144
+msgid "Returns the scene tile ID of the scene tile at ``index``."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:154
+msgid ":ref:`PackedScene<class_PackedScene>` **get_scene_tile_scene**\\ (\\ id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileSetScenesCollectionSource_method_get_scene_tile_scene>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:156
+msgid "Returns the :ref:`PackedScene<class_PackedScene>` resource of scene tile with ``id``."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:166
+msgid ":ref:`int<class_int>` **get_scene_tiles_count**\\ (\\ ) :ref:`🔗<class_TileSetScenesCollectionSource_method_get_scene_tiles_count>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:168
+msgid "Returns the number or scene tiles this TileSet source has."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:178
+msgid ":ref:`bool<class_bool>` **has_scene_tile_id**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TileSetScenesCollectionSource_method_has_scene_tile_id>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:180
+msgid "Returns whether this TileSet source has a scene tile with ``id``."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:190
+msgid "|void| **remove_scene_tile**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TileSetScenesCollectionSource_method_remove_scene_tile>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:192
+msgid "Remove the scene tile with ``id``."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:202
+msgid "|void| **set_scene_tile_display_placeholder**\\ (\\ id\\: :ref:`int<class_int>`, display_placeholder\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TileSetScenesCollectionSource_method_set_scene_tile_display_placeholder>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:204
+msgid "Sets whether or not the scene tile with ``id`` should display a placeholder in the editor. This might be useful for scenes that are not visible."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:214
+msgid "|void| **set_scene_tile_id**\\ (\\ id\\: :ref:`int<class_int>`, new_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TileSetScenesCollectionSource_method_set_scene_tile_id>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:216
+msgid "Changes a scene tile's ID from ``id`` to ``new_id``. This will fail if there is already a tile with an ID equal to ``new_id``."
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:226
+msgid "|void| **set_scene_tile_scene**\\ (\\ id\\: :ref:`int<class_int>`, packed_scene\\: :ref:`PackedScene<class_PackedScene>`\\ ) :ref:`🔗<class_TileSetScenesCollectionSource_method_set_scene_tile_scene>`"
+msgstr ""
+
+#: ../../classes/class_tilesetscenescollectionsource.rst:228
+msgid "Assigns a :ref:`PackedScene<class_PackedScene>` resource to the scene tile with ``id``. This will fail if the scene does not extend :ref:`CanvasItem<class_CanvasItem>`, as positioning properties are needed to place the scene on the :ref:`TileMapLayer<class_TileMapLayer>`."
+msgstr ""

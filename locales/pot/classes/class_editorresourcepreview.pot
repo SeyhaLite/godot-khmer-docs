@@ -1,0 +1,134 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editorresourcepreview.rst:11
+msgid "EditorResourcePreview"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:13
+msgid "**Inherits:** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:15
+msgid "A node used to generate previews of resources or files."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:22
+msgid "This node is used to generate previews for resources or files."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:24
+msgid "\\ **Note:** This class shouldn't be instantiated directly. Instead, access the singleton using :ref:`EditorInterface.get_resource_previewer()<class_EditorInterface_method_get_resource_previewer>`."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:29
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:35
+#: ../../classes/class_editorresourcepreview.rst:37
+#: ../../classes/class_editorresourcepreview.rst:39
+#: ../../classes/class_editorresourcepreview.rst:41
+#: ../../classes/class_editorresourcepreview.rst:43
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:35
+msgid ":ref:`add_preview_generator<class_EditorResourcePreview_method_add_preview_generator>`\\ (\\ generator\\: :ref:`EditorResourcePreviewGenerator<class_EditorResourcePreviewGenerator>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:37
+msgid ":ref:`check_for_invalidation<class_EditorResourcePreview_method_check_for_invalidation>`\\ (\\ path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:39
+msgid ":ref:`queue_edited_resource_preview<class_EditorResourcePreview_method_queue_edited_resource_preview>`\\ (\\ resource\\: :ref:`Resource<class_Resource>`, receiver\\: :ref:`Object<class_Object>`, receiver_func\\: :ref:`StringName<class_StringName>`, userdata\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:41
+msgid ":ref:`queue_resource_preview<class_EditorResourcePreview_method_queue_resource_preview>`\\ (\\ path\\: :ref:`String<class_String>`, receiver\\: :ref:`Object<class_Object>`, receiver_func\\: :ref:`StringName<class_StringName>`, userdata\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:43
+msgid ":ref:`remove_preview_generator<class_EditorResourcePreview_method_remove_preview_generator>`\\ (\\ generator\\: :ref:`EditorResourcePreviewGenerator<class_EditorResourcePreviewGenerator>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:53
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:59
+msgid "**preview_invalidated**\\ (\\ path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorResourcePreview_signal_preview_invalidated>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:61
+msgid "Emitted if a preview was invalidated (changed). ``path`` corresponds to the path of the preview."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:70
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:76
+msgid "|void| **add_preview_generator**\\ (\\ generator\\: :ref:`EditorResourcePreviewGenerator<class_EditorResourcePreviewGenerator>`\\ ) :ref:`🔗<class_EditorResourcePreview_method_add_preview_generator>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:78
+msgid "Create an own, custom preview generator."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:88
+msgid "|void| **check_for_invalidation**\\ (\\ path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorResourcePreview_method_check_for_invalidation>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:90
+msgid "Check if the resource changed, if so, it will be invalidated and the corresponding signal emitted."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:100
+msgid "|void| **queue_edited_resource_preview**\\ (\\ resource\\: :ref:`Resource<class_Resource>`, receiver\\: :ref:`Object<class_Object>`, receiver_func\\: :ref:`StringName<class_StringName>`, userdata\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_EditorResourcePreview_method_queue_edited_resource_preview>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:102
+msgid "Queue the ``resource`` being edited for preview. Once the preview is ready, the ``receiver``'s ``receiver_func`` will be called. The ``receiver_func`` must take the following four arguments: :ref:`String<class_String>` path, :ref:`Texture2D<class_Texture2D>` preview, :ref:`Texture2D<class_Texture2D>` thumbnail_preview, :ref:`Variant<class_Variant>` userdata. ``userdata`` can be anything, and will be returned when ``receiver_func`` is called."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:104
+#: ../../classes/class_editorresourcepreview.rst:118
+msgid "\\ **Note:** If it was not possible to create the preview the ``receiver_func`` will still be called, but the preview will be ``null``."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:114
+msgid "|void| **queue_resource_preview**\\ (\\ path\\: :ref:`String<class_String>`, receiver\\: :ref:`Object<class_Object>`, receiver_func\\: :ref:`StringName<class_StringName>`, userdata\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_EditorResourcePreview_method_queue_resource_preview>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:116
+msgid "Queue a resource file located at ``path`` for preview. Once the preview is ready, the ``receiver``'s ``receiver_func`` will be called. The ``receiver_func`` must take the following four arguments: :ref:`String<class_String>` path, :ref:`Texture2D<class_Texture2D>` preview, :ref:`Texture2D<class_Texture2D>` thumbnail_preview, :ref:`Variant<class_Variant>` userdata. ``userdata`` can be anything, and will be returned when ``receiver_func`` is called."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:128
+msgid "|void| **remove_preview_generator**\\ (\\ generator\\: :ref:`EditorResourcePreviewGenerator<class_EditorResourcePreviewGenerator>`\\ ) :ref:`🔗<class_EditorResourcePreview_method_remove_preview_generator>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreview.rst:130
+msgid "Removes a custom preview generator."
+msgstr ""

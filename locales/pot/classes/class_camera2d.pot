@@ -1,0 +1,958 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_camera2d.rst:11
+msgid "Camera2D"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:13
+msgid "**Inherits:** :ref:`Node2D<class_Node2D>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:15
+msgid "Camera node for 2D scenes."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:22
+msgid "Camera node for 2D scenes. It forces the screen (current layer) to scroll following this node. This makes it easier (and faster) to program scrollable scenes than manually changing the position of :ref:`CanvasItem<class_CanvasItem>`-based nodes."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:24
+msgid "Cameras register themselves in the nearest :ref:`Viewport<class_Viewport>` node (when ascending the tree). Only one camera can be active per viewport. If no viewport is available ascending the tree, the camera will register in the global viewport."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:26
+msgid "This node is intended to be a simple helper to get things going quickly, but more functionality may be desired to change how the camera works. To make your own custom camera node, inherit it from :ref:`Node2D<class_Node2D>` and change the transform of the canvas by setting :ref:`Viewport.canvas_transform<class_Viewport_property_canvas_transform>` in :ref:`Viewport<class_Viewport>` (you can obtain the current :ref:`Viewport<class_Viewport>` by using :ref:`Node.get_viewport()<class_Node_method_get_viewport>`)."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:28
+msgid "Note that the **Camera2D** node's :ref:`Node2D.global_position<class_Node2D_property_global_position>` doesn't represent the actual position of the screen, which may differ due to applied smoothing or limits. You can use :ref:`get_screen_center_position()<class_Camera2D_method_get_screen_center_position>` to get the real position. Same for the node's :ref:`Node2D.global_rotation<class_Node2D_property_global_rotation>` which may be different due to applied rotation smoothing. You can use :ref:`get_screen_rotation()<class_Camera2D_method_get_screen_rotation>` to get the current rotation of the screen."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:33
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:35
+msgid "`2D Platformer Demo <https://godotengine.org/asset-library/asset/2727>`__"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:37
+msgid "`2D Isometric Demo <https://godotengine.org/asset-library/asset/2718>`__"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:42
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:48
+msgid ":ref:`AnchorMode<enum_Camera2D_AnchorMode>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:48
+msgid ":ref:`anchor_mode<class_Camera2D_property_anchor_mode>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:48
+#: ../../classes/class_camera2d.rst:96
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:50
+msgid ":ref:`Node<class_Node>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:50
+msgid ":ref:`custom_viewport<class_Camera2D_property_custom_viewport>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:52
+#: ../../classes/class_camera2d.rst:56
+#: ../../classes/class_camera2d.rst:58
+#: ../../classes/class_camera2d.rst:60
+#: ../../classes/class_camera2d.rst:62
+#: ../../classes/class_camera2d.rst:66
+#: ../../classes/class_camera2d.rst:94
+#: ../../classes/class_camera2d.rst:100
+#: ../../classes/class_camera2d.rst:118
+#: ../../classes/class_camera2d.rst:124
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:52
+msgid ":ref:`drag_bottom_margin<class_Camera2D_property_drag_bottom_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:52
+#: ../../classes/class_camera2d.rst:58
+#: ../../classes/class_camera2d.rst:60
+#: ../../classes/class_camera2d.rst:62
+msgid "``0.2``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:54
+#: ../../classes/class_camera2d.rst:64
+#: ../../classes/class_camera2d.rst:68
+#: ../../classes/class_camera2d.rst:70
+#: ../../classes/class_camera2d.rst:72
+#: ../../classes/class_camera2d.rst:74
+#: ../../classes/class_camera2d.rst:76
+#: ../../classes/class_camera2d.rst:80
+#: ../../classes/class_camera2d.rst:86
+#: ../../classes/class_camera2d.rst:92
+#: ../../classes/class_camera2d.rst:98
+#: ../../classes/class_camera2d.rst:128
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:54
+msgid ":ref:`drag_horizontal_enabled<class_Camera2D_property_drag_horizontal_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:54
+#: ../../classes/class_camera2d.rst:64
+#: ../../classes/class_camera2d.rst:68
+#: ../../classes/class_camera2d.rst:70
+#: ../../classes/class_camera2d.rst:86
+#: ../../classes/class_camera2d.rst:92
+#: ../../classes/class_camera2d.rst:98
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:56
+msgid ":ref:`drag_horizontal_offset<class_Camera2D_property_drag_horizontal_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:56
+#: ../../classes/class_camera2d.rst:66
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:58
+msgid ":ref:`drag_left_margin<class_Camera2D_property_drag_left_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:60
+msgid ":ref:`drag_right_margin<class_Camera2D_property_drag_right_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:62
+msgid ":ref:`drag_top_margin<class_Camera2D_property_drag_top_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:64
+msgid ":ref:`drag_vertical_enabled<class_Camera2D_property_drag_vertical_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:66
+msgid ":ref:`drag_vertical_offset<class_Camera2D_property_drag_vertical_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:68
+msgid ":ref:`editor_draw_drag_margin<class_Camera2D_property_editor_draw_drag_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:70
+msgid ":ref:`editor_draw_limits<class_Camera2D_property_editor_draw_limits>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:72
+msgid ":ref:`editor_draw_screen<class_Camera2D_property_editor_draw_screen>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:72
+#: ../../classes/class_camera2d.rst:74
+#: ../../classes/class_camera2d.rst:76
+#: ../../classes/class_camera2d.rst:80
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:74
+msgid ":ref:`enabled<class_Camera2D_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:76
+msgid ":ref:`ignore_rotation<class_Camera2D_property_ignore_rotation>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:78
+#: ../../classes/class_camera2d.rst:82
+#: ../../classes/class_camera2d.rst:84
+#: ../../classes/class_camera2d.rst:88
+#: ../../classes/class_camera2d.rst:120
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:78
+msgid ":ref:`limit_bottom<class_Camera2D_property_limit_bottom>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:78
+#: ../../classes/class_camera2d.rst:84
+msgid "``10000000``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:80
+msgid ":ref:`limit_enabled<class_Camera2D_property_limit_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:82
+msgid ":ref:`limit_left<class_Camera2D_property_limit_left>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:82
+#: ../../classes/class_camera2d.rst:88
+msgid "``-10000000``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:84
+msgid ":ref:`limit_right<class_Camera2D_property_limit_right>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:86
+msgid ":ref:`limit_smoothed<class_Camera2D_property_limit_smoothed>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:88
+msgid ":ref:`limit_top<class_Camera2D_property_limit_top>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:90
+#: ../../classes/class_camera2d.rst:102
+#: ../../classes/class_camera2d.rst:122
+#: ../../classes/class_camera2d.rst:126
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:90
+msgid ":ref:`offset<class_Camera2D_property_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:90
+msgid "``Vector2(0, 0)``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:92
+msgid ":ref:`position_smoothing_enabled<class_Camera2D_property_position_smoothing_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:94
+msgid ":ref:`position_smoothing_speed<class_Camera2D_property_position_smoothing_speed>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:94
+#: ../../classes/class_camera2d.rst:100
+msgid "``5.0``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:96
+msgid ":ref:`Camera2DProcessCallback<enum_Camera2D_Camera2DProcessCallback>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:96
+msgid ":ref:`process_callback<class_Camera2D_property_process_callback>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:98
+msgid ":ref:`rotation_smoothing_enabled<class_Camera2D_property_rotation_smoothing_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:100
+msgid ":ref:`rotation_smoothing_speed<class_Camera2D_property_rotation_smoothing_speed>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:102
+msgid ":ref:`zoom<class_Camera2D_property_zoom>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:102
+msgid "``Vector2(1, 1)``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:108
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:114
+#: ../../classes/class_camera2d.rst:116
+#: ../../classes/class_camera2d.rst:130
+#: ../../classes/class_camera2d.rst:132
+#: ../../classes/class_camera2d.rst:134
+#: ../../classes/class_camera2d.rst:136
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:114
+msgid ":ref:`align<class_Camera2D_method_align>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:116
+msgid ":ref:`force_update_scroll<class_Camera2D_method_force_update_scroll>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:118
+msgid ":ref:`get_drag_margin<class_Camera2D_method_get_drag_margin>`\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:120
+msgid ":ref:`get_limit<class_Camera2D_method_get_limit>`\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:122
+msgid ":ref:`get_screen_center_position<class_Camera2D_method_get_screen_center_position>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:124
+msgid ":ref:`get_screen_rotation<class_Camera2D_method_get_screen_rotation>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:126
+msgid ":ref:`get_target_position<class_Camera2D_method_get_target_position>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:128
+msgid ":ref:`is_current<class_Camera2D_method_is_current>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:130
+msgid ":ref:`make_current<class_Camera2D_method_make_current>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:132
+msgid ":ref:`reset_smoothing<class_Camera2D_method_reset_smoothing>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:134
+msgid ":ref:`set_drag_margin<class_Camera2D_method_set_drag_margin>`\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`, drag_margin\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:136
+msgid ":ref:`set_limit<class_Camera2D_method_set_limit>`\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`, limit\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:146
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:152
+msgid "enum **AnchorMode**: :ref:`🔗<enum_Camera2D_AnchorMode>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:158
+msgid ":ref:`AnchorMode<enum_Camera2D_AnchorMode>` **ANCHOR_MODE_FIXED_TOP_LEFT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:160
+msgid "The camera's position is fixed so that the top-left corner is always at the origin."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:166
+msgid ":ref:`AnchorMode<enum_Camera2D_AnchorMode>` **ANCHOR_MODE_DRAG_CENTER** = ``1``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:168
+msgid "The camera's position takes into account vertical/horizontal offsets and the screen size."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:178
+msgid "enum **Camera2DProcessCallback**: :ref:`🔗<enum_Camera2D_Camera2DProcessCallback>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:184
+msgid ":ref:`Camera2DProcessCallback<enum_Camera2D_Camera2DProcessCallback>` **CAMERA2D_PROCESS_PHYSICS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:186
+msgid "The camera updates during physics frames (see :ref:`Node.NOTIFICATION_INTERNAL_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_INTERNAL_PHYSICS_PROCESS>`)."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:192
+msgid ":ref:`Camera2DProcessCallback<enum_Camera2D_Camera2DProcessCallback>` **CAMERA2D_PROCESS_IDLE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:194
+msgid "The camera updates during process frames (see :ref:`Node.NOTIFICATION_INTERNAL_PROCESS<class_Node_constant_NOTIFICATION_INTERNAL_PROCESS>`)."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:203
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:209
+msgid ":ref:`AnchorMode<enum_Camera2D_AnchorMode>` **anchor_mode** = ``1`` :ref:`🔗<class_Camera2D_property_anchor_mode>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:213
+msgid "|void| **set_anchor_mode**\\ (\\ value\\: :ref:`AnchorMode<enum_Camera2D_AnchorMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:214
+msgid ":ref:`AnchorMode<enum_Camera2D_AnchorMode>` **get_anchor_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:216
+msgid "The Camera2D's anchor point."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:226
+msgid ":ref:`Node<class_Node>` **custom_viewport** :ref:`🔗<class_Camera2D_property_custom_viewport>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:230
+msgid "|void| **set_custom_viewport**\\ (\\ value\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:231
+msgid ":ref:`Node<class_Node>` **get_custom_viewport**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:233
+msgid "The custom :ref:`Viewport<class_Viewport>` node attached to the **Camera2D**. If ``null`` or not a :ref:`Viewport<class_Viewport>`, uses the default viewport instead."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:243
+msgid ":ref:`float<class_float>` **drag_bottom_margin** = ``0.2`` :ref:`🔗<class_Camera2D_property_drag_bottom_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:247
+#: ../../classes/class_camera2d.rst:300
+#: ../../classes/class_camera2d.rst:317
+#: ../../classes/class_camera2d.rst:334
+msgid "|void| **set_drag_margin**\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`, drag_margin\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:248
+#: ../../classes/class_camera2d.rst:301
+#: ../../classes/class_camera2d.rst:318
+#: ../../classes/class_camera2d.rst:335
+msgid ":ref:`float<class_float>` **get_drag_margin**\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:250
+msgid "Bottom margin needed to drag the camera. A value of ``1`` makes the camera move only when reaching the bottom edge of the screen."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:260
+msgid ":ref:`bool<class_bool>` **drag_horizontal_enabled** = ``false`` :ref:`🔗<class_Camera2D_property_drag_horizontal_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:264
+msgid "|void| **set_drag_horizontal_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:265
+msgid ":ref:`bool<class_bool>` **is_drag_horizontal_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:267
+msgid "If ``true``, the camera only moves when reaching the horizontal (left and right) drag margins. If ``false``, the camera moves horizontally regardless of margins."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:277
+msgid ":ref:`float<class_float>` **drag_horizontal_offset** = ``0.0`` :ref:`🔗<class_Camera2D_property_drag_horizontal_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:281
+msgid "|void| **set_drag_horizontal_offset**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:282
+msgid ":ref:`float<class_float>` **get_drag_horizontal_offset**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:284
+msgid "The relative horizontal drag offset of the camera between the right (``-1``) and left (``1``) drag margins."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:286
+msgid "\\ **Note:** Used to set the initial horizontal drag offset; determine the current offset; or force the current offset. It's not automatically updated when :ref:`drag_horizontal_enabled<class_Camera2D_property_drag_horizontal_enabled>` is ``true`` or the drag margins are changed."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:296
+msgid ":ref:`float<class_float>` **drag_left_margin** = ``0.2`` :ref:`🔗<class_Camera2D_property_drag_left_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:303
+msgid "Left margin needed to drag the camera. A value of ``1`` makes the camera move only when reaching the left edge of the screen."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:313
+msgid ":ref:`float<class_float>` **drag_right_margin** = ``0.2`` :ref:`🔗<class_Camera2D_property_drag_right_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:320
+msgid "Right margin needed to drag the camera. A value of ``1`` makes the camera move only when reaching the right edge of the screen."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:330
+msgid ":ref:`float<class_float>` **drag_top_margin** = ``0.2`` :ref:`🔗<class_Camera2D_property_drag_top_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:337
+msgid "Top margin needed to drag the camera. A value of ``1`` makes the camera move only when reaching the top edge of the screen."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:347
+msgid ":ref:`bool<class_bool>` **drag_vertical_enabled** = ``false`` :ref:`🔗<class_Camera2D_property_drag_vertical_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:351
+msgid "|void| **set_drag_vertical_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:352
+msgid ":ref:`bool<class_bool>` **is_drag_vertical_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:354
+msgid "If ``true``, the camera only moves when reaching the vertical (top and bottom) drag margins. If ``false``, the camera moves vertically regardless of the drag margins."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:364
+msgid ":ref:`float<class_float>` **drag_vertical_offset** = ``0.0`` :ref:`🔗<class_Camera2D_property_drag_vertical_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:368
+msgid "|void| **set_drag_vertical_offset**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:369
+msgid ":ref:`float<class_float>` **get_drag_vertical_offset**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:371
+msgid "The relative vertical drag offset of the camera between the bottom (``-1``) and top (``1``) drag margins."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:373
+msgid "\\ **Note:** Used to set the initial vertical drag offset; determine the current offset; or force the current offset. It's not automatically updated when :ref:`drag_vertical_enabled<class_Camera2D_property_drag_vertical_enabled>` is ``true`` or the drag margins are changed."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:383
+msgid ":ref:`bool<class_bool>` **editor_draw_drag_margin** = ``false`` :ref:`🔗<class_Camera2D_property_editor_draw_drag_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:387
+msgid "|void| **set_margin_drawing_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:388
+msgid ":ref:`bool<class_bool>` **is_margin_drawing_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:390
+msgid "If ``true``, draws the camera's drag margin rectangle in the editor."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:400
+msgid ":ref:`bool<class_bool>` **editor_draw_limits** = ``false`` :ref:`🔗<class_Camera2D_property_editor_draw_limits>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:404
+msgid "|void| **set_limit_drawing_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:405
+msgid ":ref:`bool<class_bool>` **is_limit_drawing_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:407
+msgid "If ``true``, draws the camera's limits rectangle in the editor."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:417
+msgid ":ref:`bool<class_bool>` **editor_draw_screen** = ``true`` :ref:`🔗<class_Camera2D_property_editor_draw_screen>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:421
+msgid "|void| **set_screen_drawing_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:422
+msgid ":ref:`bool<class_bool>` **is_screen_drawing_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:424
+msgid "If ``true``, draws the camera's screen rectangle in the editor."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:434
+msgid ":ref:`bool<class_bool>` **enabled** = ``true`` :ref:`🔗<class_Camera2D_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:438
+msgid "|void| **set_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:439
+msgid ":ref:`bool<class_bool>` **is_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:441
+msgid "Controls whether the camera can be active or not. If ``true``, the **Camera2D** will become the main camera when it enters the scene tree and there is no active camera currently (see :ref:`Viewport.get_camera_2d()<class_Viewport_method_get_camera_2d>`)."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:443
+msgid "When the camera is currently active and :ref:`enabled<class_Camera2D_property_enabled>` is set to ``false``, the next enabled **Camera2D** in the scene tree will become active."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:453
+msgid ":ref:`bool<class_bool>` **ignore_rotation** = ``true`` :ref:`🔗<class_Camera2D_property_ignore_rotation>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:457
+msgid "|void| **set_ignore_rotation**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:458
+msgid ":ref:`bool<class_bool>` **is_ignoring_rotation**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:460
+msgid "If ``true``, the camera's rendered view is not affected by its :ref:`Node2D.rotation<class_Node2D_property_rotation>` and :ref:`Node2D.global_rotation<class_Node2D_property_global_rotation>`."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:470
+msgid ":ref:`int<class_int>` **limit_bottom** = ``10000000`` :ref:`🔗<class_Camera2D_property_limit_bottom>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:474
+#: ../../classes/class_camera2d.rst:508
+#: ../../classes/class_camera2d.rst:525
+#: ../../classes/class_camera2d.rst:563
+msgid "|void| **set_limit**\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`, limit\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:475
+#: ../../classes/class_camera2d.rst:509
+#: ../../classes/class_camera2d.rst:526
+#: ../../classes/class_camera2d.rst:564
+msgid ":ref:`int<class_int>` **get_limit**\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:477
+msgid "Bottom scroll limit in pixels. The camera stops moving when reaching this value, but :ref:`offset<class_Camera2D_property_offset>` can push the view past the limit."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:487
+msgid ":ref:`bool<class_bool>` **limit_enabled** = ``true`` :ref:`🔗<class_Camera2D_property_limit_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:491
+msgid "|void| **set_limit_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:492
+msgid ":ref:`bool<class_bool>` **is_limit_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:494
+msgid "If ``true``, the limits will be enabled. Disabling this will allow the camera to focus anywhere, when the four ``limit_*`` properties will not work."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:504
+msgid ":ref:`int<class_int>` **limit_left** = ``-10000000`` :ref:`🔗<class_Camera2D_property_limit_left>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:511
+msgid "Left scroll limit in pixels. The camera stops moving when reaching this value, but :ref:`offset<class_Camera2D_property_offset>` can push the view past the limit."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:521
+msgid ":ref:`int<class_int>` **limit_right** = ``10000000`` :ref:`🔗<class_Camera2D_property_limit_right>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:528
+msgid "Right scroll limit in pixels. The camera stops moving when reaching this value, but :ref:`offset<class_Camera2D_property_offset>` can push the view past the limit."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:538
+msgid ":ref:`bool<class_bool>` **limit_smoothed** = ``false`` :ref:`🔗<class_Camera2D_property_limit_smoothed>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:542
+msgid "|void| **set_limit_smoothing_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:543
+msgid ":ref:`bool<class_bool>` **is_limit_smoothing_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:545
+msgid "If ``true``, the camera smoothly stops when reaches its limits."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:547
+msgid "This property has no effect if :ref:`position_smoothing_enabled<class_Camera2D_property_position_smoothing_enabled>` is ``false``."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:549
+msgid "\\ **Note:** To immediately update the camera's position to be within limits without smoothing, even with this setting enabled, invoke :ref:`reset_smoothing()<class_Camera2D_method_reset_smoothing>`."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:559
+msgid ":ref:`int<class_int>` **limit_top** = ``-10000000`` :ref:`🔗<class_Camera2D_property_limit_top>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:566
+msgid "Top scroll limit in pixels. The camera stops moving when reaching this value, but :ref:`offset<class_Camera2D_property_offset>` can push the view past the limit."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:576
+msgid ":ref:`Vector2<class_Vector2>` **offset** = ``Vector2(0, 0)`` :ref:`🔗<class_Camera2D_property_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:580
+msgid "|void| **set_offset**\\ (\\ value\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:581
+msgid ":ref:`Vector2<class_Vector2>` **get_offset**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:583
+msgid "The camera's relative offset. Useful for looking around or camera shake animations. The offsetted camera can go past the limits defined in :ref:`limit_top<class_Camera2D_property_limit_top>`, :ref:`limit_bottom<class_Camera2D_property_limit_bottom>`, :ref:`limit_left<class_Camera2D_property_limit_left>` and :ref:`limit_right<class_Camera2D_property_limit_right>`."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:593
+msgid ":ref:`bool<class_bool>` **position_smoothing_enabled** = ``false`` :ref:`🔗<class_Camera2D_property_position_smoothing_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:597
+msgid "|void| **set_position_smoothing_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:598
+msgid ":ref:`bool<class_bool>` **is_position_smoothing_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:600
+msgid "If ``true``, the camera's view smoothly moves towards its target position at :ref:`position_smoothing_speed<class_Camera2D_property_position_smoothing_speed>`."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:610
+msgid ":ref:`float<class_float>` **position_smoothing_speed** = ``5.0`` :ref:`🔗<class_Camera2D_property_position_smoothing_speed>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:614
+msgid "|void| **set_position_smoothing_speed**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:615
+msgid ":ref:`float<class_float>` **get_position_smoothing_speed**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:617
+msgid "Speed in pixels per second of the camera's smoothing effect when :ref:`position_smoothing_enabled<class_Camera2D_property_position_smoothing_enabled>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:627
+msgid ":ref:`Camera2DProcessCallback<enum_Camera2D_Camera2DProcessCallback>` **process_callback** = ``1`` :ref:`🔗<class_Camera2D_property_process_callback>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:631
+msgid "|void| **set_process_callback**\\ (\\ value\\: :ref:`Camera2DProcessCallback<enum_Camera2D_Camera2DProcessCallback>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:632
+msgid ":ref:`Camera2DProcessCallback<enum_Camera2D_Camera2DProcessCallback>` **get_process_callback**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:634
+msgid "The camera's process callback."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:644
+msgid ":ref:`bool<class_bool>` **rotation_smoothing_enabled** = ``false`` :ref:`🔗<class_Camera2D_property_rotation_smoothing_enabled>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:648
+msgid "|void| **set_rotation_smoothing_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:649
+msgid ":ref:`bool<class_bool>` **is_rotation_smoothing_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:651
+msgid "If ``true``, the camera's view smoothly rotates, via asymptotic smoothing, to align with its target rotation at :ref:`rotation_smoothing_speed<class_Camera2D_property_rotation_smoothing_speed>`."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:653
+msgid "\\ **Note:** This property has no effect if :ref:`ignore_rotation<class_Camera2D_property_ignore_rotation>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:663
+msgid ":ref:`float<class_float>` **rotation_smoothing_speed** = ``5.0`` :ref:`🔗<class_Camera2D_property_rotation_smoothing_speed>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:667
+msgid "|void| **set_rotation_smoothing_speed**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:668
+msgid ":ref:`float<class_float>` **get_rotation_smoothing_speed**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:670
+msgid "The angular, asymptotic speed of the camera's rotation smoothing effect when :ref:`rotation_smoothing_enabled<class_Camera2D_property_rotation_smoothing_enabled>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:680
+msgid ":ref:`Vector2<class_Vector2>` **zoom** = ``Vector2(1, 1)`` :ref:`🔗<class_Camera2D_property_zoom>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:684
+msgid "|void| **set_zoom**\\ (\\ value\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:685
+msgid ":ref:`Vector2<class_Vector2>` **get_zoom**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:687
+msgid "The camera's zoom. Higher values are more zoomed in. For example, a zoom of ``Vector2(2.0, 2.0)`` will be twice as zoomed in on each axis (the view covers an area four times smaller). In contrast, a zoom of ``Vector2(0.5, 0.5)`` will be twice as zoomed out on each axis (the view covers an area four times larger). The X and Y components should generally always be set to the same value, unless you wish to stretch the camera view."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:689
+msgid "\\ **Note:** :ref:`FontFile.oversampling<class_FontFile_property_oversampling>` does *not* take **Camera2D** zoom into account. This means that zooming in/out will cause bitmap fonts and rasterized (non-MSDF) dynamic fonts to appear blurry or pixelated unless the font is part of a :ref:`CanvasLayer<class_CanvasLayer>` that makes it ignore camera zoom. To ensure text remains crisp regardless of zoom, you can enable MSDF font rendering by enabling :ref:`ProjectSettings.gui/theme/default_font_multichannel_signed_distance_field<class_ProjectSettings_property_gui/theme/default_font_multichannel_signed_distance_field>` (applies to the default project font only), or enabling **Multichannel Signed Distance Field** in the import options of a DynamicFont for custom fonts. On system fonts, :ref:`SystemFont.multichannel_signed_distance_field<class_SystemFont_property_multichannel_signed_distance_field>` can be enabled in the inspector."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:698
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:704
+msgid "|void| **align**\\ (\\ ) :ref:`🔗<class_Camera2D_method_align>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:706
+msgid "Aligns the camera to the tracked node."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:708
+msgid "\\ **Note:** Calling :ref:`force_update_scroll()<class_Camera2D_method_force_update_scroll>` after this method is not required."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:718
+msgid "|void| **force_update_scroll**\\ (\\ ) :ref:`🔗<class_Camera2D_method_force_update_scroll>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:720
+msgid "Forces the camera to update scroll immediately."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:730
+msgid ":ref:`float<class_float>` **get_drag_margin**\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`\\ ) |const| :ref:`🔗<class_Camera2D_method_get_drag_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:732
+msgid "Returns the specified :ref:`Side<enum_@GlobalScope_Side>`'s margin. See also :ref:`drag_bottom_margin<class_Camera2D_property_drag_bottom_margin>`, :ref:`drag_top_margin<class_Camera2D_property_drag_top_margin>`, :ref:`drag_left_margin<class_Camera2D_property_drag_left_margin>`, and :ref:`drag_right_margin<class_Camera2D_property_drag_right_margin>`."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:742
+msgid ":ref:`int<class_int>` **get_limit**\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`\\ ) |const| :ref:`🔗<class_Camera2D_method_get_limit>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:744
+msgid "Returns the camera limit for the specified :ref:`Side<enum_@GlobalScope_Side>`. See also :ref:`limit_bottom<class_Camera2D_property_limit_bottom>`, :ref:`limit_top<class_Camera2D_property_limit_top>`, :ref:`limit_left<class_Camera2D_property_limit_left>`, and :ref:`limit_right<class_Camera2D_property_limit_right>`."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:754
+msgid ":ref:`Vector2<class_Vector2>` **get_screen_center_position**\\ (\\ ) |const| :ref:`🔗<class_Camera2D_method_get_screen_center_position>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:756
+msgid "Returns the center of the screen from this camera's point of view, in global coordinates."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:758
+msgid "\\ **Note:** The exact targeted position of the camera may be different. See :ref:`get_target_position()<class_Camera2D_method_get_target_position>`."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:768
+msgid ":ref:`float<class_float>` **get_screen_rotation**\\ (\\ ) |const| :ref:`🔗<class_Camera2D_method_get_screen_rotation>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:770
+msgid "Returns the current screen rotation from this camera's point of view."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:772
+msgid "\\ **Note:** The screen rotation can be different from :ref:`Node2D.global_rotation<class_Node2D_property_global_rotation>` if the camera is rotating smoothly due to :ref:`rotation_smoothing_enabled<class_Camera2D_property_rotation_smoothing_enabled>`."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:782
+msgid ":ref:`Vector2<class_Vector2>` **get_target_position**\\ (\\ ) |const| :ref:`🔗<class_Camera2D_method_get_target_position>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:784
+msgid "Returns this camera's target position, in global coordinates."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:786
+msgid "\\ **Note:** The returned value is not the same as :ref:`Node2D.global_position<class_Node2D_property_global_position>`, as it is affected by the drag properties. It is also not the same as the current position if :ref:`position_smoothing_enabled<class_Camera2D_property_position_smoothing_enabled>` is ``true`` (see :ref:`get_screen_center_position()<class_Camera2D_method_get_screen_center_position>`)."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:796
+msgid ":ref:`bool<class_bool>` **is_current**\\ (\\ ) |const| :ref:`🔗<class_Camera2D_method_is_current>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:798
+msgid "Returns ``true`` if this **Camera2D** is the active camera (see :ref:`Viewport.get_camera_2d()<class_Viewport_method_get_camera_2d>`)."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:808
+msgid "|void| **make_current**\\ (\\ ) :ref:`🔗<class_Camera2D_method_make_current>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:810
+msgid "Forces this **Camera2D** to become the current active one. :ref:`enabled<class_Camera2D_property_enabled>` must be ``true``."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:820
+msgid "|void| **reset_smoothing**\\ (\\ ) :ref:`🔗<class_Camera2D_method_reset_smoothing>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:822
+msgid "Sets the camera's position immediately to its current smoothing destination."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:824
+msgid "This method has no effect if :ref:`position_smoothing_enabled<class_Camera2D_property_position_smoothing_enabled>` is ``false``."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:834
+msgid "|void| **set_drag_margin**\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`, drag_margin\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Camera2D_method_set_drag_margin>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:836
+msgid "Sets the specified :ref:`Side<enum_@GlobalScope_Side>`'s margin. See also :ref:`drag_bottom_margin<class_Camera2D_property_drag_bottom_margin>`, :ref:`drag_top_margin<class_Camera2D_property_drag_top_margin>`, :ref:`drag_left_margin<class_Camera2D_property_drag_left_margin>`, and :ref:`drag_right_margin<class_Camera2D_property_drag_right_margin>`."
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:846
+msgid "|void| **set_limit**\\ (\\ margin\\: :ref:`Side<enum_@GlobalScope_Side>`, limit\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Camera2D_method_set_limit>`"
+msgstr ""
+
+#: ../../classes/class_camera2d.rst:848
+msgid "Sets the camera limit for the specified :ref:`Side<enum_@GlobalScope_Side>`. See also :ref:`limit_bottom<class_Camera2D_property_limit_bottom>`, :ref:`limit_top<class_Camera2D_property_limit_top>`, :ref:`limit_left<class_Camera2D_property_limit_left>`, and :ref:`limit_right<class_Camera2D_property_limit_right>`."
+msgstr ""

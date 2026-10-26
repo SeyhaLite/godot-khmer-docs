@@ -1,0 +1,1303 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_array.rst:11
+msgid "Array"
+msgstr ""
+
+#: ../../classes/class_array.rst:13
+msgid "A built-in data structure that holds a sequence of elements."
+msgstr ""
+
+#: ../../classes/class_array.rst:18
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_array.rst:20
+msgid "An array data structure that can contain a sequence of elements of any :ref:`Variant<class_Variant>` type by default. Values can optionally be constrained to a specific type by creating a *typed array*. Elements are accessed by a numerical index starting at ``0``. Negative indices are used to count from the back (``-1`` is the last element, ``-2`` is the second to last, etc.)."
+msgstr ""
+
+#: ../../classes/class_array.rst:57
+msgid "\\ **Note:** Arrays are always passed by **reference**. To get a copy of an array that can be modified independently of the original array, use :ref:`duplicate()<class_Array_method_duplicate>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:59
+#: ../../classes/class_array.rst:708
+msgid "\\ **Note:** Erasing elements while iterating over arrays is **not** supported and will result in unpredictable behavior."
+msgstr ""
+
+#: ../../classes/class_array.rst:61
+msgid "\\ **Note:** In a boolean context, an array will evaluate to ``false`` if it's empty (``[]``). Otherwise, an array will always evaluate to ``true``."
+msgstr ""
+
+#: ../../classes/class_array.rst:63
+msgid "\\ **Differences between packed arrays, typed arrays, and untyped arrays:** Packed arrays are generally faster to iterate on and modify compared to a typed array of the same type (e.g. :ref:`PackedInt64Array<class_PackedInt64Array>` versus ``Array[int]``). Also, packed arrays consume less memory. As a downside, packed arrays are less flexible as they don't offer as many convenience methods such as :ref:`map()<class_Array_method_map>`. Typed arrays are in turn faster to iterate on and modify than untyped arrays."
+msgstr ""
+
+#: ../../classes/class_array.rst:67
+msgid "There are notable differences when using this API with C#. See :ref:`doc_c_sharp_differences` for more information."
+msgstr ""
+
+#: ../../classes/class_array.rst:72
+msgid "Constructors"
+msgstr ""
+
+#: ../../classes/class_array.rst:78
+#: ../../classes/class_array.rst:80
+#: ../../classes/class_array.rst:82
+#: ../../classes/class_array.rst:84
+#: ../../classes/class_array.rst:86
+#: ../../classes/class_array.rst:88
+#: ../../classes/class_array.rst:90
+#: ../../classes/class_array.rst:92
+#: ../../classes/class_array.rst:94
+#: ../../classes/class_array.rst:96
+#: ../../classes/class_array.rst:98
+#: ../../classes/class_array.rst:100
+#: ../../classes/class_array.rst:102
+#: ../../classes/class_array.rst:134
+#: ../../classes/class_array.rst:136
+#: ../../classes/class_array.rst:142
+#: ../../classes/class_array.rst:174
+#: ../../classes/class_array.rst:210
+#: ../../classes/class_array.rst:228
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:78
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:80
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ base\\: :ref:`Array<class_Array>`, type\\: :ref:`int<class_int>`, class_name\\: :ref:`StringName<class_StringName>`, script\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:82
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ from\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:84
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ from\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:86
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ from\\: :ref:`PackedColorArray<class_PackedColorArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:88
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ from\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:90
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ from\\: :ref:`PackedFloat64Array<class_PackedFloat64Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:92
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ from\\: :ref:`PackedInt32Array<class_PackedInt32Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:94
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ from\\: :ref:`PackedInt64Array<class_PackedInt64Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:96
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ from\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:98
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ from\\: :ref:`PackedVector2Array<class_PackedVector2Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:100
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ from\\: :ref:`PackedVector3Array<class_PackedVector3Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:102
+msgid ":ref:`Array<class_Array_constructor_Array>`\\ (\\ from\\: :ref:`PackedVector4Array<class_PackedVector4Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:108
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_array.rst:114
+#: ../../classes/class_array.rst:116
+#: ../../classes/class_array.rst:158
+#: ../../classes/class_array.rst:164
+#: ../../classes/class_array.rst:166
+#: ../../classes/class_array.rst:168
+#: ../../classes/class_array.rst:170
+#: ../../classes/class_array.rst:226
+#: ../../classes/class_array.rst:230
+#: ../../classes/class_array.rst:232
+#: ../../classes/class_array.rst:234
+#: ../../classes/class_array.rst:236
+#: ../../classes/class_array.rst:238
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:114
+msgid ":ref:`all<class_Array_method_all>`\\ (\\ method\\: :ref:`Callable<class_Callable>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:116
+msgid ":ref:`any<class_Array_method_any>`\\ (\\ method\\: :ref:`Callable<class_Callable>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:118
+#: ../../classes/class_array.rst:120
+#: ../../classes/class_array.rst:122
+#: ../../classes/class_array.rst:130
+#: ../../classes/class_array.rst:138
+#: ../../classes/class_array.rst:140
+#: ../../classes/class_array.rst:172
+#: ../../classes/class_array.rst:188
+#: ../../classes/class_array.rst:190
+#: ../../classes/class_array.rst:194
+#: ../../classes/class_array.rst:198
+#: ../../classes/class_array.rst:204
+#: ../../classes/class_array.rst:206
+#: ../../classes/class_array.rst:212
+#: ../../classes/class_array.rst:214
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_array.rst:118
+msgid ":ref:`append<class_Array_method_append>`\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:120
+msgid ":ref:`append_array<class_Array_method_append_array>`\\ (\\ array\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:122
+msgid ":ref:`assign<class_Array_method_assign>`\\ (\\ array\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:124
+#: ../../classes/class_array.rst:148
+#: ../../classes/class_array.rst:150
+#: ../../classes/class_array.rst:156
+#: ../../classes/class_array.rst:176
+#: ../../classes/class_array.rst:178
+#: ../../classes/class_array.rst:180
+#: ../../classes/class_array.rst:182
+#: ../../classes/class_array.rst:184
+#: ../../classes/class_array.rst:186
+#: ../../classes/class_array.rst:192
+#: ../../classes/class_array.rst:240
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:124
+msgid ":ref:`back<class_Array_method_back>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:126
+#: ../../classes/class_array.rst:128
+#: ../../classes/class_array.rst:132
+#: ../../classes/class_array.rst:144
+#: ../../classes/class_array.rst:146
+#: ../../classes/class_array.rst:152
+#: ../../classes/class_array.rst:160
+#: ../../classes/class_array.rst:162
+#: ../../classes/class_array.rst:196
+#: ../../classes/class_array.rst:200
+#: ../../classes/class_array.rst:202
+#: ../../classes/class_array.rst:208
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:126
+msgid ":ref:`bsearch<class_Array_method_bsearch>`\\ (\\ value\\: :ref:`Variant<class_Variant>`, before\\: :ref:`bool<class_bool>` = true\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:128
+msgid ":ref:`bsearch_custom<class_Array_method_bsearch_custom>`\\ (\\ value\\: :ref:`Variant<class_Variant>`, func\\: :ref:`Callable<class_Callable>`, before\\: :ref:`bool<class_bool>` = true\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:130
+msgid ":ref:`clear<class_Array_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:132
+msgid ":ref:`count<class_Array_method_count>`\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:134
+msgid ":ref:`duplicate<class_Array_method_duplicate>`\\ (\\ deep\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:136
+msgid ":ref:`duplicate_deep<class_Array_method_duplicate_deep>`\\ (\\ deep_subresources_mode\\: :ref:`int<class_int>` = 1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:138
+msgid ":ref:`erase<class_Array_method_erase>`\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:140
+msgid ":ref:`fill<class_Array_method_fill>`\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:142
+msgid ":ref:`filter<class_Array_method_filter>`\\ (\\ method\\: :ref:`Callable<class_Callable>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:144
+msgid ":ref:`find<class_Array_method_find>`\\ (\\ what\\: :ref:`Variant<class_Variant>`, from\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:146
+msgid ":ref:`find_custom<class_Array_method_find_custom>`\\ (\\ method\\: :ref:`Callable<class_Callable>`, from\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:148
+msgid ":ref:`front<class_Array_method_front>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:150
+msgid ":ref:`get<class_Array_method_get>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:152
+msgid ":ref:`get_typed_builtin<class_Array_method_get_typed_builtin>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:154
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:154
+msgid ":ref:`get_typed_class_name<class_Array_method_get_typed_class_name>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:156
+msgid ":ref:`get_typed_script<class_Array_method_get_typed_script>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:158
+msgid ":ref:`has<class_Array_method_has>`\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:160
+msgid ":ref:`hash<class_Array_method_hash>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:162
+msgid ":ref:`insert<class_Array_method_insert>`\\ (\\ position\\: :ref:`int<class_int>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:164
+msgid ":ref:`is_empty<class_Array_method_is_empty>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:166
+msgid ":ref:`is_read_only<class_Array_method_is_read_only>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:168
+msgid ":ref:`is_same_typed<class_Array_method_is_same_typed>`\\ (\\ array\\: :ref:`Array<class_Array>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:170
+msgid ":ref:`is_typed<class_Array_method_is_typed>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:172
+msgid ":ref:`make_read_only<class_Array_method_make_read_only>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:174
+msgid ":ref:`map<class_Array_method_map>`\\ (\\ method\\: :ref:`Callable<class_Callable>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:176
+msgid ":ref:`max<class_Array_method_max>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:178
+msgid ":ref:`min<class_Array_method_min>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:180
+msgid ":ref:`pick_random<class_Array_method_pick_random>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:182
+msgid ":ref:`pop_at<class_Array_method_pop_at>`\\ (\\ position\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:184
+msgid ":ref:`pop_back<class_Array_method_pop_back>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:186
+msgid ":ref:`pop_front<class_Array_method_pop_front>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:188
+msgid ":ref:`push_back<class_Array_method_push_back>`\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:190
+msgid ":ref:`push_front<class_Array_method_push_front>`\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:192
+msgid ":ref:`reduce<class_Array_method_reduce>`\\ (\\ method\\: :ref:`Callable<class_Callable>`, accum\\: :ref:`Variant<class_Variant>` = null\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:194
+msgid ":ref:`remove_at<class_Array_method_remove_at>`\\ (\\ position\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:196
+msgid ":ref:`resize<class_Array_method_resize>`\\ (\\ size\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:198
+msgid ":ref:`reverse<class_Array_method_reverse>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:200
+msgid ":ref:`rfind<class_Array_method_rfind>`\\ (\\ what\\: :ref:`Variant<class_Variant>`, from\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:202
+msgid ":ref:`rfind_custom<class_Array_method_rfind_custom>`\\ (\\ method\\: :ref:`Callable<class_Callable>`, from\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:204
+msgid ":ref:`set<class_Array_method_set>`\\ (\\ index\\: :ref:`int<class_int>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:206
+msgid ":ref:`shuffle<class_Array_method_shuffle>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:208
+msgid ":ref:`size<class_Array_method_size>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:210
+msgid ":ref:`slice<class_Array_method_slice>`\\ (\\ begin\\: :ref:`int<class_int>`, end\\: :ref:`int<class_int>` = 2147483647, step\\: :ref:`int<class_int>` = 1, deep\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_array.rst:212
+msgid ":ref:`sort<class_Array_method_sort>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:214
+msgid ":ref:`sort_custom<class_Array_method_sort_custom>`\\ (\\ func\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:220
+msgid "Operators"
+msgstr ""
+
+#: ../../classes/class_array.rst:226
+msgid ":ref:`operator !=<class_Array_operator_neq_Array>`\\ (\\ right\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:228
+msgid ":ref:`operator +<class_Array_operator_sum_Array>`\\ (\\ right\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:230
+msgid ":ref:`operator \\<<class_Array_operator_lt_Array>`\\ (\\ right\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:232
+msgid ":ref:`operator \\<=<class_Array_operator_lte_Array>`\\ (\\ right\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:234
+msgid ":ref:`operator ==<class_Array_operator_eq_Array>`\\ (\\ right\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:236
+msgid ":ref:`operator ><class_Array_operator_gt_Array>`\\ (\\ right\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:238
+msgid ":ref:`operator >=<class_Array_operator_gte_Array>`\\ (\\ right\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:240
+msgid ":ref:`operator []<class_Array_operator_idx_int>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:250
+msgid "Constructor Descriptions"
+msgstr ""
+
+#: ../../classes/class_array.rst:256
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ ) :ref:`🔗<class_Array_constructor_Array>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:258
+msgid "Constructs an empty **Array**."
+msgstr ""
+
+#: ../../classes/class_array.rst:266
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ base\\: :ref:`Array<class_Array>`, type\\: :ref:`int<class_int>`, class_name\\: :ref:`StringName<class_StringName>`, script\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:268
+msgid "Creates a typed array from the ``base`` array. A typed array can only contain elements of the given type, or that inherit from the given class, as described by this constructor's parameters:"
+msgstr ""
+
+#: ../../classes/class_array.rst:270
+msgid "``type`` is the built-in :ref:`Variant<class_Variant>` type, as one the :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>` constants."
+msgstr ""
+
+#: ../../classes/class_array.rst:272
+msgid "``class_name`` is the built-in class name (see :ref:`Object.get_class()<class_Object_method_get_class>`)."
+msgstr ""
+
+#: ../../classes/class_array.rst:274
+msgid "``script`` is the associated script. It must be a :ref:`Script<class_Script>` instance or ``null``."
+msgstr ""
+
+#: ../../classes/class_array.rst:276
+msgid "If ``type`` is not :ref:`@GlobalScope.TYPE_OBJECT<class_@GlobalScope_constant_TYPE_OBJECT>`, ``class_name`` must be an empty :ref:`StringName<class_StringName>` and ``script`` must be ``null``."
+msgstr ""
+
+#: ../../classes/class_array.rst:292
+msgid "The ``base`` array's elements are converted when necessary. If this is not possible or ``base`` is already typed, this constructor fails and returns an empty **Array**."
+msgstr ""
+
+#: ../../classes/class_array.rst:294
+msgid "In GDScript, this constructor is usually not necessary, as it is possible to create a typed array through static typing:"
+msgstr ""
+
+#: ../../classes/class_array.rst:310
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ from\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:312
+msgid "Returns the same array as ``from``. If you need a copy of the array, use :ref:`duplicate()<class_Array_method_duplicate>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:320
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ from\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:322
+msgid "Constructs an array from a :ref:`PackedByteArray<class_PackedByteArray>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:330
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ from\\: :ref:`PackedColorArray<class_PackedColorArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:332
+msgid "Constructs an array from a :ref:`PackedColorArray<class_PackedColorArray>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:340
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ from\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:342
+msgid "Constructs an array from a :ref:`PackedFloat32Array<class_PackedFloat32Array>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:350
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ from\\: :ref:`PackedFloat64Array<class_PackedFloat64Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:352
+msgid "Constructs an array from a :ref:`PackedFloat64Array<class_PackedFloat64Array>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:360
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ from\\: :ref:`PackedInt32Array<class_PackedInt32Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:362
+msgid "Constructs an array from a :ref:`PackedInt32Array<class_PackedInt32Array>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:370
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ from\\: :ref:`PackedInt64Array<class_PackedInt64Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:372
+msgid "Constructs an array from a :ref:`PackedInt64Array<class_PackedInt64Array>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:380
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ from\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:382
+msgid "Constructs an array from a :ref:`PackedStringArray<class_PackedStringArray>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:390
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ from\\: :ref:`PackedVector2Array<class_PackedVector2Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:392
+msgid "Constructs an array from a :ref:`PackedVector2Array<class_PackedVector2Array>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:400
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ from\\: :ref:`PackedVector3Array<class_PackedVector3Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:402
+msgid "Constructs an array from a :ref:`PackedVector3Array<class_PackedVector3Array>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:410
+msgid ":ref:`Array<class_Array>` **Array**\\ (\\ from\\: :ref:`PackedVector4Array<class_PackedVector4Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_array.rst:412
+msgid "Constructs an array from a :ref:`PackedVector4Array<class_PackedVector4Array>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:421
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_array.rst:427
+msgid ":ref:`bool<class_bool>` **all**\\ (\\ method\\: :ref:`Callable<class_Callable>`\\ ) |const| :ref:`🔗<class_Array_method_all>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:429
+msgid "Calls the given :ref:`Callable<class_Callable>` on each element in the array and returns ``true`` if the :ref:`Callable<class_Callable>` returns ``true`` for *all* elements in the array. If the :ref:`Callable<class_Callable>` returns ``false`` for one array element or more, this method returns ``false``."
+msgstr ""
+
+#: ../../classes/class_array.rst:431
+#: ../../classes/class_array.rst:492
+msgid "The ``method`` should take one :ref:`Variant<class_Variant>` parameter (the current array element) and return a :ref:`bool<class_bool>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:474
+msgid "See also :ref:`any()<class_Array_method_any>`, :ref:`filter()<class_Array_method_filter>`, :ref:`map()<class_Array_method_map>` and :ref:`reduce()<class_Array_method_reduce>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:476
+#: ../../classes/class_array.rst:510
+msgid "\\ **Note:** Unlike relying on the size of an array returned by :ref:`filter()<class_Array_method_filter>`, this method will return as early as possible to improve performance (especially with large arrays)."
+msgstr ""
+
+#: ../../classes/class_array.rst:478
+msgid "\\ **Note:** For an empty array, this method `always <https://en.wikipedia.org/wiki/Vacuous_truth>`__ returns ``true``."
+msgstr ""
+
+#: ../../classes/class_array.rst:488
+msgid ":ref:`bool<class_bool>` **any**\\ (\\ method\\: :ref:`Callable<class_Callable>`\\ ) |const| :ref:`🔗<class_Array_method_any>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:490
+msgid "Calls the given :ref:`Callable<class_Callable>` on each element in the array and returns ``true`` if the :ref:`Callable<class_Callable>` returns ``true`` for *one or more* elements in the array. If the :ref:`Callable<class_Callable>` returns ``false`` for all elements in the array, this method returns ``false``."
+msgstr ""
+
+#: ../../classes/class_array.rst:508
+msgid "See also :ref:`all()<class_Array_method_all>`, :ref:`filter()<class_Array_method_filter>`, :ref:`map()<class_Array_method_map>` and :ref:`reduce()<class_Array_method_reduce>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:512
+msgid "\\ **Note:** For an empty array, this method always returns ``false``."
+msgstr ""
+
+#: ../../classes/class_array.rst:522
+msgid "|void| **append**\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Array_method_append>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:524
+msgid "Appends ``value`` at the end of the array (alias of :ref:`push_back()<class_Array_method_push_back>`)."
+msgstr ""
+
+#: ../../classes/class_array.rst:534
+msgid "|void| **append_array**\\ (\\ array\\: :ref:`Array<class_Array>`\\ ) :ref:`🔗<class_Array_method_append_array>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:536
+msgid "Appends another ``array`` at the end of this array."
+msgstr ""
+
+#: ../../classes/class_array.rst:553
+msgid "|void| **assign**\\ (\\ array\\: :ref:`Array<class_Array>`\\ ) :ref:`🔗<class_Array_method_assign>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:555
+msgid "Assigns elements of another ``array`` into the array. Resizes the array to match ``array``. Performs type conversions if the array is typed."
+msgstr ""
+
+#: ../../classes/class_array.rst:565
+msgid ":ref:`Variant<class_Variant>` **back**\\ (\\ ) |const| :ref:`🔗<class_Array_method_back>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:567
+msgid "Returns the last element of the array. If the array is empty, fails and returns ``null``. See also :ref:`front()<class_Array_method_front>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:569
+msgid "\\ **Note:** Unlike with the ``[]`` operator (``array[-1]``), an error is generated without stopping project execution."
+msgstr ""
+
+#: ../../classes/class_array.rst:579
+msgid ":ref:`int<class_int>` **bsearch**\\ (\\ value\\: :ref:`Variant<class_Variant>`, before\\: :ref:`bool<class_bool>` = true\\ ) |const| :ref:`🔗<class_Array_method_bsearch>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:581
+msgid "Returns the index of ``value`` in the sorted array. If it cannot be found, returns where ``value`` should be inserted to keep the array sorted. The algorithm used is `binary search <https://en.wikipedia.org/wiki/Binary_search_algorithm>`__."
+msgstr ""
+
+#: ../../classes/class_array.rst:583
+#: ../../classes/class_array.rst:613
+msgid "If ``before`` is ``true`` (as by default), the returned index comes before all existing elements equal to ``value`` in the array."
+msgstr ""
+
+#: ../../classes/class_array.rst:597
+msgid "\\ **Note:** Calling :ref:`bsearch()<class_Array_method_bsearch>` on an *unsorted* array will result in unexpected behavior. Use :ref:`sort()<class_Array_method_sort>` before calling this method."
+msgstr ""
+
+#: ../../classes/class_array.rst:607
+msgid ":ref:`int<class_int>` **bsearch_custom**\\ (\\ value\\: :ref:`Variant<class_Variant>`, func\\: :ref:`Callable<class_Callable>`, before\\: :ref:`bool<class_bool>` = true\\ ) |const| :ref:`🔗<class_Array_method_bsearch_custom>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:609
+msgid "Returns the index of ``value`` in the sorted array. If it cannot be found, returns where ``value`` should be inserted to keep the array sorted (using ``func`` for the comparisons). The algorithm used is `binary search <https://en.wikipedia.org/wiki/Binary_search_algorithm>`__."
+msgstr ""
+
+#: ../../classes/class_array.rst:611
+msgid "Similar to :ref:`sort_custom()<class_Array_method_sort_custom>`, ``func`` is called as many times as necessary, receiving one array element and ``value`` as arguments. The function should return ``true`` if the array element should be *behind* ``value``, otherwise it should return ``false``."
+msgstr ""
+
+#: ../../classes/class_array.rst:636
+msgid "\\ **Note:** Calling :ref:`bsearch_custom()<class_Array_method_bsearch_custom>` on an *unsorted* array will result in unexpected behavior. Use :ref:`sort_custom()<class_Array_method_sort_custom>` with ``func`` before calling this method."
+msgstr ""
+
+#: ../../classes/class_array.rst:646
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_Array_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:648
+msgid "Removes all elements from the array. This is equivalent to using :ref:`resize()<class_Array_method_resize>` with a size of ``0``."
+msgstr ""
+
+#: ../../classes/class_array.rst:658
+msgid ":ref:`int<class_int>` **count**\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ ) |const| :ref:`🔗<class_Array_method_count>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:660
+msgid "Returns the number of times an element is in the array."
+msgstr ""
+
+#: ../../classes/class_array.rst:662
+msgid "To count how many elements in an array satisfy a condition, see :ref:`reduce()<class_Array_method_reduce>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:672
+msgid ":ref:`Array<class_Array>` **duplicate**\\ (\\ deep\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Array_method_duplicate>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:674
+msgid "Returns a new copy of the array."
+msgstr ""
+
+#: ../../classes/class_array.rst:676
+msgid "By default, a **shallow** copy is returned: all nested **Array**, :ref:`Dictionary<class_Dictionary>`, and :ref:`Resource<class_Resource>` elements are shared with the original array. Modifying any of those in one array will also affect them in the other."
+msgstr ""
+
+#: ../../classes/class_array.rst:678
+msgid "If ``deep`` is ``true``, a **deep** copy is returned: all nested arrays and dictionaries are also duplicated (recursively). Any :ref:`Resource<class_Resource>` is still shared with the original array, though."
+msgstr ""
+
+#: ../../classes/class_array.rst:688
+msgid ":ref:`Array<class_Array>` **duplicate_deep**\\ (\\ deep_subresources_mode\\: :ref:`int<class_int>` = 1\\ ) |const| :ref:`🔗<class_Array_method_duplicate_deep>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:690
+msgid "Duplicates this array, deeply, like :ref:`duplicate()<class_Array_method_duplicate>` when passing ``true``, with extra control over how subresources are handled."
+msgstr ""
+
+#: ../../classes/class_array.rst:692
+msgid "\\ ``deep_subresources_mode`` must be one of the values from :ref:`DeepDuplicateMode<enum_Resource_DeepDuplicateMode>`. By default, only internal resources will be duplicated (recursively)."
+msgstr ""
+
+#: ../../classes/class_array.rst:702
+msgid "|void| **erase**\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Array_method_erase>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:704
+msgid "Finds and removes the first occurrence of ``value`` from the array. If ``value`` does not exist in the array, nothing happens. To remove an element by index, use :ref:`remove_at()<class_Array_method_remove_at>` instead."
+msgstr ""
+
+#: ../../classes/class_array.rst:706
+msgid "\\ **Note:** This method shifts every element's index after the removed ``value`` back, which may have a noticeable performance cost, especially on larger arrays."
+msgstr ""
+
+#: ../../classes/class_array.rst:718
+msgid "|void| **fill**\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Array_method_fill>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:720
+msgid "Assigns the given ``value`` to all elements in the array."
+msgstr ""
+
+#: ../../classes/class_array.rst:722
+msgid "This method can often be combined with :ref:`resize()<class_Array_method_resize>` to create an array with a given size and initialized elements:"
+msgstr ""
+
+#: ../../classes/class_array.rst:743
+msgid "\\ **Note:** If ``value`` is a :ref:`Variant<class_Variant>` passed by reference (:ref:`Object<class_Object>`-derived, **Array**, :ref:`Dictionary<class_Dictionary>`, etc.), the array will be filled with references to the same ``value``, which are not duplicates."
+msgstr ""
+
+#: ../../classes/class_array.rst:753
+msgid ":ref:`Array<class_Array>` **filter**\\ (\\ method\\: :ref:`Callable<class_Callable>`\\ ) |const| :ref:`🔗<class_Array_method_filter>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:755
+msgid "Calls the given :ref:`Callable<class_Callable>` on each element in the array and returns a new, filtered **Array**."
+msgstr ""
+
+#: ../../classes/class_array.rst:757
+msgid "The ``method`` receives one of the array elements as an argument, and should return ``true`` to add the element to the filtered array, or ``false`` to exclude it."
+msgstr ""
+
+#: ../../classes/class_array.rst:770
+msgid "See also :ref:`any()<class_Array_method_any>`, :ref:`all()<class_Array_method_all>`, :ref:`map()<class_Array_method_map>` and :ref:`reduce()<class_Array_method_reduce>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:780
+msgid ":ref:`int<class_int>` **find**\\ (\\ what\\: :ref:`Variant<class_Variant>`, from\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_Array_method_find>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:782
+msgid "Returns the index of the **first** occurrence of ``what`` in this array, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the end of the array."
+msgstr ""
+
+#: ../../classes/class_array.rst:784
+msgid "\\ **Note:** If you just want to know whether the array contains ``what``, use :ref:`has()<class_Array_method_has>` (``Contains`` in C#). In GDScript, you may also use the ``in`` operator."
+msgstr ""
+
+#: ../../classes/class_array.rst:786
+msgid "\\ **Note:** For performance reasons, the search is affected by ``what``'s :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>`. For example, ``7`` (:ref:`int<class_int>`) and ``7.0`` (:ref:`float<class_float>`) are not considered equal for this method."
+msgstr ""
+
+#: ../../classes/class_array.rst:796
+msgid ":ref:`int<class_int>` **find_custom**\\ (\\ method\\: :ref:`Callable<class_Callable>`, from\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_Array_method_find_custom>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:798
+msgid "Returns the index of the **first** element in the array that causes ``method`` to return ``true``, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the end of the array."
+msgstr ""
+
+#: ../../classes/class_array.rst:800
+msgid "\\ ``method`` is a callable that takes an element of the array, and returns a :ref:`bool<class_bool>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:802
+msgid "\\ **Note:** If you just want to know whether the array contains *anything* that satisfies ``method``, use :ref:`any()<class_Array_method_any>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:832
+msgid ":ref:`Variant<class_Variant>` **front**\\ (\\ ) |const| :ref:`🔗<class_Array_method_front>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:834
+msgid "Returns the first element of the array. If the array is empty, fails and returns ``null``. See also :ref:`back()<class_Array_method_back>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:836
+msgid "\\ **Note:** Unlike with the ``[]`` operator (``array[0]``), an error is generated without stopping project execution."
+msgstr ""
+
+#: ../../classes/class_array.rst:846
+msgid ":ref:`Variant<class_Variant>` **get**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Array_method_get>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:848
+msgid "Returns the element at the given ``index`` in the array. If ``index`` is out-of-bounds or negative, this method fails and returns ``null``."
+msgstr ""
+
+#: ../../classes/class_array.rst:850
+msgid "This method is similar (but not identical) to the ``[]`` operator. Most notably, when this method fails, it doesn't pause project execution if run from the editor."
+msgstr ""
+
+#: ../../classes/class_array.rst:860
+msgid ":ref:`int<class_int>` **get_typed_builtin**\\ (\\ ) |const| :ref:`🔗<class_Array_method_get_typed_builtin>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:862
+msgid "Returns the built-in :ref:`Variant<class_Variant>` type of the typed array as a :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>` constant. If the array is not typed, returns :ref:`@GlobalScope.TYPE_NIL<class_@GlobalScope_constant_TYPE_NIL>`. See also :ref:`is_typed()<class_Array_method_is_typed>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:872
+msgid ":ref:`StringName<class_StringName>` **get_typed_class_name**\\ (\\ ) |const| :ref:`🔗<class_Array_method_get_typed_class_name>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:874
+msgid "Returns the **built-in** class name of the typed array, if the built-in :ref:`Variant<class_Variant>` type :ref:`@GlobalScope.TYPE_OBJECT<class_@GlobalScope_constant_TYPE_OBJECT>`. Otherwise, returns an empty :ref:`StringName<class_StringName>`. See also :ref:`is_typed()<class_Array_method_is_typed>` and :ref:`Object.get_class()<class_Object_method_get_class>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:884
+msgid ":ref:`Variant<class_Variant>` **get_typed_script**\\ (\\ ) |const| :ref:`🔗<class_Array_method_get_typed_script>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:886
+msgid "Returns the :ref:`Script<class_Script>` instance associated with this typed array, or ``null`` if it does not exist. See also :ref:`is_typed()<class_Array_method_is_typed>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:896
+msgid ":ref:`bool<class_bool>` **has**\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ ) |const| :ref:`🔗<class_Array_method_has>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:898
+msgid "Returns ``true`` if the array contains the given ``value``."
+msgstr ""
+
+#: ../../classes/class_array.rst:921
+msgid "In GDScript, this is equivalent to the ``in`` operator:"
+msgstr ""
+
+#: ../../classes/class_array.rst:928
+msgid "\\ **Note:** For performance reasons, the search is affected by the ``value``'s :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>`. For example, ``7`` (:ref:`int<class_int>`) and ``7.0`` (:ref:`float<class_float>`) are not considered equal for this method."
+msgstr ""
+
+#: ../../classes/class_array.rst:938
+msgid ":ref:`int<class_int>` **hash**\\ (\\ ) |const| :ref:`🔗<class_Array_method_hash>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:940
+msgid "Returns a hashed 32-bit integer value representing the array and its contents."
+msgstr ""
+
+#: ../../classes/class_array.rst:942
+msgid "\\ **Note:** Arrays with equal hash values are *not* guaranteed to be the same, as a result of hash collisions. On the contrary, arrays with different hash values are guaranteed to be different."
+msgstr ""
+
+#: ../../classes/class_array.rst:952
+msgid ":ref:`int<class_int>` **insert**\\ (\\ position\\: :ref:`int<class_int>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Array_method_insert>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:954
+msgid "Inserts a new element (``value``) at a given index (``position``) in the array. ``position`` should be between ``0`` and the array's :ref:`size()<class_Array_method_size>`. If negative, ``position`` is considered relative to the end of the array."
+msgstr ""
+
+#: ../../classes/class_array.rst:956
+msgid "Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` on success, or one of the other :ref:`Error<enum_@GlobalScope_Error>` constants if this method fails."
+msgstr ""
+
+#: ../../classes/class_array.rst:958
+msgid "\\ **Note:** Every element's index after ``position`` needs to be shifted forward, which may have a noticeable performance cost, especially on larger arrays."
+msgstr ""
+
+#: ../../classes/class_array.rst:968
+msgid ":ref:`bool<class_bool>` **is_empty**\\ (\\ ) |const| :ref:`🔗<class_Array_method_is_empty>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:970
+msgid "Returns ``true`` if the array is empty (``[]``). See also :ref:`size()<class_Array_method_size>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:980
+msgid ":ref:`bool<class_bool>` **is_read_only**\\ (\\ ) |const| :ref:`🔗<class_Array_method_is_read_only>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:982
+msgid "Returns ``true`` if the array is read-only. See :ref:`make_read_only()<class_Array_method_make_read_only>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:984
+#: ../../classes/class_array.rst:1029
+msgid "In GDScript, arrays are automatically read-only if declared with the ``const`` keyword."
+msgstr ""
+
+#: ../../classes/class_array.rst:994
+msgid ":ref:`bool<class_bool>` **is_same_typed**\\ (\\ array\\: :ref:`Array<class_Array>`\\ ) |const| :ref:`🔗<class_Array_method_is_same_typed>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:996
+msgid "Returns ``true`` if this array is typed the same as the given ``array``. See also :ref:`is_typed()<class_Array_method_is_typed>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1006
+msgid ":ref:`bool<class_bool>` **is_typed**\\ (\\ ) |const| :ref:`🔗<class_Array_method_is_typed>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1008
+msgid "Returns ``true`` if the array is typed. Typed arrays can only contain elements of a specific type, as defined by the typed array constructor. The methods of a typed array are still expected to return a generic :ref:`Variant<class_Variant>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1010
+msgid "In GDScript, it is possible to define a typed array with static typing:"
+msgstr ""
+
+#: ../../classes/class_array.rst:1025
+msgid "|void| **make_read_only**\\ (\\ ) :ref:`🔗<class_Array_method_make_read_only>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1027
+msgid "Makes the array read-only. The array's elements cannot be overridden with different values, and their order cannot change. Does not apply to nested elements, such as dictionaries."
+msgstr ""
+
+#: ../../classes/class_array.rst:1039
+msgid ":ref:`Array<class_Array>` **map**\\ (\\ method\\: :ref:`Callable<class_Callable>`\\ ) |const| :ref:`🔗<class_Array_method_map>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1041
+msgid "Calls the given :ref:`Callable<class_Callable>` for each element in the array and returns a new array filled with values returned by the ``method``."
+msgstr ""
+
+#: ../../classes/class_array.rst:1043
+msgid "The ``method`` should take one :ref:`Variant<class_Variant>` parameter (the current array element) and can return any :ref:`Variant<class_Variant>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1056
+msgid "See also :ref:`filter()<class_Array_method_filter>`, :ref:`reduce()<class_Array_method_reduce>`, :ref:`any()<class_Array_method_any>` and :ref:`all()<class_Array_method_all>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1066
+msgid ":ref:`Variant<class_Variant>` **max**\\ (\\ ) |const| :ref:`🔗<class_Array_method_max>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1068
+msgid "Returns the maximum value contained in the array, if all elements can be compared. Otherwise, returns ``null``. See also :ref:`min()<class_Array_method_min>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1070
+msgid "To find the maximum value using a custom comparator, you can use :ref:`reduce()<class_Array_method_reduce>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1080
+msgid ":ref:`Variant<class_Variant>` **min**\\ (\\ ) |const| :ref:`🔗<class_Array_method_min>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1082
+msgid "Returns the minimum value contained in the array, if all elements can be compared. Otherwise, returns ``null``. See also :ref:`max()<class_Array_method_max>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1092
+msgid ":ref:`Variant<class_Variant>` **pick_random**\\ (\\ ) |const| :ref:`🔗<class_Array_method_pick_random>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1094
+msgid "Returns a random element from the array. Generates an error and returns ``null`` if the array is empty."
+msgstr ""
+
+#: ../../classes/class_array.rst:1111
+msgid "\\ **Note:** Like many similar functions in the engine (such as :ref:`@GlobalScope.randi()<class_@GlobalScope_method_randi>` or :ref:`shuffle()<class_Array_method_shuffle>`), this method uses a common, global random seed. To get a predictable outcome from this method, see :ref:`@GlobalScope.seed()<class_@GlobalScope_method_seed>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1121
+msgid ":ref:`Variant<class_Variant>` **pop_at**\\ (\\ position\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Array_method_pop_at>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1123
+msgid "Removes and returns the element of the array at index ``position``. If negative, ``position`` is considered relative to the end of the array. Returns ``null`` if the array is empty. If ``position`` is out of bounds, an error message is also generated."
+msgstr ""
+
+#: ../../classes/class_array.rst:1125
+#: ../../classes/class_array.rst:1247
+msgid "\\ **Note:** This method shifts every element's index after ``position`` back, which may have a noticeable performance cost, especially on larger arrays."
+msgstr ""
+
+#: ../../classes/class_array.rst:1135
+msgid ":ref:`Variant<class_Variant>` **pop_back**\\ (\\ ) :ref:`🔗<class_Array_method_pop_back>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1137
+msgid "Removes and returns the last element of the array. Returns ``null`` if the array is empty, without generating an error. See also :ref:`pop_front()<class_Array_method_pop_front>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1147
+msgid ":ref:`Variant<class_Variant>` **pop_front**\\ (\\ ) :ref:`🔗<class_Array_method_pop_front>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1149
+msgid "Removes and returns the first element of the array. Returns ``null`` if the array is empty, without generating an error. See also :ref:`pop_back()<class_Array_method_pop_back>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1151
+msgid "\\ **Note:** This method shifts every other element's index back, which may have a noticeable performance cost, especially on larger arrays."
+msgstr ""
+
+#: ../../classes/class_array.rst:1161
+msgid "|void| **push_back**\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Array_method_push_back>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1163
+msgid "Appends an element at the end of the array. See also :ref:`push_front()<class_Array_method_push_front>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1173
+msgid "|void| **push_front**\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Array_method_push_front>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1175
+msgid "Adds an element at the beginning of the array. See also :ref:`push_back()<class_Array_method_push_back>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1177
+msgid "\\ **Note:** This method shifts every other element's index forward, which may have a noticeable performance cost, especially on larger arrays."
+msgstr ""
+
+#: ../../classes/class_array.rst:1187
+msgid ":ref:`Variant<class_Variant>` **reduce**\\ (\\ method\\: :ref:`Callable<class_Callable>`, accum\\: :ref:`Variant<class_Variant>` = null\\ ) |const| :ref:`🔗<class_Array_method_reduce>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1189
+msgid "Calls the given :ref:`Callable<class_Callable>` for each element in array, accumulates the result in ``accum``, then returns it."
+msgstr ""
+
+#: ../../classes/class_array.rst:1191
+msgid "The ``method`` takes two arguments: the current value of ``accum`` and the current array element. If ``accum`` is ``null`` (as by default), the iteration will start from the second element, with the first one used as initial value of ``accum``."
+msgstr ""
+
+#: ../../classes/class_array.rst:1205
+msgid "If :ref:`max()<class_Array_method_max>` is not desirable, this method may also be used to implement a custom comparator:"
+msgstr ""
+
+#: ../../classes/class_array.rst:1218
+msgid "This method can also be used to count how many elements in an array satisfy a certain condition, similar to :ref:`count()<class_Array_method_count>`:"
+msgstr ""
+
+#: ../../classes/class_array.rst:1231
+msgid "See also :ref:`map()<class_Array_method_map>`, :ref:`filter()<class_Array_method_filter>`, :ref:`any()<class_Array_method_any>`, and :ref:`all()<class_Array_method_all>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1241
+msgid "|void| **remove_at**\\ (\\ position\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Array_method_remove_at>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1243
+msgid "Removes the element from the array at the given index (``position``). If the index is out of bounds, this method fails. If the index is negative, ``position`` is considered relative to the end of the array."
+msgstr ""
+
+#: ../../classes/class_array.rst:1245
+msgid "If you need to return the removed element, use :ref:`pop_at()<class_Array_method_pop_at>`. To remove an element by value, use :ref:`erase()<class_Array_method_erase>` instead."
+msgstr ""
+
+#: ../../classes/class_array.rst:1257
+msgid ":ref:`int<class_int>` **resize**\\ (\\ size\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Array_method_resize>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1259
+msgid "Sets the array's number of elements to ``size``. If ``size`` is smaller than the array's current size, the elements at the end are removed. If ``size`` is greater, new default elements (usually ``null``) are added, depending on the array's type."
+msgstr ""
+
+#: ../../classes/class_array.rst:1261
+msgid "Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` on success, or one of the following :ref:`Error<enum_@GlobalScope_Error>` constants if this method fails: :ref:`@GlobalScope.ERR_LOCKED<class_@GlobalScope_constant_ERR_LOCKED>` if the array is read-only, :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` if the size is negative, or :ref:`@GlobalScope.ERR_OUT_OF_MEMORY<class_@GlobalScope_constant_ERR_OUT_OF_MEMORY>` if allocations fail. Use :ref:`size()<class_Array_method_size>` to find the actual size of the array after resize."
+msgstr ""
+
+#: ../../classes/class_array.rst:1263
+msgid "\\ **Note:** Calling this method once and assigning the new values is faster than calling :ref:`append()<class_Array_method_append>` for every new element."
+msgstr ""
+
+#: ../../classes/class_array.rst:1273
+msgid "|void| **reverse**\\ (\\ ) :ref:`🔗<class_Array_method_reverse>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1275
+msgid "Reverses the order of all elements in the array."
+msgstr ""
+
+#: ../../classes/class_array.rst:1285
+msgid ":ref:`int<class_int>` **rfind**\\ (\\ what\\: :ref:`Variant<class_Variant>`, from\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_Array_method_rfind>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1287
+msgid "Returns the index of the **last** occurrence of ``what`` in this array, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the beginning of the array. This method is the reverse of :ref:`find()<class_Array_method_find>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1297
+msgid ":ref:`int<class_int>` **rfind_custom**\\ (\\ method\\: :ref:`Callable<class_Callable>`, from\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_Array_method_rfind_custom>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1299
+msgid "Returns the index of the **last** element of the array that causes ``method`` to return ``true``, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the beginning of the array. This method is the reverse of :ref:`find_custom()<class_Array_method_find_custom>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1309
+msgid "|void| **set**\\ (\\ index\\: :ref:`int<class_int>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Array_method_set>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1311
+msgid "Sets the value of the element at the given ``index`` to the given ``value``. This will not change the size of the array, it only changes the value at an index already in the array. This is the same as using the ``[]`` operator (``array[index] = value``)."
+msgstr ""
+
+#: ../../classes/class_array.rst:1321
+msgid "|void| **shuffle**\\ (\\ ) :ref:`🔗<class_Array_method_shuffle>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1323
+msgid "Shuffles all elements of the array in a random order."
+msgstr ""
+
+#: ../../classes/class_array.rst:1325
+msgid "\\ **Note:** Like many similar functions in the engine (such as :ref:`@GlobalScope.randi()<class_@GlobalScope_method_randi>` or :ref:`pick_random()<class_Array_method_pick_random>`), this method uses a common, global random seed. To get a predictable outcome from this method, see :ref:`@GlobalScope.seed()<class_@GlobalScope_method_seed>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1335
+msgid ":ref:`int<class_int>` **size**\\ (\\ ) |const| :ref:`🔗<class_Array_method_size>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1337
+msgid "Returns the number of elements in the array. Empty arrays (``[]``) always return ``0``. See also :ref:`is_empty()<class_Array_method_is_empty>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1347
+msgid ":ref:`Array<class_Array>` **slice**\\ (\\ begin\\: :ref:`int<class_int>`, end\\: :ref:`int<class_int>` = 2147483647, step\\: :ref:`int<class_int>` = 1, deep\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Array_method_slice>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1349
+msgid "Returns a new **Array** containing this array's elements, from index ``begin`` (inclusive) to ``end`` (exclusive), every ``step`` elements."
+msgstr ""
+
+#: ../../classes/class_array.rst:1351
+msgid "If either ``begin`` or ``end`` are negative, their value is relative to the end of the array."
+msgstr ""
+
+#: ../../classes/class_array.rst:1353
+msgid "If ``step`` is negative, this method iterates through the array in reverse, returning a slice ordered backwards. For this to work, ``begin`` must be greater than ``end``."
+msgstr ""
+
+#: ../../classes/class_array.rst:1355
+msgid "If ``deep`` is ``true``, all nested **Array** and :ref:`Dictionary<class_Dictionary>` elements in the slice are duplicated from the original, recursively. See also :ref:`duplicate()<class_Array_method_duplicate>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1376
+msgid "|void| **sort**\\ (\\ ) :ref:`🔗<class_Array_method_sort>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1378
+msgid "Sorts the array in ascending order. The final order is dependent on the \"less than\" (``<``) comparison between elements."
+msgstr ""
+
+#: ../../classes/class_array.rst:1397
+msgid "\\ **Note:** The sorting algorithm used is not `stable <https://en.wikipedia.org/wiki/Sorting_algorithm#Stability>`__. This means that equivalent elements (such as ``2`` and ``2.0``) may have their order changed when calling :ref:`sort()<class_Array_method_sort>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1407
+msgid "|void| **sort_custom**\\ (\\ func\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_Array_method_sort_custom>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1409
+msgid "Sorts the array using a custom :ref:`Callable<class_Callable>`."
+msgstr ""
+
+#: ../../classes/class_array.rst:1411
+msgid "\\ ``func`` is called as many times as necessary, receiving two array elements as arguments. The function should return ``true`` if the first element should be moved *before* the second one, otherwise it should return ``false``."
+msgstr ""
+
+#: ../../classes/class_array.rst:1429
+msgid "It may also be necessary to use this method to sort strings by natural order, with :ref:`String.naturalnocasecmp_to()<class_String_method_naturalnocasecmp_to>`, as in the following example:"
+msgstr ""
+
+#: ../../classes/class_array.rst:1437
+msgid "\\ **Note:** In C#, this method is not supported."
+msgstr ""
+
+#: ../../classes/class_array.rst:1439
+msgid "\\ **Note:** The sorting algorithm used is not `stable <https://en.wikipedia.org/wiki/Sorting_algorithm#Stability>`__. This means that values considered equal may have their order changed when calling this method."
+msgstr ""
+
+#: ../../classes/class_array.rst:1441
+msgid "\\ **Note:** You should not randomize the return value of ``func``, as the heapsort algorithm expects a consistent result. Randomizing the return value will result in unexpected behavior."
+msgstr ""
+
+#: ../../classes/class_array.rst:1450
+msgid "Operator Descriptions"
+msgstr ""
+
+#: ../../classes/class_array.rst:1456
+msgid ":ref:`bool<class_bool>` **operator !=**\\ (\\ right\\: :ref:`Array<class_Array>`\\ ) :ref:`🔗<class_Array_operator_neq_Array>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1458
+msgid "Returns ``true`` if the array's size or its elements are different than ``right``'s."
+msgstr ""
+
+#: ../../classes/class_array.rst:1468
+msgid ":ref:`Array<class_Array>` **operator +**\\ (\\ right\\: :ref:`Array<class_Array>`\\ ) :ref:`🔗<class_Array_operator_sum_Array>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1470
+msgid "Appends the ``right`` array to the left operand, creating a new **Array**. This is also known as an array concatenation."
+msgstr ""
+
+#: ../../classes/class_array.rst:1490
+msgid "\\ **Note:** For existing arrays, :ref:`append_array()<class_Array_method_append_array>` is much more efficient than concatenation and assignment with the ``+=`` operator."
+msgstr ""
+
+#: ../../classes/class_array.rst:1500
+msgid ":ref:`bool<class_bool>` **operator <**\\ (\\ right\\: :ref:`Array<class_Array>`\\ ) :ref:`🔗<class_Array_operator_lt_Array>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1502
+#: ../../classes/class_array.rst:1516
+msgid "Compares the elements of both arrays in order, starting from index ``0`` and ending on the last index in common between both arrays. For each pair of elements, returns ``true`` if this array's element is less than ``right``'s, ``false`` if this element is greater. Otherwise, continues to the next pair."
+msgstr ""
+
+#: ../../classes/class_array.rst:1504
+msgid "If all searched elements are equal, returns ``true`` if this array's size is less than ``right``'s, otherwise returns ``false``."
+msgstr ""
+
+#: ../../classes/class_array.rst:1514
+msgid ":ref:`bool<class_bool>` **operator <=**\\ (\\ right\\: :ref:`Array<class_Array>`\\ ) :ref:`🔗<class_Array_operator_lte_Array>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1518
+msgid "If all searched elements are equal, returns ``true`` if this array's size is less or equal to ``right``'s, otherwise returns ``false``."
+msgstr ""
+
+#: ../../classes/class_array.rst:1528
+msgid ":ref:`bool<class_bool>` **operator ==**\\ (\\ right\\: :ref:`Array<class_Array>`\\ ) :ref:`🔗<class_Array_operator_eq_Array>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1530
+msgid "Compares the left operand **Array** against the ``right`` **Array**. Returns ``true`` if the sizes and contents of the arrays are equal, ``false`` otherwise."
+msgstr ""
+
+#: ../../classes/class_array.rst:1540
+msgid ":ref:`bool<class_bool>` **operator >**\\ (\\ right\\: :ref:`Array<class_Array>`\\ ) :ref:`🔗<class_Array_operator_gt_Array>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1542
+#: ../../classes/class_array.rst:1556
+msgid "Compares the elements of both arrays in order, starting from index ``0`` and ending on the last index in common between both arrays. For each pair of elements, returns ``true`` if this array's element is greater than ``right``'s, ``false`` if this element is less. Otherwise, continues to the next pair."
+msgstr ""
+
+#: ../../classes/class_array.rst:1544
+msgid "If all searched elements are equal, returns ``true`` if this array's size is greater than ``right``'s, otherwise returns ``false``."
+msgstr ""
+
+#: ../../classes/class_array.rst:1554
+msgid ":ref:`bool<class_bool>` **operator >=**\\ (\\ right\\: :ref:`Array<class_Array>`\\ ) :ref:`🔗<class_Array_operator_gte_Array>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1558
+msgid "If all searched elements are equal, returns ``true`` if this array's size is greater or equal to ``right``'s, otherwise returns ``false``."
+msgstr ""
+
+#: ../../classes/class_array.rst:1568
+msgid ":ref:`Variant<class_Variant>` **operator []**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Array_operator_idx_int>`"
+msgstr ""
+
+#: ../../classes/class_array.rst:1570
+msgid "Returns the :ref:`Variant<class_Variant>` element at the specified ``index``. Arrays start at index 0. If ``index`` is greater or equal to ``0``, the element is fetched starting from the beginning of the array. If ``index`` is a negative value, the element is fetched starting from the end. Accessing an array out-of-bounds will cause a run-time error, pausing the project execution if run from the editor."
+msgstr ""

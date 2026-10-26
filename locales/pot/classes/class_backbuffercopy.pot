@@ -1,0 +1,145 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_backbuffercopy.rst:11
+msgid "BackBufferCopy"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:13
+msgid "**Inherits:** :ref:`Node2D<class_Node2D>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:15
+msgid "A node that copies a region of the screen to a buffer for access in shader code."
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:22
+msgid "Node for back-buffering the currently-displayed screen. The region defined in the **BackBufferCopy** node is buffered with the content of the screen it covers, or the entire screen according to the :ref:`copy_mode<class_BackBufferCopy_property_copy_mode>`. It can be accessed in shader scripts using the screen texture (i.e. a uniform sampler with ``hint_screen_texture``)."
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:24
+msgid "\\ **Note:** Since this node inherits from :ref:`Node2D<class_Node2D>` (and not :ref:`Control<class_Control>`), anchors and margins won't apply to child :ref:`Control<class_Control>`-derived nodes. This can be problematic when resizing the window. To avoid this, add :ref:`Control<class_Control>`-derived nodes as *siblings* to the **BackBufferCopy** node instead of adding them as children."
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:31
+msgid ":doc:`Screen-reading shaders <../tutorials/shaders/screen-reading_shaders>`"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:36
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:42
+msgid ":ref:`CopyMode<enum_BackBufferCopy_CopyMode>`"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:42
+msgid ":ref:`copy_mode<class_BackBufferCopy_property_copy_mode>`"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:42
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:44
+msgid ":ref:`Rect2<class_Rect2>`"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:44
+msgid ":ref:`rect<class_BackBufferCopy_property_rect>`"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:44
+msgid "``Rect2(-100, -100, 200, 200)``"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:54
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:60
+msgid "enum **CopyMode**: :ref:`🔗<enum_BackBufferCopy_CopyMode>`"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:66
+msgid ":ref:`CopyMode<enum_BackBufferCopy_CopyMode>` **COPY_MODE_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:68
+msgid "Disables the buffering mode. This means the **BackBufferCopy** node will directly use the portion of screen it covers."
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:74
+msgid ":ref:`CopyMode<enum_BackBufferCopy_CopyMode>` **COPY_MODE_RECT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:76
+msgid "**BackBufferCopy** buffers a rectangular region."
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:82
+msgid ":ref:`CopyMode<enum_BackBufferCopy_CopyMode>` **COPY_MODE_VIEWPORT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:84
+msgid "**BackBufferCopy** buffers the entire screen."
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:93
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:99
+msgid ":ref:`CopyMode<enum_BackBufferCopy_CopyMode>` **copy_mode** = ``1`` :ref:`🔗<class_BackBufferCopy_property_copy_mode>`"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:103
+msgid "|void| **set_copy_mode**\\ (\\ value\\: :ref:`CopyMode<enum_BackBufferCopy_CopyMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:104
+msgid ":ref:`CopyMode<enum_BackBufferCopy_CopyMode>` **get_copy_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:106
+msgid "Buffer mode."
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:116
+msgid ":ref:`Rect2<class_Rect2>` **rect** = ``Rect2(-100, -100, 200, 200)`` :ref:`🔗<class_BackBufferCopy_property_rect>`"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:120
+msgid "|void| **set_rect**\\ (\\ value\\: :ref:`Rect2<class_Rect2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:121
+msgid ":ref:`Rect2<class_Rect2>` **get_rect**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_backbuffercopy.rst:123
+msgid "The area covered by the **BackBufferCopy**. Only used if :ref:`copy_mode<class_BackBufferCopy_property_copy_mode>` is :ref:`COPY_MODE_RECT<class_BackBufferCopy_constant_COPY_MODE_RECT>`."
+msgstr ""

@@ -1,0 +1,121 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_xrorigin3d.rst:11
+msgid "XROrigin3D"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:13
+msgid "**Inherits:** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:15
+msgid "The origin point in AR/VR."
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:22
+msgid "This is a special node within the AR/VR system that maps the physical location of the center of our tracking space to the virtual location within our game world."
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:24
+msgid "Multiple origin points can be added to the scene tree, but only one can used at a time. All the :ref:`XRCamera3D<class_XRCamera3D>`, :ref:`XRController3D<class_XRController3D>`, and :ref:`XRAnchor3D<class_XRAnchor3D>` nodes should be direct children of this node for spatial tracking to work correctly."
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:26
+msgid "It is the position of this node that you update when your character needs to move through your game world while we're not moving in the real world. Movement in the real world is always in relation to this origin point."
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:28
+msgid "For example, if your character is driving a car, the **XROrigin3D** node should be a child node of this car. Or, if you're implementing a teleport system to move your character, you should change the position of this node."
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:33
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:35
+msgid ":doc:`XR documentation index <../tutorials/xr/index>`"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:46
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:46
+msgid ":ref:`current<class_XROrigin3D_property_current>`"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:46
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:48
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:48
+msgid ":ref:`world_scale<class_XROrigin3D_property_world_scale>`"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:48
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:58
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:64
+msgid ":ref:`bool<class_bool>` **current** = ``false`` :ref:`🔗<class_XROrigin3D_property_current>`"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:68
+msgid "|void| **set_current**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:69
+msgid ":ref:`bool<class_bool>` **is_current**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:71
+msgid "If ``true``, this origin node is currently being used by the :ref:`XRServer<class_XRServer>`. Only one origin point can be used at a time."
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:81
+msgid ":ref:`float<class_float>` **world_scale** = ``1.0`` :ref:`🔗<class_XROrigin3D_property_world_scale>`"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:85
+msgid "|void| **set_world_scale**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:86
+msgid ":ref:`float<class_float>` **get_world_scale**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrorigin3d.rst:88
+msgid "The scale of the game world compared to the real world. This is the same as :ref:`XRServer.world_scale<class_XRServer_property_world_scale>`. By default, most AR/VR platforms assume that 1 game unit corresponds to 1 real world meter."
+msgstr ""

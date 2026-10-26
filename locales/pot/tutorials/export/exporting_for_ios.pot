@@ -1,0 +1,277 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/export/exporting_for_ios.rst:4
+msgid "Exporting for iOS"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:8
+msgid "This page describes how to export a Godot project to iOS. If you're looking to compile export template binaries from source instead, read :ref:`doc_compiling_for_ios`."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:12
+msgid "These are the steps to load a Godot project in Xcode. This allows you to build and deploy to an iOS device, build a release for the App Store, and do everything else you can normally do with Xcode."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:18
+msgid "Projects written in C# can be exported to iOS as of Godot 4.2, but support is experimental and :ref:`some limitations apply <doc_c_sharp_platforms>`."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:22
+msgid "Requirements"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:24
+msgid "You must export for iOS from a computer running macOS with Xcode installed."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:25
+msgid "Download the Godot export templates. Use the Godot menu: Editor > Manage Export Templates"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:28
+msgid "Export a Godot project to Xcode"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:30
+msgid "In the Godot editor, open the **Export** window from the **Project** menu. When the Export window opens, click **Add..** and select **iOS**."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:33
+msgid "The **App Store Team ID** and (Bundle) **Identifier** options in the **Application** category are required. Leaving them blank will cause the exporter to throw an error. The bundle ID must be unique."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:38
+msgid "A valid bundle ID can only contain alphanumeric characters, hyphens, and periods (``A-Z``, ``a-z``, ``0-9``, ``-``, and ``.``). Apple recommends using reverse-DNS format (e.g. ``com.example.your-game``) of a domain you own, so that your bundle ID is guaranteed to be unique. Bundle IDs are case-insensitive. See `CFBundleIdentifier <https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleidentifier>`__."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:0
+msgid "If you encounter an error during export similar to"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:0
+msgid "``JSON text did not start with array or object and option to allow fragments not set``"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:0
+msgid "then it might be due to a malformated **App Store Team ID**!"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:0
+msgid "The exporter expects a (10 characters long) code like ``ABCDE12XYZ`` and not, e.g., your name as Xcode likes to display in the *Signing & Capabilities* tab."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:0
+msgid "You can find the code over at `developer.apple.com <https://developer.apple.com/account/resources/certificates/list>`_ next to your name in the top right corner."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:48
+msgid "After you click **Export Project**, there are still two important options left:"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:50
+msgid "**Path** is an empty folder that will contain the exported Xcode project files."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:51
+msgid "**File** will be the name of the Xcode project and several project specific files and directories."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:55
+msgid "This tutorial uses **exported_xcode_project_name**, but you will use your project's name. When you see **exported_xcode_project_name** in the following steps, replace it with the name you used instead."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:59
+msgid "Avoid using spaces when you choose your **exported_xcode_project_name** as this can lead to corruption in your XCode project file."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:62
+msgid "When the export completes, the output folder should look like this:"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:69
+msgid "The iOS simulator only supports the ``Compatibility`` renderer."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:71
+msgid "Apple Silicon Macs can run iOS apps natively, so you can run exported iOS projects directly on an Apple Silicon Mac without iOS simulator limitations."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:74
+msgid "Opening **exported_xcode_project_name.xcodeproj** lets you build and deploy like any other iOS app."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:78
+msgid "Active development considerations"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:80
+msgid "The above method creates an exported project that you can build for release, but you have to re-export every time you make a change in Godot."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:83
+msgid "While developing, you can speed this process up by linking your Godot project files directly into your app."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:86
+msgid "In the following example:"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:88
+msgid "**exported_xcode_project_name** is the name of the exported iOS application (as above)."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:89
+msgid "**godot_project_to_export** is the name of the Godot project."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:91
+msgid "**godot_project_to_export** must not be the same as **exported_xcode_project_name** to prevent signing issues in Xcode."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:95
+msgid "Steps to link a Godot project folder to Xcode"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:97
+msgid "Start from an exported iOS project (follow the steps above)."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:98
+msgid "In Finder, drag the Godot project folder into the Xcode file browser."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:102
+msgid "In the dialog, make sure to select Action: **Reference files in place** and Groups: **Create folders**. Uncheck Targets: **exported_xcode_project_name**."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:106
+msgid "See the **godot_project_to_export** folder in the Xcode file browser."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:108
+msgid "Select the godot project in the Project navigator. Then on the other side of the XCode window, in the File Inspector, make these selections:"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:110
+msgid "**Location**: Relative to Project"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:111
+msgid "**Build Rules**: Apply Once to Folder"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:112
+msgid "add your project to **Target Membership**"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:118
+msgid "Delete **exported_xcode_project_name.pck** from the Xcode project in the project navigator."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:122
+msgid "8. Open **exported_xcode_project_name-Info.plist** and add a string property named **godot_path** (this is the real key name) with a value **godot_project_to_export** (this is the name of your project)"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:128
+msgid "That's it! You can now edit your project in the Godot editor and build it in Xcode when you want to run it on a device."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:132
+msgid "Plugins for iOS"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:134
+msgid "Special iOS plugins can be used in Godot. Check out the :ref:`doc_ios_plugin` page."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:138
+msgid "Environment variables"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:140
+msgid "You can use the following environment variables to set export options outside of the editor. During the export process, these override the values that you set in the export menu."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:144
+msgid "iOS export environment variables"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:147
+msgid "Export option"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:148
+msgid "Environment variable"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:149
+msgid "Encryption / Encryption Key"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:150
+msgid "``GODOT_SCRIPT_ENCRYPTION_KEY``"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:151
+msgid "Options / Application / Provisioning Profile UUID Debug"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:152
+msgid "``GODOT_IOS_PROVISIONING_PROFILE_UUID_DEBUG``"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:153
+msgid "Options / Application / Provisioning Profile UUID Release"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:154
+msgid "``GODOT_IOS_PROVISIONING_PROFILE_UUID_RELEASE``"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:157
+msgid "Troubleshooting"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:160
+msgid "xcode-select points at wrong SDK location"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:162
+msgid "xcode-select is a tool that comes with Xcode and among other things points at iOS SDKs on your Mac. If you have Xcode installed, opened it, agreed to the license agreement, and installed the command line tools, xcode-select should point at the right location for the iPhone SDK. If it somehow doesn't, Godot will fail exporting to iOS with an error that may look like this:"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:172
+msgid "In this case, Godot is trying to find the ``Platforms`` folder containing the iPhone SDK inside the ``/Library/Developer/CommandLineTools/`` folder, but the ``Platforms`` folder with the iPhone SDK is actually located under ``/Applications/Xcode.app/Contents/Developer``. To verify this, you can open up Terminal and run the following command to see what xcode-select points at:"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:181
+msgid "To fix xcode-select pointing at a wrong location, enter this command in Terminal:"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:187
+msgid "After running this command, Godot should be able to successfully export to iOS."
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:190
+msgid "Export options"
+msgstr ""
+
+#: ../../tutorials/export/exporting_for_ios.rst:192
+msgid "You can find a full list of export options available in the :ref:`class_EditorExportPlatformIOS` class reference."
+msgstr ""

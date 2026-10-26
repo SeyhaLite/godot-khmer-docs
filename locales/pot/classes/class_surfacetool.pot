@@ -1,0 +1,686 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_surfacetool.rst:11
+msgid "SurfaceTool"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:15
+msgid "Helper tool to create geometry."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:22
+msgid "The **SurfaceTool** is used to construct a :ref:`Mesh<class_Mesh>` by specifying vertex attributes individually. It can be used to construct a :ref:`Mesh<class_Mesh>` from a script. All properties except indices need to be added before calling :ref:`add_vertex()<class_SurfaceTool_method_add_vertex>`. For example, to add vertex colors and UVs:"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:45
+msgid "The above **SurfaceTool** now contains one vertex of a triangle which has a UV coordinate and a specified :ref:`Color<class_Color>`. If another vertex were added without calling :ref:`set_uv()<class_SurfaceTool_method_set_uv>` or :ref:`set_color()<class_SurfaceTool_method_set_color>`, then the last values would be used."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:47
+msgid "Vertex attributes must be passed **before** calling :ref:`add_vertex()<class_SurfaceTool_method_add_vertex>`. Failure to do so will result in an error when committing the vertex information to a mesh."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:49
+msgid "Additionally, the attributes used before the first vertex is added determine the format of the mesh. For example, if you only add UVs to the first vertex, you cannot add color to any of the subsequent vertices."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:51
+msgid "See also :ref:`ArrayMesh<class_ArrayMesh>`, :ref:`ImmediateMesh<class_ImmediateMesh>` and :ref:`MeshDataTool<class_MeshDataTool>` for procedural geometry generation."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:53
+msgid "\\ **Note:** Godot uses clockwise `winding order <https://learnopengl.com/Advanced-OpenGL/Face-culling>`__ for front faces of triangle primitive modes."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:58
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:60
+msgid ":doc:`Using the SurfaceTool <../tutorials/3d/procedural_geometry/surfacetool>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:62
+msgid "`3D Voxel Demo <https://godotengine.org/asset-library/asset/2755>`__"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:67
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:73
+#: ../../classes/class_surfacetool.rst:75
+#: ../../classes/class_surfacetool.rst:77
+#: ../../classes/class_surfacetool.rst:79
+#: ../../classes/class_surfacetool.rst:81
+#: ../../classes/class_surfacetool.rst:83
+#: ../../classes/class_surfacetool.rst:89
+#: ../../classes/class_surfacetool.rst:91
+#: ../../classes/class_surfacetool.rst:93
+#: ../../classes/class_surfacetool.rst:95
+#: ../../classes/class_surfacetool.rst:99
+#: ../../classes/class_surfacetool.rst:101
+#: ../../classes/class_surfacetool.rst:111
+#: ../../classes/class_surfacetool.rst:113
+#: ../../classes/class_surfacetool.rst:115
+#: ../../classes/class_surfacetool.rst:117
+#: ../../classes/class_surfacetool.rst:119
+#: ../../classes/class_surfacetool.rst:121
+#: ../../classes/class_surfacetool.rst:123
+#: ../../classes/class_surfacetool.rst:125
+#: ../../classes/class_surfacetool.rst:127
+#: ../../classes/class_surfacetool.rst:129
+#: ../../classes/class_surfacetool.rst:131
+#: ../../classes/class_surfacetool.rst:133
+#: ../../classes/class_surfacetool.rst:135
+#: ../../classes/class_surfacetool.rst:137
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:73
+msgid ":ref:`add_index<class_SurfaceTool_method_add_index>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:75
+msgid ":ref:`add_triangle_fan<class_SurfaceTool_method_add_triangle_fan>`\\ (\\ vertices\\: :ref:`PackedVector3Array<class_PackedVector3Array>`, uvs\\: :ref:`PackedVector2Array<class_PackedVector2Array>` = PackedVector2Array(), colors\\: :ref:`PackedColorArray<class_PackedColorArray>` = PackedColorArray(), uv2s\\: :ref:`PackedVector2Array<class_PackedVector2Array>` = PackedVector2Array(), normals\\: :ref:`PackedVector3Array<class_PackedVector3Array>` = PackedVector3Array(), tangents\\: :ref:`Array<class_Array>`\\[:ref:`Plane<class_Plane>`\\] = []\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:77
+msgid ":ref:`add_vertex<class_SurfaceTool_method_add_vertex>`\\ (\\ vertex\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:79
+msgid ":ref:`append_from<class_SurfaceTool_method_append_from>`\\ (\\ existing\\: :ref:`Mesh<class_Mesh>`, surface\\: :ref:`int<class_int>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:81
+msgid ":ref:`begin<class_SurfaceTool_method_begin>`\\ (\\ primitive\\: :ref:`PrimitiveType<enum_Mesh_PrimitiveType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:83
+msgid ":ref:`clear<class_SurfaceTool_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:85
+msgid ":ref:`ArrayMesh<class_ArrayMesh>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:85
+msgid ":ref:`commit<class_SurfaceTool_method_commit>`\\ (\\ existing\\: :ref:`ArrayMesh<class_ArrayMesh>` = null, flags\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:87
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:87
+msgid ":ref:`commit_to_arrays<class_SurfaceTool_method_commit_to_arrays>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:89
+msgid ":ref:`create_from<class_SurfaceTool_method_create_from>`\\ (\\ existing\\: :ref:`Mesh<class_Mesh>`, surface\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:91
+msgid ":ref:`create_from_arrays<class_SurfaceTool_method_create_from_arrays>`\\ (\\ arrays\\: :ref:`Array<class_Array>`, primitive_type\\: :ref:`PrimitiveType<enum_Mesh_PrimitiveType>` = 3\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:93
+msgid ":ref:`create_from_blend_shape<class_SurfaceTool_method_create_from_blend_shape>`\\ (\\ existing\\: :ref:`Mesh<class_Mesh>`, surface\\: :ref:`int<class_int>`, blend_shape\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:95
+msgid ":ref:`deindex<class_SurfaceTool_method_deindex>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:97
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:97
+msgid ":ref:`generate_lod<class_SurfaceTool_method_generate_lod>`\\ (\\ nd_threshold\\: :ref:`float<class_float>`, target_index_count\\: :ref:`int<class_int>` = 3\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:99
+msgid ":ref:`generate_normals<class_SurfaceTool_method_generate_normals>`\\ (\\ flip\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:101
+msgid ":ref:`generate_tangents<class_SurfaceTool_method_generate_tangents>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:103
+msgid ":ref:`AABB<class_AABB>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:103
+msgid ":ref:`get_aabb<class_SurfaceTool_method_get_aabb>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:105
+msgid ":ref:`CustomFormat<enum_SurfaceTool_CustomFormat>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:105
+msgid ":ref:`get_custom_format<class_SurfaceTool_method_get_custom_format>`\\ (\\ channel_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:107
+msgid ":ref:`PrimitiveType<enum_Mesh_PrimitiveType>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:107
+msgid ":ref:`get_primitive_type<class_SurfaceTool_method_get_primitive_type>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:109
+msgid ":ref:`SkinWeightCount<enum_SurfaceTool_SkinWeightCount>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:109
+msgid ":ref:`get_skin_weight_count<class_SurfaceTool_method_get_skin_weight_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:111
+msgid ":ref:`index<class_SurfaceTool_method_index>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:113
+msgid ":ref:`optimize_indices_for_cache<class_SurfaceTool_method_optimize_indices_for_cache>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:115
+msgid ":ref:`set_bones<class_SurfaceTool_method_set_bones>`\\ (\\ bones\\: :ref:`PackedInt32Array<class_PackedInt32Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:117
+msgid ":ref:`set_color<class_SurfaceTool_method_set_color>`\\ (\\ color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:119
+msgid ":ref:`set_custom<class_SurfaceTool_method_set_custom>`\\ (\\ channel_index\\: :ref:`int<class_int>`, custom_color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:121
+msgid ":ref:`set_custom_format<class_SurfaceTool_method_set_custom_format>`\\ (\\ channel_index\\: :ref:`int<class_int>`, format\\: :ref:`CustomFormat<enum_SurfaceTool_CustomFormat>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:123
+msgid ":ref:`set_material<class_SurfaceTool_method_set_material>`\\ (\\ material\\: :ref:`Material<class_Material>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:125
+msgid ":ref:`set_normal<class_SurfaceTool_method_set_normal>`\\ (\\ normal\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:127
+msgid ":ref:`set_skin_weight_count<class_SurfaceTool_method_set_skin_weight_count>`\\ (\\ count\\: :ref:`SkinWeightCount<enum_SurfaceTool_SkinWeightCount>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:129
+msgid ":ref:`set_smooth_group<class_SurfaceTool_method_set_smooth_group>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:131
+msgid ":ref:`set_tangent<class_SurfaceTool_method_set_tangent>`\\ (\\ tangent\\: :ref:`Plane<class_Plane>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:133
+msgid ":ref:`set_uv<class_SurfaceTool_method_set_uv>`\\ (\\ uv\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:135
+msgid ":ref:`set_uv2<class_SurfaceTool_method_set_uv2>`\\ (\\ uv2\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:137
+msgid ":ref:`set_weights<class_SurfaceTool_method_set_weights>`\\ (\\ weights\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:147
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:153
+msgid "enum **CustomFormat**: :ref:`🔗<enum_SurfaceTool_CustomFormat>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:159
+msgid ":ref:`CustomFormat<enum_SurfaceTool_CustomFormat>` **CUSTOM_RGBA8_UNORM** = ``0``"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:161
+msgid "Limits range of data passed to :ref:`set_custom()<class_SurfaceTool_method_set_custom>` to unsigned normalized 0 to 1 stored in 8 bits per channel. See :ref:`Mesh.ARRAY_CUSTOM_RGBA8_UNORM<class_Mesh_constant_ARRAY_CUSTOM_RGBA8_UNORM>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:167
+msgid ":ref:`CustomFormat<enum_SurfaceTool_CustomFormat>` **CUSTOM_RGBA8_SNORM** = ``1``"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:169
+msgid "Limits range of data passed to :ref:`set_custom()<class_SurfaceTool_method_set_custom>` to signed normalized -1 to 1 stored in 8 bits per channel. See :ref:`Mesh.ARRAY_CUSTOM_RGBA8_SNORM<class_Mesh_constant_ARRAY_CUSTOM_RGBA8_SNORM>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:175
+msgid ":ref:`CustomFormat<enum_SurfaceTool_CustomFormat>` **CUSTOM_RG_HALF** = ``2``"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:177
+msgid "Stores data passed to :ref:`set_custom()<class_SurfaceTool_method_set_custom>` as half precision floats, and uses only red and green color channels. See :ref:`Mesh.ARRAY_CUSTOM_RG_HALF<class_Mesh_constant_ARRAY_CUSTOM_RG_HALF>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:183
+msgid ":ref:`CustomFormat<enum_SurfaceTool_CustomFormat>` **CUSTOM_RGBA_HALF** = ``3``"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:185
+msgid "Stores data passed to :ref:`set_custom()<class_SurfaceTool_method_set_custom>` as half precision floats and uses all color channels. See :ref:`Mesh.ARRAY_CUSTOM_RGBA_HALF<class_Mesh_constant_ARRAY_CUSTOM_RGBA_HALF>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:191
+msgid ":ref:`CustomFormat<enum_SurfaceTool_CustomFormat>` **CUSTOM_R_FLOAT** = ``4``"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:193
+msgid "Stores data passed to :ref:`set_custom()<class_SurfaceTool_method_set_custom>` as full precision floats, and uses only red color channel. See :ref:`Mesh.ARRAY_CUSTOM_R_FLOAT<class_Mesh_constant_ARRAY_CUSTOM_R_FLOAT>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:199
+msgid ":ref:`CustomFormat<enum_SurfaceTool_CustomFormat>` **CUSTOM_RG_FLOAT** = ``5``"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:201
+msgid "Stores data passed to :ref:`set_custom()<class_SurfaceTool_method_set_custom>` as full precision floats, and uses only red and green color channels. See :ref:`Mesh.ARRAY_CUSTOM_RG_FLOAT<class_Mesh_constant_ARRAY_CUSTOM_RG_FLOAT>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:207
+msgid ":ref:`CustomFormat<enum_SurfaceTool_CustomFormat>` **CUSTOM_RGB_FLOAT** = ``6``"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:209
+msgid "Stores data passed to :ref:`set_custom()<class_SurfaceTool_method_set_custom>` as full precision floats, and uses only red, green and blue color channels. See :ref:`Mesh.ARRAY_CUSTOM_RGB_FLOAT<class_Mesh_constant_ARRAY_CUSTOM_RGB_FLOAT>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:215
+msgid ":ref:`CustomFormat<enum_SurfaceTool_CustomFormat>` **CUSTOM_RGBA_FLOAT** = ``7``"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:217
+msgid "Stores data passed to :ref:`set_custom()<class_SurfaceTool_method_set_custom>` as full precision floats, and uses all color channels. See :ref:`Mesh.ARRAY_CUSTOM_RGBA_FLOAT<class_Mesh_constant_ARRAY_CUSTOM_RGBA_FLOAT>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:223
+msgid ":ref:`CustomFormat<enum_SurfaceTool_CustomFormat>` **CUSTOM_MAX** = ``8``"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:225
+msgid "Used to indicate a disabled custom channel."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:235
+msgid "enum **SkinWeightCount**: :ref:`🔗<enum_SurfaceTool_SkinWeightCount>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:241
+msgid ":ref:`SkinWeightCount<enum_SurfaceTool_SkinWeightCount>` **SKIN_4_WEIGHTS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:243
+msgid "Each individual vertex can be influenced by only 4 bone weights."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:249
+msgid ":ref:`SkinWeightCount<enum_SurfaceTool_SkinWeightCount>` **SKIN_8_WEIGHTS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:251
+msgid "Each individual vertex can be influenced by up to 8 bone weights."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:260
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:266
+msgid "|void| **add_index**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SurfaceTool_method_add_index>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:268
+msgid "Adds a vertex to index array if you are using indexed vertices. Does not need to be called before adding vertices."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:278
+msgid "|void| **add_triangle_fan**\\ (\\ vertices\\: :ref:`PackedVector3Array<class_PackedVector3Array>`, uvs\\: :ref:`PackedVector2Array<class_PackedVector2Array>` = PackedVector2Array(), colors\\: :ref:`PackedColorArray<class_PackedColorArray>` = PackedColorArray(), uv2s\\: :ref:`PackedVector2Array<class_PackedVector2Array>` = PackedVector2Array(), normals\\: :ref:`PackedVector3Array<class_PackedVector3Array>` = PackedVector3Array(), tangents\\: :ref:`Array<class_Array>`\\[:ref:`Plane<class_Plane>`\\] = []\\ ) :ref:`🔗<class_SurfaceTool_method_add_triangle_fan>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:280
+msgid "Inserts a triangle fan made of array data into :ref:`Mesh<class_Mesh>` being constructed."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:282
+msgid "Requires the primitive type be set to :ref:`Mesh.PRIMITIVE_TRIANGLES<class_Mesh_constant_PRIMITIVE_TRIANGLES>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:292
+msgid "|void| **add_vertex**\\ (\\ vertex\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_SurfaceTool_method_add_vertex>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:294
+msgid "Specifies the position of current vertex. Should be called after specifying other vertex properties (e.g. Color, UV)."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:304
+msgid "|void| **append_from**\\ (\\ existing\\: :ref:`Mesh<class_Mesh>`, surface\\: :ref:`int<class_int>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_SurfaceTool_method_append_from>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:306
+msgid "Append vertices from a given :ref:`Mesh<class_Mesh>` surface onto the current vertex array with specified :ref:`Transform3D<class_Transform3D>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:316
+msgid "|void| **begin**\\ (\\ primitive\\: :ref:`PrimitiveType<enum_Mesh_PrimitiveType>`\\ ) :ref:`🔗<class_SurfaceTool_method_begin>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:318
+msgid "Called before adding any vertices. Takes the primitive type as an argument (e.g. :ref:`Mesh.PRIMITIVE_TRIANGLES<class_Mesh_constant_PRIMITIVE_TRIANGLES>`)."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:328
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_SurfaceTool_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:330
+msgid "Clear all information passed into the surface tool so far."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:340
+msgid ":ref:`ArrayMesh<class_ArrayMesh>` **commit**\\ (\\ existing\\: :ref:`ArrayMesh<class_ArrayMesh>` = null, flags\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_SurfaceTool_method_commit>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:342
+msgid "Returns a constructed :ref:`ArrayMesh<class_ArrayMesh>` from current information passed in. If an existing :ref:`ArrayMesh<class_ArrayMesh>` is passed in as an argument, will add an extra surface to the existing :ref:`ArrayMesh<class_ArrayMesh>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:344
+msgid "The ``flags`` argument can be the bitwise OR of :ref:`Mesh.ARRAY_FLAG_USE_DYNAMIC_UPDATE<class_Mesh_constant_ARRAY_FLAG_USE_DYNAMIC_UPDATE>`, :ref:`Mesh.ARRAY_FLAG_USE_8_BONE_WEIGHTS<class_Mesh_constant_ARRAY_FLAG_USE_8_BONE_WEIGHTS>`, or :ref:`Mesh.ARRAY_FLAG_USES_EMPTY_VERTEX_ARRAY<class_Mesh_constant_ARRAY_FLAG_USES_EMPTY_VERTEX_ARRAY>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:354
+msgid ":ref:`Array<class_Array>` **commit_to_arrays**\\ (\\ ) :ref:`🔗<class_SurfaceTool_method_commit_to_arrays>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:356
+msgid "Commits the data to the same format used by :ref:`ArrayMesh.add_surface_from_arrays()<class_ArrayMesh_method_add_surface_from_arrays>`, :ref:`ImporterMesh.add_surface()<class_ImporterMesh_method_add_surface>`, and :ref:`create_from_arrays()<class_SurfaceTool_method_create_from_arrays>`. This way you can further process the mesh data using the :ref:`ArrayMesh<class_ArrayMesh>` or :ref:`ImporterMesh<class_ImporterMesh>` APIs."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:366
+msgid "|void| **create_from**\\ (\\ existing\\: :ref:`Mesh<class_Mesh>`, surface\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SurfaceTool_method_create_from>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:368
+msgid "Creates a vertex array from an existing :ref:`Mesh<class_Mesh>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:378
+msgid "|void| **create_from_arrays**\\ (\\ arrays\\: :ref:`Array<class_Array>`, primitive_type\\: :ref:`PrimitiveType<enum_Mesh_PrimitiveType>` = 3\\ ) :ref:`🔗<class_SurfaceTool_method_create_from_arrays>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:380
+msgid "Creates this SurfaceTool from existing vertex arrays such as returned by :ref:`commit_to_arrays()<class_SurfaceTool_method_commit_to_arrays>`, :ref:`Mesh.surface_get_arrays()<class_Mesh_method_surface_get_arrays>`, :ref:`Mesh.surface_get_blend_shape_arrays()<class_Mesh_method_surface_get_blend_shape_arrays>`, :ref:`ImporterMesh.get_surface_arrays()<class_ImporterMesh_method_get_surface_arrays>`, and :ref:`ImporterMesh.get_surface_blend_shape_arrays()<class_ImporterMesh_method_get_surface_blend_shape_arrays>`. ``primitive_type`` controls the type of mesh data, defaulting to :ref:`Mesh.PRIMITIVE_TRIANGLES<class_Mesh_constant_PRIMITIVE_TRIANGLES>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:390
+msgid "|void| **create_from_blend_shape**\\ (\\ existing\\: :ref:`Mesh<class_Mesh>`, surface\\: :ref:`int<class_int>`, blend_shape\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_SurfaceTool_method_create_from_blend_shape>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:392
+msgid "Creates a vertex array from the specified blend shape of an existing :ref:`Mesh<class_Mesh>`. This can be used to extract a specific pose from a blend shape."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:402
+msgid "|void| **deindex**\\ (\\ ) :ref:`🔗<class_SurfaceTool_method_deindex>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:404
+msgid "Removes the index array by expanding the vertex array."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:414
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>` **generate_lod**\\ (\\ nd_threshold\\: :ref:`float<class_float>`, target_index_count\\: :ref:`int<class_int>` = 3\\ ) :ref:`🔗<class_SurfaceTool_method_generate_lod>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:416
+msgid "**Deprecated:** This method is unused internally, as it does not preserve normals or UVs. Consider using :ref:`ImporterMesh.generate_lods()<class_ImporterMesh_method_generate_lods>` instead."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:418
+msgid "Generates an LOD for a given ``nd_threshold`` in linear units (square root of quadric error metric), using at most ``target_index_count`` indices."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:428
+msgid "|void| **generate_normals**\\ (\\ flip\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_SurfaceTool_method_generate_normals>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:430
+msgid "Generates normals from vertices so you do not have to do it manually. If ``flip`` is ``true``, the resulting normals will be inverted. :ref:`generate_normals()<class_SurfaceTool_method_generate_normals>` should be called *after* generating geometry and *before* committing the mesh using :ref:`commit()<class_SurfaceTool_method_commit>` or :ref:`commit_to_arrays()<class_SurfaceTool_method_commit_to_arrays>`. For correct display of normal-mapped surfaces, you will also have to generate tangents using :ref:`generate_tangents()<class_SurfaceTool_method_generate_tangents>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:432
+msgid "\\ **Note:** :ref:`generate_normals()<class_SurfaceTool_method_generate_normals>` only works if the primitive type is set to :ref:`Mesh.PRIMITIVE_TRIANGLES<class_Mesh_constant_PRIMITIVE_TRIANGLES>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:434
+msgid "\\ **Note:** :ref:`generate_normals()<class_SurfaceTool_method_generate_normals>` takes smooth groups into account. To generate smooth normals, set the smooth group to a value greater than or equal to ``0`` using :ref:`set_smooth_group()<class_SurfaceTool_method_set_smooth_group>` or leave the smooth group at the default of ``0``. To generate flat normals, set the smooth group to ``-1`` using :ref:`set_smooth_group()<class_SurfaceTool_method_set_smooth_group>` prior to adding vertices."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:444
+msgid "|void| **generate_tangents**\\ (\\ ) :ref:`🔗<class_SurfaceTool_method_generate_tangents>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:446
+msgid "Generates a tangent vector for each vertex. Requires that each vertex already has UVs and normals set (see :ref:`generate_normals()<class_SurfaceTool_method_generate_normals>`)."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:456
+msgid ":ref:`AABB<class_AABB>` **get_aabb**\\ (\\ ) |const| :ref:`🔗<class_SurfaceTool_method_get_aabb>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:458
+msgid "Returns the axis-aligned bounding box of the vertex positions."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:468
+msgid ":ref:`CustomFormat<enum_SurfaceTool_CustomFormat>` **get_custom_format**\\ (\\ channel_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SurfaceTool_method_get_custom_format>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:470
+msgid "Returns the format for custom ``channel_index`` (currently up to 4). Returns :ref:`CUSTOM_MAX<class_SurfaceTool_constant_CUSTOM_MAX>` if this custom channel is unused."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:480
+msgid ":ref:`PrimitiveType<enum_Mesh_PrimitiveType>` **get_primitive_type**\\ (\\ ) |const| :ref:`🔗<class_SurfaceTool_method_get_primitive_type>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:482
+msgid "Returns the type of mesh geometry, such as :ref:`Mesh.PRIMITIVE_TRIANGLES<class_Mesh_constant_PRIMITIVE_TRIANGLES>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:492
+msgid ":ref:`SkinWeightCount<enum_SurfaceTool_SkinWeightCount>` **get_skin_weight_count**\\ (\\ ) |const| :ref:`🔗<class_SurfaceTool_method_get_skin_weight_count>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:494
+msgid "By default, returns :ref:`SKIN_4_WEIGHTS<class_SurfaceTool_constant_SKIN_4_WEIGHTS>` to indicate only 4 bone influences per vertex are used."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:496
+msgid "Returns :ref:`SKIN_8_WEIGHTS<class_SurfaceTool_constant_SKIN_8_WEIGHTS>` if up to 8 influences are used."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:498
+msgid "\\ **Note:** This function returns an enum, not the exact number of weights."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:508
+msgid "|void| **index**\\ (\\ ) :ref:`🔗<class_SurfaceTool_method_index>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:510
+msgid "Shrinks the vertex array by creating an index array. This can improve performance by avoiding vertex reuse."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:520
+msgid "|void| **optimize_indices_for_cache**\\ (\\ ) :ref:`🔗<class_SurfaceTool_method_optimize_indices_for_cache>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:522
+msgid "Optimizes triangle sorting for performance. Requires that :ref:`get_primitive_type()<class_SurfaceTool_method_get_primitive_type>` is :ref:`Mesh.PRIMITIVE_TRIANGLES<class_Mesh_constant_PRIMITIVE_TRIANGLES>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:532
+msgid "|void| **set_bones**\\ (\\ bones\\: :ref:`PackedInt32Array<class_PackedInt32Array>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_bones>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:534
+msgid "Specifies an array of bones to use for the *next* vertex. ``bones`` must contain 4 integers."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:544
+msgid "|void| **set_color**\\ (\\ color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_color>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:546
+msgid "Specifies a :ref:`Color<class_Color>` to use for the *next* vertex. If every vertex needs to have this information set and you fail to submit it for the first vertex, this information may not be used at all."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:548
+msgid "\\ **Note:** The material must have :ref:`BaseMaterial3D.vertex_color_use_as_albedo<class_BaseMaterial3D_property_vertex_color_use_as_albedo>` enabled for the vertex color to be visible."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:558
+msgid "|void| **set_custom**\\ (\\ channel_index\\: :ref:`int<class_int>`, custom_color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_custom>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:560
+msgid "Sets the custom value on this vertex for ``channel_index``."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:562
+msgid "\\ :ref:`set_custom_format()<class_SurfaceTool_method_set_custom_format>` must be called first for this ``channel_index``. Formats which are not RGBA will ignore other color channels."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:572
+msgid "|void| **set_custom_format**\\ (\\ channel_index\\: :ref:`int<class_int>`, format\\: :ref:`CustomFormat<enum_SurfaceTool_CustomFormat>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_custom_format>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:574
+msgid "Sets the color format for this custom ``channel_index``. Use :ref:`CUSTOM_MAX<class_SurfaceTool_constant_CUSTOM_MAX>` to disable."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:576
+msgid "Must be invoked after :ref:`begin()<class_SurfaceTool_method_begin>` and should be set before :ref:`commit()<class_SurfaceTool_method_commit>` or :ref:`commit_to_arrays()<class_SurfaceTool_method_commit_to_arrays>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:586
+msgid "|void| **set_material**\\ (\\ material\\: :ref:`Material<class_Material>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_material>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:588
+msgid "Sets :ref:`Material<class_Material>` to be used by the :ref:`Mesh<class_Mesh>` you are constructing."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:598
+msgid "|void| **set_normal**\\ (\\ normal\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_normal>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:600
+msgid "Specifies a normal to use for the *next* vertex. If every vertex needs to have this information set and you fail to submit it for the first vertex, this information may not be used at all."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:610
+msgid "|void| **set_skin_weight_count**\\ (\\ count\\: :ref:`SkinWeightCount<enum_SurfaceTool_SkinWeightCount>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_skin_weight_count>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:612
+msgid "Set to :ref:`SKIN_8_WEIGHTS<class_SurfaceTool_constant_SKIN_8_WEIGHTS>` to indicate that up to 8 bone influences per vertex may be used."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:614
+msgid "By default, only 4 bone influences are used (:ref:`SKIN_4_WEIGHTS<class_SurfaceTool_constant_SKIN_4_WEIGHTS>`)."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:616
+msgid "\\ **Note:** This function takes an enum, not the exact number of weights."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:626
+msgid "|void| **set_smooth_group**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_smooth_group>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:628
+msgid "Specifies the smooth group to use for the *next* vertex. If this is never called, all vertices will have the default smooth group of ``0`` and will be smoothed with adjacent vertices of the same group. To produce a mesh with flat normals, set the smooth group to ``-1``."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:630
+msgid "\\ **Note:** This function actually takes a ``uint32_t``, so C# users should use ``uint32.MaxValue`` instead of ``-1`` to produce a mesh with flat normals."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:640
+msgid "|void| **set_tangent**\\ (\\ tangent\\: :ref:`Plane<class_Plane>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_tangent>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:642
+msgid "Specifies a tangent to use for the *next* vertex. If every vertex needs to have this information set and you fail to submit it for the first vertex, this information may not be used at all."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:644
+msgid "\\ **Note:** Even though ``tangent`` is a :ref:`Plane<class_Plane>`, it does not directly represent the tangent plane. Its :ref:`Plane.x<class_Plane_property_x>`, :ref:`Plane.y<class_Plane_property_y>`, and :ref:`Plane.z<class_Plane_property_z>` represent the tangent vector and :ref:`Plane.d<class_Plane_property_d>` should be either ``-1`` or ``1``. See also :ref:`Mesh.ARRAY_TANGENT<class_Mesh_constant_ARRAY_TANGENT>`."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:654
+msgid "|void| **set_uv**\\ (\\ uv\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_uv>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:656
+msgid "Specifies a set of UV coordinates to use for the *next* vertex. If every vertex needs to have this information set and you fail to submit it for the first vertex, this information may not be used at all."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:666
+msgid "|void| **set_uv2**\\ (\\ uv2\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_uv2>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:668
+msgid "Specifies an optional second set of UV coordinates to use for the *next* vertex. If every vertex needs to have this information set and you fail to submit it for the first vertex, this information may not be used at all."
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:678
+msgid "|void| **set_weights**\\ (\\ weights\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>`\\ ) :ref:`🔗<class_SurfaceTool_method_set_weights>`"
+msgstr ""
+
+#: ../../classes/class_surfacetool.rst:680
+msgid "Specifies weight values to use for the *next* vertex. ``weights`` must contain 4 values. If every vertex needs to have this information set and you fail to submit it for the first vertex, this information may not be used at all."
+msgstr ""

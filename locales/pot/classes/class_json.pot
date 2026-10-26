@@ -1,0 +1,274 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_json.rst:11
+msgid "JSON"
+msgstr ""
+
+#: ../../classes/class_json.rst:13
+msgid "**Inherits:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:15
+msgid "Helper class for creating and parsing JSON data."
+msgstr ""
+
+#: ../../classes/class_json.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_json.rst:22
+msgid "The **JSON** class enables all data types to be converted to and from a JSON string. This is useful for serializing data, e.g. to save to a file or send over the network."
+msgstr ""
+
+#: ../../classes/class_json.rst:24
+msgid "\\ :ref:`stringify()<class_JSON_method_stringify>` is used to convert any data type into a JSON string."
+msgstr ""
+
+#: ../../classes/class_json.rst:26
+msgid "\\ :ref:`parse()<class_JSON_method_parse>` is used to convert any existing JSON data into a :ref:`Variant<class_Variant>` that can be used within Godot. If successfully parsed, use :ref:`data<class_JSON_property_data>` to retrieve the :ref:`Variant<class_Variant>`, and use :ref:`@GlobalScope.typeof()<class_@GlobalScope_method_typeof>` to check if the Variant's type is what you expect. JSON Objects are converted into a :ref:`Dictionary<class_Dictionary>`, but JSON data can be used to store :ref:`Array<class_Array>`\\ s, numbers, :ref:`String<class_String>`\\ s and even just a boolean."
+msgstr ""
+
+#: ../../classes/class_json.rst:46
+msgid "Alternatively, you can parse strings using the static :ref:`parse_string()<class_JSON_method_parse_string>` method, but it doesn't handle errors."
+msgstr ""
+
+#: ../../classes/class_json.rst:52
+msgid "\\ **Note:** Both parse methods do not fully comply with the JSON specification:"
+msgstr ""
+
+#: ../../classes/class_json.rst:54
+msgid "Trailing commas in arrays or objects are ignored, instead of causing a parser error."
+msgstr ""
+
+#: ../../classes/class_json.rst:56
+msgid "New line and tab characters are accepted in string literals, and are treated like their corresponding escape sequences ``\\n`` and ``\\t``."
+msgstr ""
+
+#: ../../classes/class_json.rst:58
+msgid "Numbers are parsed using :ref:`String.to_float()<class_String_method_to_float>` which is generally more lax than the JSON specification."
+msgstr ""
+
+#: ../../classes/class_json.rst:60
+msgid "Certain errors, such as invalid Unicode sequences, do not cause a parser error. Instead, the string is cleaned up and an error is logged to the console."
+msgstr ""
+
+#: ../../classes/class_json.rst:65
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_json.rst:71
+#: ../../classes/class_json.rst:83
+#: ../../classes/class_json.rst:93
+#: ../../classes/class_json.rst:97
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:71
+msgid ":ref:`data<class_JSON_property_data>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:71
+msgid "``null``"
+msgstr ""
+
+#: ../../classes/class_json.rst:77
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_json.rst:83
+msgid ":ref:`from_native<class_JSON_method_from_native>`\\ (\\ variant\\: :ref:`Variant<class_Variant>`, full_objects\\: :ref:`bool<class_bool>` = false\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_json.rst:85
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:85
+msgid ":ref:`get_error_line<class_JSON_method_get_error_line>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_json.rst:87
+#: ../../classes/class_json.rst:89
+#: ../../classes/class_json.rst:95
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:87
+msgid ":ref:`get_error_message<class_JSON_method_get_error_message>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_json.rst:89
+msgid ":ref:`get_parsed_text<class_JSON_method_get_parsed_text>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_json.rst:91
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:91
+msgid ":ref:`parse<class_JSON_method_parse>`\\ (\\ json_text\\: :ref:`String<class_String>`, keep_text\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_json.rst:93
+msgid ":ref:`parse_string<class_JSON_method_parse_string>`\\ (\\ json_string\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_json.rst:95
+msgid ":ref:`stringify<class_JSON_method_stringify>`\\ (\\ data\\: :ref:`Variant<class_Variant>`, indent\\: :ref:`String<class_String>` = \"\", sort_keys\\: :ref:`bool<class_bool>` = true, full_precision\\: :ref:`bool<class_bool>` = false\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_json.rst:97
+msgid ":ref:`to_native<class_JSON_method_to_native>`\\ (\\ json\\: :ref:`Variant<class_Variant>`, allow_objects\\: :ref:`bool<class_bool>` = false\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_json.rst:107
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_json.rst:113
+msgid ":ref:`Variant<class_Variant>` **data** = ``null`` :ref:`🔗<class_JSON_property_data>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:117
+msgid "|void| **set_data**\\ (\\ value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_json.rst:118
+msgid ":ref:`Variant<class_Variant>` **get_data**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_json.rst:120
+msgid "Contains the parsed JSON data in :ref:`Variant<class_Variant>` form."
+msgstr ""
+
+#: ../../classes/class_json.rst:129
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_json.rst:135
+msgid ":ref:`Variant<class_Variant>` **from_native**\\ (\\ variant\\: :ref:`Variant<class_Variant>`, full_objects\\: :ref:`bool<class_bool>` = false\\ ) |static| :ref:`🔗<class_JSON_method_from_native>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:137
+msgid "Converts a native engine type to a JSON-compliant value."
+msgstr ""
+
+#: ../../classes/class_json.rst:139
+msgid "By default, objects are ignored for security reasons, unless ``full_objects`` is ``true``."
+msgstr ""
+
+#: ../../classes/class_json.rst:141
+msgid "You can convert a native value to a JSON string like this:"
+msgstr ""
+
+#: ../../classes/class_json.rst:156
+msgid ":ref:`int<class_int>` **get_error_line**\\ (\\ ) |const| :ref:`🔗<class_JSON_method_get_error_line>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:158
+msgid "Returns ``0`` if the last call to :ref:`parse()<class_JSON_method_parse>` was successful, or the line number where the parse failed."
+msgstr ""
+
+#: ../../classes/class_json.rst:168
+msgid ":ref:`String<class_String>` **get_error_message**\\ (\\ ) |const| :ref:`🔗<class_JSON_method_get_error_message>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:170
+msgid "Returns an empty string if the last call to :ref:`parse()<class_JSON_method_parse>` was successful, or the error message if it failed."
+msgstr ""
+
+#: ../../classes/class_json.rst:180
+msgid ":ref:`String<class_String>` **get_parsed_text**\\ (\\ ) |const| :ref:`🔗<class_JSON_method_get_parsed_text>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:182
+msgid "Return the text parsed by :ref:`parse()<class_JSON_method_parse>` (requires passing ``keep_text`` to :ref:`parse()<class_JSON_method_parse>`)."
+msgstr ""
+
+#: ../../classes/class_json.rst:192
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **parse**\\ (\\ json_text\\: :ref:`String<class_String>`, keep_text\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_JSON_method_parse>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:194
+msgid "Attempts to parse the ``json_text`` provided."
+msgstr ""
+
+#: ../../classes/class_json.rst:196
+msgid "Returns an :ref:`Error<enum_@GlobalScope_Error>`. If the parse was successful, it returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` and the result can be retrieved using :ref:`data<class_JSON_property_data>`. If unsuccessful, use :ref:`get_error_line()<class_JSON_method_get_error_line>` and :ref:`get_error_message()<class_JSON_method_get_error_message>` to identify the source of the failure."
+msgstr ""
+
+#: ../../classes/class_json.rst:198
+msgid "Non-static variant of :ref:`parse_string()<class_JSON_method_parse_string>`, if you want custom error handling."
+msgstr ""
+
+#: ../../classes/class_json.rst:200
+msgid "The optional ``keep_text`` argument instructs the parser to keep a copy of the original text. This text can be obtained later by using the :ref:`get_parsed_text()<class_JSON_method_get_parsed_text>` function and is used when saving the resource (instead of generating new text from :ref:`data<class_JSON_property_data>`)."
+msgstr ""
+
+#: ../../classes/class_json.rst:210
+msgid ":ref:`Variant<class_Variant>` **parse_string**\\ (\\ json_string\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_JSON_method_parse_string>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:212
+msgid "Attempts to parse the ``json_string`` provided and returns the parsed data. Returns ``null`` if parse failed."
+msgstr ""
+
+#: ../../classes/class_json.rst:222
+msgid ":ref:`String<class_String>` **stringify**\\ (\\ data\\: :ref:`Variant<class_Variant>`, indent\\: :ref:`String<class_String>` = \"\", sort_keys\\: :ref:`bool<class_bool>` = true, full_precision\\: :ref:`bool<class_bool>` = false\\ ) |static| :ref:`🔗<class_JSON_method_stringify>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:224
+msgid "Converts a :ref:`Variant<class_Variant>` var to JSON text and returns the result. Useful for serializing data to store or send over the network."
+msgstr ""
+
+#: ../../classes/class_json.rst:226
+msgid "\\ **Note:** The JSON specification does not define integer or float types, but only a *number* type. Therefore, converting a Variant to JSON text will convert all numerical values to :ref:`float<class_float>` types."
+msgstr ""
+
+#: ../../classes/class_json.rst:228
+msgid "\\ **Note:** If ``full_precision`` is ``true``, when stringifying floats, the unreliable digits are stringified in addition to the reliable digits to guarantee exact decoding."
+msgstr ""
+
+#: ../../classes/class_json.rst:230
+msgid "The ``indent`` parameter controls if and how something is indented; its contents will be used where there should be an indent in the output. Even spaces like ``\"   \"`` will work. ``\\t`` and ``\\n`` can also be used for a tab indent, or to make a newline for each indent respectively."
+msgstr ""
+
+#: ../../classes/class_json.rst:232
+msgid "\\ **Warning:** Non-finite numbers are not supported in JSON. Any occurrences of :ref:`@GDScript.INF<class_@GDScript_constant_INF>` will be replaced with ``1e99999``, and negative :ref:`@GDScript.INF<class_@GDScript_constant_INF>` will be replaced with ``-1e99999``, but they will be interpreted correctly as infinity by most JSON parsers. :ref:`@GDScript.NAN<class_@GDScript_constant_NAN>` will be replaced with ``null``, and it will not be interpreted as NaN in JSON parsers. If you expect non-finite numbers, consider passing your data through :ref:`from_native()<class_JSON_method_from_native>` first."
+msgstr ""
+
+#: ../../classes/class_json.rst:234
+msgid "\\ **Example output:**\\"
+msgstr ""
+
+#: ../../classes/class_json.rst:281
+msgid ":ref:`Variant<class_Variant>` **to_native**\\ (\\ json\\: :ref:`Variant<class_Variant>`, allow_objects\\: :ref:`bool<class_bool>` = false\\ ) |static| :ref:`🔗<class_JSON_method_to_native>`"
+msgstr ""
+
+#: ../../classes/class_json.rst:283
+msgid "Converts a JSON-compliant value that was created with :ref:`from_native()<class_JSON_method_from_native>` back to native engine types."
+msgstr ""
+
+#: ../../classes/class_json.rst:285
+msgid "By default, objects are ignored for security reasons, unless ``allow_objects`` is ``true``."
+msgstr ""
+
+#: ../../classes/class_json.rst:287
+msgid "You can convert a JSON string back to a native value like this:"
+msgstr ""

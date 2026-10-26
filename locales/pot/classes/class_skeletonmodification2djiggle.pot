@@ -1,0 +1,528 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:11
+msgid "SkeletonModification2DJiggle"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:13
+msgid "**Experimental:** This class may be changed or removed in future versions."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:15
+msgid "**Inherits:** :ref:`SkeletonModification2D<class_SkeletonModification2D>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:17
+msgid "A modification that jiggles :ref:`Bone2D<class_Bone2D>` nodes as they move towards a target."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:24
+msgid "This modification moves a series of bones, typically called a bone chain, towards a target. What makes this modification special is that it calculates the velocity and acceleration for each bone in the bone chain, and runs a very light physics-like calculation using the inputted values. This allows the bones to overshoot the target and \"jiggle\" around. It can be configured to act more like a spring, or sway around like cloth might."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:26
+msgid "This modification is useful for adding additional motion to things like hair, the edges of clothing, and more. It has several settings to that allow control over how the joint moves when the target moves."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:28
+msgid "\\ **Note:** The Jiggle modifier has ``jiggle_joints``, which are the data objects that hold the data for each joint in the Jiggle chain. This is different from than :ref:`Bone2D<class_Bone2D>` nodes! Jiggle joints hold the data needed for each :ref:`Bone2D<class_Bone2D>` in the bone chain used by the Jiggle modification."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:33
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:39
+#: ../../classes/class_skeletonmodification2djiggle.rst:45
+#: ../../classes/class_skeletonmodification2djiggle.rst:47
+#: ../../classes/class_skeletonmodification2djiggle.rst:69
+#: ../../classes/class_skeletonmodification2djiggle.rst:73
+#: ../../classes/class_skeletonmodification2djiggle.rst:77
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:39
+msgid ":ref:`damping<class_SkeletonModification2DJiggle_property_damping>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:39
+#: ../../classes/class_skeletonmodification2djiggle.rst:45
+msgid "``0.75``"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:41
+#: ../../classes/class_skeletonmodification2djiggle.rst:71
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:41
+msgid ":ref:`gravity<class_SkeletonModification2DJiggle_property_gravity>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:41
+msgid "``Vector2(0, 6)``"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:43
+#: ../../classes/class_skeletonmodification2djiggle.rst:63
+#: ../../classes/class_skeletonmodification2djiggle.rst:67
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:43
+msgid ":ref:`jiggle_data_chain_length<class_SkeletonModification2DJiggle_property_jiggle_data_chain_length>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:43
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:45
+msgid ":ref:`mass<class_SkeletonModification2DJiggle_property_mass>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:47
+msgid ":ref:`stiffness<class_SkeletonModification2DJiggle_property_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:47
+msgid "``3.0``"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:49
+#: ../../classes/class_skeletonmodification2djiggle.rst:65
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:49
+msgid ":ref:`target_nodepath<class_SkeletonModification2DJiggle_property_target_nodepath>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:49
+msgid "``NodePath(\"\")``"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:51
+#: ../../classes/class_skeletonmodification2djiggle.rst:75
+#: ../../classes/class_skeletonmodification2djiggle.rst:79
+#: ../../classes/class_skeletonmodification2djiggle.rst:81
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:51
+msgid ":ref:`use_gravity<class_SkeletonModification2DJiggle_property_use_gravity>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:51
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:57
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:63
+msgid ":ref:`get_collision_mask<class_SkeletonModification2DJiggle_method_get_collision_mask>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:65
+msgid ":ref:`get_jiggle_joint_bone2d_node<class_SkeletonModification2DJiggle_method_get_jiggle_joint_bone2d_node>`\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:67
+msgid ":ref:`get_jiggle_joint_bone_index<class_SkeletonModification2DJiggle_method_get_jiggle_joint_bone_index>`\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:69
+msgid ":ref:`get_jiggle_joint_damping<class_SkeletonModification2DJiggle_method_get_jiggle_joint_damping>`\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:71
+msgid ":ref:`get_jiggle_joint_gravity<class_SkeletonModification2DJiggle_method_get_jiggle_joint_gravity>`\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:73
+msgid ":ref:`get_jiggle_joint_mass<class_SkeletonModification2DJiggle_method_get_jiggle_joint_mass>`\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:75
+msgid ":ref:`get_jiggle_joint_override<class_SkeletonModification2DJiggle_method_get_jiggle_joint_override>`\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:77
+msgid ":ref:`get_jiggle_joint_stiffness<class_SkeletonModification2DJiggle_method_get_jiggle_joint_stiffness>`\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:79
+msgid ":ref:`get_jiggle_joint_use_gravity<class_SkeletonModification2DJiggle_method_get_jiggle_joint_use_gravity>`\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:81
+msgid ":ref:`get_use_colliders<class_SkeletonModification2DJiggle_method_get_use_colliders>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:83
+#: ../../classes/class_skeletonmodification2djiggle.rst:85
+#: ../../classes/class_skeletonmodification2djiggle.rst:87
+#: ../../classes/class_skeletonmodification2djiggle.rst:89
+#: ../../classes/class_skeletonmodification2djiggle.rst:91
+#: ../../classes/class_skeletonmodification2djiggle.rst:93
+#: ../../classes/class_skeletonmodification2djiggle.rst:95
+#: ../../classes/class_skeletonmodification2djiggle.rst:97
+#: ../../classes/class_skeletonmodification2djiggle.rst:99
+#: ../../classes/class_skeletonmodification2djiggle.rst:101
+#: ../../classes/class_skeletonmodification2djiggle.rst:103
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:83
+msgid ":ref:`reset<class_SkeletonModification2DJiggle_method_reset>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:85
+msgid ":ref:`set_collision_mask<class_SkeletonModification2DJiggle_method_set_collision_mask>`\\ (\\ collision_mask\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:87
+msgid ":ref:`set_jiggle_joint_bone2d_node<class_SkeletonModification2DJiggle_method_set_jiggle_joint_bone2d_node>`\\ (\\ joint_idx\\: :ref:`int<class_int>`, bone2d_node\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:89
+msgid ":ref:`set_jiggle_joint_bone_index<class_SkeletonModification2DJiggle_method_set_jiggle_joint_bone_index>`\\ (\\ joint_idx\\: :ref:`int<class_int>`, bone_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:91
+msgid ":ref:`set_jiggle_joint_damping<class_SkeletonModification2DJiggle_method_set_jiggle_joint_damping>`\\ (\\ joint_idx\\: :ref:`int<class_int>`, damping\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:93
+msgid ":ref:`set_jiggle_joint_gravity<class_SkeletonModification2DJiggle_method_set_jiggle_joint_gravity>`\\ (\\ joint_idx\\: :ref:`int<class_int>`, gravity\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:95
+msgid ":ref:`set_jiggle_joint_mass<class_SkeletonModification2DJiggle_method_set_jiggle_joint_mass>`\\ (\\ joint_idx\\: :ref:`int<class_int>`, mass\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:97
+msgid ":ref:`set_jiggle_joint_override<class_SkeletonModification2DJiggle_method_set_jiggle_joint_override>`\\ (\\ joint_idx\\: :ref:`int<class_int>`, override\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:99
+msgid ":ref:`set_jiggle_joint_stiffness<class_SkeletonModification2DJiggle_method_set_jiggle_joint_stiffness>`\\ (\\ joint_idx\\: :ref:`int<class_int>`, stiffness\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:101
+msgid ":ref:`set_jiggle_joint_use_gravity<class_SkeletonModification2DJiggle_method_set_jiggle_joint_use_gravity>`\\ (\\ joint_idx\\: :ref:`int<class_int>`, use_gravity\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:103
+msgid ":ref:`set_use_colliders<class_SkeletonModification2DJiggle_method_set_use_colliders>`\\ (\\ use_colliders\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:113
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:119
+msgid ":ref:`float<class_float>` **damping** = ``0.75`` :ref:`🔗<class_SkeletonModification2DJiggle_property_damping>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:123
+msgid "|void| **set_damping**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:124
+msgid ":ref:`float<class_float>` **get_damping**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:126
+msgid "The default amount of damping applied to the Jiggle joints, if they are not overridden. Higher values lead to more of the calculated velocity being applied."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:136
+msgid ":ref:`Vector2<class_Vector2>` **gravity** = ``Vector2(0, 6)`` :ref:`🔗<class_SkeletonModification2DJiggle_property_gravity>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:140
+msgid "|void| **set_gravity**\\ (\\ value\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:141
+msgid ":ref:`Vector2<class_Vector2>` **get_gravity**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:143
+msgid "The default amount of gravity applied to the Jiggle joints, if they are not overridden."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:153
+msgid ":ref:`int<class_int>` **jiggle_data_chain_length** = ``0`` :ref:`🔗<class_SkeletonModification2DJiggle_property_jiggle_data_chain_length>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:157
+msgid "|void| **set_jiggle_data_chain_length**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:158
+msgid ":ref:`int<class_int>` **get_jiggle_data_chain_length**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:160
+msgid "The amount of Jiggle joints in the Jiggle modification."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:170
+msgid ":ref:`float<class_float>` **mass** = ``0.75`` :ref:`🔗<class_SkeletonModification2DJiggle_property_mass>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:174
+msgid "|void| **set_mass**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:175
+msgid ":ref:`float<class_float>` **get_mass**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:177
+msgid "The default amount of mass assigned to the Jiggle joints, if they are not overridden. Higher values lead to faster movements and more overshooting."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:187
+msgid ":ref:`float<class_float>` **stiffness** = ``3.0`` :ref:`🔗<class_SkeletonModification2DJiggle_property_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:191
+msgid "|void| **set_stiffness**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:192
+msgid ":ref:`float<class_float>` **get_stiffness**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:194
+msgid "The default amount of stiffness assigned to the Jiggle joints, if they are not overridden. Higher values act more like springs, quickly moving into the correct position."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:204
+msgid ":ref:`NodePath<class_NodePath>` **target_nodepath** = ``NodePath(\"\")`` :ref:`🔗<class_SkeletonModification2DJiggle_property_target_nodepath>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:208
+msgid "|void| **set_target_node**\\ (\\ value\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:209
+msgid ":ref:`NodePath<class_NodePath>` **get_target_node**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:211
+msgid "The NodePath to the node that is the target for the Jiggle modification. This node is what the Jiggle chain will attempt to rotate the bone chain to."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:221
+msgid ":ref:`bool<class_bool>` **use_gravity** = ``false`` :ref:`🔗<class_SkeletonModification2DJiggle_property_use_gravity>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:225
+msgid "|void| **set_use_gravity**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:226
+msgid ":ref:`bool<class_bool>` **get_use_gravity**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:228
+msgid "Whether the gravity vector, :ref:`gravity<class_SkeletonModification2DJiggle_property_gravity>`, should be applied to the Jiggle joints, assuming they are not overriding the default settings."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:237
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:243
+msgid ":ref:`int<class_int>` **get_collision_mask**\\ (\\ ) |const| :ref:`🔗<class_SkeletonModification2DJiggle_method_get_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:245
+msgid "Returns the collision mask used by the Jiggle modifier when collisions are enabled."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:255
+msgid ":ref:`NodePath<class_NodePath>` **get_jiggle_joint_bone2d_node**\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SkeletonModification2DJiggle_method_get_jiggle_joint_bone2d_node>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:257
+msgid "Returns the :ref:`Bone2D<class_Bone2D>` node assigned to the Jiggle joint at ``joint_idx``."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:267
+msgid ":ref:`int<class_int>` **get_jiggle_joint_bone_index**\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SkeletonModification2DJiggle_method_get_jiggle_joint_bone_index>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:269
+msgid "Returns the index of the :ref:`Bone2D<class_Bone2D>` node assigned to the Jiggle joint at ``joint_idx``."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:279
+msgid ":ref:`float<class_float>` **get_jiggle_joint_damping**\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SkeletonModification2DJiggle_method_get_jiggle_joint_damping>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:281
+msgid "Returns the amount of damping of the Jiggle joint at ``joint_idx``."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:291
+msgid ":ref:`Vector2<class_Vector2>` **get_jiggle_joint_gravity**\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SkeletonModification2DJiggle_method_get_jiggle_joint_gravity>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:293
+msgid "Returns a :ref:`Vector2<class_Vector2>` representing the amount of gravity the Jiggle joint at ``joint_idx`` is influenced by."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:303
+msgid ":ref:`float<class_float>` **get_jiggle_joint_mass**\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SkeletonModification2DJiggle_method_get_jiggle_joint_mass>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:305
+msgid "Returns the amount of mass of the jiggle joint at ``joint_idx``."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:315
+msgid ":ref:`bool<class_bool>` **get_jiggle_joint_override**\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SkeletonModification2DJiggle_method_get_jiggle_joint_override>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:317
+msgid "Returns a boolean that indicates whether the joint at ``joint_idx`` is overriding the default Jiggle joint data defined in the modification."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:327
+msgid ":ref:`float<class_float>` **get_jiggle_joint_stiffness**\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SkeletonModification2DJiggle_method_get_jiggle_joint_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:329
+msgid "Returns the stiffness of the Jiggle joint at ``joint_idx``."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:339
+msgid ":ref:`bool<class_bool>` **get_jiggle_joint_use_gravity**\\ (\\ joint_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SkeletonModification2DJiggle_method_get_jiggle_joint_use_gravity>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:341
+msgid "Returns a boolean that indicates whether the joint at ``joint_idx`` is using gravity or not."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:351
+msgid ":ref:`bool<class_bool>` **get_use_colliders**\\ (\\ ) |const| :ref:`🔗<class_SkeletonModification2DJiggle_method_get_use_colliders>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:353
+msgid "Returns whether the jiggle modifier is taking physics colliders into account when solving."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:363
+msgid "|void| **reset**\\ (\\ ) :ref:`🔗<class_SkeletonModification2DJiggle_method_reset>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:365
+msgid "Resets the internal jiggle simulation state to the current bone positions, clearing velocity, acceleration, and accumulated forces."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:375
+msgid "|void| **set_collision_mask**\\ (\\ collision_mask\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SkeletonModification2DJiggle_method_set_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:377
+msgid "Sets the collision mask that the Jiggle modifier will use when reacting to colliders, if the Jiggle modifier is set to take colliders into account."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:387
+msgid "|void| **set_jiggle_joint_bone2d_node**\\ (\\ joint_idx\\: :ref:`int<class_int>`, bone2d_node\\: :ref:`NodePath<class_NodePath>`\\ ) :ref:`🔗<class_SkeletonModification2DJiggle_method_set_jiggle_joint_bone2d_node>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:389
+msgid "Sets the :ref:`Bone2D<class_Bone2D>` node assigned to the Jiggle joint at ``joint_idx``."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:399
+msgid "|void| **set_jiggle_joint_bone_index**\\ (\\ joint_idx\\: :ref:`int<class_int>`, bone_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SkeletonModification2DJiggle_method_set_jiggle_joint_bone_index>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:401
+msgid "Sets the bone index, ``bone_idx``, of the Jiggle joint at ``joint_idx``. When possible, this will also update the ``bone2d_node`` of the Jiggle joint based on data provided by the linked skeleton."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:411
+msgid "|void| **set_jiggle_joint_damping**\\ (\\ joint_idx\\: :ref:`int<class_int>`, damping\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SkeletonModification2DJiggle_method_set_jiggle_joint_damping>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:413
+msgid "Sets the amount of damping of the Jiggle joint at ``joint_idx``."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:423
+msgid "|void| **set_jiggle_joint_gravity**\\ (\\ joint_idx\\: :ref:`int<class_int>`, gravity\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_SkeletonModification2DJiggle_method_set_jiggle_joint_gravity>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:425
+msgid "Sets the gravity vector of the Jiggle joint at ``joint_idx``."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:435
+msgid "|void| **set_jiggle_joint_mass**\\ (\\ joint_idx\\: :ref:`int<class_int>`, mass\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SkeletonModification2DJiggle_method_set_jiggle_joint_mass>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:437
+msgid "Sets the of mass of the Jiggle joint at ``joint_idx``."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:447
+msgid "|void| **set_jiggle_joint_override**\\ (\\ joint_idx\\: :ref:`int<class_int>`, override\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_SkeletonModification2DJiggle_method_set_jiggle_joint_override>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:449
+msgid "Sets whether the Jiggle joint at ``joint_idx`` should override the default Jiggle joint settings. Setting this to ``true`` will make the joint use its own settings rather than the default ones attached to the modification."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:459
+msgid "|void| **set_jiggle_joint_stiffness**\\ (\\ joint_idx\\: :ref:`int<class_int>`, stiffness\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SkeletonModification2DJiggle_method_set_jiggle_joint_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:461
+msgid "Sets the of stiffness of the Jiggle joint at ``joint_idx``."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:471
+msgid "|void| **set_jiggle_joint_use_gravity**\\ (\\ joint_idx\\: :ref:`int<class_int>`, use_gravity\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_SkeletonModification2DJiggle_method_set_jiggle_joint_use_gravity>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:473
+msgid "Sets whether the Jiggle joint at ``joint_idx`` should use gravity."
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:483
+msgid "|void| **set_use_colliders**\\ (\\ use_colliders\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_SkeletonModification2DJiggle_method_set_use_colliders>`"
+msgstr ""
+
+#: ../../classes/class_skeletonmodification2djiggle.rst:485
+msgid "If ``true``, the Jiggle modifier will take colliders into account, keeping them from entering into these collision objects."
+msgstr ""

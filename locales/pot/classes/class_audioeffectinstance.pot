@@ -1,0 +1,101 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_audioeffectinstance.rst:11
+msgid "AudioEffectInstance"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:15
+msgid "**Inherited By:** :ref:`AudioEffectSpectrumAnalyzerInstance<class_AudioEffectSpectrumAnalyzerInstance>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:17
+msgid "Manipulates the audio it receives for a given effect."
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:24
+msgid "An audio effect instance manipulates the audio it receives for a given effect. This instance is automatically created by an :ref:`AudioEffect<class_AudioEffect>` when it is added to a bus, and should usually not be created directly. If necessary, it can be fetched at run-time with :ref:`AudioServer.get_bus_effect_instance()<class_AudioServer_method_get_bus_effect_instance>`."
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:31
+msgid ":doc:`Audio buses <../tutorials/audio/audio_buses>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:33
+msgid ":doc:`Audio effects <../tutorials/audio/audio_effects>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:38
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:44
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:44
+msgid ":ref:`_process<class_AudioEffectInstance_private_method__process>`\\ (\\ src_buffer\\: ``const void*``, r_dst_buffer\\: ``AudioFrame*``, frame_count\\: :ref:`int<class_int>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:46
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:46
+msgid ":ref:`_process_silence<class_AudioEffectInstance_private_method__process_silence>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:56
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:62
+msgid "|void| **_process**\\ (\\ src_buffer\\: ``const void*``, r_dst_buffer\\: ``AudioFrame*``, frame_count\\: :ref:`int<class_int>`\\ ) |virtual| |required| :ref:`🔗<class_AudioEffectInstance_private_method__process>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:64
+msgid "Called by the :ref:`AudioServer<class_AudioServer>` to process this effect. When :ref:`_process_silence()<class_AudioEffectInstance_private_method__process_silence>` is not overridden or it returns ``false``, this method is called only when the bus is active."
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:66
+msgid "\\ **Note:** It is not useful to override this method in GDScript or C#. Only GDExtension can take advantage of it."
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:76
+msgid ":ref:`bool<class_bool>` **_process_silence**\\ (\\ ) |virtual| |const| :ref:`🔗<class_AudioEffectInstance_private_method__process_silence>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:78
+msgid "Override this method to customize the processing behavior of this effect instance."
+msgstr ""
+
+#: ../../classes/class_audioeffectinstance.rst:80
+msgid "Should return ``true`` to force the :ref:`AudioServer<class_AudioServer>` to always call :ref:`_process()<class_AudioEffectInstance_private_method__process>`, even if the bus has been muted or cannot otherwise be heard."
+msgstr ""

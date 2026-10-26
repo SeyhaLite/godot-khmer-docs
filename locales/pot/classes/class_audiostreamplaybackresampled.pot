@@ -1,0 +1,97 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:11
+msgid "AudioStreamPlaybackResampled"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:13
+msgid "**Inherits:** :ref:`AudioStreamPlayback<class_AudioStreamPlayback>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:15
+msgid "**Inherited By:** :ref:`AudioStreamGeneratorPlayback<class_AudioStreamGeneratorPlayback>`, :ref:`AudioStreamPlaybackOggVorbis<class_AudioStreamPlaybackOggVorbis>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:17
+msgid "Playback class used for resampled :ref:`AudioStream<class_AudioStream>`\\ s."
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:24
+msgid "Playback class used to mix an :ref:`AudioStream<class_AudioStream>`'s audio samples to :ref:`AudioServer.get_mix_rate()<class_AudioServer_method_get_mix_rate>` using cubic interpolation."
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:29
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:35
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:35
+msgid ":ref:`_get_stream_sampling_rate<class_AudioStreamPlaybackResampled_private_method__get_stream_sampling_rate>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:37
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:37
+msgid ":ref:`_mix_resampled<class_AudioStreamPlaybackResampled_private_method__mix_resampled>`\\ (\\ dst_buffer\\: ``AudioFrame*``, frame_count\\: :ref:`int<class_int>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:39
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:39
+msgid ":ref:`begin_resample<class_AudioStreamPlaybackResampled_method_begin_resample>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:49
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:55
+msgid ":ref:`float<class_float>` **_get_stream_sampling_rate**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_AudioStreamPlaybackResampled_private_method__get_stream_sampling_rate>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:57
+msgid "Returns an :ref:`AudioStream<class_AudioStream>`'s sample rate, in Hz. Used to perform resampling."
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:67
+msgid ":ref:`int<class_int>` **_mix_resampled**\\ (\\ dst_buffer\\: ``AudioFrame*``, frame_count\\: :ref:`int<class_int>`\\ ) |virtual| |required| :ref:`🔗<class_AudioStreamPlaybackResampled_private_method__mix_resampled>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:69
+msgid "Called by :ref:`begin_resample()<class_AudioStreamPlaybackResampled_method_begin_resample>` to mix an :ref:`AudioStream<class_AudioStream>` to :ref:`AudioServer.get_mix_rate()<class_AudioServer_method_get_mix_rate>`. Uses :ref:`_get_stream_sampling_rate()<class_AudioStreamPlaybackResampled_private_method__get_stream_sampling_rate>` as the source sample rate. Returns the number of mixed frames."
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:79
+msgid "|void| **begin_resample**\\ (\\ ) :ref:`🔗<class_AudioStreamPlaybackResampled_method_begin_resample>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamplaybackresampled.rst:81
+msgid "Called when an :ref:`AudioStream<class_AudioStream>` is played. Clears the cubic interpolation history and starts mixing by calling :ref:`_mix_resampled()<class_AudioStreamPlaybackResampled_private_method__mix_resampled>`."
+msgstr ""

@@ -1,0 +1,317 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editorinspector.rst:11
+msgid "EditorInspector"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:13
+msgid "**Inherits:** :ref:`ScrollContainer<class_ScrollContainer>` **<** :ref:`Container<class_Container>` **<** :ref:`Control<class_Control>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:15
+msgid "A control used to edit properties of an object."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:22
+msgid "This is the control that implements property editing in the editor's Settings dialogs, the Inspector dock, etc. To get the **EditorInspector** used in the editor's Inspector dock, use :ref:`EditorInterface.get_inspector()<class_EditorInterface_method_get_inspector>`."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:24
+msgid "\\ **EditorInspector** will show properties in the same order as the array returned by :ref:`Object.get_property_list()<class_Object_method_get_property_list>`."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:26
+msgid "If a property's name is path-like (i.e. if it contains forward slashes), **EditorInspector** will create nested sections for \"directories\" along the path. For example, if a property is named ``highlighting/gdscript/node_path_color``, it will be shown as \"Node Path Color\" inside the \"GDScript\" section nested inside the \"Highlighting\" section."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:28
+msgid "If a property has :ref:`@GlobalScope.PROPERTY_USAGE_GROUP<class_@GlobalScope_constant_PROPERTY_USAGE_GROUP>` usage, it will group subsequent properties whose name starts with the property's hint string. The group ends when a property does not start with that hint string or when a new group starts. An empty group name effectively ends the current group. **EditorInspector** will create a top-level section for each group. For example, if a property with group usage is named ``Collide With`` and its hint string is ``collide_with_``, a subsequent ``collide_with_area`` property will be shown as \"Area\" inside the \"Collide With\" section. There is also a special case: when the hint string contains the name of a property, that property is grouped too. This is mainly to help grouping properties like ``font``, ``font_color`` and ``font_size`` (using the hint string ``font_``)."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:30
+msgid "If a property has :ref:`@GlobalScope.PROPERTY_USAGE_SUBGROUP<class_@GlobalScope_constant_PROPERTY_USAGE_SUBGROUP>` usage, a subgroup will be created in the same way as a group, and a second-level section will be created for each subgroup."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:32
+msgid "\\ **Note:** Unlike sections created from path-like property names, **EditorInspector** won't capitalize the name for sections created from groups. So properties with group usage usually use capitalized names instead of snake_cased names."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:37
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:43
+#: ../../classes/class_editorinspector.rst:47
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:43
+msgid "draw_focus_border"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:43
+msgid "``true`` (overrides :ref:`ScrollContainer<class_ScrollContainer_property_draw_focus_border>`)"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:45
+msgid ":ref:`FocusMode<enum_Control_FocusMode>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:45
+msgid "focus_mode"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:45
+msgid "``2`` (overrides :ref:`Control<class_Control_property_focus_mode>`)"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:47
+msgid "follow_focus"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:47
+msgid "``true`` (overrides :ref:`ScrollContainer<class_ScrollContainer_property_follow_focus>`)"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:49
+msgid ":ref:`ScrollMode<enum_ScrollContainer_ScrollMode>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:49
+msgid "horizontal_scroll_mode"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:49
+msgid "``0`` (overrides :ref:`ScrollContainer<class_ScrollContainer_property_horizontal_scroll_mode>`)"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:55
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:61
+#: ../../classes/class_editorinspector.rst:65
+#: ../../classes/class_editorinspector.rst:67
+#: ../../classes/class_editorinspector.rst:69
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:61
+msgid ":ref:`collapse_all_folding<class_EditorInspector_method_collapse_all_folding>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:63
+msgid ":ref:`EditorInspector<class_EditorInspector>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:63
+msgid ":ref:`create_default_inspector<class_EditorInspector_method_create_default_inspector>`\\ (\\ filter_line_edit\\: :ref:`LineEdit<class_LineEdit>` = null\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:65
+msgid ":ref:`edit<class_EditorInspector_method_edit>`\\ (\\ object\\: :ref:`Object<class_Object>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:67
+msgid ":ref:`expand_all_folding<class_EditorInspector_method_expand_all_folding>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:69
+msgid ":ref:`expand_revertable<class_EditorInspector_method_expand_revertable>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:71
+msgid ":ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:71
+msgid ":ref:`get_edited_object<class_EditorInspector_method_get_edited_object>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:73
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:73
+msgid ":ref:`get_selected_path<class_EditorInspector_method_get_selected_path>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:75
+msgid ":ref:`EditorProperty<class_EditorProperty>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:75
+msgid ":ref:`instantiate_property_editor<class_EditorInspector_method_instantiate_property_editor>`\\ (\\ object\\: :ref:`Object<class_Object>`, type\\: :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>`, path\\: :ref:`String<class_String>`, hint\\: :ref:`PropertyHint<enum_@GlobalScope_PropertyHint>`, hint_text\\: :ref:`String<class_String>`, usage\\: :ref:`int<class_int>`, wide\\: :ref:`bool<class_bool>` = false\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:85
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:91
+msgid "**edited_object_changed**\\ (\\ ) :ref:`🔗<class_EditorInspector_signal_edited_object_changed>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:93
+msgid "Emitted when the object being edited by the inspector has changed."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:103
+msgid "**object_id_selected**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_EditorInspector_signal_object_id_selected>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:105
+msgid "Emitted when the Edit button of an :ref:`Object<class_Object>` has been pressed in the inspector. This is mainly used in the remote scene tree Inspector."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:115
+msgid "**property_deleted**\\ (\\ property\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorInspector_signal_property_deleted>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:117
+msgid "Emitted when a property is removed from the inspector."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:127
+msgid "**property_edited**\\ (\\ property\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorInspector_signal_property_edited>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:129
+msgid "Emitted when a property is edited in the inspector."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:139
+msgid "**property_keyed**\\ (\\ property\\: :ref:`String<class_String>`, value\\: :ref:`Variant<class_Variant>`, advance\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_EditorInspector_signal_property_keyed>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:141
+msgid "Emitted when a property is keyed in the inspector. Properties can be keyed by clicking the \"key\" icon next to a property when the Animation panel is toggled."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:151
+msgid "**property_selected**\\ (\\ property\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorInspector_signal_property_selected>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:153
+msgid "Emitted when a property is selected in the inspector."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:163
+msgid "**property_toggled**\\ (\\ property\\: :ref:`String<class_String>`, checked\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_EditorInspector_signal_property_toggled>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:165
+msgid "Emitted when a boolean property is toggled in the inspector."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:167
+msgid "\\ **Note:** This signal is never emitted if the internal ``autoclear`` property enabled. Since this property is always enabled in the editor inspector, this signal is never emitted by the editor itself."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:177
+msgid "**resource_selected**\\ (\\ resource\\: :ref:`Resource<class_Resource>`, path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorInspector_signal_resource_selected>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:179
+msgid "Emitted when a resource is selected in the inspector."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:189
+msgid "**restart_requested**\\ (\\ ) :ref:`🔗<class_EditorInspector_signal_restart_requested>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:191
+msgid "Emitted when a property that requires a restart to be applied is edited in the inspector. This is only used in the Project Settings and Editor Settings."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:200
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:206
+msgid "|void| **collapse_all_folding**\\ (\\ ) :ref:`🔗<class_EditorInspector_method_collapse_all_folding>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:208
+msgid "Collapses all foldable sections."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:218
+msgid ":ref:`EditorInspector<class_EditorInspector>` **create_default_inspector**\\ (\\ filter_line_edit\\: :ref:`LineEdit<class_LineEdit>` = null\\ ) |static| :ref:`🔗<class_EditorInspector_method_create_default_inspector>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:220
+msgid "Creates an inspector with the same configuration as the one used in the editor's Inspector dock. When passing a :ref:`LineEdit<class_LineEdit>` into ``filter_line_edit``, the inspector will filter its properties based on :ref:`LineEdit.text<class_LineEdit_property_text>` whenever :ref:`LineEdit.text_changed<class_LineEdit_signal_text_changed>` is emitted."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:230
+msgid "|void| **edit**\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) :ref:`🔗<class_EditorInspector_method_edit>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:232
+msgid "Shows the properties of the given ``object`` in this inspector for editing. To clear the inspector, call this method with ``null``."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:234
+msgid "\\ **Note:** If you want to edit an object in the editor's main inspector, use the ``edit_*`` methods in :ref:`EditorInterface<class_EditorInterface>` instead."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:244
+msgid "|void| **expand_all_folding**\\ (\\ ) :ref:`🔗<class_EditorInspector_method_expand_all_folding>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:246
+msgid "Expands all foldable sections."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:256
+msgid "|void| **expand_revertable**\\ (\\ ) :ref:`🔗<class_EditorInspector_method_expand_revertable>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:258
+msgid "Expands only the foldable sections that contain a revertable (i.e. non-default) property."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:268
+msgid ":ref:`Object<class_Object>` **get_edited_object**\\ (\\ ) :ref:`🔗<class_EditorInspector_method_get_edited_object>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:270
+msgid "Returns the object currently selected in this inspector."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:280
+msgid ":ref:`String<class_String>` **get_selected_path**\\ (\\ ) |const| :ref:`🔗<class_EditorInspector_method_get_selected_path>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:282
+msgid "Gets the path of the currently selected property."
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:292
+msgid ":ref:`EditorProperty<class_EditorProperty>` **instantiate_property_editor**\\ (\\ object\\: :ref:`Object<class_Object>`, type\\: :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>`, path\\: :ref:`String<class_String>`, hint\\: :ref:`PropertyHint<enum_@GlobalScope_PropertyHint>`, hint_text\\: :ref:`String<class_String>`, usage\\: :ref:`int<class_int>`, wide\\: :ref:`bool<class_bool>` = false\\ ) |static| :ref:`🔗<class_EditorInspector_method_instantiate_property_editor>`"
+msgstr ""
+
+#: ../../classes/class_editorinspector.rst:294
+msgid "Creates a property editor that can be used by plugin UI to edit the specified property of an ``object``."
+msgstr ""

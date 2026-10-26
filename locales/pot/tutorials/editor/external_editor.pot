@@ -1,0 +1,247 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/editor/external_editor.rst:4
+msgid "Using an external text editor"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:6
+msgid "This page explains how to code using an external text editor."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:10
+msgid "To code C# in an external editor, see :ref:`the C# guide to configure an external editor <doc_c_sharp_setup_external_editor>`."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:13
+msgid "Godot can be used with an external text editor, such as Sublime Text or Visual Studio Code. Browse to the relevant editor settings: **Editor > Editor Settings > Text Editor > External**"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:17
+msgid "Text Editor > External section of the Editor Settings"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:21
+msgid "**Text Editor > External** section of the Editor Settings"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:23
+msgid "There are two text fields: the executable path and command-line flags. The flags allow you to integrate the editor with Godot, passing it the file path to open and other relevant arguments. Godot will replace the following placeholders in the flags string:"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:29
+msgid "Field in Exec Flags"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:29
+msgid "Is replaced with"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:31
+msgid "``{project}``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:31
+msgid "The absolute path to the project directory"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:33
+msgid "``{file}``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:33
+msgid "The absolute path to the file"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:35
+msgid "``{col}``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:35
+msgid "The column number of the error"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:37
+msgid "``{line}``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:37
+msgid "The line number of the error"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:40
+msgid "Some example **Exec Flags** for various editors include:"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:43
+msgid "Editor"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:43
+msgid "Exec Flags"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:45
+msgid "Geany/Kate"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:45
+msgid "``{file} --line {line} --column {col}``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:47
+msgid "Atom"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:47
+msgid "``{file}:{line}``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:49
+msgid "JetBrains Rider"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:49
+msgid "``{project} --line {line} {file}``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:51
+#: ../../tutorials/editor/external_editor.rst:109
+msgid "Visual Studio Code"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:51
+msgid "``{project} --goto {file}:{line}:{col}``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:53
+msgid "Vim (gVim)"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:53
+msgid "``\"+call cursor({line}, {col})\" {file}``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:55
+#: ../../tutorials/editor/external_editor.rst:136
+msgid "Emacs"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:55
+msgid "``emacs +{line}:{col} {file}``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:57
+msgid "Sublime Text/Zed"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:57
+msgid "``{project} {file}:{line}:{col}``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:59
+msgid "Visual Studio*"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:59
+msgid "``/edit \"{file}\"``"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:62
+msgid "\\*: Arguments are not automatically detected, so you must fill them in manually."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:64
+msgid "Since Godot 4.5, **Exec Flags** are automatically detected for all editors listed above (unless denoted with an asterisk). You don't need to paste them from this page for it to work, unless your editor has an executable name not recognized automatically (e.g. a fork of an editor listed here)."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:71
+msgid "For Visual Studio Code on Windows, you will have to point to the ``code.cmd`` file."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:74
+msgid "For Emacs, you can call ``emacsclient`` instead of ``emacs`` if you use the server mode."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:77
+msgid "For Visual Studio, you will have to open the solution file ``.sln`` manually to get access to the IDE features. Additionally, it will not go to a specific line."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:81
+msgid "Automatically reloading your changes"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:82
+msgid "To have the Godot Editor automatically reload any script that has been changed by an external text editor, enable **Editor > Editor Settings > Text Editor > Behavior > Auto Reload Scripts on External Change**."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:86
+msgid "Using External Editor in Debugger"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:88
+msgid "Using external editor in debugger is determined by a separate option in settings. For details, see :ref:`Script editor debug tools and options <doc_debugger_tools_and_options>`."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:92
+msgid "Official editor plugins"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:94
+msgid "We have official plugins for the following code editors:"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:96
+msgid "`Visual Studio Code <https://github.com/godotengine/godot-vscode-plugin>`_"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:97
+msgid "`Emacs <https://github.com/godotengine/emacs-gdscript-mode>`_"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:100
+msgid "LSP/DAP support"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:102
+msgid "Godot supports the `Language Server Protocol <https://microsoft.github.io/language-server-protocol/>`_ (**LSP**) for code completion and the `Debug Adapter Protocol <https://microsoft.github.io/debug-adapter-protocol/>`_ (**DAP**) for debugging. You can check the `LSP client list <https://microsoft.github.io/language-server-protocol/implementors/tools/>`_ and `DAP client list <https://microsoft.github.io/debug-adapter-protocol/implementors/tools/>`_ to find if your editor supports them. If this is the case, you should be able to take advantage of these features without the need of a custom plugin."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:104
+msgid "To use these protocols, a Godot instance must be running on your current project. You should then configure your editor to communicate to the running adapter ports in Godot, which by default are ``6005`` for **LSP**, and ``6006`` for **DAP**. You can change these ports and other settings in the **Editor Settings**, under the **Network > Language Server** and **Network > Debug Adapter** sections respectively."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:106
+msgid "Below are some configuration steps for specific editors:"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:111
+msgid "You need to install the official `Visual Studio Code plugin <https://github.com/godotengine/godot-vscode-plugin>`_."
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:113
+msgid "For **LSP**, follow `these instructions <https://github.com/godotengine/godot-vscode-plugin#gdscript_lsp_server_port>`_ to change the default LSP port. The connection status can be checked on the status bar:"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:117
+msgid "For **DAP**, specify the ``debugServer`` property in your ``launch.json`` file:"
+msgstr ""
+
+#: ../../tutorials/editor/external_editor.rst:138
+msgid "Check the official instructions to configure `LSP <https://github.com/godotengine/emacs-gdscript-mode#auto-completion-with-the-language-server-protocol-lsp>`_, and `DAP <https://github.com/godotengine/emacs-gdscript-mode#using-the-debugger>`_."
+msgstr ""

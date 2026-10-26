@@ -1,0 +1,800 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/rendering/renderers.rst:4
+msgid "Overview of renderers"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:8
+msgid "This page gives an overview of Godot's renderers, focusing on the differences between their rendering features. For more technical details on the renderers, see :ref:`doc_internal_rendering_architecture`."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:13
+msgid "Introduction"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:15
+msgid "Godot 4 includes three renderers:"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:17
+msgid "**Forward+**. The most advanced renderer, suited for desktop platforms only. Used by default on desktop platforms. This renderer uses **Vulkan**, **Direct3D 12**, or **Metal** as the rendering driver, and it uses the **RenderingDevice** backend."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:20
+msgid "**Mobile**. Fewer features, but renders simple scenes faster. Suited for mobile and desktop platforms. Used by default on mobile platforms. This renderer uses **Vulkan**, **Direct3D 12**, or **Metal** as the rendering driver, and it uses the **RenderingDevice** backend."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:24
+msgid "**Compatibility**, sometimes called **GL Compatibility**. The least advanced renderer, suited for low-end desktop and mobile platforms. Used by default on the web platform. This renderer uses **OpenGL** as the rendering driver."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:29
+msgid "Renderers, rendering drivers, and RenderingDevice"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:31
+msgid "Diagram of rendering layers. The Compatibility renderer runs on the OpenGL\n"
+"driver. The Forward+ and Mobile renderers run on RenderingDevice, which can use\n"
+"Vulkan, Direct3D 12, or Metal as a rendering driver."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:37
+msgid "Godot's rendering abstraction layers."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:39
+msgid "The *renderer*, or *rendering method*, determines which features are available. Most of the time, this is the only thing you need to think about. Godot's renderers are **Forward+**, **Mobile**, and **Compatibility**."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:43
+msgid "The *rendering driver* tells the GPU what to do, using a graphics API. Godot can use the **OpenGL**, **Vulkan**, **Direct3D 12**, and **Metal** rendering drivers. Not every GPU supports every rendering driver, and therefore not every GPU supports all renderers. Vulkan, Direct3D 12, and Metal are modern, low-level graphics APIs, and require newer hardware. OpenGL is an older graphics API that runs on most hardware."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:49
+msgid "RenderingDevice is a *rendering backend*, an abstraction layer between the renderer and the rendering driver. It is used by the Forward+ and Mobile renderers, and these renderers are sometimes called \"RenderingDevice-based renderers\"."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:54
+msgid "Choosing a renderer"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:56
+msgid "Choosing a renderer is a complex question, and depends on your hardware and the which platforms you are developing for. As a starting point:"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:59
+msgid "Choose **Forward+** if:"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:61
+msgid "You are developing for desktop."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:62
+#: ../../tutorials/rendering/renderers.rst:70
+msgid "You have relatively new hardware which supports Vulkan, Direct3D 12, or Metal."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:63
+#: ../../tutorials/rendering/renderers.rst:71
+msgid "You are developing a 3D game."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:64
+msgid "You want to use the most advanced rendering features."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:66
+msgid "Choose **Mobile** if:"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:68
+msgid "You are developing for newer mobile devices, desktop XR, standalone XR, or desktop."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:72
+msgid "You want to use advanced rendering features, subject to the limitations of mobile hardware."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:75
+msgid "Choose **Compatibility** if:"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:77
+msgid "You are developing for older mobile devices, or older desktop devices. The Compatibility renderer supports the widest range of hardware."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:79
+msgid "You are developing for web. In this case, Compatibility is the only choice."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:80
+msgid "You have older hardware which does not support Vulkan. In this case, Compatibility is the only choice."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:82
+msgid "You are developing a 2D game, or a 3D game which does not need advanced rendering features."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:84
+msgid "You want the best performance possible on all devices and don't need advanced rendering features."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:87
+msgid "Keep in mind every game is unique, and this is only a starting point. For example, you might choose to use the Compatibility renderer even though you have the latest GPU, so you can support the widest range of hardware. Or you might want to use the Forward+ renderer for a 2D game, so you can use advanced features like compute shaders."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:93
+msgid "Switching between renderers"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:95
+msgid "In the editor, you can always switch between renderers by clicking on the renderer name in the upper-right corner of the editor."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:98
+msgid "Switching between renderers may require some manual tweaks to your scene, lighting, and environment, since each renderer is different. In general, switching between the Mobile and Forward+ renderers will require fewer adjustments than switching between the Compatibility renderer and the Forward+ or Mobile renderers."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:103
+msgid "Since Godot 4.4, when using Forward+ or Mobile, if Vulkan is not supported, the engine will fall back to Direct3D 12 and vice versa. If the attempted fallback driver is not supported either, the engine will then fall back to Compatibility when the RenderingDevice backend is not supported. This allows the project to run anyway, but it may look different than the intended appearance due to the more limited renderer. This behavior can be disabled in the project settings by unchecking :ref:`Rendering > Rendering Device > Fallback to OpenGL 3<class_ProjectSettings_property_rendering/rendering_device/fallback_to_opengl3>`."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:112
+msgid "Feature comparison"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:114
+msgid "This is not a complete list of the features of each renderer. If a feature is not listed here, it is available in all renderers, though it may be much faster on some renderers. For a list of *all* features in Godot, see :ref:`doc_list_of_features`."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:118
+msgid "Hardware with RenderingDevice support is hardware which can run Vulkan, Direct3D 12, or Metal."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:122
+msgid "Overall comparison"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:129
+#: ../../tutorials/rendering/renderers.rst:197
+#: ../../tutorials/rendering/renderers.rst:229
+#: ../../tutorials/rendering/renderers.rst:257
+#: ../../tutorials/rendering/renderers.rst:294
+#: ../../tutorials/rendering/renderers.rst:320
+#: ../../tutorials/rendering/renderers.rst:332
+#: ../../tutorials/rendering/renderers.rst:350
+msgid "Feature"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:129
+#: ../../tutorials/rendering/renderers.rst:197
+#: ../../tutorials/rendering/renderers.rst:229
+#: ../../tutorials/rendering/renderers.rst:257
+#: ../../tutorials/rendering/renderers.rst:294
+#: ../../tutorials/rendering/renderers.rst:320
+#: ../../tutorials/rendering/renderers.rst:332
+#: ../../tutorials/rendering/renderers.rst:350
+msgid "Compatibility"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:129
+#: ../../tutorials/rendering/renderers.rst:151
+#: ../../tutorials/rendering/renderers.rst:197
+#: ../../tutorials/rendering/renderers.rst:229
+#: ../../tutorials/rendering/renderers.rst:257
+#: ../../tutorials/rendering/renderers.rst:294
+#: ../../tutorials/rendering/renderers.rst:320
+#: ../../tutorials/rendering/renderers.rst:332
+#: ../../tutorials/rendering/renderers.rst:350
+msgid "Mobile"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:129
+#: ../../tutorials/rendering/renderers.rst:197
+#: ../../tutorials/rendering/renderers.rst:229
+#: ../../tutorials/rendering/renderers.rst:257
+#: ../../tutorials/rendering/renderers.rst:294
+#: ../../tutorials/rendering/renderers.rst:320
+#: ../../tutorials/rendering/renderers.rst:332
+#: ../../tutorials/rendering/renderers.rst:350
+msgid "Forward+"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:131
+msgid "**Required** **hardware**"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:131
+msgid "Older or low-end."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:131
+msgid "Newer or high-end. Requires Vulkan, Direct3D 12, or Metal support."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:135
+msgid "Runs on new hardware"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:135
+#: ../../tutorials/rendering/renderers.rst:137
+#: ../../tutorials/rendering/renderers.rst:140
+#: ../../tutorials/rendering/renderers.rst:149
+#: ../../tutorials/rendering/renderers.rst:159
+#: ../../tutorials/rendering/renderers.rst:161
+#: ../../tutorials/rendering/renderers.rst:165
+#: ../../tutorials/rendering/renderers.rst:169
+#: ../../tutorials/rendering/renderers.rst:172
+msgid "✔️ Yes."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:137
+msgid "Runs on old and low-end hardware"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:137
+msgid "✔️ Yes, but slower than Compatibility."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:137
+msgid "✔️ Yes, but slowest of all renderers."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:140
+msgid "Runs on hardware without RenderingDevice support"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:140
+#: ../../tutorials/rendering/renderers.rst:159
+#: ../../tutorials/rendering/renderers.rst:175
+msgid "❌ No."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:145
+msgid "**Target platforms**"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:145
+msgid "Mobile, low-end desktop, web."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:145
+msgid "Mobile, desktop."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:145
+msgid "Desktop."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:149
+msgid "Desktop"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:151
+msgid "✔️ Yes (low-end)."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:151
+msgid "✔️ Yes (high-end)."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:151
+#: ../../tutorials/rendering/renderers.rst:155
+msgid "⚠️ Supported, but poorly optimized. Use Mobile or Compatibility instead."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:155
+msgid "XR"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:155
+msgid "⚠️ Supported, but not recommended. Use Mobile instead."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:155
+msgid "✔️ Yes. Recommended for desktop and standalone headsets."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:159
+msgid "Web"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:161
+msgid "2D Games"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:161
+msgid "✔️ Yes, but Compatibility is usually good enough for 2D."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:165
+msgid "3D Games"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:167
+msgid "**Feature set**"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:167
+msgid "2D and core 3D features."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:167
+msgid "Most rendering features."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:167
+msgid "All rendering features."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:169
+msgid "2D rendering features"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:172
+msgid "Core 3D rendering features"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:175
+msgid "Advanced rendering features"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:175
+msgid "⚠️ Yes, limited by mobile hardware."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:175
+msgid "✔️ Yes. All rendering features are supported."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:178
+msgid "New features"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:178
+msgid "⚠️ Some new rendering features are added to Compatibility. Features are added after Mobile and Forward+."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:178
+msgid "✔️ Most new rendering features are added to Mobile. Mobile usually gets new features as Forward+ does."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:178
+msgid "✔️ All new features are added to Forward+. As the focus of new development, Forward+ gets features first."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:184
+msgid "Rendering cost"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:184
+msgid "Low base cost, but high scaling cost."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:184
+msgid "Medium base cost, and medium scaling cost."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:184
+msgid "Highest base cost, and low scaling cost."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:187
+msgid "Rendering driver"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:187
+msgid "OpenGL."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:187
+msgid "Vulkan, Direct3D 12, or Metal."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:192
+msgid "Lights and shadows"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:194
+msgid "See :ref:`doc_lights_and_shadows` for more information."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:199
+msgid "Lighting approach"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:199
+msgid "Forward single-pass. Lights with shadows use a multi-pass approach and less accurate blending."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:199
+msgid "Forward single-pass."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:199
+msgid "Clustered forward."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:204
+msgid "Maximum OmniLights"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:204
+#: ../../tutorials/rendering/renderers.rst:207
+msgid "8 per mesh. Can be increased."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:204
+#: ../../tutorials/rendering/renderers.rst:207
+msgid "8 per mesh, 256 per view."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:204
+#: ../../tutorials/rendering/renderers.rst:207
+msgid "512 per cluster. Can be increased."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:207
+msgid "Maximum SpotLights"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:210
+msgid "Maximum DirectionalLights"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:210
+msgid "8"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:213
+msgid "PCSS for OmniLight and SpotLight"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:213
+#: ../../tutorials/rendering/renderers.rst:216
+#: ../../tutorials/rendering/renderers.rst:219
+#: ../../tutorials/rendering/renderers.rst:240
+#: ../../tutorials/rendering/renderers.rst:243
+#: ../../tutorials/rendering/renderers.rst:246
+#: ../../tutorials/rendering/renderers.rst:261
+#: ../../tutorials/rendering/renderers.rst:265
+#: ../../tutorials/rendering/renderers.rst:267
+#: ../../tutorials/rendering/renderers.rst:270
+#: ../../tutorials/rendering/renderers.rst:273
+#: ../../tutorials/rendering/renderers.rst:284
+#: ../../tutorials/rendering/renderers.rst:298
+#: ../../tutorials/rendering/renderers.rst:300
+#: ../../tutorials/rendering/renderers.rst:302
+#: ../../tutorials/rendering/renderers.rst:304
+#: ../../tutorials/rendering/renderers.rst:306
+#: ../../tutorials/rendering/renderers.rst:310
+#: ../../tutorials/rendering/renderers.rst:322
+#: ../../tutorials/rendering/renderers.rst:339
+#: ../../tutorials/rendering/renderers.rst:341
+#: ../../tutorials/rendering/renderers.rst:360
+#: ../../tutorials/rendering/renderers.rst:363
+#: ../../tutorials/rendering/renderers.rst:366
+#: ../../tutorials/rendering/renderers.rst:368
+#: ../../tutorials/rendering/renderers.rst:370
+#: ../../tutorials/rendering/renderers.rst:372
+#: ../../tutorials/rendering/renderers.rst:374
+#: ../../tutorials/rendering/renderers.rst:377
+#: ../../tutorials/rendering/renderers.rst:379
+#: ../../tutorials/rendering/renderers.rst:381
+msgid "❌ Not supported."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:213
+#: ../../tutorials/rendering/renderers.rst:216
+#: ../../tutorials/rendering/renderers.rst:219
+#: ../../tutorials/rendering/renderers.rst:234
+#: ../../tutorials/rendering/renderers.rst:240
+#: ../../tutorials/rendering/renderers.rst:243
+#: ../../tutorials/rendering/renderers.rst:246
+#: ../../tutorials/rendering/renderers.rst:259
+#: ../../tutorials/rendering/renderers.rst:261
+#: ../../tutorials/rendering/renderers.rst:263
+#: ../../tutorials/rendering/renderers.rst:265
+#: ../../tutorials/rendering/renderers.rst:267
+#: ../../tutorials/rendering/renderers.rst:270
+#: ../../tutorials/rendering/renderers.rst:273
+#: ../../tutorials/rendering/renderers.rst:277
+#: ../../tutorials/rendering/renderers.rst:279
+#: ../../tutorials/rendering/renderers.rst:281
+#: ../../tutorials/rendering/renderers.rst:284
+#: ../../tutorials/rendering/renderers.rst:296
+#: ../../tutorials/rendering/renderers.rst:298
+#: ../../tutorials/rendering/renderers.rst:300
+#: ../../tutorials/rendering/renderers.rst:302
+#: ../../tutorials/rendering/renderers.rst:304
+#: ../../tutorials/rendering/renderers.rst:306
+#: ../../tutorials/rendering/renderers.rst:308
+#: ../../tutorials/rendering/renderers.rst:310
+#: ../../tutorials/rendering/renderers.rst:322
+#: ../../tutorials/rendering/renderers.rst:334
+#: ../../tutorials/rendering/renderers.rst:336
+#: ../../tutorials/rendering/renderers.rst:339
+#: ../../tutorials/rendering/renderers.rst:341
+#: ../../tutorials/rendering/renderers.rst:360
+#: ../../tutorials/rendering/renderers.rst:363
+#: ../../tutorials/rendering/renderers.rst:366
+#: ../../tutorials/rendering/renderers.rst:368
+#: ../../tutorials/rendering/renderers.rst:370
+#: ../../tutorials/rendering/renderers.rst:372
+#: ../../tutorials/rendering/renderers.rst:374
+#: ../../tutorials/rendering/renderers.rst:377
+#: ../../tutorials/rendering/renderers.rst:379
+#: ../../tutorials/rendering/renderers.rst:381
+msgid "✔️ Supported."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:216
+msgid "PCSS for DirectionalLight"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:219
+msgid "Light projector textures"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:224
+msgid "Global Illumination"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:226
+msgid "See :ref:`doc_introduction_to_global_illumination` for more information."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:231
+msgid "ReflectionProbe"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:231
+msgid "✔️ Supported, 2 per mesh."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:231
+msgid "✔️ Supported, 8 per mesh."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:231
+msgid "✔️ Supported, unlimited."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:234
+msgid "LightmapGI"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:234
+msgid "⚠️ Rendering of baked lightmaps is supported. Baking requires hardware with RenderingDevice support."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:240
+msgid "VoxelGI"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:243
+#: ../../tutorials/rendering/renderers.rst:270
+msgid "Screen-Space Indirect Lighting (SSIL)"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:246
+#: ../../tutorials/rendering/renderers.rst:273
+msgid "Signed Distance Field Global Illumination (SDFGI)"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:252
+msgid "Environment and post-processing"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:254
+msgid "See :ref:`doc_environment_and_post_processing` for more information."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:259
+msgid "Fog (Depth and Height)"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:261
+msgid "Volumetric Fog"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:263
+msgid "Tonemapping"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:265
+msgid "Screen-Space Reflections"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:267
+msgid "Screen-Space Ambient Occlusion (SSAO)"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:277
+msgid "Glow"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:279
+msgid "Adjustments"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:281
+msgid "Custom post-processing with fullscreen quad"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:284
+msgid "Custom post-processing with CompositorEffects"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:289
+msgid "Antialiasing"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:291
+msgid "See :ref:`doc_3d_antialiasing` for more information."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:296
+msgid "MSAA 3D"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:298
+msgid "MSAA 2D"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:300
+msgid "TAA"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:302
+msgid "FSR2"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:304
+msgid "FXAA"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:306
+msgid "SMAA"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:308
+msgid "SSAA"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:310
+msgid "Screen-space roughness limiter"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:315
+msgid "StandardMaterial features"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:317
+msgid "See :ref:`doc_standard_material_3d` for more information."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:322
+msgid "Sub-surface scattering"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:327
+msgid "Shader features"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:329
+msgid "See :ref:`doc_shading_reference` for more information."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:334
+msgid "Screen texture"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:336
+msgid "Depth texture"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:339
+msgid "Normal/Roughness buffer"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:341
+msgid "Compute shaders"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:341
+msgid "⚠️ Supported, but comes with a performance penalty on older devices."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:347
+msgid "Other features"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:352
+msgid "Color precision"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:352
+msgid "RGBA8. Low dynamic range, medium precision."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:352
+msgid "RGB10A2. Medium dynamic range, low precision. RGBA16F if HDR 2D is enabled."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:352
+msgid "RGBA16F. High dynamic range, good precision."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:357
+msgid "Depth precision"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:357
+msgid "24-bit without reverse Z. Medium precision."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:357
+msgid "24-bit with reverse Z. Medium precision."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:357
+msgid "32-bit with reverse Z. Good precision."
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:360
+msgid "Debanding"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:363
+msgid "Variable rate shading"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:366
+msgid "Decals"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:368
+msgid "Particle trails"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:370
+msgid "Particle SDF collision"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:372
+msgid "Depth of field blur"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:374
+msgid "Adaptive and Mailbox VSync modes"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:377
+msgid "2D HDR Viewport"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:379
+msgid "HDR output"
+msgstr ""
+
+#: ../../tutorials/rendering/renderers.rst:381
+msgid "RenderingDevice access"
+msgstr ""

@@ -1,0 +1,151 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:11
+msgid "ResourceImporterCSVTranslation"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:13
+msgid "**Inherits:** :ref:`ResourceImporter<class_ResourceImporter>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:15
+msgid "Imports comma-separated values as :ref:`Translation<class_Translation>`\\ s."
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:22
+msgid "Comma-separated values are a plain text table storage format. The format's simplicity makes it easy to edit in any text editor or spreadsheet software. This makes it a common choice for game localization."
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:24
+msgid "In the CSV file used for translation, the first column contains string identifiers, and the first row serves as the header. The first column's header can be any value. The remaining headers indicate the locale for that column. Columns whose headers begin with an underscore (``_``) will be ignored."
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:26
+msgid "\\ **Example CSV file:**\\"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:36
+msgid "Although keys in the first column typically use uppercase string identifiers, it is not uncommon to directly use strings appearing in the game as keys. To avoid string ambiguity, you can use a special ``?context`` column to specify the context to use with :ref:`Object.tr()<class_Object_method_tr>`."
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:44
+msgid "To set the plural form of a string to use with :ref:`Object.tr_n()<class_Object_method_tr_n>`, add a special ``?plural`` column. After setting the plural form of the source string in this column, you can add additional rows to provide translations for more plural forms. The first column and all special columns in these plural form rows must be empty."
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:46
+msgid "Godot includes built-in plural rules for some languages. You can also customize them using a special ``?pluralrule`` row. See `GNU gettext <https://www.gnu.org/software/gettext/manual/html_node/Plural-forms.html>`__ for examples and more info."
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:59
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:61
+msgid ":doc:`Importing translations <../tutorials/assets_pipeline/importing_translations>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:66
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:72
+#: ../../classes/class_resourceimportercsvtranslation.rst:74
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:72
+msgid ":ref:`compress<class_ResourceImporterCSVTranslation_property_compress>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:72
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:74
+msgid ":ref:`delimiter<class_ResourceImporterCSVTranslation_property_delimiter>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:74
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:76
+#: ../../classes/class_resourceimportercsvtranslation.rst:78
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:76
+msgid ":ref:`unescape_keys<class_ResourceImporterCSVTranslation_property_unescape_keys>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:76
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:78
+msgid ":ref:`unescape_translations<class_ResourceImporterCSVTranslation_property_unescape_translations>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:78
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:88
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:94
+msgid ":ref:`int<class_int>` **compress** = ``1`` :ref:`🔗<class_ResourceImporterCSVTranslation_property_compress>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:96
+msgid "**Disabled**: Creates a :ref:`Translation<class_Translation>`."
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:98
+msgid "**Auto**: Creates an :ref:`OptimizedTranslation<class_OptimizedTranslation>` when possible. This makes the resulting file smaller at the cost of a small CPU overhead. Falls back to :ref:`Translation<class_Translation>` for translations with context or plural forms."
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:108
+msgid ":ref:`int<class_int>` **delimiter** = ``0`` :ref:`🔗<class_ResourceImporterCSVTranslation_property_delimiter>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:110
+msgid "The delimiter to use in the CSV file. The default value matches the common CSV convention. Tab-separated values are sometimes called TSV files."
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:120
+msgid ":ref:`bool<class_bool>` **unescape_keys** = ``false`` :ref:`🔗<class_ResourceImporterCSVTranslation_property_unescape_keys>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:122
+msgid "If ``true``, message keys in the CSV file are unescaped using :ref:`String.c_unescape()<class_String_method_c_unescape>` during the import process."
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:132
+msgid ":ref:`bool<class_bool>` **unescape_translations** = ``true`` :ref:`🔗<class_ResourceImporterCSVTranslation_property_unescape_translations>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportercsvtranslation.rst:134
+msgid "If ``true``, message translations in the CSV file are unescaped using :ref:`String.c_unescape()<class_String_method_c_unescape>` during the import process."
+msgstr ""

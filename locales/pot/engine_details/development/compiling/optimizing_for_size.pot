@@ -1,0 +1,424 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:4
+msgid "Optimizing a build for size"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:9
+msgid "Rationale"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:11
+msgid "Sometimes, it is desired to optimize a build for size rather than speed. This means not compiling unused functions from the engine, as well as using specific compiler flags to aid on decreasing build size. Common situations include creating builds for mobile and Web platforms."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:16
+msgid "This tutorial aims to give an overview on different methods to create a smaller binary. Before continuing, it is recommended to read the previous tutorials on compiling Godot for each platform."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:20
+msgid "The options below are listed from the most important (greatest size savings) to the least important (lowest size savings)."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:24
+msgid "Stripping binaries"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:26
+msgid "**Space savings:** Very high"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:27
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:56
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:78
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:123
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:160
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:178
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:225
+msgid "**Difficulty:** Easy"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:28
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:57
+msgid "**Performed in official builds:** Yes"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:30
+msgid "If you build Windows (MinGW), Linux or macOS binaries from source, remember to strip debug symbols from binaries by installing the ``strip`` package from your distribution then running:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:38
+msgid "On Windows, ``strip.exe`` is included in most MinGW toolchain setups."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:40
+msgid "This will reduce the size of compiled binaries by a factor between 5× and 10×. The downside is that crash backtraces will no longer provide accurate information (which is useful for troubleshooting the cause of a crash). :ref:`C++ profilers <doc_using_cpp_profilers>` will also no longer be able to display function names (this does not affect the built-in GDScript profiler)."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:48
+msgid "The above command will not work on Windows binaries compiled with MSVC and platforms such as Android and Web. Instead, pass ``debug_symbols=no`` on the SCons command line when compiling."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:53
+msgid "Compiling with link-time optimization"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:55
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:77
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:122
+msgid "**Space savings:** High"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:59
+msgid "Enabling link-time optimization produces more efficient binaries, both in terms of performance and file size. It works by eliminating duplicate template functions and unused code. It can currently be used with the GCC and MSVC compilers:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:68
+msgid "Linking becomes much slower and more RAM-consuming with this option, so it should be used only for release builds. You need to have at least 8 GB of RAM available for successful linking with LTO enabled. Since the operating system and programs will take up some RAM, in practice, you need 12 GB of RAM installed in your system (preferably 16 GB) to compile Godot with LTO enabled."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:75
+msgid "Optimizing for size instead of speed"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:79
+msgid "**Performed in official builds:** Yes, but only for web builds"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:81
+msgid "It is possible to compile Godot using size optimizations (instead of speed). To enable this, set the ``optimize`` flag to ``size``:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:88
+msgid "Some platforms such as WebAssembly already use this mode by default."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:90
+msgid "Godot 4.5 introduced the ``size_extra`` option, which can further reduce size."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:97
+msgid "Detecting used features from the current project and disabling unused features"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:99
+msgid "**Space savings:** Moderate to high depending on project"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:100
+msgid "**Difficulty:** Easy to medium depending on project"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:101
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:124
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:161
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:179
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:226
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:258
+msgid "**Performed in official builds:** No"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:103
+msgid "Godot features an :ref:`doc_engine_compilation_configuration_editor` tool that can detect the features used in the current project and create a build profile. Once saved, this build profile can then be passed to SCons when compiling custom export templates:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:111
+msgid "Note that for certain projects, the feature detection may be too aggressive and disable features that are actually needed at runtime. This can occur if certain features are used in a way that their usage cannot be detected statically (such as a script being procedurally created and run at runtime)."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:116
+msgid "More specific features can be disabled by following the sections below, but remember that many of them are automatically detected by the engine compilation configuration detector."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:120
+msgid "Disabling advanced text server"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:126
+msgid "By default, Godot uses an advanced text server with the support for the following features:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:129
+msgid "Right-to-left typesetting and complex scripts, required to write languages such as Arabic and Hebrew."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:131
+msgid "Font ligatures and OpenType features (such as small capitals, fractions and slashed zero)."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:134
+msgid "Godot provides a fallback text server that isn't compiled by default. This text server can be used as a lightweight alternative to the default advanced text server:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:142
+msgid "If you only intend on supporting Latin, Greek and Cyrillic-based languages in your project, the fallback text server should suffice."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:145
+msgid "This fallback text server can also process large amounts of text more quickly than the advanced text server. This makes the fallback text server a good fit for mobile/web projects."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:151
+msgid "Remember to always pass ``module_text_server_fb_enabled=yes`` when using ``module_text_server_adv_enabled=no``. Otherwise, the compiled binary won't contain any text server, which means no text will be displayed at all when running the project."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:157
+msgid "Disabling 3D"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:159
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:177
+msgid "**Space savings:** Moderate"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:163
+msgid "For 2D games, having the whole 3D engine available usually makes no sense. Because of this, there is a build flag to disable it:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:170
+msgid "Tools must be disabled in order to use this flag, as the editor is not designed to operate without 3D support. Without it, the binary size can be reduced by about 15%."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:175
+msgid "Disabling advanced GUI objects"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:181
+msgid "Most small games don't require complex GUI controls such as Tree, ItemList, TextEdit or GraphEdit. They can be disabled using a build flag:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:188
+msgid "This is everything that will be disabled:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:190
+msgid ":ref:`class_AcceptDialog`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:191
+msgid ":ref:`class_CharFXTransform`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:192
+msgid ":ref:`class_CodeEdit`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:193
+msgid ":ref:`class_CodeHighlighter`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:194
+msgid ":ref:`class_ColorPicker`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:195
+msgid ":ref:`class_ColorPickerButton`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:196
+msgid ":ref:`class_ConfirmationDialog`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:197
+msgid ":ref:`class_FileDialog`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:198
+msgid ":ref:`class_FoldableContainer`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:199
+msgid ":ref:`class_FoldableGroup`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:200
+msgid ":ref:`class_GraphEdit`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:201
+msgid ":ref:`class_GraphElement`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:202
+msgid ":ref:`class_GraphFrame`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:203
+msgid ":ref:`class_GraphNode`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:204
+msgid ":ref:`class_HSplitContainer`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:205
+msgid ":ref:`class_MenuBar`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:206
+msgid ":ref:`class_MenuButton`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:207
+msgid ":ref:`class_OptionButton`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:208
+msgid ":ref:`class_PopupMenu` (will make all popup menus unavailable in code for classes that use them, like :ref:`class_LineEdit`, even though those classes are still available)"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:210
+msgid ":ref:`class_RichTextEffect`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:211
+msgid ":ref:`class_RichTextLabel`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:212
+msgid ":ref:`class_SpinBox`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:213
+msgid ":ref:`class_SplitContainer`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:214
+msgid ":ref:`class_SubViewportContainer`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:215
+msgid ":ref:`class_SyntaxHighlighter`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:216
+msgid ":ref:`class_TextEdit`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:217
+msgid ":ref:`class_Tree`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:218
+msgid ":ref:`class_TreeItem`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:219
+msgid ":ref:`class_VSplitContainer`"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:222
+msgid "Disabling physics engines"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:224
+msgid "**Space savings:** Low to moderate"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:228
+msgid "If your 3D project uses Jolt Physics, you can disable GodotPhysics3D at compile-time as it will never be used:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:235
+msgid "Inversely, if your 3D project uses GodotPhysics3D, you can disable Jolt Physics at compile-time:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:241
+msgid "If your project uses 3D rendering but not physics (or 2D rendering but not physics), you can also disable 2D or 3D physics entirely. Most 3D projects can take advantage of this, as they don't make use of 2D physics:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:254
+msgid "Disabling unwanted modules"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:256
+msgid "**Space savings:** Very low to moderate depending on modules"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:257
+msgid "**Difficulty:** Medium to hard depending on modules"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:260
+msgid "A lot of Godot's functions are offered as modules. You can see a list of modules with the following command:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:267
+msgid "The list of modules that can be disabled will appear, together with all build options. If you are working on a simple 2D game, you could disable a lot of them:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:275
+msgid "If this proves not to work for your use case, you should review the list of modules and see which ones you actually still need for your game (e.g. you might want to keep networking-related modules, regex support, ``mp3``/``ogg``/``vorbis`` to play music, or ``theora`` to play videos)."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:280
+msgid "Alternatively, you can supply a list of disabled modules by creating ``custom.py`` at the root of the source, with the contents similar to the following:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:284
+msgid "custom.py"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:330
+msgid ":ref:`doc_overriding_build_options`."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:333
+msgid "Optimizing the distribution of your project"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:336
+msgid "Desktop"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:340
+msgid "This section is only relevant when distributing the files on a desktop platform that doesn't perform its own compression or packing. As such, this advice is relevant when you distribute ZIP archives on itch.io or GitHub Releases."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:345
+msgid "Platforms like Steam already apply their own compression scheme, so you don't need to create a ZIP archive to distribute files in the first place."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:348
+msgid "As an aside, you can look into optimizing the distribution of your project itself. This can be done even without recompiling the export template."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:351
+msgid "`7-Zip <https://7-zip.org/>`__ can be used to create ZIP archives that are more efficient than usual, while remaining compatible with every ZIP extractor (including Windows' own built-in extractor). ZIP size reduction in a large project can reach dozens of megabytes compared to a typical ZIP compressor, although average savings are in the 1-5 MB range. Creating this ZIP archive will take longer than usual, but it will extract just as fast as any other ZIP archive."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:359
+msgid "When using the 7-Zip GUI, this is done by creating a ZIP archive with the Ultra compression mode. When using the command line, this is done using the following command:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:368
+msgid "Web"
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:370
+msgid "Enabling gzip or Brotli compression for all file types from the web export (especially the ``.wasm`` and ``.pck``) can reduce the download size significantly, leading to faster loading times, especially on slow connections."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:374
+msgid "Creating precompressed gzip or Brotli files with a high compression level can be even more efficient, as long as the web server is configured to serve those files when they exist. When supported, Brotli should be preferred over gzip as it has a greater potential for file size reduction."
+msgstr ""
+
+#: ../../engine_details/development/compiling/optimizing_for_size.rst:379
+msgid "See :ref:`doc_exporting_for_web_serving_the_files` for instructions."
+msgstr ""

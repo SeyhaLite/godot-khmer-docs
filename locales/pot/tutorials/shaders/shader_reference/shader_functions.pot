@@ -1,0 +1,4566 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:4
+msgid "Built-in shader functions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:6
+msgid "Godot supports a large number of built-in shader functions, conforming roughly to the GLSL ES 3.0 specification."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:10
+msgid "The following type aliases only used in documentation to reduce repetitive function declarations. They can each refer to any of several actual types."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:14
+msgid "alias"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:14
+msgid "actual types"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:14
+msgid "glsl documentation alias"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:16
+msgid "vec_type"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:16
+msgid "float, vec2, vec3, or vec4"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:16
+msgid "genType"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:18
+msgid "vec_int_type"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:18
+msgid "int, ivec2, ivec3, or ivec4"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:18
+msgid "genIType"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:20
+msgid "vec_uint_type"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:20
+msgid "uint, uvec2, uvec3, or uvec4"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:20
+msgid "genUType"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:22
+msgid "vec_bool_type"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:22
+msgid "bool, bvec2, bvec3, or bvec4"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:22
+msgid "genBType"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:24
+msgid "mat_type"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:24
+msgid "mat2, mat3, or mat4"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:24
+msgid "mat"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:26
+msgid "gvec4_type"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:26
+msgid "vec4, ivec4, or uvec4"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:26
+msgid "gvec4"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:28
+msgid "gsampler2D"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:28
+msgid "sampler2D, isampler2D, or uSampler2D"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:30
+msgid "gsampler2DArray"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:30
+msgid "sampler2DArray, isampler2DArray, or uSampler2DArray"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:32
+msgid "gsampler3D"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:32
+msgid "sampler3D, isampler3D, or uSampler3D"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:35
+msgid "If any of these are specified for multiple parameters, they must all be the same type unless otherwise noted."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:40
+msgid "Many functions that accept one or more vectors or matrices perform the described function on each component of the vector/matrix. Some examples:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:48
+msgid "Operation"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:48
+msgid "Equivalent Scalar Operation"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:50
+msgid "``sqrt(vec2(4, 64))``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:50
+msgid "``vec2(sqrt(4), sqrt(64))``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:52
+msgid "``min(vec2(3, 4), 1)``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:52
+msgid "``vec2(min(3, 1), min(4, 1))``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:54
+msgid "``min(vec3(1, 2, 3),vec3(5, 1, 3))``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:54
+msgid "``vec3(min(1, 5), min(2, 1), min(3, 3))``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:56
+msgid "``pow(vec3(3, 8, 5 ), 2)``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:56
+msgid "``vec3(pow(3, 2), pow(8, 2), pow(5, 2))``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:58
+msgid "``pow(vec3(3, 8, 5), vec3(1, 2, 4))``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:58
+msgid "``vec3(pow(3, 1), pow(8, 2), pow(5, 4))``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:61
+msgid "The `GLSL Language Specification <http://www.opengl.org/registry/doc/GLSLangSpec.4.30.6.pdf>`_ says under section 5.10 Vector and Matrix Operations:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:63
+msgid "With a few exceptions, operations are component-wise. Usually, when an operator operates on a vector or matrix, it is operating independently on each component of the vector or matrix, in a component-wise fashion. [...] The exceptions are matrix multiplied by vector, vector multiplied by matrix, and matrix multiplied by matrix. These do not operate component-wise, but rather perform the correct linear algebraic multiply."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:69
+msgid "These function descriptions are adapted and modified from `official OpenGL documentation <https://registry.khronos.org/OpenGL-Refpages/gl4/>`__ originally published by Khronos Group under the `Open Publication License <https://opencontent.org/openpub>`__. Each function description links to the corresponding official OpenGL documentation. Modification history for this page can be found on `GitHub <https://github.com/godotengine/godot-docs/blob/master/tutorials/shaders/shader_reference/shader_functions.rst>`__."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:86
+msgid "Trigonometric functions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:93
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:515
+msgid "Return Type"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:93
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:515
+msgid "Function"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:93
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:515
+msgid "Description / Return value"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:95
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:97
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:99
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:101
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:103
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:105
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:107
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:112
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:114
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:116
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:118
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:120
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:122
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:517
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:519
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:521
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:523
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:525
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:527
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:529
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:534
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:540
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:542
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:544
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:546
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:548
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:550
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:555
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:582
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:598
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:600
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1568
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1574
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2309
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2312
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2317
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2322
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2325
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2330
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2335
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2337
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2341
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3560
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3562
+msgid "|vec_type|"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:95
+msgid ":ref:`radians<shader_func_radians>`\\ (\\ |vec_type| degrees)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:95
+msgid "Convert degrees to radians."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:97
+msgid ":ref:`degrees<shader_func_degrees>`\\ (\\ |vec_type| radians)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:97
+msgid "Convert radians to degrees."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:99
+msgid ":ref:`sin<shader_func_sin>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:99
+msgid "Sine."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:101
+msgid ":ref:`cos<shader_func_cos>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:101
+msgid "Cosine."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:103
+msgid ":ref:`tan<shader_func_tan>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:103
+msgid "Tangent."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:105
+msgid ":ref:`asin<shader_func_asin>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:105
+msgid "Arc sine."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:107
+msgid ":ref:`acos<shader_func_acos>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:107
+msgid "Arc cosine."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`atan<shader_func_atan>`\\ (\\ |vec_type| y_over_x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`atan<shader_func_atan2>`\\ (\\ |vec_type| y, |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:109
+msgid "Arc tangent."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:112
+msgid ":ref:`sinh<shader_func_sinh>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:112
+msgid "Hyperbolic sine."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:114
+msgid ":ref:`cosh<shader_func_cosh>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:114
+msgid "Hyperbolic cosine."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:116
+msgid ":ref:`tanh<shader_func_tanh>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:116
+msgid "Hyperbolic tangent."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:118
+msgid ":ref:`asinh<shader_func_asinh>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:118
+msgid "Arc hyperbolic sine."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:120
+msgid ":ref:`acosh<shader_func_acosh>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:120
+msgid "Arc hyperbolic cosine."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:122
+msgid ":ref:`atanh<shader_func_atanh>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:122
+msgid "Arc hyperbolic tangent."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:129
+msgid "Trigonometric function descriptions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:135
+msgid "|vec_type| **radians**\\ (\\ |vec_type| degrees) :ref:`🔗<shader_func_radians>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:137
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:161
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:185
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:208
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:231
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:254
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:278
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:304
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:333
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:364
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:387
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:410
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:433
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:456
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:480
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:616
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:644
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:669
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:695
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:719
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:743
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:767
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:795
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:822
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:845
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:868
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:896
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:921
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:945
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:968
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:997
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1023
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1072
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1120
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1168
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1203
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1267
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1311
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1344
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1384
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1408
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1432
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1457
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1482
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1510
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3615
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3660
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3707
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3736
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3763
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3792
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3822
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3853
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3884
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3916
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3945
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3975
+msgid "|componentwise|"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:139
+msgid "Converts a quantity specified in degrees into radians, with the formula ``degrees * (PI / 180)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param degrees"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:143
+msgid "The quantity, in degrees, to be converted to radians."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "return"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:146
+msgid "The input ``degrees`` converted to radians."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:148
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/radians.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:159
+msgid "|vec_type| **degrees**\\ (\\ |vec_type| radians) :ref:`🔗<shader_func_degrees>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:163
+msgid "Converts a quantity specified in radians into degrees, with the formula ``radians * (180 / PI)``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param radians"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:167
+msgid "The quantity, in radians, to be converted to degrees."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:170
+msgid "The input ``radians`` converted to degrees."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:172
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/degrees.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:183
+msgid "|vec_type| **sin**\\ (\\ |vec_type| angle) :ref:`🔗<shader_func_sin>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:187
+msgid "Returns the trigonometric sine of ``angle``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param angle"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:190
+msgid "The quantity, in radians, of which to return the sine."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:193
+msgid "The sine of ``angle``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:195
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sin.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:206
+msgid "|vec_type| **cos**\\ (\\ |vec_type| angle) :ref:`🔗<shader_func_cos>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:210
+msgid "Returns the trigonometric cosine of ``angle``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:213
+msgid "The quantity, in radians, of which to return the cosine."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:216
+msgid "The cosine of ``angle``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:218
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/cos.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:229
+msgid "|vec_type| **tan**\\ (\\ |vec_type| angle) :ref:`🔗<shader_func_tan>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:233
+msgid "Returns the trigonometric tangent of ``angle``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:236
+msgid "The quantity, in radians, of which to return the tangent."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:239
+msgid "The tangent of ``angle``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:241
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/tan.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:252
+msgid "|vec_type| **asin**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_asin>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:256
+msgid "Arc sine, or inverse sine. Calculates the angle whose sine is ``x`` and is in the range ``[-PI/2, PI/2]``. The result is undefined if ``x < -1`` or ``x > 1``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param x"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:261
+msgid "The value whose arc sine to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:263
+msgid "The angle whose trigonometric sine is ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:265
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/asin.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:276
+msgid "|vec_type| **acos**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_acos>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:280
+msgid "Arc cosine, or inverse cosine. Calculates the angle whose cosine is ``x`` and is in the range ``[0, PI]``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:283
+msgid "The result is undefined if ``x < -1`` or ``x > 1``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:286
+msgid "The value whose arc cosine to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:289
+msgid "The angle whose trigonometric cosine is ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:291
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/acos.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:302
+msgid "|vec_type| **atan**\\ (\\ |vec_type| y_over_x) :ref:`🔗<shader_func_atan>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:306
+msgid "Calculates the arc tangent given a tangent value of ``y/x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:309
+msgid "Because of the sign ambiguity, the function cannot determine with certainty in which quadrant the angle falls only by its tangent value. If you need to know the quadrant, use :ref:`atan(vec_type y, vec_type x)<shader_func_atan2>`."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param y_over_x"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:314
+msgid "The fraction whose arc tangent to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:317
+msgid "The trigonometric arc-tangent of ``y_over_x`` and is in the range ``[-PI/2, PI/2]``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:320
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:351
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/atan.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:331
+msgid "|vec_type| **atan**\\ (\\ |vec_type| y, |vec_type| x) :ref:`🔗<shader_func_atan2>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:335
+msgid "Calculates the arc tangent given a numerator and denominator. The signs of ``y`` and ``x`` are used to determine the quadrant that the angle lies in. The result is undefined if ``x == 0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:339
+msgid "Equivalent to :ref:`atan2() <class_@GlobalScope_method_atan2>` in GDScript."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param y"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:342
+msgid "The numerator of the fraction whose arc tangent to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:345
+msgid "The denominator of the fraction whose arc tangent to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:348
+msgid "The trigonometric arc tangent of ``y/x`` and is in the range ``[-PI, PI]``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:362
+msgid "|vec_type| **sinh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_sinh>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:366
+msgid "Calculates the hyperbolic sine using ``(e^x - e^-x)/2``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:369
+msgid "The value whose hyperbolic sine to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:372
+msgid "The hyperbolic sine of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:374
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sinh.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:385
+msgid "|vec_type| **cosh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_cosh>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:389
+msgid "Calculates the hyperbolic cosine using ``(e^x + e^-x)/2``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:392
+msgid "The value whose hyperbolic cosine to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:395
+msgid "The hyperbolic cosine of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:397
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/cosh.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:408
+msgid "|vec_type| **tanh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_tanh>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:412
+msgid "Calculates the hyperbolic tangent using ``sinh(x)/cosh(x)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:415
+msgid "The value whose hyperbolic tangent to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:418
+msgid "The hyperbolic tangent of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:420
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/tanh.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:431
+msgid "|vec_type| **asinh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_asinh>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:435
+msgid "Calculates the arc hyperbolic sine of ``x``, or the inverse of ``sinh``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:438
+msgid "The value whose arc hyperbolic sine to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:441
+msgid "The arc hyperbolic sine of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:443
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/asinh.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:454
+msgid "|vec_type| **acosh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_acosh>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:458
+msgid "Calculates the arc hyperbolic cosine of ``x``, or the non-negative inverse of ``cosh``. The result is undefined if ``x < 1``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:462
+msgid "The value whose arc hyperbolic cosine to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:465
+msgid "The arc hyperbolic cosine of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:467
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/acosh.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:478
+msgid "|vec_type| **atanh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_atanh>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:482
+msgid "Calculates the arc hyperbolic tangent of ``x``, or the inverse of ``tanh``. The result is undefined if ``abs(x) > 1``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:486
+msgid "The value whose arc hyperbolic tangent to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:489
+msgid "The arc hyperbolic tangent of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:491
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/atanh.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:508
+msgid "Exponential and math functions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:517
+msgid ":ref:`pow<shader_func_pow>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:517
+msgid "Power (undefined if ``x < 0`` or if ``x == 0`` and ``y <= 0``)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:519
+msgid ":ref:`exp<shader_func_exp>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:519
+msgid "Base-e exponential."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:521
+msgid ":ref:`exp2<shader_func_exp2>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:521
+msgid "Base-2 exponential."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:523
+msgid ":ref:`log<shader_func_log>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:523
+msgid "Natural (base-e) logarithm."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:525
+msgid ":ref:`log2<shader_func_log2>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:525
+msgid "Base-2 logarithm."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:527
+msgid ":ref:`sqrt<shader_func_sqrt>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:527
+msgid "Square root."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:529
+msgid ":ref:`inversesqrt<shader_func_inversesqrt>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:529
+msgid "Inverse square root."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:537
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:594
+msgid "|vec_int_type|"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`abs<shader_func_abs>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`abs<shader_func_abs>`\\ (\\ |vec_int_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:531
+msgid "Absolute value (returns positive value if negative)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:534
+msgid ":ref:`sign<shader_func_sign>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:534
+msgid "Returns ``1.0`` if positive, ``-1.0`` if negative, ``0.0`` otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:537
+msgid ":ref:`sign<shader_func_sign>`\\ (\\ |vec_int_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:537
+msgid "Returns ``1`` if positive, ``-1`` if negative, ``0`` otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:540
+msgid ":ref:`floor<shader_func_floor>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:540
+msgid "Rounds to the integer below."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:542
+msgid ":ref:`round<shader_func_round>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:542
+msgid "Rounds to the nearest integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:544
+msgid ":ref:`roundEven<shader_func_roundEven>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:544
+msgid "Rounds to the nearest even integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:546
+msgid ":ref:`trunc<shader_func_trunc>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:546
+msgid "Truncation."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:548
+msgid ":ref:`ceil<shader_func_ceil>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:548
+msgid "Rounds to the integer above."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:550
+msgid ":ref:`fract<shader_func_fract>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:550
+msgid "Fractional (returns ``x - floor(x)``)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`mod<shader_func_mod>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`mod<shader_func_mod>`\\ (\\ |vec_type| x, float y)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:552
+msgid "Modulo (division remainder)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:555
+msgid ":ref:`modf<shader_func_modf>`\\ (\\ |vec_type| x, out |vec_type| i)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:555
+msgid "Fractional of ``x``, with ``i`` as integer part."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:596
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3556
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3558
+msgid "|vec_uint_type|"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_type| a, |vec_type| b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_type| a, float b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_int_type| a, |vec_int_type| b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_int_type| a, int b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_uint_type| a, |vec_uint_type| b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_uint_type| a, uint b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:557
+msgid "Lowest value between ``a`` and ``b``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_type| a, |vec_type| b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_type| a, float b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_int_type| a, |vec_int_type| b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_int_type| a, int b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_uint_type| a, |vec_uint_type| b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_uint_type| a, uint b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:564
+msgid "Highest value between ``a`` and ``b``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_type| x, |vec_type| min, |vec_type| max)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_type| x, float min, float max)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_int_type| x, |vec_int_type| min, |vec_int_type| max)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_int_type| x, int min, int max)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_uint_type| x, |vec_uint_type| min, |vec_uint_type| max)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_uint_type| x, uint min, uint max)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:571
+msgid "Clamps ``x`` between ``min`` and ``max`` (inclusive)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`mix<shader_func_mix>`\\ (\\ |vec_type| a, |vec_type| b, |vec_type| c)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`mix<shader_func_mix>`\\ (\\ |vec_type| a, |vec_type| b, float c)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`mix<shader_func_mix>`\\ (\\ |vec_type| a, |vec_type| b, |vec_bool_type| c)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:578
+msgid "Linear interpolate between ``a`` and ``b`` by ``c``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:582
+msgid ":ref:`fma<shader_func_fma>`\\ (\\ |vec_type| a, |vec_type| b, |vec_type| c)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:582
+msgid "Fused multiply-add operation: ``(a * b + c)``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`step<shader_func_step>`\\ (\\ |vec_type| a, |vec_type| b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`step<shader_func_step>`\\ (\\ float a, |vec_type| b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:584
+msgid "``b < a ? 0.0 : 1.0``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`smoothstep<shader_func_smoothstep>`\\ (\\ |vec_type| a, |vec_type| b, |vec_type| c)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`smoothstep<shader_func_smoothstep>`\\ (\\ float a, float b, |vec_type| c)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:587
+msgid "Hermite interpolate between ``a`` and ``b`` by ``c``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:590
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:592
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1960
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1962
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1964
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1966
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1968
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1970
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1976
+msgid "|vec_bool_type|"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:590
+msgid ":ref:`isnan<shader_func_isnan>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:590
+msgid "Returns ``true`` if scalar or vector component is ``NaN``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:592
+msgid ":ref:`isinf<shader_func_isinf>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:592
+msgid "Returns ``true`` if scalar or vector component is ``INF``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:594
+msgid ":ref:`floatBitsToInt<shader_func_floatBitsToInt>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:594
+msgid "``float`` to ``int`` bit copying, no conversion."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:596
+msgid ":ref:`floatBitsToUint<shader_func_floatBitsToUint>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:596
+msgid "``float`` to ``uint`` bit copying, no conversion."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:598
+msgid ":ref:`intBitsToFloat<shader_func_intBitsToFloat>`\\ (\\ |vec_int_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:598
+msgid "``int`` to ``float`` bit copying, no conversion."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:600
+msgid ":ref:`uintBitsToFloat<shader_func_uintBitsToFloat>`\\ (\\ |vec_uint_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:600
+msgid "``uint`` to ``float`` bit copying, no conversion."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:607
+msgid "Exponential and math function descriptions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:614
+msgid "|vec_type| **pow**\\ (\\ |vec_type| x, |vec_type| y) :ref:`🔗<shader_func_pow>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:618
+msgid "Raises ``x`` to the power of ``y``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:620
+msgid "The result is undefined if ``x < 0`` or  if ``x == 0`` and ``y <= 0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:623
+msgid "The value to be raised to the power ``y``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:626
+msgid "The power to which ``x`` will be raised."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:629
+msgid "The value of ``x`` raised to the ``y`` power."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:631
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/pow.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:642
+msgid "|vec_type| **exp**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_exp>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:646
+msgid "Raises ``e`` to the power of ``x``, or the the natural exponentiation."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:648
+msgid "Equivalent to ``pow(e, x)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:651
+msgid "The value to exponentiate."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:654
+msgid "The natural exponentiation of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:656
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/exp.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:667
+msgid "|vec_type| **exp2**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_exp2>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:671
+msgid "Raises ``2`` to the power of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:673
+msgid "Equivalent to ``pow(2.0, x)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:677
+msgid "The value of the power to which ``2`` will be raised."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:680
+msgid "``2`` raised to the power of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:682
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/exp2.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:693
+msgid "|vec_type| **log**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_log>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:697
+msgid "Returns the natural logarithm of ``x``, i.e. the value ``y`` which satisfies ``x == pow(e, y)``. The result is undefined if ``x <= 0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:701
+msgid "The value of which to take the natural logarithm."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:704
+msgid "The natural logarithm of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:706
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/log.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:717
+msgid "|vec_type| **log2**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_log2>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:721
+msgid "Returns the base-2 logarithm of ``x``, i.e. the value ``y`` which satisfies ``x == pow(2, y)``. The result is undefined if ``x <= 0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:725
+msgid "The value of which to take the base-2 logarithm."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:728
+msgid "The base-2 logarithm of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:730
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/log2.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:741
+msgid "|vec_type| **sqrt**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_sqrt>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:745
+msgid "Returns the square root of ``x``. The result is undefined if ``x < 0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:749
+msgid "The value of which to take the square root."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:752
+msgid "The square root of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:754
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sqrt.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:765
+msgid "|vec_type| **inversesqrt**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_inversesqrt>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:769
+msgid "Returns the inverse of the square root of ``x``, or ``1.0 / sqrt(x)``. The result is undefined if ``x <= 0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:773
+msgid "The value of which to take the inverse of the square root."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:776
+msgid "The inverse of the square root of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:778
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/inversesqrt.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:789
+msgid "|vec_type| **abs**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_abs>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:793
+msgid "|vec_int_type| **abs**\\ (\\ |vec_int_type| x) :ref:`🔗<shader_func_abs>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:797
+msgid "Returns the absolute value of ``x``. Returns ``x`` if ``x`` is positive, otherwise returns ``-1 * x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:800
+msgid "The value of which to return the absolute."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:803
+msgid "The absolute value of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:805
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/abs.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:816
+msgid "|vec_type| **sign**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_sign>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:820
+msgid "|vec_int_type| **sign**\\ (\\ |vec_int_type| x) :ref:`🔗<shader_func_sign>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:824
+msgid "Returns ``-1`` if ``x < 0``, ``0`` if ``x == 0``, and ``1`` if ``x > 0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:827
+msgid "The value from which to extract the sign."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:830
+msgid "The sign of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:832
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sign.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:843
+msgid "|vec_type| **floor**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_floor>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:847
+msgid "Returns a value equal to the nearest integer that is less than or equal to ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:850
+msgid "The value to floor."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:853
+msgid "The nearest integer that is less than or equal to ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:855
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/floor.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:866
+msgid "|vec_type| **round**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_round>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:870
+msgid "Rounds ``x`` to the nearest integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:873
+msgid "Rounding of values with a fractional part of ``0.5`` is implementation-dependent. This includes the possibility that ``round(x)`` returns the same value as ``roundEven(x)`` for all values of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:878
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:903
+msgid "The value to round."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:881
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:906
+msgid "The rounded value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:883
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/round.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:894
+msgid "|vec_type| **roundEven**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_roundEven>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:898
+msgid "Rounds ``x`` to the nearest integer. A value with a fractional part of ``0.5`` will always round toward the nearest even integer. For example, both ``3.5`` and ``4.5`` will round to ``4.0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:908
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/roundEven.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:919
+msgid "|vec_type| **trunc**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_trunc>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:923
+msgid "Truncates ``x``. Returns a value equal to the nearest integer to ``x`` whose absolute value is not larger than the absolute value of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:927
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:950
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:975
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1005
+msgid "The value to evaluate."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:930
+msgid "The truncated value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:932
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/trunc.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:943
+msgid "|vec_type| **ceil**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_ceil>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:947
+msgid "Returns a value equal to the nearest integer that is greater than or equal to ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:953
+msgid "The ceiling-ed value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:955
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/ceil.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:966
+msgid "|vec_type| **fract**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_fract>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:970
+msgid "Returns the fractional part of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:972
+msgid "This is calculated as ``x - floor(x)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:978
+msgid "The fractional part of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:980
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/fract.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:991
+msgid "|vec_type| **mod**\\ (\\ |vec_type| x, |vec_type| y) :ref:`🔗<shader_func_mod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:995
+msgid "|vec_type| **mod**\\ (\\ |vec_type| x, float y) :ref:`🔗<shader_func_mod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:999
+msgid "Returns the value of ``x modulo y``. This is also sometimes called the remainder."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1002
+msgid "This is computed as ``x - y * floor(x/y)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1008
+msgid "The value of ``x modulo y``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1010
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/mod.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1021
+msgid "|vec_type| **modf**\\ (\\ |vec_type| x, out |vec_type| i) :ref:`🔗<shader_func_modf>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1025
+msgid "Separates a floating-point value ``x`` into its integer and fractional parts."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1027
+msgid "The fractional part of the number is returned from the function. The integer part (as a floating-point quantity) is returned in the output parameter ``i``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1031
+msgid "The value to separate."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param out i"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1034
+msgid "A variable that receives the integer part of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1037
+msgid "The fractional part of the number."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1039
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/modf.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1050
+msgid "|vec_type| **min**\\ (\\ |vec_type| a, |vec_type| b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1054
+msgid "|vec_type| **min**\\ (\\ |vec_type| a, float b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1058
+msgid "|vec_int_type| **min**\\ (\\ |vec_int_type| a, |vec_int_type| b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1062
+msgid "|vec_int_type| **min**\\ (\\ |vec_int_type| a, int b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1066
+msgid "|vec_uint_type| **min**\\ (\\ |vec_uint_type| a, |vec_uint_type| b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1070
+msgid "|vec_uint_type| **min**\\ (\\ |vec_uint_type| a, uint b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1074
+msgid "Returns the minimum of two values ``a`` and ``b``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1076
+msgid "Returns ``b`` if ``b < a``, otherwise returns ``a``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param a"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1079
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1127
+msgid "The first value to compare."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param b"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1082
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1130
+msgid "The second value to compare."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1085
+msgid "The minimum value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1087
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/min.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1098
+msgid "|vec_type| **max**\\ (\\ |vec_type| a, |vec_type| b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1102
+msgid "|vec_type| **max**\\ (\\ |vec_type| a, float b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1106
+msgid "|vec_uint_type| **max**\\ (\\ |vec_uint_type| a, |vec_uint_type| b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1110
+msgid "|vec_uint_type| **max**\\ (\\ |vec_uint_type| a, uint b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1114
+msgid "|vec_int_type| **max**\\ (\\ |vec_int_type| a, |vec_int_type| b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1118
+msgid "|vec_int_type| **max**\\ (\\ |vec_int_type| a, int b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1122
+msgid "Returns the maximum of two values ``a`` and ``b``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1124
+msgid "It returns ``b`` if ``b > a``, otherwise it returns ``a``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1133
+msgid "The maximum value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1135
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/max.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1146
+msgid "|vec_type| **clamp**\\ (\\ |vec_type| x, |vec_type| minVal, |vec_type| maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1150
+msgid "|vec_type| **clamp**\\ (\\ |vec_type| x, float minVal, float maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1154
+msgid "|vec_int_type| **clamp**\\ (\\ |vec_int_type| x, |vec_int_type| minVal, |vec_int_type| maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1158
+msgid "|vec_int_type| **clamp**\\ (\\ |vec_int_type| x, int minVal, int maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1162
+msgid "|vec_uint_type| **clamp**\\ (\\ |vec_uint_type| x, |vec_uint_type| minVal, |vec_uint_type| maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1166
+msgid "|vec_uint_type| **clamp**\\ (\\ |vec_uint_type| x, uint minVal, uint maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1170
+msgid "Returns the value of ``x`` constrained to the range ``minVal`` to ``maxVal``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1172
+msgid "The returned value is computed as ``min(max(x, minVal), maxVal)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1175
+msgid "The value to constrain."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param minVal"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1178
+msgid "The lower end of the range into which to constrain ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param maxVal"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1181
+msgid "The upper end of the range into which to constrain ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1184
+msgid "The clamped value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1186
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/clamp.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1197
+msgid "|vec_type| **mix**\\ (\\ |vec_type| a, |vec_type| b, |vec_type| c) :ref:`🔗<shader_func_mix>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1201
+msgid "|vec_type| **mix**\\ (\\ |vec_type| a, |vec_type| b, float c) :ref:`🔗<shader_func_mix>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1205
+msgid "Performs a linear interpolation between ``a`` and ``b`` using ``c`` to weight between them."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1207
+msgid "Computed as ``a * (1 - c) + b * c``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1209
+msgid "Equivalent to :ref:`lerp() <class_@GlobalScope_method_lerp>` in GDScript."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1212
+msgid "The start of the range in which to interpolate."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1215
+msgid "The end of the range in which to interpolate."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param c"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1218
+msgid "The value to use to interpolate between ``a`` and ``b``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1221
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1252
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1369
+msgid "The interpolated value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1223
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1254
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/mix.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1232
+msgid "|vec_type| **mix**\\ (\\ |vec_type| a, |vec_type| b, |vec_bool_type| c) :ref:`🔗<shader_func_mix>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1234
+msgid "Selects either value ``a`` or value ``b`` based on the value of ``c``. For a component of ``c`` that is false, the corresponding component of ``a`` is returned. For a component of ``c`` that is true, the corresponding component of ``b`` is returned. Components of ``a`` and ``b`` that are not selected are allowed to be invalid floating-point values and will have no effect on the results."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1239
+msgid "If ``a``, ``b``, and ``c`` are vector types the operation is performed :ref:`component-wise <shading_componentwise>`. For example, ``mix(vec2(42, 314), vec2(9.8, 6e23), bvec2(true, false)))`` will return ``vec2(9.8, 314)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1243
+msgid "Value returned when ``c`` is false."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1246
+msgid "Value returned when ``c`` is true."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1249
+msgid "The value used to select between ``a`` and ``b``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1265
+msgid "|vec_type| **fma**\\ (\\ |vec_type| a, |vec_type| b, |vec_type| c) :ref:`🔗<shader_func_fma>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1269
+msgid "Performs, where possible, a fused multiply-add operation, returning ``a * b + c``. In use cases where the return value is eventually consumed by a variable declared as precise:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1272
+msgid "``fma()`` is considered a single operation, whereas the expression ``a * b + c`` consumed by a variable declared as precise is considered two operations."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1274
+msgid "The precision of ``fma()`` can differ from the precision of the expression ``a * b + c``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1276
+msgid "``fma()`` will be computed with the same precision as any other ``fma()`` consumed by a precise variable, giving invariant results for the same input values of a, b and c."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1279
+msgid "Otherwise, in the absence of precise consumption, there are no special constraints on the number of operations or difference in precision between ``fma()`` and the expression ``a * b + c``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1283
+msgid "The first value to be multiplied."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1286
+msgid "The second value to be multiplied."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1289
+msgid "The value to be added to the result."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1292
+msgid "The value of ``a * b + c``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1294
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/fma.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1305
+msgid "|vec_type| **step**\\ (\\ |vec_type| a, |vec_type| b) :ref:`🔗<shader_func_step>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1309
+msgid "|vec_type| **step**\\ (\\ float a, |vec_type| b) :ref:`🔗<shader_func_step>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1313
+msgid "Generates a step function by comparing b to a."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1315
+msgid "Equivalent to ``if (b < a) { return 0.0; } else { return 1.0; }``. For element i of the return value, 0.0 is returned if b[i] < a[i], and 1.0 is returned otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1319
+msgid "The location of the edge of the step function."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1322
+msgid "The value to be used to generate the step function."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1325
+msgid "``0.0`` or ``1.0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1327
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/step.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1338
+msgid "|vec_type| **smoothstep**\\ (\\ |vec_type| a, |vec_type| b, |vec_type| c) :ref:`🔗<shader_func_smoothstep>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1342
+msgid "|vec_type| **smoothstep**\\ (\\ float a, float b, |vec_type| c) :ref:`🔗<shader_func_smoothstep>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1346
+msgid "Performs smooth Hermite interpolation between ``0`` and ``1`` when a < c < b. This is useful in cases where a threshold function with a smooth transition is desired."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1349
+msgid "Smoothstep is equivalent to:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1357
+msgid "Results are undefined if ``a >= b``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1360
+msgid "The value of the lower edge of the Hermite function."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1363
+msgid "The value of the upper edge of the Hermite function."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1366
+msgid "The source value for interpolation."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1371
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/smoothstep.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1382
+msgid "|vec_bool_type| **isnan**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_isnan>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1386
+msgid "For each element i of the result, returns ``true`` if x[i] is positive or negative floating-point NaN (Not a Number) and false otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1390
+msgid "The value to test for NaN."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1393
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1417
+msgid "``true`` or ``false``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1395
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/isnan.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1406
+msgid "|vec_bool_type| **isinf**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_isinf>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1410
+msgid "For each element i of the result, returns ``true`` if x[i] is positive or negative floating-point infinity and false otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1414
+msgid "The value to test for infinity."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1419
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/isinf.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1430
+msgid "|vec_int_type| **floatBitsToInt**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_floatBitsToInt>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1434
+msgid "Returns the encoding of the floating-point parameters as ``int``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1436
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1461
+msgid "The floating-point bit-level representation is preserved."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1439
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1464
+msgid "The value whose floating-point encoding to return."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1442
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1467
+msgid "The floating-point encoding of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1444
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1469
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/floatBitsToInt.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1455
+msgid "|vec_uint_type| **floatBitsToUint**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_floatBitsToUint>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1459
+msgid "Returns the encoding of the floating-point parameters as ``uint``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1480
+msgid "|vec_type| **intBitsToFloat**\\ (\\ |vec_int_type| x) :ref:`🔗<shader_func_intBitsToFloat>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1484
+msgid "Converts a bit encoding to a floating-point value. Opposite of `floatBitsToInt<shader_func_floatBitsToInt>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1486
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1514
+msgid "If the encoding of a ``NaN`` is passed in ``x``, it will not signal and the resulting value will be undefined."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1488
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1516
+msgid "If the encoding of a floating-point infinity is passed in parameter ``x``, the resulting floating-point value is the corresponding (positive or negative) floating-point infinity."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1492
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1520
+msgid "The bit encoding to return as a floating-point value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1495
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1523
+msgid "A floating-point value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1497
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1525
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/intBitsToFloat.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1508
+msgid "|vec_type| **uintBitsToFloat**\\ (\\ |vec_uint_type| x) :ref:`🔗<shader_func_uintBitsToFloat>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1512
+msgid "Converts a bit encoding to a floating-point value. Opposite of `floatBitsToUint<shader_func_floatBitsToUint>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1553
+msgid "Geometric functions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1560
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1562
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1564
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1582
+msgid "float"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1560
+msgid ":ref:`length<shader_func_length>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1560
+msgid "Vector length."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1562
+msgid ":ref:`distance<shader_func_distance>`\\ (\\ |vec_type| a, |vec_type| b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1562
+msgid "Distance between vectors i.e ``length(a - b)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1564
+msgid ":ref:`dot<shader_func_dot>`\\ (\\ |vec_type| a, |vec_type| b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1564
+msgid "Dot product."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1566
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1570
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1572
+msgid "vec3"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1566
+msgid ":ref:`cross<shader_func_cross>`\\ (\\ vec3 a, vec3 b)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1566
+msgid "Cross product."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1568
+msgid ":ref:`normalize<shader_func_normalize>`\\ (\\ |vec_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1568
+msgid "Normalize to unit length."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1570
+msgid ":ref:`reflect<shader_func_reflect>`\\ (\\ vec3 I, vec3 N)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1570
+msgid "Reflect."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1572
+msgid ":ref:`refract<shader_func_refract>`\\ (\\ vec3 I, vec3 N, float eta)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1572
+msgid "Refract."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1574
+msgid ":ref:`faceforward<shader_func_faceforward>`\\ (\\ |vec_type| N, |vec_type| I, |vec_type| Nref)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1574
+msgid "If ``dot(Nref, I) < 0``, returns ``N``, otherwise ``-N``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1576
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1578
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1580
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1584
+msgid "|mat_type|"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1576
+msgid ":ref:`matrixCompMult<shader_func_matrixCompMult>`\\ (\\ |mat_type| x, |mat_type| y)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1576
+msgid "Matrix component multiplication."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1578
+msgid ":ref:`outerProduct<shader_func_outerProduct>`\\ (\\ |vec_type| column, |vec_type| row)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1578
+msgid "Matrix outer product."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1580
+msgid ":ref:`transpose<shader_func_transpose>`\\ (\\ |mat_type| m)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1580
+msgid "Transpose matrix."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1582
+msgid ":ref:`determinant<shader_func_determinant>`\\ (\\ |mat_type| m)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1582
+msgid "Matrix determinant."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1584
+msgid ":ref:`inverse<shader_func_inverse>`\\ (\\ |mat_type| m)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1584
+msgid "Inverse matrix."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1591
+msgid "Geometric function descriptions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1598
+msgid "float **length**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_length>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1600
+msgid "Returns the length of the vector, i.e., ``sqrt(x[0] * x[0] + x[1] * x[1] + ... + x[n] * x[n])``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1604
+msgid "The vector"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1607
+msgid "The length of the vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1609
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/length.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1620
+msgid "float **distance**\\ (\\ |vec_type| a, |vec_type| b) :ref:`🔗<shader_func_distance>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1622
+msgid "Returns the distance between the two points ``a`` and ``b``, i.e., ``length(b - a);``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1626
+msgid "The first point."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1629
+msgid "The second point."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1632
+msgid "The scalar distance between the points"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1634
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/distance.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1645
+msgid "float **dot**\\ (\\ |vec_type| a, |vec_type| b) :ref:`🔗<shader_func_dot>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1647
+msgid "Returns the dot product of two vectors, ``a`` and ``b``, i.e., ``a.x * b.x + a.y * b.y + ...``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1651
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1681
+msgid "The first vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1654
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1684
+msgid "The second vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1657
+msgid "The dot product."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1659
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/dot.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1670
+msgid "vec3 **cross**\\ (\\ vec3 a, vec3 b) :ref:`🔗<shader_func_cross>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1672
+msgid "Returns the cross product of two vectors, i.e.:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1687
+msgid "The cross product of ``a`` and ``b``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1689
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/cross.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1700
+msgid "|vec_type| **normalize**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_normalize>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1702
+msgid "Returns a vector with the same direction as ``x`` but with length ``1.0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1705
+msgid "The vector to normalize."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1708
+msgid "The normalized vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1710
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/normalize.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1721
+msgid "vec3 **reflect**\\ (\\ vec3 I, vec3 N) :ref:`🔗<shader_func_reflect>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1723
+msgid "Calculate the reflection direction for an incident vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1725
+msgid "For a given incident vector ``I`` and surface normal ``N`` reflect returns the reflection direction calculated as ``I - 2.0 * dot(N, I) * N``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1728
+msgid "``N`` should be normalized in order to achieve the desired result."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param I"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1731
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1770
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1803
+msgid "The incident vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param N"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1734
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1773
+msgid "The normal vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1737
+msgid "The reflection vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1739
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/reflect.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1750
+msgid "vec3 **refract**\\ (\\ vec3 I, vec3 N, float eta) :ref:`🔗<shader_func_refract>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1752
+msgid "Calculate the refraction direction for an incident vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1754
+msgid "For a given incident vector ``I``, surface normal ``N`` and ratio of indices of refraction, ``eta``, refract returns the refraction vector, ``R``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1756
+msgid "``R`` is calculated as:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1767
+msgid "The input parameters I and N should be normalized in order to achieve the desired result."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param eta"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1776
+msgid "The ratio of indices of refraction."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1779
+msgid "The refraction vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1781
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/refract.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1792
+msgid "|vec_type| **faceforward**\\ (\\ |vec_type| N, |vec_type| I, |vec_type| Nref) :ref:`🔗<shader_func_faceforward>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1794
+msgid "Returns a vector pointing in the same direction as another."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1796
+msgid "Orients a vector to point away from a surface as defined by its normal. If ``dot(Nref, I) < 0`` faceforward returns ``N``, otherwise it returns ``-N``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1800
+msgid "The vector to orient."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param Nref"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1806
+msgid "The reference vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1809
+msgid "The oriented vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1811
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/faceforward.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1822
+msgid "|mat_type| **matrixCompMult**\\ (\\ |mat_type| x, |mat_type| y) :ref:`🔗<shader_func_matrixCompMult>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1824
+msgid "Perform a :ref:`component-wise <shading_componentwise>` multiplication of two matrices."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1826
+msgid "Performs a component-wise multiplication of two matrices, yielding a result matrix where each component, ``result[i][j]`` is computed as the scalar product of ``x[i][j]`` and ``y[i][j]``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1831
+msgid "The first matrix multiplicand."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1834
+msgid "The second matrix multiplicand."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1837
+msgid "The resultant matrix."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1839
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/matrixCompMult.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1850
+msgid "|mat_type| **outerProduct**\\ (\\ |vec_type| column, |vec_type| row) :ref:`🔗<shader_func_outerProduct>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1852
+msgid "Calculate the outer product of a pair of vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1854
+msgid "Does a linear algebraic matrix multiply ``column * row``, yielding a matrix whose number of rows is the number of components in ``column`` and whose number of columns is the number of components in ``row``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param column"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1859
+msgid "The column vector for multiplication."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param row"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1862
+msgid "The row vector for multiplication."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1865
+msgid "The outer product matrix."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1867
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/outerProduct.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1878
+msgid "|mat_type| **transpose**\\ (\\ |mat_type| m) :ref:`🔗<shader_func_transpose>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1880
+msgid "Calculate the transpose of a matrix."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param m"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1883
+msgid "The matrix to transpose."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1886
+msgid "A new matrix that is the transpose of the input matrix ``m``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1888
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/transpose.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1899
+msgid "float **determinant**\\ (\\ |mat_type| m) :ref:`🔗<shader_func_determinant>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1901
+msgid "Calculate the determinant of a matrix."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1904
+msgid "The matrix."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1907
+msgid "The determinant of the input matrix ``m``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1909
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/determinant.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1920
+msgid "|mat_type| **inverse**\\ (\\ |mat_type| m) :ref:`🔗<shader_func_inverse>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1922
+msgid "Calculate the inverse of a matrix."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1924
+msgid "The values in the returned matrix are undefined if ``m`` is singular or poorly-conditioned (nearly singular)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1927
+msgid "The matrix of which to take the inverse."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1930
+msgid "A new matrix which is the inverse of the input matrix ``m``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1932
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/inverse.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1953
+msgid "Comparison functions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1960
+msgid ":ref:`lessThan<shader_func_lessThan>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1960
+msgid "Bool vector comparison on < int/uint/float vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1962
+msgid ":ref:`greaterThan<shader_func_greaterThan>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1962
+msgid "Bool vector comparison on > int/uint/float vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1964
+msgid ":ref:`lessThanEqual<shader_func_lessThanEqual>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1964
+msgid "Bool vector comparison on <= int/uint/float vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1966
+msgid ":ref:`greaterThanEqual<shader_func_greaterThanEqual>`\\ (\\  |vec_type| x, |vec_type| y)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1966
+msgid "Bool vector comparison on >= int/uint/float vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1968
+msgid ":ref:`equal<shader_func_equal>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1968
+msgid "Bool vector comparison on == int/uint/float vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1970
+msgid ":ref:`notEqual<shader_func_notEqual>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1970
+msgid "Bool vector comparison on != int/uint/float vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1972
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1974
+msgid "bool"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1972
+msgid ":ref:`any<shader_func_any>`\\ (\\ |vec_bool_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1972
+msgid "``true`` if any component is ``true``, ``false`` otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1974
+msgid ":ref:`all<shader_func_all>`\\ (\\ |vec_bool_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1974
+msgid "``true`` if all components are ``true``, ``false`` otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1976
+msgid ":ref:`not<shader_func_not>`\\ (\\ |vec_bool_type| x)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1976
+msgid "Invert boolean vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1983
+msgid "Comparison function descriptions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1990
+msgid "|vec_bool_type| **lessThan**\\ (\\ |vec_type| x, |vec_type| y) :ref:`🔗<shader_func_lessThan>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1992
+msgid "Performs a :ref:`component-wise<shading_componentwise>` less-than comparison of two vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1995
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2021
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2047
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2073
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2099
+msgid "The first vector to compare."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:1998
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2024
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2050
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2076
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2102
+msgid "The second vector to compare."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2001
+msgid "A boolean vector in which each element ``i`` is computed as ``x[i] < y[i]``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2003
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/lessThan.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2016
+msgid "|vec_bool_type| **greaterThan**\\ (\\ |vec_type| x, |vec_type| y) :ref:`🔗<shader_func_greaterThan>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2018
+msgid "Performs a :ref:`component-wise<shading_componentwise>` greater-than comparison of two vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2027
+msgid "A boolean vector in which each element ``i`` is computed as ``x[i] > y[i]``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2029
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/greaterThan.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2042
+msgid "|vec_bool_type| **lessThanEqual**\\ (\\ |vec_type| x, |vec_type| y) :ref:`🔗<shader_func_lessThanEqual>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2044
+msgid "Performs a :ref:`component-wise<shading_componentwise>` less-than-or-equal comparison of two vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2053
+msgid "A boolean vector in which each element ``i`` is computed as ``x[i] <= y[i]``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2055
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/lessThanEqual.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2068
+msgid "|vec_bool_type| **greaterThanEqual**\\ (\\ |vec_type| x, |vec_type| y) :ref:`🔗<shader_func_greaterThanEqual>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2070
+msgid "Performs a :ref:`component-wise<shading_componentwise>` greater-than-or-equal comparison of two vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2079
+msgid "A boolean vector in which each element ``i`` is computed as ``x[i] >= y[i]``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2081
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/greaterThanEqual.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2094
+msgid "|vec_bool_type| **equal**\\ (\\ |vec_type| x, |vec_type| y) :ref:`🔗<shader_func_equal>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2096
+msgid "Performs a :ref:`component-wise<shading_componentwise>` equal-to comparison of two vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2105
+msgid "A boolean vector in which each element ``i`` is computed as ``x[i] == y[i]``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2107
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/equal.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2120
+msgid "|vec_bool_type| **notEqual**\\ (\\ |vec_type| x, |vec_type| y) :ref:`🔗<shader_func_notEqual>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2122
+msgid "Performs a :ref:`component-wise<shading_componentwise>` not-equal-to comparison of two vectors."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2125
+msgid "The first vector for comparison."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2128
+msgid "The second vector for comparison."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2131
+msgid "A boolean vector in which each element ``i`` is computed as ``x[i] != y[i]``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2133
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/notEqual.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2146
+msgid "bool **any**\\ (\\ |vec_bool_type| x) :ref:`🔗<shader_func_any>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2148
+msgid "Returns ``true`` if any element of a boolean vector is ``true``, ``false`` otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2150
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2186
+msgid "Functionally equivalent to:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2164
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2202
+msgid "The vector to be tested for truth."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2167
+msgid "``true`` if any element of ``x`` is ``true`` and ``false`` otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2169
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/any.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2182
+msgid "bool **all**\\ (\\ |vec_bool_type| x) :ref:`🔗<shader_func_all>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2184
+msgid "Returns ``true`` if all elements of a boolean vector are ``true``, ``false`` otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2205
+msgid "``true`` if all elements of ``x`` are ``true`` and ``false`` otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2207
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/all.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2218
+msgid "|vec_bool_type| **not**\\ (\\ |vec_bool_type| x) :ref:`🔗<shader_func_not>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2220
+msgid "Logically invert a boolean vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2223
+msgid "The vector to be inverted."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2226
+msgid "A new boolean vector for which each element i is computed as !x[i]."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2228
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/not.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2247
+msgid "Texture functions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "ivec2"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "ivec3"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureSize<shader_func_textureSize>`\\ (\\ |gsampler2D| s, int lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureSize<shader_func_textureSize>`\\ (\\ samplerCube s, int lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureSize<shader_func_textureSize>`\\ (\\ samplerCubeArray s, int lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureSize<shader_func_textureSize>`\\ (\\ |gsampler2DArray| s, int lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureSize<shader_func_textureSize>`\\ (\\ |gsampler3D| s, int lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2254
+msgid "Get the size of a texture."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2256
+msgid "For performance reasons, this function should be avoided as it always performs a full texture read. When possible, you should pass the texture size as a uniform instead."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "vec2"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ |gsampler2D| s, vec2 p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ |gsampler2DArray| s, vec2 p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ |gsampler3D| s, vec3 p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ samplerCube s, vec3 p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2260
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2420
+msgid "Compute the level-of-detail that would be used to sample from a texture."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "int"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ |gsampler2D| s)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ |gsampler2DArray| s)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ |gsampler3D| s)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ samplerCube s)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2265
+msgid "Get the number of accessible mipmap levels of a texture."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "|gvec4_type|"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "vec4"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`texture<shader_func_texture>`\\ (\\ |gsampler2D| s, vec2 p [, float bias] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`texture<shader_func_texture>`\\ (\\ |gsampler2DArray| s, vec3 p [, float bias] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`texture<shader_func_texture>`\\ (\\ |gsampler3D| s, vec3 p [, float bias] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`texture<shader_func_texture>`\\ (\\ samplerCube s, vec3 p [, float bias] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`texture<shader_func_texture>`\\ (\\ samplerCubeArray s, vec4 p [, float bias] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`texture<shader_func_texture>`\\ (\\ samplerExternalOES s, vec2 p [, float bias] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2270
+msgid "Performs a texture read."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureProj<shader_func_textureProj>`\\ (\\ |gsampler2D| s, vec3 p [, float bias] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureProj<shader_func_textureProj>`\\ (\\ |gsampler2D| s, vec4 p [, float bias] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureProj<shader_func_textureProj>`\\ (\\ |gsampler3D| s, vec4 p [, float bias] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2277
+msgid "Performs a texture read with projection."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureLod<shader_func_textureLod>`\\ (\\ |gsampler2D| s, vec2 p, float lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureLod<shader_func_textureLod>`\\ (\\ |gsampler2DArray| s, vec3 p, float lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureLod<shader_func_textureLod>`\\ (\\ |gsampler3D| s, vec3 p, float lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureLod<shader_func_textureLod>`\\ (\\ samplerCube s, vec3 p, float lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureLod<shader_func_textureLod>`\\ (\\ samplerCubeArray s, vec4 p, float lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2281
+msgid "Performs a texture read at custom mipmap."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureProjLod<shader_func_textureProjLod>`\\ (\\ |gsampler2D| s, vec3 p, float lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureProjLod<shader_func_textureProjLod>`\\ (\\ |gsampler2D| s, vec4 p, float lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureProjLod<shader_func_textureProjLod>`\\ (\\ |gsampler3D| s, vec4 p, float lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2287
+msgid "Performs a texture read with projection/LOD."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ |gsampler2D| s, vec2 p, vec2 dPdx, vec2 dPdy)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ |gsampler2DArray| s, vec3 p, vec2 dPdx, vec2 dPdy)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ |gsampler3D| s, vec3 p, vec2 dPdx, vec2 dPdy)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ samplerCube s, vec3 p, vec3 dPdx, vec3 dPdy)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ samplerCubeArray s, vec3 p, vec3 dPdx, vec3 dPdy)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2291
+msgid "Performs a texture read with explicit gradients."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureProjGrad<shader_func_textureProjGrad>`\\ (\\ |gsampler2D| s, vec3 p, vec2 dPdx, vec2 dPdy)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureProjGrad<shader_func_textureProjGrad>`\\ (\\ |gsampler2D| s, vec4 p, vec2 dPdx, vec2 dPdy)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureProjGrad<shader_func_textureProjGrad>`\\ (\\ |gsampler3D| s, vec4 p, vec3 dPdx, vec3 dPdy)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2297
+msgid "Performs a texture read with projection/LOD and with explicit"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`texelFetch<shader_func_texelFetch>`\\ (\\ |gsampler2D| s, ivec2 p, int lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`texelFetch<shader_func_texelFetch>`\\ (\\ |gsampler2DArray| s, ivec3 p, int lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`texelFetch<shader_func_texelFetch>`\\ (\\ |gsampler3D| s, ivec3 p, int lod)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2301
+msgid "Fetches a single texel using integer coordinates."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureGather<shader_func_textureGather>`\\ (\\ |gsampler2D| s, vec2 p [, int comps] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureGather<shader_func_textureGather>`\\ (\\ |gsampler2DArray| s, vec3 p [, int comps] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`textureGather<shader_func_textureGather>`\\ (\\ samplerCube s, vec3 p [, int comps] )"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2305
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2826
+msgid "Gathers four texels from a texture."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2309
+msgid ":ref:`dFdx<shader_func_dFdx>`\\ (\\ |vec_type| p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2309
+msgid "Derivative with respect to ``x`` window coordinate, automatic granularity."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2312
+msgid ":ref:`dFdxCoarse<shader_func_dFdxCoarse>`\\ (\\ |vec_type| p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2312
+msgid "Derivative with respect to ``x`` window coordinate, course granularity."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2315
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2320
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2328
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2333
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2339
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2343
+msgid "Not available when using the Compatibility renderer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2317
+msgid ":ref:`dFdxFine<shader_func_dFdxFine>`\\ (\\ |vec_type| p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2317
+msgid "Derivative with respect to ``x`` window coordinate, fine granularity."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2322
+msgid ":ref:`dFdy<shader_func_dFdy>`\\ (\\ |vec_type| p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2322
+msgid "Derivative with respect to ``y`` window coordinate, automatic granularity."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2325
+msgid ":ref:`dFdyCoarse<shader_func_dFdyCoarse>`\\ (\\ |vec_type| p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2325
+msgid "Derivative with respect to ``y`` window coordinate, course granularity."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2330
+msgid ":ref:`dFdyFine<shader_func_dFdyFine>`\\ (\\ |vec_type| p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2330
+msgid "Derivative with respect to ``y`` window coordinate, fine granularity."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2335
+msgid ":ref:`fwidth<shader_func_fwidth>`\\ (\\ |vec_type| p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2335
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2337
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2341
+msgid "Sum of absolute derivative in ``x`` and ``y``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2337
+msgid ":ref:`fwidthCoarse<shader_func_fwidthCoarse>`\\ (\\ |vec_type| p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2341
+msgid ":ref:`fwidthFine<shader_func_fwidthFine>`\\ (\\ |vec_type| p)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2350
+msgid "Texture function descriptions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2356
+msgid "ivec2 **textureSize**\\ (\\ |gsampler2D| s, int lod) :ref:`🔗<shader_func_textureSize>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2360
+msgid "ivec2 **textureSize**\\ (\\ samplerCube s, int lod) :ref:`🔗<shader_func_textureSize>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2364
+msgid "ivec2 **textureSize**\\ (\\ samplerCubeArray s, int lod) :ref:`🔗<shader_func_textureSize>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2368
+msgid "ivec3 **textureSize**\\ (\\ |gsampler2DArray| s, int lod) :ref:`🔗<shader_func_textureSize>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2372
+msgid "ivec3 **textureSize**\\ (\\ |gsampler3D| s, int lod) :ref:`🔗<shader_func_textureSize>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2374
+msgid "Retrieves the dimensions of a level of a texture."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2376
+msgid "Returns the dimensions of level ``lod`` (if present) of the texture bound to sampler."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2378
+msgid "The components in the return value are filled in, in order, with the width, height and depth of the texture. For the array forms, the last component of the return value is the number of layers in the texture array."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param s"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2383
+msgid "The sampler to which the texture whose dimensions to retrieve is bound."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param lod"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2386
+msgid "The level of the texture for which to retrieve the dimensions."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2389
+msgid "The dimensions of level ``lod`` (if present) of the texture bound to sampler."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2391
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureSize.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2404
+msgid "vec2 **textureQueryLod**\\ (\\ |gsampler2D| s, vec2 p) :ref:`🔗<shader_func_textureQueryLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2408
+msgid "vec2 **textureQueryLod**\\ (\\ |gsampler2DArray| s, vec2 p) :ref:`🔗<shader_func_textureQueryLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2412
+msgid "vec2 **textureQueryLod**\\ (\\ |gsampler3D| s, vec3 p) :ref:`🔗<shader_func_textureQueryLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2416
+msgid "vec2 **textureQueryLod**\\ (\\ samplerCube s, vec3 p) :ref:`🔗<shader_func_textureQueryLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2418
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2864
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2975
+msgid "Available only in the fragment shader."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2422
+msgid "The mipmap array(s) that would be accessed is returned in the x component of the return value. The computed level-of-detail relative to the base level is returned in the y component of the return value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2426
+msgid "If called on an incomplete texture, the result of the operation is undefined."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2429
+msgid "The sampler to which the texture whose level-of-detail will be queried is bound."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param p"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2432
+msgid "The texture coordinates at which the level-of-detail will be queried."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2435
+msgid "See description."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2437
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureQueryLod.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2450
+msgid "int **textureQueryLevels**\\ (\\ |gsampler2D| s) :ref:`🔗<shader_func_textureQueryLevels>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2454
+msgid "int **textureQueryLevels**\\ (\\ |gsampler2DArray| s) :ref:`🔗<shader_func_textureQueryLevels>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2458
+msgid "int **textureQueryLevels**\\ (\\ |gsampler3D| s) :ref:`🔗<shader_func_textureQueryLevels>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2462
+msgid "int **textureQueryLevels**\\ (\\ samplerCube s) :ref:`🔗<shader_func_textureQueryLevels>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2464
+msgid "Compute the number of accessible mipmap levels of a texture."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2466
+msgid "If called on an incomplete texture, or if no texture is associated with sampler, ``0`` is returned."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2469
+msgid "The sampler to which the texture whose mipmap level count will be queried is bound."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2472
+msgid "The number of accessible mipmap levels in the texture, or ``0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2474
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureQueryLevels.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2487
+msgid "|gvec4_type| **texture**\\ (\\ |gsampler2D| s, vec2 p [, float bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2491
+msgid "|gvec4_type| **texture**\\ (\\ |gsampler2DArray| s, vec3 p [, float bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2495
+msgid "|gvec4_type| **texture**\\ (\\ |gsampler3D| s, vec3 p [, float bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2499
+msgid "vec4 **texture**\\ (\\ samplerCube s, vec3 p [, float bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2503
+msgid "vec4 **texture**\\ (\\ samplerCubeArray s, vec4 p [, float bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2507
+msgid "vec4 **texture**\\ (\\ samplerExternalOES s, vec2 p [, float bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2509
+msgid "Retrieves texels from a texture."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2511
+msgid "Samples texels from the texture bound to ``s`` at texture coordinate ``p``. An optional bias, specified in ``bias`` is included in the level-of-detail computation that is used to choose mipmap(s) from which to sample."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2514
+msgid "For shadow forms, the last component of ``p`` is used as Dsub and the array layer is specified in the second to last component of ``p``. (The second component of ``p`` is unused for 1D shadow lookups.)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2517
+msgid "For non-shadow variants, the array layer comes from the last component of P."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2520
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2561
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2613
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2656
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2709
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2752
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2792
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2838
+msgid "The sampler to which the texture from which texels will be retrieved is bound."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2523
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2564
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2616
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2659
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2712
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2755
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2795
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2841
+msgid "The texture coordinates at which texture will be sampled."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param bias"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2526
+msgid "An optional bias to be applied during level-of-detail computation."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2529
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2570
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2622
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2721
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2764
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2801
+msgid "A texel."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2531
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/texture.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2544
+msgid "|gvec4_type| **textureProj**\\ (\\ |gsampler2D| s, vec3 p [, float bias] ) :ref:`🔗<shader_func_textureProj>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2548
+msgid "|gvec4_type| **textureProj**\\ (\\ |gsampler2D| s, vec4 p [, float bias] ) :ref:`🔗<shader_func_textureProj>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2552
+msgid "|gvec4_type| **textureProj**\\ (\\ |gsampler3D| s, vec4 p [, float bias] ) :ref:`🔗<shader_func_textureProj>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2554
+msgid "Perform a texture lookup with projection."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2556
+msgid "The texture coordinates consumed from ``p``, not including the last component of ``p``, are divided by the last component of ``p``. The resulting 3rd component of ``p`` in the shadow forms is used as Dref. After these values are computed, the texture lookup proceeds as in texture."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2567
+msgid "Optional bias to be applied during level-of-detail computation."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2572
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureProj.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2585
+msgid "|gvec4_type| **textureLod**\\ (\\ |gsampler2D| s, vec2 p, float lod) :ref:`🔗<shader_func_textureLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2589
+msgid "|gvec4_type| **textureLod**\\ (\\ |gsampler2DArray| s, vec3 p, float lod) :ref:`🔗<shader_func_textureLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2593
+msgid "|gvec4_type| **textureLod**\\ (\\ |gsampler3D| s, vec3 p, float lod) :ref:`🔗<shader_func_textureLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2597
+msgid "vec4 **textureLod**\\ (\\ samplerCube s, vec3 p, float lod) :ref:`🔗<shader_func_textureLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2601
+msgid "vec4 **textureLod**\\ (\\ samplerCubeArray s, vec4 p, float lod) :ref:`🔗<shader_func_textureLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2603
+msgid "Performs a texture lookup at coordinate ``p`` from the texture bound to sampler with an explicit level-of-detail as specified in ``lod``. ``lod`` specifies λbase and sets the partial derivatives as follows:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2619
+msgid "The explicit level-of-detail."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2624
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureLod.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2637
+msgid "|gvec4_type| **textureProjLod**\\ (\\ |gsampler2D| s, vec3 p, float lod) :ref:`🔗<shader_func_textureProjLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2641
+msgid "|gvec4_type| **textureProjLod**\\ (\\ |gsampler2D| s, vec4 p, float lod) :ref:`🔗<shader_func_textureProjLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2645
+msgid "|gvec4_type| **textureProjLod**\\ (\\ |gsampler3D| s, vec4 p, float lod) :ref:`🔗<shader_func_textureProjLod>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2647
+msgid "Performs a texture lookup with projection from an explicitly specified level-of-detail."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2649
+msgid "The texture coordinates consumed from P, not including the last component of ``p``, are divided by the last component of ``p``. The resulting 3rd component of ``p`` in the shadow forms is used as Dref. After these values are computed, the texture lookup proceeds as in `textureLod<shader_func_textureLod>`, with ``lod`` used to specify the level-of-detail from which the texture will be sampled."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2662
+msgid "The explicit level-of-detail from which to fetch texels."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2665
+msgid "a texel"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2667
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureProjLod.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2680
+msgid "|gvec4_type| **textureGrad**\\ (\\ |gsampler2D| s, vec2 p, vec2 dPdx, vec2 dPdy) :ref:`🔗<shader_func_textureGrad>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2684
+msgid "|gvec4_type| **textureGrad**\\ (\\ |gsampler2DArray| s, vec3 p, vec2 dPdx, vec2 dPdy) :ref:`🔗<shader_func_textureGrad>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2688
+msgid "|gvec4_type| **textureGrad**\\ (\\ |gsampler3D| s, vec3 p, vec2 dPdx, vec2 dPdy) :ref:`🔗<shader_func_textureGrad>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2692
+msgid "vec4 **textureGrad**\\ (\\ samplerCube s, vec3 p, vec3 dPdx, vec3 dPdy) :ref:`🔗<shader_func_textureGrad>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2696
+msgid "vec4 **textureGrad**\\ (\\ samplerCubeArray s, vec3 p, vec3 dPdx, vec3 dPdy) :ref:`🔗<shader_func_textureGrad>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2698
+msgid "Performs a texture lookup at coordinate ``p`` from the texture bound to sampler with explicit texture coordinate gradients as specified in ``dPdx`` and ``dPdy``. Set:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2699
+msgid "``δs/δx=δp/δx`` for a 1D texture, ``δp.s/δx`` otherwise"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2700
+msgid "``δs/δy=δp/δy`` for a 1D texture, ``δp.s/δy`` otherwise"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2701
+msgid "``δt/δx=0.0`` for a 1D texture, ``δp.t/δx`` otherwise"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2702
+msgid "``δt/δy=0.0`` for a 1D texture, ``δp.t/δy`` otherwise"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2703
+msgid "``δr/δx=0.0`` for a 1D or 2D texture, ``δp.p/δx`` otherwise"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2704
+msgid "``δr/δy=0.0`` for a 1D or 2D texture, ``δp.p/δy`` otherwise"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2706
+msgid "For the cube version, the partial derivatives of ``p`` are assumed to be in the coordinate system used before texture coordinates are projected onto the appropriate cube face."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param dPdx"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2715
+msgid "The partial derivative of P with respect to window x."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param dPdy"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2718
+msgid "The partial derivative of P with respect to window y."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2723
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureGrad.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2736
+msgid "|gvec4_type| **textureProjGrad**\\ (\\ |gsampler2D| s, vec3 p, vec2 dPdx, vec2 dPdy) :ref:`🔗<shader_func_textureProjGrad>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2740
+msgid "|gvec4_type| **textureProjGrad**\\ (\\ |gsampler2D| s, vec4 p, vec2 dPdx, vec2 dPdy) :ref:`🔗<shader_func_textureProjGrad>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2744
+msgid "|gvec4_type| **textureProjGrad**\\ (\\ |gsampler3D| s, vec4 p, vec3 dPdx, vec3 dPdy) :ref:`🔗<shader_func_textureProjGrad>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2746
+msgid "Perform a texture lookup with projection and explicit gradients."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2748
+msgid "The texture coordinates consumed from ``p``, not including the last component of ``p``, are divided by the last component of ``p``. After these values are computed, the texture lookup proceeds as in `textureGrad<shader_func_textureGrad>`, passing ``dPdx`` and ``dPdy`` as gradients."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2758
+msgid "The partial derivative of ``p`` with respect to window x."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2761
+msgid "The partial derivative of ``p`` with respect to window y."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2766
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureProjGrad.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2779
+msgid "|gvec4_type| **texelFetch**\\ (\\ |gsampler2D| s, ivec2 p, int lod) :ref:`🔗<shader_func_texelFetch>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2783
+msgid "|gvec4_type| **texelFetch**\\ (\\ |gsampler2DArray| s, ivec3 p, int lod) :ref:`🔗<shader_func_texelFetch>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2787
+msgid "|gvec4_type| **texelFetch**\\ (\\ |gsampler3D| s, ivec3 p, int lod) :ref:`🔗<shader_func_texelFetch>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2789
+msgid "Performs a lookup of a single texel from texture coordinate ``p`` in the texture bound to sampler."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2798
+msgid "Specifies the level-of-detail within the texture from which the texel will be fetched."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2803
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/texelFetch.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2816
+msgid "|gvec4_type| **textureGather**\\ (\\ |gsampler2D| s, vec2 p [, int comps] ) :ref:`🔗<shader_func_textureGather>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2820
+msgid "|gvec4_type| **textureGather**\\ (\\ |gsampler2DArray| s, vec3 p [, int comps] ) :ref:`🔗<shader_func_textureGather>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2824
+msgid "vec4 **textureGather**\\ (\\ samplerCube s, vec3 p [, int comps] ) :ref:`🔗<shader_func_textureGather>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2828
+msgid "Returns the value:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param comps"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2844
+msgid "*optional* the component of the source texture (0 -> x, 1 -> y, 2 -> z, 3 -> w) that will be used to generate the resulting vector. Zero if not specified."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2847
+msgid "The gathered texel."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2849
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureGather.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2862
+msgid "|vec_type| **dFdx**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdx>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2866
+msgid "Returns the partial derivative of ``p`` with respect to the window x coordinate using local differencing."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2868
+msgid "Returns either :ref:`dFdxCoarse<shader_func_dFdxCoarse>` or :ref:`dFdxFine<shader_func_dfdxFine>`. The implementation may choose which calculation to perform based upon factors such as performance or the value of the API ``GL_FRAGMENT_SHADER_DERIVATIVE_HINT`` hint."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2874
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2913
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2949
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2984
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3020
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3053
+msgid "Expressions that imply higher order derivatives such as ``dFdx(dFdx(n))`` have undefined results, as do mixed-order derivatives such as ``dFdx(dFdy(n))``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2878
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2917
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2953
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2988
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3023
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3056
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3085
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3116
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3147
+msgid "The expression of which to take the partial derivative."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2880
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2919
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2955
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2990
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3025
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3058
+msgid "It is assumed that the expression ``p`` is continuous and therefore expressions evaluated via non-uniform control flow may be undefined."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2883
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2923
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2958
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2993
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3028
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3061
+msgid "The partial derivative of ``p``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2885
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/dFdx.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2898
+msgid "|vec_type| **dFdxCoarse**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdxCoarse>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2901
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2941
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3011
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3046
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3106
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3137
+msgid "Available only in the fragment shader. Not available when using the Compatibility renderer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2904
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2944
+msgid "Returns the partial derivative of ``p`` with respect to the window x coordinate."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2906
+msgid "Calculates derivatives using local differencing based on the value of ``p`` for the current fragment's neighbors, and will possibly, but not necessarily, include the value for the current fragment. That is, over a given area, the implementation can compute derivatives in fewer unique locations than would be allowed for the corresponding :ref:`dFdxFine<shader_func_dFdxFine>` function."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2925
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2960
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2995
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3030
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3063
+msgid "https://registry.khronos.org/OpenGL-Refpages/gl4/html/dFdx.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2938
+msgid "|vec_type| **dFdxFine**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdxFine>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2946
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3051
+msgid "Calculates derivatives using local differencing based on the value of ``p`` for the current fragment and its immediate neighbor(s)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2973
+msgid "|vec_type| **dFdy**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdy>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2977
+msgid "Returns the partial derivative of ``p`` with respect to the window y coordinate using local differencing."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:2979
+msgid "Returns either :ref:`dFdyCoarse<shader_func_dFdyCoarse>` or :ref:`dFdyFine<shader_func_dfdyFine>`. The implementation may choose which calculation to perform based upon factors such as performance or the value of the API ``GL_FRAGMENT_SHADER_DERIVATIVE_HINT`` hint."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3008
+msgid "|vec_type| **dFdyCoarse**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdyCoarse>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3014
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3049
+msgid "Returns the partial derivative of ``p`` with respect to the window y coordinate."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3016
+msgid "Calculates derivatives using local differencing based on the value of ``p`` for the current fragment's neighbors, and will possibly, but not necessarily, include the value for the current fragment. That is, over a given area, the implementation can compute derivatives in fewer unique locations than would be allowed for the corresponding dFdyFine and dFdyFine functions."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3043
+msgid "|vec_type| **dFdyFine**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdyFine>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3076
+msgid "|vec_type| **fwidth**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_fwidth>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3078
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3109
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3140
+msgid "Returns the sum of the absolute value of derivatives in x and y."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3080
+msgid "Uses local differencing for the input argument ``p``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3082
+msgid "Equivalent to ``abs(dFdx(p)) + abs(dFdy(p))``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3088
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3119
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3150
+msgid "The partial derivative."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3090
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3121
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/fwidth.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3103
+msgid "|vec_type| **fwidthCoarse**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_fwidthCoarse>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3111
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3142
+msgid "Uses local differencing for the input argument p."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3113
+msgid "Equivalent to ``abs(dFdxCoarse(p)) + abs(dFdyCoarse(p))``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3134
+msgid "|vec_type| **fwidthFine**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_fwidthFine>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3144
+msgid "Equivalent to ``abs(dFdxFine(p)) + abs(dFdyFine(p))``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3152
+msgid "https://registry.khronos.org/OpenGL-Refpages/gl4/html/fwidth.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3174
+msgid "Packing and unpacking functions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3176
+msgid "These functions convert floating-point numbers into various sized integers and then pack those integers into a single 32bit unsigned integer. The 'unpack' functions perform the opposite operation, returning the original floating-point numbers."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "uint"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`packHalf2x16<shader_func_packHalf2x16>`\\ (\\ vec2 v)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`unpackHalf2x16<shader_func_unpackHalf2x16>`\\ (\\ uint v)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3186
+msgid "Convert two 32-bit floats to 16 bit floats and pack them."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`packUnorm2x16<shader_func_packUnorm2x16>`\\ (\\ vec2 v)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`unpackUnorm2x16<shader_func_unpackUnorm2x16>`\\ (\\ uint v)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3189
+msgid "Convert two normalized (range 0..1) 32-bit floats to 16-bit unsigned ints and pack them."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`packSnorm2x16<shader_func_packSnorm2x16>`\\ (\\ vec2 v)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`unpackSnorm2x16<shader_func_unpackSnorm2x16>`\\ (\\ uint v)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3192
+msgid "Convert two signed normalized (range -1..1) 32-bit floats to 16-bit signed ints and pack them."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`packUnorm4x8<shader_func_packUnorm4x8>`\\ (\\ vec4 v)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`unpackUnorm4x8<shader_func_unpackUnorm4x8>`\\ (\\ uint v)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3195
+msgid "Convert four normalized (range 0..1) 32-bit floats into 8-bit unsigned ints and pack them."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`packSnorm4x8<shader_func_packSnorm4x8>`\\ (\\ vec4 v)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`unpackSnorm4x8<shader_func_unpackSnorm4x8>`\\ (\\ uint v)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3198
+msgid "Convert four signed normalized (range -1..1) 32-bit floats into 8-bit signed ints and pack them."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3205
+msgid "Packing and unpacking function descriptions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3211
+msgid "uint **packHalf2x16**\\ (\\ vec2 v) :ref:`🔗<shader_func_packHalf2x16>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3213
+msgid "Converts two 32-bit floating-point quantities to 16-bit floating-point quantities and packs them into a single 32-bit integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3216
+msgid "Returns an unsigned integer obtained by converting the components of a two-component floating-point vector to the 16-bit floating-point representation found in the OpenGL Specification, and then packing these two 16-bit integers into a 32-bit unsigned integer. The first vector component specifies the 16 least-significant bits of the result; the second component specifies the 16 most-significant bits."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param v"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3222
+msgid "A vector of two 32-bit floating-point values that are to be converted to 16-bit representation and packed into the result."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3225
+msgid "The packed value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3227
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/packHalf2x16.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3240
+msgid "vec2 **unpackHalf2x16**\\ (\\ uint v) :ref:`🔗<shader_func_unpackHalf2x16>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3242
+msgid "Inverse of :ref:`packHalf2x16<shader_func_packHalf2x16>`."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3244
+msgid "Unpacks a 32-bit integer into two 16-bit floating-point values, converts them to 32-bit floating-point values, and puts them into a vector. The first component of the vector is obtained from the 16 least-significant bits of ``v``; the second component is obtained from the 16 most-significant bits of ``v``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3249
+msgid "A single 32-bit unsigned integer containing 2 packed 16-bit floating-point values."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3252
+msgid "Two unpacked floating-point values."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3254
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/unpackHalf2x16.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3267
+msgid "uint **packUnorm2x16**\\ (\\ vec2 v) :ref:`🔗<shader_func_packUnorm2x16>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3269
+msgid "Pack floating-point values into an unsigned integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3271
+msgid "Converts each component of the normalized floating-point value v into 16-bit integer values and then packs the results into a 32-bit unsigned integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3273
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3336
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3398
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3461
+msgid "The conversion for component c of ``v`` to fixed-point is performed as follows:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3279
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3342
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3404
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3467
+msgid "The first component of the vector will be written to the least significant bits of the output; the last component will be written to the most significant bits."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3283
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3345
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3408
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3471
+msgid "A vector of values to be packed into an unsigned integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3286
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3348
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3411
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3474
+msgid "Unsigned 32 bit integer containing the packed encoding of the vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3288
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3350
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3413
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3476
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/packUnorm.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3301
+msgid "vec2 **unpackUnorm2x16**\\ (\\ uint v) :ref:`🔗<shader_func_unpackUnorm2x16>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3303
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3491
+msgid "Unpack floating-point values from an unsigned integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3305
+msgid "Unpack single 32-bit unsigned integers into a pair of 16-bit unsigned integers. Then, each component is converted to a normalized floating-point value to generate the returned two-component vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3308
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3370
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3433
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3496
+msgid "The conversion for unpacked fixed point value f to floating-point is performed as follows:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3310
+msgid "f / 65535.0"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3312
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3374
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3437
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3500
+msgid "The first component of the returned vector will be extracted from the least significant bits of the input; the last component will be extracted from the most significant bits."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3315
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3377
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3440
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3503
+msgid "An unsigned integer containing packed floating-point values."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3317
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3379
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3442
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3505
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/unpackUnorm.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3330
+msgid "uint **packSnorm2x16**\\ (\\ vec2 v) :ref:`🔗<shader_func_packSnorm2x16>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3332
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3394
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3457
+msgid "Packs floating-point values into an unsigned integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3334
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3459
+msgid "Convert each component of the normalized floating-point value ``v`` into 16-bit integer values and then packs the results into a 32-bit unsigned integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3363
+msgid "vec2 **unpackSnorm2x16**\\ (\\ uint v) :ref:`🔗<shader_func_unpackSnorm2x16>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3365
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3428
+msgid "Unpacks floating-point values from an unsigned integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3367
+msgid "Unpacks single 32-bit unsigned integers into a pair of 16-bit signed integers. Then, each component is converted to a normalized floating-point value to generate the returned two-component vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3372
+msgid "clamp(f / 32727.0, -1.0, 1.0)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3392
+msgid "uint **packUnorm4x8**\\ (\\ vec4 v) :ref:`🔗<shader_func_packUnorm4x8>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3396
+msgid "Converts each component of the normalized floating-point value ``v`` into 16-bit integer values and then packs the results into a 32-bit unsigned integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3426
+msgid "vec4 **unpackUnorm4x8**\\ (\\ uint v) :ref:`🔗<shader_func_unpackUnorm4x8>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3430
+msgid "Unpacks single 32-bit unsigned integers into four 8-bit unsigned integers. Then, each component is converted to a normalized floating-point value to generate the returned four-component vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3435
+msgid "f / 255.0"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3455
+msgid "uint **packSnorm4x8**\\ (\\ vec4 v) :ref:`🔗<shader_func_packSnorm4x8>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3489
+msgid "vec4 **unpackSnorm4x8**\\ (\\ uint v) :ref:`🔗<shader_func_unpackSnorm4x8>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3493
+msgid "Unpack single 32-bit unsigned integers into four 8-bit signed integers. Then, each component is converted to a normalized floating-point value to generate the returned four-component vector."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3498
+msgid "clamp(f / 127.0, -1.0, 1.0)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3528
+msgid "Bitwise functions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`bitfieldExtract<shader_func_bitfieldExtract>`\\ (\\ |vec_int_type| value, int offset, int bits)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`bitfieldExtract<shader_func_bitfieldExtract>`\\ (\\ |vec_uint_type| value, int offset, int bits)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3535
+msgid "Extracts a range of bits from an integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`bitfieldInsert<shader_func_bitfieldInsert>`\\ (\\ |vec_int_type| base, |vec_int_type| insert, int offset, int bits)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`bitfieldInsert<shader_func_bitfieldInsert>`\\ (\\ |vec_uint_type| base, |vec_uint_type| insert, int offset, int bits)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3538
+msgid "Insert a range of bits into an integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`bitfieldReverse<shader_func_bitfieldReverse>`\\ (\\ |vec_int_type| value)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`bitfieldReverse<shader_func_bitfieldReverse>`\\ (\\ |vec_uint_type| value)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3541
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3709
+msgid "Reverse the order of bits in an integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`bitCount<shader_func_bitCount>`\\ (\\ |vec_int_type| value)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`bitCount<shader_func_bitCount>`\\ (\\ |vec_uint_type| value)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3544
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3738
+msgid "Counts the number of 1 bits in an integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`findLSB<shader_func_findLSB>`\\ (\\ |vec_int_type| value)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`findLSB<shader_func_findLSB>`\\ (\\ |vec_uint_type| value)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3547
+msgid "Find the index of the least significant bit set to 1 in an integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`findMSB<shader_func_findMSB>`\\ (\\ |vec_int_type| value)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`findMSB<shader_func_findMSB>`\\ (\\ |vec_uint_type| value)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3550
+msgid "Find the index of the most significant bit set to 1 in an integer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "|void|"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`imulExtended<shader_func_imulExtended>`\\ (\\ |vec_int_type| x, |vec_int_type| y, out |vec_int_type| msb, out |vec_int_type| lsb)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid ":ref:`umulExtended<shader_func_umulExtended>`\\ (\\ |vec_uint_type| x, |vec_uint_type| y, out |vec_uint_type| msb, out |vec_uint_type| lsb)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3553
+msgid "Multiplies two 32-bit numbers and produce a 64-bit result."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3556
+msgid ":ref:`uaddCarry<shader_func_uaddCarry>`\\ (\\ |vec_uint_type| x, |vec_uint_type| y, out |vec_uint_type| carry)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3556
+msgid "Adds two unsigned integers and generates carry."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3558
+msgid ":ref:`usubBorrow<shader_func_usubBorrow>`\\ (\\ |vec_uint_type| x, |vec_uint_type| y, out |vec_uint_type| borrow)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3558
+msgid "Subtracts two unsigned integers and generates borrow."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3560
+msgid ":ref:`ldexp<shader_func_ldexp>`\\ (\\ |vec_type| x, out |vec_int_type| exp)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3560
+msgid "Assemble a floating-point number from a value and exponent."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3562
+msgid ":ref:`frexp<shader_func_frexp>`\\ (\\ |vec_type| x, out |vec_int_type| exp)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3562
+msgid "Splits a floating-point number (``x``) into significand integral components"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3570
+msgid "Bitwise function descriptions"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3576
+msgid "|vec_int_type| **bitfieldExtract**\\ (\\ |vec_int_type| value, int offset, int bits) :ref:`🔗<shader_func_bitfieldExtract>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3578
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3617
+msgid "Extracts a subset of the bits of ``value`` and returns it in the least significant bits of the result. The range of bits extracted is ``[offset, offset + bits - 1]``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3581
+msgid "The most significant bits of the result will be set to zero."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3584
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3623
+msgid "If bits is zero, the result will be zero."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3587
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3626
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3670
+msgid "The result will be undefined if:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3589
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3628
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3672
+msgid "offset or bits is negative."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3590
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3629
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3673
+msgid "if the sum of offset and bits is greater than the number of bits used to store the operand."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param value"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3593
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3632
+msgid "The integer from which to extract bits."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param offset"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3596
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3635
+msgid "The index of the first bit to extract."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param bits"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3599
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3638
+msgid "The number of bits to extract."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3602
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3641
+msgid "Integer with the requested bits."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3604
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3643
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/bitfieldExtract.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3613
+msgid "|vec_uint_type| **bitfieldExtract**\\ (\\ |vec_uint_type| value, int offset, int bits) :ref:`🔗<shader_func_bitfieldExtract>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3620
+msgid "The most significant bits will be set to the value of ``offset + base - 1`` (i.e., it is sign extended to the width of the return type)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3654
+msgid "|vec_uint_type| **bitfieldExtract**\\ (\\ |vec_uint_type| value, int offset, int bits) :ref:`🔗<shader_func_bitfieldInsert>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3658
+msgid "|vec_uint_type| **bitfieldInsert**\\ (\\ |vec_uint_type| base, |vec_uint_type| insert, int offset, int bits) :ref:`🔗<shader_func_bitfieldInsert>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3662
+msgid "Inserts the ``bits`` least significant bits of ``insert`` into ``base`` at offset ``offset``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3664
+msgid "The returned value will have bits [offset, offset + bits + 1] taken from [0, bits - 1] of ``insert`` and all other bits taken directly from the corresponding bits of base."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3667
+msgid "If bits is zero, the result will be the original value of base."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param base"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3676
+msgid "The integer into which to insert ``insert``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param insert"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3679
+msgid "The value of the bits to insert."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3682
+msgid "The index of the first bit to insert."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3685
+msgid "The number of bits to insert."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3688
+msgid "``base`` with inserted bits."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3690
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/bitfieldInsert.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3701
+msgid "|vec_int_type| **bitfieldReverse**\\ (\\ |vec_int_type| value) :ref:`🔗<shader_func_bitfieldReverse>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3705
+msgid "|vec_uint_type| **bitfieldReverse**\\ (\\ |vec_uint_type| value) :ref:`🔗<shader_func_bitfieldReverse>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3711
+msgid "The bit numbered ``n`` will be taken from bit ``(bits - 1) - n`` of ``value``, where bits is the total number of bits used to represent ``value``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3714
+msgid "The value whose bits to reverse."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3717
+msgid "``value`` but with its bits reversed."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3719
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/bitfieldReverse.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3730
+msgid "|vec_int_type| **bitCount**\\ (\\ |vec_int_type| value) :ref:`🔗<shader_func_bitCount>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3734
+msgid "|vec_uint_type| **bitCount**\\ (\\ |vec_uint_type| value) :ref:`🔗<shader_func_bitCount>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3741
+msgid "The value whose bits to count."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3744
+msgid "The number of bits that are set to 1 in the binary representation of ``value``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3746
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/bitCount.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3757
+msgid "|vec_int_type| **findLSB**\\ (\\ |vec_int_type| value) :ref:`🔗<shader_func_findLSB>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3761
+msgid "|vec_uint_type| **findLSB**\\ (\\ |vec_uint_type| value) :ref:`🔗<shader_func_findLSB>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3765
+msgid "Find the index of the least significant bit set to ``1``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3767
+msgid "If ``value`` is zero, ``-1`` will be returned."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3770
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3804
+msgid "The value whose bits to scan."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3773
+msgid "The bit number of the least significant bit that is set to 1 in the binary representation of value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3775
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/findLSB.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3786
+msgid "|vec_int_type| **findMSB**\\ (\\ |vec_int_type| value) :ref:`🔗<shader_func_findMSB>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3790
+msgid "|vec_uint_type| **findMSB**\\ (\\ |vec_uint_type| value) :ref:`🔗<shader_func_findMSB>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3794
+msgid "Find the index of the most significant bit set to 1."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3797
+msgid "For signed integer types, the sign bit is checked first and then:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3798
+msgid "For positive integers, the result will be the bit number of the most significant bit that is set to 1."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3799
+msgid "For negative integers, the result will be the bit number of the most significant bit set to 0."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3801
+msgid "For a value of zero or negative 1, -1 will be returned."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3807
+msgid "The bit number of the most significant bit that is set to 1 in the binary representation of value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3809
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/findMSB.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3820
+msgid "|void| **imulExtended**\\ (\\ |vec_int_type| x, |vec_int_type| y, out |vec_int_type| msb, out |vec_int_type| lsb) :ref:`🔗<shader_func_imulExtended>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3824
+msgid "Perform 32-bit by 32-bit signed multiplication to produce a 64-bit result."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3826
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3857
+msgid "The 32 least significant bits of this product are returned in ``lsb`` and the 32 most significant bits are returned in ``msb``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3829
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3860
+msgid "The first multiplicand."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3832
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3863
+msgid "The second multiplicand."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param msb"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3835
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3866
+msgid "The variable to receive the most significant word of the product."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param lsb"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3838
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3869
+msgid "The variable to receive the least significant word of the product."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3840
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3871
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/umulExtended.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3851
+msgid "|void| **umulExtended**\\ (\\ |vec_uint_type| x, |vec_uint_type| y, out |vec_uint_type| msb, out |vec_uint_type| lsb) :ref:`🔗<shader_func_umulExtended>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3855
+msgid "Perform 32-bit by 32-bit unsigned multiplication to produce a 64-bit result."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3882
+msgid "|vec_uint_type| **uaddCarry**\\ (\\ |vec_uint_type| x, |vec_uint_type| y, out |vec_uint_type| carry) :ref:`🔗<shader_func_uaddCarry>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3886
+msgid "Add unsigned integers and generate carry."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3888
+msgid "adds two 32-bit unsigned integer variables (scalars or vectors) and generates a 32-bit unsigned integer result, along with a carry output. The value carry is ."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3892
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3921
+msgid "The first operand."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3895
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3924
+msgid "The second operand."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param carry"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3898
+msgid "0 if the sum is less than 2\\ :sup:`32`, otherwise 1."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3901
+msgid "``(x + y) % 2^32``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3903
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/uaddCarry.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3914
+msgid "|vec_uint_type| **usubBorrow**\\ (\\ |vec_uint_type| x, |vec_uint_type| y, out |vec_uint_type| borrow) :ref:`🔗<shader_func_usubBorrow>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3918
+msgid "Subtract unsigned integers and generate borrow."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param borrow"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3927
+msgid "``0`` if ``x >= y``, otherwise ``1``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3930
+msgid "The difference of ``x`` and ``y`` if non-negative, or 2\\ :sup:`32` plus that difference otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3932
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/usubBorrow.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3943
+msgid "|vec_type| **ldexp**\\ (\\ |vec_type| x, out |vec_int_type| exp) :ref:`🔗<shader_func_ldexp>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3947
+msgid "Assembles a floating-point number from a value and exponent."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3950
+msgid "If this product is too large to be represented in the floating-point type, the result is undefined."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3954
+msgid "The value to be used as a source of significand."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:0
+msgid "param exp"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3957
+msgid "The value to be used as a source of exponent."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3960
+msgid "``x * 2^exp``"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3962
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/ldexp.xhtml"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3973
+msgid "|vec_type| **frexp**\\ (\\ |vec_type| x, out |vec_int_type| exp) :ref:`🔗<shader_func_frexp>`"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3977
+msgid "Extracts ``x`` into a floating-point significand in the range ``[0.5, 1.0)`` and in integral exponent of two, such that:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3983
+msgid "For a floating-point value of zero, the significand and exponent are both zero."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3985
+msgid "For a floating-point value that is an infinity or a floating-point NaN, the results are undefined."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3988
+msgid "The value from which significand and exponent are to be extracted."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3991
+msgid "The variable into which to place the exponent of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3994
+msgid "The significand of ``x``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/shader_functions.rst:3996
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/frexp.xhtml"
+msgstr ""

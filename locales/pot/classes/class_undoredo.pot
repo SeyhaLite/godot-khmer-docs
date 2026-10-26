@@ -1,0 +1,455 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_undoredo.rst:11
+msgid "UndoRedo"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:15
+msgid "Provides a high-level interface for implementing undo and redo operations."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:22
+msgid "UndoRedo works by registering methods and property changes inside \"actions\". You can create an action, then provide ways to do and undo this action using function calls and property changes, then commit the action."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:24
+msgid "When an action is committed, all of the ``do_*`` methods will run. If the :ref:`undo()<class_UndoRedo_method_undo>` method is used, the ``undo_*`` methods will run. If the :ref:`redo()<class_UndoRedo_method_redo>` method is used, once again, all of the ``do_*`` methods will run."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:26
+msgid "Here's an example on how to add an action:"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:82
+msgid "Before calling any of the ``add_(un)do_*`` methods, you need to first call :ref:`create_action()<class_UndoRedo_method_create_action>`. Afterwards you need to call :ref:`commit_action()<class_UndoRedo_method_commit_action>`."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:84
+msgid "If you don't need to register a method, you can leave :ref:`add_do_method()<class_UndoRedo_method_add_do_method>` and :ref:`add_undo_method()<class_UndoRedo_method_add_undo_method>` out; the same goes for properties. You can also register more than one method/property."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:86
+msgid "If you are making an :ref:`EditorPlugin<class_EditorPlugin>` and want to integrate into the editor's undo history, use :ref:`EditorUndoRedoManager<class_EditorUndoRedoManager>` instead."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:88
+msgid "If you are registering multiple properties/method which depend on one another, be aware that by default undo operation are called in the same order they have been added. Therefore instead of grouping do operation with their undo operations it is better to group do on one side and undo on the other as shown below."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:126
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:132
+#: ../../classes/class_undoredo.rst:166
+#: ../../classes/class_undoredo.rst:170
+#: ../../classes/class_undoredo.rst:172
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:132
+msgid ":ref:`max_steps<class_UndoRedo_property_max_steps>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:132
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:138
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:144
+#: ../../classes/class_undoredo.rst:146
+#: ../../classes/class_undoredo.rst:148
+#: ../../classes/class_undoredo.rst:150
+#: ../../classes/class_undoredo.rst:152
+#: ../../classes/class_undoredo.rst:154
+#: ../../classes/class_undoredo.rst:156
+#: ../../classes/class_undoredo.rst:158
+#: ../../classes/class_undoredo.rst:160
+#: ../../classes/class_undoredo.rst:162
+#: ../../classes/class_undoredo.rst:182
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:144
+msgid ":ref:`add_do_method<class_UndoRedo_method_add_do_method>`\\ (\\ callable\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:146
+msgid ":ref:`add_do_property<class_UndoRedo_method_add_do_property>`\\ (\\ object\\: :ref:`Object<class_Object>`, property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:148
+msgid ":ref:`add_do_reference<class_UndoRedo_method_add_do_reference>`\\ (\\ object\\: :ref:`Object<class_Object>`\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:150
+msgid ":ref:`add_undo_method<class_UndoRedo_method_add_undo_method>`\\ (\\ callable\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:152
+msgid ":ref:`add_undo_property<class_UndoRedo_method_add_undo_property>`\\ (\\ object\\: :ref:`Object<class_Object>`, property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:154
+msgid ":ref:`add_undo_reference<class_UndoRedo_method_add_undo_reference>`\\ (\\ object\\: :ref:`Object<class_Object>`\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:156
+msgid ":ref:`clear_history<class_UndoRedo_method_clear_history>`\\ (\\ increase_version\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:158
+msgid ":ref:`commit_action<class_UndoRedo_method_commit_action>`\\ (\\ execute\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:160
+msgid ":ref:`create_action<class_UndoRedo_method_create_action>`\\ (\\ name\\: :ref:`String<class_String>`, merge_mode\\: :ref:`MergeMode<enum_UndoRedo_MergeMode>` = 0, backward_undo_ops\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:162
+msgid ":ref:`end_force_keep_in_merge_ends<class_UndoRedo_method_end_force_keep_in_merge_ends>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:164
+#: ../../classes/class_undoredo.rst:168
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:164
+msgid ":ref:`get_action_name<class_UndoRedo_method_get_action_name>`\\ (\\ id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:166
+msgid ":ref:`get_current_action<class_UndoRedo_method_get_current_action>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:168
+msgid ":ref:`get_current_action_name<class_UndoRedo_method_get_current_action_name>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:170
+msgid ":ref:`get_history_count<class_UndoRedo_method_get_history_count>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:172
+msgid ":ref:`get_version<class_UndoRedo_method_get_version>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:174
+#: ../../classes/class_undoredo.rst:176
+#: ../../classes/class_undoredo.rst:178
+#: ../../classes/class_undoredo.rst:180
+#: ../../classes/class_undoredo.rst:184
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:174
+msgid ":ref:`has_redo<class_UndoRedo_method_has_redo>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:176
+msgid ":ref:`has_undo<class_UndoRedo_method_has_undo>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:178
+msgid ":ref:`is_committing_action<class_UndoRedo_method_is_committing_action>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:180
+msgid ":ref:`redo<class_UndoRedo_method_redo>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:182
+msgid ":ref:`start_force_keep_in_merge_ends<class_UndoRedo_method_start_force_keep_in_merge_ends>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:184
+msgid ":ref:`undo<class_UndoRedo_method_undo>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:194
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:200
+msgid "**version_changed**\\ (\\ ) :ref:`🔗<class_UndoRedo_signal_version_changed>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:202
+msgid "Called when :ref:`undo()<class_UndoRedo_method_undo>` or :ref:`redo()<class_UndoRedo_method_redo>` was called."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:211
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:217
+msgid "enum **MergeMode**: :ref:`🔗<enum_UndoRedo_MergeMode>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:223
+msgid ":ref:`MergeMode<enum_UndoRedo_MergeMode>` **MERGE_DISABLE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:225
+msgid "Makes \"do\"/\"undo\" operations stay in separate actions."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:231
+msgid ":ref:`MergeMode<enum_UndoRedo_MergeMode>` **MERGE_ENDS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:233
+msgid "Merges this action with the previous one if they have the same name. Keeps only the first action's \"undo\" operations and the last action's \"do\" operations. Useful for sequential changes to a single value."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:239
+msgid ":ref:`MergeMode<enum_UndoRedo_MergeMode>` **MERGE_ALL** = ``2``"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:241
+msgid "Merges this action with the previous one if they have the same name."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:250
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:256
+msgid ":ref:`int<class_int>` **max_steps** = ``0`` :ref:`🔗<class_UndoRedo_property_max_steps>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:260
+msgid "|void| **set_max_steps**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:261
+msgid ":ref:`int<class_int>` **get_max_steps**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:263
+msgid "The maximum number of steps that can be stored in the undo/redo history. If the number of stored steps exceeds this limit, older steps are removed from history and can no longer be reached by calling :ref:`undo()<class_UndoRedo_method_undo>`. A value of ``0`` or lower means no limit."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:272
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:278
+msgid "|void| **add_do_method**\\ (\\ callable\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_UndoRedo_method_add_do_method>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:280
+msgid "Register a :ref:`Callable<class_Callable>` that will be called when the action is committed."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:290
+msgid "|void| **add_do_property**\\ (\\ object\\: :ref:`Object<class_Object>`, property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_UndoRedo_method_add_do_property>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:292
+msgid "Register a ``property`` that would change its value to ``value`` when the action is committed."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:302
+msgid "|void| **add_do_reference**\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) :ref:`🔗<class_UndoRedo_method_add_do_reference>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:304
+msgid "Register a reference to an object that will be erased if the \"do\" history is deleted. This is useful for objects added by the \"do\" action and removed by the \"undo\" action."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:306
+msgid "When the \"do\" history is deleted, if the object is a :ref:`RefCounted<class_RefCounted>`, it will be unreferenced. Otherwise, it will be freed. Do not use for resources."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:325
+msgid "|void| **add_undo_method**\\ (\\ callable\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_UndoRedo_method_add_undo_method>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:327
+msgid "Register a :ref:`Callable<class_Callable>` that will be called when the action is undone."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:337
+msgid "|void| **add_undo_property**\\ (\\ object\\: :ref:`Object<class_Object>`, property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_UndoRedo_method_add_undo_property>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:339
+msgid "Register a ``property`` that would change its value to ``value`` when the action is undone."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:349
+msgid "|void| **add_undo_reference**\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) :ref:`🔗<class_UndoRedo_method_add_undo_reference>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:351
+msgid "Register a reference to an object that will be erased if the \"undo\" history is deleted. This is useful for objects added by the \"undo\" action and removed by the \"do\" action."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:353
+msgid "When the \"undo\" history is deleted, if the object is a :ref:`RefCounted<class_RefCounted>`, it will be unreferenced. Otherwise, it will be freed. Do not use for resources."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:372
+msgid "|void| **clear_history**\\ (\\ increase_version\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_UndoRedo_method_clear_history>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:374
+msgid "Clear the undo/redo history and associated references."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:376
+msgid "Passing ``false`` to ``increase_version`` will prevent the version number from increasing when the history is cleared."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:386
+msgid "|void| **commit_action**\\ (\\ execute\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_UndoRedo_method_commit_action>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:388
+msgid "Commit the action. If ``execute`` is ``true`` (which it is by default), all \"do\" methods/properties are called/set when this function is called."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:398
+msgid "|void| **create_action**\\ (\\ name\\: :ref:`String<class_String>`, merge_mode\\: :ref:`MergeMode<enum_UndoRedo_MergeMode>` = 0, backward_undo_ops\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_UndoRedo_method_create_action>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:400
+msgid "Create a new action. After this is called, do all your calls to :ref:`add_do_method()<class_UndoRedo_method_add_do_method>`, :ref:`add_undo_method()<class_UndoRedo_method_add_undo_method>`, :ref:`add_do_property()<class_UndoRedo_method_add_do_property>`, and :ref:`add_undo_property()<class_UndoRedo_method_add_undo_property>`, then commit the action with :ref:`commit_action()<class_UndoRedo_method_commit_action>`."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:402
+msgid "The way actions are merged is dictated by ``merge_mode``."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:404
+msgid "The way undo operation are ordered in actions is dictated by ``backward_undo_ops``. When ``backward_undo_ops`` is ``false`` undo option are ordered in the same order they were added. Which means the first operation to be added will be the first to be undone."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:414
+msgid "|void| **end_force_keep_in_merge_ends**\\ (\\ ) :ref:`🔗<class_UndoRedo_method_end_force_keep_in_merge_ends>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:416
+msgid "Stops marking operations as to be processed even if the action gets merged with another in the :ref:`MERGE_ENDS<class_UndoRedo_constant_MERGE_ENDS>` mode. See :ref:`start_force_keep_in_merge_ends()<class_UndoRedo_method_start_force_keep_in_merge_ends>`."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:426
+msgid ":ref:`String<class_String>` **get_action_name**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_UndoRedo_method_get_action_name>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:428
+msgid "Gets the action name from its index."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:438
+msgid ":ref:`int<class_int>` **get_current_action**\\ (\\ ) :ref:`🔗<class_UndoRedo_method_get_current_action>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:440
+msgid "Gets the index of the current action."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:450
+msgid ":ref:`String<class_String>` **get_current_action_name**\\ (\\ ) |const| :ref:`🔗<class_UndoRedo_method_get_current_action_name>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:452
+msgid "Gets the name of the current action, equivalent to ``get_action_name(get_current_action())``."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:462
+msgid ":ref:`int<class_int>` **get_history_count**\\ (\\ ) :ref:`🔗<class_UndoRedo_method_get_history_count>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:464
+msgid "Returns how many elements are in the history."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:474
+msgid ":ref:`int<class_int>` **get_version**\\ (\\ ) |const| :ref:`🔗<class_UndoRedo_method_get_version>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:476
+msgid "Gets the version. Every time a new action is committed, the **UndoRedo**'s version number is increased automatically."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:478
+msgid "This is useful mostly to check if something changed from a saved version."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:488
+msgid ":ref:`bool<class_bool>` **has_redo**\\ (\\ ) |const| :ref:`🔗<class_UndoRedo_method_has_redo>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:490
+msgid "Returns ``true`` if a \"redo\" action is available."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:500
+msgid ":ref:`bool<class_bool>` **has_undo**\\ (\\ ) |const| :ref:`🔗<class_UndoRedo_method_has_undo>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:502
+msgid "Returns ``true`` if an \"undo\" action is available."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:512
+msgid ":ref:`bool<class_bool>` **is_committing_action**\\ (\\ ) |const| :ref:`🔗<class_UndoRedo_method_is_committing_action>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:514
+msgid "Returns ``true`` if the **UndoRedo** is currently committing the action, i.e. running its \"do\" method or property change (see :ref:`commit_action()<class_UndoRedo_method_commit_action>`)."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:524
+msgid ":ref:`bool<class_bool>` **redo**\\ (\\ ) :ref:`🔗<class_UndoRedo_method_redo>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:526
+msgid "Redo the last action. Returns ``false`` if there was no action to redo."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:536
+msgid "|void| **start_force_keep_in_merge_ends**\\ (\\ ) :ref:`🔗<class_UndoRedo_method_start_force_keep_in_merge_ends>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:538
+msgid "Marks the next \"do\" and \"undo\" operations to be processed even if the action gets merged with another in the :ref:`MERGE_ENDS<class_UndoRedo_constant_MERGE_ENDS>` mode. Return to normal operation using :ref:`end_force_keep_in_merge_ends()<class_UndoRedo_method_end_force_keep_in_merge_ends>`."
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:548
+msgid ":ref:`bool<class_bool>` **undo**\\ (\\ ) :ref:`🔗<class_UndoRedo_method_undo>`"
+msgstr ""
+
+#: ../../classes/class_undoredo.rst:550
+msgid "Undo the last action. Returns ``false`` if there was no action to undo."
+msgstr ""

@@ -1,0 +1,208 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_fogmaterial.rst:11
+msgid "FogMaterial"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:13
+msgid "**Inherits:** :ref:`Material<class_Material>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:15
+msgid "A material that controls how volumetric fog is rendered, to be assigned to a :ref:`FogVolume<class_FogVolume>`."
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:22
+msgid "A :ref:`Material<class_Material>` resource that can be used by :ref:`FogVolume<class_FogVolume>`\\ s to draw volumetric effects."
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:24
+msgid "If you need more advanced effects, use a custom :doc:`fog shader <../tutorials/shaders/shader_reference/fog_shader>`."
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:29
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:35
+#: ../../classes/class_fogmaterial.rst:43
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:35
+msgid ":ref:`albedo<class_FogMaterial_property_albedo>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:35
+msgid "``Color(1, 1, 1, 1)``"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:37
+#: ../../classes/class_fogmaterial.rst:41
+#: ../../classes/class_fogmaterial.rst:45
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:37
+msgid ":ref:`density<class_FogMaterial_property_density>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:37
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:39
+msgid ":ref:`Texture3D<class_Texture3D>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:39
+msgid ":ref:`density_texture<class_FogMaterial_property_density_texture>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:41
+msgid ":ref:`edge_fade<class_FogMaterial_property_edge_fade>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:41
+msgid "``0.1``"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:43
+msgid ":ref:`emission<class_FogMaterial_property_emission>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:43
+msgid "``Color(0, 0, 0, 1)``"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:45
+msgid ":ref:`height_falloff<class_FogMaterial_property_height_falloff>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:45
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:55
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:61
+msgid ":ref:`Color<class_Color>` **albedo** = ``Color(1, 1, 1, 1)`` :ref:`🔗<class_FogMaterial_property_albedo>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:65
+msgid "|void| **set_albedo**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:66
+msgid ":ref:`Color<class_Color>` **get_albedo**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:68
+msgid "The single-scattering :ref:`Color<class_Color>` of the :ref:`FogVolume<class_FogVolume>`. Internally, :ref:`albedo<class_FogMaterial_property_albedo>` is converted into single-scattering, which is additively blended with other :ref:`FogVolume<class_FogVolume>`\\ s and the :ref:`Environment.volumetric_fog_albedo<class_Environment_property_volumetric_fog_albedo>`."
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:78
+msgid ":ref:`float<class_float>` **density** = ``1.0`` :ref:`🔗<class_FogMaterial_property_density>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:82
+msgid "|void| **set_density**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:83
+msgid ":ref:`float<class_float>` **get_density**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:85
+msgid "The density of the :ref:`FogVolume<class_FogVolume>`. Denser objects are more opaque, but may suffer from under-sampling artifacts that look like stripes. Negative values can be used to subtract fog from other :ref:`FogVolume<class_FogVolume>`\\ s or global volumetric fog."
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:87
+msgid "\\ **Note:** Due to limited precision, :ref:`density<class_FogMaterial_property_density>` values between ``-0.001`` and ``0.001`` (exclusive) act like ``0.0``. This does not apply to :ref:`Environment.volumetric_fog_density<class_Environment_property_volumetric_fog_density>`."
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:97
+msgid ":ref:`Texture3D<class_Texture3D>` **density_texture** :ref:`🔗<class_FogMaterial_property_density_texture>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:101
+msgid "|void| **set_density_texture**\\ (\\ value\\: :ref:`Texture3D<class_Texture3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:102
+msgid ":ref:`Texture3D<class_Texture3D>` **get_density_texture**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:104
+msgid "The 3D texture that is used to scale the :ref:`density<class_FogMaterial_property_density>` of the :ref:`FogVolume<class_FogVolume>`. This can be used to vary fog density within the :ref:`FogVolume<class_FogVolume>` with any kind of static pattern. For animated effects, consider using a custom :doc:`fog shader <../tutorials/shaders/shader_reference/fog_shader>`."
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:114
+msgid ":ref:`float<class_float>` **edge_fade** = ``0.1`` :ref:`🔗<class_FogMaterial_property_edge_fade>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:118
+msgid "|void| **set_edge_fade**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:119
+msgid ":ref:`float<class_float>` **get_edge_fade**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:121
+msgid "The hardness of the edges of the :ref:`FogVolume<class_FogVolume>`. A higher value will result in softer edges, while a lower value will result in harder edges."
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:131
+msgid ":ref:`Color<class_Color>` **emission** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_FogMaterial_property_emission>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:135
+msgid "|void| **set_emission**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:136
+msgid ":ref:`Color<class_Color>` **get_emission**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:138
+msgid "The :ref:`Color<class_Color>` of the light emitted by the :ref:`FogVolume<class_FogVolume>`. Emitted light will not cast light or shadows on other objects, but can be useful for modulating the :ref:`Color<class_Color>` of the :ref:`FogVolume<class_FogVolume>` independently from light sources."
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:148
+msgid ":ref:`float<class_float>` **height_falloff** = ``0.0`` :ref:`🔗<class_FogMaterial_property_height_falloff>`"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:152
+msgid "|void| **set_height_falloff**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:153
+msgid ":ref:`float<class_float>` **get_height_falloff**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fogmaterial.rst:155
+msgid "The rate by which the height-based fog decreases in density as height increases in world space. A high falloff will result in a sharp transition, while a low falloff will result in a smoother transition. A value of ``0.0`` results in uniform-density fog. The height threshold is determined by the height of the associated :ref:`FogVolume<class_FogVolume>`."
+msgstr ""

@@ -1,0 +1,767 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:4
+msgid "Upgrading from Godot 4.4 to Godot 4.5"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:6
+msgid "For most games and apps made with 4.4 it should be relatively safe to migrate to 4.5. This page intends to cover everything you need to pay attention to when migrating your project."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:11
+msgid "Breaking changes"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:13
+msgid "If you are migrating from 4.4 to 4.5, the breaking changes listed here might affect you. Changes are grouped by areas/systems."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:18
+msgid "In order to support `new Google Play requirements`_ Android now requires targeting .NET 9 when exporting C# projects to Android, other platforms continue to use .NET 8 as the minimum required version but newer versions are supported and encouraged."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:23
+msgid "If you are using C# in your project and want to export to Android, you will need to upgrade your project to .NET 9 (see `Upgrading to a new .NET version`_ for instructions)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:27
+msgid "This article indicates whether each breaking change affects GDScript and whether the C# breaking change is *binary compatible* or *source compatible*:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:30
+msgid "**Binary compatible** - Existing binaries will load and execute successfully without recompilation, and the run-time behavior won't change."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:32
+msgid "**Source compatible** - Source code will compile successfully without changes when upgrading Godot."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:36
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:217
+msgid "Core"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:39
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:52
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:74
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:98
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:149
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:178
+msgid "Change"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:39
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:52
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:74
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:98
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:149
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:178
+msgid "GDScript Compatible"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:39
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:52
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:74
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:98
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:149
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:178
+msgid "C# Binary Compatible"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:39
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:52
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:74
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:98
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:149
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:178
+msgid "C# Source Compatible"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:39
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:52
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:74
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:98
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:149
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:178
+msgid "Introduced"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:41
+msgid "**JSONRPC**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:42
+msgid "Method ``set_scope`` replaced by ``set_method``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:42
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:44
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:60
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:61
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:77
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:78
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:79
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:80
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:81
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:82
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:83
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:85
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:86
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:87
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:139
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:140
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:141
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:142
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:157
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:159
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:161
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:185
+msgid "|❌|"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:42
+msgid "|❌ with stub|"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:42
+msgid "`GH-104890`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:43
+msgid "**Node**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:44
+msgid "Method ``get_rpc_config`` renamed to ``get_node_rpc_config``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:44
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:45
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:55
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:56
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:58
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:60
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:61
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:101
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:102
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:103
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:104
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:105
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:106
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:108
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:109
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:110
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:111
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:112
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:113
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:115
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:116
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:117
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:118
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:119
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:120
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:122
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:123
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:125
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:126
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:127
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:128
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:129
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:130
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:132
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:133
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:134
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:135
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:137
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:152
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:153
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:154
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:155
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:181
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:183
+msgid "|✔️ with compat|"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:44
+msgid "`GH-106848`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:45
+msgid "Method ``set_name`` changes ``name`` parameter type from ``String`` to ``StringName``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:45
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:55
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:56
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:58
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:77
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:78
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:79
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:80
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:81
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:82
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:83
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:85
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:86
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:87
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:101
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:102
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:103
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:104
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:105
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:106
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:108
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:109
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:110
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:111
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:112
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:113
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:115
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:116
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:117
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:118
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:119
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:120
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:122
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:123
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:125
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:126
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:127
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:128
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:129
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:130
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:132
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:133
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:134
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:135
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:137
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:152
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:153
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:154
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:155
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:181
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:183
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:185
+msgid "|✔️|"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:45
+msgid "`GH-76560`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:49
+msgid "Rendering"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:54
+msgid "**DisplayServer**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:55
+msgid "Method ``file_dialog_show`` adds a new ``parent_window_id`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:55
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:56
+msgid "`GH-98194`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:56
+msgid "Method ``file_dialog_with_options_show`` adds a new ``parent_window_id`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:57
+msgid "**RenderingDevice**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:58
+msgid "Method ``texture_create_from_extension`` adds a new ``mipmaps`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:58
+msgid "`GH-105570`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:59
+msgid "**RenderingServer**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:60
+msgid "Method ``instance_reset_physics_interpolation`` removed"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:60
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:61
+msgid "`GH-104269`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:61
+msgid "Method ``instance_set_interpolated`` removed"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:66
+msgid "In C#, the enum ``RenderingDevice.Features`` breaks compatibility because of the way the bindings generator detects the enum prefix. New members were added to the enum in `GH-103941`_ that caused the enum member ``Address`` to be renamed to ``BufferDeviceAddress``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:71
+msgid "GLTF"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:76
+msgid "**GLTFAccessor**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:77
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:86
+msgid "Property ``byte_offset`` changes type metadata from ``int32`` to ``int64``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:77
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:78
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:79
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:80
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:81
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:82
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:83
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:85
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:86
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:87
+msgid "`GH-106220`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:78
+msgid "Property ``component_type`` changes type from ``int`` to ``GLTFAccessor::GLTFComponentType``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:79
+msgid "Property ``count`` changes type metadata from ``int32`` to ``int64``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:80
+msgid "Property ``sparse_count`` changes type metadata from ``int32`` to ``int64``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:81
+msgid "Property ``sparse_indices_byte_offset`` changes type metadata from ``int32`` to ``int64``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:82
+msgid "Property ``sparse_indices_component_type`` changes type from ``int`` to ``GLTFAccessor::GLTFComponentType``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:83
+msgid "Property ``sparse_values_byte_offset`` changes type metadata from ``int32`` to ``int64``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:84
+msgid "**GLTFBufferView**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:85
+msgid "Property ``byte_length`` changes type metadata from ``int32`` to ``int64``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:87
+msgid "Property ``byte_stride`` changes type metadata from ``int32`` to ``int64``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:92
+msgid "As a result of changing the type metadata, the C# bindings changed the type from ``int`` (32-bytes) to ``long`` (64-bytes)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:95
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:286
+msgid "Text"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:100
+msgid "**CanvasItem**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:101
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:108
+msgid "Method ``draw_char`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:101
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:102
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:103
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:104
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:105
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:106
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:108
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:109
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:110
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:111
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:112
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:113
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:122
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:123
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:125
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:126
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:127
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:128
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:129
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:130
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:132
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:133
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:134
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:135
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:139
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:140
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:141
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:142
+msgid "`GH-104872`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:102
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:109
+msgid "Method ``draw_char_outline`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:103
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:110
+msgid "Method ``draw_multiline_string`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:104
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:111
+msgid "Method ``draw_multiline_string_outline`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:105
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:112
+msgid "Method ``draw_string`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:106
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:113
+msgid "Method ``draw_string_outline`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:107
+msgid "**Font**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:114
+msgid "**RichTextLabel**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:115
+msgid "Method ``add_image`` adds a new ``alt_text`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:115
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:118
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:137
+msgid "`GH-76829`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:116
+msgid "Method ``add_image`` replaced ``size_in_percent`` parameter by ``width_in_percent`` and ``height_in_percent``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:116
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:120
+msgid "`GH-107347`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:117
+msgid "Method ``push_strikethrough`` adds optional ``color`` parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:117
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:119
+msgid "`GH-106300`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:118
+msgid "Method ``push_table`` adds a new ``name`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:119
+msgid "Method ``push_underline`` adds optional ``color`` parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:120
+msgid "Method ``update_image`` replaced ``size_in_percent`` parameter by ``width_in_percent`` and ``height_in_percent``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:121
+msgid "**TextLine**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:122
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:125
+msgid "Method ``draw`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:123
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:130
+msgid "Method ``draw_outline`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:124
+msgid "**TextParagraph**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:126
+msgid "Method ``draw_dropcap`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:127
+msgid "Method ``draw_dropcap_outline`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:128
+msgid "Method ``draw_line`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:129
+msgid "Method ``draw_line_outline`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:131
+msgid "**TextServer**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:132
+msgid "Method ``font_draw_glyph`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:133
+msgid "Method ``font_draw_glyph_outline`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:134
+msgid "Method ``shaped_text_draw`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:135
+msgid "Method ``shaped_text_draw_outline`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:136
+msgid "**TreeItem**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:137
+msgid "Method ``add_button`` adds a new ``alt_text`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:138
+msgid "**TextServerExtension**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:139
+msgid "Method ``_font_draw_glyph`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:140
+msgid "Method ``_font_draw_glyph_outline`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:141
+msgid "Method ``_shaped_text_draw`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:142
+msgid "Method ``_shaped_text_draw_outline`` adds a new ``oversampling`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:146
+msgid "XR"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:151
+msgid "**OpenXRAPIExtension**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:152
+msgid "Method ``register_composition_layer_provider`` changes ``extension`` parameter type from ``OpenXRExtensionWrapperExtension`` to ``OpenXRExtensionWrapper``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:152
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:153
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:154
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:155
+msgid "`GH-104087`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:153
+msgid "Method ``register_projection_views_extension`` changes ``extension`` parameter type from ``OpenXRExtensionWrapperExtension`` to ``OpenXRExtensionWrapper``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:154
+msgid "Method ``unregister_composition_layer_provider`` changes ``extension`` parameter type from ``OpenXRExtensionWrapperExtension`` to ``OpenXRExtensionWrapper``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:155
+msgid "Method ``unregister_projection_views_extension`` changes ``extension`` parameter type from ``OpenXRExtensionWrapperExtension`` to ``OpenXRExtensionWrapper``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:156
+msgid "**OpenXRBindingModifierEditor**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:157
+msgid "Type ``OpenXRBindingModifierEditor`` changed API type from Core to Editor"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:157
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:159
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:161
+msgid "`GH-103869`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:158
+msgid "**OpenXRInteractionProfileEditor**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:159
+msgid "Type ``OpenXRInteractionProfileEditor`` changed API type from Core to Editor"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:160
+msgid "**OpenXRInteractionProfileEditorBase**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:161
+msgid "Type ``OpenXRInteractionProfileEditorBase`` changed API type from Core to Editor"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:166
+msgid "Classes ``OpenXRBindingModifierEditor``, ``OpenXRInteractionProfileEditor``, and ``OpenXRInteractionProfileEditorBase`` are only available in the editor. Using them outside of the editor will result in a compilation error."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:169
+msgid "In C#, this means the types are moved from the ``GodotSharp`` assembly to the ``GodotSharpEditor`` assembly. Make sure to wrap code that uses these types in a ``#if TOOLS`` block to ensure they are not included in an exported game."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:172
+msgid "**This change was also backported to 4.4.1.**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:175
+msgid "Editor plugins"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:180
+msgid "**EditorExportPlatform**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:181
+msgid "Method ``get_forced_export_files`` adds a new ``preset`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:181
+msgid "`GH-71542`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:182
+msgid "**EditorUndoRedoManager**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:183
+msgid "Method ``create_action`` adds a new ``mark_unsaved`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:183
+msgid "`GH-106121`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:184
+msgid "**EditorExportPlatformExtension**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:185
+msgid "Method ``_get_option_icon`` changes return type from ``ImageTexture`` to ``Texture2D``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:185
+msgid "`GH-108825`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:189
+msgid "Behavior changes"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:191
+msgid "In 4.5, some behavior changes have been introduced, which might require you to adjust your project."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:194
+msgid "TileMapLayer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:196
+msgid ":ref:`TileMapLayer.get_coords_for_body_rid() <class_TileMapLayer_method_get_coords_for_body_rid>` will return different values in 4.5 compared to 4.4, as TileMapLayer physics chunking is enabled by default. Higher values of :ref:`TileMapLayer.physics_quadrant_size <class_TileMapLayer_property_physics_quadrant_size>` will make this function less precise. To get the exact cell coordinates like in 4.4 and prior versions, you need to set :ref:`TileMapLayer.physics_quadrant_size <class_TileMapLayer_property_physics_quadrant_size>` to ``1``, which disables physics chunking."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:206
+msgid "3D Model Import"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:208
+msgid "A fix has been made to the 3D model importers to correctly handle non-joint nodes within a skeleton hierarchy (`GH-104184`_). To preserve compatibility, the default behavior is to import existing files with the same behavior as before (`GH-107352`_). New ``.gltf``, ``.glb``, ``.blend``, and ``.fbx`` files (without a corresponding ``.import`` file) will be imported with the new behavior. However, for existing files, if you want to use the new behavior, you must change the \"Naming Version\" option at the bottom of the Import dock:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:221
+msgid ":ref:`Resource.duplicate(true) <class_Resource_method_duplicate>` (which performs deep duplication) now only duplicates resources internal to the resource file it's called on. In 4.4, this duplicated everything instead, including external resources. If you were deep-duplicating a resource that contained references to other external resources, those external resources aren't duplicated anymore. You must call :ref:`Resource.duplicate_deep(DEEP_DUPLICATE_ALL) <class_Resource_method_duplicate_deep>` instead to keep the old behavior."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:231
+msgid ":ref:`ProjectSettings.add_property_info() <class_ProjectSettings_method_add_property_info>` now prints a warning when the dictionary parameter has missing keys or invalid keys. Most importantly, it will now warn when a ``usage`` key is passed, as this key is not used. This was also the case before 4.5, but it was silently ignored instead. As a reminder, to set property usage information correctly, you must use :ref:`ProjectSettings.set_as_basic() <class_ProjectSettings_method_set_as_basic>`, :ref:`ProjectSettings.set_restart_if_changed() <class_ProjectSettings_method_set_restart_if_changed>`, or :ref:`ProjectSettings.set_as_internal() <class_ProjectSettings_method_set_as_internal>` instead."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:242
+msgid "In C#, ``StringExtensions.PathJoin`` now avoids adding an extra path separator when the original string is empty, or when the appended path starts with a path separator (`GH-105281`_)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:247
+msgid "In C#, ``StringExtensions.GetExtension`` now returns an empty string instead of the original string when the original string does not contain an extension (`GH-108041`_)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:252
+msgid "In C#, the ``Quaternion(Vector3, Vector3)`` constructor now correctly creates a quaternion representing the shortest arc between the two input vectors. Previously, it would return incorrect values for certain inputs (`GH-107618`_)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:257
+msgid "Navigation"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:261
+msgid "By default, the regions in a NavigationServer map now update asynchronously using threads to improve performance. This can cause additional delay in the update due to thread synchronisation. The asynchronous region update can be toggled with the ``navigation/world/region_use_async_iterations`` project setting."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:266
+msgid "The merging of navmeshes in the NavigationServer has changed processing order. Regions now merge and cache internal navmeshes first, then the remaining free edges are merged by the navigation map. If a project had navigation map synchronisation errors before, it might now have shifted affected edges, making already existing errors in a layout more noticeable in the pathfinding. The ``navigation/2d_or_3d/merge_rasterizer_cell_scale`` project setting can be set to a lower value to increase the detail of the rasterization grid (with `0.01` being the smallest cell size possible). If edge merge errors still persist with the lowest possible rasterization scale value, the error may be caused by overlap: two navmeshes are stacked on top of each other, causing geometry conflict."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:276
+msgid "Physics"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:280
+msgid "When the 3D physics engine is set to Jolt Physics, you will now always have overlaps between ``Area3D`` and static bodies reported by default, as the ``physics/jolt_physics_3d/simulation/areas_detect_static_bodies`` project setting has been removed (`GH-105746`_). If you still want such overlaps to be ignored, you will need to change the collision mask or layer of either the ``Area3D`` or the static body instead."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.5.rst:290
+msgid "In GDScript, calls to functions ``RichTextLabel::add_image`` and ``RichTextLabel::update_image`` will continue to work, but the ``size_in_percent`` argument will now be used as the value for ``width_in_percent`` and ``height_in_percent`` will default to ``false`` (`GH-107347`_). To restore the previous behavior, you can explicitly set ``height_in_percent`` to the same value you were passing as ``size_in_percent``."
+msgstr ""

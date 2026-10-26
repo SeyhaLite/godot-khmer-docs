@@ -1,0 +1,69 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_compressedtexture2darray.rst:11
+msgid "CompressedTexture2DArray"
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:13
+msgid "**Inherits:** :ref:`CompressedTextureLayered<class_CompressedTextureLayered>` **<** :ref:`TextureLayered<class_TextureLayered>` **<** :ref:`Texture<class_Texture>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:15
+msgid "Array of 2-dimensional textures, optionally compressed."
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:22
+msgid "A texture array that is loaded from a ``.ctexarray`` file. This file format is internal to Godot; it is created by importing other image formats with the import system. **CompressedTexture2DArray** can use one of 4 compression methods:"
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:24
+msgid "Lossless (WebP or PNG, uncompressed on the GPU)"
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:26
+msgid "Lossy (WebP, uncompressed on the GPU)"
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:28
+msgid "VRAM Compressed (compressed on the GPU)"
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:30
+msgid "VRAM Uncompressed (uncompressed on the GPU)"
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:32
+msgid "Basis Universal (compressed on the GPU. Lower file sizes than VRAM Compressed, but slower to compress and lower quality than VRAM Compressed)"
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:34
+msgid "Only **VRAM Compressed** actually reduces the memory usage on the GPU. The **Lossless** and **Lossy** compression methods will reduce the required storage on disk, but they will not reduce memory usage on the GPU as the texture is sent to the GPU uncompressed."
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:36
+msgid "Using **VRAM Compressed** also improves loading times, as VRAM-compressed textures are faster to load compared to textures using lossless or lossy compression. VRAM compression can exhibit noticeable artifacts and is intended to be used for 3D rendering, not 2D."
+msgstr ""
+
+#: ../../classes/class_compressedtexture2darray.rst:38
+msgid "See :ref:`Texture2DArray<class_Texture2DArray>` for a general description of texture arrays."
+msgstr ""

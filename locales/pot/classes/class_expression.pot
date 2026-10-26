@@ -1,0 +1,133 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_expression.rst:11
+msgid "Expression"
+msgstr ""
+
+#: ../../classes/class_expression.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_expression.rst:15
+msgid "A class that stores an expression you can execute."
+msgstr ""
+
+#: ../../classes/class_expression.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_expression.rst:22
+msgid "An expression can be made of any arithmetic operation, built-in math function call, method call of a passed instance, or built-in type construction call."
+msgstr ""
+
+#: ../../classes/class_expression.rst:24
+msgid "An example expression text using the built-in math functions could be ``sqrt(pow(3, 2) + pow(4, 2))``."
+msgstr ""
+
+#: ../../classes/class_expression.rst:26
+msgid "In the following example we use a :ref:`LineEdit<class_LineEdit>` node to write our expression and show the result."
+msgstr ""
+
+#: ../../classes/class_expression.rst:76
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_expression.rst:78
+msgid ":doc:`Evaluating Expressions <../tutorials/scripting/evaluating_expressions>`"
+msgstr ""
+
+#: ../../classes/class_expression.rst:83
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_expression.rst:89
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_expression.rst:89
+msgid ":ref:`execute<class_Expression_method_execute>`\\ (\\ inputs\\: :ref:`Array<class_Array>` = [], base_instance\\: :ref:`Object<class_Object>` = null, show_error\\: :ref:`bool<class_bool>` = true, const_calls_only\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_expression.rst:91
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_expression.rst:91
+msgid ":ref:`get_error_text<class_Expression_method_get_error_text>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_expression.rst:93
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_expression.rst:93
+msgid ":ref:`has_execute_failed<class_Expression_method_has_execute_failed>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_expression.rst:95
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_expression.rst:95
+msgid ":ref:`parse<class_Expression_method_parse>`\\ (\\ expression\\: :ref:`String<class_String>`, input_names\\: :ref:`PackedStringArray<class_PackedStringArray>` = PackedStringArray()\\ )"
+msgstr ""
+
+#: ../../classes/class_expression.rst:105
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_expression.rst:111
+msgid ":ref:`Variant<class_Variant>` **execute**\\ (\\ inputs\\: :ref:`Array<class_Array>` = [], base_instance\\: :ref:`Object<class_Object>` = null, show_error\\: :ref:`bool<class_bool>` = true, const_calls_only\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_Expression_method_execute>`"
+msgstr ""
+
+#: ../../classes/class_expression.rst:113
+msgid "Executes the expression that was previously parsed by :ref:`parse()<class_Expression_method_parse>` and returns the result. Before you use the returned object, you should check if the method failed by calling :ref:`has_execute_failed()<class_Expression_method_has_execute_failed>`."
+msgstr ""
+
+#: ../../classes/class_expression.rst:115
+msgid "If you defined input variables in :ref:`parse()<class_Expression_method_parse>`, you can specify their values in the inputs array, in the same order."
+msgstr ""
+
+#: ../../classes/class_expression.rst:125
+msgid ":ref:`String<class_String>` **get_error_text**\\ (\\ ) |const| :ref:`🔗<class_Expression_method_get_error_text>`"
+msgstr ""
+
+#: ../../classes/class_expression.rst:127
+msgid "Returns the error text if :ref:`parse()<class_Expression_method_parse>` or :ref:`execute()<class_Expression_method_execute>` has failed."
+msgstr ""
+
+#: ../../classes/class_expression.rst:137
+msgid ":ref:`bool<class_bool>` **has_execute_failed**\\ (\\ ) |const| :ref:`🔗<class_Expression_method_has_execute_failed>`"
+msgstr ""
+
+#: ../../classes/class_expression.rst:139
+msgid "Returns ``true`` if :ref:`execute()<class_Expression_method_execute>` has failed."
+msgstr ""
+
+#: ../../classes/class_expression.rst:149
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **parse**\\ (\\ expression\\: :ref:`String<class_String>`, input_names\\: :ref:`PackedStringArray<class_PackedStringArray>` = PackedStringArray()\\ ) :ref:`🔗<class_Expression_method_parse>`"
+msgstr ""
+
+#: ../../classes/class_expression.rst:151
+msgid "Parses the expression and returns an :ref:`Error<enum_@GlobalScope_Error>` code."
+msgstr ""
+
+#: ../../classes/class_expression.rst:153
+msgid "You can optionally specify names of variables that may appear in the expression with ``input_names``, so that you can bind them when it gets executed."
+msgstr ""

@@ -1,0 +1,1745 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_input.rst:11
+msgid "Input"
+msgstr ""
+
+#: ../../classes/class_input.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:15
+msgid "A singleton for handling inputs."
+msgstr ""
+
+#: ../../classes/class_input.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_input.rst:22
+msgid "The **Input** singleton handles key presses, mouse buttons and movement, gamepads, and input actions. Actions and their events can be set in the **Input Map** tab in **Project > Project Settings**, or with the :ref:`InputMap<class_InputMap>` class."
+msgstr ""
+
+#: ../../classes/class_input.rst:24
+msgid "\\ **Note:** **Input**'s methods reflect the global input state and are not affected by :ref:`Control.accept_event()<class_Control_method_accept_event>` or :ref:`Viewport.set_input_as_handled()<class_Viewport_method_set_input_as_handled>`, as those methods only deal with the way input is propagated in the :ref:`SceneTree<class_SceneTree>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_input.rst:31
+msgid ":doc:`Inputs documentation index <../tutorials/inputs/index>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:33
+msgid "`2D Dodge The Creeps Demo <https://godotengine.org/asset-library/asset/2712>`__"
+msgstr ""
+
+#: ../../classes/class_input.rst:35
+msgid "`3D Voxel Demo <https://godotengine.org/asset-library/asset/2755>`__"
+msgstr ""
+
+#: ../../classes/class_input.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_input.rst:46
+#: ../../classes/class_input.rst:48
+#: ../../classes/class_input.rst:50
+#: ../../classes/class_input.rst:54
+#: ../../classes/class_input.rst:126
+#: ../../classes/class_input.rst:128
+#: ../../classes/class_input.rst:130
+#: ../../classes/class_input.rst:132
+#: ../../classes/class_input.rst:134
+#: ../../classes/class_input.rst:136
+#: ../../classes/class_input.rst:138
+#: ../../classes/class_input.rst:140
+#: ../../classes/class_input.rst:142
+#: ../../classes/class_input.rst:144
+#: ../../classes/class_input.rst:146
+#: ../../classes/class_input.rst:148
+#: ../../classes/class_input.rst:150
+#: ../../classes/class_input.rst:152
+#: ../../classes/class_input.rst:154
+#: ../../classes/class_input.rst:156
+#: ../../classes/class_input.rst:158
+#: ../../classes/class_input.rst:160
+#: ../../classes/class_input.rst:162
+#: ../../classes/class_input.rst:186
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:46
+msgid ":ref:`emulate_mouse_from_touch<class_Input_property_emulate_mouse_from_touch>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:48
+msgid ":ref:`emulate_touch_from_mouse<class_Input_property_emulate_touch_from_mouse>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:50
+msgid ":ref:`ignore_joypad_on_unfocused_application<class_Input_property_ignore_joypad_on_unfocused_application>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:52
+msgid ":ref:`MouseMode<enum_Input_MouseMode>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:52
+msgid ":ref:`mouse_mode<class_Input_property_mouse_mode>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:54
+msgid ":ref:`use_accumulated_input<class_Input_property_use_accumulated_input>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:60
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_input.rst:66
+#: ../../classes/class_input.rst:68
+#: ../../classes/class_input.rst:70
+#: ../../classes/class_input.rst:72
+#: ../../classes/class_input.rst:74
+#: ../../classes/class_input.rst:164
+#: ../../classes/class_input.rst:166
+#: ../../classes/class_input.rst:168
+#: ../../classes/class_input.rst:170
+#: ../../classes/class_input.rst:172
+#: ../../classes/class_input.rst:174
+#: ../../classes/class_input.rst:176
+#: ../../classes/class_input.rst:178
+#: ../../classes/class_input.rst:180
+#: ../../classes/class_input.rst:182
+#: ../../classes/class_input.rst:184
+#: ../../classes/class_input.rst:188
+#: ../../classes/class_input.rst:190
+#: ../../classes/class_input.rst:192
+#: ../../classes/class_input.rst:194
+#: ../../classes/class_input.rst:196
+#: ../../classes/class_input.rst:198
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_input.rst:66
+msgid ":ref:`action_press<class_Input_method_action_press>`\\ (\\ action\\: :ref:`StringName<class_StringName>`, strength\\: :ref:`float<class_float>` = 1.0\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:68
+msgid ":ref:`action_release<class_Input_method_action_release>`\\ (\\ action\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:70
+msgid ":ref:`add_joy_mapping<class_Input_method_add_joy_mapping>`\\ (\\ mapping\\: :ref:`String<class_String>`, update_existing\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:72
+msgid ":ref:`clear_joy_motion_sensors_calibration<class_Input_method_clear_joy_motion_sensors_calibration>`\\ (\\ device\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:74
+msgid ":ref:`flush_buffered_events<class_Input_method_flush_buffered_events>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:76
+#: ../../classes/class_input.rst:88
+#: ../../classes/class_input.rst:90
+#: ../../classes/class_input.rst:92
+#: ../../classes/class_input.rst:96
+#: ../../classes/class_input.rst:100
+#: ../../classes/class_input.rst:120
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:76
+msgid ":ref:`get_accelerometer<class_Input_method_get_accelerometer>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:78
+#: ../../classes/class_input.rst:80
+#: ../../classes/class_input.rst:82
+#: ../../classes/class_input.rst:94
+#: ../../classes/class_input.rst:106
+#: ../../classes/class_input.rst:110
+#: ../../classes/class_input.rst:112
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:78
+msgid ":ref:`get_action_raw_strength<class_Input_method_get_action_raw_strength>`\\ (\\ action\\: :ref:`StringName<class_StringName>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:80
+msgid ":ref:`get_action_strength<class_Input_method_get_action_strength>`\\ (\\ action\\: :ref:`StringName<class_StringName>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:82
+msgid ":ref:`get_axis<class_Input_method_get_axis>`\\ (\\ negative_action\\: :ref:`StringName<class_StringName>`, positive_action\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:84
+msgid ":ref:`Array<class_Array>`\\[:ref:`int<class_int>`\\]"
+msgstr ""
+
+#: ../../classes/class_input.rst:84
+msgid ":ref:`get_connected_joypads<class_Input_method_get_connected_joypads>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:86
+msgid ":ref:`CursorShape<enum_Input_CursorShape>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:86
+msgid ":ref:`get_current_cursor_shape<class_Input_method_get_current_cursor_shape>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:88
+msgid ":ref:`get_gravity<class_Input_method_get_gravity>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:90
+msgid ":ref:`get_gyroscope<class_Input_method_get_gyroscope>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:92
+msgid ":ref:`get_joy_accelerometer<class_Input_method_get_joy_accelerometer>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:94
+msgid ":ref:`get_joy_axis<class_Input_method_get_joy_axis>`\\ (\\ device\\: :ref:`int<class_int>`, axis\\: :ref:`JoyAxis<enum_@GlobalScope_JoyAxis>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:96
+msgid ":ref:`get_joy_gravity<class_Input_method_get_joy_gravity>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:98
+#: ../../classes/class_input.rst:108
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:98
+msgid ":ref:`get_joy_guid<class_Input_method_get_joy_guid>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:100
+msgid ":ref:`get_joy_gyroscope<class_Input_method_get_joy_gyroscope>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:102
+#: ../../classes/class_input.rst:104
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:102
+msgid ":ref:`get_joy_info<class_Input_method_get_joy_info>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:104
+msgid ":ref:`get_joy_motion_sensors_calibration<class_Input_method_get_joy_motion_sensors_calibration>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:106
+msgid ":ref:`get_joy_motion_sensors_rate<class_Input_method_get_joy_motion_sensors_rate>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:108
+msgid ":ref:`get_joy_name<class_Input_method_get_joy_name>`\\ (\\ device\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:110
+msgid ":ref:`get_joy_vibration_duration<class_Input_method_get_joy_vibration_duration>`\\ (\\ device\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:112
+msgid ":ref:`get_joy_vibration_remaining_duration<class_Input_method_get_joy_vibration_remaining_duration>`\\ (\\ device\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:114
+#: ../../classes/class_input.rst:116
+#: ../../classes/class_input.rst:118
+#: ../../classes/class_input.rst:124
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:114
+msgid ":ref:`get_joy_vibration_strength<class_Input_method_get_joy_vibration_strength>`\\ (\\ device\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:116
+msgid ":ref:`get_last_mouse_screen_velocity<class_Input_method_get_last_mouse_screen_velocity>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:118
+msgid ":ref:`get_last_mouse_velocity<class_Input_method_get_last_mouse_velocity>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:120
+msgid ":ref:`get_magnetometer<class_Input_method_get_magnetometer>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:122
+msgid "|bitfield|\\[:ref:`MouseButtonMask<enum_@GlobalScope_MouseButtonMask>`\\]"
+msgstr ""
+
+#: ../../classes/class_input.rst:122
+msgid ":ref:`get_mouse_button_mask<class_Input_method_get_mouse_button_mask>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:124
+msgid ":ref:`get_vector<class_Input_method_get_vector>`\\ (\\ negative_x\\: :ref:`StringName<class_StringName>`, positive_x\\: :ref:`StringName<class_StringName>`, negative_y\\: :ref:`StringName<class_StringName>`, positive_y\\: :ref:`StringName<class_StringName>`, deadzone\\: :ref:`float<class_float>` = -1.0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:126
+msgid ":ref:`has_joy_light<class_Input_method_has_joy_light>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:128
+msgid ":ref:`has_joy_motion_sensors<class_Input_method_has_joy_motion_sensors>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:130
+msgid ":ref:`has_joy_vibration<class_Input_method_has_joy_vibration>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:132
+msgid ":ref:`is_action_just_pressed<class_Input_method_is_action_just_pressed>`\\ (\\ action\\: :ref:`StringName<class_StringName>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:134
+msgid ":ref:`is_action_just_pressed_by_event<class_Input_method_is_action_just_pressed_by_event>`\\ (\\ action\\: :ref:`StringName<class_StringName>`, event\\: :ref:`InputEvent<class_InputEvent>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:136
+msgid ":ref:`is_action_just_released<class_Input_method_is_action_just_released>`\\ (\\ action\\: :ref:`StringName<class_StringName>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:138
+msgid ":ref:`is_action_just_released_by_event<class_Input_method_is_action_just_released_by_event>`\\ (\\ action\\: :ref:`StringName<class_StringName>`, event\\: :ref:`InputEvent<class_InputEvent>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:140
+msgid ":ref:`is_action_pressed<class_Input_method_is_action_pressed>`\\ (\\ action\\: :ref:`StringName<class_StringName>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:142
+msgid ":ref:`is_anything_pressed<class_Input_method_is_anything_pressed>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:144
+msgid ":ref:`is_joy_button_pressed<class_Input_method_is_joy_button_pressed>`\\ (\\ device\\: :ref:`int<class_int>`, button\\: :ref:`JoyButton<enum_@GlobalScope_JoyButton>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:146
+msgid ":ref:`is_joy_known<class_Input_method_is_joy_known>`\\ (\\ device\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:148
+msgid ":ref:`is_joy_motion_sensors_calibrated<class_Input_method_is_joy_motion_sensors_calibrated>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:150
+msgid ":ref:`is_joy_motion_sensors_calibrating<class_Input_method_is_joy_motion_sensors_calibrating>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:152
+msgid ":ref:`is_joy_motion_sensors_enabled<class_Input_method_is_joy_motion_sensors_enabled>`\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:154
+msgid ":ref:`is_joy_vibrating<class_Input_method_is_joy_vibrating>`\\ (\\ device\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:156
+msgid ":ref:`is_key_label_pressed<class_Input_method_is_key_label_pressed>`\\ (\\ keycode\\: :ref:`Key<enum_@GlobalScope_Key>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:158
+msgid ":ref:`is_key_pressed<class_Input_method_is_key_pressed>`\\ (\\ keycode\\: :ref:`Key<enum_@GlobalScope_Key>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:160
+msgid ":ref:`is_mouse_button_pressed<class_Input_method_is_mouse_button_pressed>`\\ (\\ button\\: :ref:`MouseButton<enum_@GlobalScope_MouseButton>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:162
+msgid ":ref:`is_physical_key_pressed<class_Input_method_is_physical_key_pressed>`\\ (\\ keycode\\: :ref:`Key<enum_@GlobalScope_Key>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:164
+msgid ":ref:`parse_input_event<class_Input_method_parse_input_event>`\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:166
+msgid ":ref:`remove_joy_mapping<class_Input_method_remove_joy_mapping>`\\ (\\ guid\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:168
+msgid ":ref:`set_accelerometer<class_Input_method_set_accelerometer>`\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:170
+msgid ":ref:`set_custom_mouse_cursor<class_Input_method_set_custom_mouse_cursor>`\\ (\\ image\\: :ref:`Resource<class_Resource>`, shape\\: :ref:`CursorShape<enum_Input_CursorShape>` = 0, hotspot\\: :ref:`Vector2<class_Vector2>` = Vector2(0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:172
+msgid ":ref:`set_default_cursor_shape<class_Input_method_set_default_cursor_shape>`\\ (\\ shape\\: :ref:`CursorShape<enum_Input_CursorShape>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:174
+msgid ":ref:`set_gravity<class_Input_method_set_gravity>`\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:176
+msgid ":ref:`set_gyroscope<class_Input_method_set_gyroscope>`\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:178
+msgid ":ref:`set_joy_light<class_Input_method_set_joy_light>`\\ (\\ device\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:180
+msgid ":ref:`set_joy_motion_sensors_calibration<class_Input_method_set_joy_motion_sensors_calibration>`\\ (\\ device\\: :ref:`int<class_int>`, calibration_info\\: :ref:`Dictionary<class_Dictionary>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:182
+msgid ":ref:`set_joy_motion_sensors_enabled<class_Input_method_set_joy_motion_sensors_enabled>`\\ (\\ device\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:184
+msgid ":ref:`set_magnetometer<class_Input_method_set_magnetometer>`\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:186
+msgid ":ref:`should_ignore_device<class_Input_method_should_ignore_device>`\\ (\\ vendor_id\\: :ref:`int<class_int>`, product_id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_input.rst:188
+msgid ":ref:`start_joy_motion_sensors_calibration<class_Input_method_start_joy_motion_sensors_calibration>`\\ (\\ device\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:190
+msgid ":ref:`start_joy_vibration<class_Input_method_start_joy_vibration>`\\ (\\ device\\: :ref:`int<class_int>`, weak_magnitude\\: :ref:`float<class_float>`, strong_magnitude\\: :ref:`float<class_float>`, duration\\: :ref:`float<class_float>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:192
+msgid ":ref:`stop_joy_motion_sensors_calibration<class_Input_method_stop_joy_motion_sensors_calibration>`\\ (\\ device\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:194
+msgid ":ref:`stop_joy_vibration<class_Input_method_stop_joy_vibration>`\\ (\\ device\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:196
+msgid ":ref:`vibrate_handheld<class_Input_method_vibrate_handheld>`\\ (\\ duration_ms\\: :ref:`int<class_int>` = 500, amplitude\\: :ref:`float<class_float>` = -1.0\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:198
+msgid ":ref:`warp_mouse<class_Input_method_warp_mouse>`\\ (\\ position\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:208
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_input.rst:214
+msgid "**joy_connection_changed**\\ (\\ device\\: :ref:`int<class_int>`, connected\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Input_signal_joy_connection_changed>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:216
+msgid "Emitted when a joypad device has been connected or disconnected."
+msgstr ""
+
+#: ../../classes/class_input.rst:225
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_input.rst:231
+msgid "enum **MouseMode**: :ref:`🔗<enum_Input_MouseMode>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:237
+msgid ":ref:`MouseMode<enum_Input_MouseMode>` **MOUSE_MODE_VISIBLE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_input.rst:239
+msgid "Makes the mouse cursor visible if it is hidden."
+msgstr ""
+
+#: ../../classes/class_input.rst:245
+msgid ":ref:`MouseMode<enum_Input_MouseMode>` **MOUSE_MODE_HIDDEN** = ``1``"
+msgstr ""
+
+#: ../../classes/class_input.rst:247
+msgid "Makes the mouse cursor hidden if it is visible."
+msgstr ""
+
+#: ../../classes/class_input.rst:253
+msgid ":ref:`MouseMode<enum_Input_MouseMode>` **MOUSE_MODE_CAPTURED** = ``2``"
+msgstr ""
+
+#: ../../classes/class_input.rst:255
+msgid "Captures the mouse. The mouse will be hidden and its position locked at the center of the window manager's window."
+msgstr ""
+
+#: ../../classes/class_input.rst:257
+msgid "\\ **Note:** If you want to process the mouse's movement in this mode, you need to use :ref:`InputEventMouseMotion.relative<class_InputEventMouseMotion_property_relative>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:263
+msgid ":ref:`MouseMode<enum_Input_MouseMode>` **MOUSE_MODE_CONFINED** = ``3``"
+msgstr ""
+
+#: ../../classes/class_input.rst:265
+msgid "Confines the mouse cursor to the game window, and make it visible."
+msgstr ""
+
+#: ../../classes/class_input.rst:271
+msgid ":ref:`MouseMode<enum_Input_MouseMode>` **MOUSE_MODE_CONFINED_HIDDEN** = ``4``"
+msgstr ""
+
+#: ../../classes/class_input.rst:273
+msgid "Confines the mouse cursor to the game window, and make it hidden."
+msgstr ""
+
+#: ../../classes/class_input.rst:279
+msgid ":ref:`MouseMode<enum_Input_MouseMode>` **MOUSE_MODE_MAX** = ``5``"
+msgstr ""
+
+#: ../../classes/class_input.rst:281
+msgid "Max value of the :ref:`MouseMode<enum_Input_MouseMode>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:291
+msgid "enum **CursorShape**: :ref:`🔗<enum_Input_CursorShape>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:297
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_ARROW** = ``0``"
+msgstr ""
+
+#: ../../classes/class_input.rst:299
+msgid "Arrow cursor. Standard, default pointing cursor."
+msgstr ""
+
+#: ../../classes/class_input.rst:305
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_IBEAM** = ``1``"
+msgstr ""
+
+#: ../../classes/class_input.rst:307
+msgid "I-beam cursor. Usually used to show where the text cursor will appear when the mouse is clicked."
+msgstr ""
+
+#: ../../classes/class_input.rst:313
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_POINTING_HAND** = ``2``"
+msgstr ""
+
+#: ../../classes/class_input.rst:315
+msgid "Pointing hand cursor. Usually used to indicate the pointer is over a link or other interactable item."
+msgstr ""
+
+#: ../../classes/class_input.rst:321
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_CROSS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_input.rst:323
+msgid "Cross cursor. Typically appears over regions in which a drawing operation can be performed or for selections."
+msgstr ""
+
+#: ../../classes/class_input.rst:329
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_WAIT** = ``4``"
+msgstr ""
+
+#: ../../classes/class_input.rst:331
+msgid "Wait cursor. Indicates that the application is busy performing an operation, and that it cannot be used during the operation (e.g. something is blocking its main thread)."
+msgstr ""
+
+#: ../../classes/class_input.rst:337
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_BUSY** = ``5``"
+msgstr ""
+
+#: ../../classes/class_input.rst:339
+msgid "Busy cursor. Indicates that the application is busy performing an operation, and that it is still usable during the operation."
+msgstr ""
+
+#: ../../classes/class_input.rst:345
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_DRAG** = ``6``"
+msgstr ""
+
+#: ../../classes/class_input.rst:347
+msgid "Drag cursor. Usually displayed when dragging something."
+msgstr ""
+
+#: ../../classes/class_input.rst:349
+msgid "\\ **Note:** Windows lacks a dragging cursor, so :ref:`CURSOR_DRAG<class_Input_constant_CURSOR_DRAG>` is the same as :ref:`CURSOR_MOVE<class_Input_constant_CURSOR_MOVE>` for this platform."
+msgstr ""
+
+#: ../../classes/class_input.rst:355
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_CAN_DROP** = ``7``"
+msgstr ""
+
+#: ../../classes/class_input.rst:357
+msgid "Can drop cursor. Usually displayed when dragging something to indicate that it can be dropped at the current position."
+msgstr ""
+
+#: ../../classes/class_input.rst:363
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_FORBIDDEN** = ``8``"
+msgstr ""
+
+#: ../../classes/class_input.rst:365
+msgid "Forbidden cursor. Indicates that the current action is forbidden (for example, when dragging something) or that the control at a position is disabled."
+msgstr ""
+
+#: ../../classes/class_input.rst:371
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_VSIZE** = ``9``"
+msgstr ""
+
+#: ../../classes/class_input.rst:373
+msgid "Vertical resize mouse cursor. A double-headed vertical arrow. It tells the user they can resize the window or the panel vertically."
+msgstr ""
+
+#: ../../classes/class_input.rst:379
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_HSIZE** = ``10``"
+msgstr ""
+
+#: ../../classes/class_input.rst:381
+msgid "Horizontal resize mouse cursor. A double-headed horizontal arrow. It tells the user they can resize the window or the panel horizontally."
+msgstr ""
+
+#: ../../classes/class_input.rst:387
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_BDIAGSIZE** = ``11``"
+msgstr ""
+
+#: ../../classes/class_input.rst:389
+msgid "Window resize mouse cursor. The cursor is a double-headed arrow that goes from the bottom left to the top right. It tells the user they can resize the window or the panel both horizontally and vertically."
+msgstr ""
+
+#: ../../classes/class_input.rst:395
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_FDIAGSIZE** = ``12``"
+msgstr ""
+
+#: ../../classes/class_input.rst:397
+msgid "Window resize mouse cursor. The cursor is a double-headed arrow that goes from the top left to the bottom right, the opposite of :ref:`CURSOR_BDIAGSIZE<class_Input_constant_CURSOR_BDIAGSIZE>`. It tells the user they can resize the window or the panel both horizontally and vertically."
+msgstr ""
+
+#: ../../classes/class_input.rst:403
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_MOVE** = ``13``"
+msgstr ""
+
+#: ../../classes/class_input.rst:405
+msgid "Move cursor. Indicates that something can be moved."
+msgstr ""
+
+#: ../../classes/class_input.rst:411
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_VSPLIT** = ``14``"
+msgstr ""
+
+#: ../../classes/class_input.rst:413
+msgid "Vertical split mouse cursor. On Windows, it's the same as :ref:`CURSOR_VSIZE<class_Input_constant_CURSOR_VSIZE>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:419
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_HSPLIT** = ``15``"
+msgstr ""
+
+#: ../../classes/class_input.rst:421
+msgid "Horizontal split mouse cursor. On Windows, it's the same as :ref:`CURSOR_HSIZE<class_Input_constant_CURSOR_HSIZE>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:427
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **CURSOR_HELP** = ``16``"
+msgstr ""
+
+#: ../../classes/class_input.rst:429
+msgid "Help cursor. Usually a question mark."
+msgstr ""
+
+#: ../../classes/class_input.rst:438
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_input.rst:444
+msgid ":ref:`bool<class_bool>` **emulate_mouse_from_touch** :ref:`🔗<class_Input_property_emulate_mouse_from_touch>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:448
+msgid "|void| **set_emulate_mouse_from_touch**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:449
+msgid ":ref:`bool<class_bool>` **is_emulating_mouse_from_touch**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:451
+msgid "If ``true``, sends mouse input events when tapping or swiping on the touchscreen. See also :ref:`ProjectSettings.input_devices/pointing/emulate_mouse_from_touch<class_ProjectSettings_property_input_devices/pointing/emulate_mouse_from_touch>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:461
+msgid ":ref:`bool<class_bool>` **emulate_touch_from_mouse** :ref:`🔗<class_Input_property_emulate_touch_from_mouse>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:465
+msgid "|void| **set_emulate_touch_from_mouse**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:466
+msgid ":ref:`bool<class_bool>` **is_emulating_touch_from_mouse**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:468
+msgid "If ``true``, sends touch input events when clicking or dragging the mouse. See also :ref:`ProjectSettings.input_devices/pointing/emulate_touch_from_mouse<class_ProjectSettings_property_input_devices/pointing/emulate_touch_from_mouse>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:478
+msgid ":ref:`bool<class_bool>` **ignore_joypad_on_unfocused_application** :ref:`🔗<class_Input_property_ignore_joypad_on_unfocused_application>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:482
+msgid "|void| **set_ignore_joypad_on_unfocused_application**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:483
+msgid ":ref:`bool<class_bool>` **is_ignoring_joypad_on_unfocused_application**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:485
+msgid "If ``true``, joypad input (including motion sensors) and LED light changes will be ignored and joypad vibration will be stopped when the application is not focused."
+msgstr ""
+
+#: ../../classes/class_input.rst:495
+msgid ":ref:`MouseMode<enum_Input_MouseMode>` **mouse_mode** :ref:`🔗<class_Input_property_mouse_mode>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:499
+msgid "|void| **set_mouse_mode**\\ (\\ value\\: :ref:`MouseMode<enum_Input_MouseMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:500
+msgid ":ref:`MouseMode<enum_Input_MouseMode>` **get_mouse_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:502
+msgid "Controls the mouse mode."
+msgstr ""
+
+#: ../../classes/class_input.rst:512
+msgid ":ref:`bool<class_bool>` **use_accumulated_input** :ref:`🔗<class_Input_property_use_accumulated_input>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:516
+msgid "|void| **set_use_accumulated_input**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:517
+msgid ":ref:`bool<class_bool>` **is_using_accumulated_input**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_input.rst:519
+msgid "If ``true``, similar input events sent by the operating system are accumulated. When input accumulation is enabled, all input events generated during a frame will be merged and emitted when the frame is done rendering. Therefore, this limits the number of input method calls per second to the rendering FPS."
+msgstr ""
+
+#: ../../classes/class_input.rst:521
+msgid "Input accumulation can be disabled to get slightly more precise/reactive input at the cost of increased CPU usage. In applications where drawing freehand lines is required, input accumulation should generally be disabled while the user is drawing the line to get results that closely follow the actual input."
+msgstr ""
+
+#: ../../classes/class_input.rst:523
+msgid "\\ **Note:** Input accumulation is *enabled* by default."
+msgstr ""
+
+#: ../../classes/class_input.rst:532
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_input.rst:538
+msgid "|void| **action_press**\\ (\\ action\\: :ref:`StringName<class_StringName>`, strength\\: :ref:`float<class_float>` = 1.0\\ ) :ref:`🔗<class_Input_method_action_press>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:540
+msgid "This will simulate pressing the specified action."
+msgstr ""
+
+#: ../../classes/class_input.rst:542
+msgid "The strength can be used for non-boolean actions, it's ranged between 0 and 1 representing the intensity of the given action."
+msgstr ""
+
+#: ../../classes/class_input.rst:544
+msgid "\\ **Note:** This method will not cause any :ref:`Node._input()<class_Node_private_method__input>` calls. It is intended to be used with :ref:`is_action_pressed()<class_Input_method_is_action_pressed>` and :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>`. If you want to simulate ``_input``, use :ref:`parse_input_event()<class_Input_method_parse_input_event>` instead."
+msgstr ""
+
+#: ../../classes/class_input.rst:554
+msgid "|void| **action_release**\\ (\\ action\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Input_method_action_release>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:556
+msgid "If the specified action is already pressed, this will release it."
+msgstr ""
+
+#: ../../classes/class_input.rst:566
+msgid "|void| **add_joy_mapping**\\ (\\ mapping\\: :ref:`String<class_String>`, update_existing\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_Input_method_add_joy_mapping>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:568
+msgid "Adds a new mapping entry (in SDL2 format) to the mapping database. Optionally update already connected devices."
+msgstr ""
+
+#: ../../classes/class_input.rst:578
+msgid "|void| **clear_joy_motion_sensors_calibration**\\ (\\ device\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Input_method_clear_joy_motion_sensors_calibration>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:580
+#: ../../classes/class_input.rst:730
+#: ../../classes/class_input.rst:768
+#: ../../classes/class_input.rst:808
+#: ../../classes/class_input.rst:866
+#: ../../classes/class_input.rst:888
+#: ../../classes/class_input.rst:932
+#: ../../classes/class_input.rst:1044
+#: ../../classes/class_input.rst:1229
+#: ../../classes/class_input.rst:1247
+#: ../../classes/class_input.rst:1265
+#: ../../classes/class_input.rst:1283
+#: ../../classes/class_input.rst:1590
+#: ../../classes/class_input.rst:1608
+#: ../../classes/class_input.rst:1656
+#: ../../classes/class_input.rst:1806
+msgid "**Experimental:** This method may be changed or removed in future versions."
+msgstr ""
+
+#: ../../classes/class_input.rst:582
+msgid "Clears the calibration information for the specified joypad's motion sensors, if it has any and if they were calibrated."
+msgstr ""
+
+#: ../../classes/class_input.rst:584
+#: ../../classes/class_input.rst:874
+#: ../../classes/class_input.rst:1233
+#: ../../classes/class_input.rst:1251
+#: ../../classes/class_input.rst:1269
+#: ../../classes/class_input.rst:1594
+#: ../../classes/class_input.rst:1612
+#: ../../classes/class_input.rst:1810
+msgid "See :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>` for an example on how to use joypad motion sensors and calibration in your games."
+msgstr ""
+
+#: ../../classes/class_input.rst:586
+#: ../../classes/class_input.rst:824
+#: ../../classes/class_input.rst:876
+#: ../../classes/class_input.rst:892
+#: ../../classes/class_input.rst:1032
+#: ../../classes/class_input.rst:1050
+#: ../../classes/class_input.rst:1235
+#: ../../classes/class_input.rst:1253
+#: ../../classes/class_input.rst:1271
+#: ../../classes/class_input.rst:1578
+#: ../../classes/class_input.rst:1596
+#: ../../classes/class_input.rst:1616
+#: ../../classes/class_input.rst:1768
+#: ../../classes/class_input.rst:1812
+msgid "\\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS."
+msgstr ""
+
+#: ../../classes/class_input.rst:596
+msgid "|void| **flush_buffered_events**\\ (\\ ) :ref:`🔗<class_Input_method_flush_buffered_events>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:598
+msgid "Sends all input events which are in the current buffer to the game loop. These events may have been buffered as a result of accumulated input (:ref:`use_accumulated_input<class_Input_property_use_accumulated_input>`) or agile input flushing (:ref:`ProjectSettings.input_devices/buffering/agile_event_flushing<class_ProjectSettings_property_input_devices/buffering/agile_event_flushing>`)."
+msgstr ""
+
+#: ../../classes/class_input.rst:600
+msgid "The engine will already do this itself at key execution points (at least once per frame). However, this can be useful in advanced cases where you want precise control over the timing of event handling."
+msgstr ""
+
+#: ../../classes/class_input.rst:610
+msgid ":ref:`Vector3<class_Vector3>` **get_accelerometer**\\ (\\ ) |const| :ref:`🔗<class_Input_method_get_accelerometer>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:612
+msgid "Returns the acceleration in m/s² of the device's accelerometer sensor, if the device has one. Otherwise, the method returns :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:614
+msgid "Note this method returns an empty :ref:`Vector3<class_Vector3>` when running from the editor even when your device has an accelerometer. You must export your project to a supported device to read values from the accelerometer."
+msgstr ""
+
+#: ../../classes/class_input.rst:616
+#: ../../classes/class_input.rst:700
+#: ../../classes/class_input.rst:716
+#: ../../classes/class_input.rst:988
+msgid "\\ **Note:** This method only works on Android and iOS. On other platforms, it always returns :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:618
+msgid "\\ **Note:** For Android, :ref:`ProjectSettings.input_devices/sensors/enable_accelerometer<class_ProjectSettings_property_input_devices/sensors/enable_accelerometer>` must be enabled."
+msgstr ""
+
+#: ../../classes/class_input.rst:628
+msgid ":ref:`float<class_float>` **get_action_raw_strength**\\ (\\ action\\: :ref:`StringName<class_StringName>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Input_method_get_action_raw_strength>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:630
+msgid "Returns a value between 0 and 1 representing the raw intensity of the given action, ignoring the action's deadzone. In most cases, you should use :ref:`get_action_strength()<class_Input_method_get_action_strength>` instead."
+msgstr ""
+
+#: ../../classes/class_input.rst:632
+#: ../../classes/class_input.rst:646
+#: ../../classes/class_input.rst:1080
+#: ../../classes/class_input.rst:1102
+#: ../../classes/class_input.rst:1122
+#: ../../classes/class_input.rst:1142
+#: ../../classes/class_input.rst:1156
+msgid "If ``exact_match`` is ``false``, it ignores additional input modifiers for :ref:`InputEventKey<class_InputEventKey>` and :ref:`InputEventMouseButton<class_InputEventMouseButton>` events, and the direction for :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>` events."
+msgstr ""
+
+#: ../../classes/class_input.rst:642
+msgid ":ref:`float<class_float>` **get_action_strength**\\ (\\ action\\: :ref:`StringName<class_StringName>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Input_method_get_action_strength>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:644
+msgid "Returns a value between 0 and 1 representing the intensity of the given action. In a joypad, for example, the further away the axis (analog sticks or L2, R2 triggers) is from the dead zone, the closer the value will be to 1. If the action is mapped to a control that has no axis such as the keyboard, the value returned will be 0 or 1."
+msgstr ""
+
+#: ../../classes/class_input.rst:656
+msgid ":ref:`float<class_float>` **get_axis**\\ (\\ negative_action\\: :ref:`StringName<class_StringName>`, positive_action\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Input_method_get_axis>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:658
+msgid "Get axis input by specifying two actions, one negative and one positive."
+msgstr ""
+
+#: ../../classes/class_input.rst:660
+msgid "This is a shorthand for writing ``Input.get_action_strength(\"positive_action\") - Input.get_action_strength(\"negative_action\")``."
+msgstr ""
+
+#: ../../classes/class_input.rst:670
+msgid ":ref:`Array<class_Array>`\\[:ref:`int<class_int>`\\] **get_connected_joypads**\\ (\\ ) :ref:`🔗<class_Input_method_get_connected_joypads>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:672
+msgid "Returns an :ref:`Array<class_Array>` containing the device IDs of all currently connected joypads."
+msgstr ""
+
+#: ../../classes/class_input.rst:674
+msgid "\\ **Note:** The order of connected joypads can not be guaranteed to be the same after a project and/or the editor is restarted, because Godot doesn't save the order of joypad connections. Joypads are registered in the order they are discovered by Godot."
+msgstr ""
+
+#: ../../classes/class_input.rst:684
+msgid ":ref:`CursorShape<enum_Input_CursorShape>` **get_current_cursor_shape**\\ (\\ ) |const| :ref:`🔗<class_Input_method_get_current_cursor_shape>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:686
+msgid "Returns the currently assigned cursor shape."
+msgstr ""
+
+#: ../../classes/class_input.rst:696
+msgid ":ref:`Vector3<class_Vector3>` **get_gravity**\\ (\\ ) |const| :ref:`🔗<class_Input_method_get_gravity>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:698
+msgid "Returns the gravity in m/s² of the device's accelerometer sensor, if the device has one. Otherwise, the method returns :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:702
+msgid "\\ **Note:** For Android, :ref:`ProjectSettings.input_devices/sensors/enable_gravity<class_ProjectSettings_property_input_devices/sensors/enable_gravity>` must be enabled."
+msgstr ""
+
+#: ../../classes/class_input.rst:712
+msgid ":ref:`Vector3<class_Vector3>` **get_gyroscope**\\ (\\ ) |const| :ref:`🔗<class_Input_method_get_gyroscope>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:714
+msgid "Returns the rotation rate in rad/s around a device's X, Y, and Z axes of the gyroscope sensor, if the device has one. Otherwise, the method returns :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:718
+msgid "\\ **Note:** For Android, :ref:`ProjectSettings.input_devices/sensors/enable_gyroscope<class_ProjectSettings_property_input_devices/sensors/enable_gyroscope>` must be enabled."
+msgstr ""
+
+#: ../../classes/class_input.rst:728
+msgid ":ref:`Vector3<class_Vector3>` **get_joy_accelerometer**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_get_joy_accelerometer>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:732
+msgid "Returns the acceleration, including the force of gravity, in m/s² of the joypad's accelerometer sensor, if the joypad has one and it's currently enabled. Otherwise, the method returns :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`. See also :ref:`get_joy_gravity()<class_Input_method_get_joy_gravity>` and :ref:`set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:734
+#: ../../classes/class_input.rst:772
+#: ../../classes/class_input.rst:814
+msgid "For a joypad held in front of you, the returned axes are defined as follows:"
+msgstr ""
+
+#: ../../classes/class_input.rst:736
+#: ../../classes/class_input.rst:774
+msgid "+X ... -X: left ... right;"
+msgstr ""
+
+#: ../../classes/class_input.rst:738
+#: ../../classes/class_input.rst:776
+msgid "+Y ... -Y: bottom ... top;"
+msgstr ""
+
+#: ../../classes/class_input.rst:740
+#: ../../classes/class_input.rst:778
+msgid "+Z ... -Z: farther ... closer."
+msgstr ""
+
+#: ../../classes/class_input.rst:742
+#: ../../classes/class_input.rst:780
+msgid "The gravity part value is measured as a vector with length of ``9.8`` away from the center of the Earth, which is a negative Y value."
+msgstr ""
+
+#: ../../classes/class_input.rst:744
+#: ../../classes/class_input.rst:782
+msgid "\\ **Note:** This feature is only supported on Windows, Linux, and macOS. On iOS, joypad accelerometer sensor reading is not supported due to OS limitations."
+msgstr ""
+
+#: ../../classes/class_input.rst:754
+msgid ":ref:`float<class_float>` **get_joy_axis**\\ (\\ device\\: :ref:`int<class_int>`, axis\\: :ref:`JoyAxis<enum_@GlobalScope_JoyAxis>`\\ ) |const| :ref:`🔗<class_Input_method_get_joy_axis>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:756
+msgid "Returns the current value of the joypad axis at index ``axis``."
+msgstr ""
+
+#: ../../classes/class_input.rst:766
+msgid ":ref:`Vector3<class_Vector3>` **get_joy_gravity**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_get_joy_gravity>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:770
+msgid "Returns the gravity in m/s² of the joypad's accelerometer sensor, if the joypad has one and it's currently enabled. Otherwise, the method returns :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`. See also :ref:`get_joy_accelerometer()<class_Input_method_get_joy_accelerometer>` and :ref:`set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:792
+msgid ":ref:`String<class_String>` **get_joy_guid**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_get_joy_guid>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:794
+msgid "Returns an SDL-compatible device GUID on platforms that use gamepad remapping, e.g. ``030000004c050000c405000000010000``. Returns an empty string if it cannot be found. Godot uses SDL's internal mappings, supplemented by community-contributed mappings, to determine gamepad names and mappings based on this GUID."
+msgstr ""
+
+#: ../../classes/class_input.rst:796
+msgid "On Windows, all XInput joypad GUIDs will be overridden by Godot to ``__XINPUT_DEVICE__``, because their mappings are the same."
+msgstr ""
+
+#: ../../classes/class_input.rst:806
+msgid ":ref:`Vector3<class_Vector3>` **get_joy_gyroscope**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_get_joy_gyroscope>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:810
+msgid "Returns the rotation rate in rad/s around a joypad's X, Y, and Z axes of the gyroscope sensor, if the joypad has one and it's currently enabled. Otherwise, the method returns :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`. See also :ref:`set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:812
+msgid "The rotation is positive in the counter-clockwise direction."
+msgstr ""
+
+#: ../../classes/class_input.rst:816
+msgid "X: Angular speed around the X axis (pitch);"
+msgstr ""
+
+#: ../../classes/class_input.rst:818
+msgid "Y: Angular speed around the Y axis (yaw);"
+msgstr ""
+
+#: ../../classes/class_input.rst:820
+msgid "Z: Angular speed around the Z axis (roll)."
+msgstr ""
+
+#: ../../classes/class_input.rst:822
+msgid "See :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>` for an example on how to use joypad gyroscope and gyroscope calibration in your games."
+msgstr ""
+
+#: ../../classes/class_input.rst:834
+msgid ":ref:`Dictionary<class_Dictionary>` **get_joy_info**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_get_joy_info>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:836
+msgid "Returns a dictionary with extra platform-specific information about the device, e.g. the raw gamepad name from the OS or the Steam Input index."
+msgstr ""
+
+#: ../../classes/class_input.rst:838
+msgid "On Windows, Linux, macOS, and iOS, the dictionary contains the following fields:"
+msgstr ""
+
+#: ../../classes/class_input.rst:840
+msgid "\\ ``raw_name``: The name of the controller as it came from the OS, before getting renamed by the controller database."
+msgstr ""
+
+#: ../../classes/class_input.rst:842
+msgid "\\ ``vendor_id``: The USB vendor ID of the device."
+msgstr ""
+
+#: ../../classes/class_input.rst:844
+msgid "\\ ``product_id``: The USB product ID of the device."
+msgstr ""
+
+#: ../../classes/class_input.rst:846
+msgid "\\ ``serial_number``: The serial number of the device. This key won't be present if the serial number is unavailable."
+msgstr ""
+
+#: ../../classes/class_input.rst:848
+msgid "The dictionary can also include the following fields under selected platforms:"
+msgstr ""
+
+#: ../../classes/class_input.rst:850
+msgid "\\ ``steam_input_index``: The Steam Input gamepad index (Windows, Linux, and macOS only). If the device is not a Steam Input device this key won't be present."
+msgstr ""
+
+#: ../../classes/class_input.rst:852
+msgid "\\ ``xinput_index``: The index of the controller in the XInput system (Windows only). This key won't be present for devices not handled by XInput."
+msgstr ""
+
+#: ../../classes/class_input.rst:854
+msgid "\\ **Note:** The returned dictionary is always empty on Android and Web."
+msgstr ""
+
+#: ../../classes/class_input.rst:864
+msgid ":ref:`Dictionary<class_Dictionary>` **get_joy_motion_sensors_calibration**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_get_joy_motion_sensors_calibration>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:868
+msgid "Returns the calibration information about the specified joypad's motion sensors in the form of a :ref:`Dictionary<class_Dictionary>`, if it has any and if they have been calibrated, otherwise returns an empty :ref:`Dictionary<class_Dictionary>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:870
+msgid "The dictionary contains the following fields:"
+msgstr ""
+
+#: ../../classes/class_input.rst:872
+msgid "\\ ``gyroscope_offset``: average offset in gyroscope values from :ref:`Vector2.ZERO<class_Vector2_constant_ZERO>` in rad/s."
+msgstr ""
+
+#: ../../classes/class_input.rst:886
+msgid ":ref:`float<class_float>` **get_joy_motion_sensors_rate**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_get_joy_motion_sensors_rate>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:890
+msgid "Returns the joypad's motion sensor rate in Hz, if the joypad has motion sensors and they're currently enabled. See also :ref:`set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:902
+msgid ":ref:`String<class_String>` **get_joy_name**\\ (\\ device\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Input_method_get_joy_name>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:904
+msgid "Returns the name of the joypad at the specified device index, e.g. ``PS4 Controller``. Godot uses the `SDL2 game controller database <https://github.com/gabomdq/SDL_GameControllerDB>`__ to determine gamepad names."
+msgstr ""
+
+#: ../../classes/class_input.rst:914
+msgid ":ref:`float<class_float>` **get_joy_vibration_duration**\\ (\\ device\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Input_method_get_joy_vibration_duration>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:916
+msgid "Returns the duration of the current vibration effect in seconds."
+msgstr ""
+
+#: ../../classes/class_input.rst:918
+msgid "\\ **Note:** This method returns the same value that was passed to :ref:`start_joy_vibration()<class_Input_method_start_joy_vibration>`, and this value does **not** change when the joypad's vibration runs out, it only gets reset after a call to :ref:`stop_joy_vibration()<class_Input_method_stop_joy_vibration>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:920
+#: ../../classes/class_input.rst:950
+msgid "If you want to check if a joypad is still vibrating, use :ref:`is_joy_vibrating()<class_Input_method_is_joy_vibrating>` instead."
+msgstr ""
+
+#: ../../classes/class_input.rst:930
+msgid ":ref:`float<class_float>` **get_joy_vibration_remaining_duration**\\ (\\ device\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Input_method_get_joy_vibration_remaining_duration>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:934
+msgid "Returns the remaining duration of the current vibration effect in seconds."
+msgstr ""
+
+#: ../../classes/class_input.rst:944
+msgid ":ref:`Vector2<class_Vector2>` **get_joy_vibration_strength**\\ (\\ device\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Input_method_get_joy_vibration_strength>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:946
+msgid "Returns the strength of the joypad vibration: x is the strength of the weak motor, and y is the strength of the strong motor."
+msgstr ""
+
+#: ../../classes/class_input.rst:948
+msgid "\\ **Note:** This method returns the same values that were passed to :ref:`start_joy_vibration()<class_Input_method_start_joy_vibration>`, and these values do **not** change when the joypad's vibration runs out, they only get reset after a call to :ref:`stop_joy_vibration()<class_Input_method_stop_joy_vibration>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:960
+msgid ":ref:`Vector2<class_Vector2>` **get_last_mouse_screen_velocity**\\ (\\ ) :ref:`🔗<class_Input_method_get_last_mouse_screen_velocity>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:962
+msgid "Returns the last mouse velocity in screen coordinates. To provide a precise and jitter-free velocity, mouse velocity is only calculated every 0.1s. Therefore, mouse velocity will lag mouse movements."
+msgstr ""
+
+#: ../../classes/class_input.rst:972
+msgid ":ref:`Vector2<class_Vector2>` **get_last_mouse_velocity**\\ (\\ ) :ref:`🔗<class_Input_method_get_last_mouse_velocity>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:974
+msgid "Returns the last mouse velocity. To provide a precise and jitter-free velocity, mouse velocity is only calculated every 0.1s. Therefore, mouse velocity will lag mouse movements."
+msgstr ""
+
+#: ../../classes/class_input.rst:984
+msgid ":ref:`Vector3<class_Vector3>` **get_magnetometer**\\ (\\ ) |const| :ref:`🔗<class_Input_method_get_magnetometer>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:986
+msgid "Returns the magnetic field strength in micro-Tesla for all axes of the device's magnetometer sensor, if the device has one. Otherwise, the method returns :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:990
+msgid "\\ **Note:** For Android, :ref:`ProjectSettings.input_devices/sensors/enable_magnetometer<class_ProjectSettings_property_input_devices/sensors/enable_magnetometer>` must be enabled."
+msgstr ""
+
+#: ../../classes/class_input.rst:1000
+msgid "|bitfield|\\[:ref:`MouseButtonMask<enum_@GlobalScope_MouseButtonMask>`\\] **get_mouse_button_mask**\\ (\\ ) |const| :ref:`🔗<class_Input_method_get_mouse_button_mask>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1002
+msgid "Returns mouse buttons as a bitmask. If multiple mouse buttons are pressed at the same time, the bits are added together. Equivalent to :ref:`DisplayServer.mouse_get_button_state()<class_DisplayServer_method_mouse_get_button_state>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1012
+msgid ":ref:`Vector2<class_Vector2>` **get_vector**\\ (\\ negative_x\\: :ref:`StringName<class_StringName>`, positive_x\\: :ref:`StringName<class_StringName>`, negative_y\\: :ref:`StringName<class_StringName>`, positive_y\\: :ref:`StringName<class_StringName>`, deadzone\\: :ref:`float<class_float>` = -1.0\\ ) |const| :ref:`🔗<class_Input_method_get_vector>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1014
+msgid "Gets an input vector by specifying four actions for the positive and negative X and Y axes."
+msgstr ""
+
+#: ../../classes/class_input.rst:1016
+msgid "This method is useful when getting vector input, such as from a joystick, directional pad, arrows, or WASD. The vector has its length limited to 1 and has a circular deadzone, which is useful for using vector input as movement."
+msgstr ""
+
+#: ../../classes/class_input.rst:1018
+msgid "By default, the deadzone is automatically calculated from the average of the action deadzones. However, you can override the deadzone to be whatever you want (on the range of 0 to 1)."
+msgstr ""
+
+#: ../../classes/class_input.rst:1028
+msgid ":ref:`bool<class_bool>` **has_joy_light**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_has_joy_light>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1030
+msgid "Returns ``true`` if the joypad has an LED light that can change colors and/or brightness. See also :ref:`set_joy_light()<class_Input_method_set_joy_light>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1042
+msgid ":ref:`bool<class_bool>` **has_joy_motion_sensors**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_has_joy_motion_sensors>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1046
+msgid "Returns ``true`` if the joypad has motion sensors (accelerometer and gyroscope)."
+msgstr ""
+
+#: ../../classes/class_input.rst:1048
+msgid "\\ **Note:** On iOS, joypad accelerometer sensor reading is not supported due to OS limitations."
+msgstr ""
+
+#: ../../classes/class_input.rst:1060
+msgid ":ref:`bool<class_bool>` **has_joy_vibration**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_has_joy_vibration>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1062
+msgid "Returns ``true`` if the joypad supports vibration. See also :ref:`start_joy_vibration()<class_Input_method_start_joy_vibration>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1064
+#: ../../classes/class_input.rst:1794
+msgid "\\ **Note:** For macOS, vibration is only supported in macOS 11 and later. When connected via USB, vibration is only supported for major brand controllers (except Xbox One and Xbox Series X/S controllers) due to macOS limitations."
+msgstr ""
+
+#: ../../classes/class_input.rst:1074
+msgid ":ref:`bool<class_bool>` **is_action_just_pressed**\\ (\\ action\\: :ref:`StringName<class_StringName>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Input_method_is_action_just_pressed>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1076
+msgid "Returns ``true`` when the user has *started* pressing the action event in the current frame or physics tick. It will only return ``true`` on the frame or tick that the user pressed down the button."
+msgstr ""
+
+#: ../../classes/class_input.rst:1078
+msgid "This is useful for code that needs to run only once when an action is pressed, instead of every frame while it's pressed."
+msgstr ""
+
+#: ../../classes/class_input.rst:1082
+#: ../../classes/class_input.rst:1104
+msgid "\\ **Note:** Returning ``true`` does not imply that the action is *still* pressed. An action can be pressed and released again rapidly, and ``true`` will still be returned so as not to miss input."
+msgstr ""
+
+#: ../../classes/class_input.rst:1084
+#: ../../classes/class_input.rst:1106
+msgid "\\ **Note:** Due to keyboard ghosting, :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>` may return ``false`` even if one of the action's keys is pressed. See `Input examples <../tutorials/inputs/input_examples.html#keyboard-events>`__ in the documentation for more information."
+msgstr ""
+
+#: ../../classes/class_input.rst:1086
+msgid "\\ **Note:** During input handling (e.g. :ref:`Node._input()<class_Node_private_method__input>`), use :ref:`InputEvent.is_action_pressed()<class_InputEvent_method_is_action_pressed>` instead to query the action state of the current event. See also :ref:`is_action_just_pressed_by_event()<class_Input_method_is_action_just_pressed_by_event>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1096
+msgid ":ref:`bool<class_bool>` **is_action_just_pressed_by_event**\\ (\\ action\\: :ref:`StringName<class_StringName>`, event\\: :ref:`InputEvent<class_InputEvent>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Input_method_is_action_just_pressed_by_event>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1098
+msgid "Returns ``true`` when the user has *started* pressing the action event in the current frame or physics tick, and the first event that triggered action press in the current frame/physics tick was ``event``. It will only return ``true`` on the frame or tick that the user pressed down the button."
+msgstr ""
+
+#: ../../classes/class_input.rst:1100
+msgid "This is useful for code that needs to run only once when an action is pressed, and the action is processed during input handling (e.g. :ref:`Node._input()<class_Node_private_method__input>`)."
+msgstr ""
+
+#: ../../classes/class_input.rst:1116
+msgid ":ref:`bool<class_bool>` **is_action_just_released**\\ (\\ action\\: :ref:`StringName<class_StringName>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Input_method_is_action_just_released>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1118
+msgid "Returns ``true`` when the user *stops* pressing the action event in the current frame or physics tick. It will only return ``true`` on the frame or tick that the user releases the button."
+msgstr ""
+
+#: ../../classes/class_input.rst:1120
+#: ../../classes/class_input.rst:1140
+msgid "\\ **Note:** Returning ``true`` does not imply that the action is *still* not pressed. An action can be released and pressed again rapidly, and ``true`` will still be returned so as not to miss input."
+msgstr ""
+
+#: ../../classes/class_input.rst:1124
+msgid "\\ **Note:** During input handling (e.g. :ref:`Node._input()<class_Node_private_method__input>`), use :ref:`InputEvent.is_action_released()<class_InputEvent_method_is_action_released>` instead to query the action state of the current event. See also :ref:`is_action_just_released_by_event()<class_Input_method_is_action_just_released_by_event>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1134
+msgid ":ref:`bool<class_bool>` **is_action_just_released_by_event**\\ (\\ action\\: :ref:`StringName<class_StringName>`, event\\: :ref:`InputEvent<class_InputEvent>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Input_method_is_action_just_released_by_event>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1136
+msgid "Returns ``true`` when the user *stops* pressing the action event in the current frame or physics tick, and the first event that triggered action release in the current frame/physics tick was ``event``. It will only return ``true`` on the frame or tick that the user releases the button."
+msgstr ""
+
+#: ../../classes/class_input.rst:1138
+msgid "This is useful when an action is processed during input handling (e.g. :ref:`Node._input()<class_Node_private_method__input>`)."
+msgstr ""
+
+#: ../../classes/class_input.rst:1152
+msgid ":ref:`bool<class_bool>` **is_action_pressed**\\ (\\ action\\: :ref:`StringName<class_StringName>`, exact_match\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Input_method_is_action_pressed>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1154
+msgid "Returns ``true`` if you are pressing the action event."
+msgstr ""
+
+#: ../../classes/class_input.rst:1158
+msgid "\\ **Note:** Due to keyboard ghosting, :ref:`is_action_pressed()<class_Input_method_is_action_pressed>` may return ``false`` even if one of the action's keys is pressed. See `Input examples <../tutorials/inputs/input_examples.html#keyboard-events>`__ in the documentation for more information."
+msgstr ""
+
+#: ../../classes/class_input.rst:1168
+msgid ":ref:`bool<class_bool>` **is_anything_pressed**\\ (\\ ) |const| :ref:`🔗<class_Input_method_is_anything_pressed>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1170
+msgid "Returns ``true`` if any action, key, joypad button, or mouse button is being pressed. This will also return ``true`` if any action is simulated via code by calling :ref:`action_press()<class_Input_method_action_press>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1180
+msgid ":ref:`bool<class_bool>` **is_joy_button_pressed**\\ (\\ device\\: :ref:`int<class_int>`, button\\: :ref:`JoyButton<enum_@GlobalScope_JoyButton>`\\ ) |const| :ref:`🔗<class_Input_method_is_joy_button_pressed>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1182
+msgid "Returns ``true`` if you are pressing the joypad button at index ``button``."
+msgstr ""
+
+#: ../../classes/class_input.rst:1184
+msgid "\\ **Note:** If you want to check if a joypad button was just pressed, use Godot's input action system with :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>` or use the :ref:`Node._input()<class_Node_private_method__input>` method like this instead:"
+msgstr ""
+
+#: ../../classes/class_input.rst:1215
+msgid ":ref:`bool<class_bool>` **is_joy_known**\\ (\\ device\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Input_method_is_joy_known>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1217
+msgid "Returns ``true`` if the system knows the specified device. This means that it sets all button and axis indices. Unknown joypads are not expected to match these constants, but you can still retrieve events from them."
+msgstr ""
+
+#: ../../classes/class_input.rst:1227
+msgid ":ref:`bool<class_bool>` **is_joy_motion_sensors_calibrated**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_is_joy_motion_sensors_calibrated>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1231
+msgid "Returns ``true`` if the joypad's motion sensors have been calibrated."
+msgstr ""
+
+#: ../../classes/class_input.rst:1245
+msgid ":ref:`bool<class_bool>` **is_joy_motion_sensors_calibrating**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_is_joy_motion_sensors_calibrating>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1249
+msgid "Returns ``true`` if the joypad's motion sensors are currently being calibrated."
+msgstr ""
+
+#: ../../classes/class_input.rst:1263
+msgid ":ref:`bool<class_bool>` **is_joy_motion_sensors_enabled**\\ (\\ device\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_is_joy_motion_sensors_enabled>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1267
+msgid "Returns ``true`` if the requested joypad has motion sensors (accelerometer and gyroscope) and they are currently enabled. See also :ref:`set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>` and :ref:`has_joy_motion_sensors()<class_Input_method_has_joy_motion_sensors>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1281
+msgid ":ref:`bool<class_bool>` **is_joy_vibrating**\\ (\\ device\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Input_method_is_joy_vibrating>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1285
+msgid "Returns ``true`` if the joypad is still vibrating after a call to :ref:`start_joy_vibration()<class_Input_method_start_joy_vibration>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1287
+msgid "Unlike :ref:`get_joy_vibration_strength()<class_Input_method_get_joy_vibration_strength>` and :ref:`get_joy_vibration_duration()<class_Input_method_get_joy_vibration_duration>`, this method returns ``false`` after the joypad's vibration runs out."
+msgstr ""
+
+#: ../../classes/class_input.rst:1297
+msgid ":ref:`bool<class_bool>` **is_key_label_pressed**\\ (\\ keycode\\: :ref:`Key<enum_@GlobalScope_Key>`\\ ) |const| :ref:`🔗<class_Input_method_is_key_label_pressed>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1299
+msgid "Returns ``true`` if you are pressing the key with the ``keycode`` printed on it. You can pass a :ref:`Key<enum_@GlobalScope_Key>` constant or any Unicode character code."
+msgstr ""
+
+#: ../../classes/class_input.rst:1301
+msgid "\\ **Note:** If you want to check if a key was just pressed by using its label, use Godot's input action system with :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>` or use the :ref:`Node._input()<class_Node_private_method__input>` method like this instead:"
+msgstr ""
+
+#: ../../classes/class_input.rst:1332
+msgid ":ref:`bool<class_bool>` **is_key_pressed**\\ (\\ keycode\\: :ref:`Key<enum_@GlobalScope_Key>`\\ ) |const| :ref:`🔗<class_Input_method_is_key_pressed>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1334
+msgid "Returns ``true`` if you are pressing the Latin key in the current keyboard layout. You can pass a :ref:`Key<enum_@GlobalScope_Key>` constant."
+msgstr ""
+
+#: ../../classes/class_input.rst:1336
+msgid "\\ :ref:`is_key_pressed()<class_Input_method_is_key_pressed>` is only recommended over :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` in non-game applications. This ensures that shortcut keys behave as expected depending on the user's keyboard layout, as keyboard shortcuts are generally dependent on the keyboard layout in non-game applications. If in doubt, use :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1338
+msgid "\\ **Note:** Due to keyboard ghosting, :ref:`is_key_pressed()<class_Input_method_is_key_pressed>` may return ``false`` even if one of the action's keys is pressed. See `Input examples <../tutorials/inputs/input_examples.html#keyboard-events>`__ in the documentation for more information."
+msgstr ""
+
+#: ../../classes/class_input.rst:1340
+msgid "\\ **Note:** If you want to check if a key was just pressed by using its keycode, use Godot's input action system with :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>` or use the :ref:`Node._input()<class_Node_private_method__input>` method like this instead:"
+msgstr ""
+
+#: ../../classes/class_input.rst:1371
+msgid ":ref:`bool<class_bool>` **is_mouse_button_pressed**\\ (\\ button\\: :ref:`MouseButton<enum_@GlobalScope_MouseButton>`\\ ) |const| :ref:`🔗<class_Input_method_is_mouse_button_pressed>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1373
+msgid "Returns ``true`` if you are pressing the mouse button specified with :ref:`MouseButton<enum_@GlobalScope_MouseButton>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1375
+msgid "\\ **Note:** If you want to check if a mouse button was just pressed, use Godot's input action system with :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>` or use the :ref:`Node._input()<class_Node_private_method__input>` method like this instead:"
+msgstr ""
+
+#: ../../classes/class_input.rst:1406
+msgid ":ref:`bool<class_bool>` **is_physical_key_pressed**\\ (\\ keycode\\: :ref:`Key<enum_@GlobalScope_Key>`\\ ) |const| :ref:`🔗<class_Input_method_is_physical_key_pressed>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1408
+msgid "Returns ``true`` if you are pressing the key in the physical location on the 101/102-key US QWERTY keyboard. You can pass a :ref:`Key<enum_@GlobalScope_Key>` constant."
+msgstr ""
+
+#: ../../classes/class_input.rst:1410
+msgid "\\ :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` is recommended over :ref:`is_key_pressed()<class_Input_method_is_key_pressed>` for in-game actions, as it will make :kbd:`W`/:kbd:`A`/:kbd:`S`/:kbd:`D` layouts work regardless of the user's keyboard layout. :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` will also ensure that the top row number keys work on any keyboard layout. If in doubt, use :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1412
+msgid "\\ **Note:** Due to keyboard ghosting, :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` may return ``false`` even if one of the action's keys is pressed. See `Input examples <../tutorials/inputs/input_examples.html#keyboard-events>`__ in the documentation for more information."
+msgstr ""
+
+#: ../../classes/class_input.rst:1414
+msgid "\\ **Note:** If you want to check if a key was just pressed by using its physical keycode, use Godot's input action system with :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>` or use the :ref:`Node._input()<class_Node_private_method__input>` method like this instead:"
+msgstr ""
+
+#: ../../classes/class_input.rst:1445
+msgid "|void| **parse_input_event**\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) :ref:`🔗<class_Input_method_parse_input_event>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1447
+msgid "Feeds an :ref:`InputEvent<class_InputEvent>` to the game. Can be used to artificially trigger input events from code. Also generates :ref:`Node._input()<class_Node_private_method__input>` calls."
+msgstr ""
+
+#: ../../classes/class_input.rst:1468
+msgid "\\ **Note:** Calling this function has no influence on the operating system. So for example sending an :ref:`InputEventMouseMotion<class_InputEventMouseMotion>` will not move the OS mouse cursor to the specified position (use :ref:`warp_mouse()<class_Input_method_warp_mouse>` instead) and sending :kbd:`Alt/Cmd + Tab` as :ref:`InputEventKey<class_InputEventKey>` won't toggle between active windows."
+msgstr ""
+
+#: ../../classes/class_input.rst:1478
+msgid "|void| **remove_joy_mapping**\\ (\\ guid\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_Input_method_remove_joy_mapping>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1480
+msgid "Removes all mappings from the internal database that match the given GUID. All currently connected joypads that use this GUID will become unmapped."
+msgstr ""
+
+#: ../../classes/class_input.rst:1482
+msgid "On Android, Godot will map to an internal fallback mapping."
+msgstr ""
+
+#: ../../classes/class_input.rst:1492
+msgid "|void| **set_accelerometer**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_Input_method_set_accelerometer>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1494
+msgid "Sets the acceleration value of the accelerometer sensor. Can be used for debugging on devices without a hardware sensor, for example in an editor on a PC."
+msgstr ""
+
+#: ../../classes/class_input.rst:1496
+#: ../../classes/class_input.rst:1548
+#: ../../classes/class_input.rst:1562
+#: ../../classes/class_input.rst:1630
+msgid "\\ **Note:** This value can be immediately overwritten by the hardware sensor value on Android and iOS."
+msgstr ""
+
+#: ../../classes/class_input.rst:1506
+msgid "|void| **set_custom_mouse_cursor**\\ (\\ image\\: :ref:`Resource<class_Resource>`, shape\\: :ref:`CursorShape<enum_Input_CursorShape>` = 0, hotspot\\: :ref:`Vector2<class_Vector2>` = Vector2(0, 0)\\ ) :ref:`🔗<class_Input_method_set_custom_mouse_cursor>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1508
+msgid "Sets a custom mouse cursor image, which is only visible inside the game window, for the given mouse ``shape``. The hotspot can also be specified. Passing ``null`` to the image parameter resets to the system cursor."
+msgstr ""
+
+#: ../../classes/class_input.rst:1510
+msgid "\\ ``image`` can be either :ref:`Texture2D<class_Texture2D>` or :ref:`Image<class_Image>` and its size must be lower than or equal to 256×256. To avoid rendering issues, sizes lower than or equal to 128×128 are recommended."
+msgstr ""
+
+#: ../../classes/class_input.rst:1512
+msgid "\\ ``hotspot`` must be within ``image``'s size."
+msgstr ""
+
+#: ../../classes/class_input.rst:1514
+msgid "\\ **Note:** :ref:`AnimatedTexture<class_AnimatedTexture>`\\ s aren't supported as custom mouse cursors. If using an :ref:`AnimatedTexture<class_AnimatedTexture>`, only the first frame will be displayed."
+msgstr ""
+
+#: ../../classes/class_input.rst:1516
+msgid "\\ **Note:** The **Lossless**, **Lossy** or **Uncompressed** compression modes are recommended. The **Video RAM** compression mode can be used, but it will be decompressed on the CPU, which means loading times are slowed down and no memory is saved compared to lossless modes."
+msgstr ""
+
+#: ../../classes/class_input.rst:1518
+msgid "\\ **Note:** On the web platform, the maximum allowed cursor image size is 128×128. Cursor images larger than 32×32 will also only be displayed if the mouse cursor image is entirely located within the page for `security reasons <https://chromestatus.com/feature/5825971391299584>`__."
+msgstr ""
+
+#: ../../classes/class_input.rst:1528
+msgid "|void| **set_default_cursor_shape**\\ (\\ shape\\: :ref:`CursorShape<enum_Input_CursorShape>` = 0\\ ) :ref:`🔗<class_Input_method_set_default_cursor_shape>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1530
+msgid "Sets the default cursor shape to be used in the viewport instead of :ref:`CURSOR_ARROW<class_Input_constant_CURSOR_ARROW>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1532
+msgid "\\ **Note:** If you want to change the default cursor shape for :ref:`Control<class_Control>`'s nodes, use :ref:`Control.mouse_default_cursor_shape<class_Control_property_mouse_default_cursor_shape>` instead."
+msgstr ""
+
+#: ../../classes/class_input.rst:1534
+msgid "\\ **Note:** This method generates an :ref:`InputEventMouseMotion<class_InputEventMouseMotion>` to update cursor immediately."
+msgstr ""
+
+#: ../../classes/class_input.rst:1544
+msgid "|void| **set_gravity**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_Input_method_set_gravity>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1546
+msgid "Sets the gravity value of the accelerometer sensor. Can be used for debugging on devices without a hardware sensor, for example in an editor on a PC."
+msgstr ""
+
+#: ../../classes/class_input.rst:1558
+msgid "|void| **set_gyroscope**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_Input_method_set_gyroscope>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1560
+msgid "Sets the value of the rotation rate of the gyroscope sensor. Can be used for debugging on devices without a hardware sensor, for example in an editor on a PC."
+msgstr ""
+
+#: ../../classes/class_input.rst:1572
+msgid "|void| **set_joy_light**\\ (\\ device\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_Input_method_set_joy_light>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1574
+msgid "Sets the joypad's LED light, if available, to the specified color. See also :ref:`has_joy_light()<class_Input_method_has_joy_light>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1576
+msgid "\\ **Note:** There is no way to get the color of the light from a joypad. If you need to know the assigned color, store it separately."
+msgstr ""
+
+#: ../../classes/class_input.rst:1588
+msgid "|void| **set_joy_motion_sensors_calibration**\\ (\\ device\\: :ref:`int<class_int>`, calibration_info\\: :ref:`Dictionary<class_Dictionary>`\\ ) :ref:`🔗<class_Input_method_set_joy_motion_sensors_calibration>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1592
+msgid "Sets the specified joypad's calibration information. See also :ref:`get_joy_motion_sensors_calibration()<class_Input_method_get_joy_motion_sensors_calibration>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1606
+msgid "|void| **set_joy_motion_sensors_enabled**\\ (\\ device\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Input_method_set_joy_motion_sensors_enabled>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1610
+msgid "Enables or disables the motion sensors (accelerometer and gyroscope), if available, on the specified joypad."
+msgstr ""
+
+#: ../../classes/class_input.rst:1614
+msgid "It's recommended to disable the motion sensors when they're no longer being used, because otherwise it might drain the controller battery faster."
+msgstr ""
+
+#: ../../classes/class_input.rst:1626
+msgid "|void| **set_magnetometer**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_Input_method_set_magnetometer>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1628
+msgid "Sets the value of the magnetic field of the magnetometer sensor. Can be used for debugging on devices without a hardware sensor, for example in an editor on a PC."
+msgstr ""
+
+#: ../../classes/class_input.rst:1640
+msgid ":ref:`bool<class_bool>` **should_ignore_device**\\ (\\ vendor_id\\: :ref:`int<class_int>`, product_id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Input_method_should_ignore_device>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1642
+msgid "Queries whether an input device should be ignored or not. Devices can be ignored by setting the environment variable ``SDL_GAMECONTROLLER_IGNORE_DEVICES``. Read the `SDL documentation <https://wiki.libsdl.org/SDL2>`__ for more information."
+msgstr ""
+
+#: ../../classes/class_input.rst:1644
+msgid "\\ **Note:** Some 3rd party tools can contribute to the list of ignored devices. For example, *SteamInput* creates virtual devices from physical devices for remapping purposes. To avoid handling the same input device twice, the original device is added to the ignore list."
+msgstr ""
+
+#: ../../classes/class_input.rst:1654
+msgid "|void| **start_joy_motion_sensors_calibration**\\ (\\ device\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Input_method_start_joy_motion_sensors_calibration>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1658
+msgid "Starts the process of calibrating the specified joypad's gyroscope, if it has one."
+msgstr ""
+
+#: ../../classes/class_input.rst:1660
+msgid "Once a joypad's gyroscope has been calibrated correctly (e.g. laying still on a table without being rotated), :ref:`get_joy_gyroscope()<class_Input_method_get_joy_gyroscope>` will return values close or equal to :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>` when the joypad is not being rotated."
+msgstr ""
+
+#: ../../classes/class_input.rst:1662
+msgid "Here's an example of how to use joypad gyroscope and gyroscope calibration in your games:"
+msgstr ""
+
+#: ../../classes/class_input.rst:1766
+msgid "\\ **Note:** Accelerometer sensor doesn't usually require calibration."
+msgstr ""
+
+#: ../../classes/class_input.rst:1778
+msgid "|void| **start_joy_vibration**\\ (\\ device\\: :ref:`int<class_int>`, weak_magnitude\\: :ref:`float<class_float>`, strong_magnitude\\: :ref:`float<class_float>`, duration\\: :ref:`float<class_float>` = 0\\ ) :ref:`🔗<class_Input_method_start_joy_vibration>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1780
+msgid "Starts to vibrate the joypad. See also :ref:`has_joy_vibration()<class_Input_method_has_joy_vibration>` and :ref:`is_joy_vibrating()<class_Input_method_is_joy_vibrating>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1782
+msgid "Joypads usually come with two rumble motors, a strong and a weak one."
+msgstr ""
+
+#: ../../classes/class_input.rst:1784
+msgid "\\ ``weak_magnitude`` is the strength of the weak motor (between ``0.0`` and ``1.0``)."
+msgstr ""
+
+#: ../../classes/class_input.rst:1786
+msgid "\\ ``strong_magnitude`` is the strength of the strong motor (between ``0.0`` and ``1.0``)."
+msgstr ""
+
+#: ../../classes/class_input.rst:1788
+msgid "\\ ``duration`` is the duration of the effect in seconds (a duration of ``0.0`` will try to play the vibration as long as possible, which is about 65 seconds)."
+msgstr ""
+
+#: ../../classes/class_input.rst:1790
+msgid "The vibration can be stopped early by calling :ref:`stop_joy_vibration()<class_Input_method_stop_joy_vibration>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1792
+msgid "See also :ref:`get_joy_vibration_strength()<class_Input_method_get_joy_vibration_strength>` and :ref:`get_joy_vibration_duration()<class_Input_method_get_joy_vibration_duration>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1804
+msgid "|void| **stop_joy_motion_sensors_calibration**\\ (\\ device\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Input_method_stop_joy_motion_sensors_calibration>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1808
+msgid "Stops the calibration process of the specified joypad's motion sensors."
+msgstr ""
+
+#: ../../classes/class_input.rst:1822
+msgid "|void| **stop_joy_vibration**\\ (\\ device\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Input_method_stop_joy_vibration>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1824
+msgid "Stops the vibration of the joypad started with :ref:`start_joy_vibration()<class_Input_method_start_joy_vibration>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1834
+msgid "|void| **vibrate_handheld**\\ (\\ duration_ms\\: :ref:`int<class_int>` = 500, amplitude\\: :ref:`float<class_float>` = -1.0\\ ) :ref:`🔗<class_Input_method_vibrate_handheld>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1836
+msgid "Vibrate the handheld device for the specified duration in milliseconds."
+msgstr ""
+
+#: ../../classes/class_input.rst:1838
+msgid "\\ ``amplitude`` is the strength of the vibration, as a value between ``0.0`` and ``1.0``. If set to ``-1.0``, the default vibration strength of the device is used."
+msgstr ""
+
+#: ../../classes/class_input.rst:1840
+msgid "\\ **Note:** This method is implemented on Android, iOS, and Web. It has no effect on other platforms."
+msgstr ""
+
+#: ../../classes/class_input.rst:1842
+msgid "\\ **Note:** For Android, :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>` requires enabling the ``VIBRATE`` permission in the export preset. Otherwise, :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>` will have no effect."
+msgstr ""
+
+#: ../../classes/class_input.rst:1844
+msgid "\\ **Note:** For iOS, specifying the duration is only supported in iOS 13 and later."
+msgstr ""
+
+#: ../../classes/class_input.rst:1846
+msgid "\\ **Note:** For Web, the amplitude cannot be changed."
+msgstr ""
+
+#: ../../classes/class_input.rst:1848
+msgid "\\ **Note:** Some web browsers such as Safari and Firefox for Android do not support :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1850
+msgid "\\ **Note:** Device settings such as vibration on/off, \"do not disturb\" mode or specific haptic feedback on/off may prevent :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>` effects."
+msgstr ""
+
+#: ../../classes/class_input.rst:1860
+msgid "|void| **warp_mouse**\\ (\\ position\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_Input_method_warp_mouse>`"
+msgstr ""
+
+#: ../../classes/class_input.rst:1862
+msgid "Sets the mouse position to the specified vector, provided in pixels and relative to an origin at the upper left corner of the currently focused Window Manager game window."
+msgstr ""
+
+#: ../../classes/class_input.rst:1864
+msgid "Mouse position is clipped to the limits of the screen resolution, or to the limits of the game window if :ref:`MouseMode<enum_Input_MouseMode>` is set to :ref:`MOUSE_MODE_CONFINED<class_Input_constant_MOUSE_MODE_CONFINED>` or :ref:`MOUSE_MODE_CONFINED_HIDDEN<class_Input_constant_MOUSE_MODE_CONFINED_HIDDEN>`."
+msgstr ""
+
+#: ../../classes/class_input.rst:1866
+msgid "\\ **Note:** :ref:`warp_mouse()<class_Input_method_warp_mouse>` is only supported on Windows, macOS and Linux. It has no effect on Android, iOS and Web."
+msgstr ""

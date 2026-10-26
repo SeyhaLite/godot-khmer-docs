@@ -1,0 +1,547 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_decal.rst:-1
+msgid "stain"
+msgstr ""
+
+#: ../../classes/class_decal.rst:14
+msgid "Decal"
+msgstr ""
+
+#: ../../classes/class_decal.rst:16
+msgid "**Inherits:** :ref:`VisualInstance3D<class_VisualInstance3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:18
+msgid "Node that projects a texture onto a :ref:`MeshInstance3D<class_MeshInstance3D>`."
+msgstr ""
+
+#: ../../classes/class_decal.rst:23
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_decal.rst:25
+msgid "**Decal**\\ s are used to project a texture onto a :ref:`Mesh<class_Mesh>` in the scene. Use Decals to add detail to a scene without affecting the underlying :ref:`Mesh<class_Mesh>`. They are often used to add weathering to building, add dirt or mud to the ground, or add variety to props. Decals can be moved at any time, making them suitable for things like blob shadows or laser sight dots."
+msgstr ""
+
+#: ../../classes/class_decal.rst:27
+msgid "They are made of an :ref:`AABB<class_AABB>` and a group of :ref:`Texture2D<class_Texture2D>`\\ s specifying :ref:`Color<class_Color>`, normal, ORM (ambient occlusion, roughness, metallic), and emission. Decals are projected within their :ref:`AABB<class_AABB>` so altering the orientation of the Decal affects the direction in which they are projected. By default, Decals are projected down (i.e. from positive Y to negative Y)."
+msgstr ""
+
+#: ../../classes/class_decal.rst:29
+msgid "The :ref:`Texture2D<class_Texture2D>`\\ s associated with the Decal are automatically stored in a texture atlas which is used for drawing the decals so all decals can be drawn at once. Godot uses clustered decals, meaning they are stored in cluster data and drawn when the mesh is drawn, they are not drawn as a post-processing effect after."
+msgstr ""
+
+#: ../../classes/class_decal.rst:31
+msgid "\\ **Note:** Decals cannot affect an underlying material's transparency, regardless of its transparency mode (alpha blend, alpha scissor, alpha hash, opaque pre-pass). This means translucent or transparent areas of a material will remain translucent or transparent even if an opaque decal is applied on them."
+msgstr ""
+
+#: ../../classes/class_decal.rst:33
+msgid "\\ **Note:** Decals are only supported in the Forward+ and Mobile rendering methods, not Compatibility. When using the Mobile rendering method, only 8 decals can be displayed on each mesh resource. Attempting to display more than 8 decals on a single mesh resource will result in decals flickering in and out as the camera moves."
+msgstr ""
+
+#: ../../classes/class_decal.rst:35
+msgid "\\ **Note:** When using the Mobile rendering method, decals will only correctly affect meshes whose visibility AABB intersects with the decal's AABB. If using a shader to deform the mesh in a way that makes it go outside its AABB, :ref:`GeometryInstance3D.extra_cull_margin<class_GeometryInstance3D_property_extra_cull_margin>` must be increased on the mesh. Otherwise, the decal may not be visible on the mesh."
+msgstr ""
+
+#: ../../classes/class_decal.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_decal.rst:46
+#: ../../classes/class_decal.rst:50
+#: ../../classes/class_decal.rst:54
+#: ../../classes/class_decal.rst:56
+#: ../../classes/class_decal.rst:58
+#: ../../classes/class_decal.rst:62
+#: ../../classes/class_decal.rst:74
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:46
+msgid ":ref:`albedo_mix<class_Decal_property_albedo_mix>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:46
+#: ../../classes/class_decal.rst:56
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:48
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:48
+msgid ":ref:`cull_mask<class_Decal_property_cull_mask>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:48
+msgid "``1048575``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:50
+msgid ":ref:`distance_fade_begin<class_Decal_property_distance_fade_begin>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:50
+msgid "``40.0``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:52
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:52
+msgid ":ref:`distance_fade_enabled<class_Decal_property_distance_fade_enabled>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:52
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:54
+msgid ":ref:`distance_fade_length<class_Decal_property_distance_fade_length>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:54
+msgid "``10.0``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:56
+msgid ":ref:`emission_energy<class_Decal_property_emission_energy>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:58
+msgid ":ref:`lower_fade<class_Decal_property_lower_fade>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:58
+#: ../../classes/class_decal.rst:74
+msgid "``0.3``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:60
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:60
+msgid ":ref:`modulate<class_Decal_property_modulate>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:60
+msgid "``Color(1, 1, 1, 1)``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:62
+msgid ":ref:`normal_fade<class_Decal_property_normal_fade>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:62
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:64
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:64
+msgid ":ref:`size<class_Decal_property_size>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:64
+msgid "``Vector3(2, 2, 2)``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:66
+#: ../../classes/class_decal.rst:68
+#: ../../classes/class_decal.rst:70
+#: ../../classes/class_decal.rst:72
+#: ../../classes/class_decal.rst:86
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:66
+msgid ":ref:`texture_albedo<class_Decal_property_texture_albedo>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:68
+msgid ":ref:`texture_emission<class_Decal_property_texture_emission>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:70
+msgid ":ref:`texture_normal<class_Decal_property_texture_normal>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:72
+msgid ":ref:`texture_orm<class_Decal_property_texture_orm>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:74
+msgid ":ref:`upper_fade<class_Decal_property_upper_fade>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:80
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_decal.rst:86
+msgid ":ref:`get_texture<class_Decal_method_get_texture>`\\ (\\ type\\: :ref:`DecalTexture<enum_Decal_DecalTexture>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_decal.rst:88
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_decal.rst:88
+msgid ":ref:`set_texture<class_Decal_method_set_texture>`\\ (\\ type\\: :ref:`DecalTexture<enum_Decal_DecalTexture>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:98
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_decal.rst:104
+msgid "enum **DecalTexture**: :ref:`🔗<enum_Decal_DecalTexture>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:110
+msgid ":ref:`DecalTexture<enum_Decal_DecalTexture>` **TEXTURE_ALBEDO** = ``0``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:112
+msgid ":ref:`Texture2D<class_Texture2D>` corresponding to :ref:`texture_albedo<class_Decal_property_texture_albedo>`."
+msgstr ""
+
+#: ../../classes/class_decal.rst:118
+msgid ":ref:`DecalTexture<enum_Decal_DecalTexture>` **TEXTURE_NORMAL** = ``1``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:120
+msgid ":ref:`Texture2D<class_Texture2D>` corresponding to :ref:`texture_normal<class_Decal_property_texture_normal>`."
+msgstr ""
+
+#: ../../classes/class_decal.rst:126
+msgid ":ref:`DecalTexture<enum_Decal_DecalTexture>` **TEXTURE_ORM** = ``2``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:128
+msgid ":ref:`Texture2D<class_Texture2D>` corresponding to :ref:`texture_orm<class_Decal_property_texture_orm>`."
+msgstr ""
+
+#: ../../classes/class_decal.rst:134
+msgid ":ref:`DecalTexture<enum_Decal_DecalTexture>` **TEXTURE_EMISSION** = ``3``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:136
+msgid ":ref:`Texture2D<class_Texture2D>` corresponding to :ref:`texture_emission<class_Decal_property_texture_emission>`."
+msgstr ""
+
+#: ../../classes/class_decal.rst:142
+msgid ":ref:`DecalTexture<enum_Decal_DecalTexture>` **TEXTURE_MAX** = ``4``"
+msgstr ""
+
+#: ../../classes/class_decal.rst:144
+msgid "Max size of :ref:`DecalTexture<enum_Decal_DecalTexture>` enum."
+msgstr ""
+
+#: ../../classes/class_decal.rst:153
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_decal.rst:159
+msgid ":ref:`float<class_float>` **albedo_mix** = ``1.0`` :ref:`🔗<class_Decal_property_albedo_mix>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:163
+msgid "|void| **set_albedo_mix**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:164
+msgid ":ref:`float<class_float>` **get_albedo_mix**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:166
+msgid "Blends the albedo :ref:`Color<class_Color>` of the decal with albedo :ref:`Color<class_Color>` of the underlying mesh. This can be set to ``0.0`` to create a decal that only affects normal or ORM. In this case, an albedo texture is still required as its alpha channel will determine where the normal and ORM will be overridden. See also :ref:`modulate<class_Decal_property_modulate>`."
+msgstr ""
+
+#: ../../classes/class_decal.rst:176
+msgid ":ref:`int<class_int>` **cull_mask** = ``1048575`` :ref:`🔗<class_Decal_property_cull_mask>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:180
+msgid "|void| **set_cull_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:181
+msgid ":ref:`int<class_int>` **get_cull_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:183
+msgid "Specifies which :ref:`VisualInstance3D.layers<class_VisualInstance3D_property_layers>` this decal will project on. By default, Decals affect all layers. This is used so you can specify which types of objects receive the Decal and which do not. This is especially useful so you can ensure that dynamic objects don't accidentally receive a Decal intended for the terrain under them."
+msgstr ""
+
+#: ../../classes/class_decal.rst:193
+msgid ":ref:`float<class_float>` **distance_fade_begin** = ``40.0`` :ref:`🔗<class_Decal_property_distance_fade_begin>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:197
+msgid "|void| **set_distance_fade_begin**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:198
+msgid ":ref:`float<class_float>` **get_distance_fade_begin**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:200
+msgid "The distance from the camera at which the Decal begins to fade away (in 3D units)."
+msgstr ""
+
+#: ../../classes/class_decal.rst:210
+msgid ":ref:`bool<class_bool>` **distance_fade_enabled** = ``false`` :ref:`🔗<class_Decal_property_distance_fade_enabled>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:214
+msgid "|void| **set_enable_distance_fade**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:215
+msgid ":ref:`bool<class_bool>` **is_distance_fade_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:217
+msgid "If ``true``, decals will smoothly fade away when far from the active :ref:`Camera3D<class_Camera3D>` starting at :ref:`distance_fade_begin<class_Decal_property_distance_fade_begin>`. The Decal will fade out over :ref:`distance_fade_begin<class_Decal_property_distance_fade_begin>` + :ref:`distance_fade_length<class_Decal_property_distance_fade_length>`, after which it will be culled and not sent to the shader at all. Use this to reduce the number of active Decals in a scene and thus improve performance."
+msgstr ""
+
+#: ../../classes/class_decal.rst:227
+msgid ":ref:`float<class_float>` **distance_fade_length** = ``10.0`` :ref:`🔗<class_Decal_property_distance_fade_length>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:231
+msgid "|void| **set_distance_fade_length**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:232
+msgid ":ref:`float<class_float>` **get_distance_fade_length**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:234
+msgid "The distance over which the Decal fades (in 3D units). The Decal becomes slowly more transparent over this distance and is completely invisible at the end. Higher values result in a smoother fade-out transition, which is more suited when the camera moves fast."
+msgstr ""
+
+#: ../../classes/class_decal.rst:244
+msgid ":ref:`float<class_float>` **emission_energy** = ``1.0`` :ref:`🔗<class_Decal_property_emission_energy>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:248
+msgid "|void| **set_emission_energy**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:249
+msgid ":ref:`float<class_float>` **get_emission_energy**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:251
+msgid "Energy multiplier for the emission texture. This will make the decal emit light at a higher or lower intensity, independently of the albedo color. See also :ref:`modulate<class_Decal_property_modulate>`."
+msgstr ""
+
+#: ../../classes/class_decal.rst:261
+msgid ":ref:`float<class_float>` **lower_fade** = ``0.3`` :ref:`🔗<class_Decal_property_lower_fade>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:265
+msgid "|void| **set_lower_fade**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:266
+msgid ":ref:`float<class_float>` **get_lower_fade**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:268
+msgid "Sets the curve over which the decal will fade as the surface gets further from the center of the :ref:`AABB<class_AABB>`. Only positive values are valid (negative values will be clamped to ``0.0``). See also :ref:`upper_fade<class_Decal_property_upper_fade>`."
+msgstr ""
+
+#: ../../classes/class_decal.rst:278
+msgid ":ref:`Color<class_Color>` **modulate** = ``Color(1, 1, 1, 1)`` :ref:`🔗<class_Decal_property_modulate>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:282
+msgid "|void| **set_modulate**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:283
+msgid ":ref:`Color<class_Color>` **get_modulate**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:285
+msgid "Changes the :ref:`Color<class_Color>` of the Decal by multiplying the albedo and emission colors with this value. The alpha component is only taken into account when multiplying the albedo color, not the emission color. See also :ref:`emission_energy<class_Decal_property_emission_energy>` and :ref:`albedo_mix<class_Decal_property_albedo_mix>` to change the emission and albedo intensity independently of each other."
+msgstr ""
+
+#: ../../classes/class_decal.rst:295
+msgid ":ref:`float<class_float>` **normal_fade** = ``0.0`` :ref:`🔗<class_Decal_property_normal_fade>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:299
+msgid "|void| **set_normal_fade**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:300
+msgid ":ref:`float<class_float>` **get_normal_fade**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:302
+msgid "Fades the Decal if the angle between the Decal's :ref:`AABB<class_AABB>` and the target surface becomes too large. A value of ``0`` projects the Decal regardless of angle, a value of ``1`` limits the Decal to surfaces that are nearly perpendicular."
+msgstr ""
+
+#: ../../classes/class_decal.rst:304
+msgid "\\ **Note:** Setting :ref:`normal_fade<class_Decal_property_normal_fade>` to a value greater than ``0.0`` has a small performance cost due to the added normal angle computations."
+msgstr ""
+
+#: ../../classes/class_decal.rst:314
+msgid ":ref:`Vector3<class_Vector3>` **size** = ``Vector3(2, 2, 2)`` :ref:`🔗<class_Decal_property_size>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:318
+msgid "|void| **set_size**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:319
+msgid ":ref:`Vector3<class_Vector3>` **get_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:321
+msgid "Sets the size of the :ref:`AABB<class_AABB>` used by the decal. All dimensions must be set to a value greater than zero (they will be clamped to ``0.001`` if this is not the case). The AABB goes from ``-size/2`` to ``size/2``."
+msgstr ""
+
+#: ../../classes/class_decal.rst:323
+msgid "\\ **Note:** To improve culling efficiency of \"hard surface\" decals, set their :ref:`upper_fade<class_Decal_property_upper_fade>` and :ref:`lower_fade<class_Decal_property_lower_fade>` to ``0.0`` and set the Y component of the :ref:`size<class_Decal_property_size>` as low as possible. This will reduce the decals' AABB size without affecting their appearance."
+msgstr ""
+
+#: ../../classes/class_decal.rst:333
+msgid ":ref:`Texture2D<class_Texture2D>` **texture_albedo** :ref:`🔗<class_Decal_property_texture_albedo>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:337
+#: ../../classes/class_decal.rst:356
+#: ../../classes/class_decal.rst:375
+#: ../../classes/class_decal.rst:396
+msgid "|void| **set_texture**\\ (\\ type\\: :ref:`DecalTexture<enum_Decal_DecalTexture>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:338
+#: ../../classes/class_decal.rst:357
+#: ../../classes/class_decal.rst:376
+#: ../../classes/class_decal.rst:397
+msgid ":ref:`Texture2D<class_Texture2D>` **get_texture**\\ (\\ type\\: :ref:`DecalTexture<enum_Decal_DecalTexture>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_decal.rst:340
+msgid ":ref:`Texture2D<class_Texture2D>` with the base :ref:`Color<class_Color>` of the Decal. Either this or the :ref:`texture_emission<class_Decal_property_texture_emission>` must be set for the Decal to be visible. Use the alpha channel like a mask to smoothly blend the edges of the decal with the underlying object."
+msgstr ""
+
+#: ../../classes/class_decal.rst:342
+#: ../../classes/class_decal.rst:361
+#: ../../classes/class_decal.rst:380
+#: ../../classes/class_decal.rst:401
+msgid "\\ **Note:** Unlike :ref:`BaseMaterial3D<class_BaseMaterial3D>` whose filter mode can be adjusted on a per-material basis, the filter mode for **Decal** textures is set globally with :ref:`ProjectSettings.rendering/textures/decals/filter<class_ProjectSettings_property_rendering/textures/decals/filter>`."
+msgstr ""
+
+#: ../../classes/class_decal.rst:352
+msgid ":ref:`Texture2D<class_Texture2D>` **texture_emission** :ref:`🔗<class_Decal_property_texture_emission>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:359
+msgid ":ref:`Texture2D<class_Texture2D>` with the emission :ref:`Color<class_Color>` of the Decal. Either this or the :ref:`texture_albedo<class_Decal_property_texture_albedo>` must be set for the Decal to be visible. Use the alpha channel like a mask to smoothly blend the edges of the decal with the underlying object."
+msgstr ""
+
+#: ../../classes/class_decal.rst:371
+msgid ":ref:`Texture2D<class_Texture2D>` **texture_normal** :ref:`🔗<class_Decal_property_texture_normal>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:378
+msgid ":ref:`Texture2D<class_Texture2D>` with the per-pixel normal map for the decal. Use this to add extra detail to decals."
+msgstr ""
+
+#: ../../classes/class_decal.rst:382
+msgid "\\ **Note:** Setting this texture alone will not result in a visible decal, as :ref:`texture_albedo<class_Decal_property_texture_albedo>` must also be set. To create a normal-only decal, load an albedo texture into :ref:`texture_albedo<class_Decal_property_texture_albedo>` and set :ref:`albedo_mix<class_Decal_property_albedo_mix>` to ``0.0``. The albedo texture's alpha channel will be used to determine where the underlying surface's normal map should be overridden (and its intensity)."
+msgstr ""
+
+#: ../../classes/class_decal.rst:392
+msgid ":ref:`Texture2D<class_Texture2D>` **texture_orm** :ref:`🔗<class_Decal_property_texture_orm>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:399
+msgid ":ref:`Texture2D<class_Texture2D>` storing ambient occlusion, roughness, and metallic for the decal. Use this to add extra detail to decals."
+msgstr ""
+
+#: ../../classes/class_decal.rst:403
+msgid "\\ **Note:** Setting this texture alone will not result in a visible decal, as :ref:`texture_albedo<class_Decal_property_texture_albedo>` must also be set. To create an ORM-only decal, load an albedo texture into :ref:`texture_albedo<class_Decal_property_texture_albedo>` and set :ref:`albedo_mix<class_Decal_property_albedo_mix>` to ``0.0``. The albedo texture's alpha channel will be used to determine where the underlying surface's ORM map should be overridden (and its intensity)."
+msgstr ""
+
+#: ../../classes/class_decal.rst:405
+msgid "\\ **Note:** Due to technical limitations, modifying the underlying surface's roughness using :ref:`texture_orm<class_Decal_property_texture_orm>` does *not* affect screen-space reflections (:ref:`Environment.ssr_enabled<class_Environment_property_ssr_enabled>`), reflections from :ref:`VoxelGI<class_VoxelGI>`, and reflections from SDFGI (:ref:`Environment.sdfgi_enabled<class_Environment_property_sdfgi_enabled>`). Only reflections from :ref:`ReflectionProbe<class_ReflectionProbe>`\\ s are affected."
+msgstr ""
+
+#: ../../classes/class_decal.rst:415
+msgid ":ref:`float<class_float>` **upper_fade** = ``0.3`` :ref:`🔗<class_Decal_property_upper_fade>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:419
+msgid "|void| **set_upper_fade**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:420
+msgid ":ref:`float<class_float>` **get_upper_fade**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_decal.rst:422
+msgid "Sets the curve over which the decal will fade as the surface gets further from the center of the :ref:`AABB<class_AABB>`. Only positive values are valid (negative values will be clamped to ``0.0``). See also :ref:`lower_fade<class_Decal_property_lower_fade>`."
+msgstr ""
+
+#: ../../classes/class_decal.rst:431
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_decal.rst:437
+msgid ":ref:`Texture2D<class_Texture2D>` **get_texture**\\ (\\ type\\: :ref:`DecalTexture<enum_Decal_DecalTexture>`\\ ) |const| :ref:`🔗<class_Decal_method_get_texture>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:439
+msgid "Returns the :ref:`Texture2D<class_Texture2D>` associated with the specified :ref:`DecalTexture<enum_Decal_DecalTexture>`. This is a convenience method, in most cases you should access the texture directly."
+msgstr ""
+
+#: ../../classes/class_decal.rst:441
+msgid "For example, instead of ``albedo_tex = $Decal.get_texture(Decal.TEXTURE_ALBEDO)``, use ``albedo_tex = $Decal.texture_albedo``."
+msgstr ""
+
+#: ../../classes/class_decal.rst:443
+#: ../../classes/class_decal.rst:476
+msgid "One case where this is better than accessing the texture directly is when you want to copy one Decal's textures to another. For example:"
+msgstr ""
+
+#: ../../classes/class_decal.rst:470
+msgid "|void| **set_texture**\\ (\\ type\\: :ref:`DecalTexture<enum_Decal_DecalTexture>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ ) :ref:`🔗<class_Decal_method_set_texture>`"
+msgstr ""
+
+#: ../../classes/class_decal.rst:472
+msgid "Sets the :ref:`Texture2D<class_Texture2D>` associated with the specified :ref:`DecalTexture<enum_Decal_DecalTexture>`. This is a convenience method, in most cases you should access the texture directly."
+msgstr ""
+
+#: ../../classes/class_decal.rst:474
+msgid "For example, instead of ``$Decal.set_texture(Decal.TEXTURE_ALBEDO, albedo_tex)``, use ``$Decal.texture_albedo = albedo_tex``."
+msgstr ""

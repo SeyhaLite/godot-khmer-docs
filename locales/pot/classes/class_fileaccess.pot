@@ -1,0 +1,1397 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_fileaccess.rst:11
+msgid "FileAccess"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:15
+msgid "Provides methods for file reading and writing operations."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:22
+msgid "This class can be used to permanently store data in the user device's file system and to read from it. This is useful for storing game save data or player configuration files."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:24
+msgid "\\ **Example:** How to write and read from a file. The file named ``\"save_game.dat\"`` will be stored in the user data folder, as specified in the :doc:`Data paths <../tutorials/io/data_paths>` documentation:"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:57
+msgid "A **FileAccess** instance has its own file cursor, which is the position in bytes in the file where the next read/write operation will occur. Functions such as :ref:`get_8()<class_FileAccess_method_get_8>`, :ref:`get_16()<class_FileAccess_method_get_16>`, :ref:`store_8()<class_FileAccess_method_store_8>`, and :ref:`store_16()<class_FileAccess_method_store_16>` will move the file cursor forward by the number of bytes read/written. The file cursor can be moved to a specific position using :ref:`seek()<class_FileAccess_method_seek>` or :ref:`seek_end()<class_FileAccess_method_seek_end>`, and its position can be retrieved using :ref:`get_position()<class_FileAccess_method_get_position>`."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:59
+msgid "A **FileAccess** instance will close its file when the instance is freed. Since it inherits :ref:`RefCounted<class_RefCounted>`, this happens automatically when it is no longer in use. :ref:`close()<class_FileAccess_method_close>` can be called to close it earlier. In C#, the reference must be disposed manually, which can be done with the ``using`` statement or by calling the ``Dispose`` method directly."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:61
+msgid "\\ **Note:** To access project resources once exported, it is recommended to use :ref:`ResourceLoader<class_ResourceLoader>` instead of **FileAccess**, as some files are converted to engine-specific formats and their original source files might not be present in the exported PCK package. If using **FileAccess**, make sure the file is included in the export by changing its import mode to **Keep File (exported as is)** in the Import dock, or, for files where this option is not available, change the non-resource export filter in the Export dialog to include the file's extension (e.g. ``*.txt``)."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:63
+msgid "\\ **Note:** Files are automatically closed only if the process exits \"normally\" (such as by clicking the window manager's close button or pressing :kbd:`Alt + F4`). If you stop the project execution by pressing :kbd:`F8` while the project is running, the file won't be closed as the game process will be killed. You can work around this by calling :ref:`flush()<class_FileAccess_method_flush>` at regular intervals."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:68
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:70
+msgid ":doc:`File system <../tutorials/scripting/filesystem>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:72
+msgid ":doc:`Runtime file loading and saving <../tutorials/io/runtime_file_loading_and_saving>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:74
+msgid ":doc:`Binary serialization API <../tutorials/io/binary_serialization_api>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:76
+msgid "`3D Voxel Demo <https://godotengine.org/asset-library/asset/2755>`__"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:81
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:87
+#: ../../classes/class_fileaccess.rst:103
+#: ../../classes/class_fileaccess.rst:105
+#: ../../classes/class_fileaccess.rst:143
+#: ../../classes/class_fileaccess.rst:163
+#: ../../classes/class_fileaccess.rst:175
+#: ../../classes/class_fileaccess.rst:203
+#: ../../classes/class_fileaccess.rst:205
+#: ../../classes/class_fileaccess.rst:207
+#: ../../classes/class_fileaccess.rst:209
+#: ../../classes/class_fileaccess.rst:211
+#: ../../classes/class_fileaccess.rst:213
+#: ../../classes/class_fileaccess.rst:215
+#: ../../classes/class_fileaccess.rst:217
+#: ../../classes/class_fileaccess.rst:219
+#: ../../classes/class_fileaccess.rst:221
+#: ../../classes/class_fileaccess.rst:223
+#: ../../classes/class_fileaccess.rst:225
+#: ../../classes/class_fileaccess.rst:227
+#: ../../classes/class_fileaccess.rst:229
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:87
+msgid ":ref:`big_endian<class_FileAccess_property_big_endian>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:93
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:99
+#: ../../classes/class_fileaccess.rst:107
+#: ../../classes/class_fileaccess.rst:189
+#: ../../classes/class_fileaccess.rst:191
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:99
+msgid ":ref:`close<class_FileAccess_method_close>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:101
+#: ../../classes/class_fileaccess.rst:177
+#: ../../classes/class_fileaccess.rst:179
+#: ../../classes/class_fileaccess.rst:181
+#: ../../classes/class_fileaccess.rst:183
+msgid ":ref:`FileAccess<class_FileAccess>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:101
+msgid ":ref:`create_temp<class_FileAccess_method_create_temp>`\\ (\\ mode_flags\\: :ref:`ModeFlags<enum_FileAccess_ModeFlags>`, prefix\\: :ref:`String<class_String>` = \"\", extension\\: :ref:`String<class_String>` = \"\", keep\\: :ref:`bool<class_bool>` = false\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:103
+msgid ":ref:`eof_reached<class_FileAccess_method_eof_reached>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:105
+msgid ":ref:`file_exists<class_FileAccess_method_file_exists>`\\ (\\ path\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:107
+msgid ":ref:`flush<class_FileAccess_method_flush>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:109
+#: ../../classes/class_fileaccess.rst:111
+#: ../../classes/class_fileaccess.rst:113
+#: ../../classes/class_fileaccess.rst:115
+#: ../../classes/class_fileaccess.rst:117
+#: ../../classes/class_fileaccess.rst:145
+#: ../../classes/class_fileaccess.rst:151
+#: ../../classes/class_fileaccess.rst:161
+#: ../../classes/class_fileaccess.rst:169
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:109
+msgid ":ref:`get_8<class_FileAccess_method_get_8>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:111
+msgid ":ref:`get_16<class_FileAccess_method_get_16>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:113
+msgid ":ref:`get_32<class_FileAccess_method_get_32>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:115
+msgid ":ref:`get_64<class_FileAccess_method_get_64>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:117
+msgid ":ref:`get_access_time<class_FileAccess_method_get_access_time>`\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:119
+#: ../../classes/class_fileaccess.rst:131
+#: ../../classes/class_fileaccess.rst:137
+#: ../../classes/class_fileaccess.rst:147
+#: ../../classes/class_fileaccess.rst:149
+#: ../../classes/class_fileaccess.rst:155
+#: ../../classes/class_fileaccess.rst:157
+#: ../../classes/class_fileaccess.rst:159
+#: ../../classes/class_fileaccess.rst:167
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:119
+msgid ":ref:`get_as_text<class_FileAccess_method_get_as_text>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:121
+#: ../../classes/class_fileaccess.rst:129
+#: ../../classes/class_fileaccess.rst:135
+msgid ":ref:`PackedByteArray<class_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:121
+msgid ":ref:`get_buffer<class_FileAccess_method_get_buffer>`\\ (\\ length\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:123
+#: ../../classes/class_fileaccess.rst:133
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:123
+msgid ":ref:`get_csv_line<class_FileAccess_method_get_csv_line>`\\ (\\ delim\\: :ref:`String<class_String>` = \",\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:125
+#: ../../classes/class_fileaccess.rst:139
+#: ../../classes/class_fileaccess.rst:141
+#: ../../classes/class_fileaccess.rst:165
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:125
+msgid ":ref:`get_double<class_FileAccess_method_get_double>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:127
+#: ../../classes/class_fileaccess.rst:153
+#: ../../classes/class_fileaccess.rst:185
+#: ../../classes/class_fileaccess.rst:187
+#: ../../classes/class_fileaccess.rst:193
+#: ../../classes/class_fileaccess.rst:195
+#: ../../classes/class_fileaccess.rst:197
+#: ../../classes/class_fileaccess.rst:199
+#: ../../classes/class_fileaccess.rst:201
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:127
+msgid ":ref:`get_error<class_FileAccess_method_get_error>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:129
+msgid ":ref:`get_extended_attribute<class_FileAccess_method_get_extended_attribute>`\\ (\\ file\\: :ref:`String<class_String>`, attribute_name\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:131
+msgid ":ref:`get_extended_attribute_string<class_FileAccess_method_get_extended_attribute_string>`\\ (\\ file\\: :ref:`String<class_String>`, attribute_name\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:133
+msgid ":ref:`get_extended_attributes_list<class_FileAccess_method_get_extended_attributes_list>`\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:135
+msgid ":ref:`get_file_as_bytes<class_FileAccess_method_get_file_as_bytes>`\\ (\\ path\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:137
+msgid ":ref:`get_file_as_string<class_FileAccess_method_get_file_as_string>`\\ (\\ path\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:139
+msgid ":ref:`get_float<class_FileAccess_method_get_float>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:141
+msgid ":ref:`get_half<class_FileAccess_method_get_half>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:143
+msgid ":ref:`get_hidden_attribute<class_FileAccess_method_get_hidden_attribute>`\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:145
+msgid ":ref:`get_length<class_FileAccess_method_get_length>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:147
+msgid ":ref:`get_line<class_FileAccess_method_get_line>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:149
+msgid ":ref:`get_md5<class_FileAccess_method_get_md5>`\\ (\\ path\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:151
+msgid ":ref:`get_modified_time<class_FileAccess_method_get_modified_time>`\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:153
+msgid ":ref:`get_open_error<class_FileAccess_method_get_open_error>`\\ (\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:155
+msgid ":ref:`get_pascal_string<class_FileAccess_method_get_pascal_string>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:157
+msgid ":ref:`get_path<class_FileAccess_method_get_path>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:159
+msgid ":ref:`get_path_absolute<class_FileAccess_method_get_path_absolute>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:161
+msgid ":ref:`get_position<class_FileAccess_method_get_position>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:163
+msgid ":ref:`get_read_only_attribute<class_FileAccess_method_get_read_only_attribute>`\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:165
+msgid ":ref:`get_real<class_FileAccess_method_get_real>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:167
+msgid ":ref:`get_sha256<class_FileAccess_method_get_sha256>`\\ (\\ path\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:169
+msgid ":ref:`get_size<class_FileAccess_method_get_size>`\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:171
+msgid "|bitfield|\\[:ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>`\\]"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:171
+msgid ":ref:`get_unix_permissions<class_FileAccess_method_get_unix_permissions>`\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:173
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:173
+msgid ":ref:`get_var<class_FileAccess_method_get_var>`\\ (\\ allow_objects\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:175
+msgid ":ref:`is_open<class_FileAccess_method_is_open>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:177
+msgid ":ref:`open<class_FileAccess_method_open>`\\ (\\ path\\: :ref:`String<class_String>`, flags\\: :ref:`ModeFlags<enum_FileAccess_ModeFlags>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:179
+msgid ":ref:`open_compressed<class_FileAccess_method_open_compressed>`\\ (\\ path\\: :ref:`String<class_String>`, mode_flags\\: :ref:`ModeFlags<enum_FileAccess_ModeFlags>`, compression_mode\\: :ref:`CompressionMode<enum_FileAccess_CompressionMode>` = 0\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:181
+msgid ":ref:`open_encrypted<class_FileAccess_method_open_encrypted>`\\ (\\ path\\: :ref:`String<class_String>`, mode_flags\\: :ref:`ModeFlags<enum_FileAccess_ModeFlags>`, key\\: :ref:`PackedByteArray<class_PackedByteArray>`, iv\\: :ref:`PackedByteArray<class_PackedByteArray>` = PackedByteArray()\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:183
+msgid ":ref:`open_encrypted_with_pass<class_FileAccess_method_open_encrypted_with_pass>`\\ (\\ path\\: :ref:`String<class_String>`, mode_flags\\: :ref:`ModeFlags<enum_FileAccess_ModeFlags>`, pass\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:185
+msgid ":ref:`remove_extended_attribute<class_FileAccess_method_remove_extended_attribute>`\\ (\\ file\\: :ref:`String<class_String>`, attribute_name\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:187
+msgid ":ref:`resize<class_FileAccess_method_resize>`\\ (\\ length\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:189
+msgid ":ref:`seek<class_FileAccess_method_seek>`\\ (\\ position\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:191
+msgid ":ref:`seek_end<class_FileAccess_method_seek_end>`\\ (\\ position\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:193
+msgid ":ref:`set_extended_attribute<class_FileAccess_method_set_extended_attribute>`\\ (\\ file\\: :ref:`String<class_String>`, attribute_name\\: :ref:`String<class_String>`, data\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:195
+msgid ":ref:`set_extended_attribute_string<class_FileAccess_method_set_extended_attribute_string>`\\ (\\ file\\: :ref:`String<class_String>`, attribute_name\\: :ref:`String<class_String>`, data\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:197
+msgid ":ref:`set_hidden_attribute<class_FileAccess_method_set_hidden_attribute>`\\ (\\ file\\: :ref:`String<class_String>`, hidden\\: :ref:`bool<class_bool>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:199
+msgid ":ref:`set_read_only_attribute<class_FileAccess_method_set_read_only_attribute>`\\ (\\ file\\: :ref:`String<class_String>`, ro\\: :ref:`bool<class_bool>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:201
+msgid ":ref:`set_unix_permissions<class_FileAccess_method_set_unix_permissions>`\\ (\\ file\\: :ref:`String<class_String>`, permissions\\: |bitfield|\\[:ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>`\\]\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:203
+msgid ":ref:`store_8<class_FileAccess_method_store_8>`\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:205
+msgid ":ref:`store_16<class_FileAccess_method_store_16>`\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:207
+msgid ":ref:`store_32<class_FileAccess_method_store_32>`\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:209
+msgid ":ref:`store_64<class_FileAccess_method_store_64>`\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:211
+msgid ":ref:`store_buffer<class_FileAccess_method_store_buffer>`\\ (\\ buffer\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:213
+msgid ":ref:`store_csv_line<class_FileAccess_method_store_csv_line>`\\ (\\ values\\: :ref:`PackedStringArray<class_PackedStringArray>`, delim\\: :ref:`String<class_String>` = \",\"\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:215
+msgid ":ref:`store_double<class_FileAccess_method_store_double>`\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:217
+msgid ":ref:`store_float<class_FileAccess_method_store_float>`\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:219
+msgid ":ref:`store_half<class_FileAccess_method_store_half>`\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:221
+msgid ":ref:`store_line<class_FileAccess_method_store_line>`\\ (\\ line\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:223
+msgid ":ref:`store_pascal_string<class_FileAccess_method_store_pascal_string>`\\ (\\ string\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:225
+msgid ":ref:`store_real<class_FileAccess_method_store_real>`\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:227
+msgid ":ref:`store_string<class_FileAccess_method_store_string>`\\ (\\ string\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:229
+msgid ":ref:`store_var<class_FileAccess_method_store_var>`\\ (\\ value\\: :ref:`Variant<class_Variant>`, full_objects\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:239
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:245
+msgid "enum **ModeFlags**: :ref:`🔗<enum_FileAccess_ModeFlags>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:251
+msgid ":ref:`ModeFlags<enum_FileAccess_ModeFlags>` **READ** = ``1``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:253
+msgid "Opens the file for read operations. The file cursor is positioned at the beginning of the file."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:259
+msgid ":ref:`ModeFlags<enum_FileAccess_ModeFlags>` **WRITE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:261
+msgid "Opens the file for write operations. If the file exists, it is truncated to zero length and its contents are cleared. Otherwise, it is created."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:263
+#: ../../classes/class_fileaccess.rst:281
+msgid "\\ **Note:** When creating a file it must be in an already existing directory. To recursively create directories for a file path, see :ref:`DirAccess.make_dir_recursive()<class_DirAccess_method_make_dir_recursive>`."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:269
+msgid ":ref:`ModeFlags<enum_FileAccess_ModeFlags>` **READ_WRITE** = ``3``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:271
+msgid "Opens the file for read and write operations. Does not truncate the file. The file cursor is positioned at the beginning of the file."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:277
+msgid ":ref:`ModeFlags<enum_FileAccess_ModeFlags>` **WRITE_READ** = ``7``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:279
+msgid "Opens the file for read and write operations. If the file exists, it is truncated to zero length and its contents are cleared. Otherwise, it is created. The file cursor is positioned at the beginning of the file."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:291
+msgid "enum **CompressionMode**: :ref:`🔗<enum_FileAccess_CompressionMode>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:297
+msgid ":ref:`CompressionMode<enum_FileAccess_CompressionMode>` **COMPRESSION_FASTLZ** = ``0``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:299
+msgid "Uses the `FastLZ <https://fastlz.org/>`__ compression method."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:305
+msgid ":ref:`CompressionMode<enum_FileAccess_CompressionMode>` **COMPRESSION_DEFLATE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:307
+msgid "Uses the `DEFLATE <https://en.wikipedia.org/wiki/DEFLATE>`__ compression method."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:313
+msgid ":ref:`CompressionMode<enum_FileAccess_CompressionMode>` **COMPRESSION_ZSTD** = ``2``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:315
+msgid "Uses the `Zstandard <https://facebook.github.io/zstd/>`__ compression method."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:321
+msgid ":ref:`CompressionMode<enum_FileAccess_CompressionMode>` **COMPRESSION_GZIP** = ``3``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:323
+msgid "Uses the `gzip <https://www.gzip.org/>`__ compression method."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:329
+msgid ":ref:`CompressionMode<enum_FileAccess_CompressionMode>` **COMPRESSION_BROTLI** = ``4``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:331
+msgid "Uses the `brotli <https://github.com/google/brotli>`__ compression method (only decompression is supported)."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:341
+msgid "flags **UnixPermissionFlags**: :ref:`🔗<enum_FileAccess_UnixPermissionFlags>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:347
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_READ_OWNER** = ``256``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:349
+msgid "Read for owner bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:355
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_WRITE_OWNER** = ``128``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:357
+msgid "Write for owner bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:363
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_EXECUTE_OWNER** = ``64``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:365
+msgid "Execute for owner bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:371
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_READ_GROUP** = ``32``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:373
+msgid "Read for group bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:379
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_WRITE_GROUP** = ``16``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:381
+msgid "Write for group bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:387
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_EXECUTE_GROUP** = ``8``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:389
+msgid "Execute for group bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:395
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_READ_OTHER** = ``4``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:397
+msgid "Read for other bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:403
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_WRITE_OTHER** = ``2``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:405
+msgid "Write for other bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:411
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_EXECUTE_OTHER** = ``1``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:413
+msgid "Execute for other bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:419
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_SET_USER_ID** = ``2048``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:421
+msgid "Set user id on execution bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:427
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_SET_GROUP_ID** = ``1024``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:429
+msgid "Set group id on execution bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:435
+msgid ":ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>` **UNIX_RESTRICTED_DELETE** = ``512``"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:437
+msgid "Restricted deletion (sticky) bit."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:446
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:452
+msgid ":ref:`bool<class_bool>` **big_endian** :ref:`🔗<class_FileAccess_property_big_endian>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:456
+msgid "|void| **set_big_endian**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:457
+msgid ":ref:`bool<class_bool>` **is_big_endian**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:459
+msgid "If ``true``, the file is read with big-endian `endianness <https://en.wikipedia.org/wiki/Endianness>`__. If ``false``, the file is read with little-endian endianness. If in doubt, leave this to ``false`` as most files are written with little-endian endianness."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:461
+msgid "\\ **Note:** This is always reset to system endianness, which is little-endian on all supported platforms, whenever you open the file. Therefore, you must set :ref:`big_endian<class_FileAccess_property_big_endian>` *after* opening the file, not before."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:470
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:476
+msgid "|void| **close**\\ (\\ ) :ref:`🔗<class_FileAccess_method_close>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:478
+msgid "Closes the currently opened file and prevents subsequent read/write operations. Use :ref:`flush()<class_FileAccess_method_flush>` to persist the data to disk without closing the file."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:480
+msgid "\\ **Note:** **FileAccess** will automatically close when it's freed, which happens when it goes out of scope or when it gets assigned with ``null``. In C# the reference must be disposed after we are done using it, this can be done with the ``using`` statement or calling the ``Dispose`` method directly."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:490
+msgid ":ref:`FileAccess<class_FileAccess>` **create_temp**\\ (\\ mode_flags\\: :ref:`ModeFlags<enum_FileAccess_ModeFlags>`, prefix\\: :ref:`String<class_String>` = \"\", extension\\: :ref:`String<class_String>` = \"\", keep\\: :ref:`bool<class_bool>` = false\\ ) |static| :ref:`🔗<class_FileAccess_method_create_temp>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:492
+msgid "Creates a temporary file. This file will be freed when the returned **FileAccess** is freed."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:494
+msgid "If ``prefix`` is not empty, it will be prefixed to the file name, separated by a ``-``."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:496
+msgid "If ``extension`` is not empty, it will be appended to the temporary file name."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:498
+msgid "If ``keep`` is ``true``, the file is not deleted when the returned **FileAccess** is freed."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:500
+#: ../../classes/class_fileaccess.rst:1039
+#: ../../classes/class_fileaccess.rst:1055
+#: ../../classes/class_fileaccess.rst:1071
+#: ../../classes/class_fileaccess.rst:1085
+msgid "Returns ``null`` if opening the file failed. You can use :ref:`get_open_error()<class_FileAccess_method_get_open_error>` to check the error that occurred."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:510
+msgid ":ref:`bool<class_bool>` **eof_reached**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_eof_reached>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:512
+msgid "Returns ``true`` if the file cursor has already read past the end of the file."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:514
+msgid "\\ **Note:** ``eof_reached() == false`` cannot be used to check whether there is more data available. To loop while there is more data available, use:"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:541
+msgid ":ref:`bool<class_bool>` **file_exists**\\ (\\ path\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_file_exists>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:543
+msgid "Returns ``true`` if the file exists in the given path."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:545
+msgid "\\ **Note:** Many resources types are imported (e.g. textures or sound files), and their source asset will not be included in the exported game, as only the imported version is used. See :ref:`ResourceLoader.exists()<class_ResourceLoader_method_exists>` for an alternative approach that takes resource remapping into account."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:547
+msgid "For a non-static, relative equivalent, use :ref:`DirAccess.file_exists()<class_DirAccess_method_file_exists>`."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:557
+msgid "|void| **flush**\\ (\\ ) :ref:`🔗<class_FileAccess_method_flush>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:559
+msgid "Writes the file's buffer to disk. Flushing is automatically performed when the file is closed. This means you don't need to call :ref:`flush()<class_FileAccess_method_flush>` manually before closing a file. Still, calling :ref:`flush()<class_FileAccess_method_flush>` can be used to ensure the data is safe even if the project crashes instead of being closed gracefully."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:561
+msgid "\\ **Note:** Only call :ref:`flush()<class_FileAccess_method_flush>` when you actually need it. Otherwise, it will decrease performance due to constant disk writes."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:571
+msgid ":ref:`int<class_int>` **get_8**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_8>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:573
+msgid "Returns the next 8 bits from the file as an integer. This advances the file cursor by 1 byte. See :ref:`store_8()<class_FileAccess_method_store_8>` for details on what values can be stored and retrieved this way."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:583
+msgid ":ref:`int<class_int>` **get_16**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_16>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:585
+msgid "Returns the next 16 bits from the file as an integer. This advances the file cursor by 2 bytes. See :ref:`store_16()<class_FileAccess_method_store_16>` for details on what values can be stored and retrieved this way."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:595
+msgid ":ref:`int<class_int>` **get_32**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_32>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:597
+msgid "Returns the next 32 bits from the file as an integer. This advances the file cursor by 4 bytes. See :ref:`store_32()<class_FileAccess_method_store_32>` for details on what values can be stored and retrieved this way."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:607
+msgid ":ref:`int<class_int>` **get_64**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_64>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:609
+msgid "Returns the next 64 bits from the file as an integer. This advances the file cursor by 8 bytes. See :ref:`store_64()<class_FileAccess_method_store_64>` for details on what values can be stored and retrieved this way."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:619
+msgid ":ref:`int<class_int>` **get_access_time**\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_access_time>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:621
+msgid "Returns the last time the ``file`` was accessed in Unix timestamp format, or ``0`` on error. This Unix timestamp can be converted to another format using the :ref:`Time<class_Time>` singleton."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:631
+msgid ":ref:`String<class_String>` **get_as_text**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_as_text>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:633
+msgid "Returns the whole file as a :ref:`String<class_String>`. Text is interpreted as being UTF-8 encoded. This ignores the file cursor and does not affect it."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:643
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **get_buffer**\\ (\\ length\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FileAccess_method_get_buffer>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:645
+msgid "Returns next ``length`` bytes of the file as a :ref:`PackedByteArray<class_PackedByteArray>`. This advances the file cursor by ``length`` bytes."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:655
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_csv_line**\\ (\\ delim\\: :ref:`String<class_String>` = \",\"\\ ) |const| :ref:`🔗<class_FileAccess_method_get_csv_line>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:657
+msgid "Returns the next value of the file in CSV (Comma-Separated Values) format. You can pass a different delimiter ``delim`` to use other than the default ``\",\"`` (comma). This delimiter must be one-character long, and cannot be a double quotation mark."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:659
+msgid "Text is interpreted as being UTF-8 encoded. Text values must be enclosed in double quotes if they include the delimiter character. Double quotes within a text value can be escaped by doubling their occurrence. This advances the file cursor to after the newline character at the end of the line."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:661
+msgid "For example, the following CSV lines are valid and will be properly parsed as two strings each:"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:669
+msgid "Note how the second line can omit the enclosing quotes as it does not include the delimiter. However it *could* very well use quotes, it was only written without for demonstration purposes. The third line must use ``\"\"`` for each quotation mark that needs to be interpreted as such instead of the end of a text value."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:679
+msgid ":ref:`float<class_float>` **get_double**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_double>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:681
+msgid "Returns the next 64 bits from the file as a floating-point number. This advances the file cursor by 8 bytes."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:691
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **get_error**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_error>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:693
+msgid "Returns the last error that happened when trying to perform operations. Compare with the ``ERR_FILE_*`` constants from :ref:`Error<enum_@GlobalScope_Error>`."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:703
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **get_extended_attribute**\\ (\\ file\\: :ref:`String<class_String>`, attribute_name\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_extended_attribute>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:705
+msgid "Reads the file extended attribute with name ``attribute_name`` as a byte array."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:707
+#: ../../classes/class_fileaccess.rst:727
+#: ../../classes/class_fileaccess.rst:747
+#: ../../classes/class_fileaccess.rst:1099
+#: ../../classes/class_fileaccess.rst:1157
+#: ../../classes/class_fileaccess.rst:1177
+msgid "\\ **Note:** This method is implemented on Linux, macOS, and Windows."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:709
+#: ../../classes/class_fileaccess.rst:729
+#: ../../classes/class_fileaccess.rst:749
+#: ../../classes/class_fileaccess.rst:1101
+#: ../../classes/class_fileaccess.rst:1159
+#: ../../classes/class_fileaccess.rst:1179
+msgid "\\ **Note:** Extended attributes support depends on the file system. Attributes will be lost when the file is moved between incompatible file systems."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:711
+#: ../../classes/class_fileaccess.rst:731
+#: ../../classes/class_fileaccess.rst:751
+#: ../../classes/class_fileaccess.rst:1103
+#: ../../classes/class_fileaccess.rst:1161
+#: ../../classes/class_fileaccess.rst:1181
+msgid "\\ **Note:** On Linux, only \"user\" namespace attributes are accessible, namespace prefix should not be included."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:713
+#: ../../classes/class_fileaccess.rst:733
+#: ../../classes/class_fileaccess.rst:753
+#: ../../classes/class_fileaccess.rst:1105
+#: ../../classes/class_fileaccess.rst:1163
+#: ../../classes/class_fileaccess.rst:1183
+msgid "\\ **Note:** On Windows, alternate data streams are used to store extended attributes."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:723
+msgid ":ref:`String<class_String>` **get_extended_attribute_string**\\ (\\ file\\: :ref:`String<class_String>`, attribute_name\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_extended_attribute_string>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:725
+msgid "Reads the file extended attribute with name ``attribute_name`` as a UTF-8 encoded string."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:743
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_extended_attributes_list**\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_extended_attributes_list>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:745
+msgid "Returns a list of file extended attributes."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:763
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **get_file_as_bytes**\\ (\\ path\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_file_as_bytes>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:765
+msgid "Returns the whole ``path`` file contents as a :ref:`PackedByteArray<class_PackedByteArray>` without any decoding."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:767
+msgid "Returns an empty :ref:`PackedByteArray<class_PackedByteArray>` if an error occurred while opening the file. You can use :ref:`get_open_error()<class_FileAccess_method_get_open_error>` to check the error that occurred."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:777
+msgid ":ref:`String<class_String>` **get_file_as_string**\\ (\\ path\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_file_as_string>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:779
+msgid "Returns the whole ``path`` file contents as a :ref:`String<class_String>`. Text is interpreted as being UTF-8 encoded."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:781
+msgid "Returns an empty :ref:`String<class_String>` if an error occurred while opening the file. You can use :ref:`get_open_error()<class_FileAccess_method_get_open_error>` to check the error that occurred."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:791
+msgid ":ref:`float<class_float>` **get_float**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_float>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:793
+msgid "Returns the next 32 bits from the file as a floating-point number. This advances the file cursor by 4 bytes."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:803
+msgid ":ref:`float<class_float>` **get_half**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_half>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:805
+msgid "Returns the next 16 bits from the file as a half-precision floating-point number. This advances the file cursor by 2 bytes."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:815
+msgid ":ref:`bool<class_bool>` **get_hidden_attribute**\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_hidden_attribute>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:817
+msgid "Returns ``true`` if the **hidden** attribute is set on the file at the given path."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:819
+#: ../../classes/class_fileaccess.rst:945
+#: ../../classes/class_fileaccess.rst:1197
+#: ../../classes/class_fileaccess.rst:1211
+msgid "\\ **Note:** This method is implemented on iOS, BSD, macOS, and Windows."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:829
+msgid ":ref:`int<class_int>` **get_length**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_length>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:831
+msgid "Returns the size of the file in bytes. For a pipe, returns the number of bytes available for reading from the pipe."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:841
+msgid ":ref:`String<class_String>` **get_line**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_line>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:843
+msgid "Returns the next line of the file as a :ref:`String<class_String>`. The returned string doesn't include newline (``\\n``) or carriage return (``\\r``) characters, but does include any other leading or trailing whitespace. This advances the file cursor to after the newline character at the end of the line."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:845
+#: ../../classes/class_fileaccess.rst:895
+msgid "Text is interpreted as being UTF-8 encoded."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:855
+msgid ":ref:`String<class_String>` **get_md5**\\ (\\ path\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_md5>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:857
+msgid "Returns an MD5 String representing the file at the given path or an empty :ref:`String<class_String>` on failure."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:867
+msgid ":ref:`int<class_int>` **get_modified_time**\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_modified_time>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:869
+msgid "Returns the last time the ``file`` was modified in Unix timestamp format, or ``0`` on error. This Unix timestamp can be converted to another format using the :ref:`Time<class_Time>` singleton."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:879
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **get_open_error**\\ (\\ ) |static| :ref:`🔗<class_FileAccess_method_get_open_error>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:881
+msgid "Returns the result of the last :ref:`open()<class_FileAccess_method_open>` call in the current thread."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:891
+msgid ":ref:`String<class_String>` **get_pascal_string**\\ (\\ ) :ref:`🔗<class_FileAccess_method_get_pascal_string>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:893
+msgid "Returns a :ref:`String<class_String>` saved in Pascal format from the file, meaning that the length of the string is explicitly stored at the start. See :ref:`store_pascal_string()<class_FileAccess_method_store_pascal_string>`. This may include newline characters. The file cursor is advanced after the bytes read."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:905
+msgid ":ref:`String<class_String>` **get_path**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_path>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:907
+msgid "Returns the path as a :ref:`String<class_String>` for the current open file."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:917
+msgid ":ref:`String<class_String>` **get_path_absolute**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_path_absolute>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:919
+msgid "Returns the absolute path as a :ref:`String<class_String>` for the current open file."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:929
+msgid ":ref:`int<class_int>` **get_position**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_position>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:931
+msgid "Returns the file cursor's position in bytes from the beginning of the file. This is the file reading/writing cursor set by :ref:`seek()<class_FileAccess_method_seek>` or :ref:`seek_end()<class_FileAccess_method_seek_end>` and advanced by read/write operations."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:941
+msgid ":ref:`bool<class_bool>` **get_read_only_attribute**\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_read_only_attribute>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:943
+msgid "Returns ``true`` if the **read only** attribute is set on the file at the given path."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:955
+msgid ":ref:`float<class_float>` **get_real**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_get_real>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:957
+msgid "Returns the next bits from the file as a floating-point number. This advances the file cursor by either 4 or 8 bytes, depending on the precision used by the Godot build that saved the file."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:959
+msgid "If the file was saved by a Godot build compiled with the ``precision=single`` option (the default), the number of read bits for that file is 32. Otherwise, if compiled with the ``precision=double`` option, the number of read bits is 64."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:969
+msgid ":ref:`String<class_String>` **get_sha256**\\ (\\ path\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_sha256>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:971
+msgid "Returns an SHA-256 :ref:`String<class_String>` representing the file at the given path or an empty :ref:`String<class_String>` on failure."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:981
+msgid ":ref:`int<class_int>` **get_size**\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_size>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:983
+msgid "Returns the size of the file at the given path, in bytes, or ``-1`` on error."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:993
+msgid "|bitfield|\\[:ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>`\\] **get_unix_permissions**\\ (\\ file\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_get_unix_permissions>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:995
+msgid "Returns the UNIX permissions of the file at the given path."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:997
+#: ../../classes/class_fileaccess.rst:1225
+msgid "\\ **Note:** This method is implemented on iOS, Linux/BSD, and macOS."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1007
+msgid ":ref:`Variant<class_Variant>` **get_var**\\ (\\ allow_objects\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_FileAccess_method_get_var>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1009
+msgid "Returns the next :ref:`Variant<class_Variant>` value from the file. If ``allow_objects`` is ``true``, decoding objects is allowed. This advances the file cursor by the number of bytes read."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1011
+msgid "Internally, this uses the same decoding mechanism as the :ref:`@GlobalScope.bytes_to_var()<class_@GlobalScope_method_bytes_to_var>` method, as described in the :doc:`Binary serialization API <../tutorials/io/binary_serialization_api>` documentation."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1013
+msgid "\\ **Warning:** Deserialized objects can contain code which gets executed. Do not use this option if the serialized object comes from untrusted sources to avoid potential security threats such as remote code execution."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1023
+msgid ":ref:`bool<class_bool>` **is_open**\\ (\\ ) |const| :ref:`🔗<class_FileAccess_method_is_open>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1025
+msgid "Returns ``true`` if the file is currently opened."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1035
+msgid ":ref:`FileAccess<class_FileAccess>` **open**\\ (\\ path\\: :ref:`String<class_String>`, flags\\: :ref:`ModeFlags<enum_FileAccess_ModeFlags>`\\ ) |static| :ref:`🔗<class_FileAccess_method_open>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1037
+msgid "Creates a new **FileAccess** object and opens the file for writing or reading, depending on the flags."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1049
+msgid ":ref:`FileAccess<class_FileAccess>` **open_compressed**\\ (\\ path\\: :ref:`String<class_String>`, mode_flags\\: :ref:`ModeFlags<enum_FileAccess_ModeFlags>`, compression_mode\\: :ref:`CompressionMode<enum_FileAccess_CompressionMode>` = 0\\ ) |static| :ref:`🔗<class_FileAccess_method_open_compressed>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1051
+msgid "Creates a new **FileAccess** object and opens a compressed file for reading or writing."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1053
+msgid "\\ **Note:** :ref:`open_compressed()<class_FileAccess_method_open_compressed>` can only read files that were saved by Godot, not third-party compression formats. See `GitHub issue #28999 <https://github.com/godotengine/godot/issues/28999>`__ for a workaround."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1065
+msgid ":ref:`FileAccess<class_FileAccess>` **open_encrypted**\\ (\\ path\\: :ref:`String<class_String>`, mode_flags\\: :ref:`ModeFlags<enum_FileAccess_ModeFlags>`, key\\: :ref:`PackedByteArray<class_PackedByteArray>`, iv\\: :ref:`PackedByteArray<class_PackedByteArray>` = PackedByteArray()\\ ) |static| :ref:`🔗<class_FileAccess_method_open_encrypted>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1067
+msgid "Creates a new **FileAccess** object and opens an encrypted file in write or read mode. You need to pass a binary key to encrypt/decrypt it."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1069
+msgid "\\ **Note:** The provided key must be 32 bytes long."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1081
+msgid ":ref:`FileAccess<class_FileAccess>` **open_encrypted_with_pass**\\ (\\ path\\: :ref:`String<class_String>`, mode_flags\\: :ref:`ModeFlags<enum_FileAccess_ModeFlags>`, pass\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_open_encrypted_with_pass>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1083
+msgid "Creates a new **FileAccess** object and opens an encrypted file in write or read mode. You need to pass a password to encrypt/decrypt it."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1095
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **remove_extended_attribute**\\ (\\ file\\: :ref:`String<class_String>`, attribute_name\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_remove_extended_attribute>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1097
+msgid "Removes file extended attribute with name ``attribute_name``."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1115
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **resize**\\ (\\ length\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FileAccess_method_resize>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1117
+msgid "Resizes the file to a specified length. The file must be open in a mode that permits writing. If the file is extended, NUL characters are appended. If the file is truncated, all data from the end file to the original length of the file is lost."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1127
+msgid "|void| **seek**\\ (\\ position\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FileAccess_method_seek>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1129
+msgid "Sets the file cursor to the specified position in bytes, from the beginning of the file. This changes the value returned by :ref:`get_position()<class_FileAccess_method_get_position>`."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1139
+msgid "|void| **seek_end**\\ (\\ position\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_FileAccess_method_seek_end>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1141
+msgid "Sets the file cursor to the specified position in bytes, from the end of the file. This changes the value returned by :ref:`get_position()<class_FileAccess_method_get_position>`."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1143
+msgid "\\ **Note:** This is an offset, so you should use negative numbers otherwise the file cursor will move past the end of the file."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1153
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **set_extended_attribute**\\ (\\ file\\: :ref:`String<class_String>`, attribute_name\\: :ref:`String<class_String>`, data\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) |static| :ref:`🔗<class_FileAccess_method_set_extended_attribute>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1155
+msgid "Writes file extended attribute with name ``attribute_name`` as a byte array."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1173
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **set_extended_attribute_string**\\ (\\ file\\: :ref:`String<class_String>`, attribute_name\\: :ref:`String<class_String>`, data\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_FileAccess_method_set_extended_attribute_string>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1175
+msgid "Writes file extended attribute with name ``attribute_name`` as a UTF-8 encoded string."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1193
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **set_hidden_attribute**\\ (\\ file\\: :ref:`String<class_String>`, hidden\\: :ref:`bool<class_bool>`\\ ) |static| :ref:`🔗<class_FileAccess_method_set_hidden_attribute>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1195
+msgid "Sets file **hidden** attribute."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1207
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **set_read_only_attribute**\\ (\\ file\\: :ref:`String<class_String>`, ro\\: :ref:`bool<class_bool>`\\ ) |static| :ref:`🔗<class_FileAccess_method_set_read_only_attribute>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1209
+msgid "Sets file **read only** attribute."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1221
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **set_unix_permissions**\\ (\\ file\\: :ref:`String<class_String>`, permissions\\: |bitfield|\\[:ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>`\\]\\ ) |static| :ref:`🔗<class_FileAccess_method_set_unix_permissions>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1223
+msgid "Sets file UNIX permissions."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1235
+msgid ":ref:`bool<class_bool>` **store_8**\\ (\\ value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FileAccess_method_store_8>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1237
+msgid "Stores an integer as 8 bits in the file. This advances the file cursor by 1 byte. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1239
+msgid "\\ **Note:** The ``value`` should lie in the interval ``[0, 255]``. Any other value will overflow and wrap around."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1241
+#: ../../classes/class_fileaccess.rst:1259
+#: ../../classes/class_fileaccess.rst:1314
+#: ../../classes/class_fileaccess.rst:1332
+#: ../../classes/class_fileaccess.rst:1346
+#: ../../classes/class_fileaccess.rst:1362
+#: ../../classes/class_fileaccess.rst:1376
+#: ../../classes/class_fileaccess.rst:1390
+#: ../../classes/class_fileaccess.rst:1404
+#: ../../classes/class_fileaccess.rst:1418
+#: ../../classes/class_fileaccess.rst:1432
+#: ../../classes/class_fileaccess.rst:1448
+#: ../../classes/class_fileaccess.rst:1464
+#: ../../classes/class_fileaccess.rst:1482
+msgid "\\ **Note:** If an error occurs, the resulting value of the file position indicator is indeterminate."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1243
+#: ../../classes/class_fileaccess.rst:1316
+msgid "To store a signed integer, use :ref:`store_64()<class_FileAccess_method_store_64>`, or convert it manually (see :ref:`store_16()<class_FileAccess_method_store_16>` for an example)."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1253
+msgid ":ref:`bool<class_bool>` **store_16**\\ (\\ value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FileAccess_method_store_16>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1255
+msgid "Stores an integer as 16 bits in the file. This advances the file cursor by 2 bytes. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1257
+msgid "\\ **Note:** The ``value`` should lie in the interval ``[0, 2^16 - 1]``. Any other value will overflow and wrap around."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1261
+msgid "To store a signed integer, use :ref:`store_64()<class_FileAccess_method_store_64>` or store a signed integer from the interval ``[-2^15, 2^15 - 1]`` (i.e. keeping one bit for the signedness) and compute its sign manually when reading. For example:"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1308
+msgid ":ref:`bool<class_bool>` **store_32**\\ (\\ value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FileAccess_method_store_32>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1310
+msgid "Stores an integer as 32 bits in the file. This advances the file cursor by 4 bytes. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1312
+msgid "\\ **Note:** The ``value`` should lie in the interval ``[0, 2^32 - 1]``. Any other value will overflow and wrap around."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1326
+msgid ":ref:`bool<class_bool>` **store_64**\\ (\\ value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FileAccess_method_store_64>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1328
+msgid "Stores an integer as 64 bits in the file. This advances the file cursor by 8 bytes. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1330
+msgid "\\ **Note:** The ``value`` must lie in the interval ``[-2^63, 2^63 - 1]`` (i.e. be a valid :ref:`int<class_int>` value)."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1342
+msgid ":ref:`bool<class_bool>` **store_buffer**\\ (\\ buffer\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_FileAccess_method_store_buffer>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1344
+msgid "Stores the given array of bytes in the file. This advances the file cursor by the number of bytes written. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1356
+msgid ":ref:`bool<class_bool>` **store_csv_line**\\ (\\ values\\: :ref:`PackedStringArray<class_PackedStringArray>`, delim\\: :ref:`String<class_String>` = \",\"\\ ) :ref:`🔗<class_FileAccess_method_store_csv_line>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1358
+msgid "Stores the given :ref:`PackedStringArray<class_PackedStringArray>` in the file as a line formatted in the CSV (Comma-Separated Values) format. You can pass a different delimiter ``delim`` to use other than the default ``\",\"`` (comma). This delimiter must be one-character long."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1360
+msgid "Text will be encoded as UTF-8. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1372
+msgid ":ref:`bool<class_bool>` **store_double**\\ (\\ value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_FileAccess_method_store_double>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1374
+msgid "Stores a floating-point number as 64 bits in the file. This advances the file cursor by 8 bytes. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1386
+msgid ":ref:`bool<class_bool>` **store_float**\\ (\\ value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_FileAccess_method_store_float>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1388
+msgid "Stores a floating-point number as 32 bits in the file. This advances the file cursor by 4 bytes. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1400
+msgid ":ref:`bool<class_bool>` **store_half**\\ (\\ value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_FileAccess_method_store_half>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1402
+msgid "Stores a half-precision floating-point number as 16 bits in the file. This advances the file cursor by 2 bytes. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1414
+msgid ":ref:`bool<class_bool>` **store_line**\\ (\\ line\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_FileAccess_method_store_line>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1416
+msgid "Stores ``line`` in the file followed by a newline character (``\\n``), encoding the text as UTF-8. This advances the file cursor by the length of the line, after the newline character. The amount of bytes written depends on the UTF-8 encoded bytes, which may be different from :ref:`String.length()<class_String_method_length>` which counts the number of UTF-32 codepoints. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1428
+msgid ":ref:`bool<class_bool>` **store_pascal_string**\\ (\\ string\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_FileAccess_method_store_pascal_string>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1430
+msgid "Stores the given :ref:`String<class_String>` as a line in the file in Pascal format (i.e. also store the length of the string). Text will be encoded as UTF-8. This advances the file cursor by the number of bytes written depending on the UTF-8 encoded bytes, which may be different from :ref:`String.length()<class_String_method_length>` which counts the number of UTF-32 codepoints. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1442
+msgid ":ref:`bool<class_bool>` **store_real**\\ (\\ value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_FileAccess_method_store_real>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1444
+msgid "Stores a floating-point number in the file. This advances the file cursor by either 4 or 8 bytes, depending on the precision used by the current Godot build."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1446
+msgid "If using a Godot build compiled with the ``precision=single`` option (the default), this method will save a 32-bit float. Otherwise, if compiled with the ``precision=double`` option, this will save a 64-bit float. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1458
+msgid ":ref:`bool<class_bool>` **store_string**\\ (\\ string\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_FileAccess_method_store_string>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1460
+msgid "Stores ``string`` in the file without a newline character (``\\n``), encoding the text as UTF-8. This advances the file cursor by the length of the string in UTF-8 encoded bytes, which may be different from :ref:`String.length()<class_String_method_length>` which counts the number of UTF-32 codepoints. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1462
+msgid "\\ **Note:** This method is intended to be used to write text files. The string is stored as a UTF-8 encoded buffer without string length or terminating zero, which means that it can't be loaded back easily. If you want to store a retrievable string in a binary file, consider using :ref:`store_pascal_string()<class_FileAccess_method_store_pascal_string>` instead. For retrieving strings from a text file, you can use ``get_buffer(length).get_string_from_utf8()`` (if you know the length) or :ref:`get_as_text()<class_FileAccess_method_get_as_text>`."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1474
+msgid ":ref:`bool<class_bool>` **store_var**\\ (\\ value\\: :ref:`Variant<class_Variant>`, full_objects\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_FileAccess_method_store_var>`"
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1476
+msgid "Stores any Variant value in the file. If ``full_objects`` is ``true``, encoding objects is allowed (and can potentially include code). This advances the file cursor by the number of bytes written. Returns ``true`` if the operation is successful."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1478
+msgid "Internally, this uses the same encoding mechanism as the :ref:`@GlobalScope.var_to_bytes()<class_@GlobalScope_method_var_to_bytes>` method, as described in the :doc:`Binary serialization API <../tutorials/io/binary_serialization_api>` documentation."
+msgstr ""
+
+#: ../../classes/class_fileaccess.rst:1480
+msgid "\\ **Note:** Not all properties are included. Only properties that are configured with the :ref:`@GlobalScope.PROPERTY_USAGE_STORAGE<class_@GlobalScope_constant_PROPERTY_USAGE_STORAGE>` flag set will be serialized. You can add a new usage flag to a property by overriding the :ref:`Object._get_property_list()<class_Object_private_method__get_property_list>` method in your class. You can also check how property usage is configured by calling :ref:`Object._get_property_list()<class_Object_private_method__get_property_list>`. See :ref:`PropertyUsageFlags<enum_@GlobalScope_PropertyUsageFlags>` for the possible usage flags."
+msgstr ""

@@ -1,0 +1,302 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:11
+msgid "GPUParticlesCollisionSDF3D"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:13
+msgid "**Inherits:** :ref:`GPUParticlesCollision3D<class_GPUParticlesCollision3D>` **<** :ref:`VisualInstance3D<class_VisualInstance3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:15
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:22
+msgid "A baked signed distance field 3D particle collision shape affecting :ref:`GPUParticles3D<class_GPUParticles3D>` nodes."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:24
+msgid "Signed distance fields (SDF) allow for efficiently representing approximate collision shapes for convex and concave objects of any shape. This is more flexible than :ref:`GPUParticlesCollisionHeightField3D<class_GPUParticlesCollisionHeightField3D>`, but it requires a baking step."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:26
+msgid "\\ **Baking:** The signed distance field texture can be baked by selecting the **GPUParticlesCollisionSDF3D** node in the editor, then clicking **Bake SDF** at the top of the 3D viewport. Any *visible* :ref:`MeshInstance3D<class_MeshInstance3D>`\\ s within the :ref:`size<class_GPUParticlesCollisionSDF3D_property_size>` will be taken into account for baking, regardless of their :ref:`GeometryInstance3D.gi_mode<class_GeometryInstance3D_property_gi_mode>`."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:28
+msgid "\\ **Note:** Baking a **GPUParticlesCollisionSDF3D**'s :ref:`texture<class_GPUParticlesCollisionSDF3D_property_texture>` is only possible within the editor, as there is no bake method exposed for use in exported projects. However, it's still possible to load pre-baked :ref:`Texture3D<class_Texture3D>`\\ s into its :ref:`texture<class_GPUParticlesCollisionSDF3D_property_texture>` property in an exported project."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:30
+msgid "\\ **Note:** :ref:`ParticleProcessMaterial.collision_mode<class_ParticleProcessMaterial_property_collision_mode>` must be :ref:`ParticleProcessMaterial.COLLISION_RIGID<class_ParticleProcessMaterial_constant_COLLISION_RIGID>` or :ref:`ParticleProcessMaterial.COLLISION_HIDE_ON_CONTACT<class_ParticleProcessMaterial_constant_COLLISION_HIDE_ON_CONTACT>` on the :ref:`GPUParticles3D<class_GPUParticles3D>`'s process material for collision to work."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:32
+msgid "\\ **Note:** Particle collision only affects :ref:`GPUParticles3D<class_GPUParticles3D>`, not :ref:`CPUParticles3D<class_CPUParticles3D>`."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:37
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:43
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:43
+msgid ":ref:`bake_mask<class_GPUParticlesCollisionSDF3D_property_bake_mask>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:43
+msgid "``4294967295``"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:45
+msgid ":ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:45
+msgid ":ref:`resolution<class_GPUParticlesCollisionSDF3D_property_resolution>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:45
+msgid "``2``"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:47
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:47
+msgid ":ref:`size<class_GPUParticlesCollisionSDF3D_property_size>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:47
+msgid "``Vector3(2, 2, 2)``"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:49
+msgid ":ref:`Texture3D<class_Texture3D>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:49
+msgid ":ref:`texture<class_GPUParticlesCollisionSDF3D_property_texture>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:51
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:51
+msgid ":ref:`thickness<class_GPUParticlesCollisionSDF3D_property_thickness>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:51
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:57
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:63
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:63
+msgid ":ref:`get_bake_mask_value<class_GPUParticlesCollisionSDF3D_method_get_bake_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:65
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:65
+msgid ":ref:`set_bake_mask_value<class_GPUParticlesCollisionSDF3D_method_set_bake_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:75
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:81
+msgid "enum **Resolution**: :ref:`🔗<enum_GPUParticlesCollisionSDF3D_Resolution>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:87
+msgid ":ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>` **RESOLUTION_16** = ``0``"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:89
+msgid "Bake a 16×16×16 signed distance field. This is the fastest option, but also the least precise."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:95
+msgid ":ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>` **RESOLUTION_32** = ``1``"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:97
+msgid "Bake a 32×32×32 signed distance field."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:103
+msgid ":ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>` **RESOLUTION_64** = ``2``"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:105
+msgid "Bake a 64×64×64 signed distance field."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:111
+msgid ":ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>` **RESOLUTION_128** = ``3``"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:113
+msgid "Bake a 128×128×128 signed distance field."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:119
+msgid ":ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>` **RESOLUTION_256** = ``4``"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:121
+msgid "Bake a 256×256×256 signed distance field."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:127
+msgid ":ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>` **RESOLUTION_512** = ``5``"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:129
+msgid "Bake a 512×512×512 signed distance field. This is the slowest option, but also the most precise."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:135
+msgid ":ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>` **RESOLUTION_MAX** = ``6``"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:137
+msgid "Represents the size of the :ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>` enum."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:146
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:152
+msgid ":ref:`int<class_int>` **bake_mask** = ``4294967295`` :ref:`🔗<class_GPUParticlesCollisionSDF3D_property_bake_mask>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:156
+msgid "|void| **set_bake_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:157
+msgid ":ref:`int<class_int>` **get_bake_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:159
+msgid "The visual layers to account for when baking the particle collision SDF. Only :ref:`MeshInstance3D<class_MeshInstance3D>`\\ s whose :ref:`VisualInstance3D.layers<class_VisualInstance3D_property_layers>` match with this :ref:`bake_mask<class_GPUParticlesCollisionSDF3D_property_bake_mask>` will be included in the generated particle collision SDF. By default, all objects are taken into account for the particle collision SDF baking."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:169
+msgid ":ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>` **resolution** = ``2`` :ref:`🔗<class_GPUParticlesCollisionSDF3D_property_resolution>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:173
+msgid "|void| **set_resolution**\\ (\\ value\\: :ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:174
+msgid ":ref:`Resolution<enum_GPUParticlesCollisionSDF3D_Resolution>` **get_resolution**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:176
+msgid "The bake resolution to use for the signed distance field :ref:`texture<class_GPUParticlesCollisionSDF3D_property_texture>`. The texture must be baked again for changes to the :ref:`resolution<class_GPUParticlesCollisionSDF3D_property_resolution>` property to be effective. Higher resolutions have a greater performance cost and take more time to bake. Higher resolutions also result in larger baked textures, leading to increased VRAM and storage space requirements. To improve performance and reduce bake times, use the lowest resolution possible for the object you're representing the collision of."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:186
+msgid ":ref:`Vector3<class_Vector3>` **size** = ``Vector3(2, 2, 2)`` :ref:`🔗<class_GPUParticlesCollisionSDF3D_property_size>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:190
+msgid "|void| **set_size**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:191
+msgid ":ref:`Vector3<class_Vector3>` **get_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:193
+msgid "The collision SDF's size in 3D units. To improve SDF quality, the :ref:`size<class_GPUParticlesCollisionSDF3D_property_size>` should be set as small as possible while covering the parts of the scene you need."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:203
+msgid ":ref:`Texture3D<class_Texture3D>` **texture** :ref:`🔗<class_GPUParticlesCollisionSDF3D_property_texture>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:207
+msgid "|void| **set_texture**\\ (\\ value\\: :ref:`Texture3D<class_Texture3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:208
+msgid ":ref:`Texture3D<class_Texture3D>` **get_texture**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:210
+msgid "The 3D texture representing the signed distance field."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:220
+msgid ":ref:`float<class_float>` **thickness** = ``1.0`` :ref:`🔗<class_GPUParticlesCollisionSDF3D_property_thickness>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:224
+msgid "|void| **set_thickness**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:225
+msgid ":ref:`float<class_float>` **get_thickness**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:227
+msgid "The collision shape's thickness. Unlike other particle colliders, **GPUParticlesCollisionSDF3D** is actually hollow on the inside. :ref:`thickness<class_GPUParticlesCollisionSDF3D_property_thickness>` can be increased to prevent particles from tunneling through the collision shape at high speeds, or when the **GPUParticlesCollisionSDF3D** is moved."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:236
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:242
+msgid ":ref:`bool<class_bool>` **get_bake_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_GPUParticlesCollisionSDF3D_method_get_bake_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:244
+msgid "Returns whether or not the specified layer of the :ref:`bake_mask<class_GPUParticlesCollisionSDF3D_property_bake_mask>` is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:254
+msgid "|void| **set_bake_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_GPUParticlesCollisionSDF3D_method_set_bake_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_gpuparticlescollisionsdf3d.rst:256
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`bake_mask<class_GPUParticlesCollisionSDF3D_property_bake_mask>`, given a ``layer_number`` between 1 and 32."
+msgstr ""

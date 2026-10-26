@@ -1,0 +1,198 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/xr/ar_passthrough.rst:4
+msgid "AR / Passthrough"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:6
+msgid "Augmented Reality is supported through various methods depending on the capabilities of the hardware."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:8
+msgid "Headsets such as the Magic Leap and glasses such as TiltFive show the rendered result on `see-through displays <https://en.wikipedia.org/wiki/See-through_display>`__ allowing the user to see the real world."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:12
+msgid "Headsets such as the Quest, HTC Elite, and Lynx R1 implement this through a technique called video passthrough, where cameras record the real world and these images are used as the background on top of which our rendered result is used."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:18
+msgid "Passthrough is implemented very differently across platforms."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:20
+msgid "In Godot 4.3 we have implemented a unified approach that is explained on this help page so you don't need to worry about these differences, the :ref:`XRInterface <class_xrinterface>` implementation is now responsible for applying the correct platform-dependent method [#]_."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:24
+msgid "For headsets such as the Meta Quest and HTC Elite you will need to use the `OpenXR vendors plugin v3.0.0 <https://github.com/GodotVR/godot_openxr_vendors/releases>`__ or later to enable video passthrough."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:28
+msgid "For backwards compatibility the old API for passthrough is still available but it is recommended to follow the new instructions below."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:32
+msgid "Environment blend modes"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:34
+msgid "The way we configure VR or AR functionality is through setting the environment blend mode. This mode determines how the (real world) environment is blended with the virtual world."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:37
+msgid "Blend modes"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:41
+msgid "Blend mode"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:42
+msgid "Description"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:43
+msgid "XR_ENV_BLEND_MODE_OPAQUE"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:44
+msgid "The rendered image is opaque, we do not see the real world. We're in VR mode. This will turn off passthrough if video-passthrough is used."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:46
+msgid "XR_ENV_BLEND_MODE_ADDITIVE"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:47
+msgid "The rendered image is added to the real world and will look semi transparent. This mode is generally used with see-through devices that are unable to obscure the real world. This will turn on passthrough if video-passthrough is used."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:51
+msgid "XR_ENV_BLEND_MODE_ALPHA_BLEND"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:52
+msgid "The rendered image is alpha blended with the real world. On see-through devices that support this, the alpha will control the translucency of the optics. On video-passthrough devices alpha blending is applied with the video image. passthrough will also be enabled if applicable."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:58
+msgid "You can set the environment blend mode for your application through the ``environment_blend_mode`` property of the :ref:`XRInterface <class_xrinterface>` instance."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:61
+msgid "You can query the supported blend modes on the hardware using the ``get_supported_environment_blend_modes`` property on the same instance."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:65
+msgid "Configuring your background"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:67
+msgid "When setting the blend mode to ``XR_ENV_BLEND_MODE_ALPHA_BLEND`` you must set the ``transparent_bg`` property on :ref:`Viewport <class_viewport>` to true. When using the ``XR_ENV_BLEND_MODE_ADDITIVE`` blend mode you should set your background color to black."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:72
+msgid "Either solution will result in the background rendering not contributing to lighting. It is thus also recommended you adjust your environment settings accordingly and ensure there is adequate ambient light set to illuminate your scene."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:78
+msgid "Some AR SDKs do provide ambient lighting information or even provide a full radiance map to allow for real world reflections in your virtual objects. The core Godot XR functionality doesn't currently have support for this, however this functionality can be exposed through plugins."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:84
+msgid "OpenXR specific"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:86
+msgid "In OpenXR you can configure the default blend mode you want to use. Godot will select this blend mode at startup if available. If not available Godot will default to the first supported blend mode provided by the XR runtime."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:93
+msgid "For passthrough devices OpenXR requires additional settings to be configured. These settings are platform-dependent and provided through the OpenXR vendors plugin."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:96
+msgid "For example, these are the settings required on Meta Quest:"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:100
+msgid "The ``Passthrough`` setting defines whether passthrough is supported or even required."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:102
+msgid "The ``Boundary Mode`` allows you to define whether the guardian is needed, disabling this fully requires passthrough to be enabled at all times."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:106
+msgid "Putting it together"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:108
+msgid "Putting the above together we can use the following code as a base:"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:148
+msgid "Shadow to opacity"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:150
+msgid "Shadow to opacity is a render mode for Godot spatial shaders that was introduced in Godot 3 specifically for AR. It is a special render mode where the more a surface is in shadow, the more opaque the surface becomes. When a surface is fully lit, the surface becomes fully transparent and thus shows the real world."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:156
+msgid "However the surface is rendered during the opaque state effectively. This has two consequences:"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:159
+msgid "As both the depth buffer and color buffer are written to, we occlude any geometry behind our surface even when fully transparent."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:161
+msgid "As we are making the surface opaque if in shadow, we can have virtual objects cast shadows on real world objects [#]_."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:164
+#: ../../tutorials/xr/ar_passthrough.rst:167
+msgid "Image showing shadow to opacity being used to show the user's desk."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:169
+msgid "This enabled the following use cases:"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:171
+msgid "You can render a box mesh around a real world table, this ensures the table remains visible even if a virtual object is placed underneath it. The virtual object will be correctly occluded. Placing a virtual object on top of the real world table, will result in a shadow being cast on the table."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:176
+msgid "You can use a shader with this render mode when render a hand mesh using the hand tracking functionality, and ensure your hands properly occlude virtual objects."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:180
+msgid "The following shader code is a good base for this functionality:"
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:191
+msgid "Restrictions may apply depending on XR interface implementation."
+msgstr ""
+
+#: ../../tutorials/xr/ar_passthrough.rst:192
+msgid "This feature is still being perfected."
+msgstr ""

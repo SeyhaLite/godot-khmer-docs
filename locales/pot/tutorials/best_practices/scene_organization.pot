@@ -1,0 +1,330 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/best_practices/scene_organization.rst:4
+msgid "Scene organization"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:6
+msgid "This article covers topics related to the effective organization of scene content. Which nodes should you use? Where should you place them? How should they interact?"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:11
+msgid "How to build relationships effectively"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:13
+msgid "When Godot users begin crafting their own scenes, they often run into the following problem:"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:16
+msgid "They create their first scene and fill it with content only to eventually end up saving branches of their scene into separate scenes as the nagging feeling that they should split things up starts to accumulate. However, they then notice that the hard references they were able to rely on before are no longer possible. Reusing the scene in multiple places creates issues because the node paths do not find their targets and signal connections established in the editor break."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:24
+msgid "To fix these problems, you must instantiate the sub-scenes without them requiring details about their environment. You need to be able to trust that the sub-scene will create itself without being picky about how it's used."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:28
+msgid "One of the biggest things to consider in `Object-Oriented Programming (OOP) <https://en.wikipedia.org/wiki/Object-oriented_programming>`_ is maintaining focused, singular-purpose classes with `loose coupling <https://en.wikipedia.org/wiki/Loose_coupling>`_ to other parts of the codebase. This keeps the size of objects small (for maintainability) and improves their reusability."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:34
+msgid "These OOP best practices have *several* implications for best practices in scene structure and script usage."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:37
+msgid "**If at all possible, you should design scenes to have no dependencies.** That is, you should create scenes that keep everything they need within themselves."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:41
+msgid "If a scene must interact with an external context, experienced developers recommend the use of `Dependency Injection <https://en.wikipedia.org/wiki/Dependency_injection>`_. This technique involves having a high-level API provide the dependencies of the low-level API. Why do this? Because classes which rely on their external environment can inadvertently trigger bugs and unexpected behavior."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:48
+msgid "To do this, you must expose data and then rely on a parent context to initialize it:"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:51
+msgid "Connect to a signal. Extremely safe, but should be used only to \"respond\" to behavior, not start it. By convention, signal names are usually past-tense verbs like \"entered\", \"skill_activated\", or \"item_collected\"."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:85
+msgid "Call a method. Used to start behavior."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:115
+msgid "Initialize a :ref:`Callable <class_Callable>` property. Safer than a method as ownership of the method is unnecessary. Used to start behavior."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:146
+msgid "Initialize a Node or other Object reference."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:176
+msgid "Initialize a NodePath."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:206
+msgid "These options hide the points of access from the child node. This in turn keeps the child **loosely coupled** to its environment. You can reuse it in another context without any extra changes to its API."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:212
+msgid "Although the examples above illustrate parent-child relationships, the same principles apply towards all object relations. Nodes which are siblings should only be aware of their own hierarchies while an ancestor mediates their communications and references."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:295
+msgid "The same principles also apply to non-Node objects that maintain dependencies on other objects. Whichever object owns the other objects should manage the relationships between them."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:301
+msgid "You should favor keeping data in-house (internal to a scene), though, as placing a dependency on an external context, even a loosely coupled one, still means that the node will expect something in its environment to be true. The project's design philosophies should prevent this from happening. If not, the code's inherent liabilities will force developers to use documentation to keep track of object relations on a microscopic scale; this is otherwise known as development hell. Writing code that relies on external documentation to use it safely is error-prone by default."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:310
+msgid "To avoid creating and maintaining such documentation, you convert the dependent node (\"child\" above) into a tool script that implements ``_get_configuration_warnings()``. Returning a non-empty PackedStringArray from it will make the Scene dock generate a warning icon with the string(s) as a tooltip by the node. This is the same icon that appears for nodes such as the :ref:`Area2D <class_Area2D>` node when it has no child :ref:`CollisionShape2D <class_CollisionShape2D>` nodes defined. The editor then self-documents the scene through the script code. No content duplication via documentation is necessary."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:321
+msgid "A `Graphical User Interface (GUI) <https://en.wikipedia.org/wiki/Graphical_user_interface>`_ like this can better inform project users of critical information about a Node. Does it have external dependencies? Have those dependencies been satisfied? Other programmers, and especially designers and writers, will need clear instructions in the messages telling them what to do to configure it."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:327
+msgid "So, why does all this complex switcheroo work? Well, because scenes operate best when they operate alone. If unable to work alone, then working with others anonymously (with minimal hard dependencies, i.e. loose coupling) is the next best thing. Inevitably, changes may need to be made to a class, and if these changes cause it to interact with other scenes in unforeseen ways, then things will start to break down. The whole point of all this indirection is to avoid ending up in a situation where changing one class results in adversely affecting other classes dependent on it."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:336
+msgid "Scripts and scenes, as extensions of engine classes, should abide by *all* OOP principles. Examples include..."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:339
+msgid "`SOLID: <https://en.wikipedia.org/wiki/SOLID>`_"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:341
+msgid "`Single responsibility <https://en.wikipedia.org/wiki/Single-responsibility_principle>`_"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:342
+msgid "`Open for extension, closed for modification <https://en.wikipedia.org/wiki/Open%E2%80%93closed_principle>`_"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:343
+msgid "`Liskov substitution <https://en.wikipedia.org/wiki/Liskov_substitution_principle>`_"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:344
+msgid "`Interface segregation <https://en.wikipedia.org/wiki/Interface_segregation_principle>`_"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:345
+msgid "`Dependency inversion <https://en.wikipedia.org/wiki/Dependency_inversion_principle>`_"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:347
+msgid "`DRY: Don't Repeat Yourself <https://en.wikipedia.org/wiki/Don%27t_repeat_yourself>`_"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:348
+msgid "`KISS: Keep It Simple Stupid <https://en.wikipedia.org/wiki/KISS_principle>`_"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:349
+msgid "`YAGNI: You Aren't Gonna Need It <https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it>`_"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:352
+msgid "Choosing a node tree structure"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:354
+msgid "You might start to work on a game but get overwhelmed by the vast possibilities before you. You might know what you want to do, what systems you want to have, but *where* do you put them all? How you go about making your game is always up to you. You can construct node trees in countless ways. If you are unsure, this guide can give you a sample of a decent structure to start with."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:361
+msgid "A game should always have an \"entry point\"; somewhere you can definitively track where things begin so that you can follow the logic as it continues elsewhere. It also serves as a bird's eye view of all other data and logic in the program. For traditional applications, this is normally a \"main\" function. In Godot, it's a Main node."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:367
+#: ../../tutorials/best_practices/scene_organization.rst:375
+msgid "Node \"Main\" (main.gd)"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:369
+msgid "The ``main.gd`` script will serve as the primary controller of your game."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:371
+msgid "Then you have an in-game \"World\" (a 2D or 3D one). This can be a child of Main. In addition, you will need a primary GUI for your game that manages the various menus and widgets the project needs."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:377
+msgid "Node2D/Node3D \"World\" (game_world.gd)"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:378
+msgid "Control \"GUI\" (gui.gd)"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:380
+msgid "When changing levels, you can then swap out the children of the \"World\" node. :ref:`Changing scenes manually <doc_change_scenes_manually>` gives you full control over how your game world transitions."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:384
+msgid "The next step is to consider what gameplay systems your project requires. If you have a system that..."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:387
+msgid "tracks all of its data internally"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:388
+msgid "should be globally accessible"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:389
+msgid "should exist in isolation"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:391
+msgid "... then you should create an :ref:`autoload 'singleton' node <doc_singletons_autoload>`."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:395
+msgid "For smaller games, a simpler alternative with less control would be to have a \"Game\" singleton that simply calls the :ref:`SceneTree.change_scene_to_file() <class_SceneTree_method_change_scene_to_file>` method to swap out the main scene's content. This structure more or less keeps the \"World\" as the main game node."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:401
+msgid "Any GUI would also need to be either a singleton, a transitory part of the \"World\", or manually added as a direct child of the root. Otherwise, the GUI nodes would also delete themselves during scene transitions."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:405
+msgid "If you have systems that modify other systems' data, you should define those as their own scripts or scenes, rather than autoloads. For more information, see :ref:`Autoloads versus regular nodes <doc_autoloads_versus_regular_nodes>`."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:409
+msgid "Each subsystem within your game should have its own section within the SceneTree. You should use parent-child relationships only in cases where nodes are effectively elements of their parents. Does removing the parent reasonably mean that the children should also be removed? If not, then it should have its own place in the hierarchy as a sibling or some other relation."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:417
+msgid "In some cases, you need these separated nodes to *also* position themselves relative to each other. You can use the :ref:`RemoteTransform2D <class_RemoteTransform2D>` / :ref:`RemoteTransform3D <class_RemoteTransform3D>` nodes for this purpose. They will allow a target node to conditionally inherit selected transform elements from the Remote\\* node. To assign the ``target`` :ref:`NodePath <class_NodePath>`, use one of the following:"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:425
+msgid "A reliable third party, likely a parent node, to mediate the assignment."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:426
+msgid "A group, to pull a reference to the desired node (assuming there will only ever be one of the targets)."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:429
+msgid "When you should do this is subjective. The dilemma arises when you must micro-manage when a node must move around the SceneTree to preserve itself. For example..."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:433
+msgid "Add a \"player\" node to a \"room\"."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:434
+msgid "Need to change rooms, so you must delete the current room."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:435
+msgid "Before the room can be deleted, you must preserve and/or move the player."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:437
+msgid "If memory is not a concern, you can..."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:439
+msgid "Create the new room."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:440
+msgid "Move the player to the new room."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:441
+msgid "Delete the old room."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:443
+msgid "If memory is a concern, instead you will need to..."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:445
+msgid "Move the player somewhere else in the tree."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:446
+msgid "Delete the room."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:447
+msgid "Instantiate and add the new room."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:448
+msgid "Re-add the player to the new room."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:450
+msgid "The issue is that the player here is a \"special case\" where the developers must *know* that they need to handle the player this way for the project. The only way to reliably share this information as a team is to *document* it. Keeping implementation details in documentation is dangerous. It's a maintenance burden, strains code readability, and unnecessarily bloats the intellectual content of a project."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:457
+msgid "In a more complex game with larger assets, it can be a better idea to keep the player somewhere else in the SceneTree entirely. This results in:"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:460
+msgid "More consistency."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:461
+msgid "No \"special cases\" that must be documented and maintained somewhere."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:462
+msgid "No opportunity for errors to occur because these details are not accounted for."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:465
+msgid "In contrast, if you ever need a child node that does *not* inherit the transform of its parent, you have the following options:"
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:468
+msgid "The **declarative** solution: place a :ref:`Node <class_Node>` in between them. Since it doesn't have a transform, they won't pass this information to its children."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:471
+msgid "The **imperative** solution: Use the ``top_level`` property for the :ref:`CanvasItem <class_CanvasItem_property_top_level>` or :ref:`Node3D <class_Node3D_property_top_level>` node. This will make the node ignore its inherited transform."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:478
+msgid "If building a networked game, keep in mind which nodes and gameplay systems are relevant to all players versus those just pertinent to the authoritative server. For example, users do not all need to have a copy of every players' \"PlayerController\" logic - they only need their own. Keeping them in a separate branch from the \"world\" can help simplify the management of game connections and the like."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:485
+msgid "The key to scene organization is to consider the SceneTree in relational terms rather than spatial terms. Are the nodes dependent on their parent's existence? If not, then they can thrive all by themselves somewhere else. If they are dependent, then it stands to reason that they should be children of that parent (and likely part of that parent's scene if they aren't already)."
+msgstr ""
+
+#: ../../tutorials/best_practices/scene_organization.rst:491
+msgid "Does this mean nodes themselves are components? Not at all. Godot's node trees form an aggregation relationship, not one of composition. But while you still have the flexibility to move nodes around, it is still best when such moves are unnecessary by default."
+msgstr ""

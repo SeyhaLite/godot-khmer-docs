@@ -1,0 +1,579 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_time.rst:11
+msgid "Time"
+msgstr ""
+
+#: ../../classes/class_time.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:15
+msgid "A singleton for working with time data."
+msgstr ""
+
+#: ../../classes/class_time.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_time.rst:22
+msgid "The Time singleton allows converting time between various formats and also getting time information from the system."
+msgstr ""
+
+#: ../../classes/class_time.rst:24
+msgid "This class conforms with as many of the ISO 8601 standards as possible. All dates follow the Proleptic Gregorian calendar. As such, the day before ``1582-10-15`` is ``1582-10-14``, not ``1582-10-04``. The year before 1 AD (aka 1 BC) is number ``0``, with the year before that (2 BC) being ``-1``, etc."
+msgstr ""
+
+#: ../../classes/class_time.rst:26
+msgid "Conversion methods assume \"the same timezone\", and do not handle timezone conversions or DST automatically. Leap seconds are also not handled, they must be done manually if desired. Suffixes such as \"Z\" are not handled, you need to strip them away manually."
+msgstr ""
+
+#: ../../classes/class_time.rst:28
+msgid "When getting time information from the system, the time can either be in the local timezone or UTC depending on the ``utc`` parameter. However, the :ref:`get_unix_time_from_system()<class_Time_method_get_unix_time_from_system>` method always uses UTC as it returns the seconds passed since the `Unix epoch <https://en.wikipedia.org/wiki/Unix_time>`__."
+msgstr ""
+
+#: ../../classes/class_time.rst:30
+msgid "\\ **Important:** The ``_from_system`` methods use the system clock that the user can manually set. **Never use** this method for precise time calculation since its results are subject to automatic adjustments by the user or the operating system. **Always use** :ref:`get_ticks_usec()<class_Time_method_get_ticks_usec>` or :ref:`get_ticks_msec()<class_Time_method_get_ticks_msec>` for precise time calculation instead, since they are guaranteed to be monotonic (i.e. never decrease)."
+msgstr ""
+
+#: ../../classes/class_time.rst:35
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_time.rst:41
+#: ../../classes/class_time.rst:43
+#: ../../classes/class_time.rst:49
+#: ../../classes/class_time.rst:51
+#: ../../classes/class_time.rst:53
+#: ../../classes/class_time.rst:67
+#: ../../classes/class_time.rst:69
+#: ../../classes/class_time.rst:75
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:41
+msgid ":ref:`get_date_dict_from_system<class_Time_method_get_date_dict_from_system>`\\ (\\ utc\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:43
+msgid ":ref:`get_date_dict_from_unix_time<class_Time_method_get_date_dict_from_unix_time>`\\ (\\ unix_time_val\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:45
+#: ../../classes/class_time.rst:47
+#: ../../classes/class_time.rst:55
+#: ../../classes/class_time.rst:57
+#: ../../classes/class_time.rst:59
+#: ../../classes/class_time.rst:61
+#: ../../classes/class_time.rst:71
+#: ../../classes/class_time.rst:73
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:45
+msgid ":ref:`get_date_string_from_system<class_Time_method_get_date_string_from_system>`\\ (\\ utc\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:47
+msgid ":ref:`get_date_string_from_unix_time<class_Time_method_get_date_string_from_unix_time>`\\ (\\ unix_time_val\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:49
+msgid ":ref:`get_datetime_dict_from_datetime_string<class_Time_method_get_datetime_dict_from_datetime_string>`\\ (\\ datetime\\: :ref:`String<class_String>`, weekday\\: :ref:`bool<class_bool>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:51
+msgid ":ref:`get_datetime_dict_from_system<class_Time_method_get_datetime_dict_from_system>`\\ (\\ utc\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:53
+msgid ":ref:`get_datetime_dict_from_unix_time<class_Time_method_get_datetime_dict_from_unix_time>`\\ (\\ unix_time_val\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:55
+msgid ":ref:`get_datetime_string_from_datetime_dict<class_Time_method_get_datetime_string_from_datetime_dict>`\\ (\\ datetime\\: :ref:`Dictionary<class_Dictionary>`, use_space\\: :ref:`bool<class_bool>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:57
+msgid ":ref:`get_datetime_string_from_system<class_Time_method_get_datetime_string_from_system>`\\ (\\ utc\\: :ref:`bool<class_bool>` = false, use_space\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:59
+msgid ":ref:`get_datetime_string_from_unix_time<class_Time_method_get_datetime_string_from_unix_time>`\\ (\\ unix_time_val\\: :ref:`int<class_int>`, use_space\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:61
+msgid ":ref:`get_offset_string_from_offset_minutes<class_Time_method_get_offset_string_from_offset_minutes>`\\ (\\ offset_minutes\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:63
+#: ../../classes/class_time.rst:65
+#: ../../classes/class_time.rst:77
+#: ../../classes/class_time.rst:79
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:63
+msgid ":ref:`get_ticks_msec<class_Time_method_get_ticks_msec>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:65
+msgid ":ref:`get_ticks_usec<class_Time_method_get_ticks_usec>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:67
+msgid ":ref:`get_time_dict_from_system<class_Time_method_get_time_dict_from_system>`\\ (\\ utc\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:69
+msgid ":ref:`get_time_dict_from_unix_time<class_Time_method_get_time_dict_from_unix_time>`\\ (\\ unix_time_val\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:71
+msgid ":ref:`get_time_string_from_system<class_Time_method_get_time_string_from_system>`\\ (\\ utc\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:73
+msgid ":ref:`get_time_string_from_unix_time<class_Time_method_get_time_string_from_unix_time>`\\ (\\ unix_time_val\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:75
+msgid ":ref:`get_time_zone_from_system<class_Time_method_get_time_zone_from_system>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:77
+msgid ":ref:`get_unix_time_from_datetime_dict<class_Time_method_get_unix_time_from_datetime_dict>`\\ (\\ datetime\\: :ref:`Dictionary<class_Dictionary>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:79
+msgid ":ref:`get_unix_time_from_datetime_string<class_Time_method_get_unix_time_from_datetime_string>`\\ (\\ datetime\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:81
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:81
+msgid ":ref:`get_unix_time_from_system<class_Time_method_get_unix_time_from_system>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_time.rst:91
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_time.rst:97
+msgid "enum **Month**: :ref:`🔗<enum_Time_Month>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:103
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_JANUARY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_time.rst:105
+msgid "The month of January, represented numerically as ``01``."
+msgstr ""
+
+#: ../../classes/class_time.rst:111
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_FEBRUARY** = ``2``"
+msgstr ""
+
+#: ../../classes/class_time.rst:113
+msgid "The month of February, represented numerically as ``02``."
+msgstr ""
+
+#: ../../classes/class_time.rst:119
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_MARCH** = ``3``"
+msgstr ""
+
+#: ../../classes/class_time.rst:121
+msgid "The month of March, represented numerically as ``03``."
+msgstr ""
+
+#: ../../classes/class_time.rst:127
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_APRIL** = ``4``"
+msgstr ""
+
+#: ../../classes/class_time.rst:129
+msgid "The month of April, represented numerically as ``04``."
+msgstr ""
+
+#: ../../classes/class_time.rst:135
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_MAY** = ``5``"
+msgstr ""
+
+#: ../../classes/class_time.rst:137
+msgid "The month of May, represented numerically as ``05``."
+msgstr ""
+
+#: ../../classes/class_time.rst:143
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_JUNE** = ``6``"
+msgstr ""
+
+#: ../../classes/class_time.rst:145
+msgid "The month of June, represented numerically as ``06``."
+msgstr ""
+
+#: ../../classes/class_time.rst:151
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_JULY** = ``7``"
+msgstr ""
+
+#: ../../classes/class_time.rst:153
+msgid "The month of July, represented numerically as ``07``."
+msgstr ""
+
+#: ../../classes/class_time.rst:159
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_AUGUST** = ``8``"
+msgstr ""
+
+#: ../../classes/class_time.rst:161
+msgid "The month of August, represented numerically as ``08``."
+msgstr ""
+
+#: ../../classes/class_time.rst:167
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_SEPTEMBER** = ``9``"
+msgstr ""
+
+#: ../../classes/class_time.rst:169
+msgid "The month of September, represented numerically as ``09``."
+msgstr ""
+
+#: ../../classes/class_time.rst:175
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_OCTOBER** = ``10``"
+msgstr ""
+
+#: ../../classes/class_time.rst:177
+msgid "The month of October, represented numerically as ``10``."
+msgstr ""
+
+#: ../../classes/class_time.rst:183
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_NOVEMBER** = ``11``"
+msgstr ""
+
+#: ../../classes/class_time.rst:185
+msgid "The month of November, represented numerically as ``11``."
+msgstr ""
+
+#: ../../classes/class_time.rst:191
+msgid ":ref:`Month<enum_Time_Month>` **MONTH_DECEMBER** = ``12``"
+msgstr ""
+
+#: ../../classes/class_time.rst:193
+msgid "The month of December, represented numerically as ``12``."
+msgstr ""
+
+#: ../../classes/class_time.rst:203
+msgid "enum **Weekday**: :ref:`🔗<enum_Time_Weekday>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:209
+msgid ":ref:`Weekday<enum_Time_Weekday>` **WEEKDAY_SUNDAY** = ``0``"
+msgstr ""
+
+#: ../../classes/class_time.rst:211
+msgid "The day of the week Sunday, represented numerically as ``0``."
+msgstr ""
+
+#: ../../classes/class_time.rst:217
+msgid ":ref:`Weekday<enum_Time_Weekday>` **WEEKDAY_MONDAY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_time.rst:219
+msgid "The day of the week Monday, represented numerically as ``1``."
+msgstr ""
+
+#: ../../classes/class_time.rst:225
+msgid ":ref:`Weekday<enum_Time_Weekday>` **WEEKDAY_TUESDAY** = ``2``"
+msgstr ""
+
+#: ../../classes/class_time.rst:227
+msgid "The day of the week Tuesday, represented numerically as ``2``."
+msgstr ""
+
+#: ../../classes/class_time.rst:233
+msgid ":ref:`Weekday<enum_Time_Weekday>` **WEEKDAY_WEDNESDAY** = ``3``"
+msgstr ""
+
+#: ../../classes/class_time.rst:235
+msgid "The day of the week Wednesday, represented numerically as ``3``."
+msgstr ""
+
+#: ../../classes/class_time.rst:241
+msgid ":ref:`Weekday<enum_Time_Weekday>` **WEEKDAY_THURSDAY** = ``4``"
+msgstr ""
+
+#: ../../classes/class_time.rst:243
+msgid "The day of the week Thursday, represented numerically as ``4``."
+msgstr ""
+
+#: ../../classes/class_time.rst:249
+msgid ":ref:`Weekday<enum_Time_Weekday>` **WEEKDAY_FRIDAY** = ``5``"
+msgstr ""
+
+#: ../../classes/class_time.rst:251
+msgid "The day of the week Friday, represented numerically as ``5``."
+msgstr ""
+
+#: ../../classes/class_time.rst:257
+msgid ":ref:`Weekday<enum_Time_Weekday>` **WEEKDAY_SATURDAY** = ``6``"
+msgstr ""
+
+#: ../../classes/class_time.rst:259
+msgid "The day of the week Saturday, represented numerically as ``6``."
+msgstr ""
+
+#: ../../classes/class_time.rst:268
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_time.rst:274
+msgid ":ref:`Dictionary<class_Dictionary>` **get_date_dict_from_system**\\ (\\ utc\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Time_method_get_date_dict_from_system>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:276
+msgid "Returns the current date as a dictionary of keys: ``year``, ``month``, ``day``, and ``weekday``."
+msgstr ""
+
+#: ../../classes/class_time.rst:278
+#: ../../classes/class_time.rst:304
+#: ../../classes/class_time.rst:390
+#: ../../classes/class_time.rst:460
+#: ../../classes/class_time.rst:486
+msgid "The returned values are in the system's local time when ``utc`` is ``false``, otherwise they are in UTC."
+msgstr ""
+
+#: ../../classes/class_time.rst:288
+msgid ":ref:`Dictionary<class_Dictionary>` **get_date_dict_from_unix_time**\\ (\\ unix_time_val\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Time_method_get_date_dict_from_unix_time>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:290
+msgid "Converts the given Unix timestamp to a dictionary of keys: ``year``, ``month``, ``day``, and ``weekday``."
+msgstr ""
+
+#: ../../classes/class_time.rst:300
+msgid ":ref:`String<class_String>` **get_date_string_from_system**\\ (\\ utc\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Time_method_get_date_string_from_system>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:302
+msgid "Returns the current date as an ISO 8601 date string (YYYY-MM-DD)."
+msgstr ""
+
+#: ../../classes/class_time.rst:314
+msgid ":ref:`String<class_String>` **get_date_string_from_unix_time**\\ (\\ unix_time_val\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Time_method_get_date_string_from_unix_time>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:316
+msgid "Converts the given Unix timestamp to an ISO 8601 date string (YYYY-MM-DD)."
+msgstr ""
+
+#: ../../classes/class_time.rst:326
+msgid ":ref:`Dictionary<class_Dictionary>` **get_datetime_dict_from_datetime_string**\\ (\\ datetime\\: :ref:`String<class_String>`, weekday\\: :ref:`bool<class_bool>`\\ ) |const| :ref:`🔗<class_Time_method_get_datetime_dict_from_datetime_string>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:328
+msgid "Converts the given ISO 8601 date and time string (YYYY-MM-DDTHH:MM:SS) to a dictionary of keys: ``year``, ``month``, ``day``, ``weekday``, ``hour``, ``minute``, and ``second``."
+msgstr ""
+
+#: ../../classes/class_time.rst:330
+msgid "If ``weekday`` is ``false``, then the ``weekday`` entry is excluded (the calculation is relatively expensive)."
+msgstr ""
+
+#: ../../classes/class_time.rst:332
+#: ../../classes/class_time.rst:550
+msgid "\\ **Note:** Any decimal fraction in the time string will be ignored silently."
+msgstr ""
+
+#: ../../classes/class_time.rst:342
+msgid ":ref:`Dictionary<class_Dictionary>` **get_datetime_dict_from_system**\\ (\\ utc\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Time_method_get_datetime_dict_from_system>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:344
+msgid "Returns the current date as a dictionary of keys: ``year``, ``month``, ``day``, ``weekday``, ``hour``, ``minute``, ``second``, and ``dst`` (Daylight Savings Time)."
+msgstr ""
+
+#: ../../classes/class_time.rst:354
+msgid ":ref:`Dictionary<class_Dictionary>` **get_datetime_dict_from_unix_time**\\ (\\ unix_time_val\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Time_method_get_datetime_dict_from_unix_time>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:356
+msgid "Converts the given Unix timestamp to a dictionary of keys: ``year``, ``month``, ``day``, ``weekday``, ``hour``, ``minute``, and ``second``."
+msgstr ""
+
+#: ../../classes/class_time.rst:358
+msgid "The returned Dictionary's values will be the same as the :ref:`get_datetime_dict_from_system()<class_Time_method_get_datetime_dict_from_system>` if the Unix timestamp is the current time, with the exception of Daylight Savings Time as it cannot be determined from the epoch."
+msgstr ""
+
+#: ../../classes/class_time.rst:368
+msgid ":ref:`String<class_String>` **get_datetime_string_from_datetime_dict**\\ (\\ datetime\\: :ref:`Dictionary<class_Dictionary>`, use_space\\: :ref:`bool<class_bool>`\\ ) |const| :ref:`🔗<class_Time_method_get_datetime_string_from_datetime_dict>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:370
+msgid "Converts the given dictionary of keys to an ISO 8601 date and time string (YYYY-MM-DDTHH:MM:SS)."
+msgstr ""
+
+#: ../../classes/class_time.rst:372
+#: ../../classes/class_time.rst:528
+msgid "The given dictionary can be populated with the following keys: ``year``, ``month``, ``day``, ``hour``, ``minute``, and ``second``. Any other entries (including ``dst``) are ignored."
+msgstr ""
+
+#: ../../classes/class_time.rst:374
+#: ../../classes/class_time.rst:530
+msgid "If the dictionary is empty, ``0`` is returned. If some keys are omitted, they default to the equivalent values for the Unix epoch timestamp 0 (1970-01-01 at 00:00:00)."
+msgstr ""
+
+#: ../../classes/class_time.rst:376
+#: ../../classes/class_time.rst:392
+#: ../../classes/class_time.rst:406
+msgid "If ``use_space`` is ``true``, the date and time bits are separated by an empty space character instead of the letter T."
+msgstr ""
+
+#: ../../classes/class_time.rst:386
+msgid ":ref:`String<class_String>` **get_datetime_string_from_system**\\ (\\ utc\\: :ref:`bool<class_bool>` = false, use_space\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Time_method_get_datetime_string_from_system>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:388
+msgid "Returns the current date and time as an ISO 8601 date and time string (YYYY-MM-DDTHH:MM:SS)."
+msgstr ""
+
+#: ../../classes/class_time.rst:402
+msgid ":ref:`String<class_String>` **get_datetime_string_from_unix_time**\\ (\\ unix_time_val\\: :ref:`int<class_int>`, use_space\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Time_method_get_datetime_string_from_unix_time>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:404
+msgid "Converts the given Unix timestamp to an ISO 8601 date and time string (YYYY-MM-DDTHH:MM:SS)."
+msgstr ""
+
+#: ../../classes/class_time.rst:416
+msgid ":ref:`String<class_String>` **get_offset_string_from_offset_minutes**\\ (\\ offset_minutes\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Time_method_get_offset_string_from_offset_minutes>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:418
+msgid "Converts the given timezone offset in minutes to a timezone offset string. For example, -480 returns \"-08:00\", 345 returns \"+05:45\", and 0 returns \"+00:00\"."
+msgstr ""
+
+#: ../../classes/class_time.rst:428
+msgid ":ref:`int<class_int>` **get_ticks_msec**\\ (\\ ) |const| :ref:`🔗<class_Time_method_get_ticks_msec>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:430
+msgid "Returns the amount of time passed in milliseconds since the engine started."
+msgstr ""
+
+#: ../../classes/class_time.rst:432
+msgid "Will always be positive or 0 and uses a 64-bit value (it will wrap after roughly 500 million years)."
+msgstr ""
+
+#: ../../classes/class_time.rst:442
+msgid ":ref:`int<class_int>` **get_ticks_usec**\\ (\\ ) |const| :ref:`🔗<class_Time_method_get_ticks_usec>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:444
+msgid "Returns the amount of time passed in microseconds since the engine started."
+msgstr ""
+
+#: ../../classes/class_time.rst:446
+msgid "Will always be positive or 0 and uses a 64-bit value (it will wrap after roughly half a million years)."
+msgstr ""
+
+#: ../../classes/class_time.rst:456
+msgid ":ref:`Dictionary<class_Dictionary>` **get_time_dict_from_system**\\ (\\ utc\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Time_method_get_time_dict_from_system>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:458
+msgid "Returns the current time as a dictionary of keys: ``hour``, ``minute``, and ``second``."
+msgstr ""
+
+#: ../../classes/class_time.rst:470
+msgid ":ref:`Dictionary<class_Dictionary>` **get_time_dict_from_unix_time**\\ (\\ unix_time_val\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Time_method_get_time_dict_from_unix_time>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:472
+msgid "Converts the given time to a dictionary of keys: ``hour``, ``minute``, and ``second``."
+msgstr ""
+
+#: ../../classes/class_time.rst:482
+msgid ":ref:`String<class_String>` **get_time_string_from_system**\\ (\\ utc\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Time_method_get_time_string_from_system>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:484
+msgid "Returns the current time as an ISO 8601 time string (HH:MM:SS)."
+msgstr ""
+
+#: ../../classes/class_time.rst:496
+msgid ":ref:`String<class_String>` **get_time_string_from_unix_time**\\ (\\ unix_time_val\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Time_method_get_time_string_from_unix_time>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:498
+msgid "Converts the given Unix timestamp to an ISO 8601 time string (HH:MM:SS)."
+msgstr ""
+
+#: ../../classes/class_time.rst:508
+msgid ":ref:`Dictionary<class_Dictionary>` **get_time_zone_from_system**\\ (\\ ) |const| :ref:`🔗<class_Time_method_get_time_zone_from_system>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:510
+msgid "Returns the current time zone as a dictionary of keys: ``bias`` and ``name``."
+msgstr ""
+
+#: ../../classes/class_time.rst:512
+msgid "``bias`` is the offset from UTC in minutes, since not all time zones are multiples of an hour from UTC."
+msgstr ""
+
+#: ../../classes/class_time.rst:514
+msgid "``name`` is the localized name of the time zone, according to the OS locale settings of the current user."
+msgstr ""
+
+#: ../../classes/class_time.rst:524
+msgid ":ref:`int<class_int>` **get_unix_time_from_datetime_dict**\\ (\\ datetime\\: :ref:`Dictionary<class_Dictionary>`\\ ) |const| :ref:`🔗<class_Time_method_get_unix_time_from_datetime_dict>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:526
+msgid "Converts a dictionary of time values to a Unix timestamp."
+msgstr ""
+
+#: ../../classes/class_time.rst:532
+msgid "You can pass the output from :ref:`get_datetime_dict_from_unix_time()<class_Time_method_get_datetime_dict_from_unix_time>` directly into this function and get the same as what was put in."
+msgstr ""
+
+#: ../../classes/class_time.rst:534
+msgid "\\ **Note:** Unix timestamps are often in UTC. This method does not do any timezone conversion, so the timestamp will be in the same timezone as the given datetime dictionary."
+msgstr ""
+
+#: ../../classes/class_time.rst:544
+msgid ":ref:`int<class_int>` **get_unix_time_from_datetime_string**\\ (\\ datetime\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_Time_method_get_unix_time_from_datetime_string>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:546
+msgid "Converts the given ISO 8601 date and/or time string to a Unix timestamp. The string can contain a date only, a time only, or both."
+msgstr ""
+
+#: ../../classes/class_time.rst:548
+msgid "\\ **Note:** Unix timestamps are often in UTC. This method does not do any timezone conversion, so the timestamp will be in the same timezone as the given datetime string."
+msgstr ""
+
+#: ../../classes/class_time.rst:560
+msgid ":ref:`float<class_float>` **get_unix_time_from_system**\\ (\\ ) |const| :ref:`🔗<class_Time_method_get_unix_time_from_system>`"
+msgstr ""
+
+#: ../../classes/class_time.rst:562
+msgid "Returns the current Unix timestamp in seconds based on the system time in UTC. This method is implemented by the operating system and always returns the time in UTC. The Unix timestamp is the number of seconds passed since 1970-01-01 at 00:00:00, the `Unix epoch <https://en.wikipedia.org/wiki/Unix_time>`__."
+msgstr ""
+
+#: ../../classes/class_time.rst:564
+msgid "\\ **Note:** Unlike other methods that use integer timestamps, this method returns the timestamp as a :ref:`float<class_float>` for sub-second precision."
+msgstr ""

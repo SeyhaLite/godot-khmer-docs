@@ -1,0 +1,615 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:4
+msgid "GDScript style guide"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:6
+msgid "This style guide lists conventions to write elegant GDScript. The goal is to encourage writing clean, readable code and promote consistency across projects, discussions, and tutorials. Hopefully, this will also support the development of auto-formatting tools."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:11
+msgid "Since GDScript is close to Python, this guide is inspired by Python's `PEP 8 <https://www.python.org/dev/peps/pep-0008/>`__ programming style guide."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:15
+msgid "Style guides aren't meant as hard rulebooks. At times, you may not be able to apply some of the guidelines below. When that happens, use your best judgment, and ask fellow developers for insights."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:19
+msgid "In general, keeping your code consistent in your projects and within your team is more important than following this guide to a tee."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:24
+msgid "Godot's built-in script editor uses a lot of these conventions by default. Let it help you."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:27
+msgid "Here is a complete class example based on these guidelines:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:109
+msgid "Formatting"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:112
+msgid "Encoding and special characters"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:114
+msgid "Use line feed (**LF**) characters to break lines, not CRLF or CR. *(editor default)*"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:115
+msgid "Use one line feed character at the end of each file. *(editor default)*"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:116
+msgid "Use **UTF-8** encoding without a `byte order mark <https://en.wikipedia.org/wiki/Byte_order_mark>`_. *(editor default)*"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:117
+msgid "Use **Tabs** instead of spaces for indentation. *(editor default)*"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:120
+msgid "Indentation"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:122
+msgid "Each indent level should be one greater than the block containing it."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:124
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:148
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:171
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:228
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:254
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:310
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:355
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:396
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:428
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:457
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:485
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:512
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:573
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:594
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:613
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:758
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:1014
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:1050
+msgid "**Good**:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:133
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:158
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:196
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:240
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:262
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:322
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:376
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:405
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:437
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:466
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:494
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:525
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:582
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:602
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:625
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:771
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:1029
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:1058
+msgid "**Bad**:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:145
+msgid "Use 2 indent levels to distinguish continuation lines from regular code blocks."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:168
+msgid "Exceptions to this rule are arrays, dictionaries, and enums. Use a single indentation level to distinguish continuation lines:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:222
+msgid "Trailing comma"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:224
+msgid "Use a trailing comma on the last line in arrays, dictionaries, and enums. This results in easier refactoring and better diffs in version control as the last line doesn't need to be modified when adding new elements."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:252
+msgid "Trailing commas are unnecessary in single-line lists, so don't add them in this case."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:271
+msgid "Blank lines"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:273
+msgid "Surround functions and class definitions with two blank lines:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:288
+msgid "Use one blank line inside functions to separate logical sections."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:292
+msgid "We use a single line between classes and function definitions in the class reference and in short code snippets in this documentation."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:296
+msgid "Line length"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:298
+msgid "Keep individual lines of code under 100 characters."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:300
+msgid "If you can, try to keep lines under 80 characters. This helps to read the code on small displays and with two scripts opened side-by-side in an external text editor. For example, when looking at a differential revision."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:305
+msgid "One statement per line"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:307
+msgid "Avoid combining multiple statements on a single line, including conditional statements, to adhere to the GDScript style guidelines for readability."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:332
+msgid "The only exception to that rule is the ternary operator:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:339
+msgid "Format multiline statements for readability"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:341
+msgid "When you have particularly long ``if`` statements or nested ternary expressions, wrapping them over multiple lines improves readability. Since continuation lines are still part of the same expression, 2 indent levels should be used instead of one."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:345
+msgid "GDScript allows wrapping statements using multiple lines using parentheses or backslashes. Parentheses are favored in this style guide since they make for easier refactoring. With backslashes, you have to ensure that the last line never contains a backslash at the end. With parentheses, you don't have to worry about the last line having a backslash at the end."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:351
+msgid "When wrapping a conditional expression over multiple lines, the ``and``/``or`` keywords should be placed at the beginning of the line continuation, not at the end of the previous line."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:390
+msgid "Avoid unnecessary parentheses"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:392
+msgid "Avoid parentheses in expressions and conditional statements. Unless necessary for order of operations or wrapping over multiple lines, they only reduce readability."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:417
+msgid "Boolean operators"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:419
+msgid "Prefer the plain English versions of boolean operators, as they are the most accessible:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:421
+msgid "Use ``and`` instead of ``&&``."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:422
+msgid "Use ``or`` instead of ``||``."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:423
+msgid "Use ``not`` instead of ``!``."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:425
+msgid "You may also use parentheses around boolean operators to clear any ambiguity. This can make long expressions easier to read."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:447
+msgid "Comment spacing"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:449
+msgid "Regular comments (``#``) and documentation comments (``##``) should start with a space, but not code that you comment out. Additionally, code region comments (``#region``/``#endregion``) must follow that precise syntax, so they should not start with a space."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:454
+msgid "Using a space for regular and documentation comments helps differentiate text comments from disabled code."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:477
+msgid "In the script editor, to toggle commenting of the selected code, press :kbd:`Ctrl + K`. This shortcut adds/removes a single ``#`` sign before any code on the selected lines."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:481
+msgid "Prefer writing comments on their own line as opposed to inline comments (comments written on the same line as code). Inline comments are best used for short comments, typically a few words at most:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:503
+msgid "Whitespace"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:505
+msgid "Always use one space around operators and after commas. Also, avoid extra spaces in dictionary references and function calls. One exception to this is for single-line dictionary declarations, where a space should be added after the opening brace and before the closing brace. This makes the dictionary easier to visually distinguish from an array, as the ``[]`` characters look close to ``{}`` with most fonts."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:538
+msgid "Don't use spaces to align expressions vertically:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:547
+msgid "Quotes"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:549
+msgid "Use double quotes unless single quotes make it possible to escape fewer characters in a given string. See the examples below:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:567
+msgid "Numbers"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:569
+msgid "Don't omit the leading or trailing zero in floating-point numbers. Otherwise, this makes them less readable and harder to distinguish from integers at a glance."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:591
+msgid "Use lowercase for letters in hexadecimal numbers, as their lower height makes the number easier to read."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:610
+msgid "Take advantage of GDScript's underscores in literals to make large numbers more readable."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:640
+msgid "Naming conventions"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:642
+msgid "These naming conventions follow the Godot Engine style. Breaking these will make your code clash with the built-in naming conventions, leading to inconsistent code. As a summary table:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:647
+msgid "Type"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:647
+msgid "Convention"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:647
+msgid "Example"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:649
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:669
+msgid "File names"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:649
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:655
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:657
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:659
+msgid "snake_case"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:649
+msgid "``yaml_parser.gd``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:651
+msgid "Class names"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:651
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:653
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:663
+msgid "PascalCase"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:651
+msgid "``class_name YAMLParser``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:653
+msgid "Node names"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:653
+msgid "``Camera3D``, ``Player``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:655
+msgid "Functions"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:655
+msgid "``func load_level():``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:657
+msgid "Variables"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:657
+msgid "``var particle_effect``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:659
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:724
+msgid "Signals"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:659
+msgid "``signal door_opened``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:661
+msgid "Constants"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:661
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:665
+msgid "CONSTANT_CASE"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:661
+msgid "``const MAX_SPEED = 200``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:663
+msgid "Enum names"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:663
+msgid "``enum Element``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:665
+msgid "Enum members"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:665
+msgid "``{EARTH, WATER, AIR, FIRE}``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:671
+msgid "Use snake_case for file names. For named classes, convert the PascalCase class name to snake_case:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:686
+msgid "This is consistent with how C++ files are named in Godot's source code. This also avoids case sensitivity issues that can crop up when exporting a project from Windows to other platforms."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:691
+msgid "Classes and nodes"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:693
+msgid "Use PascalCase for class and node names:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:699
+msgid "Also use PascalCase when loading a class into a constant or a variable:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:706
+msgid "Functions and variables"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:708
+msgid "Use snake\\_case to name functions and variables:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:715
+msgid "Prepend a single underscore (\\_) to virtual methods functions the user must override, private functions, and private variables:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:726
+msgid "Use the past tense to name signals:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:734
+msgid "Constants and enums"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:736
+msgid "Write constants with CONSTANT\\_CASE, that is to say in all caps with an underscore (\\_) to separate words:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:743
+msgid "Use PascalCase for enum *names* and keep them singular, as they represent a type. Use CONSTANT\\_CASE for their members, as they are constants:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:755
+msgid "Write enums with each item on its own line. This allows adding documentation comments above each item more easily, and also makes for cleaner diffs in version control when items are added or removed."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:780
+msgid "Code order"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:782
+msgid "This section focuses on code order. For formatting, see :ref:`formatting`. For naming conventions, see :ref:`naming_conventions`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:785
+msgid "We suggest to organize GDScript code this way:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:815
+msgid "And put the class methods and variables in the following order depending on their access modifiers:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:822
+msgid "We optimized the order to make it easy to read the code from top to bottom, to help developers reading the code for the first time understand how it works, and to avoid errors linked to the order of variable declarations."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:826
+msgid "This code order follows four rules of thumb:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:828
+msgid "Properties and signals come first, followed by methods."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:829
+msgid "Public comes before private."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:830
+msgid "Virtual callbacks come before the class's interface."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:831
+msgid "The object's construction and initialization functions, ``_init`` and ``_ready``, come before functions that modify the object at runtime."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:835
+msgid "Class declaration"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:837
+msgid "If the code is meant to run in the editor, place the ``@tool`` annotation on the first line of the script."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:840
+msgid "Follow with the optional ``@icon`` then the ``class_name`` if necessary. You can turn a GDScript file into a global type in your project using ``class_name``. For more information, see :ref:`doc_gdscript_basics_class_name`. If the class is meant to be an :ref:`abstract class <doc_gdscript_basics_abstract_class>`, add ``@abstract`` *before* the ``class_name`` keyword."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:846
+msgid "Then, add the ``extends`` keyword if the class extends a built-in type."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:848
+msgid "Following that, you should have the class's optional :ref:`documentation comments <doc_gdscript_documentation_comments>`. You can use that to explain the role of your class to your teammates, how it works, and how other developers should use it, for example."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:863
+msgid "For inner classes, use single-line declarations:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:875
+msgid "Signals and properties"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:877
+msgid "Write signal declarations, followed by properties, that is to say, member variables, after the docstring."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:880
+msgid "Enums should come after signals, as you can use them as export hints for other properties."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:883
+msgid "Then, write constants, exported variables, public, private, and onready variables, in that order."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:916
+msgid "GDScript evaluates ``@onready`` variables right before the ``_ready`` callback. You can use that to cache node dependencies, that is to say, to get child nodes in the scene that your class relies on. This is what the example above shows."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:922
+msgid "Member variables"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:924
+msgid "Don't declare member variables if they are only used locally in a method, as it makes the code more difficult to follow. Instead, declare them as local variables in the method's body."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:929
+msgid "Local variables"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:931
+msgid "Declare local variables as close as possible to their first use. This makes it easier to follow the code, without having to scroll too much to find where the variable was declared."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:936
+msgid "Methods and static functions"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:938
+msgid "After the class's properties come the methods."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:940
+msgid "Start with the ``_init()`` callback method, that the engine will call upon creating the object in memory. Follow with the ``_ready()`` callback, that Godot calls when it adds a node to the scene tree."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:944
+msgid "These functions should come first because they show how the object is initialized."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:947
+msgid "Other built-in virtual callbacks, like ``_unhandled_input()`` and ``_physics_process``, should come next. These control the object's main loop and interactions with the game engine."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:951
+msgid "The rest of the class's interface, public and private methods, come after that, in that order."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:988
+msgid "Static typing"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:990
+msgid "GDScript supports :ref:`optional static typing<doc_gdscript_static_typing>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:993
+msgid "Declared types"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:995
+msgid "To declare a variable's type, use ``<variable>: <type>``:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:1001
+msgid "To declare the return type of a function, use ``-> <type>``:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:1008
+msgid "Inferred types"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:1010
+msgid "In most cases, you can let the compiler infer the type using ``:=``. Prefer ``:=`` when the type is written on the same line as the assignment, otherwise prefer writing the type explicitly."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:1026
+msgid "Include the type hint when the type is ambiguous, and omit the type hint when it's redundant."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:1044
+msgid "In some cases, the type must be stated explicitly, otherwise the behavior will not be as expected because the compiler will only be able to use the function's return type. For example, ``get_node()`` cannot infer a type unless the scene or file of the node is loaded in memory. In this case, you should set the type explicitly."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:1068
+msgid "Alternatively, you can use the ``as`` keyword to cast the return type, and that type will be used to infer the type of the var."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_styleguide.rst:1081
+msgid "This option is considered more :ref:`type-safe<doc_gdscript_static_typing_safe_lines>` than type hints, but also less null-safe as it silently casts the variable to ``null`` in case of a type mismatch at runtime, without an error/warning."
+msgstr ""

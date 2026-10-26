@@ -1,0 +1,199 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_skeleton2d.rst:11
+msgid "Skeleton2D"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:13
+msgid "**Inherits:** :ref:`Node2D<class_Node2D>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:15
+msgid "The parent of a hierarchy of :ref:`Bone2D<class_Bone2D>`\\ s, used to create a 2D skeletal animation."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:22
+msgid "**Skeleton2D** parents a hierarchy of :ref:`Bone2D<class_Bone2D>` nodes. It holds a reference to each :ref:`Bone2D<class_Bone2D>`'s rest pose and acts as a single point of access to its bones."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:24
+msgid "To set up different types of inverse kinematics for the given Skeleton2D, a :ref:`SkeletonModificationStack2D<class_SkeletonModificationStack2D>` should be created. The inverse kinematics be applied by increasing :ref:`SkeletonModificationStack2D.modification_count<class_SkeletonModificationStack2D_property_modification_count>` and creating the desired number of modifications."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:31
+msgid ":doc:`2D skeletons <../tutorials/animation/2d_skeletons>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:36
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:42
+#: ../../classes/class_skeleton2d.rst:54
+#: ../../classes/class_skeleton2d.rst:56
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:42
+msgid ":ref:`execute_modifications<class_Skeleton2D_method_execute_modifications>`\\ (\\ delta\\: :ref:`float<class_float>`, execution_mode\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:44
+msgid ":ref:`Bone2D<class_Bone2D>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:44
+msgid ":ref:`get_bone<class_Skeleton2D_method_get_bone>`\\ (\\ idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:46
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:46
+msgid ":ref:`get_bone_count<class_Skeleton2D_method_get_bone_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:48
+msgid ":ref:`Transform2D<class_Transform2D>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:48
+msgid ":ref:`get_bone_local_pose_override<class_Skeleton2D_method_get_bone_local_pose_override>`\\ (\\ bone_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:50
+msgid ":ref:`SkeletonModificationStack2D<class_SkeletonModificationStack2D>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:50
+msgid ":ref:`get_modification_stack<class_Skeleton2D_method_get_modification_stack>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:52
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:52
+msgid ":ref:`get_skeleton<class_Skeleton2D_method_get_skeleton>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:54
+msgid ":ref:`set_bone_local_pose_override<class_Skeleton2D_method_set_bone_local_pose_override>`\\ (\\ bone_idx\\: :ref:`int<class_int>`, override_pose\\: :ref:`Transform2D<class_Transform2D>`, strength\\: :ref:`float<class_float>`, persistent\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:56
+msgid ":ref:`set_modification_stack<class_Skeleton2D_method_set_modification_stack>`\\ (\\ modification_stack\\: :ref:`SkeletonModificationStack2D<class_SkeletonModificationStack2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:66
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:72
+msgid "**bone_setup_changed**\\ (\\ ) :ref:`🔗<class_Skeleton2D_signal_bone_setup_changed>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:74
+msgid "Emitted when the :ref:`Bone2D<class_Bone2D>` setup attached to this skeletons changes. This is primarily used internally within the skeleton."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:83
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:89
+msgid "|void| **execute_modifications**\\ (\\ delta\\: :ref:`float<class_float>`, execution_mode\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Skeleton2D_method_execute_modifications>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:91
+msgid "Executes all the modifications on the :ref:`SkeletonModificationStack2D<class_SkeletonModificationStack2D>`, if the Skeleton2D has one assigned."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:101
+msgid ":ref:`Bone2D<class_Bone2D>` **get_bone**\\ (\\ idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Skeleton2D_method_get_bone>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:103
+msgid "Returns a :ref:`Bone2D<class_Bone2D>` from the node hierarchy parented by Skeleton2D. The object to return is identified by the parameter ``idx``. Bones are indexed by descending the node hierarchy from top to bottom, adding the children of each branch before moving to the next sibling."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:113
+msgid ":ref:`int<class_int>` **get_bone_count**\\ (\\ ) |const| :ref:`🔗<class_Skeleton2D_method_get_bone_count>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:115
+msgid "Returns the number of :ref:`Bone2D<class_Bone2D>` nodes in the node hierarchy parented by Skeleton2D."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:125
+msgid ":ref:`Transform2D<class_Transform2D>` **get_bone_local_pose_override**\\ (\\ bone_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Skeleton2D_method_get_bone_local_pose_override>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:127
+msgid "Returns the local pose override transform for ``bone_idx``."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:137
+msgid ":ref:`SkeletonModificationStack2D<class_SkeletonModificationStack2D>` **get_modification_stack**\\ (\\ ) |const| :ref:`🔗<class_Skeleton2D_method_get_modification_stack>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:139
+msgid "Returns the :ref:`SkeletonModificationStack2D<class_SkeletonModificationStack2D>` attached to this skeleton, if one exists."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:149
+msgid ":ref:`RID<class_RID>` **get_skeleton**\\ (\\ ) |const| :ref:`🔗<class_Skeleton2D_method_get_skeleton>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:151
+msgid "Returns the :ref:`RID<class_RID>` of a Skeleton2D instance."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:161
+msgid "|void| **set_bone_local_pose_override**\\ (\\ bone_idx\\: :ref:`int<class_int>`, override_pose\\: :ref:`Transform2D<class_Transform2D>`, strength\\: :ref:`float<class_float>`, persistent\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Skeleton2D_method_set_bone_local_pose_override>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:163
+msgid "Sets the local pose transform, ``override_pose``, for the bone at ``bone_idx``."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:165
+msgid "\\ ``strength`` is the interpolation strength that will be used when applying the pose, and ``persistent`` determines if the applied pose will remain."
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:167
+msgid "\\ **Note:** The pose transform needs to be a local transform relative to the :ref:`Bone2D<class_Bone2D>` node at ``bone_idx``!"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:177
+msgid "|void| **set_modification_stack**\\ (\\ modification_stack\\: :ref:`SkeletonModificationStack2D<class_SkeletonModificationStack2D>`\\ ) :ref:`🔗<class_Skeleton2D_method_set_modification_stack>`"
+msgstr ""
+
+#: ../../classes/class_skeleton2d.rst:179
+msgid "Sets the :ref:`SkeletonModificationStack2D<class_SkeletonModificationStack2D>` attached to this skeleton."
+msgstr ""

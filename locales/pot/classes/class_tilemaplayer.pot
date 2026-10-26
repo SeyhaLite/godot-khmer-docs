@@ -1,0 +1,1031 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_tilemaplayer.rst:11
+msgid "TileMapLayer"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:13
+msgid "**Inherits:** :ref:`Node2D<class_Node2D>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:15
+msgid "Node for 2D tile-based maps."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:22
+msgid "Node for 2D tile-based maps. A **TileMapLayer** uses a :ref:`TileSet<class_TileSet>` which contain a list of tiles which are used to create grid-based maps. Unlike the :ref:`TileMap<class_TileMap>` node, which is deprecated, **TileMapLayer** has only one layer of tiles. You can use several **TileMapLayer** to achieve the same result as a :ref:`TileMap<class_TileMap>` node."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:24
+msgid "For performance reasons, all TileMap updates are batched at the end of a frame. Notably, this means that scene tiles from a :ref:`TileSetScenesCollectionSource<class_TileSetScenesCollectionSource>` are initialized after their parent. This is only queued when inside the scene tree."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:26
+msgid "To force an update earlier on, call :ref:`update_internals()<class_TileMapLayer_method_update_internals>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:28
+msgid "\\ **Note:** For performance and compatibility reasons, the coordinates serialized by **TileMapLayer** are limited to 16-bit signed integers, i.e. the range for X and Y coordinates is from ``-32768`` to ``32767``. When saving tile data, tiles outside this range are wrapped."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:33
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:35
+msgid ":doc:`Using Tilemaps <../tutorials/2d/using_tilemaps>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:37
+msgid "`2D Platformer Demo <https://godotengine.org/asset-library/asset/2727>`__"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:39
+msgid "`2D Isometric Demo <https://godotengine.org/asset-library/asset/2718>`__"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:41
+msgid "`2D Hexagonal Demo <https://godotengine.org/asset-library/asset/2717>`__"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:43
+msgid "`2D Grid-based Navigation with AStarGrid2D Demo <https://godotengine.org/asset-library/asset/2723>`__"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:45
+msgid "`2D Role Playing Game (RPG) Demo <https://godotengine.org/asset-library/asset/2729>`__"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:47
+msgid "`2D Kinematic Character Demo <https://godotengine.org/asset-library/asset/2719>`__"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:49
+msgid "`2D Dynamic TileMap Layers Demo <https://godotengine.org/asset-library/asset/2713>`__"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:54
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:60
+#: ../../classes/class_tilemaplayer.rst:64
+#: ../../classes/class_tilemaplayer.rst:66
+#: ../../classes/class_tilemaplayer.rst:70
+#: ../../classes/class_tilemaplayer.rst:80
+#: ../../classes/class_tilemaplayer.rst:82
+#: ../../classes/class_tilemaplayer.rst:100
+#: ../../classes/class_tilemaplayer.rst:132
+#: ../../classes/class_tilemaplayer.rst:134
+#: ../../classes/class_tilemaplayer.rst:136
+#: ../../classes/class_tilemaplayer.rst:138
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:60
+msgid ":ref:`collision_enabled<class_TileMapLayer_property_collision_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:60
+#: ../../classes/class_tilemaplayer.rst:64
+#: ../../classes/class_tilemaplayer.rst:66
+#: ../../classes/class_tilemaplayer.rst:70
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:62
+#: ../../classes/class_tilemaplayer.rst:68
+msgid ":ref:`DebugVisibilityMode<enum_TileMapLayer_DebugVisibilityMode>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:62
+msgid ":ref:`collision_visibility_mode<class_TileMapLayer_property_collision_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:62
+#: ../../classes/class_tilemaplayer.rst:68
+#: ../../classes/class_tilemaplayer.rst:84
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:64
+msgid ":ref:`enabled<class_TileMapLayer_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:66
+msgid ":ref:`navigation_enabled<class_TileMapLayer_property_navigation_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:68
+msgid ":ref:`navigation_visibility_mode<class_TileMapLayer_property_navigation_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:70
+msgid ":ref:`occlusion_enabled<class_TileMapLayer_property_occlusion_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:72
+#: ../../classes/class_tilemaplayer.rst:74
+#: ../../classes/class_tilemaplayer.rst:84
+#: ../../classes/class_tilemaplayer.rst:108
+#: ../../classes/class_tilemaplayer.rst:112
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:72
+msgid ":ref:`physics_quadrant_size<class_TileMapLayer_property_physics_quadrant_size>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:72
+#: ../../classes/class_tilemaplayer.rst:74
+msgid "``16``"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:74
+msgid ":ref:`rendering_quadrant_size<class_TileMapLayer_property_rendering_quadrant_size>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:76
+msgid ":ref:`PackedByteArray<class_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:76
+msgid ":ref:`tile_map_data<class_TileMapLayer_property_tile_map_data>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:76
+msgid "``PackedByteArray()``"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:78
+msgid ":ref:`TileSet<class_TileSet>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:78
+msgid ":ref:`tile_set<class_TileMapLayer_property_tile_set>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:80
+msgid ":ref:`use_kinematic_bodies<class_TileMapLayer_property_use_kinematic_bodies>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:80
+#: ../../classes/class_tilemaplayer.rst:82
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:82
+msgid ":ref:`x_draw_order_reversed<class_TileMapLayer_property_x_draw_order_reversed>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:84
+msgid ":ref:`y_sort_origin<class_TileMapLayer_property_y_sort_origin>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:90
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:96
+#: ../../classes/class_tilemaplayer.rst:98
+#: ../../classes/class_tilemaplayer.rst:102
+#: ../../classes/class_tilemaplayer.rst:104
+#: ../../classes/class_tilemaplayer.rst:106
+#: ../../classes/class_tilemaplayer.rst:146
+#: ../../classes/class_tilemaplayer.rst:148
+#: ../../classes/class_tilemaplayer.rst:150
+#: ../../classes/class_tilemaplayer.rst:152
+#: ../../classes/class_tilemaplayer.rst:154
+#: ../../classes/class_tilemaplayer.rst:156
+#: ../../classes/class_tilemaplayer.rst:158
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:96
+msgid ":ref:`_tile_data_runtime_update<class_TileMapLayer_private_method__tile_data_runtime_update>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`, tile_data\\: :ref:`TileData<class_TileData>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:98
+msgid ":ref:`_update_cells<class_TileMapLayer_private_method__update_cells>`\\ (\\ coords\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\], forced_cleanup\\: :ref:`bool<class_bool>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:100
+msgid ":ref:`_use_tile_data_runtime_update<class_TileMapLayer_private_method__use_tile_data_runtime_update>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:102
+msgid ":ref:`clear<class_TileMapLayer_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:104
+msgid ":ref:`erase_cell<class_TileMapLayer_method_erase_cell>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:106
+msgid ":ref:`fix_invalid_tiles<class_TileMapLayer_method_fix_invalid_tiles>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:108
+msgid ":ref:`get_cell_alternative_tile<class_TileMapLayer_method_get_cell_alternative_tile>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:110
+#: ../../classes/class_tilemaplayer.rst:116
+#: ../../classes/class_tilemaplayer.rst:120
+#: ../../classes/class_tilemaplayer.rst:140
+#: ../../classes/class_tilemaplayer.rst:142
+msgid ":ref:`Vector2i<class_Vector2i>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:110
+msgid ":ref:`get_cell_atlas_coords<class_TileMapLayer_method_get_cell_atlas_coords>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:112
+msgid ":ref:`get_cell_source_id<class_TileMapLayer_method_get_cell_source_id>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:114
+msgid ":ref:`TileData<class_TileData>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:114
+msgid ":ref:`get_cell_tile_data<class_TileMapLayer_method_get_cell_tile_data>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:116
+msgid ":ref:`get_coords_for_body_rid<class_TileMapLayer_method_get_coords_for_body_rid>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:118
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:118
+msgid ":ref:`get_navigation_map<class_TileMapLayer_method_get_navigation_map>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:120
+msgid ":ref:`get_neighbor_cell<class_TileMapLayer_method_get_neighbor_cell>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`, neighbor\\: :ref:`CellNeighbor<enum_TileSet_CellNeighbor>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:122
+msgid ":ref:`TileMapPattern<class_TileMapPattern>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:122
+msgid ":ref:`get_pattern<class_TileMapLayer_method_get_pattern>`\\ (\\ coords_array\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:124
+#: ../../classes/class_tilemaplayer.rst:126
+#: ../../classes/class_tilemaplayer.rst:128
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\]"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:124
+msgid ":ref:`get_surrounding_cells<class_TileMapLayer_method_get_surrounding_cells>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:126
+msgid ":ref:`get_used_cells<class_TileMapLayer_method_get_used_cells>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:128
+msgid ":ref:`get_used_cells_by_id<class_TileMapLayer_method_get_used_cells_by_id>`\\ (\\ source_id\\: :ref:`int<class_int>` = -1, atlas_coords\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(-1, -1), alternative_tile\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:130
+msgid ":ref:`Rect2i<class_Rect2i>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:130
+msgid ":ref:`get_used_rect<class_TileMapLayer_method_get_used_rect>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:132
+msgid ":ref:`has_body_rid<class_TileMapLayer_method_has_body_rid>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:134
+msgid ":ref:`is_cell_flipped_h<class_TileMapLayer_method_is_cell_flipped_h>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:136
+msgid ":ref:`is_cell_flipped_v<class_TileMapLayer_method_is_cell_flipped_v>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:138
+msgid ":ref:`is_cell_transposed<class_TileMapLayer_method_is_cell_transposed>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:140
+msgid ":ref:`local_to_map<class_TileMapLayer_method_local_to_map>`\\ (\\ local_position\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:142
+msgid ":ref:`map_pattern<class_TileMapLayer_method_map_pattern>`\\ (\\ position_in_tilemap\\: :ref:`Vector2i<class_Vector2i>`, coords_in_pattern\\: :ref:`Vector2i<class_Vector2i>`, pattern\\: :ref:`TileMapPattern<class_TileMapPattern>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:144
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:144
+msgid ":ref:`map_to_local<class_TileMapLayer_method_map_to_local>`\\ (\\ map_position\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:146
+msgid ":ref:`notify_runtime_tile_data_update<class_TileMapLayer_method_notify_runtime_tile_data_update>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:148
+msgid ":ref:`set_cell<class_TileMapLayer_method_set_cell>`\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`, source_id\\: :ref:`int<class_int>` = -1, atlas_coords\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(-1, -1), alternative_tile\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:150
+msgid ":ref:`set_cells_terrain_connect<class_TileMapLayer_method_set_cells_terrain_connect>`\\ (\\ cells\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\], terrain_set\\: :ref:`int<class_int>`, terrain\\: :ref:`int<class_int>`, ignore_empty_terrains\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:152
+msgid ":ref:`set_cells_terrain_path<class_TileMapLayer_method_set_cells_terrain_path>`\\ (\\ path\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\], terrain_set\\: :ref:`int<class_int>`, terrain\\: :ref:`int<class_int>`, ignore_empty_terrains\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:154
+msgid ":ref:`set_navigation_map<class_TileMapLayer_method_set_navigation_map>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:156
+msgid ":ref:`set_pattern<class_TileMapLayer_method_set_pattern>`\\ (\\ position\\: :ref:`Vector2i<class_Vector2i>`, pattern\\: :ref:`TileMapPattern<class_TileMapPattern>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:158
+msgid ":ref:`update_internals<class_TileMapLayer_method_update_internals>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:168
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:174
+msgid "**changed**\\ (\\ ) :ref:`🔗<class_TileMapLayer_signal_changed>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:176
+msgid "Emitted when this **TileMapLayer**'s properties changes. This includes modified cells, properties, or changes made to its assigned :ref:`TileSet<class_TileSet>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:178
+msgid "\\ **Note:** This signal may be emitted very often when batch-modifying a **TileMapLayer**. Avoid executing complex processing in a connected function, and consider delaying it to the end of the frame instead (i.e. calling :ref:`Object.call_deferred()<class_Object_method_call_deferred>`)."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:187
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:193
+msgid "enum **DebugVisibilityMode**: :ref:`🔗<enum_TileMapLayer_DebugVisibilityMode>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:199
+msgid ":ref:`DebugVisibilityMode<enum_TileMapLayer_DebugVisibilityMode>` **DEBUG_VISIBILITY_MODE_DEFAULT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:201
+msgid "Hide the collisions or navigation debug shapes in the editor, and use the debug settings to determine their visibility in game (i.e. :ref:`SceneTree.debug_collisions_hint<class_SceneTree_property_debug_collisions_hint>` or :ref:`SceneTree.debug_navigation_hint<class_SceneTree_property_debug_navigation_hint>`)."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:207
+msgid ":ref:`DebugVisibilityMode<enum_TileMapLayer_DebugVisibilityMode>` **DEBUG_VISIBILITY_MODE_FORCE_HIDE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:209
+msgid "Always hide the collisions or navigation debug shapes."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:215
+msgid ":ref:`DebugVisibilityMode<enum_TileMapLayer_DebugVisibilityMode>` **DEBUG_VISIBILITY_MODE_FORCE_SHOW** = ``1``"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:217
+msgid "Always show the collisions or navigation debug shapes."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:226
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:232
+msgid ":ref:`bool<class_bool>` **collision_enabled** = ``true`` :ref:`🔗<class_TileMapLayer_property_collision_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:236
+msgid "|void| **set_collision_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:237
+msgid ":ref:`bool<class_bool>` **is_collision_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:239
+msgid "Enable or disable collisions."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:249
+msgid ":ref:`DebugVisibilityMode<enum_TileMapLayer_DebugVisibilityMode>` **collision_visibility_mode** = ``0`` :ref:`🔗<class_TileMapLayer_property_collision_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:253
+msgid "|void| **set_collision_visibility_mode**\\ (\\ value\\: :ref:`DebugVisibilityMode<enum_TileMapLayer_DebugVisibilityMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:254
+msgid ":ref:`DebugVisibilityMode<enum_TileMapLayer_DebugVisibilityMode>` **get_collision_visibility_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:256
+msgid "Show or hide the **TileMapLayer**'s collision shapes. If set to :ref:`DEBUG_VISIBILITY_MODE_DEFAULT<class_TileMapLayer_constant_DEBUG_VISIBILITY_MODE_DEFAULT>`, this depends on the show collision debug settings."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:266
+msgid ":ref:`bool<class_bool>` **enabled** = ``true`` :ref:`🔗<class_TileMapLayer_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:270
+msgid "|void| **set_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:271
+msgid ":ref:`bool<class_bool>` **is_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:273
+msgid "If ``false``, disables this **TileMapLayer** completely (rendering, collision, navigation, scene tiles, etc.)"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:283
+msgid ":ref:`bool<class_bool>` **navigation_enabled** = ``true`` :ref:`🔗<class_TileMapLayer_property_navigation_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:287
+msgid "|void| **set_navigation_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:288
+msgid ":ref:`bool<class_bool>` **is_navigation_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:290
+msgid "If ``true``, navigation regions are enabled."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:300
+msgid ":ref:`DebugVisibilityMode<enum_TileMapLayer_DebugVisibilityMode>` **navigation_visibility_mode** = ``0`` :ref:`🔗<class_TileMapLayer_property_navigation_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:304
+msgid "|void| **set_navigation_visibility_mode**\\ (\\ value\\: :ref:`DebugVisibilityMode<enum_TileMapLayer_DebugVisibilityMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:305
+msgid ":ref:`DebugVisibilityMode<enum_TileMapLayer_DebugVisibilityMode>` **get_navigation_visibility_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:307
+msgid "Show or hide the **TileMapLayer**'s navigation meshes. If set to :ref:`DEBUG_VISIBILITY_MODE_DEFAULT<class_TileMapLayer_constant_DEBUG_VISIBILITY_MODE_DEFAULT>`, this depends on the show navigation debug settings."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:317
+msgid ":ref:`bool<class_bool>` **occlusion_enabled** = ``true`` :ref:`🔗<class_TileMapLayer_property_occlusion_enabled>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:321
+msgid "|void| **set_occlusion_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:322
+msgid ":ref:`bool<class_bool>` **is_occlusion_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:324
+msgid "Enable or disable light occlusion."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:334
+msgid ":ref:`int<class_int>` **physics_quadrant_size** = ``16`` :ref:`🔗<class_TileMapLayer_property_physics_quadrant_size>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:338
+msgid "|void| **set_physics_quadrant_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:339
+msgid ":ref:`int<class_int>` **get_physics_quadrant_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:341
+msgid "The **TileMapLayer**'s physics quadrant size. Within a physics quadrant, cells with similar physics properties are grouped together and their collision shapes get merged. :ref:`physics_quadrant_size<class_TileMapLayer_property_physics_quadrant_size>` defines the length of a square's side, in the map's coordinate system, that forms the quadrant. Thus, the default quadrant size groups together ``16 * 16 = 256`` tiles."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:343
+#: ../../classes/class_tilemaplayer.rst:366
+msgid "\\ **Note:** As quadrants are created according to the map's coordinate system, the quadrant's \"square shape\" might not look like square in the **TileMapLayer**'s local coordinate system."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:345
+msgid "\\ **Note:** This impacts the value returned by :ref:`get_coords_for_body_rid()<class_TileMapLayer_method_get_coords_for_body_rid>`. Higher values will make that function less precise. To get the exact cell coordinates, you need to set :ref:`physics_quadrant_size<class_TileMapLayer_property_physics_quadrant_size>` to ``1``, which disables physics chunking."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:355
+msgid ":ref:`int<class_int>` **rendering_quadrant_size** = ``16`` :ref:`🔗<class_TileMapLayer_property_rendering_quadrant_size>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:359
+msgid "|void| **set_rendering_quadrant_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:360
+msgid ":ref:`int<class_int>` **get_rendering_quadrant_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:362
+msgid "The **TileMapLayer**'s rendering quadrant size. A quadrant is a group of tiles to be drawn together on a single canvas item, for optimization purposes. :ref:`rendering_quadrant_size<class_TileMapLayer_property_rendering_quadrant_size>` defines the length of a square's side, in the map's coordinate system, that forms the quadrant. Thus, the default quadrant size groups together ``16 * 16 = 256`` tiles."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:364
+msgid "The quadrant size does not apply on a Y-sorted **TileMapLayer**, as tiles are grouped by Y position instead in that case."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:376
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **tile_map_data** = ``PackedByteArray()`` :ref:`🔗<class_TileMapLayer_property_tile_map_data>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:380
+msgid "|void| **set_tile_map_data_from_array**\\ (\\ value\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:381
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **get_tile_map_data_as_array**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:383
+msgid "The raw tile map data as a byte array."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:385
+msgid "**Note:** The returned array is *copied* and any changes to it will not update the original property value. See :ref:`PackedByteArray<class_PackedByteArray>` for more details."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:395
+msgid ":ref:`TileSet<class_TileSet>` **tile_set** :ref:`🔗<class_TileMapLayer_property_tile_set>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:399
+msgid "|void| **set_tile_set**\\ (\\ value\\: :ref:`TileSet<class_TileSet>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:400
+msgid ":ref:`TileSet<class_TileSet>` **get_tile_set**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:402
+msgid "The :ref:`TileSet<class_TileSet>` used by this layer. The textures, collisions, and additional behavior of all available tiles are stored here."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:412
+msgid ":ref:`bool<class_bool>` **use_kinematic_bodies** = ``false`` :ref:`🔗<class_TileMapLayer_property_use_kinematic_bodies>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:416
+msgid "|void| **set_use_kinematic_bodies**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:417
+msgid ":ref:`bool<class_bool>` **is_using_kinematic_bodies**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:419
+msgid "If ``true``, this **TileMapLayer** collision shapes will be instantiated as kinematic bodies. This can be needed for moving **TileMapLayer** nodes (i.e. moving platforms)."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:429
+msgid ":ref:`bool<class_bool>` **x_draw_order_reversed** = ``false`` :ref:`🔗<class_TileMapLayer_property_x_draw_order_reversed>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:433
+msgid "|void| **set_x_draw_order_reversed**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:434
+msgid ":ref:`bool<class_bool>` **is_x_draw_order_reversed**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:436
+msgid "If :ref:`CanvasItem.y_sort_enabled<class_CanvasItem_property_y_sort_enabled>` is enabled, setting this to ``true`` will reverse the order the tiles are drawn on the X-axis."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:446
+msgid ":ref:`int<class_int>` **y_sort_origin** = ``0`` :ref:`🔗<class_TileMapLayer_property_y_sort_origin>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:450
+msgid "|void| **set_y_sort_origin**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:451
+msgid ":ref:`int<class_int>` **get_y_sort_origin**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:453
+msgid "This Y-sort origin value is added to each tile's Y-sort origin value. This allows, for example, to fake a different height level. This can be useful for top-down view games."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:462
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:468
+msgid "|void| **_tile_data_runtime_update**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`, tile_data\\: :ref:`TileData<class_TileData>`\\ ) |virtual| :ref:`🔗<class_TileMapLayer_private_method__tile_data_runtime_update>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:470
+msgid "Called with a :ref:`TileData<class_TileData>` object about to be used internally by the **TileMapLayer**, allowing its modification at runtime."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:472
+msgid "This method is only called if :ref:`_use_tile_data_runtime_update()<class_TileMapLayer_private_method__use_tile_data_runtime_update>` is implemented and returns ``true`` for the given tile ``coords``."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:474
+msgid "\\ **Warning:** The ``tile_data`` object's sub-resources are the same as the one in the TileSet. Modifying them might impact the whole TileSet. Instead, make sure to duplicate those resources."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:476
+msgid "\\ **Note:** If the properties of ``tile_data`` object should change over time, use :ref:`notify_runtime_tile_data_update()<class_TileMapLayer_method_notify_runtime_tile_data_update>` to notify the **TileMapLayer** it needs an update."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:486
+msgid "|void| **_update_cells**\\ (\\ coords\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\], forced_cleanup\\: :ref:`bool<class_bool>`\\ ) |virtual| :ref:`🔗<class_TileMapLayer_private_method__update_cells>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:488
+msgid "Called when this **TileMapLayer**'s cells need an internal update. This update may be caused from individual cells being modified or by a change in the :ref:`tile_set<class_TileMapLayer_property_tile_set>` (causing all cells to be queued for an update). The first call to this function is always for initializing all the **TileMapLayer**'s cells. ``coords`` contains the coordinates of all modified cells, roughly in the order they were modified. ``forced_cleanup`` is ``true`` when the **TileMapLayer**'s internals should be fully cleaned up. This is the case when:"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:490
+msgid "The layer is disabled;"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:492
+msgid "The layer is not visible;"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:494
+msgid ":ref:`tile_set<class_TileMapLayer_property_tile_set>` is set to ``null``;"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:496
+msgid "The node is removed from the tree;"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:498
+msgid "The node is freed."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:500
+msgid "Note that any internal update happening while one of these conditions is verified is considered to be a \"cleanup\". See also :ref:`update_internals()<class_TileMapLayer_method_update_internals>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:502
+msgid "\\ **Warning:** Implementing this method may degrade the **TileMapLayer**'s performance."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:512
+msgid ":ref:`bool<class_bool>` **_use_tile_data_runtime_update**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |virtual| :ref:`🔗<class_TileMapLayer_private_method__use_tile_data_runtime_update>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:514
+msgid "Should return ``true`` if the tile at coordinates ``coords`` requires a runtime update."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:516
+msgid "\\ **Warning:** Make sure this function only returns ``true`` when needed. Any tile processed at runtime without a need for it will imply a significant performance penalty."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:518
+msgid "\\ **Note:** If the result of this function should change, use :ref:`notify_runtime_tile_data_update()<class_TileMapLayer_method_notify_runtime_tile_data_update>` to notify the **TileMapLayer** it needs an update."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:528
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_TileMapLayer_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:530
+msgid "Clears all cells."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:540
+msgid "|void| **erase_cell**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) :ref:`🔗<class_TileMapLayer_method_erase_cell>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:542
+msgid "Erases the cell at coordinates ``coords``."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:552
+msgid "|void| **fix_invalid_tiles**\\ (\\ ) :ref:`🔗<class_TileMapLayer_method_fix_invalid_tiles>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:554
+msgid "Clears cells containing tiles that do not exist in the :ref:`tile_set<class_TileMapLayer_property_tile_set>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:564
+msgid ":ref:`int<class_int>` **get_cell_alternative_tile**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_get_cell_alternative_tile>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:566
+msgid "Returns the tile alternative ID of the cell at coordinates ``coords``."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:576
+msgid ":ref:`Vector2i<class_Vector2i>` **get_cell_atlas_coords**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_get_cell_atlas_coords>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:578
+msgid "Returns the tile atlas coordinates ID of the cell at coordinates ``coords``. Returns ``Vector2i(-1, -1)`` if the cell does not exist."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:588
+msgid ":ref:`int<class_int>` **get_cell_source_id**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_get_cell_source_id>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:590
+msgid "Returns the tile source ID of the cell at coordinates ``coords``. Returns ``-1`` if the cell does not exist."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:600
+msgid ":ref:`TileData<class_TileData>` **get_cell_tile_data**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_get_cell_tile_data>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:602
+msgid "Returns the :ref:`TileData<class_TileData>` object associated with the given cell, or ``null`` if the cell does not exist or is not a :ref:`TileSetAtlasSource<class_TileSetAtlasSource>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:622
+msgid ":ref:`Vector2i<class_Vector2i>` **get_coords_for_body_rid**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_get_coords_for_body_rid>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:624
+msgid "Returns the coordinates of the physics quadrant (see :ref:`physics_quadrant_size<class_TileMapLayer_property_physics_quadrant_size>`) for given physics body :ref:`RID<class_RID>`. Such an :ref:`RID<class_RID>` can be retrieved from :ref:`KinematicCollision2D.get_collider_rid()<class_KinematicCollision2D_method_get_collider_rid>`, when colliding with a tile."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:626
+msgid "\\ **Note:** Higher values of :ref:`physics_quadrant_size<class_TileMapLayer_property_physics_quadrant_size>` will make this function less precise. To get the exact cell coordinates, you need to set :ref:`physics_quadrant_size<class_TileMapLayer_property_physics_quadrant_size>` to ``1``, which disables physics chunking."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:636
+msgid ":ref:`RID<class_RID>` **get_navigation_map**\\ (\\ ) |const| :ref:`🔗<class_TileMapLayer_method_get_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:638
+msgid "Returns the :ref:`RID<class_RID>` of the :ref:`NavigationServer2D<class_NavigationServer2D>` navigation used by this **TileMapLayer**."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:640
+msgid "By default this returns the default :ref:`World2D<class_World2D>` navigation map, unless a custom map was provided using :ref:`set_navigation_map()<class_TileMapLayer_method_set_navigation_map>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:650
+msgid ":ref:`Vector2i<class_Vector2i>` **get_neighbor_cell**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`, neighbor\\: :ref:`CellNeighbor<enum_TileSet_CellNeighbor>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_get_neighbor_cell>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:652
+msgid "Returns the neighboring cell to the one at coordinates ``coords``, identified by the ``neighbor`` direction. This method takes into account the different layouts a TileMap can take."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:662
+msgid ":ref:`TileMapPattern<class_TileMapPattern>` **get_pattern**\\ (\\ coords_array\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\]\\ ) :ref:`🔗<class_TileMapLayer_method_get_pattern>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:664
+msgid "Creates and returns a new :ref:`TileMapPattern<class_TileMapPattern>` from the given array of cells. See also :ref:`set_pattern()<class_TileMapLayer_method_set_pattern>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:674
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\] **get_surrounding_cells**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) :ref:`🔗<class_TileMapLayer_method_get_surrounding_cells>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:676
+msgid "Returns the list of all neighboring cells to the one at ``coords``. Any neighboring cell is one that is touching edges, so for a square cell 4 cells would be returned, for a hexagon 6 cells are returned."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:686
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\] **get_used_cells**\\ (\\ ) |const| :ref:`🔗<class_TileMapLayer_method_get_used_cells>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:688
+msgid "Returns a :ref:`Vector2i<class_Vector2i>` array with the positions of all cells containing a tile. A cell is considered empty if its source identifier equals ``-1``, its atlas coordinate identifier is ``Vector2(-1, -1)`` and its alternative identifier is ``-1``."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:698
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\] **get_used_cells_by_id**\\ (\\ source_id\\: :ref:`int<class_int>` = -1, atlas_coords\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(-1, -1), alternative_tile\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_TileMapLayer_method_get_used_cells_by_id>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:700
+msgid "Returns a :ref:`Vector2i<class_Vector2i>` array with the positions of all cells containing a tile. Tiles may be filtered according to their source (``source_id``), their atlas coordinates (``atlas_coords``), or alternative id (``alternative_tile``)."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:702
+msgid "If a parameter has its value set to the default one, this parameter is not used to filter a cell. Thus, if all parameters have their respective default values, this method returns the same result as :ref:`get_used_cells()<class_TileMapLayer_method_get_used_cells>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:704
+msgid "A cell is considered empty if its source identifier equals ``-1``, its atlas coordinate identifier is ``Vector2(-1, -1)`` and its alternative identifier is ``-1``."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:714
+msgid ":ref:`Rect2i<class_Rect2i>` **get_used_rect**\\ (\\ ) |const| :ref:`🔗<class_TileMapLayer_method_get_used_rect>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:716
+msgid "Returns a rectangle enclosing the used (non-empty) tiles of the map."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:726
+msgid ":ref:`bool<class_bool>` **has_body_rid**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_has_body_rid>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:728
+msgid "Returns whether the provided ``body`` :ref:`RID<class_RID>` belongs to one of this **TileMapLayer**'s cells."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:738
+msgid ":ref:`bool<class_bool>` **is_cell_flipped_h**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_is_cell_flipped_h>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:740
+msgid "Returns ``true`` if the cell at coordinates ``coords`` is flipped horizontally. The result is valid only for atlas sources."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:750
+msgid ":ref:`bool<class_bool>` **is_cell_flipped_v**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_is_cell_flipped_v>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:752
+msgid "Returns ``true`` if the cell at coordinates ``coords`` is flipped vertically. The result is valid only for atlas sources."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:762
+msgid ":ref:`bool<class_bool>` **is_cell_transposed**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_is_cell_transposed>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:764
+msgid "Returns ``true`` if the cell at coordinates ``coords`` is transposed. The result is valid only for atlas sources."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:774
+msgid ":ref:`Vector2i<class_Vector2i>` **local_to_map**\\ (\\ local_position\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_local_to_map>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:776
+msgid "Returns the map coordinates of the cell containing the given ``local_position``. If ``local_position`` is in global coordinates, consider using :ref:`Node2D.to_local()<class_Node2D_method_to_local>` before passing it to this method. See also :ref:`map_to_local()<class_TileMapLayer_method_map_to_local>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:786
+msgid ":ref:`Vector2i<class_Vector2i>` **map_pattern**\\ (\\ position_in_tilemap\\: :ref:`Vector2i<class_Vector2i>`, coords_in_pattern\\: :ref:`Vector2i<class_Vector2i>`, pattern\\: :ref:`TileMapPattern<class_TileMapPattern>`\\ ) :ref:`🔗<class_TileMapLayer_method_map_pattern>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:788
+msgid "Returns for the given coordinates ``coords_in_pattern`` in a :ref:`TileMapPattern<class_TileMapPattern>` the corresponding cell coordinates if the pattern was pasted at the ``position_in_tilemap`` coordinates (see :ref:`set_pattern()<class_TileMapLayer_method_set_pattern>`). This mapping is required as in half-offset tile shapes, the mapping might not work by calculating ``position_in_tile_map + coords_in_pattern``."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:798
+msgid ":ref:`Vector2<class_Vector2>` **map_to_local**\\ (\\ map_position\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TileMapLayer_method_map_to_local>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:800
+msgid "Returns the centered position of a cell in the **TileMapLayer**'s local coordinate space. To convert the returned value into global coordinates, use :ref:`Node2D.to_global()<class_Node2D_method_to_global>`. See also :ref:`local_to_map()<class_TileMapLayer_method_local_to_map>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:802
+msgid "\\ **Note:** This may not correspond to the visual position of the tile, i.e. it ignores the :ref:`TileData.texture_origin<class_TileData_property_texture_origin>` property of individual tiles."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:812
+msgid "|void| **notify_runtime_tile_data_update**\\ (\\ ) :ref:`🔗<class_TileMapLayer_method_notify_runtime_tile_data_update>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:814
+msgid "Notifies the **TileMapLayer** node that calls to :ref:`_use_tile_data_runtime_update()<class_TileMapLayer_private_method__use_tile_data_runtime_update>` or :ref:`_tile_data_runtime_update()<class_TileMapLayer_private_method__tile_data_runtime_update>` will lead to different results. This will thus trigger a **TileMapLayer** update."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:816
+msgid "\\ **Warning:** Updating the **TileMapLayer** is computationally expensive and may impact performance. Try to limit the number of calls to this function to avoid unnecessary update."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:818
+msgid "\\ **Note:** This does not trigger a direct update of the **TileMapLayer**, the update will be done at the end of the frame as usual (unless you call :ref:`update_internals()<class_TileMapLayer_method_update_internals>`)."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:828
+msgid "|void| **set_cell**\\ (\\ coords\\: :ref:`Vector2i<class_Vector2i>`, source_id\\: :ref:`int<class_int>` = -1, atlas_coords\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(-1, -1), alternative_tile\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TileMapLayer_method_set_cell>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:830
+msgid "Sets the tile identifiers for the cell at coordinates ``coords``. Each tile of the :ref:`TileSet<class_TileSet>` is identified using three parts:"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:832
+msgid "The source identifier ``source_id`` identifies a :ref:`TileSetSource<class_TileSetSource>` identifier. See :ref:`TileSet.set_source_id()<class_TileSet_method_set_source_id>`,"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:834
+msgid "The atlas coordinate identifier ``atlas_coords`` identifies a tile coordinates in the atlas (if the source is a :ref:`TileSetAtlasSource<class_TileSetAtlasSource>`). For :ref:`TileSetScenesCollectionSource<class_TileSetScenesCollectionSource>` it should always be ``Vector2i(0, 0)``,"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:836
+msgid "The alternative tile identifier ``alternative_tile`` identifies a tile alternative in the atlas (if the source is a :ref:`TileSetAtlasSource<class_TileSetAtlasSource>`), and the scene for a :ref:`TileSetScenesCollectionSource<class_TileSetScenesCollectionSource>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:838
+msgid "If ``source_id`` is set to ``-1``, ``atlas_coords`` to ``Vector2i(-1, -1)``, or ``alternative_tile`` to ``-1``, the cell will be erased. An erased cell gets **all** its identifiers automatically set to their respective invalid values, namely ``-1``, ``Vector2i(-1, -1)`` and ``-1``."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:848
+msgid "|void| **set_cells_terrain_connect**\\ (\\ cells\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\], terrain_set\\: :ref:`int<class_int>`, terrain\\: :ref:`int<class_int>`, ignore_empty_terrains\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_TileMapLayer_method_set_cells_terrain_connect>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:850
+msgid "Update all the cells in the ``cells`` coordinates array so that they use the given ``terrain`` for the given ``terrain_set``. If an updated cell has the same terrain as one of its neighboring cells, this function tries to join the two. This function might update neighboring tiles if needed to create correct terrain transitions."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:852
+#: ../../classes/class_tilemaplayer.rst:868
+msgid "If ``ignore_empty_terrains`` is ``true``, empty terrains will be ignored when trying to find the best fitting tile for the given terrain constraints."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:854
+#: ../../classes/class_tilemaplayer.rst:870
+msgid "\\ **Note:** To work correctly, this method requires the **TileMapLayer**'s TileSet to have terrains set up with all required terrain combinations. Otherwise, it may produce unexpected results."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:864
+msgid "|void| **set_cells_terrain_path**\\ (\\ path\\: :ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\], terrain_set\\: :ref:`int<class_int>`, terrain\\: :ref:`int<class_int>`, ignore_empty_terrains\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_TileMapLayer_method_set_cells_terrain_path>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:866
+msgid "Update all the cells in the ``path`` coordinates array so that they use the given ``terrain`` for the given ``terrain_set``. The function will also connect two successive cell in the path with the same terrain. This function might update neighboring tiles if needed to create correct terrain transitions."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:880
+msgid "|void| **set_navigation_map**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_TileMapLayer_method_set_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:882
+msgid "Sets a custom ``map`` as a :ref:`NavigationServer2D<class_NavigationServer2D>` navigation map. If not set, uses the default :ref:`World2D<class_World2D>` navigation map instead."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:892
+msgid "|void| **set_pattern**\\ (\\ position\\: :ref:`Vector2i<class_Vector2i>`, pattern\\: :ref:`TileMapPattern<class_TileMapPattern>`\\ ) :ref:`🔗<class_TileMapLayer_method_set_pattern>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:894
+msgid "Pastes the :ref:`TileMapPattern<class_TileMapPattern>` at the given ``position`` in the tile map. See also :ref:`get_pattern()<class_TileMapLayer_method_get_pattern>`."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:904
+msgid "|void| **update_internals**\\ (\\ ) :ref:`🔗<class_TileMapLayer_method_update_internals>`"
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:906
+msgid "Triggers a direct update of the **TileMapLayer**. Usually, calling this function is not needed, as **TileMapLayer** node updates automatically when one of its properties or cells is modified."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:908
+msgid "However, for performance reasons, those updates are batched and delayed to the end of the frame. Calling this function will force the **TileMapLayer** to update right away instead."
+msgstr ""
+
+#: ../../classes/class_tilemaplayer.rst:910
+msgid "\\ **Warning:** Updating the **TileMapLayer** is computationally expensive and may impact performance. Try to limit the number of updates and how many tiles they impact."
+msgstr ""

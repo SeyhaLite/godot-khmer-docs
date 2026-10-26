@@ -1,0 +1,147 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_logger.rst:11
+msgid "Logger"
+msgstr ""
+
+#: ../../classes/class_logger.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_logger.rst:15
+msgid "Custom logger to receive messages from the internal error/warning stream."
+msgstr ""
+
+#: ../../classes/class_logger.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_logger.rst:22
+msgid "Custom logger to receive messages from the internal error/warning stream. Loggers are registered via :ref:`OS.add_logger()<class_OS_method_add_logger>`."
+msgstr ""
+
+#: ../../classes/class_logger.rst:27
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_logger.rst:29
+msgid ":doc:`Logging <../tutorials/scripting/logging>`"
+msgstr ""
+
+#: ../../classes/class_logger.rst:34
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_logger.rst:40
+#: ../../classes/class_logger.rst:42
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_logger.rst:40
+msgid ":ref:`_log_error<class_Logger_private_method__log_error>`\\ (\\ function\\: :ref:`String<class_String>`, file\\: :ref:`String<class_String>`, line\\: :ref:`int<class_int>`, code\\: :ref:`String<class_String>`, rationale\\: :ref:`String<class_String>`, editor_notify\\: :ref:`bool<class_bool>`, error_type\\: :ref:`int<class_int>`, script_backtraces\\: :ref:`Array<class_Array>`\\[:ref:`ScriptBacktrace<class_ScriptBacktrace>`\\]\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_logger.rst:42
+msgid ":ref:`_log_message<class_Logger_private_method__log_message>`\\ (\\ message\\: :ref:`String<class_String>`, error\\: :ref:`bool<class_bool>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_logger.rst:52
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_logger.rst:58
+msgid "enum **ErrorType**: :ref:`🔗<enum_Logger_ErrorType>`"
+msgstr ""
+
+#: ../../classes/class_logger.rst:64
+msgid ":ref:`ErrorType<enum_Logger_ErrorType>` **ERROR_TYPE_ERROR** = ``0``"
+msgstr ""
+
+#: ../../classes/class_logger.rst:66
+msgid "The message received is an error."
+msgstr ""
+
+#: ../../classes/class_logger.rst:72
+msgid ":ref:`ErrorType<enum_Logger_ErrorType>` **ERROR_TYPE_WARNING** = ``1``"
+msgstr ""
+
+#: ../../classes/class_logger.rst:74
+msgid "The message received is a warning."
+msgstr ""
+
+#: ../../classes/class_logger.rst:80
+msgid ":ref:`ErrorType<enum_Logger_ErrorType>` **ERROR_TYPE_SCRIPT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_logger.rst:82
+msgid "The message received is a script error."
+msgstr ""
+
+#: ../../classes/class_logger.rst:88
+msgid ":ref:`ErrorType<enum_Logger_ErrorType>` **ERROR_TYPE_SHADER** = ``3``"
+msgstr ""
+
+#: ../../classes/class_logger.rst:90
+msgid "The message received is a shader error."
+msgstr ""
+
+#: ../../classes/class_logger.rst:99
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_logger.rst:105
+msgid "|void| **_log_error**\\ (\\ function\\: :ref:`String<class_String>`, file\\: :ref:`String<class_String>`, line\\: :ref:`int<class_int>`, code\\: :ref:`String<class_String>`, rationale\\: :ref:`String<class_String>`, editor_notify\\: :ref:`bool<class_bool>`, error_type\\: :ref:`int<class_int>`, script_backtraces\\: :ref:`Array<class_Array>`\\[:ref:`ScriptBacktrace<class_ScriptBacktrace>`\\]\\ ) |virtual| :ref:`🔗<class_Logger_private_method__log_error>`"
+msgstr ""
+
+#: ../../classes/class_logger.rst:107
+msgid "Called when an error is logged. The error provides the ``function``, ``file``, and ``line`` that it originated from, as well as either the ``code`` that generated the error or a ``rationale``."
+msgstr ""
+
+#: ../../classes/class_logger.rst:109
+msgid "The type of error provided by ``error_type`` is described in the :ref:`ErrorType<enum_Logger_ErrorType>` enumeration."
+msgstr ""
+
+#: ../../classes/class_logger.rst:111
+msgid "Additionally, ``script_backtraces`` provides backtraces for each of the script languages. These will only contain stack frames in editor builds and debug builds by default. To enable them for release builds as well, you need to enable :ref:`ProjectSettings.debug/settings/gdscript/always_track_call_stacks<class_ProjectSettings_property_debug/settings/gdscript/always_track_call_stacks>`."
+msgstr ""
+
+#: ../../classes/class_logger.rst:113
+#: ../../classes/class_logger.rst:131
+msgid "\\ **Warning:** This method will be called from threads other than the main thread, possibly at the same time, so you will need to have some kind of thread-safety in your implementation of it, like a :ref:`Mutex<class_Mutex>`."
+msgstr ""
+
+#: ../../classes/class_logger.rst:115
+msgid "\\ **Note:** ``script_backtraces`` will not contain any captured variables, due to its prohibitively high cost. To get those, you will need to capture the backtraces yourself, from within the **Logger** virtual methods, using :ref:`Engine.capture_script_backtraces()<class_Engine_method_capture_script_backtraces>`."
+msgstr ""
+
+#: ../../classes/class_logger.rst:117
+msgid "\\ **Note:** Logging errors from this method using functions like :ref:`@GlobalScope.push_error()<class_@GlobalScope_method_push_error>` or :ref:`@GlobalScope.push_warning()<class_@GlobalScope_method_push_warning>` is not supported, as it could cause infinite recursion. These errors will only show up in the console output."
+msgstr ""
+
+#: ../../classes/class_logger.rst:127
+msgid "|void| **_log_message**\\ (\\ message\\: :ref:`String<class_String>`, error\\: :ref:`bool<class_bool>`\\ ) |virtual| :ref:`🔗<class_Logger_private_method__log_message>`"
+msgstr ""
+
+#: ../../classes/class_logger.rst:129
+msgid "Called when a message is logged. If ``error`` is ``true``, then this message was meant to be sent to ``stderr``."
+msgstr ""
+
+#: ../../classes/class_logger.rst:133
+msgid "\\ **Note:** Logging another message from this method using functions like :ref:`@GlobalScope.print()<class_@GlobalScope_method_print>` is not supported, as it could cause infinite recursion. These messages will only show up in the console output."
+msgstr ""

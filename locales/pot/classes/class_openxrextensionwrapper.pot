@@ -1,0 +1,778 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_openxrextensionwrapper.rst:11
+msgid "OpenXRExtensionWrapper"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:15
+msgid "**Inherited By:** :ref:`OpenXRAndroidThreadSettingsExtension<class_OpenXRAndroidThreadSettingsExtension>`, :ref:`OpenXRExtensionWrapperExtension<class_OpenXRExtensionWrapperExtension>`, :ref:`OpenXRFrameSynthesisExtension<class_OpenXRFrameSynthesisExtension>`, :ref:`OpenXRFutureExtension<class_OpenXRFutureExtension>`, :ref:`OpenXRRenderModelExtension<class_OpenXRRenderModelExtension>`, :ref:`OpenXRSpatialAnchorCapability<class_OpenXRSpatialAnchorCapability>`, :ref:`OpenXRSpatialEntityExtension<class_OpenXRSpatialEntityExtension>`, :ref:`OpenXRSpatialMarkerTrackingCapability<class_OpenXRSpatialMarkerTrackingCapability>`, :ref:`OpenXRSpatialPlaneTrackingCapability<class_OpenXRSpatialPlaneTrackingCapability>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:17
+msgid "Allows implementing OpenXR extensions with GDExtension."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:24
+msgid "**OpenXRExtensionWrapper** allows implementing OpenXR extensions with GDExtension. The extension should be registered with :ref:`register_extension_wrapper()<class_OpenXRExtensionWrapper_method_register_extension_wrapper>`."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:26
+msgid "When :ref:`OpenXRInterface<class_OpenXRInterface>` is initialized as the primary interface and any :ref:`Viewport<class_Viewport>` has :ref:`Viewport.use_xr<class_Viewport_property_use_xr>` set to ``true``, OpenXR will become involved in Godot's rendering process. If :ref:`ProjectSettings.rendering/driver/threads/thread_model<class_ProjectSettings_property_rendering/driver/threads/thread_model>` is set to \"Separate\", Godot's renderer will run on its own thread, and special care must be taken in all **OpenXRExtensionWrapper**\\ s in order to prevent crashes or unexpected behavior. Some virtual methods will be called on the render thread, and any data they access should not be directly written to on the main thread. This is to prevent two potential issues:"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:28
+msgid "Changes intended for the next frame, taking effect on the current frame. When using the \"Separate\" thread model, the main thread will immediately start working on the next frame while the render thread may still be rendering the current frame. If the main thread changes anything used by the render thread directly, the change could end up being used one frame earlier than intended."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:30
+msgid "Reading and writing to the same data at the same time from different threads can lead to the render thread using data in an invalid state."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:32
+msgid "In most cases, the solution is to use :ref:`RenderingServer.call_on_render_thread()<class_RenderingServer_method_call_on_render_thread>` to schedule :ref:`Callable<class_Callable>`\\ s to write to any data used on the render thread. When using the \"Separate\" thread model, these :ref:`Callable<class_Callable>`\\ s will run after the renderer finishes the current frame and before it starts rendering the next frame. When not using this mode, they'll run immediately, so it's recommended to always use :ref:`RenderingServer.call_on_render_thread()<class_RenderingServer_method_call_on_render_thread>` in these cases, which will allow your code to do the right thing regardless of the thread model."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:34
+msgid "Any virtual methods that run on the render thread will be noted below."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:39
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:45
+#: ../../classes/class_openxrextensionwrapper.rst:47
+#: ../../classes/class_openxrextensionwrapper.rst:49
+#: ../../classes/class_openxrextensionwrapper.rst:107
+#: ../../classes/class_openxrextensionwrapper.rst:109
+#: ../../classes/class_openxrextensionwrapper.rst:111
+#: ../../classes/class_openxrextensionwrapper.rst:113
+#: ../../classes/class_openxrextensionwrapper.rst:115
+#: ../../classes/class_openxrextensionwrapper.rst:117
+#: ../../classes/class_openxrextensionwrapper.rst:119
+#: ../../classes/class_openxrextensionwrapper.rst:121
+#: ../../classes/class_openxrextensionwrapper.rst:123
+#: ../../classes/class_openxrextensionwrapper.rst:125
+#: ../../classes/class_openxrextensionwrapper.rst:127
+#: ../../classes/class_openxrextensionwrapper.rst:129
+#: ../../classes/class_openxrextensionwrapper.rst:131
+#: ../../classes/class_openxrextensionwrapper.rst:133
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:45
+msgid ":ref:`_get_composition_layer<class_OpenXRExtensionWrapper_private_method__get_composition_layer>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:47
+msgid ":ref:`_get_composition_layer_count<class_OpenXRExtensionWrapper_private_method__get_composition_layer_count>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:49
+msgid ":ref:`_get_composition_layer_order<class_OpenXRExtensionWrapper_private_method__get_composition_layer_order>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:51
+#: ../../classes/class_openxrextensionwrapper.rst:57
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:51
+msgid ":ref:`_get_requested_extensions<class_OpenXRExtensionWrapper_private_method__get_requested_extensions>`\\ (\\ xr_version\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:53
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:53
+msgid ":ref:`_get_suggested_tracker_names<class_OpenXRExtensionWrapper_private_method__get_suggested_tracker_names>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:55
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\]"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:55
+msgid ":ref:`_get_viewport_composition_layer_extension_properties<class_OpenXRExtensionWrapper_private_method__get_viewport_composition_layer_extension_properties>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:57
+msgid ":ref:`_get_viewport_composition_layer_extension_property_defaults<class_OpenXRExtensionWrapper_private_method__get_viewport_composition_layer_extension_property_defaults>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:59
+#: ../../classes/class_openxrextensionwrapper.rst:63
+#: ../../classes/class_openxrextensionwrapper.rst:65
+#: ../../classes/class_openxrextensionwrapper.rst:67
+#: ../../classes/class_openxrextensionwrapper.rst:69
+#: ../../classes/class_openxrextensionwrapper.rst:71
+#: ../../classes/class_openxrextensionwrapper.rst:73
+#: ../../classes/class_openxrextensionwrapper.rst:75
+#: ../../classes/class_openxrextensionwrapper.rst:77
+#: ../../classes/class_openxrextensionwrapper.rst:79
+#: ../../classes/class_openxrextensionwrapper.rst:81
+#: ../../classes/class_openxrextensionwrapper.rst:83
+#: ../../classes/class_openxrextensionwrapper.rst:85
+#: ../../classes/class_openxrextensionwrapper.rst:87
+#: ../../classes/class_openxrextensionwrapper.rst:89
+#: ../../classes/class_openxrextensionwrapper.rst:91
+#: ../../classes/class_openxrextensionwrapper.rst:93
+#: ../../classes/class_openxrextensionwrapper.rst:95
+#: ../../classes/class_openxrextensionwrapper.rst:97
+#: ../../classes/class_openxrextensionwrapper.rst:99
+#: ../../classes/class_openxrextensionwrapper.rst:101
+#: ../../classes/class_openxrextensionwrapper.rst:103
+#: ../../classes/class_openxrextensionwrapper.rst:105
+#: ../../classes/class_openxrextensionwrapper.rst:137
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:59
+msgid ":ref:`_on_before_instance_created<class_OpenXRExtensionWrapper_private_method__on_before_instance_created>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:61
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:61
+msgid ":ref:`_on_event_polled<class_OpenXRExtensionWrapper_private_method__on_event_polled>`\\ (\\ event\\: ``const void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:63
+msgid ":ref:`_on_instance_created<class_OpenXRExtensionWrapper_private_method__on_instance_created>`\\ (\\ instance\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:65
+msgid ":ref:`_on_instance_destroyed<class_OpenXRExtensionWrapper_private_method__on_instance_destroyed>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:67
+msgid ":ref:`_on_main_swapchains_created<class_OpenXRExtensionWrapper_private_method__on_main_swapchains_created>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:69
+msgid ":ref:`_on_post_draw_viewport<class_OpenXRExtensionWrapper_private_method__on_post_draw_viewport>`\\ (\\ viewport\\: :ref:`RID<class_RID>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:71
+msgid ":ref:`_on_pre_draw_viewport<class_OpenXRExtensionWrapper_private_method__on_pre_draw_viewport>`\\ (\\ viewport\\: :ref:`RID<class_RID>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:73
+msgid ":ref:`_on_pre_render<class_OpenXRExtensionWrapper_private_method__on_pre_render>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:75
+msgid ":ref:`_on_process<class_OpenXRExtensionWrapper_private_method__on_process>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:77
+msgid ":ref:`_on_register_metadata<class_OpenXRExtensionWrapper_private_method__on_register_metadata>`\\ (\\ interaction_profile_metadata\\: :ref:`OpenXRInteractionProfileMetadata<class_OpenXRInteractionProfileMetadata>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:79
+msgid ":ref:`_on_session_created<class_OpenXRExtensionWrapper_private_method__on_session_created>`\\ (\\ session\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:81
+msgid ":ref:`_on_session_destroyed<class_OpenXRExtensionWrapper_private_method__on_session_destroyed>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:83
+msgid ":ref:`_on_state_exiting<class_OpenXRExtensionWrapper_private_method__on_state_exiting>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:85
+msgid ":ref:`_on_state_focused<class_OpenXRExtensionWrapper_private_method__on_state_focused>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:87
+msgid ":ref:`_on_state_idle<class_OpenXRExtensionWrapper_private_method__on_state_idle>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:89
+msgid ":ref:`_on_state_loss_pending<class_OpenXRExtensionWrapper_private_method__on_state_loss_pending>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:91
+msgid ":ref:`_on_state_ready<class_OpenXRExtensionWrapper_private_method__on_state_ready>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:93
+msgid ":ref:`_on_state_stopping<class_OpenXRExtensionWrapper_private_method__on_state_stopping>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:95
+msgid ":ref:`_on_state_synchronized<class_OpenXRExtensionWrapper_private_method__on_state_synchronized>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:97
+msgid ":ref:`_on_state_visible<class_OpenXRExtensionWrapper_private_method__on_state_visible>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:99
+msgid ":ref:`_on_sync_actions<class_OpenXRExtensionWrapper_private_method__on_sync_actions>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:101
+msgid ":ref:`_on_viewport_composition_layer_destroyed<class_OpenXRExtensionWrapper_private_method__on_viewport_composition_layer_destroyed>`\\ (\\ layer\\: ``const void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:103
+msgid ":ref:`_prepare_view_configuration<class_OpenXRExtensionWrapper_private_method__prepare_view_configuration>`\\ (\\ view_count\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:105
+msgid ":ref:`_print_view_configuration_info<class_OpenXRExtensionWrapper_private_method__print_view_configuration_info>`\\ (\\ view\\: :ref:`int<class_int>`\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:107
+msgid ":ref:`_set_android_surface_swapchain_create_info_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_android_surface_swapchain_create_info_and_get_next_pointer>`\\ (\\ property_values\\: :ref:`Dictionary<class_Dictionary>`, next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:109
+msgid ":ref:`_set_frame_end_info_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_frame_end_info_and_get_next_pointer>`\\ (\\ next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:111
+msgid ":ref:`_set_frame_wait_info_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_frame_wait_info_and_get_next_pointer>`\\ (\\ next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:113
+msgid ":ref:`_set_hand_joint_locations_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_hand_joint_locations_and_get_next_pointer>`\\ (\\ hand_index\\: :ref:`int<class_int>`, next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:115
+msgid ":ref:`_set_instance_create_info_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_instance_create_info_and_get_next_pointer>`\\ (\\ xr_version\\: :ref:`int<class_int>`, next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:117
+msgid ":ref:`_set_projection_layer_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_projection_layer_and_get_next_pointer>`\\ (\\ next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:119
+msgid ":ref:`_set_projection_views_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_projection_views_and_get_next_pointer>`\\ (\\ view_index\\: :ref:`int<class_int>`, next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:121
+msgid ":ref:`_set_reference_space_create_info_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_reference_space_create_info_and_get_next_pointer>`\\ (\\ reference_space_type\\: :ref:`int<class_int>`, next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:123
+msgid ":ref:`_set_session_create_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_session_create_and_get_next_pointer>`\\ (\\ next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:125
+msgid ":ref:`_set_swapchain_create_info_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_swapchain_create_info_and_get_next_pointer>`\\ (\\ next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:127
+msgid ":ref:`_set_system_properties_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_system_properties_and_get_next_pointer>`\\ (\\ next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:129
+msgid ":ref:`_set_view_configuration_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_view_configuration_and_get_next_pointer>`\\ (\\ view\\: :ref:`int<class_int>`, next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:131
+msgid ":ref:`_set_view_locate_info_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_view_locate_info_and_get_next_pointer>`\\ (\\ next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:133
+msgid ":ref:`_set_viewport_composition_layer_and_get_next_pointer<class_OpenXRExtensionWrapper_private_method__set_viewport_composition_layer_and_get_next_pointer>`\\ (\\ layer\\: ``const void*``, property_values\\: :ref:`Dictionary<class_Dictionary>`, next_pointer\\: ``void*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:135
+msgid ":ref:`OpenXRAPIExtension<class_OpenXRAPIExtension>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:135
+msgid ":ref:`get_openxr_api<class_OpenXRExtensionWrapper_method_get_openxr_api>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:137
+msgid ":ref:`register_extension_wrapper<class_OpenXRExtensionWrapper_method_register_extension_wrapper>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:147
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:153
+msgid ":ref:`int<class_int>` **_get_composition_layer**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__get_composition_layer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:155
+msgid "Returns a pointer to an ``XrCompositionLayerBaseHeader`` struct to provide the given composition layer."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:157
+#: ../../classes/class_openxrextensionwrapper.rst:173
+#: ../../classes/class_openxrextensionwrapper.rst:189
+msgid "This will only be called if the extension previously registered itself with :ref:`OpenXRAPIExtension.register_composition_layer_provider()<class_OpenXRAPIExtension_method_register_composition_layer_provider>`."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:159
+#: ../../classes/class_openxrextensionwrapper.rst:175
+#: ../../classes/class_openxrextensionwrapper.rst:191
+#: ../../classes/class_openxrextensionwrapper.rst:589
+#: ../../classes/class_openxrextensionwrapper.rst:657
+#: ../../classes/class_openxrextensionwrapper.rst:733
+#: ../../classes/class_openxrextensionwrapper.rst:751
+msgid "\\ **Note:** This virtual method will be called on the render thread. Additionally, the data it returns will be used shortly after this method is called, so it needs to remain valid until the next time :ref:`_on_pre_render()<class_OpenXRExtensionWrapper_private_method__on_pre_render>` runs."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:169
+msgid ":ref:`int<class_int>` **_get_composition_layer_count**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__get_composition_layer_count>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:171
+msgid "Returns the number of composition layers this extension wrapper provides via :ref:`_get_composition_layer()<class_OpenXRExtensionWrapper_private_method__get_composition_layer>`."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:185
+msgid ":ref:`int<class_int>` **_get_composition_layer_order**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__get_composition_layer_order>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:187
+msgid "Returns an integer that will be used to sort the given composition layer provided via :ref:`_get_composition_layer()<class_OpenXRExtensionWrapper_private_method__get_composition_layer>`. Lower numbers will move the layer to the front of the list, and higher numbers to the end. The default projection layer has an order of ``0``, so layers provided by this method should probably be above or below (but not exactly) ``0``."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:201
+msgid ":ref:`Dictionary<class_Dictionary>` **_get_requested_extensions**\\ (\\ xr_version\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__get_requested_extensions>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:203
+msgid "Returns a :ref:`Dictionary<class_Dictionary>` of OpenXR extensions related to this extension. ``xr_version`` specifies the OpenXR version we're instantiating. This will be zero if the editor requests this list to flag supported features. The :ref:`Dictionary<class_Dictionary>` should contain the name of the extension, mapped to a ``bool *`` cast to an integer:"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:205
+msgid "If the ``bool *`` is a ``nullptr`` this extension is mandatory."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:207
+msgid "If the ``bool *`` points to a boolean, the boolean will be updated to ``true`` if the extension is enabled."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:217
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **_get_suggested_tracker_names**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__get_suggested_tracker_names>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:219
+msgid "Returns a :ref:`PackedStringArray<class_PackedStringArray>` of positional tracker names that are used within the extension wrapper."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:229
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\] **_get_viewport_composition_layer_extension_properties**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__get_viewport_composition_layer_extension_properties>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:231
+msgid "Gets an array of :ref:`Dictionary<class_Dictionary>`\\ s that represent properties, just like :ref:`Object._get_property_list()<class_Object_private_method__get_property_list>`, that will be added to :ref:`OpenXRCompositionLayer<class_OpenXRCompositionLayer>` nodes."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:233
+#: ../../classes/class_openxrextensionwrapper.rst:313
+#: ../../classes/class_openxrextensionwrapper.rst:329
+#: ../../classes/class_openxrextensionwrapper.rst:343
+#: ../../classes/class_openxrextensionwrapper.rst:357
+#: ../../classes/class_openxrextensionwrapper.rst:573
+#: ../../classes/class_openxrextensionwrapper.rst:605
+msgid "\\ **Note:** This virtual method will be called on the render thread."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:243
+msgid ":ref:`Dictionary<class_Dictionary>` **_get_viewport_composition_layer_extension_property_defaults**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__get_viewport_composition_layer_extension_property_defaults>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:245
+msgid "Gets a :ref:`Dictionary<class_Dictionary>` containing the default values for the properties returned by :ref:`_get_viewport_composition_layer_extension_properties()<class_OpenXRExtensionWrapper_private_method__get_viewport_composition_layer_extension_properties>`."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:255
+msgid "|void| **_on_before_instance_created**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_before_instance_created>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:257
+msgid "Called before the OpenXR instance is created."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:259
+#: ../../classes/class_openxrextensionwrapper.rst:285
+#: ../../classes/class_openxrextensionwrapper.rst:397
+msgid "\\ **Note:** This virtual method will be called on the main thread, however, it will be called *before* OpenXR becomes involved in rendering, so it is safe to write to data that will be used by the render thread."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:269
+msgid ":ref:`bool<class_bool>` **_on_event_polled**\\ (\\ event\\: ``const void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_event_polled>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:271
+msgid "Called when there is an OpenXR event to process. When implementing, return ``true`` if the event was handled, return ``false`` otherwise."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:281
+msgid "|void| **_on_instance_created**\\ (\\ instance\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_instance_created>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:283
+msgid "Called right after the OpenXR instance is created."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:295
+msgid "|void| **_on_instance_destroyed**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_instance_destroyed>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:297
+msgid "Called right before the OpenXR instance is destroyed."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:299
+#: ../../classes/class_openxrextensionwrapper.rst:411
+msgid "\\ **Note:** This virtual method will be called on the main thread, however, it will be called *after* OpenXR is done being involved in rendering, so it is safe to write to data that was used by the render thread."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:309
+msgid "|void| **_on_main_swapchains_created**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_main_swapchains_created>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:311
+msgid "Called right after the main swapchains are (re)created."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:323
+msgid "|void| **_on_post_draw_viewport**\\ (\\ viewport\\: :ref:`RID<class_RID>`\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_post_draw_viewport>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:325
+msgid "Called right after the given viewport is rendered."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:327
+msgid "\\ **Note:** The draw commands might only be queued at this point, not executed."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:339
+msgid "|void| **_on_pre_draw_viewport**\\ (\\ viewport\\: :ref:`RID<class_RID>`\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_pre_draw_viewport>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:341
+msgid "Called right before the given viewport is rendered."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:353
+msgid "|void| **_on_pre_render**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_pre_render>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:355
+msgid "Called right before the XR viewports begin their rendering step."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:367
+msgid "|void| **_on_process**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_process>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:369
+msgid "Called as part of the OpenXR process handling. This happens right before general and physics processing steps of the main loop. During this step controller data is queried and made available to game logic."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:379
+msgid "|void| **_on_register_metadata**\\ (\\ interaction_profile_metadata\\: :ref:`OpenXRInteractionProfileMetadata<class_OpenXRInteractionProfileMetadata>`\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_register_metadata>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:381
+msgid "Allows extensions to register additional controller metadata. This function is called even when the OpenXR API is not constructed as the metadata needs to be available to the editor."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:383
+msgid "Extensions should also provide metadata regardless of whether they are supported on the host system. The controller data is used to setup action maps for users who may have access to the relevant hardware."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:393
+msgid "|void| **_on_session_created**\\ (\\ session\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_session_created>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:395
+msgid "Called right after the OpenXR session is created."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:407
+msgid "|void| **_on_session_destroyed**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_session_destroyed>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:409
+msgid "Called right before the OpenXR session is destroyed."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:421
+msgid "|void| **_on_state_exiting**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_state_exiting>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:423
+msgid "Called when the OpenXR session state is changed to exiting."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:433
+msgid "|void| **_on_state_focused**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_state_focused>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:435
+msgid "Called when the OpenXR session state is changed to focused. This state is the active state when the game runs."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:445
+msgid "|void| **_on_state_idle**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_state_idle>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:447
+msgid "Called when the OpenXR session state is changed to idle."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:457
+msgid "|void| **_on_state_loss_pending**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_state_loss_pending>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:459
+msgid "Called when the OpenXR session state is changed to loss pending."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:469
+msgid "|void| **_on_state_ready**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_state_ready>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:471
+msgid "Called when the OpenXR session state is changed to ready. This means OpenXR is ready to set up the session."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:481
+msgid "|void| **_on_state_stopping**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_state_stopping>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:483
+msgid "Called when the OpenXR session state is changed to stopping."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:493
+msgid "|void| **_on_state_synchronized**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_state_synchronized>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:495
+msgid "Called when the OpenXR session state is changed to synchronized. OpenXR also returns to this state when the application loses focus."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:505
+msgid "|void| **_on_state_visible**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_state_visible>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:507
+msgid "Called when the OpenXR session state is changed to visible. This means OpenXR is now ready to receive frames."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:517
+msgid "|void| **_on_sync_actions**\\ (\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_sync_actions>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:519
+msgid "Called when OpenXR has performed its action sync."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:529
+msgid "|void| **_on_viewport_composition_layer_destroyed**\\ (\\ layer\\: ``const void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__on_viewport_composition_layer_destroyed>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:531
+msgid "Called when a composition layer created via :ref:`OpenXRCompositionLayer<class_OpenXRCompositionLayer>` is destroyed."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:533
+#: ../../classes/class_openxrextensionwrapper.rst:749
+msgid "\\ ``layer`` is a pointer to an ``XrCompositionLayerBaseHeader`` struct."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:543
+msgid "|void| **_prepare_view_configuration**\\ (\\ view_count\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__prepare_view_configuration>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:545
+msgid "Called before :ref:`_set_view_configuration_and_get_next_pointer()<class_OpenXRExtensionWrapper_private_method__set_view_configuration_and_get_next_pointer>` to allow the extension to reserve data for the given number of views."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:555
+msgid "|void| **_print_view_configuration_info**\\ (\\ view\\: :ref:`int<class_int>`\\ ) |virtual| |const| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__print_view_configuration_info>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:557
+msgid "Called to allow an extension to print additional information about its view configuration, if applicable. This will only be called if verbose output is enabled."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:567
+msgid ":ref:`int<class_int>` **_set_android_surface_swapchain_create_info_and_get_next_pointer**\\ (\\ property_values\\: :ref:`Dictionary<class_Dictionary>`, next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_android_surface_swapchain_create_info_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:569
+msgid "Add additional data structures to Android surface swapchains created by :ref:`OpenXRCompositionLayer<class_OpenXRCompositionLayer>`."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:571
+#: ../../classes/class_openxrextensionwrapper.rst:747
+msgid "\\ ``property_values`` contains the values of the properties returned by :ref:`_get_viewport_composition_layer_extension_properties()<class_OpenXRExtensionWrapper_private_method__get_viewport_composition_layer_extension_properties>`."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:583
+msgid ":ref:`int<class_int>` **_set_frame_end_info_and_get_next_pointer**\\ (\\ next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_frame_end_info_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:585
+msgid "Add additional data structures to ``XrFrameEndInfo``."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:587
+#: ../../classes/class_openxrextensionwrapper.rst:603
+#: ../../classes/class_openxrextensionwrapper.rst:731
+msgid "This will only be called if the extension previously registered itself with :ref:`OpenXRAPIExtension.register_frame_info_extension()<class_OpenXRAPIExtension_method_register_frame_info_extension>`."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:599
+msgid ":ref:`int<class_int>` **_set_frame_wait_info_and_get_next_pointer**\\ (\\ next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_frame_wait_info_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:601
+msgid "Add additional data structures to ``XrFrameWaitInfo``."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:615
+msgid ":ref:`int<class_int>` **_set_hand_joint_locations_and_get_next_pointer**\\ (\\ hand_index\\: :ref:`int<class_int>`, next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_hand_joint_locations_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:617
+msgid "Add additional data structures when each hand tracker is created."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:627
+msgid ":ref:`int<class_int>` **_set_instance_create_info_and_get_next_pointer**\\ (\\ xr_version\\: :ref:`int<class_int>`, next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_instance_create_info_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:629
+msgid "Add additional data structures when the OpenXR instance is created. ``xr_version`` specifies the OpenXR version we're instantiating."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:639
+msgid ":ref:`int<class_int>` **_set_projection_layer_and_get_next_pointer**\\ (\\ next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_projection_layer_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:641
+msgid "Adds additional data structures to ``XrCompositionLayerProjection``."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:643
+msgid "This will only be called if the extension previously registered itself with :ref:`OpenXRAPIExtension.register_projection_layer_extension()<class_OpenXRAPIExtension_method_register_projection_layer_extension>`."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:653
+msgid ":ref:`int<class_int>` **_set_projection_views_and_get_next_pointer**\\ (\\ view_index\\: :ref:`int<class_int>`, next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_projection_views_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:655
+msgid "Add additional data structures to the projection view of the given ``view_index``."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:667
+msgid ":ref:`int<class_int>` **_set_reference_space_create_info_and_get_next_pointer**\\ (\\ reference_space_type\\: :ref:`int<class_int>`, next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_reference_space_create_info_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:669
+msgid "Add additional data structures to ``XrReferenceSpaceCreateInfo``."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:679
+msgid ":ref:`int<class_int>` **_set_session_create_and_get_next_pointer**\\ (\\ next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_session_create_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:681
+msgid "Add additional data structures when the OpenXR session is created."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:691
+msgid ":ref:`int<class_int>` **_set_swapchain_create_info_and_get_next_pointer**\\ (\\ next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_swapchain_create_info_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:693
+msgid "Add additional data structures when creating OpenXR swapchains."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:703
+msgid ":ref:`int<class_int>` **_set_system_properties_and_get_next_pointer**\\ (\\ next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_system_properties_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:705
+msgid "Add additional data structures when querying OpenXR system abilities."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:715
+msgid ":ref:`int<class_int>` **_set_view_configuration_and_get_next_pointer**\\ (\\ view\\: :ref:`int<class_int>`, next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_view_configuration_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:717
+msgid "Add additional data structures when querying OpenXR view configuration."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:727
+msgid ":ref:`int<class_int>` **_set_view_locate_info_and_get_next_pointer**\\ (\\ next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_view_locate_info_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:729
+msgid "Add additional data structures to ``XrViewLocateInfo``."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:743
+msgid ":ref:`int<class_int>` **_set_viewport_composition_layer_and_get_next_pointer**\\ (\\ layer\\: ``const void*``, property_values\\: :ref:`Dictionary<class_Dictionary>`, next_pointer\\: ``void*``\\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_viewport_composition_layer_and_get_next_pointer>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:745
+msgid "Add additional data structures to composition layers created by :ref:`OpenXRCompositionLayer<class_OpenXRCompositionLayer>`."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:761
+msgid ":ref:`OpenXRAPIExtension<class_OpenXRAPIExtension>` **get_openxr_api**\\ (\\ ) :ref:`🔗<class_OpenXRExtensionWrapper_method_get_openxr_api>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:763
+msgid "Returns the created :ref:`OpenXRAPIExtension<class_OpenXRAPIExtension>`, which can be used to access the OpenXR API."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:773
+msgid "|void| **register_extension_wrapper**\\ (\\ ) :ref:`🔗<class_OpenXRExtensionWrapper_method_register_extension_wrapper>`"
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:775
+msgid "Registers the extension. This should happen at core module initialization level."
+msgstr ""
+
+#: ../../classes/class_openxrextensionwrapper.rst:777
+msgid "\\ **Note:** This cannot be called once OpenXR has been initialized."
+msgstr ""

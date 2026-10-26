@@ -1,0 +1,285 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_mainloop.rst:11
+msgid "MainLoop"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:15
+msgid "**Inherited By:** :ref:`SceneTree<class_SceneTree>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:17
+msgid "Abstract base class for the game's main loop."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:24
+msgid "**MainLoop** is the abstract base class for a Godot project's game loop. It is inherited by :ref:`SceneTree<class_SceneTree>`, which is the default game loop implementation used in Godot projects, though it is also possible to write and use one's own **MainLoop** subclass instead of the scene tree."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:26
+msgid "Upon the application start, a **MainLoop** implementation must be provided to the OS; otherwise, the application will exit. This happens automatically (and a :ref:`SceneTree<class_SceneTree>` is created) unless a **MainLoop** :ref:`Script<class_Script>` is provided from the command line (with e.g. ``godot -s my_loop.gd``) or the :ref:`ProjectSettings.application/run/main_loop_type<class_ProjectSettings_property_application/run/main_loop_type>` project setting is overwritten."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:28
+msgid "Here is an example script implementing a simple **MainLoop**:"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:87
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:93
+#: ../../classes/class_mainloop.rst:95
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:93
+msgid ":ref:`_finalize<class_MainLoop_private_method__finalize>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:95
+msgid ":ref:`_initialize<class_MainLoop_private_method__initialize>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:97
+#: ../../classes/class_mainloop.rst:99
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:97
+msgid ":ref:`_physics_process<class_MainLoop_private_method__physics_process>`\\ (\\ delta\\: :ref:`float<class_float>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:99
+msgid ":ref:`_process<class_MainLoop_private_method__process>`\\ (\\ delta\\: :ref:`float<class_float>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:109
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:115
+msgid "**on_request_permissions_result**\\ (\\ permission\\: :ref:`String<class_String>`, granted\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_MainLoop_signal_on_request_permissions_result>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:117
+msgid "Emitted when a user responds to a permission request."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:126
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:132
+msgid "**NOTIFICATION_OS_MEMORY_WARNING** = ``2009`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_OS_MEMORY_WARNING>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:134
+msgid "Notification received from the OS when the application is exceeding its allocated memory."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:136
+msgid "Specific to the iOS platform."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:142
+msgid "**NOTIFICATION_TRANSLATION_CHANGED** = ``2010`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_TRANSLATION_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:144
+msgid "Notification received when translations may have changed. Can be triggered by the user changing the locale. Can be used to respond to language changes, for example to change the UI strings on the fly. Useful when working with the built-in translation support, like :ref:`Object.tr()<class_Object_method_tr>`."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:150
+msgid "**NOTIFICATION_WM_ABOUT** = ``2011`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_WM_ABOUT>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:152
+msgid "Notification received from the OS when a request for \"About\" information is sent."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:154
+msgid "Specific to the macOS platform."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:160
+msgid "**NOTIFICATION_CRASH** = ``2012`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_CRASH>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:162
+msgid "Notification received from Godot's crash handler when the engine is about to crash."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:164
+msgid "Implemented on desktop platforms if the crash handler is enabled."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:170
+msgid "**NOTIFICATION_OS_IME_UPDATE** = ``2013`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_OS_IME_UPDATE>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:172
+msgid "Notification received from the OS when an update of the Input Method Engine occurs (e.g. change of IME cursor position or composition string)."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:174
+msgid "Implemented on desktop and web platforms."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:180
+msgid "**NOTIFICATION_APPLICATION_RESUMED** = ``2014`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_APPLICATION_RESUMED>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:182
+msgid "Notification received from the OS when the application is resumed."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:184
+#: ../../classes/class_mainloop.rst:194
+msgid "Specific to the Android and iOS platforms."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:190
+msgid "**NOTIFICATION_APPLICATION_PAUSED** = ``2015`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_APPLICATION_PAUSED>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:192
+msgid "Notification received from the OS when the application is paused."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:196
+msgid "\\ **Note:** On iOS, you only have approximately 5 seconds to finish a task started by this signal. If you go over this allotment, iOS will kill the app instead of pausing it."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:202
+msgid "**NOTIFICATION_APPLICATION_FOCUS_IN** = ``2016`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_APPLICATION_FOCUS_IN>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:204
+msgid "Notification received from the OS when the application is focused, i.e. when changing the focus from the OS desktop or a thirdparty application to any open window of the Godot instance."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:206
+#: ../../classes/class_mainloop.rst:216
+msgid "Implemented on desktop and mobile platforms."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:212
+msgid "**NOTIFICATION_APPLICATION_FOCUS_OUT** = ``2017`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_APPLICATION_FOCUS_OUT>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:214
+msgid "Notification received from the OS when the application is defocused, i.e. when changing the focus from any open window of the Godot instance to the OS desktop or a thirdparty application."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:222
+msgid "**NOTIFICATION_TEXT_SERVER_CHANGED** = ``2018`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_TEXT_SERVER_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:224
+msgid "Notification received when text server is changed."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:230
+msgid "**NOTIFICATION_APPLICATION_PIP_MODE_ENTERED** = ``2019`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_APPLICATION_PIP_MODE_ENTERED>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:232
+msgid "Notification received when the application enters picture-in-picture mode."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:238
+msgid "**NOTIFICATION_APPLICATION_PIP_MODE_EXITED** = ``2020`` :ref:`🔗<class_MainLoop_constant_NOTIFICATION_APPLICATION_PIP_MODE_EXITED>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:240
+msgid "Notification received when the application exits picture-in-picture mode."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:249
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:255
+msgid "|void| **_finalize**\\ (\\ ) |virtual| :ref:`🔗<class_MainLoop_private_method__finalize>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:257
+msgid "Called before the program exits."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:267
+msgid "|void| **_initialize**\\ (\\ ) |virtual| :ref:`🔗<class_MainLoop_private_method__initialize>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:269
+msgid "Called once during initialization."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:279
+msgid ":ref:`bool<class_bool>` **_physics_process**\\ (\\ delta\\: :ref:`float<class_float>`\\ ) |virtual| :ref:`🔗<class_MainLoop_private_method__physics_process>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:281
+msgid "Called each physics tick. ``delta`` is the logical time between physics ticks in seconds and is equal to :ref:`Engine.time_scale<class_Engine_property_time_scale>` / :ref:`Engine.physics_ticks_per_second<class_Engine_property_physics_ticks_per_second>`. Equivalent to :ref:`Node._physics_process()<class_Node_private_method__physics_process>`."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:283
+msgid "If implemented, the method must return a boolean value. ``true`` ends the main loop, while ``false`` lets it proceed to the next step."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:285
+msgid "\\ **Note:** :ref:`_physics_process()<class_MainLoop_private_method__physics_process>` may be called up to :ref:`Engine.max_physics_steps_per_frame<class_Engine_property_max_physics_steps_per_frame>` times per (idle) frame. This step limit may be reached when the engine is suffering performance issues."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:287
+msgid "\\ **Note:** Accumulated ``delta`` may diverge from real world seconds."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:297
+msgid ":ref:`bool<class_bool>` **_process**\\ (\\ delta\\: :ref:`float<class_float>`\\ ) |virtual| :ref:`🔗<class_MainLoop_private_method__process>`"
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:299
+msgid "Called on each idle frame, prior to rendering, and after physics ticks have been processed. ``delta`` is the time between frames in seconds. Equivalent to :ref:`Node._process()<class_Node_private_method__process>`."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:301
+msgid "If implemented, the method must return a boolean value. ``true`` ends the main loop, while ``false`` lets it proceed to the next frame."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:303
+msgid "\\ **Note:** When the engine is struggling and the frame rate is lowered, ``delta`` will increase. When ``delta`` is increased, it's capped at a maximum of :ref:`Engine.time_scale<class_Engine_property_time_scale>` \\* :ref:`Engine.max_physics_steps_per_frame<class_Engine_property_max_physics_steps_per_frame>` / :ref:`Engine.physics_ticks_per_second<class_Engine_property_physics_ticks_per_second>`. As a result, accumulated ``delta`` may not represent real world time."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:305
+msgid "\\ **Note:** When ``--fixed-fps`` is enabled or the engine is running in Movie Maker mode (see :ref:`MovieWriter<class_MovieWriter>`), process ``delta`` will always be the same for every frame, regardless of how much time the frame took to render."
+msgstr ""
+
+#: ../../classes/class_mainloop.rst:307
+msgid "\\ **Note:** Frame delta may be post-processed by :ref:`OS.delta_smoothing<class_OS_property_delta_smoothing>` if this is enabled for the project."
+msgstr ""

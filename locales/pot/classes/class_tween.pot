@@ -1,0 +1,857 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_tween.rst:11
+msgid "Tween"
+msgstr ""
+
+#: ../../classes/class_tween.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:15
+msgid "Lightweight object used for general-purpose animation via script, using :ref:`Tweener<class_Tweener>`\\ s."
+msgstr ""
+
+#: ../../classes/class_tween.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_tween.rst:22
+msgid "Tweens are mostly useful for animations requiring a numerical property to be interpolated over a range of values. The name *tween* comes from *in-betweening*, an animation technique where you specify *keyframes* and the computer interpolates the frames that appear between them. Animating something with a **Tween** is called tweening."
+msgstr ""
+
+#: ../../classes/class_tween.rst:24
+msgid "\\ **Tween** is more suited than :ref:`AnimationPlayer<class_AnimationPlayer>` for animations where you don't know the final values in advance. For example, interpolating a dynamically-chosen camera zoom value is best done with a **Tween**; it would be difficult to do the same thing with an :ref:`AnimationPlayer<class_AnimationPlayer>` node. Tweens are also more light-weight than :ref:`AnimationPlayer<class_AnimationPlayer>`, so they are very much suited for simple animations or general tasks that don't require visual tweaking provided by the editor. They can be used in a \"fire-and-forget\" manner for some logic that normally would be done by code. You can e.g. make something shoot periodically by using a looped :ref:`CallbackTweener<class_CallbackTweener>` with a delay."
+msgstr ""
+
+#: ../../classes/class_tween.rst:26
+msgid "A **Tween** can be created by using either :ref:`SceneTree.create_tween()<class_SceneTree_method_create_tween>` or :ref:`Node.create_tween()<class_Node_method_create_tween>`. **Tween**\\ s created manually (i.e. by using ``Tween.new()``) are invalid and can't be used for tweening values."
+msgstr ""
+
+#: ../../classes/class_tween.rst:28
+msgid "A tween animation is created by adding :ref:`Tweener<class_Tweener>`\\ s to the **Tween** object, using :ref:`tween_property()<class_Tween_method_tween_property>`, :ref:`tween_interval()<class_Tween_method_tween_interval>`, :ref:`tween_callback()<class_Tween_method_tween_callback>`, :ref:`tween_method()<class_Tween_method_tween_method>`, :ref:`tween_subtween()<class_Tween_method_tween_subtween>`, or :ref:`tween_await()<class_Tween_method_tween_await>`:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:49
+msgid "This sequence will make the ``$Sprite`` node turn red, then shrink, before finally calling :ref:`Node.queue_free()<class_Node_method_queue_free>` to free the sprite. :ref:`Tweener<class_Tweener>`\\ s are executed one after another by default. This behavior can be changed using :ref:`parallel()<class_Tween_method_parallel>` and :ref:`set_parallel()<class_Tween_method_set_parallel>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:51
+msgid "When a :ref:`Tweener<class_Tweener>` is created with one of the ``tween_*`` methods, a chained method call can be used to tweak the properties of this :ref:`Tweener<class_Tweener>`. For example, if you want to set a different transition type in the above example, you can use :ref:`set_trans()<class_Tween_method_set_trans>`:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:72
+msgid "Most of the **Tween** methods can be chained this way too. In the following example the **Tween** is bound to the running script's node and a default transition is set for its :ref:`Tweener<class_Tweener>`\\ s:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:93
+msgid "Another interesting use for **Tween**\\ s is animating arbitrary sets of objects:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:112
+msgid "In the example above, all children of a node are moved one after another to position ``(0, 0)``."
+msgstr ""
+
+#: ../../classes/class_tween.rst:114
+msgid "You should avoid using more than one **Tween** per object's property. If two or more tweens animate one property at the same time, the last one created will take priority and assign the final value. If you want to interrupt and restart an animation, consider assigning the **Tween** to a variable:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:140
+msgid "Some :ref:`Tweener<class_Tweener>`\\ s use transitions and eases. The first accepts a :ref:`TransitionType<enum_Tween_TransitionType>` constant, and refers to the way the timing of the animation is handled (see `easings.net <https://easings.net/>`__ for some examples). The second accepts an :ref:`EaseType<enum_Tween_EaseType>` constant, and controls where the ``trans_type`` is applied to the interpolation (in the beginning, the end, or both). If you don't know which transition and easing to pick, you can try different :ref:`TransitionType<enum_Tween_TransitionType>` constants with :ref:`EASE_IN_OUT<class_Tween_constant_EASE_IN_OUT>`, and use the one that looks best."
+msgstr ""
+
+#: ../../classes/class_tween.rst:142
+msgid "\\ `Tween easing and transition types cheatsheet <https://raw.githubusercontent.com/godotengine/godot-docs/master/img/tween_cheatsheet.webp>`__\\"
+msgstr ""
+
+#: ../../classes/class_tween.rst:144
+msgid "\\ **Note:** Tweens are not designed to be reused and trying to do so results in an undefined behavior. Create a new Tween for each animation and every time you replay an animation from start. Keep in mind that Tweens start immediately, so only create a Tween when you want to start animating."
+msgstr ""
+
+#: ../../classes/class_tween.rst:146
+msgid "\\ **Note:** The tween is processed after all of the nodes in the current frame, i.e. node's :ref:`Node._process()<class_Node_private_method__process>` method would be called before the tween (or :ref:`Node._physics_process()<class_Node_private_method__physics_process>` depending on the value passed to :ref:`set_process_mode()<class_Tween_method_set_process_mode>`)."
+msgstr ""
+
+#: ../../classes/class_tween.rst:151
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_tween.rst:157
+#: ../../classes/class_tween.rst:159
+#: ../../classes/class_tween.rst:177
+#: ../../classes/class_tween.rst:183
+#: ../../classes/class_tween.rst:185
+#: ../../classes/class_tween.rst:187
+#: ../../classes/class_tween.rst:189
+#: ../../classes/class_tween.rst:191
+#: ../../classes/class_tween.rst:193
+#: ../../classes/class_tween.rst:195
+#: ../../classes/class_tween.rst:197
+msgid ":ref:`Tween<class_Tween>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:157
+msgid ":ref:`bind_node<class_Tween_method_bind_node>`\\ (\\ node\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:159
+msgid ":ref:`chain<class_Tween_method_chain>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:161
+#: ../../classes/class_tween.rst:167
+#: ../../classes/class_tween.rst:171
+#: ../../classes/class_tween.rst:173
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:161
+msgid ":ref:`custom_step<class_Tween_method_custom_step>`\\ (\\ delta\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:163
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:163
+msgid ":ref:`get_loops_left<class_Tween_method_get_loops_left>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tween.rst:165
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:165
+msgid ":ref:`get_total_elapsed_time<class_Tween_method_get_total_elapsed_time>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tween.rst:167
+msgid ":ref:`has_tweeners<class_Tween_method_has_tweeners>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tween.rst:169
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:169
+msgid ":ref:`interpolate_value<class_Tween_method_interpolate_value>`\\ (\\ initial_value\\: :ref:`Variant<class_Variant>`, delta_value\\: :ref:`Variant<class_Variant>`, elapsed_time\\: :ref:`float<class_float>`, duration\\: :ref:`float<class_float>`, trans_type\\: :ref:`TransitionType<enum_Tween_TransitionType>`, ease_type\\: :ref:`EaseType<enum_Tween_EaseType>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_tween.rst:171
+msgid ":ref:`is_running<class_Tween_method_is_running>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:173
+msgid ":ref:`is_valid<class_Tween_method_is_valid>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:175
+#: ../../classes/class_tween.rst:179
+#: ../../classes/class_tween.rst:181
+#: ../../classes/class_tween.rst:199
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_tween.rst:175
+msgid ":ref:`kill<class_Tween_method_kill>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:177
+msgid ":ref:`parallel<class_Tween_method_parallel>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:179
+msgid ":ref:`pause<class_Tween_method_pause>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:181
+msgid ":ref:`play<class_Tween_method_play>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:183
+msgid ":ref:`set_ease<class_Tween_method_set_ease>`\\ (\\ ease\\: :ref:`EaseType<enum_Tween_EaseType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:185
+msgid ":ref:`set_ignore_time_scale<class_Tween_method_set_ignore_time_scale>`\\ (\\ ignore\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:187
+msgid ":ref:`set_loops<class_Tween_method_set_loops>`\\ (\\ loops\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:189
+msgid ":ref:`set_parallel<class_Tween_method_set_parallel>`\\ (\\ parallel\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:191
+msgid ":ref:`set_pause_mode<class_Tween_method_set_pause_mode>`\\ (\\ mode\\: :ref:`TweenPauseMode<enum_Tween_TweenPauseMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:193
+msgid ":ref:`set_process_mode<class_Tween_method_set_process_mode>`\\ (\\ mode\\: :ref:`TweenProcessMode<enum_Tween_TweenProcessMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:195
+msgid ":ref:`set_speed_scale<class_Tween_method_set_speed_scale>`\\ (\\ speed\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:197
+msgid ":ref:`set_trans<class_Tween_method_set_trans>`\\ (\\ trans\\: :ref:`TransitionType<enum_Tween_TransitionType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:199
+msgid ":ref:`stop<class_Tween_method_stop>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:201
+msgid ":ref:`AwaitTweener<class_AwaitTweener>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:201
+msgid ":ref:`tween_await<class_Tween_method_tween_await>`\\ (\\ signal\\: :ref:`Signal<class_Signal>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:203
+msgid ":ref:`CallbackTweener<class_CallbackTweener>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:203
+msgid ":ref:`tween_callback<class_Tween_method_tween_callback>`\\ (\\ callback\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:205
+msgid ":ref:`IntervalTweener<class_IntervalTweener>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:205
+msgid ":ref:`tween_interval<class_Tween_method_tween_interval>`\\ (\\ time\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:207
+msgid ":ref:`MethodTweener<class_MethodTweener>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:207
+msgid ":ref:`tween_method<class_Tween_method_tween_method>`\\ (\\ method\\: :ref:`Callable<class_Callable>`, from\\: :ref:`Variant<class_Variant>`, to\\: :ref:`Variant<class_Variant>`, duration\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:209
+msgid ":ref:`PropertyTweener<class_PropertyTweener>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:209
+msgid ":ref:`tween_property<class_Tween_method_tween_property>`\\ (\\ object\\: :ref:`Object<class_Object>`, property\\: :ref:`NodePath<class_NodePath>`, final_val\\: :ref:`Variant<class_Variant>`, duration\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:211
+msgid ":ref:`SubtweenTweener<class_SubtweenTweener>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:211
+msgid ":ref:`tween_subtween<class_Tween_method_tween_subtween>`\\ (\\ subtween\\: :ref:`Tween<class_Tween>`\\ )"
+msgstr ""
+
+#: ../../classes/class_tween.rst:221
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_tween.rst:227
+msgid "**finished**\\ (\\ ) :ref:`🔗<class_Tween_signal_finished>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:229
+msgid "Emitted when the **Tween** has finished all tweening. Never emitted when the **Tween** is set to infinite looping (see :ref:`set_loops()<class_Tween_method_set_loops>`)."
+msgstr ""
+
+#: ../../classes/class_tween.rst:239
+msgid "**loop_finished**\\ (\\ loop_count\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Tween_signal_loop_finished>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:241
+msgid "Emitted when a full loop is complete (see :ref:`set_loops()<class_Tween_method_set_loops>`), providing the loop index. This signal is not emitted after the final loop, use :ref:`finished<class_Tween_signal_finished>` instead for this case."
+msgstr ""
+
+#: ../../classes/class_tween.rst:251
+msgid "**step_finished**\\ (\\ idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Tween_signal_step_finished>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:253
+msgid "Emitted when one step of the **Tween** is complete, providing the step index. One step is either a single :ref:`Tweener<class_Tweener>` or a group of :ref:`Tweener<class_Tweener>`\\ s running in parallel."
+msgstr ""
+
+#: ../../classes/class_tween.rst:262
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_tween.rst:268
+msgid "enum **TweenProcessMode**: :ref:`🔗<enum_Tween_TweenProcessMode>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:274
+msgid ":ref:`TweenProcessMode<enum_Tween_TweenProcessMode>` **TWEEN_PROCESS_PHYSICS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:276
+msgid "The **Tween** updates after each physics frame (see :ref:`Node._physics_process()<class_Node_private_method__physics_process>`)."
+msgstr ""
+
+#: ../../classes/class_tween.rst:282
+msgid ":ref:`TweenProcessMode<enum_Tween_TweenProcessMode>` **TWEEN_PROCESS_IDLE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:284
+msgid "The **Tween** updates after each process frame (see :ref:`Node._process()<class_Node_private_method__process>`)."
+msgstr ""
+
+#: ../../classes/class_tween.rst:294
+msgid "enum **TweenPauseMode**: :ref:`🔗<enum_Tween_TweenPauseMode>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:300
+msgid ":ref:`TweenPauseMode<enum_Tween_TweenPauseMode>` **TWEEN_PAUSE_BOUND** = ``0``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:302
+msgid "If the **Tween** has a bound node, it will process when that node can process (see :ref:`Node.process_mode<class_Node_property_process_mode>`). Otherwise it's the same as :ref:`TWEEN_PAUSE_STOP<class_Tween_constant_TWEEN_PAUSE_STOP>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:308
+msgid ":ref:`TweenPauseMode<enum_Tween_TweenPauseMode>` **TWEEN_PAUSE_STOP** = ``1``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:310
+msgid "If :ref:`SceneTree<class_SceneTree>` is paused, the **Tween** will also pause."
+msgstr ""
+
+#: ../../classes/class_tween.rst:316
+msgid ":ref:`TweenPauseMode<enum_Tween_TweenPauseMode>` **TWEEN_PAUSE_PROCESS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:318
+msgid "The **Tween** will process regardless of whether :ref:`SceneTree<class_SceneTree>` is paused."
+msgstr ""
+
+#: ../../classes/class_tween.rst:328
+msgid "enum **TransitionType**: :ref:`🔗<enum_Tween_TransitionType>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:334
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_LINEAR** = ``0``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:336
+msgid "The animation is interpolated linearly."
+msgstr ""
+
+#: ../../classes/class_tween.rst:342
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_SINE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:344
+msgid "The animation is interpolated using a sine function."
+msgstr ""
+
+#: ../../classes/class_tween.rst:350
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_QUINT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:352
+msgid "The animation is interpolated with a quintic (to the power of 5) function."
+msgstr ""
+
+#: ../../classes/class_tween.rst:358
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_QUART** = ``3``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:360
+msgid "The animation is interpolated with a quartic (to the power of 4) function."
+msgstr ""
+
+#: ../../classes/class_tween.rst:366
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_QUAD** = ``4``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:368
+msgid "The animation is interpolated with a quadratic (to the power of 2) function."
+msgstr ""
+
+#: ../../classes/class_tween.rst:374
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_EXPO** = ``5``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:376
+msgid "The animation is interpolated with an exponential (to the power of x) function."
+msgstr ""
+
+#: ../../classes/class_tween.rst:382
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_ELASTIC** = ``6``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:384
+msgid "The animation is interpolated with elasticity, wiggling around the edges."
+msgstr ""
+
+#: ../../classes/class_tween.rst:390
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_CUBIC** = ``7``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:392
+msgid "The animation is interpolated with a cubic (to the power of 3) function."
+msgstr ""
+
+#: ../../classes/class_tween.rst:398
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_CIRC** = ``8``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:400
+msgid "The animation is interpolated with a function using square roots."
+msgstr ""
+
+#: ../../classes/class_tween.rst:406
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_BOUNCE** = ``9``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:408
+msgid "The animation is interpolated by bouncing at the end."
+msgstr ""
+
+#: ../../classes/class_tween.rst:414
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_BACK** = ``10``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:416
+msgid "The animation is interpolated backing out at ends."
+msgstr ""
+
+#: ../../classes/class_tween.rst:422
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **TRANS_SPRING** = ``11``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:424
+msgid "The animation is interpolated like a spring towards the end."
+msgstr ""
+
+#: ../../classes/class_tween.rst:434
+msgid "enum **EaseType**: :ref:`🔗<enum_Tween_EaseType>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:440
+msgid ":ref:`EaseType<enum_Tween_EaseType>` **EASE_IN** = ``0``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:442
+msgid "The interpolation starts slowly and speeds up towards the end."
+msgstr ""
+
+#: ../../classes/class_tween.rst:448
+msgid ":ref:`EaseType<enum_Tween_EaseType>` **EASE_OUT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:450
+msgid "The interpolation starts quickly and slows down towards the end."
+msgstr ""
+
+#: ../../classes/class_tween.rst:456
+msgid ":ref:`EaseType<enum_Tween_EaseType>` **EASE_IN_OUT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:458
+msgid "A combination of :ref:`EASE_IN<class_Tween_constant_EASE_IN>` and :ref:`EASE_OUT<class_Tween_constant_EASE_OUT>`. The interpolation is slowest at both ends."
+msgstr ""
+
+#: ../../classes/class_tween.rst:464
+msgid ":ref:`EaseType<enum_Tween_EaseType>` **EASE_OUT_IN** = ``3``"
+msgstr ""
+
+#: ../../classes/class_tween.rst:466
+msgid "A combination of :ref:`EASE_IN<class_Tween_constant_EASE_IN>` and :ref:`EASE_OUT<class_Tween_constant_EASE_OUT>`. The interpolation is fastest at both ends."
+msgstr ""
+
+#: ../../classes/class_tween.rst:475
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_tween.rst:481
+msgid ":ref:`Tween<class_Tween>` **bind_node**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_Tween_method_bind_node>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:483
+msgid "Binds this **Tween** with the given ``node``. **Tween**\\ s are processed directly by the :ref:`SceneTree<class_SceneTree>`, so they run independently of the animated nodes. When you bind a :ref:`Node<class_Node>` with the **Tween**, the **Tween** will halt the animation when the object is not inside tree and the **Tween** will be automatically killed when the bound object is freed. Also :ref:`TWEEN_PAUSE_BOUND<class_Tween_constant_TWEEN_PAUSE_BOUND>` will make the pausing behavior dependent on the bound node."
+msgstr ""
+
+#: ../../classes/class_tween.rst:485
+msgid "For a shorter way to create and bind a **Tween**, you can use :ref:`Node.create_tween()<class_Node_method_create_tween>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:495
+msgid ":ref:`Tween<class_Tween>` **chain**\\ (\\ ) :ref:`🔗<class_Tween_method_chain>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:497
+msgid "Used to chain two :ref:`Tweener<class_Tweener>`\\ s after :ref:`set_parallel()<class_Tween_method_set_parallel>` is called with ``true``."
+msgstr ""
+
+#: ../../classes/class_tween.rst:526
+msgid ":ref:`bool<class_bool>` **custom_step**\\ (\\ delta\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Tween_method_custom_step>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:528
+msgid "Processes the **Tween** by the given ``delta`` value, in seconds. This is mostly useful for manual control when the **Tween** is paused. It can also be used to end the **Tween** animation immediately, by setting ``delta`` longer than the whole duration of the **Tween** animation."
+msgstr ""
+
+#: ../../classes/class_tween.rst:530
+msgid "Returns ``true`` if the **Tween** still has :ref:`Tweener<class_Tweener>`\\ s that haven't finished."
+msgstr ""
+
+#: ../../classes/class_tween.rst:540
+msgid ":ref:`int<class_int>` **get_loops_left**\\ (\\ ) |const| :ref:`🔗<class_Tween_method_get_loops_left>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:542
+msgid "Returns the number of remaining loops for this **Tween** (see :ref:`set_loops()<class_Tween_method_set_loops>`). A return value of ``-1`` indicates an infinitely looping **Tween**, and a return value of ``0`` indicates that the **Tween** has already finished."
+msgstr ""
+
+#: ../../classes/class_tween.rst:552
+msgid ":ref:`float<class_float>` **get_total_elapsed_time**\\ (\\ ) |const| :ref:`🔗<class_Tween_method_get_total_elapsed_time>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:554
+msgid "Returns the total time in seconds the **Tween** has been animating (i.e. the time since it started, not counting pauses etc.). The time is affected by :ref:`set_speed_scale()<class_Tween_method_set_speed_scale>`, and :ref:`stop()<class_Tween_method_stop>` will reset it to ``0``."
+msgstr ""
+
+#: ../../classes/class_tween.rst:556
+msgid "\\ **Note:** As it results from accumulating frame deltas, the time returned after the **Tween** has finished animating will be slightly greater than the actual **Tween** duration."
+msgstr ""
+
+#: ../../classes/class_tween.rst:566
+msgid ":ref:`bool<class_bool>` **has_tweeners**\\ (\\ ) |const| :ref:`🔗<class_Tween_method_has_tweeners>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:568
+msgid "Returns ``true`` if any :ref:`Tweener<class_Tweener>` has been added to the **Tween** and the **Tween** is valid. Useful when tweeners are added dynamically and the tween can end up empty. Killing an empty tween before it starts will prevent errors."
+msgstr ""
+
+#: ../../classes/class_tween.rst:578
+msgid ":ref:`Variant<class_Variant>` **interpolate_value**\\ (\\ initial_value\\: :ref:`Variant<class_Variant>`, delta_value\\: :ref:`Variant<class_Variant>`, elapsed_time\\: :ref:`float<class_float>`, duration\\: :ref:`float<class_float>`, trans_type\\: :ref:`TransitionType<enum_Tween_TransitionType>`, ease_type\\: :ref:`EaseType<enum_Tween_EaseType>`\\ ) |static| :ref:`🔗<class_Tween_method_interpolate_value>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:580
+msgid "This method can be used for manual interpolation of a value, when you don't want **Tween** to do animating for you. It's similar to :ref:`@GlobalScope.lerp()<class_@GlobalScope_method_lerp>`, but with support for custom transition and easing."
+msgstr ""
+
+#: ../../classes/class_tween.rst:582
+msgid "\\ ``initial_value`` is the starting value of the interpolation."
+msgstr ""
+
+#: ../../classes/class_tween.rst:584
+msgid "\\ ``delta_value`` is the change of the value in the interpolation, i.e. it's equal to ``final_value - initial_value``."
+msgstr ""
+
+#: ../../classes/class_tween.rst:586
+msgid "\\ ``elapsed_time`` is the time in seconds that passed after the interpolation started and it's used to control the position of the interpolation. E.g. when it's equal to half of the ``duration``, the interpolated value will be halfway between initial and final values. This value can also be greater than ``duration`` or lower than 0, which will extrapolate the value."
+msgstr ""
+
+#: ../../classes/class_tween.rst:588
+msgid "\\ ``duration`` is the total time of the interpolation."
+msgstr ""
+
+#: ../../classes/class_tween.rst:590
+msgid "\\ **Note:** If ``duration`` is equal to ``0``, the method will always return the final value, regardless of ``elapsed_time`` provided."
+msgstr ""
+
+#: ../../classes/class_tween.rst:600
+msgid ":ref:`bool<class_bool>` **is_running**\\ (\\ ) :ref:`🔗<class_Tween_method_is_running>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:602
+msgid "Returns whether the **Tween** is currently running, i.e. it wasn't paused and it's not finished."
+msgstr ""
+
+#: ../../classes/class_tween.rst:612
+msgid ":ref:`bool<class_bool>` **is_valid**\\ (\\ ) :ref:`🔗<class_Tween_method_is_valid>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:614
+msgid "Returns whether the **Tween** is valid. A valid **Tween** is a **Tween** contained by the scene tree (i.e. the array from :ref:`SceneTree.get_processed_tweens()<class_SceneTree_method_get_processed_tweens>` will contain this **Tween**). A **Tween** might become invalid when it has finished tweening, is killed, or when created with ``Tween.new()``. Invalid **Tween**\\ s can't have :ref:`Tweener<class_Tweener>`\\ s appended."
+msgstr ""
+
+#: ../../classes/class_tween.rst:624
+msgid "|void| **kill**\\ (\\ ) :ref:`🔗<class_Tween_method_kill>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:626
+msgid "Aborts all tweening operations and invalidates the **Tween**."
+msgstr ""
+
+#: ../../classes/class_tween.rst:636
+msgid ":ref:`Tween<class_Tween>` **parallel**\\ (\\ ) :ref:`🔗<class_Tween_method_parallel>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:638
+msgid "Makes the next :ref:`Tweener<class_Tweener>` run parallelly to the previous one."
+msgstr ""
+
+#: ../../classes/class_tween.rst:659
+msgid "All :ref:`Tweener<class_Tweener>`\\ s in the example will run at the same time."
+msgstr ""
+
+#: ../../classes/class_tween.rst:661
+msgid "You can make the **Tween** parallel by default by using :ref:`set_parallel()<class_Tween_method_set_parallel>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:671
+msgid "|void| **pause**\\ (\\ ) :ref:`🔗<class_Tween_method_pause>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:673
+msgid "Pauses the tweening. The animation can be resumed by using :ref:`play()<class_Tween_method_play>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:675
+msgid "\\ **Note:** If a Tween is paused and not bound to any node, it will exist indefinitely until manually started or invalidated. If you lose a reference to such Tween, you can retrieve it using :ref:`SceneTree.get_processed_tweens()<class_SceneTree_method_get_processed_tweens>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:685
+msgid "|void| **play**\\ (\\ ) :ref:`🔗<class_Tween_method_play>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:687
+msgid "Resumes a paused or stopped **Tween**."
+msgstr ""
+
+#: ../../classes/class_tween.rst:697
+msgid ":ref:`Tween<class_Tween>` **set_ease**\\ (\\ ease\\: :ref:`EaseType<enum_Tween_EaseType>`\\ ) :ref:`🔗<class_Tween_method_set_ease>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:699
+msgid "Sets the default ease type for :ref:`PropertyTweener<class_PropertyTweener>`\\ s and :ref:`MethodTweener<class_MethodTweener>`\\ s appended after this method."
+msgstr ""
+
+#: ../../classes/class_tween.rst:701
+msgid "Before this method is called, the default ease type is :ref:`EASE_IN_OUT<class_Tween_constant_EASE_IN_OUT>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:730
+msgid ":ref:`Tween<class_Tween>` **set_ignore_time_scale**\\ (\\ ignore\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_Tween_method_set_ignore_time_scale>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:732
+msgid "If ``ignore`` is ``true``, the tween will ignore :ref:`Engine.time_scale<class_Engine_property_time_scale>` and update with the real, elapsed time. This affects all :ref:`Tweener<class_Tweener>`\\ s and their delays. Default value is ``false``."
+msgstr ""
+
+#: ../../classes/class_tween.rst:742
+msgid ":ref:`Tween<class_Tween>` **set_loops**\\ (\\ loops\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_Tween_method_set_loops>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:744
+msgid "Sets the number of times the tweening sequence will be repeated, i.e. ``set_loops(2)`` will run the animation twice."
+msgstr ""
+
+#: ../../classes/class_tween.rst:746
+msgid "Calling this method without arguments will make the **Tween** run infinitely, until either it is killed with :ref:`kill()<class_Tween_method_kill>`, the **Tween**'s bound node is freed, or all the animated objects have been freed (which makes further animation impossible)."
+msgstr ""
+
+#: ../../classes/class_tween.rst:748
+msgid "\\ **Warning:** Make sure to always add some duration/delay when using infinite loops. To prevent the game freezing, 0-duration looped animations (e.g. a single :ref:`CallbackTweener<class_CallbackTweener>` with no delay) are stopped after a small number of loops, which may produce unexpected results. If a **Tween**'s lifetime depends on some node, always use :ref:`bind_node()<class_Tween_method_bind_node>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:758
+msgid ":ref:`Tween<class_Tween>` **set_parallel**\\ (\\ parallel\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_Tween_method_set_parallel>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:760
+msgid "If ``parallel`` is ``true``, the :ref:`Tweener<class_Tweener>`\\ s appended after this method will by default run simultaneously, as opposed to sequentially."
+msgstr ""
+
+#: ../../classes/class_tween.rst:762
+msgid "\\ **Note:** Just like with :ref:`parallel()<class_Tween_method_parallel>`, the tweener added right before this method will also be part of the parallel step."
+msgstr ""
+
+#: ../../classes/class_tween.rst:778
+msgid ":ref:`Tween<class_Tween>` **set_pause_mode**\\ (\\ mode\\: :ref:`TweenPauseMode<enum_Tween_TweenPauseMode>`\\ ) :ref:`🔗<class_Tween_method_set_pause_mode>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:780
+msgid "Determines the behavior of the **Tween** when the :ref:`SceneTree<class_SceneTree>` is paused."
+msgstr ""
+
+#: ../../classes/class_tween.rst:782
+msgid "Default value is :ref:`TWEEN_PAUSE_BOUND<class_Tween_constant_TWEEN_PAUSE_BOUND>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:792
+msgid ":ref:`Tween<class_Tween>` **set_process_mode**\\ (\\ mode\\: :ref:`TweenProcessMode<enum_Tween_TweenProcessMode>`\\ ) :ref:`🔗<class_Tween_method_set_process_mode>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:794
+msgid "Determines whether the **Tween** should run after process frames (see :ref:`Node._process()<class_Node_private_method__process>`) or physics frames (see :ref:`Node._physics_process()<class_Node_private_method__physics_process>`)."
+msgstr ""
+
+#: ../../classes/class_tween.rst:796
+msgid "Default value is :ref:`TWEEN_PROCESS_IDLE<class_Tween_constant_TWEEN_PROCESS_IDLE>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:806
+msgid ":ref:`Tween<class_Tween>` **set_speed_scale**\\ (\\ speed\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Tween_method_set_speed_scale>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:808
+msgid "Scales the speed of tweening. This affects all :ref:`Tweener<class_Tweener>`\\ s and their delays."
+msgstr ""
+
+#: ../../classes/class_tween.rst:818
+msgid ":ref:`Tween<class_Tween>` **set_trans**\\ (\\ trans\\: :ref:`TransitionType<enum_Tween_TransitionType>`\\ ) :ref:`🔗<class_Tween_method_set_trans>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:820
+msgid "Sets the default transition type for :ref:`PropertyTweener<class_PropertyTweener>`\\ s and :ref:`MethodTweener<class_MethodTweener>`\\ s appended after this method."
+msgstr ""
+
+#: ../../classes/class_tween.rst:822
+msgid "Before this method is called, the default transition type is :ref:`TRANS_LINEAR<class_Tween_constant_TRANS_LINEAR>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:839
+msgid "|void| **stop**\\ (\\ ) :ref:`🔗<class_Tween_method_stop>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:841
+msgid "Stops the tweening and resets the **Tween** to its initial state. This will not remove any appended :ref:`Tweener<class_Tweener>`\\ s."
+msgstr ""
+
+#: ../../classes/class_tween.rst:843
+msgid "\\ **Note:** This does *not* reset targets of :ref:`PropertyTweener<class_PropertyTweener>`\\ s to their values when the **Tween** first started."
+msgstr ""
+
+#: ../../classes/class_tween.rst:861
+msgid "\\ **Note:** If a Tween is stopped and not bound to any node, it will exist indefinitely until manually started or invalidated. If you lose a reference to such Tween, you can retrieve it using :ref:`SceneTree.get_processed_tweens()<class_SceneTree_method_get_processed_tweens>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:871
+msgid ":ref:`AwaitTweener<class_AwaitTweener>` **tween_await**\\ (\\ signal\\: :ref:`Signal<class_Signal>`\\ ) :ref:`🔗<class_Tween_method_tween_await>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:873
+msgid "Creates and appends an :ref:`AwaitTweener<class_AwaitTweener>`. This method can be used to await a signal to be emitted and create asynchronous animations or cutscenes."
+msgstr ""
+
+#: ../../classes/class_tween.rst:875
+msgid "The animation will not progress to the next step until the awaited signal is emitted or the connection becomes invalid (e.g. as a result of freeing the target object). If you know that the emission may not happen, use :ref:`AwaitTweener.set_timeout()<class_AwaitTweener_method_set_timeout>`."
+msgstr ""
+
+#: ../../classes/class_tween.rst:877
+msgid "\\ **Note:** The awaited signal should be emitted during the step when :ref:`AwaitTweener<class_AwaitTweener>` is active."
+msgstr ""
+
+#: ../../classes/class_tween.rst:879
+msgid "\\ **Example:** An object launches itself and explodes upon collision or after 4 seconds."
+msgstr ""
+
+#: ../../classes/class_tween.rst:888
+msgid "\\ **Example:** A character walks to a specific point, says some lines and walks back when the player closes the message box."
+msgstr ""
+
+#: ../../classes/class_tween.rst:899
+msgid "\\ **Note:** If you are awaiting a signal from a callback called in the same **Tween**, make sure the signal is emitted *after* the await starts. If it can't be reasonably guaranteed, you can await and emit in the same step:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:915
+msgid ":ref:`CallbackTweener<class_CallbackTweener>` **tween_callback**\\ (\\ callback\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_Tween_method_tween_callback>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:917
+msgid "Creates and appends a :ref:`CallbackTweener<class_CallbackTweener>`. This method can be used to call an arbitrary method in any object. Use :ref:`Callable.bind()<class_Callable_method_bind>` to bind additional arguments for the call."
+msgstr ""
+
+#: ../../classes/class_tween.rst:919
+msgid "\\ **Example:** Object that keeps shooting every 1 second:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:936
+msgid "\\ **Example:** Turning a sprite red and then blue, with 2 second delay:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:964
+msgid ":ref:`IntervalTweener<class_IntervalTweener>` **tween_interval**\\ (\\ time\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Tween_method_tween_interval>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:966
+msgid "Creates and appends an :ref:`IntervalTweener<class_IntervalTweener>`. This method can be used to create delays in the tween animation, as an alternative to using the delay in other :ref:`Tweener<class_Tweener>`\\ s, or when there's no animation (in which case the **Tween** acts as a timer). ``time`` is the length of the interval, in seconds."
+msgstr ""
+
+#: ../../classes/class_tween.rst:968
+msgid "\\ **Example:** Creating an interval in code execution:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:987
+msgid "\\ **Example:** Creating an object that moves back and forth and jumps every few seconds:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:1022
+msgid ":ref:`MethodTweener<class_MethodTweener>` **tween_method**\\ (\\ method\\: :ref:`Callable<class_Callable>`, from\\: :ref:`Variant<class_Variant>`, to\\: :ref:`Variant<class_Variant>`, duration\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Tween_method_tween_method>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:1024
+msgid "Creates and appends a :ref:`MethodTweener<class_MethodTweener>`. This method is similar to a combination of :ref:`tween_callback()<class_Tween_method_tween_callback>` and :ref:`tween_property()<class_Tween_method_tween_property>`. It calls a method over time with a tweened value provided as an argument. The value is tweened between ``from`` and ``to`` over the time specified by ``duration``, in seconds. Use :ref:`Callable.bind()<class_Callable_method_bind>` to bind additional arguments for the call. You can use :ref:`MethodTweener.set_ease()<class_MethodTweener_method_set_ease>` and :ref:`MethodTweener.set_trans()<class_MethodTweener_method_set_trans>` to tweak the easing and transition of the value or :ref:`MethodTweener.set_delay()<class_MethodTweener_method_set_delay>` to delay the tweening."
+msgstr ""
+
+#: ../../classes/class_tween.rst:1026
+msgid "\\ **Example:** Making a 3D object look from one point to another point:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:1043
+msgid "\\ **Example:** Setting the text of a :ref:`Label<class_Label>`, using an intermediate method and after a delay:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:1082
+msgid ":ref:`PropertyTweener<class_PropertyTweener>` **tween_property**\\ (\\ object\\: :ref:`Object<class_Object>`, property\\: :ref:`NodePath<class_NodePath>`, final_val\\: :ref:`Variant<class_Variant>`, duration\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Tween_method_tween_property>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:1084
+msgid "Creates and appends a :ref:`PropertyTweener<class_PropertyTweener>`. This method tweens a ``property`` of an ``object`` between an initial value and ``final_val`` in a span of time equal to ``duration``, in seconds. The initial value by default is the property's value at the time the tweening of the :ref:`PropertyTweener<class_PropertyTweener>` starts."
+msgstr ""
+
+#: ../../classes/class_tween.rst:1103
+msgid "will move the sprite to position (100, 200) and then to (200, 300). If you use :ref:`PropertyTweener.from()<class_PropertyTweener_method_from>` or :ref:`PropertyTweener.from_current()<class_PropertyTweener_method_from_current>`, the starting position will be overwritten by the given value instead. See other methods in :ref:`PropertyTweener<class_PropertyTweener>` to see how the tweening can be tweaked further."
+msgstr ""
+
+#: ../../classes/class_tween.rst:1105
+msgid "\\ **Note:** You can find the correct property name by hovering over the property in the Inspector. You can also provide the components of a property directly by using ``\"property:component\"`` (eg. ``position:x``), where it would only apply to that particular component."
+msgstr ""
+
+#: ../../classes/class_tween.rst:1107
+msgid "\\ **Example:** Moving an object twice from the same position, with different transition types:"
+msgstr ""
+
+#: ../../classes/class_tween.rst:1134
+msgid ":ref:`SubtweenTweener<class_SubtweenTweener>` **tween_subtween**\\ (\\ subtween\\: :ref:`Tween<class_Tween>`\\ ) :ref:`🔗<class_Tween_method_tween_subtween>`"
+msgstr ""
+
+#: ../../classes/class_tween.rst:1136
+msgid "Creates and appends a :ref:`SubtweenTweener<class_SubtweenTweener>`. This method can be used to nest ``subtween`` within this **Tween**, allowing for the creation of more complex and composable sequences."
+msgstr ""
+
+#: ../../classes/class_tween.rst:1151
+msgid "\\ **Note:** The methods :ref:`pause()<class_Tween_method_pause>`, :ref:`stop()<class_Tween_method_stop>`, and :ref:`set_loops()<class_Tween_method_set_loops>` can cause the parent **Tween** to get stuck on the subtween step; see the documentation for those methods for more information."
+msgstr ""
+
+#: ../../classes/class_tween.rst:1153
+msgid "\\ **Note:** The pause and process modes set by :ref:`set_pause_mode()<class_Tween_method_set_pause_mode>` and :ref:`set_process_mode()<class_Tween_method_set_process_mode>` on ``subtween`` will be overridden by the parent **Tween**'s settings."
+msgstr ""

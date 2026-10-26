@@ -1,0 +1,466 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../engine_details/architecture/core_types.rst:4
+msgid "Core types"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:6
+msgid "Godot has a rich set of classes and templates that compose its core, and everything is built upon them."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:9
+msgid "This reference will try to list them in order for their better understanding."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:13
+msgid "Allocating memory"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:15
+msgid "Godot has many tricks for ensuring memory safety and tracking memory usage. Because of this, the regular C and C++ library calls should not be used. Instead, a few replacements are provided."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:19
+msgid "For C-style allocation, Godot provides a few macros:"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:27
+msgid "These are equivalent to the usual ``malloc()``, ``realloc()``, and ``free()`` of the C standard library."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:30
+msgid "For C++-style allocation, special macros are provided:"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:41
+msgid "These are equivalent to ``new``, ``delete``, ``new[]``, and ``delete[]`` respectively."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:44
+msgid "``memnew``/``memdelete`` also use a little C++ magic to automatically call post-init and pre-release functions. For example, this is used to notify Objects right after they are created, and right before they are deleted."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:48
+msgid "`core/os/memory.h <https://github.com/godotengine/godot/blob/master/core/os/memory.h>`__"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:51
+msgid "Containers"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:53
+msgid "Godot provides its own set of containers, which means STL containers like ``std::string`` and ``std::vector`` are generally not used in the codebase. See :ref:`doc_faq_why_not_stl` for more information."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:56
+msgid "A 📜 icon denotes the type is part of :ref:`Variant <doc_variant_class>`. This means it can be used as a parameter or return value of a method exposed to the scripting API."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:61
+#: ../../engine_details/architecture/core_types.rst:185
+msgid "Godot datatype"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:61
+#: ../../engine_details/architecture/core_types.rst:185
+msgid "Closest C++ STL datatype"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:61
+#: ../../engine_details/architecture/core_types.rst:185
+msgid "Comment"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:63
+msgid "|string| 📜"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:63
+#: ../../engine_details/architecture/core_types.rst:76
+msgid "``std::string``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:63
+msgid "**Use this as the \"default\" string type.** ``String`` uses UTF-32 encoding to simplify processing thanks to its fixed character size."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:66
+msgid "|vector|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:66
+#: ../../engine_details/architecture/core_types.rst:79
+#: ../../engine_details/architecture/core_types.rst:83
+#: ../../engine_details/architecture/core_types.rst:87
+#: ../../engine_details/architecture/core_types.rst:90
+msgid "``std::vector``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:66
+msgid "**Use this as the \"default\" vector type.** Uses copy-on-write (COW) semantics. This means it's generally slower but can be copied around almost for free. Use ``LocalVector`` instead where COW isn't needed and performance matters."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:70
+msgid "|hash_set|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:70
+msgid "``std::unordered_set``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:70
+msgid "**Use this as the \"default\" set type.**"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:72
+msgid "|a_hash_map|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:72
+#: ../../engine_details/architecture/core_types.rst:114
+#: ../../engine_details/architecture/core_types.rst:123
+#: ../../engine_details/architecture/core_types.rst:127
+msgid "``std::unordered_map``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:72
+msgid "**Use this as the \"default\" map type.** Does not preserve insertion order. Note that pointers into the map, as well as iterators, are not stable under mutations. If either of these affordances are needed, use ``HashMap`` instead."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:76
+msgid "|string_name| 📜"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:76
+msgid "Uses string interning for fast comparisons. Use this for static strings that are referenced frequently and used in multiple locations in the engine."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:79
+msgid "|local_vector|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:79
+msgid "Closer to ``std::vector`` in semantics, doesn't use copy-on-write (COW) thus it's faster than ``Vector``. Prefer it over ``Vector`` when copying it cheaply is not needed."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:83
+msgid "|array| 📜"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:83
+msgid "Values can be of any Variant type. No static typing is imposed. Uses shared reference counting, similar to ``std::shared_ptr``. Uses Vector<Variant> internally."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:87
+msgid "|typed_array| 📜"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:87
+msgid "Subclass of ``Array`` but with static typing for its elements. Not to be confused with ``Packed*Array``, which is internally a ``Vector``."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:90
+msgid "|packed_array| 📜"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:90
+msgid "Alias of ``Vector``, e.g. ``PackedColorArray = Vector<Color>``. Only a limited list of packed array types are available (use ``TypedArray`` otherwise)."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:94
+msgid "|list|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:94
+msgid "``std::list``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:94
+msgid "Linked list type. Generally slower than other array/vector types. Prefer using other types in new code, unless using ``List`` avoids the need for type conversions."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:97
+msgid "|fixed_vector|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:97
+msgid "``std::array``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:97
+msgid "Vector with a fixed capacity (more similar to ``boost::container::static_vector``). This container type is more efficient than other vector-like types because it makes no heap allocations."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:101
+msgid "|span|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:101
+msgid "``std::span``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:101
+msgid "Represents read-only access to a contiguous array without needing to copy any data. Note that ``Span`` is designed to be a high performance API: It does not perform parameter correctness checks in the same way you might be used to with other Godot containers. Use with care. `Span` can be constructed from most array-like containers (e.g. ``vector.span()``)."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:107
+msgid "|rb_set|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:107
+msgid "``std::set``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:107
+msgid "Uses a `red-black tree <https://en.wikipedia.org/wiki/Red-black_tree>`__ for faster access."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:110
+msgid "|v_set|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:110
+msgid "``std::flat_set``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:110
+msgid "Uses copy-on-write (COW) semantics. This means it's generally slower but can be copied around almost for free. The performance benefits of ``VSet`` aren't established, so prefer using other types."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:114
+msgid "|hash_map|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:114
+msgid "Defensive (robust but slow) map type. Preserves insertion order. Pointers to keys and values, as well as iterators, are stable under mutation. Use this map type when either of these affordances are needed. Use ``AHashMap`` otherwise."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:119
+msgid "|rb_map|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:119
+msgid "``std::map``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:119
+msgid "Map type that uses a `red-black tree <https://en.wikipedia.org/wiki/Red-black_tree>`__ to find keys. The performance benefits of ``RBMap`` aren't established, so prefer using other types."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:123
+msgid "|dictionary| 📜"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:123
+msgid "Keys and values can be of any Variant type. No static typing is imposed. Uses shared reference counting, similar to ``std::shared_ptr``. Preserves insertion order. Uses ``HashMap<Variant>`` internally."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:127
+msgid "|typed_dictionary| 📜"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:127
+msgid "Subclass of ``Dictionary`` but with static typing for its keys and values."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:129
+msgid "|pair|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:129
+msgid "``std::pair``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:129
+msgid "Stores a single pair. See also ``KeyValue`` in the same file, which uses read-only keys."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:154
+msgid "Relocation safety"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:156
+msgid "Godot's containers assume their elements are `trivially relocatable <https://open-std.org/JTC1/SC22/WG21/docs/papers/2020/p1144r5.html>`__."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:158
+msgid "This means that, if you store data types in it that have pointers to themselves, or are otherwise `not trivially relocatable <https://open-std.org/JTC1/SC22/WG21/docs/papers/2020/p1144r5.html#non-trivial-samples>`__, Godot might crash. Note that storing **pointers to** objects that are not trivially relocatable, such as some Object subclasses, is unproblematic and supported."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:163
+msgid "The reason to assume trivial relocatability is that it allows us to make use of important optimization techniques, such as relocation by ``memcpy`` or ``realloc``."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:166
+msgid "`GH-100509 <https://github.com/godotengine/godot/issues/100509>`__ tracks this decision."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:171
+msgid "Multithreading / Concurrency"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:175
+msgid "You can find more information on multithreading strategies at :ref:`doc_using_multiple_threads`."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:177
+msgid "None of Godot's containers are thread-safe. When you expect multiple threads to access them, you must use multithread protections."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:180
+msgid "Note that some of the types listed here are also available through the bindings, but the binding types are wrapped with :ref:`class_RefCounted` (found in the ``CoreBind::`` namespace). Prefer the primitives listed here when possible, for efficiency reasons."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:187
+msgid "|mutex|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:187
+msgid "``std::recursive_mutex``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:187
+msgid "Recursive mutex type. Use ``MutexLock lock(mutex)`` to lock it."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:189
+msgid "|binary_mutex|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:189
+#: ../../engine_details/architecture/core_types.rst:194
+msgid "``std::mutex``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:189
+msgid "Non-recursive mutex type. Use ``MutexLock lock(mutex)`` to lock it."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:191
+msgid "|rw_lock|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:191
+msgid "``std::shared_mutex``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:191
+msgid "Read-write aware mutex type. Use ``RWLockRead lock(mutex)`` or ``RWLockWrite lock(mutex)`` to lock it."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:194
+msgid "|safe_binary_mutex|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:194
+msgid "Recursive mutex type that can be used with ``ConditionVariable``. Use ``MutexLock lock(mutex)`` to lock it."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:197
+msgid "|condition_variable|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:197
+msgid "``std::condition_variable``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:197
+msgid "Condition variable type, used with ``SafeBinaryMutex``."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:199
+msgid "|semaphore|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:199
+msgid "``std::counting_semaphore``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:199
+msgid "Counting semaphore type."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:201
+msgid "|safe_numeric|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:201
+#: ../../engine_details/architecture/core_types.rst:205
+msgid "``std::atomic``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:201
+msgid "Templated atomic type, designed for numbers."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:203
+msgid "|safe_flag|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:203
+msgid "``std::atomic_bool``"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:203
+msgid "Bool atomic type."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:205
+msgid "|safe_ref_count|"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:205
+msgid "Atomic type designed for reference counting. Will refuse to increment the reference count if it is 0."
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:220
+msgid "Math types"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:222
+msgid "There are several linear math types available in the ``core/math`` directory:"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:225
+msgid "`core/math <https://github.com/godotengine/godot/tree/master/core/math>`__"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:228
+msgid "NodePath"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:230
+msgid "This is a special datatype used for storing paths in a scene tree and referencing them in an optimized manner:"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:233
+msgid "`core/string/node_path.h <https://github.com/godotengine/godot/blob/master/core/string/node_path.h>`__"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:236
+msgid "RID"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:238
+msgid "RIDs are *Resource IDs*. Servers use these to reference data stored in them. RIDs are opaque, meaning that the data they reference can't be accessed directly. RIDs are unique, even for different types of referenced data:"
+msgstr ""
+
+#: ../../engine_details/architecture/core_types.rst:243
+msgid "`core/templates/rid.h <https://github.com/godotengine/godot/blob/master/core/templates/rid.h>`__"
+msgstr ""

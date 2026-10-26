@@ -1,0 +1,662 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:4
+msgid "GDScript documentation comments"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:6
+msgid "In GDScript, comments can be used to document your code and add descriptions to the members of a script. There are two differences between a normal comment and a documentation comment. Firstly, a documentation comment should start with double hash symbols ``##``. Secondly, it must immediately precede a script member, or for script descriptions, be placed at the top of the script. If an exported variable is documented, its description is used as a tooltip in the editor. This documentation can be generated as XML files by the editor."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:15
+msgid "Documenting a script"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:17
+msgid "Comments documenting a script must come before any member documentation. A suggested format for script documentation can be divided into three parts."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:20
+msgid "A brief description of the script."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:21
+msgid "Detailed description."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:22
+msgid "Tutorials and deprecated/experimental marks."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:24
+msgid "To separate these from each other, the documentation comments use special tags. The tag must be at the beginning of a line (ignoring preceding white space) and must have the format ``@``, followed by the keyword."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:29
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:92
+msgid "Tags"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:32
+msgid "Brief description"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:32
+msgid "No tag. Lives at the very beginning of the documentation section."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:35
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:95
+msgid "Description"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:35
+msgid "No tag. Use one blank line to separate the description from the brief."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:38
+msgid "Tutorial"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``@tutorial: https://example.com``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``@tutorial(The Title Here): https://example.com``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:41
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:97
+msgid "Deprecated"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``@deprecated``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``@deprecated: Use [AnotherClass] instead.``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:44
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:100
+msgid "Experimental"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``@experimental``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``@experimental: This class is unstable.``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:48
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:104
+msgid "For example:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:65
+msgid "If there is any space in between the tag name and colon, for example ``@tutorial  :``, it won't be treated as a valid tag and will be ignored."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:70
+msgid "When the description spans multiple lines, the preceding and trailing white spaces will be stripped and joined with a single space. To preserve the line break use ``[br]``. See also `BBCode and class reference`_ below."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:75
+msgid "Documenting script members"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:77
+msgid "Members that are applicable for documentation:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:79
+msgid "Signal"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:80
+msgid "Enum"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:81
+msgid "Enum value"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:82
+msgid "Constant"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:83
+msgid "Variable"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:84
+msgid "Function"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:85
+msgid "Inner class"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:87
+msgid "Documentation of a script member must immediately precede the member or its annotations if it has any. The description can have more than one line but every line must start with the double hash symbol ``##`` to be considered as part of the documentation."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:95
+msgid "No tag."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``@deprecated: Use [member another] instead.``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``@experimental: This method is incomplete.``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:112
+msgid "Alternatively, you can use inline documentation comments:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:135
+msgid "The script documentation will update in the editor help window every time the script is updated. If any member variable or function name starts with an underscore, it will be treated as private. It will not appear in the documentation and will be ignored in the help window."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:140
+msgid "Complete script example"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:215
+msgid "``@deprecated`` and ``@experimental`` tags"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:217
+msgid "You can mark a class or any of its members as deprecated or experimental. This will add the corresponding indicator in the built-in documentation viewer. Optionally, you can provide a short message explaining why the API is not recommended. This can be especially useful for plugin and library creators."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:224
+msgid "**Deprecated** marks a non-recommended API that is subject to removal or incompatible change in a future major release. Usually the API is kept for backwards compatibility."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:226
+msgid "**Experimental** marks a new unstable API that may be changed or removed in the current major branch. Using this API is not recommended in production code."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:231
+msgid "While technically you can use both ``@deprecated`` and ``@experimental`` tags on the same class/member, this is not recommended as it is against common conventions."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:237
+msgid "BBCode and class reference"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:239
+msgid "Godot's class reference supports BBCode-like tags. They add nice formatting to the text which could also be used in the documentation. See also :ref:`class reference bbcode <doc_class_reference_bbcode>`. Note that this is slightly different from the ``RichTextLabel`` :ref:`BBCode <doc_bbcode_in_richtextlabel>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:243
+msgid "Whenever you link to a member of another class, you need to specify the class name. For links to the same class, the class name is optional and can be omitted."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:246
+msgid "Here's the list of available tags:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:249
+msgid "Tag and Description"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:249
+msgid "Example"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:249
+msgid "Result"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[Class]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Link to class"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:251
+msgid "``Move the [Sprite2D].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:251
+msgid "Move the :ref:`class_Sprite2D`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[annotation Class.name]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Link to annotation"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:254
+msgid "``See [annotation @GDScript.@rpc].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:254
+msgid "See :ref:`@GDScript.@rpc <class_@GDScript_annotation_@rpc>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[constant Class.name]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Link to constant"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:257
+msgid "``See [constant Color.RED].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:257
+msgid "See :ref:`Color.RED <class_Color_constant_RED>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[enum Class.name]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Link to enum"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:260
+msgid "``See [enum Mesh.ArrayType].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:260
+msgid "See :ref:`Mesh.ArrayType <enum_Mesh_ArrayType>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[member Class.name]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Link to member (property)"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:263
+msgid "``Get [member Node2D.scale].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:263
+msgid "Get :ref:`Node2D.scale <class_Node2D_property_scale>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[method Class.name]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Link to method"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:266
+msgid "``Call [method Node3D.hide].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:266
+msgid "Call :ref:`Node3D.hide() <class_Node3D_method_hide>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[constructor Class.name]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Link to built-in constructor"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:269
+msgid "``Use [constructor Color.Color].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:269
+msgid "Use :ref:`Color.Color <class_Color_constructor_Color>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[operator Class.name]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Link to built-in operator"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:272
+msgid "``Use [operator Color.operator *].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:272
+msgid "Use :ref:`Color.operator * <class_Color_operator_mul_int>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[signal Class.name]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Link to signal"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:275
+msgid "``Emit [signal Node.renamed].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:275
+msgid "Emit :ref:`Node.renamed <class_Node_signal_renamed>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[theme_item Class.name]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Link to theme item"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:278
+msgid "``See [theme_item Label.font].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:278
+msgid "See :ref:`Label.font <class_Label_theme_font_font>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[param name]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Parameter name (as code)"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:281
+msgid "``Takes [param size] for the size.``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:281
+msgid "Takes ``size`` for the size."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[br]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Line break"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``Line 1.[br]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``Line 2.``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Line 1."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Line 2."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[lb]`` ``[rb]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[`` and ``]`` respectively"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:287
+msgid "``[lb]b[rb]text[lb]/b[rb]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:287
+msgid "[b]text[/b]"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[b]`` ``[/b]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Bold"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:290
+msgid "``Do [b]not[/b] call this method.``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:290
+msgid "Do **not** call this method."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[i]`` ``[/i]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Italic"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:293
+msgid "``Returns the [i]global[/i] position.``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:293
+msgid "Returns the *global* position."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[u]`` ``[/u]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Underline"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:296
+msgid "``[u]Always[/u] use this method.``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[s]`` ``[/s]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Strikethrough"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:300
+msgid "``[s]Outdated information.[/s]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[color]`` ``[/color]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Color"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:304
+msgid "``[color=red]Error![/color]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[font]`` ``[/font]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Font"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:308
+msgid "``[font=res://mono.ttf]LICENSE[/font]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[img]`` ``[/img]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Image"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:312
+msgid "``[img width=32]res://icon.svg[/img]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[url]`` ``[/url]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Hyperlink"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[url]https://example.com[/url]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[url=https://example.com]Website[/url]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "https://example.com"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "`Website <https://example.com>`_"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[center]`` ``[/center]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Horizontal centering"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:318
+msgid "``[center]2 + 2 = 4[/center]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[kbd]`` ``[/kbd]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Keyboard/mouse shortcut"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:322
+msgid "``Press [kbd]Ctrl + C[/kbd].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:322
+msgid "Press :kbd:`Ctrl + C`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[code]`` ``[/code]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Inline code fragment"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:325
+msgid "``Returns [code]true[/code].``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:325
+msgid "Returns ``true``."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[codeblock]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "``[/codeblock]``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:0
+msgid "Multiline code block"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:328
+msgid "*See below.*"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:335
+msgid "Currently only :ref:`class_@GDScript` has annotations."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:336
+msgid "``[kbd]`` disables BBCode until the parser encounters ``[/kbd]``."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:337
+msgid "``[code]`` disables BBCode until the parser encounters ``[/code]``."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:338
+msgid "``[codeblock]`` disables BBCode until the parser encounters ``[/codeblock]``."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:342
+msgid "Use ``[codeblock]`` for pre-formatted code blocks. Inside ``[codeblock]``, always use **four spaces** for indentation (the parser will delete tabs)."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:360
+msgid "By default, ``[codeblock]`` highlights GDScript syntax. You can change it using the ``lang`` attribute. Currently supported options are:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:363
+msgid "``[codeblock lang=text]`` disables syntax highlighting;"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:364
+msgid "``[codeblock lang=gdscript]`` highlights GDScript syntax;"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/gdscript_documentation_comments.rst:365
+msgid "``[codeblock lang=csharp]`` highlights C# syntax (only in .NET version)."
+msgstr ""

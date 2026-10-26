@@ -1,0 +1,1324 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_springbonesimulator3d.rst:11
+msgid "SpringBoneSimulator3D"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:13
+msgid "**Inherits:** :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:15
+msgid "A :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` to apply inertial wavering to bone chains."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:22
+msgid "This :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` can be used to wiggle hair, cloth, and tails. This modifier behaves differently from :ref:`PhysicalBoneSimulator3D<class_PhysicalBoneSimulator3D>` as it attempts to return the original pose after modification."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:24
+msgid "If you setup :ref:`set_root_bone()<class_SpringBoneSimulator3D_method_set_root_bone>` and :ref:`set_end_bone()<class_SpringBoneSimulator3D_method_set_end_bone>`, it is treated as one bone chain. Note that it does not support a branched chain like Y-shaped chains."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:26
+msgid "When a bone chain is created, an array is generated from the bones that exist in between and listed in the joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:28
+msgid "Several properties can be applied to each joint, such as :ref:`set_joint_stiffness()<class_SpringBoneSimulator3D_method_set_joint_stiffness>`, :ref:`set_joint_drag()<class_SpringBoneSimulator3D_method_set_joint_drag>`, and :ref:`set_joint_gravity()<class_SpringBoneSimulator3D_method_set_joint_gravity>`."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:30
+msgid "For simplicity, you can set values to all joints at the same time by using a :ref:`Curve<class_Curve>`. If you want to specify detailed values individually, set :ref:`set_individual_config()<class_SpringBoneSimulator3D_method_set_individual_config>` to ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:32
+msgid "For physical simulation, **SpringBoneSimulator3D** can have children as self-standing collisions that are not related to :ref:`PhysicsServer3D<class_PhysicsServer3D>`, see also :ref:`SpringBoneCollision3D<class_SpringBoneCollision3D>`."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:34
+msgid "\\ **Warning:** A scaled **SpringBoneSimulator3D** will likely not behave as expected. Make sure that the parent :ref:`Skeleton3D<class_Skeleton3D>` and its bones are not scaled."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:36
+msgid "\\ **Note:** Most methods in this class take an ``index`` parameter. This parameter specifies which setting list entry to return if the IK has multiple entries (e.g. ``settings/<index>/root_bone_name``)."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:41
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:47
+#: ../../classes/class_springbonesimulator3d.rst:103
+#: ../../classes/class_springbonesimulator3d.rst:115
+#: ../../classes/class_springbonesimulator3d.rst:121
+#: ../../classes/class_springbonesimulator3d.rst:135
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:47
+msgid ":ref:`external_force<class_SpringBoneSimulator3D_property_external_force>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:47
+msgid "``Vector3(0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:49
+#: ../../classes/class_springbonesimulator3d.rst:63
+#: ../../classes/class_springbonesimulator3d.rst:141
+#: ../../classes/class_springbonesimulator3d.rst:143
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:49
+msgid ":ref:`mutable_bone_axes<class_SpringBoneSimulator3D_property_mutable_bone_axes>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:49
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:51
+#: ../../classes/class_springbonesimulator3d.rst:71
+#: ../../classes/class_springbonesimulator3d.rst:79
+#: ../../classes/class_springbonesimulator3d.rst:87
+#: ../../classes/class_springbonesimulator3d.rst:95
+#: ../../classes/class_springbonesimulator3d.rst:105
+#: ../../classes/class_springbonesimulator3d.rst:109
+#: ../../classes/class_springbonesimulator3d.rst:129
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:51
+msgid ":ref:`setting_count<class_SpringBoneSimulator3D_property_setting_count>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:51
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:57
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:63
+msgid ":ref:`are_all_child_collisions_enabled<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:65
+#: ../../classes/class_springbonesimulator3d.rst:67
+#: ../../classes/class_springbonesimulator3d.rst:69
+#: ../../classes/class_springbonesimulator3d.rst:145
+#: ../../classes/class_springbonesimulator3d.rst:147
+#: ../../classes/class_springbonesimulator3d.rst:149
+#: ../../classes/class_springbonesimulator3d.rst:151
+#: ../../classes/class_springbonesimulator3d.rst:153
+#: ../../classes/class_springbonesimulator3d.rst:155
+#: ../../classes/class_springbonesimulator3d.rst:157
+#: ../../classes/class_springbonesimulator3d.rst:159
+#: ../../classes/class_springbonesimulator3d.rst:161
+#: ../../classes/class_springbonesimulator3d.rst:163
+#: ../../classes/class_springbonesimulator3d.rst:165
+#: ../../classes/class_springbonesimulator3d.rst:167
+#: ../../classes/class_springbonesimulator3d.rst:169
+#: ../../classes/class_springbonesimulator3d.rst:171
+#: ../../classes/class_springbonesimulator3d.rst:173
+#: ../../classes/class_springbonesimulator3d.rst:175
+#: ../../classes/class_springbonesimulator3d.rst:177
+#: ../../classes/class_springbonesimulator3d.rst:179
+#: ../../classes/class_springbonesimulator3d.rst:181
+#: ../../classes/class_springbonesimulator3d.rst:183
+#: ../../classes/class_springbonesimulator3d.rst:185
+#: ../../classes/class_springbonesimulator3d.rst:187
+#: ../../classes/class_springbonesimulator3d.rst:189
+#: ../../classes/class_springbonesimulator3d.rst:191
+#: ../../classes/class_springbonesimulator3d.rst:193
+#: ../../classes/class_springbonesimulator3d.rst:195
+#: ../../classes/class_springbonesimulator3d.rst:197
+#: ../../classes/class_springbonesimulator3d.rst:199
+#: ../../classes/class_springbonesimulator3d.rst:201
+#: ../../classes/class_springbonesimulator3d.rst:203
+#: ../../classes/class_springbonesimulator3d.rst:205
+#: ../../classes/class_springbonesimulator3d.rst:207
+#: ../../classes/class_springbonesimulator3d.rst:209
+#: ../../classes/class_springbonesimulator3d.rst:211
+#: ../../classes/class_springbonesimulator3d.rst:213
+#: ../../classes/class_springbonesimulator3d.rst:215
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:65
+msgid ":ref:`clear_collisions<class_SpringBoneSimulator3D_method_clear_collisions>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:67
+msgid ":ref:`clear_exclude_collisions<class_SpringBoneSimulator3D_method_clear_exclude_collisions>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:69
+msgid ":ref:`clear_settings<class_SpringBoneSimulator3D_method_clear_settings>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:71
+msgid ":ref:`get_center_bone<class_SpringBoneSimulator3D_method_get_center_bone>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:73
+#: ../../classes/class_springbonesimulator3d.rst:93
+#: ../../classes/class_springbonesimulator3d.rst:107
+#: ../../classes/class_springbonesimulator3d.rst:131
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:73
+msgid ":ref:`get_center_bone_name<class_SpringBoneSimulator3D_method_get_center_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:75
+msgid ":ref:`CenterFrom<enum_SpringBoneSimulator3D_CenterFrom>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:75
+msgid ":ref:`get_center_from<class_SpringBoneSimulator3D_method_get_center_from>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:77
+#: ../../classes/class_springbonesimulator3d.rst:81
+#: ../../classes/class_springbonesimulator3d.rst:97
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:77
+msgid ":ref:`get_center_node<class_SpringBoneSimulator3D_method_get_center_node>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:79
+msgid ":ref:`get_collision_count<class_SpringBoneSimulator3D_method_get_collision_count>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:81
+msgid ":ref:`get_collision_path<class_SpringBoneSimulator3D_method_get_collision_path>`\\ (\\ index\\: :ref:`int<class_int>`, collision\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:83
+#: ../../classes/class_springbonesimulator3d.rst:91
+#: ../../classes/class_springbonesimulator3d.rst:99
+#: ../../classes/class_springbonesimulator3d.rst:111
+#: ../../classes/class_springbonesimulator3d.rst:113
+#: ../../classes/class_springbonesimulator3d.rst:117
+#: ../../classes/class_springbonesimulator3d.rst:123
+#: ../../classes/class_springbonesimulator3d.rst:125
+#: ../../classes/class_springbonesimulator3d.rst:137
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:83
+msgid ":ref:`get_drag<class_SpringBoneSimulator3D_method_get_drag>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:85
+#: ../../classes/class_springbonesimulator3d.rst:101
+#: ../../classes/class_springbonesimulator3d.rst:127
+#: ../../classes/class_springbonesimulator3d.rst:139
+msgid ":ref:`Curve<class_Curve>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:85
+msgid ":ref:`get_drag_damping_curve<class_SpringBoneSimulator3D_method_get_drag_damping_curve>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:87
+msgid ":ref:`get_end_bone<class_SpringBoneSimulator3D_method_get_end_bone>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:89
+msgid ":ref:`BoneDirection<enum_SkeletonModifier3D_BoneDirection>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:89
+msgid ":ref:`get_end_bone_direction<class_SpringBoneSimulator3D_method_get_end_bone_direction>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:91
+msgid ":ref:`get_end_bone_length<class_SpringBoneSimulator3D_method_get_end_bone_length>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:93
+msgid ":ref:`get_end_bone_name<class_SpringBoneSimulator3D_method_get_end_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:95
+msgid ":ref:`get_exclude_collision_count<class_SpringBoneSimulator3D_method_get_exclude_collision_count>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:97
+msgid ":ref:`get_exclude_collision_path<class_SpringBoneSimulator3D_method_get_exclude_collision_path>`\\ (\\ index\\: :ref:`int<class_int>`, collision\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:99
+msgid ":ref:`get_gravity<class_SpringBoneSimulator3D_method_get_gravity>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:101
+msgid ":ref:`get_gravity_damping_curve<class_SpringBoneSimulator3D_method_get_gravity_damping_curve>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:103
+msgid ":ref:`get_gravity_direction<class_SpringBoneSimulator3D_method_get_gravity_direction>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:105
+msgid ":ref:`get_joint_bone<class_SpringBoneSimulator3D_method_get_joint_bone>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:107
+msgid ":ref:`get_joint_bone_name<class_SpringBoneSimulator3D_method_get_joint_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:109
+msgid ":ref:`get_joint_count<class_SpringBoneSimulator3D_method_get_joint_count>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:111
+msgid ":ref:`get_joint_drag<class_SpringBoneSimulator3D_method_get_joint_drag>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:113
+msgid ":ref:`get_joint_gravity<class_SpringBoneSimulator3D_method_get_joint_gravity>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:115
+msgid ":ref:`get_joint_gravity_direction<class_SpringBoneSimulator3D_method_get_joint_gravity_direction>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:117
+msgid ":ref:`get_joint_radius<class_SpringBoneSimulator3D_method_get_joint_radius>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:119
+#: ../../classes/class_springbonesimulator3d.rst:133
+msgid ":ref:`RotationAxis<enum_SkeletonModifier3D_RotationAxis>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:119
+msgid ":ref:`get_joint_rotation_axis<class_SpringBoneSimulator3D_method_get_joint_rotation_axis>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:121
+msgid ":ref:`get_joint_rotation_axis_vector<class_SpringBoneSimulator3D_method_get_joint_rotation_axis_vector>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:123
+msgid ":ref:`get_joint_stiffness<class_SpringBoneSimulator3D_method_get_joint_stiffness>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:125
+msgid ":ref:`get_radius<class_SpringBoneSimulator3D_method_get_radius>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:127
+msgid ":ref:`get_radius_damping_curve<class_SpringBoneSimulator3D_method_get_radius_damping_curve>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:129
+msgid ":ref:`get_root_bone<class_SpringBoneSimulator3D_method_get_root_bone>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:131
+msgid ":ref:`get_root_bone_name<class_SpringBoneSimulator3D_method_get_root_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:133
+msgid ":ref:`get_rotation_axis<class_SpringBoneSimulator3D_method_get_rotation_axis>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:135
+msgid ":ref:`get_rotation_axis_vector<class_SpringBoneSimulator3D_method_get_rotation_axis_vector>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:137
+msgid ":ref:`get_stiffness<class_SpringBoneSimulator3D_method_get_stiffness>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:139
+msgid ":ref:`get_stiffness_damping_curve<class_SpringBoneSimulator3D_method_get_stiffness_damping_curve>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:141
+msgid ":ref:`is_config_individual<class_SpringBoneSimulator3D_method_is_config_individual>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:143
+msgid ":ref:`is_end_bone_extended<class_SpringBoneSimulator3D_method_is_end_bone_extended>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:145
+msgid ":ref:`reset<class_SpringBoneSimulator3D_method_reset>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:147
+msgid ":ref:`set_center_bone<class_SpringBoneSimulator3D_method_set_center_bone>`\\ (\\ index\\: :ref:`int<class_int>`, bone\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:149
+msgid ":ref:`set_center_bone_name<class_SpringBoneSimulator3D_method_set_center_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`, bone_name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:151
+msgid ":ref:`set_center_from<class_SpringBoneSimulator3D_method_set_center_from>`\\ (\\ index\\: :ref:`int<class_int>`, center_from\\: :ref:`CenterFrom<enum_SpringBoneSimulator3D_CenterFrom>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:153
+msgid ":ref:`set_center_node<class_SpringBoneSimulator3D_method_set_center_node>`\\ (\\ index\\: :ref:`int<class_int>`, node_path\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:155
+msgid ":ref:`set_collision_count<class_SpringBoneSimulator3D_method_set_collision_count>`\\ (\\ index\\: :ref:`int<class_int>`, count\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:157
+msgid ":ref:`set_collision_path<class_SpringBoneSimulator3D_method_set_collision_path>`\\ (\\ index\\: :ref:`int<class_int>`, collision\\: :ref:`int<class_int>`, node_path\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:159
+msgid ":ref:`set_drag<class_SpringBoneSimulator3D_method_set_drag>`\\ (\\ index\\: :ref:`int<class_int>`, drag\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:161
+msgid ":ref:`set_drag_damping_curve<class_SpringBoneSimulator3D_method_set_drag_damping_curve>`\\ (\\ index\\: :ref:`int<class_int>`, curve\\: :ref:`Curve<class_Curve>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:163
+msgid ":ref:`set_enable_all_child_collisions<class_SpringBoneSimulator3D_method_set_enable_all_child_collisions>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:165
+msgid ":ref:`set_end_bone<class_SpringBoneSimulator3D_method_set_end_bone>`\\ (\\ index\\: :ref:`int<class_int>`, bone\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:167
+msgid ":ref:`set_end_bone_direction<class_SpringBoneSimulator3D_method_set_end_bone_direction>`\\ (\\ index\\: :ref:`int<class_int>`, bone_direction\\: :ref:`BoneDirection<enum_SkeletonModifier3D_BoneDirection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:169
+msgid ":ref:`set_end_bone_length<class_SpringBoneSimulator3D_method_set_end_bone_length>`\\ (\\ index\\: :ref:`int<class_int>`, length\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:171
+msgid ":ref:`set_end_bone_name<class_SpringBoneSimulator3D_method_set_end_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`, bone_name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:173
+msgid ":ref:`set_exclude_collision_count<class_SpringBoneSimulator3D_method_set_exclude_collision_count>`\\ (\\ index\\: :ref:`int<class_int>`, count\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:175
+msgid ":ref:`set_exclude_collision_path<class_SpringBoneSimulator3D_method_set_exclude_collision_path>`\\ (\\ index\\: :ref:`int<class_int>`, collision\\: :ref:`int<class_int>`, node_path\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:177
+msgid ":ref:`set_extend_end_bone<class_SpringBoneSimulator3D_method_set_extend_end_bone>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:179
+msgid ":ref:`set_gravity<class_SpringBoneSimulator3D_method_set_gravity>`\\ (\\ index\\: :ref:`int<class_int>`, gravity\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:181
+msgid ":ref:`set_gravity_damping_curve<class_SpringBoneSimulator3D_method_set_gravity_damping_curve>`\\ (\\ index\\: :ref:`int<class_int>`, curve\\: :ref:`Curve<class_Curve>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:183
+msgid ":ref:`set_gravity_direction<class_SpringBoneSimulator3D_method_set_gravity_direction>`\\ (\\ index\\: :ref:`int<class_int>`, gravity_direction\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:185
+msgid ":ref:`set_individual_config<class_SpringBoneSimulator3D_method_set_individual_config>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:187
+msgid ":ref:`set_joint_drag<class_SpringBoneSimulator3D_method_set_joint_drag>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, drag\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:189
+msgid ":ref:`set_joint_gravity<class_SpringBoneSimulator3D_method_set_joint_gravity>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, gravity\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:191
+msgid ":ref:`set_joint_gravity_direction<class_SpringBoneSimulator3D_method_set_joint_gravity_direction>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, gravity_direction\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:193
+msgid ":ref:`set_joint_radius<class_SpringBoneSimulator3D_method_set_joint_radius>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, radius\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:195
+msgid ":ref:`set_joint_rotation_axis<class_SpringBoneSimulator3D_method_set_joint_rotation_axis>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, axis\\: :ref:`RotationAxis<enum_SkeletonModifier3D_RotationAxis>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:197
+msgid ":ref:`set_joint_rotation_axis_vector<class_SpringBoneSimulator3D_method_set_joint_rotation_axis_vector>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, vector\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:199
+msgid ":ref:`set_joint_stiffness<class_SpringBoneSimulator3D_method_set_joint_stiffness>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, stiffness\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:201
+msgid ":ref:`set_radius<class_SpringBoneSimulator3D_method_set_radius>`\\ (\\ index\\: :ref:`int<class_int>`, radius\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:203
+msgid ":ref:`set_radius_damping_curve<class_SpringBoneSimulator3D_method_set_radius_damping_curve>`\\ (\\ index\\: :ref:`int<class_int>`, curve\\: :ref:`Curve<class_Curve>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:205
+msgid ":ref:`set_root_bone<class_SpringBoneSimulator3D_method_set_root_bone>`\\ (\\ index\\: :ref:`int<class_int>`, bone\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:207
+msgid ":ref:`set_root_bone_name<class_SpringBoneSimulator3D_method_set_root_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`, bone_name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:209
+msgid ":ref:`set_rotation_axis<class_SpringBoneSimulator3D_method_set_rotation_axis>`\\ (\\ index\\: :ref:`int<class_int>`, axis\\: :ref:`RotationAxis<enum_SkeletonModifier3D_RotationAxis>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:211
+msgid ":ref:`set_rotation_axis_vector<class_SpringBoneSimulator3D_method_set_rotation_axis_vector>`\\ (\\ index\\: :ref:`int<class_int>`, vector\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:213
+msgid ":ref:`set_stiffness<class_SpringBoneSimulator3D_method_set_stiffness>`\\ (\\ index\\: :ref:`int<class_int>`, stiffness\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:215
+msgid ":ref:`set_stiffness_damping_curve<class_SpringBoneSimulator3D_method_set_stiffness_damping_curve>`\\ (\\ index\\: :ref:`int<class_int>`, curve\\: :ref:`Curve<class_Curve>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:225
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:231
+msgid "enum **CenterFrom**: :ref:`🔗<enum_SpringBoneSimulator3D_CenterFrom>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:237
+msgid ":ref:`CenterFrom<enum_SpringBoneSimulator3D_CenterFrom>` **CENTER_FROM_WORLD_ORIGIN** = ``0``"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:239
+msgid "The world origin is defined as center."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:245
+msgid ":ref:`CenterFrom<enum_SpringBoneSimulator3D_CenterFrom>` **CENTER_FROM_NODE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:247
+msgid "The :ref:`Node3D<class_Node3D>` specified by :ref:`set_center_node()<class_SpringBoneSimulator3D_method_set_center_node>` is defined as center."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:249
+#: ../../classes/class_springbonesimulator3d.rst:259
+msgid "If :ref:`Node3D<class_Node3D>` is not found, the parent :ref:`Skeleton3D<class_Skeleton3D>` is treated as center."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:255
+msgid ":ref:`CenterFrom<enum_SpringBoneSimulator3D_CenterFrom>` **CENTER_FROM_BONE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:257
+msgid "The bone pose origin of the parent :ref:`Skeleton3D<class_Skeleton3D>` specified by :ref:`set_center_bone()<class_SpringBoneSimulator3D_method_set_center_bone>` is defined as center."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:268
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:274
+msgid ":ref:`Vector3<class_Vector3>` **external_force** = ``Vector3(0, 0, 0)`` :ref:`🔗<class_SpringBoneSimulator3D_property_external_force>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:278
+msgid "|void| **set_external_force**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:279
+msgid ":ref:`Vector3<class_Vector3>` **get_external_force**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:281
+msgid "The constant force that always affected bones. It is equal to the result when the parent :ref:`Skeleton3D<class_Skeleton3D>` moves at this speed in the opposite direction."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:283
+msgid "This is useful for effects such as wind and anti-gravity."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:293
+msgid ":ref:`bool<class_bool>` **mutable_bone_axes** = ``true`` :ref:`🔗<class_SpringBoneSimulator3D_property_mutable_bone_axes>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:297
+msgid "|void| **set_mutable_bone_axes**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:298
+msgid ":ref:`bool<class_bool>` **are_bone_axes_mutable**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:300
+msgid "If ``true``, the solver retrieves the bone axis from the bone pose every frame."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:302
+msgid "If ``false``, the solver retrieves the bone axis from the bone rest and caches it, which increases performance slightly, but position changes in the bone pose made before processing this **SpringBoneSimulator3D** are ignored."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:312
+msgid ":ref:`int<class_int>` **setting_count** = ``0`` :ref:`🔗<class_SpringBoneSimulator3D_property_setting_count>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:316
+msgid "|void| **set_setting_count**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:317
+msgid ":ref:`int<class_int>` **get_setting_count**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:319
+msgid "The number of settings."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:328
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:334
+msgid ":ref:`bool<class_bool>` **are_all_child_collisions_enabled**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:336
+msgid "Returns ``true`` if all child :ref:`SpringBoneCollision3D<class_SpringBoneCollision3D>`\\ s are contained in the collision list at ``index`` in the settings."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:346
+msgid "|void| **clear_collisions**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_clear_collisions>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:348
+msgid "Clears all collisions from the collision list at ``index`` in the settings when :ref:`are_all_child_collisions_enabled()<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>` is ``false``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:358
+msgid "|void| **clear_exclude_collisions**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_clear_exclude_collisions>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:360
+msgid "Clears all exclude collisions from the collision list at ``index`` in the settings when :ref:`are_all_child_collisions_enabled()<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:370
+msgid "|void| **clear_settings**\\ (\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_clear_settings>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:372
+msgid "Clears all settings."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:382
+msgid ":ref:`int<class_int>` **get_center_bone**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_center_bone>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:384
+msgid "Returns the center bone index of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:394
+msgid ":ref:`String<class_String>` **get_center_bone_name**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_center_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:396
+msgid "Returns the center bone name of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:406
+msgid ":ref:`CenterFrom<enum_SpringBoneSimulator3D_CenterFrom>` **get_center_from**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_center_from>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:408
+msgid "Returns what the center originates from in the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:418
+msgid ":ref:`NodePath<class_NodePath>` **get_center_node**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_center_node>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:420
+msgid "Returns the center node path of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:430
+msgid ":ref:`int<class_int>` **get_collision_count**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_collision_count>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:432
+msgid "Returns the collision count of the bone chain's collision list when :ref:`are_all_child_collisions_enabled()<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>` is ``false``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:442
+msgid ":ref:`NodePath<class_NodePath>` **get_collision_path**\\ (\\ index\\: :ref:`int<class_int>`, collision\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_collision_path>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:444
+msgid "Returns the node path of the :ref:`SpringBoneCollision3D<class_SpringBoneCollision3D>` at ``collision`` in the bone chain's collision list when :ref:`are_all_child_collisions_enabled()<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>` is ``false``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:454
+msgid ":ref:`float<class_float>` **get_drag**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_drag>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:456
+#: ../../classes/class_springbonesimulator3d.rst:468
+msgid "Returns the drag force damping curve of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:466
+msgid ":ref:`Curve<class_Curve>` **get_drag_damping_curve**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_drag_damping_curve>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:478
+msgid ":ref:`int<class_int>` **get_end_bone**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_end_bone>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:480
+msgid "Returns the end bone index of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:490
+msgid ":ref:`BoneDirection<enum_SkeletonModifier3D_BoneDirection>` **get_end_bone_direction**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_end_bone_direction>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:492
+msgid "Returns the tail direction of the end bone of the bone chain when :ref:`is_end_bone_extended()<class_SpringBoneSimulator3D_method_is_end_bone_extended>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:502
+msgid ":ref:`float<class_float>` **get_end_bone_length**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_end_bone_length>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:504
+msgid "Returns the end bone tail length of the bone chain when :ref:`is_end_bone_extended()<class_SpringBoneSimulator3D_method_is_end_bone_extended>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:514
+msgid ":ref:`String<class_String>` **get_end_bone_name**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_end_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:516
+msgid "Returns the end bone name of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:526
+msgid ":ref:`int<class_int>` **get_exclude_collision_count**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_exclude_collision_count>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:528
+msgid "Returns the exclude collision count of the bone chain's exclude collision list when :ref:`are_all_child_collisions_enabled()<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:538
+msgid ":ref:`NodePath<class_NodePath>` **get_exclude_collision_path**\\ (\\ index\\: :ref:`int<class_int>`, collision\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_exclude_collision_path>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:540
+msgid "Returns the node path of the :ref:`SpringBoneCollision3D<class_SpringBoneCollision3D>` at ``collision`` in the bone chain's exclude collision list when :ref:`are_all_child_collisions_enabled()<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:550
+msgid ":ref:`float<class_float>` **get_gravity**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_gravity>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:552
+msgid "Returns the gravity amount of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:562
+msgid ":ref:`Curve<class_Curve>` **get_gravity_damping_curve**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_gravity_damping_curve>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:564
+msgid "Returns the gravity amount damping curve of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:574
+msgid ":ref:`Vector3<class_Vector3>` **get_gravity_direction**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_gravity_direction>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:576
+msgid "Returns the gravity direction of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:586
+msgid ":ref:`int<class_int>` **get_joint_bone**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_joint_bone>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:588
+msgid "Returns the bone index at ``joint`` in the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:598
+msgid ":ref:`String<class_String>` **get_joint_bone_name**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_joint_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:600
+msgid "Returns the bone name at ``joint`` in the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:610
+msgid ":ref:`int<class_int>` **get_joint_count**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_joint_count>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:612
+msgid "Returns the joint count of the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:622
+msgid ":ref:`float<class_float>` **get_joint_drag**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_joint_drag>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:624
+msgid "Returns the drag force at ``joint`` in the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:634
+msgid ":ref:`float<class_float>` **get_joint_gravity**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_joint_gravity>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:636
+msgid "Returns the gravity amount at ``joint`` in the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:646
+msgid ":ref:`Vector3<class_Vector3>` **get_joint_gravity_direction**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_joint_gravity_direction>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:648
+msgid "Returns the gravity direction at ``joint`` in the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:658
+msgid ":ref:`float<class_float>` **get_joint_radius**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_joint_radius>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:660
+msgid "Returns the radius at ``joint`` in the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:670
+msgid ":ref:`RotationAxis<enum_SkeletonModifier3D_RotationAxis>` **get_joint_rotation_axis**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_joint_rotation_axis>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:672
+msgid "Returns the rotation axis at ``joint`` in the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:682
+msgid ":ref:`Vector3<class_Vector3>` **get_joint_rotation_axis_vector**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_joint_rotation_axis_vector>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:684
+msgid "Returns the rotation axis vector for the specified joint in the bone chain. This vector represents the axis around which the joint can rotate. It is determined based on the rotation axis set for the joint."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:686
+msgid "If :ref:`get_joint_rotation_axis()<class_SpringBoneSimulator3D_method_get_joint_rotation_axis>` is :ref:`SkeletonModifier3D.ROTATION_AXIS_ALL<class_SkeletonModifier3D_constant_ROTATION_AXIS_ALL>`, this method returns ``Vector3(0, 0, 0)``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:696
+msgid ":ref:`float<class_float>` **get_joint_stiffness**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_joint_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:698
+msgid "Returns the stiffness force at ``joint`` in the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:708
+msgid ":ref:`float<class_float>` **get_radius**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_radius>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:710
+msgid "Returns the joint radius of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:720
+msgid ":ref:`Curve<class_Curve>` **get_radius_damping_curve**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_radius_damping_curve>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:722
+msgid "Returns the joint radius damping curve of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:732
+msgid ":ref:`int<class_int>` **get_root_bone**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_root_bone>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:734
+msgid "Returns the root bone index of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:744
+msgid ":ref:`String<class_String>` **get_root_bone_name**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_root_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:746
+msgid "Returns the root bone name of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:756
+msgid ":ref:`RotationAxis<enum_SkeletonModifier3D_RotationAxis>` **get_rotation_axis**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_rotation_axis>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:758
+msgid "Returns the rotation axis of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:768
+msgid ":ref:`Vector3<class_Vector3>` **get_rotation_axis_vector**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_rotation_axis_vector>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:770
+msgid "Returns the rotation axis vector of the bone chain. This vector represents the axis around which the bone chain can rotate. It is determined based on the rotation axis set for the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:772
+msgid "If :ref:`get_rotation_axis()<class_SpringBoneSimulator3D_method_get_rotation_axis>` is :ref:`SkeletonModifier3D.ROTATION_AXIS_ALL<class_SkeletonModifier3D_constant_ROTATION_AXIS_ALL>`, this method returns ``Vector3(0, 0, 0)``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:782
+msgid ":ref:`float<class_float>` **get_stiffness**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:784
+msgid "Returns the stiffness force of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:794
+msgid ":ref:`Curve<class_Curve>` **get_stiffness_damping_curve**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_get_stiffness_damping_curve>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:796
+msgid "Returns the stiffness force damping curve of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:806
+msgid ":ref:`bool<class_bool>` **is_config_individual**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_is_config_individual>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:808
+msgid "Returns ``true`` if the config can be edited individually for each joint."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:818
+msgid ":ref:`bool<class_bool>` **is_end_bone_extended**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SpringBoneSimulator3D_method_is_end_bone_extended>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:820
+msgid "Returns ``true`` if the end bone is extended to have a tail."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:830
+msgid "|void| **reset**\\ (\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_reset>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:832
+msgid "Resets a simulating state with respect to the current bone pose."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:834
+msgid "It is useful to prevent the simulation result getting violent. For example, calling this immediately after a call to :ref:`AnimationPlayer.play()<class_AnimationPlayer_method_play>` without a fading, or within the previous :ref:`SkeletonModifier3D.modification_processed<class_SkeletonModifier3D_signal_modification_processed>` signal if it's condition changes significantly."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:844
+msgid "|void| **set_center_bone**\\ (\\ index\\: :ref:`int<class_int>`, bone\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_center_bone>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:846
+msgid "Sets the center bone index of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:856
+msgid "|void| **set_center_bone_name**\\ (\\ index\\: :ref:`int<class_int>`, bone_name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_center_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:858
+msgid "Sets the center bone name of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:868
+msgid "|void| **set_center_from**\\ (\\ index\\: :ref:`int<class_int>`, center_from\\: :ref:`CenterFrom<enum_SpringBoneSimulator3D_CenterFrom>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_center_from>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:870
+msgid "Sets what the center originates from in the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:872
+msgid "Bone movement is calculated based on the difference in relative distance between center and bone in the previous and next frames."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:874
+msgid "For example, if the parent :ref:`Skeleton3D<class_Skeleton3D>` is used as the center, the bones are considered to have not moved if the :ref:`Skeleton3D<class_Skeleton3D>` moves in the world."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:876
+msgid "In this case, only a change in the bone pose is considered to be a bone movement."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:886
+msgid "|void| **set_center_node**\\ (\\ index\\: :ref:`int<class_int>`, node_path\\: :ref:`NodePath<class_NodePath>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_center_node>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:888
+msgid "Sets the center node path of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:898
+msgid "|void| **set_collision_count**\\ (\\ index\\: :ref:`int<class_int>`, count\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_collision_count>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:900
+msgid "Sets the number of collisions in the collision list at ``index`` in the settings when :ref:`are_all_child_collisions_enabled()<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>` is ``false``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:910
+msgid "|void| **set_collision_path**\\ (\\ index\\: :ref:`int<class_int>`, collision\\: :ref:`int<class_int>`, node_path\\: :ref:`NodePath<class_NodePath>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_collision_path>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:912
+msgid "Sets the node path of the :ref:`SpringBoneCollision3D<class_SpringBoneCollision3D>` at ``collision`` in the bone chain's collision list when :ref:`are_all_child_collisions_enabled()<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>` is ``false``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:922
+msgid "|void| **set_drag**\\ (\\ index\\: :ref:`int<class_int>`, drag\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_drag>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:924
+msgid "Sets the drag force of the bone chain. The greater the value, the more suppressed the wiggling."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:926
+msgid "The value is scaled by :ref:`set_drag_damping_curve()<class_SpringBoneSimulator3D_method_set_drag_damping_curve>` and cached in each joint setting in the joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:936
+msgid "|void| **set_drag_damping_curve**\\ (\\ index\\: :ref:`int<class_int>`, curve\\: :ref:`Curve<class_Curve>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_drag_damping_curve>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:938
+msgid "Sets the drag force damping curve of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:948
+msgid "|void| **set_enable_all_child_collisions**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_enable_all_child_collisions>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:950
+msgid "If ``enabled`` is ``true``, all child :ref:`SpringBoneCollision3D<class_SpringBoneCollision3D>`\\ s are colliding and :ref:`set_exclude_collision_path()<class_SpringBoneSimulator3D_method_set_exclude_collision_path>` is enabled as an exclusion list at ``index`` in the settings."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:952
+msgid "If ``enabled`` is ``false``, you need to manually register all valid collisions with :ref:`set_collision_path()<class_SpringBoneSimulator3D_method_set_collision_path>`."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:962
+msgid "|void| **set_end_bone**\\ (\\ index\\: :ref:`int<class_int>`, bone\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_end_bone>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:964
+msgid "Sets the end bone index of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:974
+msgid "|void| **set_end_bone_direction**\\ (\\ index\\: :ref:`int<class_int>`, bone_direction\\: :ref:`BoneDirection<enum_SkeletonModifier3D_BoneDirection>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_end_bone_direction>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:976
+msgid "Sets the end bone tail direction of the bone chain when :ref:`is_end_bone_extended()<class_SpringBoneSimulator3D_method_is_end_bone_extended>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:986
+msgid "|void| **set_end_bone_length**\\ (\\ index\\: :ref:`int<class_int>`, length\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_end_bone_length>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:988
+msgid "Sets the end bone tail length of the bone chain when :ref:`is_end_bone_extended()<class_SpringBoneSimulator3D_method_is_end_bone_extended>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:998
+msgid "|void| **set_end_bone_name**\\ (\\ index\\: :ref:`int<class_int>`, bone_name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_end_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1000
+msgid "Sets the end bone name of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1002
+msgid "\\ **Note:** End bone must be the root bone or a child of the root bone. If they are the same, the tail must be extended by :ref:`set_extend_end_bone()<class_SpringBoneSimulator3D_method_set_extend_end_bone>` to jiggle the bone."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1012
+msgid "|void| **set_exclude_collision_count**\\ (\\ index\\: :ref:`int<class_int>`, count\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_exclude_collision_count>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1014
+msgid "Sets the number of exclude collisions in the exclude collision list at ``index`` in the settings when :ref:`are_all_child_collisions_enabled()<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1024
+msgid "|void| **set_exclude_collision_path**\\ (\\ index\\: :ref:`int<class_int>`, collision\\: :ref:`int<class_int>`, node_path\\: :ref:`NodePath<class_NodePath>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_exclude_collision_path>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1026
+msgid "Sets the node path of the :ref:`SpringBoneCollision3D<class_SpringBoneCollision3D>` at ``collision`` in the bone chain's exclude collision list when :ref:`are_all_child_collisions_enabled()<class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1036
+msgid "|void| **set_extend_end_bone**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_extend_end_bone>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1038
+msgid "If ``enabled`` is ``true``, the end bone is extended to have a tail."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1040
+msgid "The extended tail config is allocated to the last element in the joint list. In other words, if you set ``enabled`` to ``false``, the config of the last element in the joint list has no effect in the simulated result."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1050
+msgid "|void| **set_gravity**\\ (\\ index\\: :ref:`int<class_int>`, gravity\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_gravity>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1052
+msgid "Sets the gravity amount of the bone chain. This value is not an acceleration, but a constant velocity of movement in :ref:`set_gravity_direction()<class_SpringBoneSimulator3D_method_set_gravity_direction>`."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1054
+msgid "If ``gravity`` is not ``0``, the modified pose will not return to the original pose since it is always affected by gravity."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1056
+msgid "The value is scaled by :ref:`set_gravity_damping_curve()<class_SpringBoneSimulator3D_method_set_gravity_damping_curve>` and cached in each joint setting in the joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1066
+msgid "|void| **set_gravity_damping_curve**\\ (\\ index\\: :ref:`int<class_int>`, curve\\: :ref:`Curve<class_Curve>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_gravity_damping_curve>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1068
+msgid "Sets the gravity amount damping curve of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1078
+msgid "|void| **set_gravity_direction**\\ (\\ index\\: :ref:`int<class_int>`, gravity_direction\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_gravity_direction>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1080
+msgid "Sets the gravity direction of the bone chain. This value is internally normalized and then multiplied by :ref:`set_gravity()<class_SpringBoneSimulator3D_method_set_gravity>`."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1082
+msgid "The value is cached in each joint setting in the joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1092
+msgid "|void| **set_individual_config**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_individual_config>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1094
+msgid "If ``enabled`` is ``true``, the config can be edited individually for each joint."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1104
+msgid "|void| **set_joint_drag**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, drag\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_joint_drag>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1106
+msgid "Sets the drag force at ``joint`` in the bone chain's joint list when :ref:`is_config_individual()<class_SpringBoneSimulator3D_method_is_config_individual>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1116
+msgid "|void| **set_joint_gravity**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, gravity\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_joint_gravity>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1118
+msgid "Sets the gravity amount at ``joint`` in the bone chain's joint list when :ref:`is_config_individual()<class_SpringBoneSimulator3D_method_is_config_individual>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1128
+msgid "|void| **set_joint_gravity_direction**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, gravity_direction\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_joint_gravity_direction>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1130
+msgid "Sets the gravity direction at ``joint`` in the bone chain's joint list when :ref:`is_config_individual()<class_SpringBoneSimulator3D_method_is_config_individual>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1140
+msgid "|void| **set_joint_radius**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, radius\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_joint_radius>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1142
+msgid "Sets the joint radius at ``joint`` in the bone chain's joint list when :ref:`is_config_individual()<class_SpringBoneSimulator3D_method_is_config_individual>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1152
+msgid "|void| **set_joint_rotation_axis**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, axis\\: :ref:`RotationAxis<enum_SkeletonModifier3D_RotationAxis>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_joint_rotation_axis>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1154
+msgid "Sets the rotation axis at ``joint`` in the bone chain's joint list when :ref:`is_config_individual()<class_SpringBoneSimulator3D_method_is_config_individual>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1156
+#: ../../classes/class_springbonesimulator3d.rst:1252
+msgid "The axes are based on the reference pose's space, if ``axis`` is :ref:`SkeletonModifier3D.ROTATION_AXIS_CUSTOM<class_SkeletonModifier3D_constant_ROTATION_AXIS_CUSTOM>`, you can specify any axis."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1158
+#: ../../classes/class_springbonesimulator3d.rst:1254
+msgid "In here, the reference pose is the bone pose immediately before the simulation."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1160
+msgid "\\ **Note:** The rotation axis and the forward vector shouldn't be colinear to avoid unintended rotation since **SpringBoneSimulator3D** does not factor in twisting forces."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1170
+msgid "|void| **set_joint_rotation_axis_vector**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, vector\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_joint_rotation_axis_vector>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1172
+msgid "Sets the rotation axis vector for the specified joint in the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1174
+#: ../../classes/class_springbonesimulator3d.rst:1270
+msgid "This vector is normalized by an internal process and represents the axis around which the bone chain can rotate."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1176
+#: ../../classes/class_springbonesimulator3d.rst:1272
+msgid "If the vector length is ``0``, it is considered synonymous with :ref:`SkeletonModifier3D.ROTATION_AXIS_ALL<class_SkeletonModifier3D_constant_ROTATION_AXIS_ALL>`."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1186
+msgid "|void| **set_joint_stiffness**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, stiffness\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_joint_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1188
+msgid "Sets the stiffness force at ``joint`` in the bone chain's joint list when :ref:`is_config_individual()<class_SpringBoneSimulator3D_method_is_config_individual>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1198
+msgid "|void| **set_radius**\\ (\\ index\\: :ref:`int<class_int>`, radius\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_radius>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1200
+msgid "Sets the joint radius of the bone chain. It is used to move and slide with the :ref:`SpringBoneCollision3D<class_SpringBoneCollision3D>` in the collision list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1202
+msgid "The value is scaled by :ref:`set_radius_damping_curve()<class_SpringBoneSimulator3D_method_set_radius_damping_curve>` and cached in each joint setting in the joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1212
+msgid "|void| **set_radius_damping_curve**\\ (\\ index\\: :ref:`int<class_int>`, curve\\: :ref:`Curve<class_Curve>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_radius_damping_curve>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1214
+msgid "Sets the joint radius damping curve of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1224
+msgid "|void| **set_root_bone**\\ (\\ index\\: :ref:`int<class_int>`, bone\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_root_bone>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1226
+msgid "Sets the root bone index of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1236
+msgid "|void| **set_root_bone_name**\\ (\\ index\\: :ref:`int<class_int>`, bone_name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_root_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1238
+msgid "Sets the root bone name of the bone chain."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1248
+msgid "|void| **set_rotation_axis**\\ (\\ index\\: :ref:`int<class_int>`, axis\\: :ref:`RotationAxis<enum_SkeletonModifier3D_RotationAxis>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_rotation_axis>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1250
+msgid "Sets the rotation axis of the bone chain. If set to a specific axis, it acts like a hinge joint. The value is cached in each joint setting in the joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1256
+msgid "\\ **Note:** The rotation axis vector and the forward vector shouldn't be colinear to avoid unintended rotation since **SpringBoneSimulator3D** does not factor in twisting forces."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1266
+msgid "|void| **set_rotation_axis_vector**\\ (\\ index\\: :ref:`int<class_int>`, vector\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_rotation_axis_vector>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1268
+msgid "Sets the rotation axis vector of the bone chain. The value is cached in each joint setting in the joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1282
+msgid "|void| **set_stiffness**\\ (\\ index\\: :ref:`int<class_int>`, stiffness\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1284
+msgid "Sets the stiffness force of the bone chain. The greater the value, the faster it recovers to its initial pose."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1286
+msgid "If ``stiffness`` is ``0``, the modified pose will not return to the original pose."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1288
+msgid "The value is scaled by :ref:`set_stiffness_damping_curve()<class_SpringBoneSimulator3D_method_set_stiffness_damping_curve>` and cached in each joint setting in the joint list."
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1298
+msgid "|void| **set_stiffness_damping_curve**\\ (\\ index\\: :ref:`int<class_int>`, curve\\: :ref:`Curve<class_Curve>`\\ ) :ref:`🔗<class_SpringBoneSimulator3D_method_set_stiffness_damping_curve>`"
+msgstr ""
+
+#: ../../classes/class_springbonesimulator3d.rst:1300
+msgid "Sets the stiffness force damping curve of the bone chain."
+msgstr ""

@@ -1,0 +1,229 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/3d/particles/collision.rst:4
+msgid "3D Particle collisions"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:6
+msgid "Particle collisions"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:9
+msgid "Since GPU particles are processed entirely on the GPU, they don't have access to the game's physical world. If you need particles to collide with the environment, you have to set up particle collision nodes. There are four of them: :ref:`class_GPUParticlesCollisionBox3D`, :ref:`class_GPUParticlesCollisionSphere3D`, :ref:`class_GPUParticlesCollisionSDF3D`, and :ref:`class_GPUParticlesCollisionHeightField3D`."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:15
+msgid "Common properties"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:17
+msgid "Common particle collision properties"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:21
+msgid "Common collision properties"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:23
+msgid "There are some properties that you can find on all collision nodes. They're located in the ``GPUParticlesCollision3D`` section in the inspector."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:26
+msgid "The ``Cull Mask`` property controls which particle systems are affected by a collision node based on each system's :ref:`visibility layers <class_VisualInstance3D>`. A particle system collides with a collision node only if at least one of the system's visibility layers is enabled in the collider's cull mask."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:32
+msgid "Box collision"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:34
+msgid "Particle collision box"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:38
+msgid "Box collision in the node list"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:40
+msgid "Box collision nodes are shaped like a solid, rectangular box. You control their size with the ``Extents`` property. Box extents always measure half of the sides of its bounds, so a value of ``(X=1.0,Y=1.0,Z=1.0)`` creates a box that is 2 meters wide on each side. Box collision nodes are useful for simulating floor and wall geometry that particles should collide against."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:45
+msgid "To create a box collision node, add a new child node to your scene and select ``GPUParticlesCollisionBox3D`` from the list of available nodes. You can animate the box position or attach it to a moving node for more dynamic effects."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:49
+msgid "Box collision with particle systems"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:52
+msgid "Two particle systems collide with a box collision node"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:55
+msgid "Sphere collision"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:57
+msgid "Particle collision sphere"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:61
+msgid "Sphere collision in the node list"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:63
+msgid "Sphere collision nodes are shaped like a solid sphere. The ``Radius`` property controls the size of the sphere. While box collision nodes don't have to be perfect cubes, sphere collision nodes will always be spheres. If you want to set width independently from height, you have to change the ``Scale`` property in the ``Node3D`` section."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:68
+msgid "To create a sphere collision node, add a new child node to your scene and select ``GPUParticlesCollisionSphere3D`` from the list of available nodes. You can animate the sphere's position or attach it to a moving node for more dynamic effects."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:72
+msgid "Sphere collision with particle systems"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:75
+msgid "Two particle systems collide with a sphere collision node"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:78
+msgid "Height field collision"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:80
+msgid "Particle collision height field"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:84
+msgid "Height field collision in the node list"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:86
+msgid "Height field particle collision is very useful for large outdoor areas that need to collide with particles. At runtime, the node creates a height field from all the meshes within its bounds that match its cull mask. Particles collide against the mesh that this height field represents. Since the height field generation is done dynamically, it can follow the player camera around and react to changes in the level. Different settings for the height field density offer a wide range of performance adjustments."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:92
+msgid "To create a height field collision node, add a new child node to your scene and select ``GPUParticlesCollisionHeightField3D`` from the list of available nodes."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:95
+msgid "A height field collision node is shaped like a box. The ``Extents`` property controls its size. Extents always measure half of the sides of its bounds, so a value of ``(X=1.0,Y=1.0,Z=1.0)`` creates a box that is 2 meters wide on each side. Anything outside of the node's extents is ignored for height field creation."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:99
+msgid "The ``Resolution`` property controls how detailed the height field is. A lower resolution performs faster at the cost of accuracy. If the height field resolution is too low, it may look like particles penetrate level geometry or get stuck in the air during collision events. They might also ignore some smaller meshes completely."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:103
+msgid "Height field resolutions"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:106
+msgid "At low resolutions, height field collision misses some finer details (left)"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:108
+msgid "The ``Update Mode`` property controls when the height field is recreated from the meshes within its bounds. Set it to ``When Moved`` to make it refresh only when it moves. This performs well and is suited for static scenes that don't change very often. If you need particles to collide with dynamic objects that change position frequently, you can select ``Always`` to refresh every frame. This comes with a cost to performance and should only be used when necessary."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:116
+msgid "It's important to remember that when ``Update Mode`` is set to ``When Moved``, it is the *height field node* whose movement triggers an update. The height field is not updated when one of the meshes inside it moves."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:119
+msgid "The ``Follow Camera Enabled`` property makes the height field follow the current camera when enabled. It will update whenever the camera moves. This property can be used to make sure that there is always particle collision around the player while not wasting performance on regions that are out of sight or too far away."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:124
+msgid "SDF collision"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:128
+msgid "Particle SDF collision is only supported in the Forward+ and Mobile renderers, not Compatibility."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:131
+msgid "Particle collision SDF"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:135
+msgid "SDF collision in the node list"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:137
+msgid "SDF collision nodes create a `signed distance field <https://www.reddit.com/r/explainlikeimfive/comments/k2zbos/eli5_what_are_distance_fields_in_graphics>`_ that particles can collide with. SDF collision is similar to height field collision in that it turns multiple meshes within its bounds into a single collision volume for particles. A major difference is that signed distance fields can represent holes, tunnels and overhangs, which is impossible to do with height fields alone. The performance overhead is larger compared to height fields, so they're best suited for small-to-medium-sized environments."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:143
+msgid "To create an SDF collision node, add a new child node to your scene and select ``GPUParticlesCollisionSDF3D`` from the list of available nodes. SDF collision nodes have to be baked in order to have any effect on particles in the level. To do that, click the :button:`Bake SDF` button in the viewport toolbar while the SDF collision node is selected and choose a directory to store the baked data. Since SDF collision needs to be baked in the editor, it's static and cannot change at runtime."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:149
+msgid "SDF particle collision"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:152
+msgid "SDF particle collision allows for very detailed 3-dimensional collision shapes"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:154
+msgid "An SDF collision node is shaped like a box. The ``Extents`` property controls its size. Extents always measure half of the sides of its bounds, so a value of ``(X=1.0,Y=1.0,Z=1.0)`` creates a box that is 2 meters wide on each side. Anything outside of the node's extents is ignored for collision."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:158
+msgid "The ``Resolution`` property controls how detailed the distance field is. A lower resolution performs faster at the cost of accuracy. If the resolution is too low, it may look like particles penetrate level geometry or get stuck in the air during collision events. They might also ignore some smaller meshes completely."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:162
+msgid "Resolution comparison"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:165
+msgid "The same area covered by a signed distance field at different resolutions: 16 (left) and 256 (right)"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:167
+msgid "The ``Thickness`` property gives the distance field, which is usually hollow on the inside, a thickness to prevent particles from penetrating at high speeds. If you find that some particles don't collide with the level geometry and instead shoot right through it, try setting this property to a higher value."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:171
+msgid "The ``Bake Mask`` property controls which meshes will be considered when the SDF is baked. Only meshes that render on the active layers in the bake mask contribute to particle collision."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:175
+msgid "Troubleshooting"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:177
+msgid "For particle collision to work, the particle's :ref:`visibility AABB <doc_3d_particles_properties_draw>` must overlap with the collider's AABB. If collisions appear to be not working despite colliders being set up, generate an updated visibility AABB by selecting the GPUParticles3D node and choosing **GPUParticles3D > Generate Visibility AABB…** at the top of the 3D editor viewport."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:183
+msgid "If the particles move fast and colliders are thin. There are two solutions for this:"
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:185
+msgid "Make the colliders thicker. For instance, if particles cannot get below a solid floor, you could make the collider representing the floor thicker than its actual visual representation. The heightfield collider automatically handles this by design, as heightfields cannot represent \"room over room\" collision."
+msgstr ""
+
+#: ../../tutorials/3d/particles/collision.rst:190
+msgid "Increased ``Fixed FPS`` in the GPUParticles3D node, which will perform collision checks more often. This comes at a performance cost, so avoid setting this too high."
+msgstr ""

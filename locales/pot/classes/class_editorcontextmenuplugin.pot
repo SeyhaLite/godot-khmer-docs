@@ -1,0 +1,201 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editorcontextmenuplugin.rst:11
+msgid "EditorContextMenuPlugin"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:15
+msgid "Plugin for adding custom context menus in the editor."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:22
+msgid "**EditorContextMenuPlugin** allows for the addition of custom options in the editor's context menu."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:24
+msgid "Currently, context menus are supported for three commonly used areas: the file system, scene tree, and editor script list panel."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:29
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:35
+#: ../../classes/class_editorcontextmenuplugin.rst:37
+#: ../../classes/class_editorcontextmenuplugin.rst:39
+#: ../../classes/class_editorcontextmenuplugin.rst:41
+#: ../../classes/class_editorcontextmenuplugin.rst:43
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:35
+msgid ":ref:`_popup_menu<class_EditorContextMenuPlugin_private_method__popup_menu>`\\ (\\ paths\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:37
+msgid ":ref:`add_context_menu_item<class_EditorContextMenuPlugin_method_add_context_menu_item>`\\ (\\ name\\: :ref:`String<class_String>`, callback\\: :ref:`Callable<class_Callable>`, icon\\: :ref:`Texture2D<class_Texture2D>` = null\\ )"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:39
+msgid ":ref:`add_context_menu_item_from_shortcut<class_EditorContextMenuPlugin_method_add_context_menu_item_from_shortcut>`\\ (\\ name\\: :ref:`String<class_String>`, shortcut\\: :ref:`Shortcut<class_Shortcut>`, icon\\: :ref:`Texture2D<class_Texture2D>` = null\\ )"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:41
+msgid ":ref:`add_context_submenu_item<class_EditorContextMenuPlugin_method_add_context_submenu_item>`\\ (\\ name\\: :ref:`String<class_String>`, menu\\: :ref:`PopupMenu<class_PopupMenu>`, icon\\: :ref:`Texture2D<class_Texture2D>` = null\\ )"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:43
+msgid ":ref:`add_menu_shortcut<class_EditorContextMenuPlugin_method_add_menu_shortcut>`\\ (\\ shortcut\\: :ref:`Shortcut<class_Shortcut>`, callback\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:53
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:59
+msgid "enum **ContextMenuSlot**: :ref:`🔗<enum_EditorContextMenuPlugin_ContextMenuSlot>`"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:65
+msgid ":ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_SCENE_TREE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:67
+msgid "Context menu of Scene dock. :ref:`_popup_menu()<class_EditorContextMenuPlugin_private_method__popup_menu>` will be called with a list of paths to currently selected nodes, while option callback will receive the list of currently selected nodes."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:73
+msgid ":ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_FILESYSTEM** = ``1``"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:75
+msgid "Context menu of FileSystem dock. :ref:`_popup_menu()<class_EditorContextMenuPlugin_private_method__popup_menu>` and option callback will be called with list of paths of the currently selected files."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:81
+msgid ":ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_SCRIPT_EDITOR** = ``2``"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:83
+msgid "Context menu of Script editor's script tabs. :ref:`_popup_menu()<class_EditorContextMenuPlugin_private_method__popup_menu>` will be called with the path to the currently edited script, while option callback will receive reference to that script."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:89
+msgid ":ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_FILESYSTEM_CREATE** = ``3``"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:91
+msgid "The \"Create...\" submenu of FileSystem dock's context menu, or the \"New\" section of the main context menu when empty space is clicked. :ref:`_popup_menu()<class_EditorContextMenuPlugin_private_method__popup_menu>` and option callback will be called with the path of the currently selected folder. When clicking the empty space, the list of paths for popup method will be empty."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:105
+msgid ":ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_SCRIPT_EDITOR_CODE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:107
+msgid "Context menu of Script editor's code editor. :ref:`_popup_menu()<class_EditorContextMenuPlugin_private_method__popup_menu>` will be called with the path to the :ref:`CodeEdit<class_CodeEdit>` node. You can fetch it using this code:"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:114
+msgid "The option callback will receive reference to that node. You can use :ref:`CodeEdit<class_CodeEdit>` methods to perform symbol lookups etc."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:120
+msgid ":ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_SCENE_TABS** = ``5``"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:122
+msgid "Context menu of scene tabs. :ref:`_popup_menu()<class_EditorContextMenuPlugin_private_method__popup_menu>` will be called with the path of the clicked scene, or empty :ref:`PackedStringArray<class_PackedStringArray>` if the menu was opened on empty space. The option callback will receive the path of the clicked scene, or empty :ref:`String<class_String>` if none was clicked."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:128
+msgid ":ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_2D_EDITOR** = ``6``"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:130
+msgid "Context menu of 2D editor's basic right-click menu. :ref:`_popup_menu()<class_EditorContextMenuPlugin_private_method__popup_menu>` will be called with paths to all :ref:`CanvasItem<class_CanvasItem>` nodes under the cursor. You can fetch them using this code:"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:137
+msgid "The paths array is empty if there weren't any nodes under cursor. The option callback will receive a typed array of :ref:`CanvasItem<class_CanvasItem>` nodes."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:143
+msgid ":ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_INSPECTOR_PROPERTY** = ``7``"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:145
+msgid "Context menu of the inspectors right-click menu. :ref:`_popup_menu()<class_EditorContextMenuPlugin_private_method__popup_menu>` will be called with an array of two items: The first will be the object's ID, the second will be the property name. An object can be retrieved from it's ID via :ref:`@GlobalScope.instance_from_id()<class_@GlobalScope_method_instance_from_id>` after converting it to an int. The option callback will receive the EditorProperty directly."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:154
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:160
+msgid "|void| **_popup_menu**\\ (\\ paths\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ ) |virtual| :ref:`🔗<class_EditorContextMenuPlugin_private_method__popup_menu>`"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:162
+msgid "Called when creating a context menu, custom options can be added by using the :ref:`add_context_menu_item()<class_EditorContextMenuPlugin_method_add_context_menu_item>` or :ref:`add_context_menu_item_from_shortcut()<class_EditorContextMenuPlugin_method_add_context_menu_item_from_shortcut>` functions. ``paths`` contains currently selected paths (depending on menu), which can be used to conditionally add options."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:172
+msgid "|void| **add_context_menu_item**\\ (\\ name\\: :ref:`String<class_String>`, callback\\: :ref:`Callable<class_Callable>`, icon\\: :ref:`Texture2D<class_Texture2D>` = null\\ ) :ref:`🔗<class_EditorContextMenuPlugin_method_add_context_menu_item>`"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:174
+msgid "Add custom option to the context menu of the plugin's specified slot. When the option is activated, ``callback`` will be called. Callback should take single :ref:`Array<class_Array>` argument; array contents depend on context menu slot."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:181
+msgid "If you want to assign shortcut to the menu item, use :ref:`add_context_menu_item_from_shortcut()<class_EditorContextMenuPlugin_method_add_context_menu_item_from_shortcut>` instead."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:191
+msgid "|void| **add_context_menu_item_from_shortcut**\\ (\\ name\\: :ref:`String<class_String>`, shortcut\\: :ref:`Shortcut<class_Shortcut>`, icon\\: :ref:`Texture2D<class_Texture2D>` = null\\ ) :ref:`🔗<class_EditorContextMenuPlugin_method_add_context_menu_item_from_shortcut>`"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:193
+msgid "Add custom option to the context menu of the plugin's specified slot. The option will have the ``shortcut`` assigned and reuse its callback. The shortcut has to be registered beforehand with :ref:`add_menu_shortcut()<class_EditorContextMenuPlugin_method_add_menu_shortcut>`."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:211
+msgid "|void| **add_context_submenu_item**\\ (\\ name\\: :ref:`String<class_String>`, menu\\: :ref:`PopupMenu<class_PopupMenu>`, icon\\: :ref:`Texture2D<class_Texture2D>` = null\\ ) :ref:`🔗<class_EditorContextMenuPlugin_method_add_context_submenu_item>`"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:213
+msgid "Add a submenu to the context menu of the plugin's specified slot. The submenu is not automatically handled, you need to connect to its signals yourself. Also the submenu is freed on every popup, so provide a new :ref:`PopupMenu<class_PopupMenu>` every time."
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:233
+msgid "|void| **add_menu_shortcut**\\ (\\ shortcut\\: :ref:`Shortcut<class_Shortcut>`, callback\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_EditorContextMenuPlugin_method_add_menu_shortcut>`"
+msgstr ""
+
+#: ../../classes/class_editorcontextmenuplugin.rst:235
+msgid "Registers a shortcut associated with the plugin's context menu. This method should be called once (e.g. in plugin's :ref:`Object._init()<class_Object_private_method__init>`). ``callback`` will be called when user presses the specified ``shortcut`` while the menu's context is in effect (e.g. FileSystem dock is focused). Callback should take single :ref:`Array<class_Array>` argument; array contents depend on context menu slot."
+msgstr ""

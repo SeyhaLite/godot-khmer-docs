@@ -1,0 +1,201 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:4
+msgid "C# signals"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:6
+msgid "For a detailed explanation of signals in general, see the :ref:`doc_signals` section in the step by step tutorial."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:9
+msgid "Signals are implemented using C# events, the idiomatic way to represent :ref:`the observer pattern<doc_key_concepts_signals>` in C#. This is the recommended way to use signals in C# and the focus of this page."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:13
+msgid "In some cases it's necessary to use the older :ref:`Connect()<class_object_method_connect>` and :ref:`Disconnect()<class_object_method_disconnect>` APIs. See :ref:`using_connect_and_disconnect` for more details."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:18
+msgid "If you encounter a ``System.ObjectDisposedException`` while handling a signal, you might be missing a signal disconnection. See :ref:`disconnecting_automatically_when_the_receiver_is_freed` for more details."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:23
+msgid "Signals as C# events"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:25
+msgid "To provide more type-safety, Godot signals are also all available through `events <https://learn.microsoft.com/en-us/dotnet/csharp/events-overview>`_. You can handle these events, as any other event, with the ``+=`` and ``-=`` operators."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:33
+msgid "In addition, you can always access signal names associated with a node type through its nested ``SignalName`` class. This is useful when, for example, you want to await on a signal (see :ref:`doc_c_sharp_differences_await`)."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:41
+msgid "Custom signals as C# events"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:43
+msgid "To declare a custom event in your C# script, use the ``[Signal]`` attribute on a public delegate type. Note that the name of this delegate needs to end with ``EventHandler``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:54
+msgid "Once this is done, Godot will create the appropriate events automatically behind the scenes. You can then use said events as you'd do for any other Godot signal. Note that events are named using your delegate's name minus the final ``EventHandler`` part."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:73
+msgid "If you want to connect to these signals in the editor, you will need to (re)build the project to see them appear."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:76
+msgid "You can click the **Build** button in the upper-right corner of the editor to do so."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:79
+msgid "Signal emission"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:81
+msgid "To emit signals, use the ``EmitSignal`` method. Note that, as for signals defined by the engine, your custom signal names are listed under the nested ``SignalName`` class."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:92
+msgid "In contrast with other C# events, you cannot use ``Invoke`` to raise events tied to Godot signals."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:94
+msgid "Signals support arguments of any :ref:`Variant-compatible type <c_sharp_variant_compatible_types>`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:96
+msgid "Consequently, any ``Node`` or ``RefCounted`` will be compatible automatically, but custom data objects will need to inherit from ``GodotObject`` or one of its subclasses."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:110
+msgid "Bound values"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:112
+msgid "Sometimes you'll want to bind values to a signal when the connection is established, rather than (or in addition to) when the signal is emitted. To do so, you can use an anonymous function like in the following example."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:116
+msgid "Here, the :ref:`Button.Pressed <class_BaseButton_signal_pressed>` signal does not take any argument. But we want to use the same ``ModifyValue`` for both the \"plus\" and \"minus\" buttons. So we bind the modifier value at the time we're connecting the signals."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:139
+msgid "Signal creation at runtime"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:141
+msgid "Finally, you can create custom signals directly while your game is running. Use the ``AddUserSignal`` method for that. Be aware that it should be executed before any use of said signals (either connecting to them or emitting them). Also, note that signals created this way won't be visible through the ``SignalName`` nested class."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:157
+msgid "Using Connect and Disconnect"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:159
+msgid "In general, it isn't recommended to use :ref:`Connect()<class_object_method_connect>` and :ref:`Disconnect()<class_object_method_disconnect>`. These APIs don't provide as much type safety as the events. However, they're necessary for :ref:`connecting to signals defined by GDScript <connecting_to_signals_cross_language>` and passing :ref:`ConnectFlags<enum_Object_ConnectFlags>`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:166
+msgid "In the following example, pressing the button for the first time prints ``Greetings!``. ``OneShot`` disconnects the signal, so pressing the button again does nothing."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:186
+msgid "Disconnecting automatically when the receiver is freed"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:188
+msgid "Normally, when any ``GodotObject`` is freed (such as any ``Node``), Godot automatically disconnects all connections associated with that object. This happens for both signal emitters and signal receivers."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:192
+msgid "For example, a node with this code will print \"Hello!\" when the button is pressed, then free itself. Freeing the node disconnects the signal, so pressing the button again doesn't do anything:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:210
+msgid "When a signal receiver is freed while the signal emitter is still alive, in some cases automatic disconnection won't happen:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:213
+msgid "The signal is connected to a lambda expression that captures a variable."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:214
+msgid "The signal is a custom signal."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:216
+msgid "The following sections explain these cases in more detail and include suggestions for how to disconnect manually."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:221
+msgid "Automatic disconnection is totally reliable if a signal emitter is freed before any of its receivers are freed. With a project style that prefers this pattern, the above limits may not be a concern."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:226
+msgid "No automatic disconnection: a lambda expression that captures a variable"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:228
+msgid "If you connect to a lambda expression that captures variables, Godot can't tell that the lambda is associated with the instance that created it. This causes this example to have potentially unexpected behavior:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:255
+msgid "On tick 4, the lambda expression tries to access the ``Name`` property of the node, but the node has already been freed. This causes the exception."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:258
+msgid "To disconnect, keep a reference to the delegate created by the lambda expression and pass that to ``-=``. For example, this node connects and disconnects using the ``_EnterTree`` and ``_ExitTree`` lifecycle methods:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:290
+msgid "In this example, ``Free`` causes the node to leave the tree, which calls ``_ExitTree``. ``_ExitTree`` disconnects the signal, so ``_tick`` is never called again."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:294
+msgid "The lifecycle methods to use depend on what the node does. Another option is to connect to signals in ``_Ready`` and disconnect in ``Dispose``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:299
+msgid "Godot uses `Delegate.Target <https://learn.microsoft.com/en-us/dotnet/api/system.delegate.target>`_ to determine what instance a delegate is associated with. When a lambda expression doesn't capture a variable, the generated delegate's ``Target`` is the instance that created the delegate. When a variable is captured, the ``Target`` instead points at a generated type that stores the captured variable. This is what breaks the association. If you want to see if a delegate will be automatically cleaned up, try checking its ``Target``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:307
+msgid "``Callable.From`` doesn't affect the ``Delegate.Target``, so connecting a lambda that captures variables using ``Connect`` doesn't work any better than ``+=``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:312
+msgid "No automatic disconnection: a custom signal"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:314
+msgid "Connecting to a custom signal using ``+=`` doesn't disconnect automatically when the receiving node is freed."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:317
+msgid "To disconnect, use ``-=`` at an appropriate time. For example:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_signals.rst:334
+msgid "Another solution is to use ``Connect``, which does disconnect automatically with custom signals:"
+msgstr ""

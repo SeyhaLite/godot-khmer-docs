@@ -1,0 +1,209 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_xrbodymodifier3d.rst:11
+msgid "XRBodyModifier3D"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:13
+msgid "**Experimental:** This class may be changed or removed in future versions."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:15
+msgid "**Inherits:** :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:17
+msgid "A node for driving body meshes from :ref:`XRBodyTracker<class_XRBodyTracker>` data."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:24
+msgid "This node uses body tracking data from an :ref:`XRBodyTracker<class_XRBodyTracker>` to pose the skeleton of a body mesh."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:26
+msgid "Positioning of the body is performed by creating an :ref:`XRNode3D<class_XRNode3D>` ancestor of the body mesh driven by the same :ref:`XRBodyTracker<class_XRBodyTracker>`."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:28
+msgid "The body tracking position-data is scaled by :ref:`Skeleton3D.motion_scale<class_Skeleton3D_property_motion_scale>` when applied to the skeleton, which can be used to adjust the tracked body to match the scale of the body model."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:33
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:35
+msgid ":doc:`XR documentation index <../tutorials/xr/index>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:46
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:46
+msgid ":ref:`body_tracker<class_XRBodyModifier3D_property_body_tracker>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:46
+msgid "``&\"/user/body_tracker\"``"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:48
+msgid "|bitfield|\\[:ref:`BodyUpdate<enum_XRBodyModifier3D_BodyUpdate>`\\]"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:48
+msgid ":ref:`body_update<class_XRBodyModifier3D_property_body_update>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:48
+msgid "``7``"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:50
+msgid ":ref:`BoneUpdate<enum_XRBodyModifier3D_BoneUpdate>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:50
+msgid ":ref:`bone_update<class_XRBodyModifier3D_property_bone_update>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:50
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:60
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:66
+msgid "flags **BodyUpdate**: :ref:`🔗<enum_XRBodyModifier3D_BodyUpdate>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:72
+msgid ":ref:`BodyUpdate<enum_XRBodyModifier3D_BodyUpdate>` **BODY_UPDATE_UPPER_BODY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:74
+msgid "The skeleton's upper body joints are updated."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:80
+msgid ":ref:`BodyUpdate<enum_XRBodyModifier3D_BodyUpdate>` **BODY_UPDATE_LOWER_BODY** = ``2``"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:82
+msgid "The skeleton's lower body joints are updated."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:88
+msgid ":ref:`BodyUpdate<enum_XRBodyModifier3D_BodyUpdate>` **BODY_UPDATE_HANDS** = ``4``"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:90
+msgid "The skeleton's hand joints are updated."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:100
+msgid "enum **BoneUpdate**: :ref:`🔗<enum_XRBodyModifier3D_BoneUpdate>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:106
+msgid ":ref:`BoneUpdate<enum_XRBodyModifier3D_BoneUpdate>` **BONE_UPDATE_FULL** = ``0``"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:108
+msgid "The skeleton's bones are fully updated (both position and rotation) to match the tracked bones."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:114
+msgid ":ref:`BoneUpdate<enum_XRBodyModifier3D_BoneUpdate>` **BONE_UPDATE_ROTATION_ONLY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:116
+msgid "The skeleton's bones are only rotated to align with the tracked bones, preserving bone length."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:122
+msgid ":ref:`BoneUpdate<enum_XRBodyModifier3D_BoneUpdate>` **BONE_UPDATE_MAX** = ``2``"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:124
+msgid "Represents the size of the :ref:`BoneUpdate<enum_XRBodyModifier3D_BoneUpdate>` enum."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:133
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:139
+msgid ":ref:`StringName<class_StringName>` **body_tracker** = ``&\"/user/body_tracker\"`` :ref:`🔗<class_XRBodyModifier3D_property_body_tracker>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:143
+msgid "|void| **set_body_tracker**\\ (\\ value\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:144
+msgid ":ref:`StringName<class_StringName>` **get_body_tracker**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:146
+msgid "The name of the :ref:`XRBodyTracker<class_XRBodyTracker>` registered with :ref:`XRServer<class_XRServer>` to obtain the body tracking data from."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:156
+msgid "|bitfield|\\[:ref:`BodyUpdate<enum_XRBodyModifier3D_BodyUpdate>`\\] **body_update** = ``7`` :ref:`🔗<class_XRBodyModifier3D_property_body_update>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:160
+msgid "|void| **set_body_update**\\ (\\ value\\: |bitfield|\\[:ref:`BodyUpdate<enum_XRBodyModifier3D_BodyUpdate>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:161
+msgid "|bitfield|\\[:ref:`BodyUpdate<enum_XRBodyModifier3D_BodyUpdate>`\\] **get_body_update**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:163
+msgid "Specifies the body parts to update."
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:173
+msgid ":ref:`BoneUpdate<enum_XRBodyModifier3D_BoneUpdate>` **bone_update** = ``0`` :ref:`🔗<class_XRBodyModifier3D_property_bone_update>`"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:177
+msgid "|void| **set_bone_update**\\ (\\ value\\: :ref:`BoneUpdate<enum_XRBodyModifier3D_BoneUpdate>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:178
+msgid ":ref:`BoneUpdate<enum_XRBodyModifier3D_BoneUpdate>` **get_bone_update**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrbodymodifier3d.rst:180
+msgid "Specifies the type of updates to perform on the bones."
+msgstr ""

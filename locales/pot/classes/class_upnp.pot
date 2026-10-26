@@ -1,0 +1,595 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_upnp.rst:11
+msgid "UPNP"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:15
+msgid "Universal Plug and Play (UPnP) functions for network device discovery, querying and port forwarding."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:22
+msgid "This class can be used to discover compatible :ref:`UPNPDevice<class_UPNPDevice>`\\ s on the local network and execute commands on them, like managing port mappings (for port forwarding/NAT traversal) and querying the local and remote network IP address. Note that methods on this class are synchronous and block the calling thread."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:24
+msgid "To forward a specific port (here ``7777``, note both :ref:`discover()<class_UPNP_method_discover>` and :ref:`add_port_mapping()<class_UPNP_method_add_port_mapping>` can return errors that should be checked):"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:32
+msgid "To close a specific port (e.g. after you have finished using it):"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:38
+msgid "\\ **Note:** UPnP discovery blocks the current thread. To perform discovery without blocking the main thread, use :ref:`Thread<class_Thread>`\\ s like this:"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:72
+msgid "\\ **Terminology:** In the context of UPnP networking, \"gateway\" (or \"internet gateway device\", short IGD) refers to network devices that allow computers in the local network to access the internet (\"wide area network\", WAN). These gateways are often also called \"routers\"."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:74
+msgid "\\ **Pitfalls:**\\"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:76
+msgid "As explained above, these calls are blocking and shouldn't be run on the main thread, especially as they can block for multiple seconds at a time. Use threading!"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:78
+msgid "Networking is physical and messy. Packets get lost in transit or get filtered, addresses, free ports and assigned mappings change, and devices may leave or join the network at any time. Be mindful of this, be diligent when checking and handling errors, and handle these gracefully if you can: add clear error UI, timeouts and re-try handling."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:80
+msgid "Port mappings may change (and be removed) at any time, and the remote/external IP address of the gateway can change likewise. You should consider re-querying the external IP and try to update/refresh the port mapping periodically (for example, every 5 minutes and on networking failures)."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:82
+msgid "Not all devices support UPnP, and some users disable UPnP support. You need to handle this (e.g. documenting and requiring the user to manually forward ports, or adding alternative methods of NAT traversal, like a relay/mirror server, or NAT hole punching, STUN/TURN, etc.)."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:84
+msgid "Consider what happens on mapping conflicts. Maybe multiple users on the same network would like to play your game at the same time, or maybe another application uses the same port. Make the port configurable, and optimally choose a port automatically (re-trying with a different port on failure)."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:86
+msgid "\\ **Further reading:** If you want to know more about UPnP (and the Internet Gateway Device (IGD) and Port Control Protocol (PCP) specifically), `Wikipedia <https://en.wikipedia.org/wiki/Universal_Plug_and_Play>`__ is a good first stop, the specification can be found at the `Open Connectivity Foundation <https://openconnectivity.org/developer/specifications/upnp-resources/upnp/>`__ and Godot's implementation is based on the `MiniUPnP client <https://github.com/miniupnp/miniupnp>`__."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:91
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:97
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:97
+msgid ":ref:`discover_ipv6<class_UPNP_property_discover_ipv6>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:97
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:99
+#: ../../classes/class_upnp.rst:115
+#: ../../classes/class_upnp.rst:119
+#: ../../classes/class_upnp.rst:121
+#: ../../classes/class_upnp.rst:125
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:99
+msgid ":ref:`discover_local_port<class_UPNP_property_discover_local_port>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:99
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:101
+#: ../../classes/class_upnp.rst:129
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:101
+msgid ":ref:`discover_multicast_if<class_UPNP_property_discover_multicast_if>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:101
+msgid "``\"\"``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:107
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:113
+#: ../../classes/class_upnp.rst:117
+#: ../../classes/class_upnp.rst:131
+#: ../../classes/class_upnp.rst:133
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:113
+msgid ":ref:`add_device<class_UPNP_method_add_device>`\\ (\\ device\\: :ref:`UPNPDevice<class_UPNPDevice>`\\ )"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:115
+msgid ":ref:`add_port_mapping<class_UPNP_method_add_port_mapping>`\\ (\\ port\\: :ref:`int<class_int>`, port_internal\\: :ref:`int<class_int>` = 0, desc\\: :ref:`String<class_String>` = \"\", proto\\: :ref:`String<class_String>` = \"UDP\", duration\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:117
+msgid ":ref:`clear_devices<class_UPNP_method_clear_devices>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:119
+msgid ":ref:`delete_port_mapping<class_UPNP_method_delete_port_mapping>`\\ (\\ port\\: :ref:`int<class_int>`, proto\\: :ref:`String<class_String>` = \"UDP\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:121
+msgid ":ref:`discover<class_UPNP_method_discover>`\\ (\\ timeout\\: :ref:`int<class_int>` = 2000, ttl\\: :ref:`int<class_int>` = 2, device_filter\\: :ref:`String<class_String>` = \"InternetGatewayDevice\"\\ )"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:123
+#: ../../classes/class_upnp.rst:127
+msgid ":ref:`UPNPDevice<class_UPNPDevice>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:123
+msgid ":ref:`get_device<class_UPNP_method_get_device>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:125
+msgid ":ref:`get_device_count<class_UPNP_method_get_device_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:127
+msgid ":ref:`get_gateway<class_UPNP_method_get_gateway>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:129
+msgid ":ref:`query_external_address<class_UPNP_method_query_external_address>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:131
+msgid ":ref:`remove_device<class_UPNP_method_remove_device>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:133
+msgid ":ref:`set_device<class_UPNP_method_set_device>`\\ (\\ index\\: :ref:`int<class_int>`, device\\: :ref:`UPNPDevice<class_UPNPDevice>`\\ )"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:143
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:149
+msgid "enum **UPNPResult**: :ref:`🔗<enum_UPNP_UPNPResult>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:155
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_SUCCESS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:157
+msgid "UPNP command or discovery was successful."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:163
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_NOT_AUTHORIZED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:165
+msgid "Not authorized to use the command on the :ref:`UPNPDevice<class_UPNPDevice>`. May be returned when the user disabled UPNP on their router."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:171
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_PORT_MAPPING_NOT_FOUND** = ``2``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:173
+msgid "No port mapping was found for the given port, protocol combination on the given :ref:`UPNPDevice<class_UPNPDevice>`."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:179
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_INCONSISTENT_PARAMETERS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:181
+msgid "Inconsistent parameters."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:187
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_NO_SUCH_ENTRY_IN_ARRAY** = ``4``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:189
+msgid "No such entry in array. May be returned if a given port, protocol combination is not found on a :ref:`UPNPDevice<class_UPNPDevice>`."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:195
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_ACTION_FAILED** = ``5``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:197
+msgid "The action failed."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:203
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_SRC_IP_WILDCARD_NOT_PERMITTED** = ``6``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:205
+msgid "The :ref:`UPNPDevice<class_UPNPDevice>` does not allow wildcard values for the source IP address."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:211
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_EXT_PORT_WILDCARD_NOT_PERMITTED** = ``7``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:213
+msgid "The :ref:`UPNPDevice<class_UPNPDevice>` does not allow wildcard values for the external port."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:219
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_INT_PORT_WILDCARD_NOT_PERMITTED** = ``8``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:221
+msgid "The :ref:`UPNPDevice<class_UPNPDevice>` does not allow wildcard values for the internal port."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:227
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_REMOTE_HOST_MUST_BE_WILDCARD** = ``9``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:229
+msgid "The remote host value must be a wildcard."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:235
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_EXT_PORT_MUST_BE_WILDCARD** = ``10``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:237
+msgid "The external port value must be a wildcard."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:243
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_NO_PORT_MAPS_AVAILABLE** = ``11``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:245
+msgid "No port maps are available. May also be returned if port mapping functionality is not available."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:251
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_CONFLICT_WITH_OTHER_MECHANISM** = ``12``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:253
+msgid "Conflict with other mechanism. May be returned instead of :ref:`UPNP_RESULT_CONFLICT_WITH_OTHER_MAPPING<class_UPNP_constant_UPNP_RESULT_CONFLICT_WITH_OTHER_MAPPING>` if a port mapping conflicts with an existing one."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:259
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_CONFLICT_WITH_OTHER_MAPPING** = ``13``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:261
+msgid "Conflict with an existing port mapping."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:267
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_SAME_PORT_VALUES_REQUIRED** = ``14``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:269
+msgid "External and internal port values must be the same."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:275
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_ONLY_PERMANENT_LEASE_SUPPORTED** = ``15``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:277
+msgid "Only permanent leases are supported. Do not use the ``duration`` parameter when adding port mappings."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:283
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_INVALID_GATEWAY** = ``16``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:285
+msgid "Invalid gateway."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:291
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_INVALID_PORT** = ``17``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:293
+msgid "Invalid port."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:299
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_INVALID_PROTOCOL** = ``18``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:301
+msgid "Invalid protocol."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:307
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_INVALID_DURATION** = ``19``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:309
+msgid "Invalid duration."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:315
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_INVALID_ARGS** = ``20``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:317
+msgid "Invalid arguments."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:323
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_INVALID_RESPONSE** = ``21``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:325
+msgid "Invalid response."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:331
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_INVALID_PARAM** = ``22``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:333
+msgid "Invalid parameter."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:339
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_HTTP_ERROR** = ``23``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:341
+msgid "HTTP error."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:347
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_SOCKET_ERROR** = ``24``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:349
+msgid "Socket error."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:355
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_MEM_ALLOC_ERROR** = ``25``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:357
+msgid "Error allocating memory."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:363
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_NO_GATEWAY** = ``26``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:365
+msgid "No gateway available. You may need to call :ref:`discover()<class_UPNP_method_discover>` first, or discovery didn't detect any valid IGDs (InternetGatewayDevices)."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:371
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_NO_DEVICES** = ``27``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:373
+msgid "No devices available. You may need to call :ref:`discover()<class_UPNP_method_discover>` first, or discovery didn't detect any valid :ref:`UPNPDevice<class_UPNPDevice>`\\ s."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:379
+msgid ":ref:`UPNPResult<enum_UPNP_UPNPResult>` **UPNP_RESULT_UNKNOWN_ERROR** = ``28``"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:381
+msgid "Unknown error."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:390
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:396
+msgid ":ref:`bool<class_bool>` **discover_ipv6** = ``false`` :ref:`🔗<class_UPNP_property_discover_ipv6>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:400
+msgid "|void| **set_discover_ipv6**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:401
+msgid ":ref:`bool<class_bool>` **is_discover_ipv6**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:403
+msgid "If ``true``, IPv6 is used for :ref:`UPNPDevice<class_UPNPDevice>` discovery."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:413
+msgid ":ref:`int<class_int>` **discover_local_port** = ``0`` :ref:`🔗<class_UPNP_property_discover_local_port>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:417
+msgid "|void| **set_discover_local_port**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:418
+msgid ":ref:`int<class_int>` **get_discover_local_port**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:420
+msgid "If ``0``, the local port to use for discovery is chosen automatically by the system. If ``1``, discovery will be done from the source port 1900 (same as destination port). Otherwise, the value will be used as the port."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:430
+msgid ":ref:`String<class_String>` **discover_multicast_if** = ``\"\"`` :ref:`🔗<class_UPNP_property_discover_multicast_if>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:434
+msgid "|void| **set_discover_multicast_if**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:435
+msgid ":ref:`String<class_String>` **get_discover_multicast_if**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:437
+msgid "Multicast interface to use for discovery. Uses the default multicast interface if empty."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:446
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:452
+msgid "|void| **add_device**\\ (\\ device\\: :ref:`UPNPDevice<class_UPNPDevice>`\\ ) :ref:`🔗<class_UPNP_method_add_device>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:454
+msgid "Adds the given :ref:`UPNPDevice<class_UPNPDevice>` to the list of discovered devices."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:464
+msgid ":ref:`int<class_int>` **add_port_mapping**\\ (\\ port\\: :ref:`int<class_int>`, port_internal\\: :ref:`int<class_int>` = 0, desc\\: :ref:`String<class_String>` = \"\", proto\\: :ref:`String<class_String>` = \"UDP\", duration\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_UPNP_method_add_port_mapping>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:466
+msgid "Adds a mapping to forward the external ``port`` (between 1 and 65535, although recommended to use port 1024 or above) on the default gateway (see :ref:`get_gateway()<class_UPNP_method_get_gateway>`) to the ``port_internal`` on the local machine for the given protocol ``proto`` (either ``\"TCP\"`` or ``\"UDP\"``, with UDP being the default). If a port mapping for the given port and protocol combination already exists on that gateway device, this method tries to overwrite it. If that is not desired, you can retrieve the gateway manually with :ref:`get_gateway()<class_UPNP_method_get_gateway>` and call :ref:`add_port_mapping()<class_UPNP_method_add_port_mapping>` on it, if any. Note that forwarding a well-known port (below 1024) with UPnP may fail depending on the device."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:468
+msgid "Depending on the gateway device, if a mapping for that port already exists, it will either be updated or it will refuse this command due to that conflict, especially if the existing mapping for that port wasn't created via UPnP or points to a different network address (or device) than this one."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:470
+msgid "If ``port_internal`` is ``0`` (the default), the same port number is used for both the external and the internal port (the ``port`` value)."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:472
+msgid "The description (``desc``) is shown in some routers management UIs and can be used to point out which application added the mapping."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:474
+msgid "The mapping's lease ``duration`` can be limited by specifying a duration in seconds. The default of ``0`` means no duration, i.e. a permanent lease and notably some devices only support these permanent leases. Note that whether permanent or not, this is only a request and the gateway may still decide at any point to remove the mapping (which usually happens on a reboot of the gateway, when its external IP address changes, or on some models when it detects a port mapping has become inactive, i.e. had no traffic for multiple minutes). If not ``0`` (permanent), the allowed range according to spec is between ``120`` (2 minutes) and ``86400`` seconds (24 hours)."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:476
+#: ../../classes/class_upnp.rst:516
+msgid "See :ref:`UPNPResult<enum_UPNP_UPNPResult>` for possible return values."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:486
+msgid "|void| **clear_devices**\\ (\\ ) :ref:`🔗<class_UPNP_method_clear_devices>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:488
+msgid "Clears the list of discovered devices."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:498
+msgid ":ref:`int<class_int>` **delete_port_mapping**\\ (\\ port\\: :ref:`int<class_int>`, proto\\: :ref:`String<class_String>` = \"UDP\"\\ ) |const| :ref:`🔗<class_UPNP_method_delete_port_mapping>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:500
+msgid "Deletes the port mapping for the given port and protocol combination on the default gateway (see :ref:`get_gateway()<class_UPNP_method_get_gateway>`) if one exists. ``port`` must be a valid port between 1 and 65535, ``proto`` can be either ``\"TCP\"`` or ``\"UDP\"``. May be refused for mappings pointing to addresses other than this one, for well-known ports (below 1024), or for mappings not added via UPnP. See :ref:`UPNPResult<enum_UPNP_UPNPResult>` for possible return values."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:510
+msgid ":ref:`int<class_int>` **discover**\\ (\\ timeout\\: :ref:`int<class_int>` = 2000, ttl\\: :ref:`int<class_int>` = 2, device_filter\\: :ref:`String<class_String>` = \"InternetGatewayDevice\"\\ ) :ref:`🔗<class_UPNP_method_discover>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:512
+msgid "Discovers local :ref:`UPNPDevice<class_UPNPDevice>`\\ s. Clears the list of previously discovered devices."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:514
+msgid "Filters for IGD (InternetGatewayDevice) type devices by default, as those manage port forwarding. ``timeout`` is the time to wait for responses in milliseconds. ``ttl`` is the time-to-live; only touch this if you know what you're doing."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:526
+msgid ":ref:`UPNPDevice<class_UPNPDevice>` **get_device**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_UPNP_method_get_device>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:528
+msgid "Returns the :ref:`UPNPDevice<class_UPNPDevice>` at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:538
+msgid ":ref:`int<class_int>` **get_device_count**\\ (\\ ) |const| :ref:`🔗<class_UPNP_method_get_device_count>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:540
+msgid "Returns the number of discovered :ref:`UPNPDevice<class_UPNPDevice>`\\ s."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:550
+msgid ":ref:`UPNPDevice<class_UPNPDevice>` **get_gateway**\\ (\\ ) |const| :ref:`🔗<class_UPNP_method_get_gateway>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:552
+msgid "Returns the default gateway. That is the first discovered :ref:`UPNPDevice<class_UPNPDevice>` that is also a valid IGD (InternetGatewayDevice)."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:562
+msgid ":ref:`String<class_String>` **query_external_address**\\ (\\ ) |const| :ref:`🔗<class_UPNP_method_query_external_address>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:564
+msgid "Returns the external :ref:`IP<class_IP>` address of the default gateway (see :ref:`get_gateway()<class_UPNP_method_get_gateway>`) as string. Returns an empty string on error."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:574
+msgid "|void| **remove_device**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_UPNP_method_remove_device>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:576
+msgid "Removes the device at ``index`` from the list of discovered devices."
+msgstr ""
+
+#: ../../classes/class_upnp.rst:586
+msgid "|void| **set_device**\\ (\\ index\\: :ref:`int<class_int>`, device\\: :ref:`UPNPDevice<class_UPNPDevice>`\\ ) :ref:`🔗<class_UPNP_method_set_device>`"
+msgstr ""
+
+#: ../../classes/class_upnp.rst:588
+msgid "Sets the device at ``index`` from the list of discovered devices to ``device``."
+msgstr ""

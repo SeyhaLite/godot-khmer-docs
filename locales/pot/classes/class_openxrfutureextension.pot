@@ -1,0 +1,101 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_openxrfutureextension.rst:11
+msgid "OpenXRFutureExtension"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:13
+msgid "**Inherits:** :ref:`OpenXRExtensionWrapper<class_OpenXRExtensionWrapper>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:15
+msgid "The OpenXR Future extension allows for asynchronous APIs to be used."
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:22
+msgid "This is a support extension in OpenXR that allows other OpenXR extensions to start asynchronous functions and get a callback after this function finishes. It is not intended for consumption within GDScript but can be accessed from GDExtension."
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:27
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:33
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:33
+msgid ":ref:`cancel_future<class_OpenXRFutureExtension_method_cancel_future>`\\ (\\ future\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:35
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:35
+msgid ":ref:`is_active<class_OpenXRFutureExtension_method_is_active>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:37
+msgid ":ref:`OpenXRFutureResult<class_OpenXRFutureResult>`"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:37
+msgid ":ref:`register_future<class_OpenXRFutureExtension_method_register_future>`\\ (\\ future\\: :ref:`int<class_int>`, on_success\\: :ref:`Callable<class_Callable>` = Callable()\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:47
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:53
+msgid "|void| **cancel_future**\\ (\\ future\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_OpenXRFutureExtension_method_cancel_future>`"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:55
+msgid "Cancels an in-progress future. ``future`` must be an ``XrFutureEXT`` value previously returned by an API that started an asynchronous function."
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:65
+msgid ":ref:`bool<class_bool>` **is_active**\\ (\\ ) |const| :ref:`🔗<class_OpenXRFutureExtension_method_is_active>`"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:67
+msgid "Returns ``true`` if futures are available in the OpenXR runtime used. This function will only return a usable result after OpenXR has been initialized."
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:77
+msgid ":ref:`OpenXRFutureResult<class_OpenXRFutureResult>` **register_future**\\ (\\ future\\: :ref:`int<class_int>`, on_success\\: :ref:`Callable<class_Callable>` = Callable()\\ ) :ref:`🔗<class_OpenXRFutureExtension_method_register_future>`"
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:79
+msgid "Register an OpenXR Future object so we monitor for completion. ``future`` must be an ``XrFutureEXT`` value previously returned by an API that started an asynchronous function."
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:81
+msgid "You can optionally specify ``on_success``, it will be invoked on successful completion of the future."
+msgstr ""
+
+#: ../../classes/class_openxrfutureextension.rst:83
+msgid "Or you can use the returned :ref:`OpenXRFutureResult<class_OpenXRFutureResult>` object to ``await`` its :ref:`OpenXRFutureResult.completed<class_OpenXRFutureResult_signal_completed>` signal."
+msgstr ""

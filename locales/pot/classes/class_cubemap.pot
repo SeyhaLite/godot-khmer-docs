@@ -1,0 +1,101 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_cubemap.rst:11
+msgid "Cubemap"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:13
+msgid "**Inherits:** :ref:`ImageTextureLayered<class_ImageTextureLayered>` **<** :ref:`TextureLayered<class_TextureLayered>` **<** :ref:`Texture<class_Texture>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:15
+msgid "Six square textures representing the faces of a cube. Commonly used as a skybox."
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:22
+msgid "A cubemap is made of 6 textures organized in layers. They are typically used for faking reflections in 3D rendering (see :ref:`ReflectionProbe<class_ReflectionProbe>`). It can be used to make an object look as if it's reflecting its surroundings. This usually delivers much better performance than other reflection methods."
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:24
+msgid "This resource is typically used as a uniform in custom shaders. Few core Godot methods make use of **Cubemap** resources."
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:26
+msgid "To create such a texture file yourself, reimport your image files using the Godot Editor import presets. To create a Cubemap from code, use :ref:`ImageTextureLayered.create_from_images()<class_ImageTextureLayered_method_create_from_images>` on an instance of the Cubemap class."
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:28
+msgid "The expected image order is X+, X-, Y+, Y-, Z+, Z- (in Godot's coordinate system, so Y+ is \"up\" and Z- is \"forward\"). You can use one of the following templates as a base:"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:30
+msgid "`2×3 cubemap template (default layout option) <https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/assets_pipeline/img/cubemap_template_2x3.webp>`__\\"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:32
+msgid "`3×2 cubemap template <https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/assets_pipeline/img/cubemap_template_3x2.webp>`__\\"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:34
+msgid "`1×6 cubemap template <https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/assets_pipeline/img/cubemap_template_1x6.webp>`__\\"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:36
+msgid "`6×1 cubemap template <https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/assets_pipeline/img/cubemap_template_6x1.webp>`__\\"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:38
+msgid "\\ **Note:** Godot doesn't support using cubemaps in a :ref:`PanoramaSkyMaterial<class_PanoramaSkyMaterial>`. To use a cubemap as a skybox, convert the default :ref:`PanoramaSkyMaterial<class_PanoramaSkyMaterial>` to a :ref:`ShaderMaterial<class_ShaderMaterial>` using the **Convert to ShaderMaterial** resource dropdown option, then replace its code with the following:"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:54
+msgid "After replacing the shader code and saving, specify the imported Cubemap resource in the Shader Parameters section of the ShaderMaterial in the inspector."
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:56
+msgid "Alternatively, you can use `this tool <https://danilw.github.io/GLSL-howto/cubemap_to_panorama_js/cubemap_to_panorama.html>`__ to convert a cubemap to an equirectangular sky map and use :ref:`PanoramaSkyMaterial<class_PanoramaSkyMaterial>` as usual."
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:61
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:67
+msgid ":ref:`Resource<class_Resource>`"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:67
+msgid ":ref:`create_placeholder<class_Cubemap_method_create_placeholder>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:77
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:83
+msgid ":ref:`Resource<class_Resource>` **create_placeholder**\\ (\\ ) |const| :ref:`🔗<class_Cubemap_method_create_placeholder>`"
+msgstr ""
+
+#: ../../classes/class_cubemap.rst:85
+msgid "Creates a placeholder version of this resource (:ref:`PlaceholderCubemap<class_PlaceholderCubemap>`)."
+msgstr ""

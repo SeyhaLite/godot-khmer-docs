@@ -1,0 +1,3284 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_node.rst:11
+msgid "Node"
+msgstr ""
+
+#: ../../classes/class_node.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:15
+msgid "**Inherited By:** :ref:`AnimationMixer<class_AnimationMixer>`, :ref:`AudioStreamPlayer<class_AudioStreamPlayer>`, :ref:`CanvasItem<class_CanvasItem>`, :ref:`CanvasLayer<class_CanvasLayer>`, :ref:`EditorFileSystem<class_EditorFileSystem>`, :ref:`EditorPlugin<class_EditorPlugin>`, :ref:`EditorResourcePreview<class_EditorResourcePreview>`, :ref:`HTTPRequest<class_HTTPRequest>`, :ref:`InstancePlaceholder<class_InstancePlaceholder>`, :ref:`MissingNode<class_MissingNode>`, :ref:`MultiplayerSpawner<class_MultiplayerSpawner>`, :ref:`MultiplayerSynchronizer<class_MultiplayerSynchronizer>`, :ref:`NavigationAgent2D<class_NavigationAgent2D>`, :ref:`NavigationAgent3D<class_NavigationAgent3D>`, :ref:`Node3D<class_Node3D>`, :ref:`ResourcePreloader<class_ResourcePreloader>`, :ref:`ShaderGlobalsOverride<class_ShaderGlobalsOverride>`, :ref:`StatusIndicator<class_StatusIndicator>`, :ref:`Timer<class_Timer>`, :ref:`Viewport<class_Viewport>`, :ref:`WorldEnvironment<class_WorldEnvironment>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:17
+msgid "Base class for all scene objects."
+msgstr ""
+
+#: ../../classes/class_node.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_node.rst:24
+msgid "Nodes are Godot's building blocks. They can be assigned as the child of another node, resulting in a tree arrangement. A given node can contain any number of nodes as children with the requirement that all siblings (direct children of a node) should have unique names."
+msgstr ""
+
+#: ../../classes/class_node.rst:26
+msgid "A tree of nodes is called a *scene*. Scenes can be saved to the disk and then instantiated into other scenes. This allows for very high flexibility in the architecture and data model of Godot projects."
+msgstr ""
+
+#: ../../classes/class_node.rst:28
+msgid "\\ **Scene tree:** The :ref:`SceneTree<class_SceneTree>` contains the active tree of nodes. When a node is added to the scene tree, it receives the :ref:`NOTIFICATION_ENTER_TREE<class_Node_constant_NOTIFICATION_ENTER_TREE>` notification and its :ref:`_enter_tree()<class_Node_private_method__enter_tree>` callback is triggered. Child nodes are always added *after* their parent node, i.e. the :ref:`_enter_tree()<class_Node_private_method__enter_tree>` callback of a parent node will be triggered before its child's."
+msgstr ""
+
+#: ../../classes/class_node.rst:30
+msgid "Once all nodes have been added in the scene tree, they receive the :ref:`NOTIFICATION_READY<class_Node_constant_NOTIFICATION_READY>` notification and their respective :ref:`_ready()<class_Node_private_method__ready>` callbacks are triggered. For groups of nodes, the :ref:`_ready()<class_Node_private_method__ready>` callback is called in reverse order, starting with the children and moving up to the parent nodes."
+msgstr ""
+
+#: ../../classes/class_node.rst:32
+msgid "This means that when adding a node to the scene tree, the following order will be used for the callbacks: :ref:`_enter_tree()<class_Node_private_method__enter_tree>` of the parent, :ref:`_enter_tree()<class_Node_private_method__enter_tree>` of the children, :ref:`_ready()<class_Node_private_method__ready>` of the children and finally :ref:`_ready()<class_Node_private_method__ready>` of the parent (recursively for the entire scene tree)."
+msgstr ""
+
+#: ../../classes/class_node.rst:34
+msgid "\\ **Processing:** Nodes can override the \"process\" state, so that they receive a callback on each frame requesting them to process (do something). Normal processing (callback :ref:`_process()<class_Node_private_method__process>`, toggled with :ref:`set_process()<class_Node_method_set_process>`) happens as fast as possible and is dependent on the frame rate, so the processing time *delta* (in seconds) is passed as an argument. Physics processing (callback :ref:`_physics_process()<class_Node_private_method__physics_process>`, toggled with :ref:`set_physics_process()<class_Node_method_set_physics_process>`) happens a fixed number of times per second (60 by default) and is useful for code related to the physics engine."
+msgstr ""
+
+#: ../../classes/class_node.rst:36
+msgid "Nodes can also process input events. When present, the :ref:`_input()<class_Node_private_method__input>` function will be called for each input that the program receives. In many cases, this can be overkill (unless used for simple projects), and the :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>` function might be preferred; it is called when the input event was not handled by anyone else (typically, GUI :ref:`Control<class_Control>` nodes), ensuring that the node only receives the events that were meant for it."
+msgstr ""
+
+#: ../../classes/class_node.rst:38
+msgid "To keep track of the scene hierarchy (especially when instantiating scenes into other scenes), an \"owner\" can be set for the node with the :ref:`owner<class_Node_property_owner>` property. This keeps track of who instantiated what. This is mostly useful when writing editors and tools, though."
+msgstr ""
+
+#: ../../classes/class_node.rst:40
+msgid "Finally, when a node is freed with :ref:`Object.free()<class_Object_method_free>` or :ref:`queue_free()<class_Node_method_queue_free>`, it will also free all its children."
+msgstr ""
+
+#: ../../classes/class_node.rst:42
+msgid "\\ **Groups:** Nodes can be added to as many groups as you want to be easy to manage, you could create groups like \"enemies\" or \"collectables\" for example, depending on your game. See :ref:`add_to_group()<class_Node_method_add_to_group>`, :ref:`is_in_group()<class_Node_method_is_in_group>` and :ref:`remove_from_group()<class_Node_method_remove_from_group>`. You can then retrieve all nodes in these groups, iterate them and even call methods on groups via the methods on :ref:`SceneTree<class_SceneTree>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:44
+msgid "\\ **Networking with nodes:** After connecting to a server (or making one, see :ref:`ENetMultiplayerPeer<class_ENetMultiplayerPeer>`), it is possible to use the built-in RPC (remote procedure call) system to communicate over the network. By calling :ref:`rpc()<class_Node_method_rpc>` with a method name, it will be called locally and in all connected peers (peers = clients and the server that accepts connections). To identify which node receives the RPC call, Godot will use its :ref:`NodePath<class_NodePath>` (make sure node names are the same on all peers). Also, take a look at the high-level networking tutorial and corresponding demos."
+msgstr ""
+
+#: ../../classes/class_node.rst:46
+msgid "\\ **Note:** The ``script`` property is part of the :ref:`Object<class_Object>` class, not **Node**. It isn't exposed like most properties but does have a setter and getter (see :ref:`Object.set_script()<class_Object_method_set_script>` and :ref:`Object.get_script()<class_Object_method_get_script>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:51
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_node.rst:53
+msgid ":doc:`Nodes and scenes <../getting_started/step_by_step/nodes_and_scenes>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:55
+msgid "`All Demos <https://github.com/godotengine/godot-demo-projects/>`__"
+msgstr ""
+
+#: ../../classes/class_node.rst:60
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_node.rst:66
+msgid ":ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:66
+msgid ":ref:`auto_translate_mode<class_Node_property_auto_translate_mode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:66
+#: ../../classes/class_node.rst:76
+#: ../../classes/class_node.rst:78
+#: ../../classes/class_node.rst:80
+#: ../../classes/class_node.rst:82
+#: ../../classes/class_node.rst:84
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_node.rst:68
+#: ../../classes/class_node.rst:90
+#: ../../classes/class_node.rst:134
+#: ../../classes/class_node.rst:136
+#: ../../classes/class_node.rst:196
+#: ../../classes/class_node.rst:198
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:68
+msgid ":ref:`editor_description<class_Node_property_editor_description>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:68
+msgid "``\"\"``"
+msgstr ""
+
+#: ../../classes/class_node.rst:70
+msgid ":ref:`MultiplayerAPI<class_MultiplayerAPI>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:70
+msgid ":ref:`multiplayer<class_Node_property_multiplayer>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:72
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:72
+msgid ":ref:`name<class_Node_property_name>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:74
+#: ../../classes/class_node.rst:148
+#: ../../classes/class_node.rst:150
+#: ../../classes/class_node.rst:154
+#: ../../classes/class_node.rst:158
+#: ../../classes/class_node.rst:172
+#: ../../classes/class_node.rst:176
+#: ../../classes/class_node.rst:182
+msgid ":ref:`Node<class_Node>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:74
+msgid ":ref:`owner<class_Node_property_owner>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:76
+msgid ":ref:`PhysicsInterpolationMode<enum_Node_PhysicsInterpolationMode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:76
+msgid ":ref:`physics_interpolation_mode<class_Node_property_physics_interpolation_mode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:78
+msgid ":ref:`ProcessMode<enum_Node_ProcessMode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:78
+msgid ":ref:`process_mode<class_Node_property_process_mode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:80
+#: ../../classes/class_node.rst:82
+#: ../../classes/class_node.rst:86
+#: ../../classes/class_node.rst:160
+#: ../../classes/class_node.rst:166
+#: ../../classes/class_node.rst:170
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:80
+msgid ":ref:`process_physics_priority<class_Node_property_process_physics_priority>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:82
+msgid ":ref:`process_priority<class_Node_property_process_priority>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:84
+msgid ":ref:`ProcessThreadGroup<enum_Node_ProcessThreadGroup>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:84
+msgid ":ref:`process_thread_group<class_Node_property_process_thread_group>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:86
+msgid ":ref:`process_thread_group_order<class_Node_property_process_thread_group_order>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:88
+msgid "|bitfield|\\[:ref:`ProcessThreadMessages<enum_Node_ProcessThreadMessages>`\\]"
+msgstr ""
+
+#: ../../classes/class_node.rst:88
+msgid ":ref:`process_thread_messages<class_Node_property_process_thread_messages>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:90
+msgid ":ref:`scene_file_path<class_Node_property_scene_file_path>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:92
+#: ../../classes/class_node.rst:142
+#: ../../classes/class_node.rst:144
+#: ../../classes/class_node.rst:192
+#: ../../classes/class_node.rst:204
+#: ../../classes/class_node.rst:206
+#: ../../classes/class_node.rst:208
+#: ../../classes/class_node.rst:210
+#: ../../classes/class_node.rst:212
+#: ../../classes/class_node.rst:214
+#: ../../classes/class_node.rst:216
+#: ../../classes/class_node.rst:218
+#: ../../classes/class_node.rst:220
+#: ../../classes/class_node.rst:222
+#: ../../classes/class_node.rst:224
+#: ../../classes/class_node.rst:226
+#: ../../classes/class_node.rst:228
+#: ../../classes/class_node.rst:230
+#: ../../classes/class_node.rst:232
+#: ../../classes/class_node.rst:234
+#: ../../classes/class_node.rst:236
+#: ../../classes/class_node.rst:238
+#: ../../classes/class_node.rst:240
+#: ../../classes/class_node.rst:242
+#: ../../classes/class_node.rst:244
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:92
+msgid ":ref:`unique_name_in_owner<class_Node_property_unique_name_in_owner>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:92
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_node.rst:98
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_node.rst:104
+#: ../../classes/class_node.rst:106
+#: ../../classes/class_node.rst:114
+#: ../../classes/class_node.rst:116
+#: ../../classes/class_node.rst:118
+#: ../../classes/class_node.rst:120
+#: ../../classes/class_node.rst:122
+#: ../../classes/class_node.rst:124
+#: ../../classes/class_node.rst:126
+#: ../../classes/class_node.rst:128
+#: ../../classes/class_node.rst:130
+#: ../../classes/class_node.rst:132
+#: ../../classes/class_node.rst:246
+#: ../../classes/class_node.rst:248
+#: ../../classes/class_node.rst:250
+#: ../../classes/class_node.rst:252
+#: ../../classes/class_node.rst:254
+#: ../../classes/class_node.rst:256
+#: ../../classes/class_node.rst:258
+#: ../../classes/class_node.rst:260
+#: ../../classes/class_node.rst:262
+#: ../../classes/class_node.rst:264
+#: ../../classes/class_node.rst:266
+#: ../../classes/class_node.rst:268
+#: ../../classes/class_node.rst:270
+#: ../../classes/class_node.rst:272
+#: ../../classes/class_node.rst:274
+#: ../../classes/class_node.rst:276
+#: ../../classes/class_node.rst:280
+#: ../../classes/class_node.rst:284
+#: ../../classes/class_node.rst:286
+#: ../../classes/class_node.rst:288
+#: ../../classes/class_node.rst:290
+#: ../../classes/class_node.rst:292
+#: ../../classes/class_node.rst:294
+#: ../../classes/class_node.rst:296
+#: ../../classes/class_node.rst:298
+#: ../../classes/class_node.rst:300
+#: ../../classes/class_node.rst:302
+#: ../../classes/class_node.rst:304
+#: ../../classes/class_node.rst:306
+#: ../../classes/class_node.rst:308
+#: ../../classes/class_node.rst:310
+#: ../../classes/class_node.rst:312
+#: ../../classes/class_node.rst:314
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_node.rst:104
+msgid ":ref:`_enter_tree<class_Node_private_method__enter_tree>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_node.rst:106
+msgid ":ref:`_exit_tree<class_Node_private_method__exit_tree>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_node.rst:108
+#: ../../classes/class_node.rst:110
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:108
+msgid ":ref:`_get_accessibility_configuration_warnings<class_Node_private_method__get_accessibility_configuration_warnings>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:110
+msgid ":ref:`_get_configuration_warnings<class_Node_private_method__get_configuration_warnings>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:112
+#: ../../classes/class_node.rst:156
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:112
+msgid ":ref:`_get_focused_accessibility_element<class_Node_private_method__get_focused_accessibility_element>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:114
+msgid ":ref:`_input<class_Node_private_method__input>`\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_node.rst:116
+msgid ":ref:`_physics_process<class_Node_private_method__physics_process>`\\ (\\ delta\\: :ref:`float<class_float>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_node.rst:118
+msgid ":ref:`_process<class_Node_private_method__process>`\\ (\\ delta\\: :ref:`float<class_float>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_node.rst:120
+msgid ":ref:`_ready<class_Node_private_method__ready>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_node.rst:122
+msgid ":ref:`_shortcut_input<class_Node_private_method__shortcut_input>`\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_node.rst:124
+msgid ":ref:`_unhandled_input<class_Node_private_method__unhandled_input>`\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_node.rst:126
+msgid ":ref:`_unhandled_key_input<class_Node_private_method__unhandled_key_input>`\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_node.rst:128
+msgid ":ref:`add_child<class_Node_method_add_child>`\\ (\\ node\\: :ref:`Node<class_Node>`, force_readable_name\\: :ref:`bool<class_bool>` = false, internal\\: :ref:`InternalMode<enum_Node_InternalMode>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:130
+msgid ":ref:`add_sibling<class_Node_method_add_sibling>`\\ (\\ sibling\\: :ref:`Node<class_Node>`, force_readable_name\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:132
+msgid ":ref:`add_to_group<class_Node_method_add_to_group>`\\ (\\ group\\: :ref:`StringName<class_StringName>`, persistent\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:134
+msgid ":ref:`atr<class_Node_method_atr>`\\ (\\ message\\: :ref:`String<class_String>`, context\\: :ref:`StringName<class_StringName>` = \"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:136
+msgid ":ref:`atr_n<class_Node_method_atr_n>`\\ (\\ message\\: :ref:`String<class_String>`, plural_message\\: :ref:`StringName<class_StringName>`, n\\: :ref:`int<class_int>`, context\\: :ref:`StringName<class_StringName>` = \"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:138
+#: ../../classes/class_node.rst:140
+#: ../../classes/class_node.rst:178
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:138
+msgid ":ref:`call_deferred_thread_group<class_Node_method_call_deferred_thread_group>`\\ (\\ method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg|"
+msgstr ""
+
+#: ../../classes/class_node.rst:140
+msgid ":ref:`call_thread_safe<class_Node_method_call_thread_safe>`\\ (\\ method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg|"
+msgstr ""
+
+#: ../../classes/class_node.rst:142
+msgid ":ref:`can_auto_translate<class_Node_method_can_auto_translate>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:144
+msgid ":ref:`can_process<class_Node_method_can_process>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:146
+msgid ":ref:`Tween<class_Tween>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:146
+msgid ":ref:`create_tween<class_Node_method_create_tween>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:148
+msgid ":ref:`duplicate<class_Node_method_duplicate>`\\ (\\ flags\\: :ref:`int<class_int>` = 15\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:150
+msgid ":ref:`find_child<class_Node_method_find_child>`\\ (\\ pattern\\: :ref:`String<class_String>`, recursive\\: :ref:`bool<class_bool>` = true, owned\\: :ref:`bool<class_bool>` = true\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:152
+#: ../../classes/class_node.rst:162
+msgid ":ref:`Array<class_Array>`\\[:ref:`Node<class_Node>`\\]"
+msgstr ""
+
+#: ../../classes/class_node.rst:152
+msgid ":ref:`find_children<class_Node_method_find_children>`\\ (\\ pattern\\: :ref:`String<class_String>`, type\\: :ref:`String<class_String>` = \"\", recursive\\: :ref:`bool<class_bool>` = true, owned\\: :ref:`bool<class_bool>` = true\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:154
+msgid ":ref:`find_parent<class_Node_method_find_parent>`\\ (\\ pattern\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:156
+msgid ":ref:`get_accessibility_element<class_Node_method_get_accessibility_element>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:158
+msgid ":ref:`get_child<class_Node_method_get_child>`\\ (\\ idx\\: :ref:`int<class_int>`, include_internal\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:160
+msgid ":ref:`get_child_count<class_Node_method_get_child_count>`\\ (\\ include_internal\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:162
+msgid ":ref:`get_children<class_Node_method_get_children>`\\ (\\ include_internal\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:164
+msgid ":ref:`Array<class_Array>`\\[:ref:`StringName<class_StringName>`\\]"
+msgstr ""
+
+#: ../../classes/class_node.rst:164
+msgid ":ref:`get_groups<class_Node_method_get_groups>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:166
+msgid ":ref:`get_index<class_Node_method_get_index>`\\ (\\ include_internal\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:168
+#: ../../classes/class_node.rst:202
+msgid ":ref:`Window<class_Window>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:168
+msgid ":ref:`get_last_exclusive_window<class_Node_method_get_last_exclusive_window>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:170
+msgid ":ref:`get_multiplayer_authority<class_Node_method_get_multiplayer_authority>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:172
+msgid ":ref:`get_node<class_Node_method_get_node>`\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:174
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:174
+msgid ":ref:`get_node_and_resource<class_Node_method_get_node_and_resource>`\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:176
+msgid ":ref:`get_node_or_null<class_Node_method_get_node_or_null>`\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:178
+msgid ":ref:`get_node_rpc_config<class_Node_method_get_node_rpc_config>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:180
+msgid ":ref:`Array<class_Array>`\\[:ref:`int<class_int>`\\]"
+msgstr ""
+
+#: ../../classes/class_node.rst:180
+msgid ":ref:`get_orphan_node_ids<class_Node_method_get_orphan_node_ids>`\\ (\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_node.rst:182
+msgid ":ref:`get_parent<class_Node_method_get_parent>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:184
+#: ../../classes/class_node.rst:186
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:184
+msgid ":ref:`get_path<class_Node_method_get_path>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:186
+msgid ":ref:`get_path_to<class_Node_method_get_path_to>`\\ (\\ node\\: :ref:`Node<class_Node>`, use_unique_path\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:188
+#: ../../classes/class_node.rst:190
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:188
+msgid ":ref:`get_physics_process_delta_time<class_Node_method_get_physics_process_delta_time>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:190
+msgid ":ref:`get_process_delta_time<class_Node_method_get_process_delta_time>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:192
+msgid ":ref:`get_scene_instance_load_placeholder<class_Node_method_get_scene_instance_load_placeholder>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:194
+msgid ":ref:`SceneTree<class_SceneTree>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:194
+msgid ":ref:`get_tree<class_Node_method_get_tree>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:196
+msgid ":ref:`get_tree_string<class_Node_method_get_tree_string>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:198
+msgid ":ref:`get_tree_string_pretty<class_Node_method_get_tree_string_pretty>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:200
+msgid ":ref:`Viewport<class_Viewport>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:200
+msgid ":ref:`get_viewport<class_Node_method_get_viewport>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:202
+msgid ":ref:`get_window<class_Node_method_get_window>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:204
+msgid ":ref:`has_node<class_Node_method_has_node>`\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:206
+msgid ":ref:`has_node_and_resource<class_Node_method_has_node_and_resource>`\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:208
+msgid ":ref:`is_ancestor_of<class_Node_method_is_ancestor_of>`\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:210
+msgid ":ref:`is_displayed_folded<class_Node_method_is_displayed_folded>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:212
+msgid ":ref:`is_editable_instance<class_Node_method_is_editable_instance>`\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:214
+msgid ":ref:`is_greater_than<class_Node_method_is_greater_than>`\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:216
+msgid ":ref:`is_in_group<class_Node_method_is_in_group>`\\ (\\ group\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:218
+msgid ":ref:`is_inside_tree<class_Node_method_is_inside_tree>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:220
+msgid ":ref:`is_multiplayer_authority<class_Node_method_is_multiplayer_authority>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:222
+msgid ":ref:`is_node_ready<class_Node_method_is_node_ready>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:224
+msgid ":ref:`is_part_of_edited_scene<class_Node_method_is_part_of_edited_scene>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:226
+msgid ":ref:`is_physics_interpolated<class_Node_method_is_physics_interpolated>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:228
+msgid ":ref:`is_physics_interpolated_and_enabled<class_Node_method_is_physics_interpolated_and_enabled>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:230
+msgid ":ref:`is_physics_processing<class_Node_method_is_physics_processing>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:232
+msgid ":ref:`is_physics_processing_internal<class_Node_method_is_physics_processing_internal>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:234
+msgid ":ref:`is_processing<class_Node_method_is_processing>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:236
+msgid ":ref:`is_processing_input<class_Node_method_is_processing_input>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:238
+msgid ":ref:`is_processing_internal<class_Node_method_is_processing_internal>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:240
+msgid ":ref:`is_processing_shortcut_input<class_Node_method_is_processing_shortcut_input>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:242
+msgid ":ref:`is_processing_unhandled_input<class_Node_method_is_processing_unhandled_input>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:244
+msgid ":ref:`is_processing_unhandled_key_input<class_Node_method_is_processing_unhandled_key_input>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_node.rst:246
+msgid ":ref:`move_child<class_Node_method_move_child>`\\ (\\ child_node\\: :ref:`Node<class_Node>`, to_index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:248
+msgid ":ref:`notify_deferred_thread_group<class_Node_method_notify_deferred_thread_group>`\\ (\\ what\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:250
+msgid ":ref:`notify_thread_safe<class_Node_method_notify_thread_safe>`\\ (\\ what\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:252
+msgid ":ref:`print_orphan_nodes<class_Node_method_print_orphan_nodes>`\\ (\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_node.rst:254
+msgid ":ref:`print_tree<class_Node_method_print_tree>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:256
+msgid ":ref:`print_tree_pretty<class_Node_method_print_tree_pretty>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:258
+msgid ":ref:`propagate_call<class_Node_method_propagate_call>`\\ (\\ method\\: :ref:`StringName<class_StringName>`, args\\: :ref:`Array<class_Array>` = [], parent_first\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:260
+msgid ":ref:`propagate_notification<class_Node_method_propagate_notification>`\\ (\\ what\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:262
+msgid ":ref:`queue_accessibility_update<class_Node_method_queue_accessibility_update>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:264
+msgid ":ref:`queue_free<class_Node_method_queue_free>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:266
+msgid ":ref:`remove_child<class_Node_method_remove_child>`\\ (\\ node\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:268
+msgid ":ref:`remove_from_group<class_Node_method_remove_from_group>`\\ (\\ group\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:270
+msgid ":ref:`reparent<class_Node_method_reparent>`\\ (\\ new_parent\\: :ref:`Node<class_Node>`, keep_global_transform\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:272
+msgid ":ref:`replace_by<class_Node_method_replace_by>`\\ (\\ node\\: :ref:`Node<class_Node>`, keep_groups\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:274
+msgid ":ref:`request_ready<class_Node_method_request_ready>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:276
+msgid ":ref:`reset_physics_interpolation<class_Node_method_reset_physics_interpolation>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:278
+#: ../../classes/class_node.rst:282
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:278
+msgid ":ref:`rpc<class_Node_method_rpc>`\\ (\\ method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg|"
+msgstr ""
+
+#: ../../classes/class_node.rst:280
+msgid ":ref:`rpc_config<class_Node_method_rpc_config>`\\ (\\ method\\: :ref:`StringName<class_StringName>`, config\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:282
+msgid ":ref:`rpc_id<class_Node_method_rpc_id>`\\ (\\ peer_id\\: :ref:`int<class_int>`, method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg|"
+msgstr ""
+
+#: ../../classes/class_node.rst:284
+msgid ":ref:`set_deferred_thread_group<class_Node_method_set_deferred_thread_group>`\\ (\\ property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:286
+msgid ":ref:`set_display_folded<class_Node_method_set_display_folded>`\\ (\\ fold\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:288
+msgid ":ref:`set_editable_instance<class_Node_method_set_editable_instance>`\\ (\\ node\\: :ref:`Node<class_Node>`, is_editable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:290
+msgid ":ref:`set_multiplayer_authority<class_Node_method_set_multiplayer_authority>`\\ (\\ id\\: :ref:`int<class_int>`, recursive\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:292
+msgid ":ref:`set_physics_process<class_Node_method_set_physics_process>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:294
+msgid ":ref:`set_physics_process_internal<class_Node_method_set_physics_process_internal>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:296
+msgid ":ref:`set_process<class_Node_method_set_process>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:298
+msgid ":ref:`set_process_input<class_Node_method_set_process_input>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:300
+msgid ":ref:`set_process_internal<class_Node_method_set_process_internal>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:302
+msgid ":ref:`set_process_shortcut_input<class_Node_method_set_process_shortcut_input>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:304
+msgid ":ref:`set_process_unhandled_input<class_Node_method_set_process_unhandled_input>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:306
+msgid ":ref:`set_process_unhandled_key_input<class_Node_method_set_process_unhandled_key_input>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:308
+msgid ":ref:`set_scene_instance_load_placeholder<class_Node_method_set_scene_instance_load_placeholder>`\\ (\\ load_placeholder\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:310
+msgid ":ref:`set_thread_safe<class_Node_method_set_thread_safe>`\\ (\\ property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:312
+msgid ":ref:`set_translation_domain_inherited<class_Node_method_set_translation_domain_inherited>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:314
+msgid ":ref:`update_configuration_warnings<class_Node_method_update_configuration_warnings>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:324
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_node.rst:330
+msgid "**child_entered_tree**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_Node_signal_child_entered_tree>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:332
+msgid "Emitted when the child ``node`` enters the :ref:`SceneTree<class_SceneTree>`, usually because this node entered the tree (see :ref:`tree_entered<class_Node_signal_tree_entered>`), or :ref:`add_child()<class_Node_method_add_child>` has been called."
+msgstr ""
+
+#: ../../classes/class_node.rst:334
+msgid "This signal is emitted *after* the child node's own :ref:`NOTIFICATION_ENTER_TREE<class_Node_constant_NOTIFICATION_ENTER_TREE>` and :ref:`tree_entered<class_Node_signal_tree_entered>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:344
+msgid "**child_exiting_tree**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_Node_signal_child_exiting_tree>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:346
+msgid "Emitted when the child ``node`` is about to exit the :ref:`SceneTree<class_SceneTree>`, usually because this node is exiting the tree (see :ref:`tree_exiting<class_Node_signal_tree_exiting>`), or because the child ``node`` is being removed or freed."
+msgstr ""
+
+#: ../../classes/class_node.rst:348
+msgid "When this signal is received, the child ``node`` is still accessible inside the tree. This signal is emitted *after* the child node's own :ref:`tree_exiting<class_Node_signal_tree_exiting>` and :ref:`NOTIFICATION_EXIT_TREE<class_Node_constant_NOTIFICATION_EXIT_TREE>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:358
+msgid "**child_order_changed**\\ (\\ ) :ref:`🔗<class_Node_signal_child_order_changed>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:360
+msgid "Emitted when the list of children is changed. This happens when child nodes are added, moved or removed."
+msgstr ""
+
+#: ../../classes/class_node.rst:370
+msgid "**editor_description_changed**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_Node_signal_editor_description_changed>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:372
+msgid "Emitted when the node's editor description field changed."
+msgstr ""
+
+#: ../../classes/class_node.rst:382
+msgid "**editor_state_changed**\\ (\\ ) :ref:`🔗<class_Node_signal_editor_state_changed>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:384
+msgid "Emitted when an attribute of the node that is relevant to the editor is changed. Only emitted in the editor."
+msgstr ""
+
+#: ../../classes/class_node.rst:394
+msgid "**ready**\\ (\\ ) :ref:`🔗<class_Node_signal_ready>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:396
+msgid "Emitted when the node is considered ready, after :ref:`_ready()<class_Node_private_method__ready>` is called."
+msgstr ""
+
+#: ../../classes/class_node.rst:406
+msgid "**renamed**\\ (\\ ) :ref:`🔗<class_Node_signal_renamed>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:408
+msgid "Emitted when the node's :ref:`name<class_Node_property_name>` is changed, if the node is inside the tree."
+msgstr ""
+
+#: ../../classes/class_node.rst:418
+msgid "**replacing_by**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_Node_signal_replacing_by>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:420
+msgid "Emitted when this node is being replaced by the ``node``, see :ref:`replace_by()<class_Node_method_replace_by>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:422
+msgid "This signal is emitted *after* ``node`` has been added as a child of the original parent node, but *before* all original child nodes have been reparented to ``node``."
+msgstr ""
+
+#: ../../classes/class_node.rst:432
+msgid "**tree_entered**\\ (\\ ) :ref:`🔗<class_Node_signal_tree_entered>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:434
+msgid "Emitted when the node enters the tree."
+msgstr ""
+
+#: ../../classes/class_node.rst:436
+msgid "This signal is emitted *after* the related :ref:`NOTIFICATION_ENTER_TREE<class_Node_constant_NOTIFICATION_ENTER_TREE>` notification."
+msgstr ""
+
+#: ../../classes/class_node.rst:446
+msgid "**tree_exited**\\ (\\ ) :ref:`🔗<class_Node_signal_tree_exited>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:448
+msgid "Emitted after the node exits the tree and is no longer active."
+msgstr ""
+
+#: ../../classes/class_node.rst:450
+msgid "This signal is emitted *after* the related :ref:`NOTIFICATION_EXIT_TREE<class_Node_constant_NOTIFICATION_EXIT_TREE>` notification."
+msgstr ""
+
+#: ../../classes/class_node.rst:460
+msgid "**tree_exiting**\\ (\\ ) :ref:`🔗<class_Node_signal_tree_exiting>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:462
+msgid "Emitted when the node is just about to exit the tree. The node is still valid. As such, this is the right place for de-initialization (or a \"destructor\", if you will)."
+msgstr ""
+
+#: ../../classes/class_node.rst:464
+msgid "This signal is emitted *after* the node's :ref:`_exit_tree()<class_Node_private_method__exit_tree>`, and *before* the related :ref:`NOTIFICATION_EXIT_TREE<class_Node_constant_NOTIFICATION_EXIT_TREE>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:473
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_node.rst:479
+msgid "enum **ProcessMode**: :ref:`🔗<enum_Node_ProcessMode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:485
+msgid ":ref:`ProcessMode<enum_Node_ProcessMode>` **PROCESS_MODE_INHERIT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_node.rst:487
+msgid "Inherits :ref:`process_mode<class_Node_property_process_mode>` from the node's parent. This is the default for any newly created node."
+msgstr ""
+
+#: ../../classes/class_node.rst:493
+msgid ":ref:`ProcessMode<enum_Node_ProcessMode>` **PROCESS_MODE_PAUSABLE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_node.rst:495
+msgid "Processes when :ref:`SceneTree.paused<class_SceneTree_property_paused>` is ``false``. This is the inverse of :ref:`PROCESS_MODE_WHEN_PAUSED<class_Node_constant_PROCESS_MODE_WHEN_PAUSED>`, and the default for the root node."
+msgstr ""
+
+#: ../../classes/class_node.rst:501
+msgid ":ref:`ProcessMode<enum_Node_ProcessMode>` **PROCESS_MODE_WHEN_PAUSED** = ``2``"
+msgstr ""
+
+#: ../../classes/class_node.rst:503
+msgid "Processes **only** when :ref:`SceneTree.paused<class_SceneTree_property_paused>` is ``true``. This is the inverse of :ref:`PROCESS_MODE_PAUSABLE<class_Node_constant_PROCESS_MODE_PAUSABLE>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:509
+msgid ":ref:`ProcessMode<enum_Node_ProcessMode>` **PROCESS_MODE_ALWAYS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_node.rst:511
+msgid "Always processes. Keeps processing, ignoring :ref:`SceneTree.paused<class_SceneTree_property_paused>`. This is the inverse of :ref:`PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:517
+msgid ":ref:`ProcessMode<enum_Node_ProcessMode>` **PROCESS_MODE_DISABLED** = ``4``"
+msgstr ""
+
+#: ../../classes/class_node.rst:519
+msgid "Never processes. Completely disables processing, ignoring :ref:`SceneTree.paused<class_SceneTree_property_paused>`. This is the inverse of :ref:`PROCESS_MODE_ALWAYS<class_Node_constant_PROCESS_MODE_ALWAYS>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:529
+msgid "enum **ProcessThreadGroup**: :ref:`🔗<enum_Node_ProcessThreadGroup>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:535
+msgid ":ref:`ProcessThreadGroup<enum_Node_ProcessThreadGroup>` **PROCESS_THREAD_GROUP_INHERIT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_node.rst:537
+msgid "Process this node based on the thread group mode of the first parent (or grandparent) node that has a thread group mode that is not inherit. See :ref:`process_thread_group<class_Node_property_process_thread_group>` for more information."
+msgstr ""
+
+#: ../../classes/class_node.rst:543
+msgid ":ref:`ProcessThreadGroup<enum_Node_ProcessThreadGroup>` **PROCESS_THREAD_GROUP_MAIN_THREAD** = ``1``"
+msgstr ""
+
+#: ../../classes/class_node.rst:545
+msgid "Process this node (and child nodes set to inherit) on the main thread. See :ref:`process_thread_group<class_Node_property_process_thread_group>` for more information."
+msgstr ""
+
+#: ../../classes/class_node.rst:551
+msgid ":ref:`ProcessThreadGroup<enum_Node_ProcessThreadGroup>` **PROCESS_THREAD_GROUP_SUB_THREAD** = ``2``"
+msgstr ""
+
+#: ../../classes/class_node.rst:553
+msgid "Process this node (and child nodes set to inherit) on a sub-thread. See :ref:`process_thread_group<class_Node_property_process_thread_group>` for more information."
+msgstr ""
+
+#: ../../classes/class_node.rst:563
+msgid "flags **ProcessThreadMessages**: :ref:`🔗<enum_Node_ProcessThreadMessages>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:569
+msgid ":ref:`ProcessThreadMessages<enum_Node_ProcessThreadMessages>` **FLAG_PROCESS_THREAD_MESSAGES** = ``1``"
+msgstr ""
+
+#: ../../classes/class_node.rst:571
+msgid "Allows this node to process threaded messages created with :ref:`call_deferred_thread_group()<class_Node_method_call_deferred_thread_group>` right before :ref:`_process()<class_Node_private_method__process>` is called."
+msgstr ""
+
+#: ../../classes/class_node.rst:577
+msgid ":ref:`ProcessThreadMessages<enum_Node_ProcessThreadMessages>` **FLAG_PROCESS_THREAD_MESSAGES_PHYSICS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_node.rst:579
+msgid "Allows this node to process threaded messages created with :ref:`call_deferred_thread_group()<class_Node_method_call_deferred_thread_group>` right before :ref:`_physics_process()<class_Node_private_method__physics_process>` is called."
+msgstr ""
+
+#: ../../classes/class_node.rst:585
+msgid ":ref:`ProcessThreadMessages<enum_Node_ProcessThreadMessages>` **FLAG_PROCESS_THREAD_MESSAGES_ALL** = ``3``"
+msgstr ""
+
+#: ../../classes/class_node.rst:587
+msgid "Allows this node to process threaded messages created with :ref:`call_deferred_thread_group()<class_Node_method_call_deferred_thread_group>` right before either :ref:`_process()<class_Node_private_method__process>` or :ref:`_physics_process()<class_Node_private_method__physics_process>` are called."
+msgstr ""
+
+#: ../../classes/class_node.rst:597
+msgid "enum **PhysicsInterpolationMode**: :ref:`🔗<enum_Node_PhysicsInterpolationMode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:603
+msgid ":ref:`PhysicsInterpolationMode<enum_Node_PhysicsInterpolationMode>` **PHYSICS_INTERPOLATION_MODE_INHERIT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_node.rst:605
+msgid "Inherits :ref:`physics_interpolation_mode<class_Node_property_physics_interpolation_mode>` from the node's parent. This is the default for any newly created node."
+msgstr ""
+
+#: ../../classes/class_node.rst:611
+msgid ":ref:`PhysicsInterpolationMode<enum_Node_PhysicsInterpolationMode>` **PHYSICS_INTERPOLATION_MODE_ON** = ``1``"
+msgstr ""
+
+#: ../../classes/class_node.rst:613
+msgid "Enables physics interpolation for this node and for children set to :ref:`PHYSICS_INTERPOLATION_MODE_INHERIT<class_Node_constant_PHYSICS_INTERPOLATION_MODE_INHERIT>`. This is the default for the root node."
+msgstr ""
+
+#: ../../classes/class_node.rst:619
+msgid ":ref:`PhysicsInterpolationMode<enum_Node_PhysicsInterpolationMode>` **PHYSICS_INTERPOLATION_MODE_OFF** = ``2``"
+msgstr ""
+
+#: ../../classes/class_node.rst:621
+msgid "Disables physics interpolation for this node and for children set to :ref:`PHYSICS_INTERPOLATION_MODE_INHERIT<class_Node_constant_PHYSICS_INTERPOLATION_MODE_INHERIT>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:631
+msgid "enum **DuplicateFlags**: :ref:`🔗<enum_Node_DuplicateFlags>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:637
+msgid ":ref:`DuplicateFlags<enum_Node_DuplicateFlags>` **DUPLICATE_SIGNALS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_node.rst:639
+msgid "Duplicate the node's signal connections that are connected with the :ref:`Object.CONNECT_PERSIST<class_Object_constant_CONNECT_PERSIST>` flag."
+msgstr ""
+
+#: ../../classes/class_node.rst:645
+msgid ":ref:`DuplicateFlags<enum_Node_DuplicateFlags>` **DUPLICATE_GROUPS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_node.rst:647
+msgid "Duplicate the node's groups."
+msgstr ""
+
+#: ../../classes/class_node.rst:653
+msgid ":ref:`DuplicateFlags<enum_Node_DuplicateFlags>` **DUPLICATE_SCRIPTS** = ``4``"
+msgstr ""
+
+#: ../../classes/class_node.rst:655
+msgid "Duplicate the node's script (also overriding the duplicated children's scripts, if combined with :ref:`DUPLICATE_USE_INSTANTIATION<class_Node_constant_DUPLICATE_USE_INSTANTIATION>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:661
+msgid ":ref:`DuplicateFlags<enum_Node_DuplicateFlags>` **DUPLICATE_USE_INSTANTIATION** = ``8``"
+msgstr ""
+
+#: ../../classes/class_node.rst:663
+msgid "Duplicate using :ref:`PackedScene.instantiate()<class_PackedScene_method_instantiate>`. If the node comes from a scene saved on disk, reuses :ref:`PackedScene.instantiate()<class_PackedScene_method_instantiate>` as the base for the duplicated node and its children."
+msgstr ""
+
+#: ../../classes/class_node.rst:669
+msgid ":ref:`DuplicateFlags<enum_Node_DuplicateFlags>` **DUPLICATE_INTERNAL_STATE** = ``16``"
+msgstr ""
+
+#: ../../classes/class_node.rst:671
+msgid "Duplicate also non-serializable variables (i.e. without :ref:`@GlobalScope.PROPERTY_USAGE_STORAGE<class_@GlobalScope_constant_PROPERTY_USAGE_STORAGE>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:677
+msgid ":ref:`DuplicateFlags<enum_Node_DuplicateFlags>` **DUPLICATE_DEFAULT** = ``15``"
+msgstr ""
+
+#: ../../classes/class_node.rst:679
+msgid "Duplicate using default flags. This constant is useful to add or remove a single flag."
+msgstr ""
+
+#: ../../classes/class_node.rst:694
+msgid "enum **InternalMode**: :ref:`🔗<enum_Node_InternalMode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:700
+msgid ":ref:`InternalMode<enum_Node_InternalMode>` **INTERNAL_MODE_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_node.rst:702
+msgid "The node will not be internal."
+msgstr ""
+
+#: ../../classes/class_node.rst:708
+msgid ":ref:`InternalMode<enum_Node_InternalMode>` **INTERNAL_MODE_FRONT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_node.rst:710
+msgid "The node will be placed at the beginning of the parent's children, before any non-internal sibling."
+msgstr ""
+
+#: ../../classes/class_node.rst:716
+msgid ":ref:`InternalMode<enum_Node_InternalMode>` **INTERNAL_MODE_BACK** = ``2``"
+msgstr ""
+
+#: ../../classes/class_node.rst:718
+msgid "The node will be placed at the end of the parent's children, after any non-internal sibling."
+msgstr ""
+
+#: ../../classes/class_node.rst:728
+msgid "enum **AutoTranslateMode**: :ref:`🔗<enum_Node_AutoTranslateMode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:734
+msgid ":ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>` **AUTO_TRANSLATE_MODE_INHERIT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_node.rst:736
+msgid "Inherits :ref:`auto_translate_mode<class_Node_property_auto_translate_mode>` from the node's parent. This is the default for any newly created node."
+msgstr ""
+
+#: ../../classes/class_node.rst:742
+msgid ":ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>` **AUTO_TRANSLATE_MODE_ALWAYS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_node.rst:744
+msgid "Always automatically translate. This is the inverse of :ref:`AUTO_TRANSLATE_MODE_DISABLED<class_Node_constant_AUTO_TRANSLATE_MODE_DISABLED>`, and the default for the root node."
+msgstr ""
+
+#: ../../classes/class_node.rst:750
+msgid ":ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>` **AUTO_TRANSLATE_MODE_DISABLED** = ``2``"
+msgstr ""
+
+#: ../../classes/class_node.rst:752
+msgid "Never automatically translate. This is the inverse of :ref:`AUTO_TRANSLATE_MODE_ALWAYS<class_Node_constant_AUTO_TRANSLATE_MODE_ALWAYS>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:754
+msgid "String parsing for translation template generation will be skipped for this node and children that are set to :ref:`AUTO_TRANSLATE_MODE_INHERIT<class_Node_constant_AUTO_TRANSLATE_MODE_INHERIT>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:763
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_node.rst:769
+msgid "**NOTIFICATION_ENTER_TREE** = ``10`` :ref:`🔗<class_Node_constant_NOTIFICATION_ENTER_TREE>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:771
+msgid "Notification received when the node enters a :ref:`SceneTree<class_SceneTree>`. See :ref:`_enter_tree()<class_Node_private_method__enter_tree>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:773
+msgid "This notification is received *before* the related :ref:`tree_entered<class_Node_signal_tree_entered>` signal."
+msgstr ""
+
+#: ../../classes/class_node.rst:779
+msgid "**NOTIFICATION_EXIT_TREE** = ``11`` :ref:`🔗<class_Node_constant_NOTIFICATION_EXIT_TREE>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:781
+msgid "Notification received when the node is about to exit a :ref:`SceneTree<class_SceneTree>`. See :ref:`_exit_tree()<class_Node_private_method__exit_tree>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:783
+msgid "This notification is received *after* the related :ref:`tree_exiting<class_Node_signal_tree_exiting>` signal."
+msgstr ""
+
+#: ../../classes/class_node.rst:785
+msgid "This notification is sent in reversed order."
+msgstr ""
+
+#: ../../classes/class_node.rst:791
+msgid "**NOTIFICATION_MOVED_IN_PARENT** = ``12`` :ref:`🔗<class_Node_constant_NOTIFICATION_MOVED_IN_PARENT>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:793
+msgid "**Deprecated:** This notification is no longer sent by the engine. Use :ref:`NOTIFICATION_CHILD_ORDER_CHANGED<class_Node_constant_NOTIFICATION_CHILD_ORDER_CHANGED>` instead."
+msgstr ""
+
+#: ../../classes/class_node.rst:801
+msgid "**NOTIFICATION_READY** = ``13`` :ref:`🔗<class_Node_constant_NOTIFICATION_READY>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:803
+msgid "Notification received when the node is ready. See :ref:`_ready()<class_Node_private_method__ready>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:809
+msgid "**NOTIFICATION_PAUSED** = ``14`` :ref:`🔗<class_Node_constant_NOTIFICATION_PAUSED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:811
+msgid "Notification received when the node is paused. See :ref:`process_mode<class_Node_property_process_mode>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:817
+msgid "**NOTIFICATION_UNPAUSED** = ``15`` :ref:`🔗<class_Node_constant_NOTIFICATION_UNPAUSED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:819
+msgid "Notification received when the node is unpaused. See :ref:`process_mode<class_Node_property_process_mode>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:825
+msgid "**NOTIFICATION_PHYSICS_PROCESS** = ``16`` :ref:`🔗<class_Node_constant_NOTIFICATION_PHYSICS_PROCESS>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:827
+msgid "Notification received from the tree every physics frame when :ref:`is_physics_processing()<class_Node_method_is_physics_processing>` returns ``true``. See :ref:`_physics_process()<class_Node_private_method__physics_process>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:833
+msgid "**NOTIFICATION_PROCESS** = ``17`` :ref:`🔗<class_Node_constant_NOTIFICATION_PROCESS>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:835
+msgid "Notification received from the tree every rendered frame when :ref:`is_processing()<class_Node_method_is_processing>` returns ``true``. See :ref:`_process()<class_Node_private_method__process>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:841
+msgid "**NOTIFICATION_PARENTED** = ``18`` :ref:`🔗<class_Node_constant_NOTIFICATION_PARENTED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:843
+msgid "Notification received when the node is set as a child of another node (see :ref:`add_child()<class_Node_method_add_child>` and :ref:`add_sibling()<class_Node_method_add_sibling>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:845
+msgid "\\ **Note:** This does *not* mean that the node entered the :ref:`SceneTree<class_SceneTree>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:851
+msgid "**NOTIFICATION_UNPARENTED** = ``19`` :ref:`🔗<class_Node_constant_NOTIFICATION_UNPARENTED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:853
+msgid "Notification received when the parent node calls :ref:`remove_child()<class_Node_method_remove_child>` on this node."
+msgstr ""
+
+#: ../../classes/class_node.rst:855
+msgid "\\ **Note:** This does *not* mean that the node exited the :ref:`SceneTree<class_SceneTree>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:861
+msgid "**NOTIFICATION_SCENE_INSTANTIATED** = ``20`` :ref:`🔗<class_Node_constant_NOTIFICATION_SCENE_INSTANTIATED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:863
+msgid "Notification received *only* by the newly instantiated scene root node, when :ref:`PackedScene.instantiate()<class_PackedScene_method_instantiate>` is completed."
+msgstr ""
+
+#: ../../classes/class_node.rst:869
+msgid "**NOTIFICATION_DRAG_BEGIN** = ``21`` :ref:`🔗<class_Node_constant_NOTIFICATION_DRAG_BEGIN>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:871
+msgid "Notification received when a drag operation begins. All nodes receive this notification, not only the dragged one."
+msgstr ""
+
+#: ../../classes/class_node.rst:873
+msgid "Can be triggered either by dragging a :ref:`Control<class_Control>` that provides drag data (see :ref:`Control._get_drag_data()<class_Control_private_method__get_drag_data>`) or using :ref:`Control.force_drag()<class_Control_method_force_drag>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:875
+msgid "Use :ref:`Viewport.gui_get_drag_data()<class_Viewport_method_gui_get_drag_data>` to get the dragged data."
+msgstr ""
+
+#: ../../classes/class_node.rst:881
+msgid "**NOTIFICATION_DRAG_END** = ``22`` :ref:`🔗<class_Node_constant_NOTIFICATION_DRAG_END>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:883
+msgid "Notification received when a drag operation ends."
+msgstr ""
+
+#: ../../classes/class_node.rst:885
+msgid "Use :ref:`Viewport.gui_is_drag_successful()<class_Viewport_method_gui_is_drag_successful>` to check if the drag succeeded."
+msgstr ""
+
+#: ../../classes/class_node.rst:891
+msgid "**NOTIFICATION_PATH_RENAMED** = ``23`` :ref:`🔗<class_Node_constant_NOTIFICATION_PATH_RENAMED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:893
+msgid "Notification received when the node's :ref:`name<class_Node_property_name>` or one of its ancestors' :ref:`name<class_Node_property_name>` is changed. This notification is *not* received when the node is removed from the :ref:`SceneTree<class_SceneTree>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:899
+msgid "**NOTIFICATION_CHILD_ORDER_CHANGED** = ``24`` :ref:`🔗<class_Node_constant_NOTIFICATION_CHILD_ORDER_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:901
+msgid "Notification received when the list of children is changed. This happens when child nodes are added, moved or removed."
+msgstr ""
+
+#: ../../classes/class_node.rst:907
+msgid "**NOTIFICATION_INTERNAL_PROCESS** = ``25`` :ref:`🔗<class_Node_constant_NOTIFICATION_INTERNAL_PROCESS>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:909
+msgid "Notification received from the tree every rendered frame when :ref:`is_processing_internal()<class_Node_method_is_processing_internal>` returns ``true``."
+msgstr ""
+
+#: ../../classes/class_node.rst:915
+msgid "**NOTIFICATION_INTERNAL_PHYSICS_PROCESS** = ``26`` :ref:`🔗<class_Node_constant_NOTIFICATION_INTERNAL_PHYSICS_PROCESS>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:917
+msgid "Notification received from the tree every physics frame when :ref:`is_physics_processing_internal()<class_Node_method_is_physics_processing_internal>` returns ``true``."
+msgstr ""
+
+#: ../../classes/class_node.rst:923
+msgid "**NOTIFICATION_POST_ENTER_TREE** = ``27`` :ref:`🔗<class_Node_constant_NOTIFICATION_POST_ENTER_TREE>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:925
+msgid "Notification received when the node enters the tree, just before :ref:`NOTIFICATION_READY<class_Node_constant_NOTIFICATION_READY>` may be received. Unlike the latter, it is sent every time the node enters tree, not just once."
+msgstr ""
+
+#: ../../classes/class_node.rst:931
+msgid "**NOTIFICATION_DISABLED** = ``28`` :ref:`🔗<class_Node_constant_NOTIFICATION_DISABLED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:933
+msgid "Notification received when the node is disabled. See :ref:`PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:939
+msgid "**NOTIFICATION_ENABLED** = ``29`` :ref:`🔗<class_Node_constant_NOTIFICATION_ENABLED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:941
+msgid "Notification received when the node is enabled again after being disabled. See :ref:`PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:947
+msgid "**NOTIFICATION_RESET_PHYSICS_INTERPOLATION** = ``2001`` :ref:`🔗<class_Node_constant_NOTIFICATION_RESET_PHYSICS_INTERPOLATION>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:949
+msgid "Notification received when :ref:`reset_physics_interpolation()<class_Node_method_reset_physics_interpolation>` is called on the node or its ancestors."
+msgstr ""
+
+#: ../../classes/class_node.rst:955
+msgid "**NOTIFICATION_EDITOR_PRE_SAVE** = ``9001`` :ref:`🔗<class_Node_constant_NOTIFICATION_EDITOR_PRE_SAVE>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:957
+msgid "Notification received right before the scene with the node is saved in the editor. This notification is only sent in the Godot editor and will not occur in exported projects."
+msgstr ""
+
+#: ../../classes/class_node.rst:963
+msgid "**NOTIFICATION_EDITOR_POST_SAVE** = ``9002`` :ref:`🔗<class_Node_constant_NOTIFICATION_EDITOR_POST_SAVE>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:965
+msgid "Notification received right after the scene with the node is saved in the editor. This notification is only sent in the Godot editor and will not occur in exported projects."
+msgstr ""
+
+#: ../../classes/class_node.rst:971
+msgid "**NOTIFICATION_WM_MOUSE_ENTER** = ``1002`` :ref:`🔗<class_Node_constant_NOTIFICATION_WM_MOUSE_ENTER>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:973
+msgid "Notification received when the mouse enters the window."
+msgstr ""
+
+#: ../../classes/class_node.rst:975
+#: ../../classes/class_node.rst:985
+msgid "Implemented for embedded windows and on desktop and web platforms."
+msgstr ""
+
+#: ../../classes/class_node.rst:981
+msgid "**NOTIFICATION_WM_MOUSE_EXIT** = ``1003`` :ref:`🔗<class_Node_constant_NOTIFICATION_WM_MOUSE_EXIT>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:983
+msgid "Notification received when the mouse leaves the window."
+msgstr ""
+
+#: ../../classes/class_node.rst:991
+msgid "**NOTIFICATION_WM_WINDOW_FOCUS_IN** = ``1004`` :ref:`🔗<class_Node_constant_NOTIFICATION_WM_WINDOW_FOCUS_IN>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:993
+msgid "Notification received from the OS when the node's :ref:`Window<class_Window>` ancestor is focused. This may be a change of focus between two windows of the same engine instance, or from the OS desktop or a third-party application to a window of the game (in which case :ref:`NOTIFICATION_APPLICATION_FOCUS_IN<class_Node_constant_NOTIFICATION_APPLICATION_FOCUS_IN>` is also received)."
+msgstr ""
+
+#: ../../classes/class_node.rst:995
+msgid "A :ref:`Window<class_Window>` node receives this notification when it is focused."
+msgstr ""
+
+#: ../../classes/class_node.rst:1001
+msgid "**NOTIFICATION_WM_WINDOW_FOCUS_OUT** = ``1005`` :ref:`🔗<class_Node_constant_NOTIFICATION_WM_WINDOW_FOCUS_OUT>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1003
+msgid "Notification received from the OS when the node's :ref:`Window<class_Window>` ancestor is defocused. This may be a change of focus between two windows of the same engine instance, or from a window of the game to the OS desktop or a third-party application (in which case :ref:`NOTIFICATION_APPLICATION_FOCUS_OUT<class_Node_constant_NOTIFICATION_APPLICATION_FOCUS_OUT>` is also received)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1005
+msgid "A :ref:`Window<class_Window>` node receives this notification when it is defocused."
+msgstr ""
+
+#: ../../classes/class_node.rst:1011
+msgid "**NOTIFICATION_WM_CLOSE_REQUEST** = ``1006`` :ref:`🔗<class_Node_constant_NOTIFICATION_WM_CLOSE_REQUEST>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1013
+msgid "Notification received from the OS when a close request is sent (e.g. closing the window with a \"Close\" button or :kbd:`Alt + F4`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1015
+msgid "Implemented on desktop platforms."
+msgstr ""
+
+#: ../../classes/class_node.rst:1021
+msgid "**NOTIFICATION_WM_GO_BACK_REQUEST** = ``1007`` :ref:`🔗<class_Node_constant_NOTIFICATION_WM_GO_BACK_REQUEST>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1023
+msgid "Notification received from the OS when a go back request is sent (e.g. pressing the \"Back\" button on Android)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1025
+msgid "Implemented only on Android."
+msgstr ""
+
+#: ../../classes/class_node.rst:1031
+msgid "**NOTIFICATION_WM_SIZE_CHANGED** = ``1008`` :ref:`🔗<class_Node_constant_NOTIFICATION_WM_SIZE_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1033
+msgid "Notification received when the window is resized."
+msgstr ""
+
+#: ../../classes/class_node.rst:1035
+msgid "\\ **Note:** Only the resized :ref:`Window<class_Window>` node receives this notification, and it's not propagated to the child nodes."
+msgstr ""
+
+#: ../../classes/class_node.rst:1041
+msgid "**NOTIFICATION_WM_DPI_CHANGE** = ``1009`` :ref:`🔗<class_Node_constant_NOTIFICATION_WM_DPI_CHANGE>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1043
+msgid "Notification received from the OS when the screen's dots per inch (DPI) scale is changed. Only implemented on macOS."
+msgstr ""
+
+#: ../../classes/class_node.rst:1049
+msgid "**NOTIFICATION_VP_MOUSE_ENTER** = ``1010`` :ref:`🔗<class_Node_constant_NOTIFICATION_VP_MOUSE_ENTER>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1051
+msgid "Notification received when the mouse cursor enters the :ref:`Viewport<class_Viewport>`'s visible area, that is not occluded behind other :ref:`Control<class_Control>`\\ s or :ref:`Window<class_Window>`\\ s, provided its :ref:`Viewport.gui_disable_input<class_Viewport_property_gui_disable_input>` is ``false`` and regardless if it's currently focused or not."
+msgstr ""
+
+#: ../../classes/class_node.rst:1057
+msgid "**NOTIFICATION_VP_MOUSE_EXIT** = ``1011`` :ref:`🔗<class_Node_constant_NOTIFICATION_VP_MOUSE_EXIT>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1059
+msgid "Notification received when the mouse cursor leaves the :ref:`Viewport<class_Viewport>`'s visible area, that is not occluded behind other :ref:`Control<class_Control>`\\ s or :ref:`Window<class_Window>`\\ s, provided its :ref:`Viewport.gui_disable_input<class_Viewport_property_gui_disable_input>` is ``false`` and regardless if it's currently focused or not."
+msgstr ""
+
+#: ../../classes/class_node.rst:1065
+msgid "**NOTIFICATION_WM_POSITION_CHANGED** = ``1012`` :ref:`🔗<class_Node_constant_NOTIFICATION_WM_POSITION_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1067
+msgid "Notification received when the window is moved."
+msgstr ""
+
+#: ../../classes/class_node.rst:1073
+msgid "**NOTIFICATION_WM_OUTPUT_MAX_LINEAR_VALUE_CHANGED** = ``1013`` :ref:`🔗<class_Node_constant_NOTIFICATION_WM_OUTPUT_MAX_LINEAR_VALUE_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1075
+msgid "Notification received when the output max linear value returned by :ref:`Window.get_output_max_linear_value()<class_Window_method_get_output_max_linear_value>` has changed."
+msgstr ""
+
+#: ../../classes/class_node.rst:1077
+msgid "This occurs when HDR output is enabled or disabled and when any HDR output luminance values of the window have changed, such as when the player adjusts their screen brightness setting or moves the window to a different screen."
+msgstr ""
+
+#: ../../classes/class_node.rst:1083
+msgid "**NOTIFICATION_OS_MEMORY_WARNING** = ``2009`` :ref:`🔗<class_Node_constant_NOTIFICATION_OS_MEMORY_WARNING>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1085
+msgid "Notification received from the OS when the application is exceeding its allocated memory."
+msgstr ""
+
+#: ../../classes/class_node.rst:1087
+msgid "Implemented only on iOS."
+msgstr ""
+
+#: ../../classes/class_node.rst:1093
+msgid "**NOTIFICATION_TRANSLATION_CHANGED** = ``2010`` :ref:`🔗<class_Node_constant_NOTIFICATION_TRANSLATION_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1095
+msgid "Notification received when translations may have changed. Can be triggered by the user changing the locale, changing :ref:`auto_translate_mode<class_Node_property_auto_translate_mode>` or when the node enters the scene tree. Can be used to respond to language changes, for example to change the UI strings on the fly. Useful when working with the built-in translation support, like :ref:`Object.tr()<class_Object_method_tr>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1097
+msgid "\\ **Note:** This notification is received alongside :ref:`NOTIFICATION_ENTER_TREE<class_Node_constant_NOTIFICATION_ENTER_TREE>`, so if you are instantiating a scene, the child nodes will not be initialized yet. You can use it to setup translations for this node, child nodes created from script, or if you want to access child nodes added in the editor, make sure the node is ready using :ref:`is_node_ready()<class_Node_method_is_node_ready>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1111
+msgid "**NOTIFICATION_WM_ABOUT** = ``2011`` :ref:`🔗<class_Node_constant_NOTIFICATION_WM_ABOUT>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1113
+msgid "Notification received from the OS when a request for \"About\" information is sent."
+msgstr ""
+
+#: ../../classes/class_node.rst:1115
+msgid "Implemented only on macOS."
+msgstr ""
+
+#: ../../classes/class_node.rst:1121
+msgid "**NOTIFICATION_CRASH** = ``2012`` :ref:`🔗<class_Node_constant_NOTIFICATION_CRASH>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1123
+msgid "Notification received from Godot's crash handler when the engine is about to crash."
+msgstr ""
+
+#: ../../classes/class_node.rst:1125
+msgid "Implemented on desktop platforms, if the crash handler is enabled."
+msgstr ""
+
+#: ../../classes/class_node.rst:1131
+msgid "**NOTIFICATION_OS_IME_UPDATE** = ``2013`` :ref:`🔗<class_Node_constant_NOTIFICATION_OS_IME_UPDATE>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1133
+msgid "Notification received from the OS when an update of the Input Method Engine occurs (e.g. change of IME cursor position or composition string)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1135
+msgid "Implemented on desktop and web platforms."
+msgstr ""
+
+#: ../../classes/class_node.rst:1141
+msgid "**NOTIFICATION_APPLICATION_RESUMED** = ``2014`` :ref:`🔗<class_Node_constant_NOTIFICATION_APPLICATION_RESUMED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1143
+msgid "Notification received from the OS when the application is resumed."
+msgstr ""
+
+#: ../../classes/class_node.rst:1145
+#: ../../classes/class_node.rst:1155
+msgid "Specific to the Android and iOS platforms."
+msgstr ""
+
+#: ../../classes/class_node.rst:1151
+msgid "**NOTIFICATION_APPLICATION_PAUSED** = ``2015`` :ref:`🔗<class_Node_constant_NOTIFICATION_APPLICATION_PAUSED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1153
+msgid "Notification received from the OS when the application is paused."
+msgstr ""
+
+#: ../../classes/class_node.rst:1157
+msgid "\\ **Note:** On iOS, you only have approximately 5 seconds to finish a task started by this signal. If you go over this allotment, iOS will kill the app instead of pausing it."
+msgstr ""
+
+#: ../../classes/class_node.rst:1163
+msgid "**NOTIFICATION_APPLICATION_FOCUS_IN** = ``2016`` :ref:`🔗<class_Node_constant_NOTIFICATION_APPLICATION_FOCUS_IN>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1165
+msgid "Notification received from the OS when the application is focused, i.e. when changing the focus from the OS desktop or a thirdparty application to any open window of the Godot instance."
+msgstr ""
+
+#: ../../classes/class_node.rst:1167
+#: ../../classes/class_node.rst:1177
+msgid "Implemented on desktop and mobile platforms."
+msgstr ""
+
+#: ../../classes/class_node.rst:1173
+msgid "**NOTIFICATION_APPLICATION_FOCUS_OUT** = ``2017`` :ref:`🔗<class_Node_constant_NOTIFICATION_APPLICATION_FOCUS_OUT>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1175
+msgid "Notification received from the OS when the application is defocused, i.e. when changing the focus from any open window of the Godot instance to the OS desktop or a thirdparty application."
+msgstr ""
+
+#: ../../classes/class_node.rst:1183
+msgid "**NOTIFICATION_TEXT_SERVER_CHANGED** = ``2018`` :ref:`🔗<class_Node_constant_NOTIFICATION_TEXT_SERVER_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1185
+msgid "Notification received when the :ref:`TextServer<class_TextServer>` is changed."
+msgstr ""
+
+#: ../../classes/class_node.rst:1191
+msgid "**NOTIFICATION_APPLICATION_PIP_MODE_ENTERED** = ``2019`` :ref:`🔗<class_Node_constant_NOTIFICATION_APPLICATION_PIP_MODE_ENTERED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1193
+msgid "Notification received when the application enters picture-in-picture mode."
+msgstr ""
+
+#: ../../classes/class_node.rst:1199
+msgid "**NOTIFICATION_APPLICATION_PIP_MODE_EXITED** = ``2020`` :ref:`🔗<class_Node_constant_NOTIFICATION_APPLICATION_PIP_MODE_EXITED>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1201
+msgid "Notification received when the application exits picture-in-picture mode."
+msgstr ""
+
+#: ../../classes/class_node.rst:1207
+msgid "**NOTIFICATION_ACCESSIBILITY_UPDATE** = ``3000`` :ref:`🔗<class_Node_constant_NOTIFICATION_ACCESSIBILITY_UPDATE>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1209
+msgid "Notification received when an accessibility information update is required."
+msgstr ""
+
+#: ../../classes/class_node.rst:1215
+msgid "**NOTIFICATION_ACCESSIBILITY_INVALIDATE** = ``3001`` :ref:`🔗<class_Node_constant_NOTIFICATION_ACCESSIBILITY_INVALIDATE>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1217
+msgid "Notification received when accessibility elements are invalidated. All node accessibility elements are automatically deleted after receiving this message, therefore all existing references to such elements should be discarded."
+msgstr ""
+
+#: ../../classes/class_node.rst:1226
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_node.rst:1232
+msgid ":ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>` **auto_translate_mode** = ``0`` :ref:`🔗<class_Node_property_auto_translate_mode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1236
+msgid "|void| **set_auto_translate_mode**\\ (\\ value\\: :ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1237
+msgid ":ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>` **get_auto_translate_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1239
+msgid "Defines if any text should automatically change to its translated version depending on the current locale (for nodes such as :ref:`Label<class_Label>`, :ref:`RichTextLabel<class_RichTextLabel>`, :ref:`Window<class_Window>`, etc.). Also decides if the node's strings should be parsed for translation template generation."
+msgstr ""
+
+#: ../../classes/class_node.rst:1241
+msgid "\\ **Note:** For the root node, auto translate mode can also be set via :ref:`ProjectSettings.internationalization/rendering/root_node_auto_translate<class_ProjectSettings_property_internationalization/rendering/root_node_auto_translate>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1251
+msgid ":ref:`String<class_String>` **editor_description** = ``\"\"`` :ref:`🔗<class_Node_property_editor_description>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1255
+msgid "|void| **set_editor_description**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1256
+msgid ":ref:`String<class_String>` **get_editor_description**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1258
+msgid "An optional description to the node. It will be displayed as a tooltip when hovering over the node in the editor's Scene dock."
+msgstr ""
+
+#: ../../classes/class_node.rst:1268
+msgid ":ref:`MultiplayerAPI<class_MultiplayerAPI>` **multiplayer** :ref:`🔗<class_Node_property_multiplayer>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1272
+msgid ":ref:`MultiplayerAPI<class_MultiplayerAPI>` **get_multiplayer**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1274
+msgid "The :ref:`MultiplayerAPI<class_MultiplayerAPI>` instance associated with this node. See :ref:`SceneTree.get_multiplayer()<class_SceneTree_method_get_multiplayer>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1276
+msgid "\\ **Note:** Renaming the node, or moving it in the tree, will not move the :ref:`MultiplayerAPI<class_MultiplayerAPI>` to the new path, you will have to update this manually."
+msgstr ""
+
+#: ../../classes/class_node.rst:1286
+msgid ":ref:`StringName<class_StringName>` **name** :ref:`🔗<class_Node_property_name>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1290
+msgid "|void| **set_name**\\ (\\ value\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1291
+msgid ":ref:`StringName<class_StringName>` **get_name**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1293
+msgid "The name of the node. This name must be unique among the siblings (other child nodes from the same parent). When set to an existing sibling's name, the node is automatically renamed."
+msgstr ""
+
+#: ../../classes/class_node.rst:1295
+msgid "\\ **Note:** When changing the name, the following characters will be replaced with an underscore: (``.`` ``:`` ``@`` ``/`` ``\"`` ``%``). In particular, the ``@`` character is reserved for auto-generated names. See also :ref:`String.validate_node_name()<class_String_method_validate_node_name>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1305
+msgid ":ref:`Node<class_Node>` **owner** :ref:`🔗<class_Node_property_owner>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1309
+msgid "|void| **set_owner**\\ (\\ value\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1310
+msgid ":ref:`Node<class_Node>` **get_owner**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1312
+msgid "The owner of this node. The owner must be an ancestor of this node. When packing the owner node in a :ref:`PackedScene<class_PackedScene>`, all the nodes it owns are also saved with it. See also :ref:`unique_name_in_owner<class_Node_property_unique_name_in_owner>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1314
+msgid "\\ **Note:** In the editor, nodes not owned by the scene root are usually not displayed in the Scene dock, and will **not** be saved. To prevent this, remember to set the owner after calling :ref:`add_child()<class_Node_method_add_child>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1316
+msgid "\\ **Note:** The owner needs to be the current scene root. See `Instancing scenes <../tutorials/plugins/running_code_in_the_editor.html#instancing-scenes>`__ in the documentation for more information."
+msgstr ""
+
+#: ../../classes/class_node.rst:1326
+msgid ":ref:`PhysicsInterpolationMode<enum_Node_PhysicsInterpolationMode>` **physics_interpolation_mode** = ``0`` :ref:`🔗<class_Node_property_physics_interpolation_mode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1330
+msgid "|void| **set_physics_interpolation_mode**\\ (\\ value\\: :ref:`PhysicsInterpolationMode<enum_Node_PhysicsInterpolationMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1331
+msgid ":ref:`PhysicsInterpolationMode<enum_Node_PhysicsInterpolationMode>` **get_physics_interpolation_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1333
+msgid "The physics interpolation mode to use for this node. Only effective if :ref:`ProjectSettings.physics/common/physics_interpolation<class_ProjectSettings_property_physics/common/physics_interpolation>` or :ref:`SceneTree.physics_interpolation<class_SceneTree_property_physics_interpolation>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_node.rst:1335
+msgid "By default, nodes inherit the physics interpolation mode from their parent. This property can enable or disable physics interpolation individually for each node, regardless of their parents' physics interpolation mode."
+msgstr ""
+
+#: ../../classes/class_node.rst:1337
+msgid "\\ **Note:** Some node types like :ref:`VehicleWheel3D<class_VehicleWheel3D>` have physics interpolation disabled by default, as they rely on their own custom solution."
+msgstr ""
+
+#: ../../classes/class_node.rst:1339
+msgid "\\ **Note:** When teleporting a node to a distant position, it's recommended to temporarily disable interpolation with :ref:`reset_physics_interpolation()<class_Node_method_reset_physics_interpolation>` *after* moving the node. This avoids creating a visual streak between the old and new positions."
+msgstr ""
+
+#: ../../classes/class_node.rst:1349
+msgid ":ref:`ProcessMode<enum_Node_ProcessMode>` **process_mode** = ``0`` :ref:`🔗<class_Node_property_process_mode>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1353
+msgid "|void| **set_process_mode**\\ (\\ value\\: :ref:`ProcessMode<enum_Node_ProcessMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1354
+msgid ":ref:`ProcessMode<enum_Node_ProcessMode>` **get_process_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1356
+msgid "The node's processing behavior. To check if the node can process in its current mode, use :ref:`can_process()<class_Node_method_can_process>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1366
+msgid ":ref:`int<class_int>` **process_physics_priority** = ``0`` :ref:`🔗<class_Node_property_process_physics_priority>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1370
+msgid "|void| **set_physics_process_priority**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1371
+msgid ":ref:`int<class_int>` **get_physics_process_priority**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1373
+msgid "Similar to :ref:`process_priority<class_Node_property_process_priority>` but for :ref:`NOTIFICATION_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_PHYSICS_PROCESS>`, :ref:`_physics_process()<class_Node_private_method__physics_process>`, or :ref:`NOTIFICATION_INTERNAL_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_INTERNAL_PHYSICS_PROCESS>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1383
+msgid ":ref:`int<class_int>` **process_priority** = ``0`` :ref:`🔗<class_Node_property_process_priority>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1387
+msgid "|void| **set_process_priority**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1388
+msgid ":ref:`int<class_int>` **get_process_priority**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1390
+msgid "The node's execution order of the process callbacks (:ref:`_process()<class_Node_private_method__process>`, :ref:`NOTIFICATION_PROCESS<class_Node_constant_NOTIFICATION_PROCESS>`, and :ref:`NOTIFICATION_INTERNAL_PROCESS<class_Node_constant_NOTIFICATION_INTERNAL_PROCESS>`). Nodes whose priority value is *lower* call their process callbacks first, regardless of tree order."
+msgstr ""
+
+#: ../../classes/class_node.rst:1400
+msgid ":ref:`ProcessThreadGroup<enum_Node_ProcessThreadGroup>` **process_thread_group** = ``0`` :ref:`🔗<class_Node_property_process_thread_group>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1404
+msgid "|void| **set_process_thread_group**\\ (\\ value\\: :ref:`ProcessThreadGroup<enum_Node_ProcessThreadGroup>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1405
+msgid ":ref:`ProcessThreadGroup<enum_Node_ProcessThreadGroup>` **get_process_thread_group**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1407
+msgid "Set the process thread group for this node (basically, whether it receives :ref:`NOTIFICATION_PROCESS<class_Node_constant_NOTIFICATION_PROCESS>`, :ref:`NOTIFICATION_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_PHYSICS_PROCESS>`, :ref:`_process()<class_Node_private_method__process>` or :ref:`_physics_process()<class_Node_private_method__physics_process>` (and the internal versions) on the main thread or in a sub-thread."
+msgstr ""
+
+#: ../../classes/class_node.rst:1409
+msgid "By default, the thread group is :ref:`PROCESS_THREAD_GROUP_INHERIT<class_Node_constant_PROCESS_THREAD_GROUP_INHERIT>`, which means that this node belongs to the same thread group as the parent node. The thread groups means that nodes in a specific thread group will process together, separate to other thread groups (depending on :ref:`process_thread_group_order<class_Node_property_process_thread_group_order>`). If the value is set is :ref:`PROCESS_THREAD_GROUP_SUB_THREAD<class_Node_constant_PROCESS_THREAD_GROUP_SUB_THREAD>`, this thread group will occur on a sub thread (not the main thread), otherwise if set to :ref:`PROCESS_THREAD_GROUP_MAIN_THREAD<class_Node_constant_PROCESS_THREAD_GROUP_MAIN_THREAD>` it will process on the main thread. If there is not a parent or grandparent node set to something other than inherit, the node will belong to the *default thread group*. This default group will process on the main thread and its group order is 0."
+msgstr ""
+
+#: ../../classes/class_node.rst:1411
+msgid "During processing in a sub-thread, accessing most functions in nodes outside the thread group is forbidden (and it will result in an error in debug mode). Use :ref:`Object.call_deferred()<class_Object_method_call_deferred>`, :ref:`call_thread_safe()<class_Node_method_call_thread_safe>`, :ref:`call_deferred_thread_group()<class_Node_method_call_deferred_thread_group>` and the likes in order to communicate from the thread groups to the main thread (or to other thread groups)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1413
+msgid "To better understand process thread groups, the idea is that any node set to any other value than :ref:`PROCESS_THREAD_GROUP_INHERIT<class_Node_constant_PROCESS_THREAD_GROUP_INHERIT>` will include any child (and grandchild) nodes set to inherit into its process thread group. This means that the processing of all the nodes in the group will happen together, at the same time as the node including them."
+msgstr ""
+
+#: ../../classes/class_node.rst:1423
+msgid ":ref:`int<class_int>` **process_thread_group_order** :ref:`🔗<class_Node_property_process_thread_group_order>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1427
+msgid "|void| **set_process_thread_group_order**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1428
+msgid ":ref:`int<class_int>` **get_process_thread_group_order**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1430
+msgid "Change the process thread group order. Groups with a lesser order will process before groups with a greater order. This is useful when a large amount of nodes process in sub thread and, afterwards, another group wants to collect their result in the main thread, as an example."
+msgstr ""
+
+#: ../../classes/class_node.rst:1440
+msgid "|bitfield|\\[:ref:`ProcessThreadMessages<enum_Node_ProcessThreadMessages>`\\] **process_thread_messages** :ref:`🔗<class_Node_property_process_thread_messages>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1444
+msgid "|void| **set_process_thread_messages**\\ (\\ value\\: |bitfield|\\[:ref:`ProcessThreadMessages<enum_Node_ProcessThreadMessages>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1445
+msgid "|bitfield|\\[:ref:`ProcessThreadMessages<enum_Node_ProcessThreadMessages>`\\] **get_process_thread_messages**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1447
+msgid "Set whether the current thread group will process messages (calls to :ref:`call_deferred_thread_group()<class_Node_method_call_deferred_thread_group>` on threads), and whether it wants to receive them during regular process or physics process callbacks."
+msgstr ""
+
+#: ../../classes/class_node.rst:1457
+msgid ":ref:`String<class_String>` **scene_file_path** :ref:`🔗<class_Node_property_scene_file_path>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1461
+msgid "|void| **set_scene_file_path**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1462
+msgid ":ref:`String<class_String>` **get_scene_file_path**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1464
+msgid "The original scene's file path, if the node has been instantiated from a :ref:`PackedScene<class_PackedScene>` file. Only scene root nodes contains this."
+msgstr ""
+
+#: ../../classes/class_node.rst:1474
+msgid ":ref:`bool<class_bool>` **unique_name_in_owner** = ``false`` :ref:`🔗<class_Node_property_unique_name_in_owner>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1478
+msgid "|void| **set_unique_name_in_owner**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1479
+msgid ":ref:`bool<class_bool>` **is_unique_name_in_owner**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_node.rst:1481
+msgid "If ``true``, the node can be accessed from any node sharing the same :ref:`owner<class_Node_property_owner>` or from the :ref:`owner<class_Node_property_owner>` itself, with special ``%Name`` syntax in :ref:`get_node()<class_Node_method_get_node>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1483
+msgid "\\ **Note:** If another node with the same :ref:`owner<class_Node_property_owner>` shares the same :ref:`name<class_Node_property_name>` as this node, the other node will no longer be accessible as unique."
+msgstr ""
+
+#: ../../classes/class_node.rst:1492
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_node.rst:1498
+msgid "|void| **_enter_tree**\\ (\\ ) |virtual| :ref:`🔗<class_Node_private_method__enter_tree>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1500
+msgid "Called when the node enters the :ref:`SceneTree<class_SceneTree>` (e.g. upon instantiating, scene changing, or after calling :ref:`add_child()<class_Node_method_add_child>` in a script). If the node has children, its :ref:`_enter_tree()<class_Node_private_method__enter_tree>` callback will be called first, and then that of the children."
+msgstr ""
+
+#: ../../classes/class_node.rst:1502
+msgid "Corresponds to the :ref:`NOTIFICATION_ENTER_TREE<class_Node_constant_NOTIFICATION_ENTER_TREE>` notification in :ref:`Object._notification()<class_Object_private_method__notification>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1512
+msgid "|void| **_exit_tree**\\ (\\ ) |virtual| :ref:`🔗<class_Node_private_method__exit_tree>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1514
+msgid "Called when the node is about to leave the :ref:`SceneTree<class_SceneTree>` (e.g. upon freeing, scene changing, or after calling :ref:`remove_child()<class_Node_method_remove_child>` in a script). If the node has children, its :ref:`_exit_tree()<class_Node_private_method__exit_tree>` callback will be called last, after all its children have left the tree."
+msgstr ""
+
+#: ../../classes/class_node.rst:1516
+msgid "Corresponds to the :ref:`NOTIFICATION_EXIT_TREE<class_Node_constant_NOTIFICATION_EXIT_TREE>` notification in :ref:`Object._notification()<class_Object_private_method__notification>` and signal :ref:`tree_exiting<class_Node_signal_tree_exiting>`. To get notified when the node has already left the active tree, connect to the :ref:`tree_exited<class_Node_signal_tree_exited>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1526
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **_get_accessibility_configuration_warnings**\\ (\\ ) |virtual| |const| :ref:`🔗<class_Node_private_method__get_accessibility_configuration_warnings>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1528
+msgid "The elements in the array returned from this method are displayed as warnings in the Scene dock if the script that overrides it is a ``tool`` script, and accessibility warnings are enabled in the editor settings."
+msgstr ""
+
+#: ../../classes/class_node.rst:1530
+#: ../../classes/class_node.rst:1544
+msgid "Returning an empty array produces no warnings."
+msgstr ""
+
+#: ../../classes/class_node.rst:1540
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **_get_configuration_warnings**\\ (\\ ) |virtual| |const| :ref:`🔗<class_Node_private_method__get_configuration_warnings>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1542
+msgid "The elements in the array returned from this method are displayed as warnings in the Scene dock if the script that overrides it is a ``tool`` script."
+msgstr ""
+
+#: ../../classes/class_node.rst:1546
+msgid "Call :ref:`update_configuration_warnings()<class_Node_method_update_configuration_warnings>` when the warnings need to be updated for this node."
+msgstr ""
+
+#: ../../classes/class_node.rst:1569
+msgid ":ref:`RID<class_RID>` **_get_focused_accessibility_element**\\ (\\ ) |virtual| |const| :ref:`🔗<class_Node_private_method__get_focused_accessibility_element>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1571
+msgid "Called during accessibility information updates to determine the currently focused sub-element, should return a sub-element RID or the value returned by :ref:`get_accessibility_element()<class_Node_method_get_accessibility_element>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1581
+msgid "|void| **_input**\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) |virtual| :ref:`🔗<class_Node_private_method__input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1583
+msgid "Called when there is an input event. The input event propagates up through the node tree until a node consumes it."
+msgstr ""
+
+#: ../../classes/class_node.rst:1585
+msgid "It is only called if input processing is enabled, which is done automatically if this method is overridden, and can be toggled with :ref:`set_process_input()<class_Node_method_set_process_input>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1587
+#: ../../classes/class_node.rst:1673
+#: ../../classes/class_node.rst:1693
+#: ../../classes/class_node.rst:1713
+msgid "To consume the input event and stop it propagating further to other nodes, :ref:`Viewport.set_input_as_handled()<class_Viewport_method_set_input_as_handled>` can be called."
+msgstr ""
+
+#: ../../classes/class_node.rst:1589
+msgid "For gameplay input, :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>` and :ref:`_unhandled_key_input()<class_Node_private_method__unhandled_key_input>` are usually a better fit as they allow the GUI to intercept the events first."
+msgstr ""
+
+#: ../../classes/class_node.rst:1591
+#: ../../classes/class_node.rst:1611
+#: ../../classes/class_node.rst:1633
+#: ../../classes/class_node.rst:1697
+#: ../../classes/class_node.rst:1719
+msgid "\\ **Note:** This method is only called if the node is present in the scene tree (i.e. if it's not an orphan)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1601
+msgid "|void| **_physics_process**\\ (\\ delta\\: :ref:`float<class_float>`\\ ) |virtual| :ref:`🔗<class_Node_private_method__physics_process>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1603
+msgid "Called once on each physics tick, and allows Nodes to synchronize their logic with physics ticks. ``delta`` is the logical time between physics ticks in seconds and is equal to :ref:`Engine.time_scale<class_Engine_property_time_scale>` / :ref:`Engine.physics_ticks_per_second<class_Engine_property_physics_ticks_per_second>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1605
+msgid "It is only called if physics processing is enabled for this Node, which is done automatically if this method is overridden, and can be toggled with :ref:`set_physics_process()<class_Node_method_set_physics_process>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1607
+msgid "Processing happens in order of :ref:`process_physics_priority<class_Node_property_process_physics_priority>`, lower priority values are called first. Nodes with the same priority are processed in tree order, or top to bottom as seen in the editor (also known as pre-order traversal)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1609
+msgid "Corresponds to the :ref:`NOTIFICATION_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_PHYSICS_PROCESS>` notification in :ref:`Object._notification()<class_Object_private_method__notification>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1613
+msgid "\\ **Note:** Accumulated ``delta`` may diverge from real world seconds."
+msgstr ""
+
+#: ../../classes/class_node.rst:1623
+msgid "|void| **_process**\\ (\\ delta\\: :ref:`float<class_float>`\\ ) |virtual| :ref:`🔗<class_Node_private_method__process>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1625
+msgid "Called on each idle frame, prior to rendering, and after physics ticks have been processed. ``delta`` is the time between frames in seconds."
+msgstr ""
+
+#: ../../classes/class_node.rst:1627
+msgid "It is only called if processing is enabled for this Node, which is done automatically if this method is overridden, and can be toggled with :ref:`set_process()<class_Node_method_set_process>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1629
+msgid "Processing happens in order of :ref:`process_priority<class_Node_property_process_priority>`, lower priority values are called first. Nodes with the same priority are processed in tree order, or top to bottom as seen in the editor (also known as pre-order traversal)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1631
+msgid "Corresponds to the :ref:`NOTIFICATION_PROCESS<class_Node_constant_NOTIFICATION_PROCESS>` notification in :ref:`Object._notification()<class_Object_private_method__notification>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1635
+msgid "\\ **Note:** When the engine is struggling and the frame rate is lowered, ``delta`` will increase. When ``delta`` is increased, it's capped at a maximum of :ref:`Engine.time_scale<class_Engine_property_time_scale>` \\* :ref:`Engine.max_physics_steps_per_frame<class_Engine_property_max_physics_steps_per_frame>` / :ref:`Engine.physics_ticks_per_second<class_Engine_property_physics_ticks_per_second>`. As a result, accumulated ``delta`` may not represent real world time."
+msgstr ""
+
+#: ../../classes/class_node.rst:1637
+msgid "\\ **Note:** When ``--fixed-fps`` is enabled or the engine is running in Movie Maker mode (see :ref:`MovieWriter<class_MovieWriter>`), process ``delta`` will always be the same for every frame, regardless of how much time the frame took to render."
+msgstr ""
+
+#: ../../classes/class_node.rst:1639
+msgid "\\ **Note:** Frame delta may be post-processed by :ref:`OS.delta_smoothing<class_OS_property_delta_smoothing>` if this is enabled for the project."
+msgstr ""
+
+#: ../../classes/class_node.rst:1649
+msgid "|void| **_ready**\\ (\\ ) |virtual| :ref:`🔗<class_Node_private_method__ready>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1651
+msgid "Called when the node is \"ready\", i.e. when both the node and its children have entered the scene tree. If the node has children, their :ref:`_ready()<class_Node_private_method__ready>` callbacks get triggered first, and the parent node will receive the ready notification afterwards."
+msgstr ""
+
+#: ../../classes/class_node.rst:1653
+msgid "Corresponds to the :ref:`NOTIFICATION_READY<class_Node_constant_NOTIFICATION_READY>` notification in :ref:`Object._notification()<class_Object_private_method__notification>`. See also the ``@onready`` annotation for variables."
+msgstr ""
+
+#: ../../classes/class_node.rst:1655
+msgid "Usually used for initialization. For even earlier initialization, :ref:`Object._init()<class_Object_private_method__init>` may be used. See also :ref:`_enter_tree()<class_Node_private_method__enter_tree>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1657
+msgid "\\ **Note:** This method may be called only once for each node. After removing a node from the scene tree and adding it again, :ref:`_ready()<class_Node_private_method__ready>` will **not** be called a second time. This can be bypassed by requesting another call with :ref:`request_ready()<class_Node_method_request_ready>`, which may be called anywhere before adding the node again."
+msgstr ""
+
+#: ../../classes/class_node.rst:1667
+msgid "|void| **_shortcut_input**\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) |virtual| :ref:`🔗<class_Node_private_method__shortcut_input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1669
+msgid "Called when an :ref:`InputEventKey<class_InputEventKey>`, :ref:`InputEventShortcut<class_InputEventShortcut>`, or :ref:`InputEventJoypadButton<class_InputEventJoypadButton>` hasn't been consumed by :ref:`_input()<class_Node_private_method__input>` or any GUI :ref:`Control<class_Control>` item. It is called before :ref:`_unhandled_key_input()<class_Node_private_method__unhandled_key_input>` and :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>`. The input event propagates up through the node tree until a node consumes it."
+msgstr ""
+
+#: ../../classes/class_node.rst:1671
+msgid "It is only called if shortcut processing is enabled, which is done automatically if this method is overridden, and can be toggled with :ref:`set_process_shortcut_input()<class_Node_method_set_process_shortcut_input>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1675
+msgid "This method can be used to handle shortcuts. For generic GUI events, use :ref:`_input()<class_Node_private_method__input>` instead. Gameplay events should usually be handled with either :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>` or :ref:`_unhandled_key_input()<class_Node_private_method__unhandled_key_input>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1677
+msgid "\\ **Note:** This method is only called if the node is present in the scene tree (i.e. if it's not orphan)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1687
+msgid "|void| **_unhandled_input**\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) |virtual| :ref:`🔗<class_Node_private_method__unhandled_input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1689
+msgid "Called when an :ref:`InputEvent<class_InputEvent>` hasn't been consumed by :ref:`_input()<class_Node_private_method__input>` or any GUI :ref:`Control<class_Control>` item. It is called after :ref:`_shortcut_input()<class_Node_private_method__shortcut_input>` and after :ref:`_unhandled_key_input()<class_Node_private_method__unhandled_key_input>`. The input event propagates up through the node tree until a node consumes it."
+msgstr ""
+
+#: ../../classes/class_node.rst:1691
+msgid "It is only called if unhandled input processing is enabled, which is done automatically if this method is overridden, and can be toggled with :ref:`set_process_unhandled_input()<class_Node_method_set_process_unhandled_input>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1695
+msgid "For gameplay input, this method is usually a better fit than :ref:`_input()<class_Node_private_method__input>`, as GUI events need a higher priority. For keyboard shortcuts, consider using :ref:`_shortcut_input()<class_Node_private_method__shortcut_input>` instead, as it is called before this method. Finally, to handle keyboard events, consider using :ref:`_unhandled_key_input()<class_Node_private_method__unhandled_key_input>` for performance reasons."
+msgstr ""
+
+#: ../../classes/class_node.rst:1707
+msgid "|void| **_unhandled_key_input**\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) |virtual| :ref:`🔗<class_Node_private_method__unhandled_key_input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1709
+msgid "Called when an :ref:`InputEventKey<class_InputEventKey>` hasn't been consumed by :ref:`_input()<class_Node_private_method__input>` or any GUI :ref:`Control<class_Control>` item. It is called after :ref:`_shortcut_input()<class_Node_private_method__shortcut_input>` but before :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>`. The input event propagates up through the node tree until a node consumes it."
+msgstr ""
+
+#: ../../classes/class_node.rst:1711
+msgid "It is only called if unhandled key input processing is enabled, which is done automatically if this method is overridden, and can be toggled with :ref:`set_process_unhandled_key_input()<class_Node_method_set_process_unhandled_key_input>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1715
+msgid "This method can be used to handle Unicode character input with :kbd:`Alt`, :kbd:`Alt + Ctrl`, and :kbd:`Alt + Shift` modifiers, after shortcuts were handled."
+msgstr ""
+
+#: ../../classes/class_node.rst:1717
+msgid "For gameplay input, this and :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>` are usually a better fit than :ref:`_input()<class_Node_private_method__input>`, as GUI events should be handled first. This method also performs better than :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>`, since unrelated events such as :ref:`InputEventMouseMotion<class_InputEventMouseMotion>` are automatically filtered. For shortcuts, consider using :ref:`_shortcut_input()<class_Node_private_method__shortcut_input>` instead."
+msgstr ""
+
+#: ../../classes/class_node.rst:1729
+msgid "|void| **add_child**\\ (\\ node\\: :ref:`Node<class_Node>`, force_readable_name\\: :ref:`bool<class_bool>` = false, internal\\: :ref:`InternalMode<enum_Node_InternalMode>` = 0\\ ) :ref:`🔗<class_Node_method_add_child>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1731
+msgid "Adds a child ``node``. Nodes can have any number of children, but every child must have a unique name. Child nodes are automatically deleted when the parent node is deleted, so an entire scene can be removed by deleting its topmost node."
+msgstr ""
+
+#: ../../classes/class_node.rst:1733
+msgid "If ``force_readable_name`` is ``true``, improves the readability of the added ``node``. If not named, the ``node`` is renamed to its type, and if it shares :ref:`name<class_Node_property_name>` with a sibling, a number is suffixed more appropriately. This operation is very slow. As such, it is recommended leaving this to ``false``, which assigns a dummy name featuring ``@`` in both situations."
+msgstr ""
+
+#: ../../classes/class_node.rst:1735
+msgid "If ``internal`` is different than :ref:`INTERNAL_MODE_DISABLED<class_Node_constant_INTERNAL_MODE_DISABLED>`, the child will be added as internal node. These nodes are ignored by methods like :ref:`get_children()<class_Node_method_get_children>`, unless their parameter ``include_internal`` is ``true``. It also prevents these nodes being duplicated with their parent. The intended usage is to hide the internal nodes from the user, so the user won't accidentally delete or modify them. Used by some GUI nodes, e.g. :ref:`ColorPicker<class_ColorPicker>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1737
+msgid "\\ **Note:** If ``node`` already has a parent, this method will fail. Use :ref:`remove_child()<class_Node_method_remove_child>` first to remove ``node`` from its current parent. For example:"
+msgstr ""
+
+#: ../../classes/class_node.rst:1760
+msgid "If you need the child node to be added below a specific node in the list of children, use :ref:`add_sibling()<class_Node_method_add_sibling>` instead of this method."
+msgstr ""
+
+#: ../../classes/class_node.rst:1762
+msgid "\\ **Note:** If you want a child to be persisted to a :ref:`PackedScene<class_PackedScene>`, you must set :ref:`owner<class_Node_property_owner>` in addition to calling :ref:`add_child()<class_Node_method_add_child>`. This is typically relevant for :doc:`tool scripts <../tutorials/plugins/running_code_in_the_editor>` and :doc:`editor plugins <../tutorials/plugins/editor/index>`. If :ref:`add_child()<class_Node_method_add_child>` is called without setting :ref:`owner<class_Node_property_owner>`, the newly added **Node** will not be visible in the scene tree, though it will be visible in the 2D/3D view."
+msgstr ""
+
+#: ../../classes/class_node.rst:1772
+msgid "|void| **add_sibling**\\ (\\ sibling\\: :ref:`Node<class_Node>`, force_readable_name\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_Node_method_add_sibling>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1774
+msgid "Adds a ``sibling`` node to this node's parent, and moves the added sibling right below this node."
+msgstr ""
+
+#: ../../classes/class_node.rst:1776
+msgid "If ``force_readable_name`` is ``true``, improves the readability of the added ``sibling``. If not named, the ``sibling`` is renamed to its type, and if it shares :ref:`name<class_Node_property_name>` with a sibling, a number is suffixed more appropriately. This operation is very slow. As such, it is recommended leaving this to ``false``, which assigns a dummy name featuring ``@`` in both situations."
+msgstr ""
+
+#: ../../classes/class_node.rst:1778
+msgid "Use :ref:`add_child()<class_Node_method_add_child>` instead of this method if you don't need the child node to be added below a specific node in the list of children."
+msgstr ""
+
+#: ../../classes/class_node.rst:1780
+msgid "\\ **Note:** If this node is internal, the added sibling will be internal too (see :ref:`add_child()<class_Node_method_add_child>`'s ``internal`` parameter)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1790
+msgid "|void| **add_to_group**\\ (\\ group\\: :ref:`StringName<class_StringName>`, persistent\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_Node_method_add_to_group>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1792
+msgid "Adds the node to the ``group``. Groups can be helpful to organize a subset of nodes, for example ``\"enemies\"`` or ``\"collectables\"``. See notes in the description, and the group methods in :ref:`SceneTree<class_SceneTree>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1794
+msgid "If ``persistent`` is ``true``, the group will be stored when saved inside a :ref:`PackedScene<class_PackedScene>`. All groups created and displayed in the Groups dock are persistent."
+msgstr ""
+
+#: ../../classes/class_node.rst:1796
+#: ../../classes/class_node.rst:2083
+msgid "\\ **Note:** To improve performance, the order of group names is *not* guaranteed and may vary between project runs. Therefore, do not rely on the group order."
+msgstr ""
+
+#: ../../classes/class_node.rst:1798
+msgid "\\ **Note:** :ref:`SceneTree<class_SceneTree>`'s group methods will *not* work on this node if not inside the tree (see :ref:`is_inside_tree()<class_Node_method_is_inside_tree>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1808
+msgid ":ref:`String<class_String>` **atr**\\ (\\ message\\: :ref:`String<class_String>`, context\\: :ref:`StringName<class_StringName>` = \"\"\\ ) |const| :ref:`🔗<class_Node_method_atr>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1810
+msgid "Translates a ``message``, using the translation catalogs configured in the Project Settings. Further ``context`` can be specified to help with the translation. Note that most :ref:`Control<class_Control>` nodes automatically translate their strings, so this method is mostly useful for formatted strings or custom drawn text."
+msgstr ""
+
+#: ../../classes/class_node.rst:1812
+msgid "This method works the same as :ref:`Object.tr()<class_Object_method_tr>`, with the addition of respecting the :ref:`auto_translate_mode<class_Node_property_auto_translate_mode>` state."
+msgstr ""
+
+#: ../../classes/class_node.rst:1814
+msgid "If :ref:`Object.can_translate_messages()<class_Object_method_can_translate_messages>` is ``false``, or no translation is available, this method returns the ``message`` without changes. See :ref:`Object.set_message_translation()<class_Object_method_set_message_translation>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1816
+msgid "For detailed examples, see :doc:`Internationalizing games <../tutorials/i18n/internationalizing_games>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1826
+msgid ":ref:`String<class_String>` **atr_n**\\ (\\ message\\: :ref:`String<class_String>`, plural_message\\: :ref:`StringName<class_StringName>`, n\\: :ref:`int<class_int>`, context\\: :ref:`StringName<class_StringName>` = \"\"\\ ) |const| :ref:`🔗<class_Node_method_atr_n>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1828
+msgid "Translates a ``message`` or ``plural_message``, using the translation catalogs configured in the Project Settings. Further ``context`` can be specified to help with the translation."
+msgstr ""
+
+#: ../../classes/class_node.rst:1830
+msgid "This method works the same as :ref:`Object.tr_n()<class_Object_method_tr_n>`, with the addition of respecting the :ref:`auto_translate_mode<class_Node_property_auto_translate_mode>` state."
+msgstr ""
+
+#: ../../classes/class_node.rst:1832
+msgid "If :ref:`Object.can_translate_messages()<class_Object_method_can_translate_messages>` is ``false``, or no translation is available, this method returns ``message`` or ``plural_message``, without changes. See :ref:`Object.set_message_translation()<class_Object_method_set_message_translation>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1834
+msgid "The ``n`` is the number, or amount, of the message's subject. It is used by the translation system to fetch the correct plural form for the current language."
+msgstr ""
+
+#: ../../classes/class_node.rst:1836
+msgid "For detailed examples, see :doc:`Localization using gettext <../tutorials/i18n/localization_using_gettext>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1838
+msgid "\\ **Note:** Negative and :ref:`float<class_float>` numbers may not properly apply to some countable subjects. It's recommended to handle these cases with :ref:`atr()<class_Node_method_atr>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1848
+msgid ":ref:`Variant<class_Variant>` **call_deferred_thread_group**\\ (\\ method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg| :ref:`🔗<class_Node_method_call_deferred_thread_group>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1850
+msgid "This function is similar to :ref:`Object.call_deferred()<class_Object_method_call_deferred>` except that the call will take place when the node thread group is processed. If the node thread group processes in sub-threads, then the call will be done on that thread, right before :ref:`NOTIFICATION_PROCESS<class_Node_constant_NOTIFICATION_PROCESS>` or :ref:`NOTIFICATION_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_PHYSICS_PROCESS>`, the :ref:`_process()<class_Node_private_method__process>` or :ref:`_physics_process()<class_Node_private_method__physics_process>` or their internal versions are called."
+msgstr ""
+
+#: ../../classes/class_node.rst:1860
+msgid ":ref:`Variant<class_Variant>` **call_thread_safe**\\ (\\ method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg| :ref:`🔗<class_Node_method_call_thread_safe>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1862
+msgid "This function ensures that the calling of this function will succeed, no matter whether it's being done from a thread or not. If called from a thread that is not allowed to call the function, the call will become deferred. Otherwise, the call will go through directly."
+msgstr ""
+
+#: ../../classes/class_node.rst:1872
+msgid ":ref:`bool<class_bool>` **can_auto_translate**\\ (\\ ) |const| :ref:`🔗<class_Node_method_can_auto_translate>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1874
+msgid "Returns ``true`` if this node can automatically translate messages depending on the current locale. See :ref:`auto_translate_mode<class_Node_property_auto_translate_mode>`, :ref:`atr()<class_Node_method_atr>`, and :ref:`atr_n()<class_Node_method_atr_n>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1884
+msgid ":ref:`bool<class_bool>` **can_process**\\ (\\ ) |const| :ref:`🔗<class_Node_method_can_process>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1886
+msgid "Returns ``true`` if the node can receive processing notifications and input callbacks (:ref:`NOTIFICATION_PROCESS<class_Node_constant_NOTIFICATION_PROCESS>`, :ref:`_input()<class_Node_private_method__input>`, etc.) from the :ref:`SceneTree<class_SceneTree>` and :ref:`Viewport<class_Viewport>`. The returned value depends on :ref:`process_mode<class_Node_property_process_mode>`:"
+msgstr ""
+
+#: ../../classes/class_node.rst:1888
+msgid "If set to :ref:`PROCESS_MODE_PAUSABLE<class_Node_constant_PROCESS_MODE_PAUSABLE>`, returns ``true`` when the game is processing, i.e. :ref:`SceneTree.paused<class_SceneTree_property_paused>` is ``false``;"
+msgstr ""
+
+#: ../../classes/class_node.rst:1890
+msgid "If set to :ref:`PROCESS_MODE_WHEN_PAUSED<class_Node_constant_PROCESS_MODE_WHEN_PAUSED>`, returns ``true`` when the game is paused, i.e. :ref:`SceneTree.paused<class_SceneTree_property_paused>` is ``true``;"
+msgstr ""
+
+#: ../../classes/class_node.rst:1892
+msgid "If set to :ref:`PROCESS_MODE_ALWAYS<class_Node_constant_PROCESS_MODE_ALWAYS>`, always returns ``true``;"
+msgstr ""
+
+#: ../../classes/class_node.rst:1894
+msgid "If set to :ref:`PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`, always returns ``false``;"
+msgstr ""
+
+#: ../../classes/class_node.rst:1896
+msgid "If set to :ref:`PROCESS_MODE_INHERIT<class_Node_constant_PROCESS_MODE_INHERIT>`, use the parent node's :ref:`process_mode<class_Node_property_process_mode>` to determine the result."
+msgstr ""
+
+#: ../../classes/class_node.rst:1898
+msgid "If the node is not inside the tree, returns ``false`` no matter the value of :ref:`process_mode<class_Node_property_process_mode>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1908
+msgid ":ref:`Tween<class_Tween>` **create_tween**\\ (\\ ) :ref:`🔗<class_Node_method_create_tween>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1910
+msgid "Creates a new :ref:`Tween<class_Tween>` and binds it to this node."
+msgstr ""
+
+#: ../../classes/class_node.rst:1912
+msgid "This is the equivalent of doing:"
+msgstr ""
+
+#: ../../classes/class_node.rst:1927
+msgid "The Tween will start automatically on the next process frame or physics frame (depending on :ref:`TweenProcessMode<enum_Tween_TweenProcessMode>`). See :ref:`Tween.bind_node()<class_Tween_method_bind_node>` for more info on Tweens bound to nodes."
+msgstr ""
+
+#: ../../classes/class_node.rst:1929
+msgid "\\ **Note:** The method can still be used when the node is not inside :ref:`SceneTree<class_SceneTree>`. It can fail in an unlikely case of using a custom :ref:`MainLoop<class_MainLoop>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1939
+msgid ":ref:`Node<class_Node>` **duplicate**\\ (\\ flags\\: :ref:`int<class_int>` = 15\\ ) |const| :ref:`🔗<class_Node_method_duplicate>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1941
+msgid "Duplicates the node, returning a new node with all of its properties, signals, groups, and children copied from the original, recursively. The behavior can be tweaked through the ``flags`` (see :ref:`DuplicateFlags<enum_Node_DuplicateFlags>`). Internal nodes are not duplicated."
+msgstr ""
+
+#: ../../classes/class_node.rst:1943
+msgid "\\ **Note:** For nodes with a :ref:`Script<class_Script>` attached, if :ref:`Object._init()<class_Object_private_method__init>` has been defined with required parameters, the duplicated node will not have a :ref:`Script<class_Script>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1945
+msgid "\\ **Note:** By default, this method will duplicate only properties marked for serialization (i.e. using :ref:`@GlobalScope.PROPERTY_USAGE_STORAGE<class_@GlobalScope_constant_PROPERTY_USAGE_STORAGE>`, or in GDScript, :ref:`@GDScript.@export<class_@GDScript_annotation_@export>`). If you want to duplicate all properties, use :ref:`DUPLICATE_INTERNAL_STATE<class_Node_constant_DUPLICATE_INTERNAL_STATE>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1955
+msgid ":ref:`Node<class_Node>` **find_child**\\ (\\ pattern\\: :ref:`String<class_String>`, recursive\\: :ref:`bool<class_bool>` = true, owned\\: :ref:`bool<class_bool>` = true\\ ) |const| :ref:`🔗<class_Node_method_find_child>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1957
+msgid "Finds the first descendant of this node whose :ref:`name<class_Node_property_name>` matches ``pattern``, returning ``null`` if no match is found. The matching is done against node names, *not* their paths, through :ref:`String.match()<class_String_method_match>`. As such, it is case-sensitive, ``\"*\"`` matches zero or more characters, and ``\"?\"`` matches any single character."
+msgstr ""
+
+#: ../../classes/class_node.rst:1959
+#: ../../classes/class_node.rst:1981
+msgid "If ``recursive`` is ``false``, only this node's direct children are checked. Nodes are checked in tree order, so this node's first direct child is checked first, then its own direct children, etc., before moving to the second direct child, and so on. Internal children are also included in the search (see ``internal`` parameter in :ref:`add_child()<class_Node_method_add_child>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1961
+#: ../../classes/class_node.rst:1983
+msgid "If ``owned`` is ``true``, only descendants with a valid :ref:`owner<class_Node_property_owner>` node are checked."
+msgstr ""
+
+#: ../../classes/class_node.rst:1963
+msgid "\\ **Note:** This method can be very slow. Consider storing a reference to the found node in a variable. Alternatively, use :ref:`get_node()<class_Node_method_get_node>` with unique names (see :ref:`unique_name_in_owner<class_Node_property_unique_name_in_owner>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1965
+msgid "\\ **Note:** To find all descendant nodes matching a pattern or a class type, see :ref:`find_children()<class_Node_method_find_children>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1975
+msgid ":ref:`Array<class_Array>`\\[:ref:`Node<class_Node>`\\] **find_children**\\ (\\ pattern\\: :ref:`String<class_String>`, type\\: :ref:`String<class_String>` = \"\", recursive\\: :ref:`bool<class_bool>` = true, owned\\: :ref:`bool<class_bool>` = true\\ ) |const| :ref:`🔗<class_Node_method_find_children>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1977
+msgid "Finds all descendants of this node whose names match ``pattern``, returning an empty :ref:`Array<class_Array>` if no match is found. The matching is done against node names, *not* their paths, through :ref:`String.match()<class_String_method_match>`. As such, it is case-sensitive, ``\"*\"`` matches zero or more characters, and ``\"?\"`` matches any single character."
+msgstr ""
+
+#: ../../classes/class_node.rst:1979
+msgid "If ``type`` is not empty, only descendants inheriting from ``type`` are included (see :ref:`Object.is_class()<class_Object_method_is_class>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:1985
+msgid "\\ **Note:** This method can be very slow. Consider storing references to the found nodes in a variable."
+msgstr ""
+
+#: ../../classes/class_node.rst:1987
+msgid "\\ **Note:** To find a single descendant node matching a pattern, see :ref:`find_child()<class_Node_method_find_child>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:1997
+msgid ":ref:`Node<class_Node>` **find_parent**\\ (\\ pattern\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_Node_method_find_parent>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:1999
+msgid "Finds the first ancestor of this node whose :ref:`name<class_Node_property_name>` matches ``pattern``, returning ``null`` if no match is found. The matching is done through :ref:`String.match()<class_String_method_match>`. As such, it is case-sensitive, ``\"*\"`` matches zero or more characters, and ``\"?\"`` matches any single character. See also :ref:`find_child()<class_Node_method_find_child>` and :ref:`find_children()<class_Node_method_find_children>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2001
+msgid "\\ **Note:** As this method walks upwards in the scene tree, it can be slow in large, deeply nested nodes. Consider storing a reference to the found node in a variable. Alternatively, use :ref:`get_node()<class_Node_method_get_node>` with unique names (see :ref:`unique_name_in_owner<class_Node_property_unique_name_in_owner>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2011
+msgid ":ref:`RID<class_RID>` **get_accessibility_element**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_accessibility_element>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2013
+msgid "Returns main accessibility element RID."
+msgstr ""
+
+#: ../../classes/class_node.rst:2015
+msgid "\\ **Note:** This method should be called only during accessibility information updates (:ref:`NOTIFICATION_ACCESSIBILITY_UPDATE<class_Node_constant_NOTIFICATION_ACCESSIBILITY_UPDATE>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2025
+msgid ":ref:`Node<class_Node>` **get_child**\\ (\\ idx\\: :ref:`int<class_int>`, include_internal\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Node_method_get_child>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2027
+msgid "Fetches a child node by its index. Each child node has an index relative to its siblings (see :ref:`get_index()<class_Node_method_get_index>`). The first child is at index 0. Negative values can also be used to start from the end of the list. This method can be used in combination with :ref:`get_child_count()<class_Node_method_get_child_count>` to iterate over this node's children. If no child exists at the given index, this method returns ``null`` and an error is generated."
+msgstr ""
+
+#: ../../classes/class_node.rst:2029
+msgid "If ``include_internal`` is ``false``, internal children are ignored (see :ref:`add_child()<class_Node_method_add_child>`'s ``internal`` parameter)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2041
+msgid "\\ **Note:** To fetch a node by :ref:`NodePath<class_NodePath>`, use :ref:`get_node()<class_Node_method_get_node>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2051
+msgid ":ref:`int<class_int>` **get_child_count**\\ (\\ include_internal\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Node_method_get_child_count>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2053
+msgid "Returns the number of children of this node."
+msgstr ""
+
+#: ../../classes/class_node.rst:2055
+msgid "If ``include_internal`` is ``false``, internal children are not counted (see :ref:`add_child()<class_Node_method_add_child>`'s ``internal`` parameter)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2065
+msgid ":ref:`Array<class_Array>`\\[:ref:`Node<class_Node>`\\] **get_children**\\ (\\ include_internal\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Node_method_get_children>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2067
+msgid "Returns all children of this node inside an :ref:`Array<class_Array>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2069
+msgid "If ``include_internal`` is ``false``, excludes internal children from the returned array (see :ref:`add_child()<class_Node_method_add_child>`'s ``internal`` parameter)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2079
+msgid ":ref:`Array<class_Array>`\\[:ref:`StringName<class_StringName>`\\] **get_groups**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_groups>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2081
+msgid "Returns an :ref:`Array<class_Array>` of group names that the node has been added to."
+msgstr ""
+
+#: ../../classes/class_node.rst:2085
+msgid "\\ **Note:** This method may also return some group names starting with an underscore (``_``). These are internally used by the engine. To avoid conflicts, do not use custom groups starting with underscores. To exclude internal groups, see the following code snippet:"
+msgstr ""
+
+#: ../../classes/class_node.rst:2118
+msgid ":ref:`int<class_int>` **get_index**\\ (\\ include_internal\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Node_method_get_index>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2120
+msgid "Returns this node's order among its siblings. The first node's index is ``0``. See also :ref:`get_child()<class_Node_method_get_child>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2122
+msgid "If ``include_internal`` is ``false``, returns the index ignoring internal children. The first, non-internal child will have an index of ``0`` (see :ref:`add_child()<class_Node_method_add_child>`'s ``internal`` parameter)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2132
+msgid ":ref:`Window<class_Window>` **get_last_exclusive_window**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_last_exclusive_window>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2134
+msgid "Returns the :ref:`Window<class_Window>` that contains this node, or the last exclusive child in a chain of windows starting with the one that contains this node."
+msgstr ""
+
+#: ../../classes/class_node.rst:2144
+msgid ":ref:`int<class_int>` **get_multiplayer_authority**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_multiplayer_authority>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2146
+msgid "Returns the peer ID of the multiplayer authority for this node. See :ref:`set_multiplayer_authority()<class_Node_method_set_multiplayer_authority>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2156
+msgid ":ref:`Node<class_Node>` **get_node**\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ ) |const| :ref:`🔗<class_Node_method_get_node>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2158
+msgid "Fetches a node. The :ref:`NodePath<class_NodePath>` can either be a relative path (from this node), or an absolute path (from the :ref:`SceneTree.root<class_SceneTree_property_root>`) to a node. If ``path`` does not point to a valid node, generates an error and returns ``null``. Attempts to access methods on the return value will result in an *\"Attempt to call <method> on a null instance.\"* error."
+msgstr ""
+
+#: ../../classes/class_node.rst:2160
+msgid "\\ **Note:** Fetching by absolute path only works when the node is inside the scene tree (see :ref:`is_inside_tree()<class_Node_method_is_inside_tree>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2162
+msgid "\\ **Example:** Assume this method is called from the Character node, inside the following tree:"
+msgstr ""
+
+#: ../../classes/class_node.rst:2177
+msgid "The following calls will return a valid node:"
+msgstr ""
+
+#: ../../classes/class_node.rst:2206
+msgid ":ref:`Array<class_Array>` **get_node_and_resource**\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ ) :ref:`🔗<class_Node_method_get_node_and_resource>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2208
+msgid "Fetches a node and its most nested resource as specified by the :ref:`NodePath<class_NodePath>`'s subname. Returns an :ref:`Array<class_Array>` of size ``3`` where:"
+msgstr ""
+
+#: ../../classes/class_node.rst:2210
+msgid "Element ``0`` is the **Node**, or ``null`` if not found;"
+msgstr ""
+
+#: ../../classes/class_node.rst:2212
+msgid "Element ``1`` is the subname's last nested :ref:`Resource<class_Resource>`, or ``null`` if not found;"
+msgstr ""
+
+#: ../../classes/class_node.rst:2214
+msgid "Element ``2`` is the remaining :ref:`NodePath<class_NodePath>`, referring to an existing, non-:ref:`Resource<class_Resource>` property (see :ref:`Object.get_indexed()<class_Object_method_get_indexed>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2216
+msgid "\\ **Example:** Assume that the child's :ref:`Sprite2D.texture<class_Sprite2D_property_texture>` has been assigned an :ref:`AtlasTexture<class_AtlasTexture>`:"
+msgstr ""
+
+#: ../../classes/class_node.rst:2265
+msgid ":ref:`Node<class_Node>` **get_node_or_null**\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ ) |const| :ref:`🔗<class_Node_method_get_node_or_null>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2267
+msgid "Fetches a node by :ref:`NodePath<class_NodePath>`. Similar to :ref:`get_node()<class_Node_method_get_node>`, but does not generate an error if ``path`` does not point to a valid node."
+msgstr ""
+
+#: ../../classes/class_node.rst:2277
+msgid ":ref:`Variant<class_Variant>` **get_node_rpc_config**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_node_rpc_config>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2279
+msgid "Returns a :ref:`Dictionary<class_Dictionary>` mapping method names to their RPC configuration defined for this node using :ref:`rpc_config()<class_Node_method_rpc_config>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2281
+msgid "\\ **Note:** This method only returns the RPC configuration assigned via :ref:`rpc_config()<class_Node_method_rpc_config>`. See :ref:`Script.get_rpc_config()<class_Script_method_get_rpc_config>` to retrieve the RPCs defined by the :ref:`Script<class_Script>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2291
+msgid ":ref:`Array<class_Array>`\\[:ref:`int<class_int>`\\] **get_orphan_node_ids**\\ (\\ ) |static| :ref:`🔗<class_Node_method_get_orphan_node_ids>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2293
+msgid "Returns object IDs of all orphan nodes (nodes outside the :ref:`SceneTree<class_SceneTree>`). Used for debugging."
+msgstr ""
+
+#: ../../classes/class_node.rst:2295
+msgid "\\ **Note:** :ref:`get_orphan_node_ids()<class_Node_method_get_orphan_node_ids>` only works in debug builds. When called in a project exported in release mode, :ref:`get_orphan_node_ids()<class_Node_method_get_orphan_node_ids>` will return an empty array."
+msgstr ""
+
+#: ../../classes/class_node.rst:2305
+msgid ":ref:`Node<class_Node>` **get_parent**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_parent>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2307
+msgid "Returns this node's parent node, or ``null`` if the node doesn't have a parent."
+msgstr ""
+
+#: ../../classes/class_node.rst:2317
+msgid ":ref:`NodePath<class_NodePath>` **get_path**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_path>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2319
+msgid "Returns the node's absolute path, relative to the :ref:`SceneTree.root<class_SceneTree_property_root>`. If the node is not inside the scene tree, this method fails and returns an empty :ref:`NodePath<class_NodePath>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2329
+msgid ":ref:`NodePath<class_NodePath>` **get_path_to**\\ (\\ node\\: :ref:`Node<class_Node>`, use_unique_path\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Node_method_get_path_to>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2331
+msgid "Returns the relative :ref:`NodePath<class_NodePath>` from this node to the specified ``node``. Both nodes must be in the same :ref:`SceneTree<class_SceneTree>` or scene hierarchy, otherwise this method fails and returns an empty :ref:`NodePath<class_NodePath>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2333
+msgid "If ``use_unique_path`` is ``true``, returns the shortest path accounting for this node's unique name (see :ref:`unique_name_in_owner<class_Node_property_unique_name_in_owner>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2335
+msgid "\\ **Note:** If you get a relative path which starts from a unique node, the path may be longer than a normal relative path, due to the addition of the unique node's name."
+msgstr ""
+
+#: ../../classes/class_node.rst:2345
+msgid ":ref:`float<class_float>` **get_physics_process_delta_time**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_physics_process_delta_time>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2347
+msgid "Returns the time elapsed (in seconds) since the last physics callback. This value is identical to :ref:`_physics_process()<class_Node_private_method__physics_process>`'s ``delta`` parameter, and is often consistent at run-time, unless :ref:`Engine.physics_ticks_per_second<class_Engine_property_physics_ticks_per_second>` is changed. See also :ref:`NOTIFICATION_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_PHYSICS_PROCESS>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2349
+#: ../../classes/class_node.rst:2363
+msgid "\\ **Note:** The returned value will be larger than expected if running at a framerate lower than :ref:`Engine.physics_ticks_per_second<class_Engine_property_physics_ticks_per_second>` / :ref:`Engine.max_physics_steps_per_frame<class_Engine_property_max_physics_steps_per_frame>` FPS. This is done to avoid \"spiral of death\" scenarios where performance would plummet due to an ever-increasing number of physics steps per frame. This behavior affects both :ref:`_process()<class_Node_private_method__process>` and :ref:`_physics_process()<class_Node_private_method__physics_process>`. As a result, avoid using ``delta`` for time measurements in real-world seconds. Use the :ref:`Time<class_Time>` singleton's methods for this purpose instead, such as :ref:`Time.get_ticks_usec()<class_Time_method_get_ticks_usec>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2359
+msgid ":ref:`float<class_float>` **get_process_delta_time**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_process_delta_time>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2361
+msgid "Returns the time elapsed (in seconds) since the last process callback. This value is identical to :ref:`_process()<class_Node_private_method__process>`'s ``delta`` parameter, and may vary from frame to frame. See also :ref:`NOTIFICATION_PROCESS<class_Node_constant_NOTIFICATION_PROCESS>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2373
+msgid ":ref:`bool<class_bool>` **get_scene_instance_load_placeholder**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_scene_instance_load_placeholder>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2375
+msgid "Returns ``true`` if this node is an instance load placeholder. See :ref:`InstancePlaceholder<class_InstancePlaceholder>` and :ref:`set_scene_instance_load_placeholder()<class_Node_method_set_scene_instance_load_placeholder>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2385
+msgid ":ref:`SceneTree<class_SceneTree>` **get_tree**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_tree>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2387
+msgid "Returns the :ref:`SceneTree<class_SceneTree>` that contains this node. If this node is not inside the tree, generates an error and returns ``null``. See also :ref:`is_inside_tree()<class_Node_method_is_inside_tree>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2397
+msgid ":ref:`String<class_String>` **get_tree_string**\\ (\\ ) :ref:`🔗<class_Node_method_get_tree_string>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2399
+msgid "Returns the tree as a :ref:`String<class_String>`. Used mainly for debugging purposes. This version displays the path relative to the current node, and is good for copy/pasting into the :ref:`get_node()<class_Node_method_get_node>` function. It also can be used in game UI/UX."
+msgstr ""
+
+#: ../../classes/class_node.rst:2401
+#: ../../classes/class_node.rst:2424
+#: ../../classes/class_node.rst:2783
+#: ../../classes/class_node.rst:2806
+msgid "May print, for example:"
+msgstr ""
+
+#: ../../classes/class_node.rst:2420
+msgid ":ref:`String<class_String>` **get_tree_string_pretty**\\ (\\ ) :ref:`🔗<class_Node_method_get_tree_string_pretty>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2422
+msgid "Similar to :ref:`get_tree_string()<class_Node_method_get_tree_string>`, this returns the tree as a :ref:`String<class_String>`. This version displays a more graphical representation similar to what is displayed in the Scene Dock. It is useful for inspecting larger trees."
+msgstr ""
+
+#: ../../classes/class_node.rst:2443
+msgid ":ref:`Viewport<class_Viewport>` **get_viewport**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_viewport>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2445
+msgid "Returns the node's closest :ref:`Viewport<class_Viewport>` ancestor, if the node is inside the tree. Otherwise, returns ``null``."
+msgstr ""
+
+#: ../../classes/class_node.rst:2455
+msgid ":ref:`Window<class_Window>` **get_window**\\ (\\ ) |const| :ref:`🔗<class_Node_method_get_window>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2457
+msgid "Returns the :ref:`Window<class_Window>` that contains this node. If the node is in the main window, this is equivalent to getting the root node (``get_tree().get_root()``)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2467
+msgid ":ref:`bool<class_bool>` **has_node**\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ ) |const| :ref:`🔗<class_Node_method_has_node>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2469
+msgid "Returns ``true`` if the ``path`` points to a valid node. See also :ref:`get_node()<class_Node_method_get_node>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2479
+msgid ":ref:`bool<class_bool>` **has_node_and_resource**\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ ) |const| :ref:`🔗<class_Node_method_has_node_and_resource>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2481
+msgid "Returns ``true`` if ``path`` points to a valid node and its subnames point to a valid :ref:`Resource<class_Resource>`, e.g. ``Area2D/CollisionShape2D:shape``. Properties that are not :ref:`Resource<class_Resource>` types (such as nodes or other :ref:`Variant<class_Variant>` types) are not considered. See also :ref:`get_node_and_resource()<class_Node_method_get_node_and_resource>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2491
+msgid ":ref:`bool<class_bool>` **is_ancestor_of**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) |const| :ref:`🔗<class_Node_method_is_ancestor_of>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2493
+msgid "Returns ``true`` if the given ``node`` is a direct or indirect child of this node."
+msgstr ""
+
+#: ../../classes/class_node.rst:2503
+msgid ":ref:`bool<class_bool>` **is_displayed_folded**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_displayed_folded>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2505
+msgid "Returns ``true`` if the node is folded (collapsed) in the Scene dock. This method is intended to be used in editor plugins and tools. See also :ref:`set_display_folded()<class_Node_method_set_display_folded>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2515
+msgid ":ref:`bool<class_bool>` **is_editable_instance**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) |const| :ref:`🔗<class_Node_method_is_editable_instance>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2517
+msgid "Returns ``true`` if ``node`` has editable children enabled relative to this node. This method is intended to be used in editor plugins and tools. See also :ref:`set_editable_instance()<class_Node_method_set_editable_instance>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2527
+msgid ":ref:`bool<class_bool>` **is_greater_than**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) |const| :ref:`🔗<class_Node_method_is_greater_than>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2529
+msgid "Returns ``true`` if the given ``node`` occurs later in the scene hierarchy than this node. A node occurring later is usually processed last."
+msgstr ""
+
+#: ../../classes/class_node.rst:2539
+msgid ":ref:`bool<class_bool>` **is_in_group**\\ (\\ group\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Node_method_is_in_group>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2541
+msgid "Returns ``true`` if this node has been added to the given ``group``. See :ref:`add_to_group()<class_Node_method_add_to_group>` and :ref:`remove_from_group()<class_Node_method_remove_from_group>`. See also notes in the description, and the :ref:`SceneTree<class_SceneTree>`'s group methods."
+msgstr ""
+
+#: ../../classes/class_node.rst:2551
+msgid ":ref:`bool<class_bool>` **is_inside_tree**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_inside_tree>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2553
+msgid "Returns ``true`` if this node is currently inside a :ref:`SceneTree<class_SceneTree>`. See also :ref:`get_tree()<class_Node_method_get_tree>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2563
+msgid ":ref:`bool<class_bool>` **is_multiplayer_authority**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_multiplayer_authority>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2565
+msgid "Returns ``true`` if the local system is the multiplayer authority of this node."
+msgstr ""
+
+#: ../../classes/class_node.rst:2575
+msgid ":ref:`bool<class_bool>` **is_node_ready**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_node_ready>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2577
+msgid "Returns ``true`` if the node is ready, i.e. it's inside scene tree and all its children are initialized."
+msgstr ""
+
+#: ../../classes/class_node.rst:2579
+msgid "\\ :ref:`request_ready()<class_Node_method_request_ready>` resets it back to ``false``."
+msgstr ""
+
+#: ../../classes/class_node.rst:2589
+msgid ":ref:`bool<class_bool>` **is_part_of_edited_scene**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_part_of_edited_scene>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2591
+msgid "Returns ``true`` if the node is part of the scene currently opened in the editor."
+msgstr ""
+
+#: ../../classes/class_node.rst:2601
+msgid ":ref:`bool<class_bool>` **is_physics_interpolated**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_physics_interpolated>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2603
+msgid "Returns ``true`` if physics interpolation is enabled for this node (see :ref:`physics_interpolation_mode<class_Node_property_physics_interpolation_mode>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2605
+msgid "\\ **Note:** Interpolation will only be active if both the flag is set **and** physics interpolation is enabled within the :ref:`SceneTree<class_SceneTree>`. This can be tested using :ref:`is_physics_interpolated_and_enabled()<class_Node_method_is_physics_interpolated_and_enabled>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2615
+msgid ":ref:`bool<class_bool>` **is_physics_interpolated_and_enabled**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_physics_interpolated_and_enabled>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2617
+msgid "Returns ``true`` if physics interpolation is enabled (see :ref:`physics_interpolation_mode<class_Node_property_physics_interpolation_mode>`) **and** enabled in the :ref:`SceneTree<class_SceneTree>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2619
+msgid "This is a convenience version of :ref:`is_physics_interpolated()<class_Node_method_is_physics_interpolated>` that also checks whether physics interpolation is enabled globally."
+msgstr ""
+
+#: ../../classes/class_node.rst:2621
+msgid "See :ref:`SceneTree.physics_interpolation<class_SceneTree_property_physics_interpolation>` and :ref:`ProjectSettings.physics/common/physics_interpolation<class_ProjectSettings_property_physics/common/physics_interpolation>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2631
+msgid ":ref:`bool<class_bool>` **is_physics_processing**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_physics_processing>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2633
+msgid "Returns ``true`` if physics processing is enabled (see :ref:`set_physics_process()<class_Node_method_set_physics_process>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2643
+msgid ":ref:`bool<class_bool>` **is_physics_processing_internal**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_physics_processing_internal>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2645
+msgid "Returns ``true`` if internal physics processing is enabled (see :ref:`set_physics_process_internal()<class_Node_method_set_physics_process_internal>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2655
+msgid ":ref:`bool<class_bool>` **is_processing**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_processing>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2657
+msgid "Returns ``true`` if processing is enabled (see :ref:`set_process()<class_Node_method_set_process>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2667
+msgid ":ref:`bool<class_bool>` **is_processing_input**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_processing_input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2669
+msgid "Returns ``true`` if the node is processing input (see :ref:`set_process_input()<class_Node_method_set_process_input>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2679
+msgid ":ref:`bool<class_bool>` **is_processing_internal**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_processing_internal>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2681
+msgid "Returns ``true`` if internal processing is enabled (see :ref:`set_process_internal()<class_Node_method_set_process_internal>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2691
+msgid ":ref:`bool<class_bool>` **is_processing_shortcut_input**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_processing_shortcut_input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2693
+msgid "Returns ``true`` if the node is processing shortcuts (see :ref:`set_process_shortcut_input()<class_Node_method_set_process_shortcut_input>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2703
+msgid ":ref:`bool<class_bool>` **is_processing_unhandled_input**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_processing_unhandled_input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2705
+msgid "Returns ``true`` if the node is processing unhandled input (see :ref:`set_process_unhandled_input()<class_Node_method_set_process_unhandled_input>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2715
+msgid ":ref:`bool<class_bool>` **is_processing_unhandled_key_input**\\ (\\ ) |const| :ref:`🔗<class_Node_method_is_processing_unhandled_key_input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2717
+msgid "Returns ``true`` if the node is processing unhandled key input (see :ref:`set_process_unhandled_key_input()<class_Node_method_set_process_unhandled_key_input>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2727
+msgid "|void| **move_child**\\ (\\ child_node\\: :ref:`Node<class_Node>`, to_index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Node_method_move_child>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2729
+msgid "Moves ``child_node`` to the given index. A node's index is the order among its siblings. If ``to_index`` is negative, the index is counted from the end of the list. See also :ref:`get_child()<class_Node_method_get_child>` and :ref:`get_index()<class_Node_method_get_index>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2731
+msgid "\\ **Note:** The processing order of several engine callbacks (:ref:`_ready()<class_Node_private_method__ready>`, :ref:`_process()<class_Node_private_method__process>`, etc.) and notifications sent through :ref:`propagate_notification()<class_Node_method_propagate_notification>` is affected by tree order. :ref:`CanvasItem<class_CanvasItem>` nodes are also rendered in tree order. See also :ref:`process_priority<class_Node_property_process_priority>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2741
+msgid "|void| **notify_deferred_thread_group**\\ (\\ what\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Node_method_notify_deferred_thread_group>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2743
+msgid "Similar to :ref:`call_deferred_thread_group()<class_Node_method_call_deferred_thread_group>`, but for notifications."
+msgstr ""
+
+#: ../../classes/class_node.rst:2753
+msgid "|void| **notify_thread_safe**\\ (\\ what\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Node_method_notify_thread_safe>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2755
+msgid "Similar to :ref:`call_thread_safe()<class_Node_method_call_thread_safe>`, but for notifications."
+msgstr ""
+
+#: ../../classes/class_node.rst:2765
+msgid "|void| **print_orphan_nodes**\\ (\\ ) |static| :ref:`🔗<class_Node_method_print_orphan_nodes>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2767
+msgid "Prints all orphan nodes (nodes outside the :ref:`SceneTree<class_SceneTree>`). Useful for debugging."
+msgstr ""
+
+#: ../../classes/class_node.rst:2769
+msgid "\\ **Note:** This method only works in debug builds. It does nothing in a project exported in release mode."
+msgstr ""
+
+#: ../../classes/class_node.rst:2779
+msgid "|void| **print_tree**\\ (\\ ) :ref:`🔗<class_Node_method_print_tree>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2781
+msgid "Prints the node and its children to the console, recursively. The node does not have to be inside the tree. This method outputs :ref:`NodePath<class_NodePath>`\\ s relative to this node, and is good for copy/pasting into :ref:`get_node()<class_Node_method_get_node>`. See also :ref:`print_tree_pretty()<class_Node_method_print_tree_pretty>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2802
+msgid "|void| **print_tree_pretty**\\ (\\ ) :ref:`🔗<class_Node_method_print_tree_pretty>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2804
+msgid "Prints the node and its children to the console, recursively. The node does not have to be inside the tree. Similar to :ref:`print_tree()<class_Node_method_print_tree>`, but the graphical representation looks like what is displayed in the editor's Scene dock. It is useful for inspecting larger trees."
+msgstr ""
+
+#: ../../classes/class_node.rst:2825
+msgid "|void| **propagate_call**\\ (\\ method\\: :ref:`StringName<class_StringName>`, args\\: :ref:`Array<class_Array>` = [], parent_first\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_Node_method_propagate_call>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2827
+msgid "Calls the given ``method`` name, passing ``args`` as arguments, on this node and all of its children, recursively."
+msgstr ""
+
+#: ../../classes/class_node.rst:2829
+msgid "If ``parent_first`` is ``true``, the method is called on this node first, then on all of its children. If ``false``, the children's methods are called first."
+msgstr ""
+
+#: ../../classes/class_node.rst:2839
+msgid "|void| **propagate_notification**\\ (\\ what\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Node_method_propagate_notification>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2841
+msgid "Calls :ref:`Object.notification()<class_Object_method_notification>` with ``what`` on this node and all of its children, recursively."
+msgstr ""
+
+#: ../../classes/class_node.rst:2851
+msgid "|void| **queue_accessibility_update**\\ (\\ ) :ref:`🔗<class_Node_method_queue_accessibility_update>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2853
+msgid "Queues an accessibility information update for this node."
+msgstr ""
+
+#: ../../classes/class_node.rst:2863
+msgid "|void| **queue_free**\\ (\\ ) :ref:`🔗<class_Node_method_queue_free>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2865
+msgid "Queues this node to be deleted at the end of the current frame. When deleted, all of its children are deleted as well, and all references to the node and its children become invalid."
+msgstr ""
+
+#: ../../classes/class_node.rst:2867
+msgid "Unlike with :ref:`Object.free()<class_Object_method_free>`, the node is not deleted instantly, and it can still be accessed before deletion. It is also safe to call :ref:`queue_free()<class_Node_method_queue_free>` multiple times. Use :ref:`Object.is_queued_for_deletion()<class_Object_method_is_queued_for_deletion>` to check if the node will be deleted at the end of the frame."
+msgstr ""
+
+#: ../../classes/class_node.rst:2869
+msgid "\\ **Note:** The node will only be freed after all other deferred calls are finished. Using this method is not always the same as calling :ref:`Object.free()<class_Object_method_free>` through :ref:`Object.call_deferred()<class_Object_method_call_deferred>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2879
+msgid "|void| **remove_child**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_Node_method_remove_child>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2881
+msgid "Removes a child ``node``. The ``node``, along with its children, are **not** deleted. To delete a node, see :ref:`queue_free()<class_Node_method_queue_free>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2883
+msgid "\\ **Note:** When this node is inside the tree, this method sets the :ref:`owner<class_Node_property_owner>` of the removed ``node`` (or its descendants) to ``null``, if their :ref:`owner<class_Node_property_owner>` is no longer an ancestor (see :ref:`is_ancestor_of()<class_Node_method_is_ancestor_of>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2893
+msgid "|void| **remove_from_group**\\ (\\ group\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Node_method_remove_from_group>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2895
+msgid "Removes the node from the given ``group``. Does nothing if the node is not in the ``group``. See also notes in the description, and the :ref:`SceneTree<class_SceneTree>`'s group methods."
+msgstr ""
+
+#: ../../classes/class_node.rst:2905
+msgid "|void| **reparent**\\ (\\ new_parent\\: :ref:`Node<class_Node>`, keep_global_transform\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_Node_method_reparent>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2907
+msgid "Changes the parent of this **Node** to the ``new_parent``. The node needs to already have a parent. The node's :ref:`owner<class_Node_property_owner>` is preserved if its owner is still reachable from the new location (i.e., the node is still a descendant of the new parent after the operation)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2909
+msgid "If ``keep_global_transform`` is ``true``, the node's global transform will be preserved if supported. :ref:`Node2D<class_Node2D>`, :ref:`Node3D<class_Node3D>` and :ref:`Control<class_Control>` support this argument (but :ref:`Control<class_Control>` keeps only position)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2911
+msgid "\\ **Warning:** If :ref:`ProjectSettings.physics/common/physics_interpolation<class_ProjectSettings_property_physics/common/physics_interpolation>` is enabled and reparenting causes a large change in global transform, the object may appear to move from its old position to its new one over the next physics tick. To avoid this, call :ref:`reset_physics_interpolation()<class_Node_method_reset_physics_interpolation>` after reparenting."
+msgstr ""
+
+#: ../../classes/class_node.rst:2921
+msgid "|void| **replace_by**\\ (\\ node\\: :ref:`Node<class_Node>`, keep_groups\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_Node_method_replace_by>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2923
+msgid "Replaces this node by the given ``node``. All children of this node are moved to ``node``."
+msgstr ""
+
+#: ../../classes/class_node.rst:2925
+msgid "If ``keep_groups`` is ``true``, the ``node`` is added to the same groups that the replaced node is in (see :ref:`add_to_group()<class_Node_method_add_to_group>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2927
+msgid "\\ **Warning:** The replaced node is removed from the tree, but it is **not** deleted. To prevent memory leaks, store a reference to the node in a variable, or use :ref:`Object.free()<class_Object_method_free>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2937
+msgid "|void| **request_ready**\\ (\\ ) :ref:`🔗<class_Node_method_request_ready>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2939
+msgid "Requests :ref:`_ready()<class_Node_private_method__ready>` to be called again the next time the node enters the tree. Does **not** immediately call :ref:`_ready()<class_Node_private_method__ready>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:2941
+msgid "\\ **Note:** This method only affects the current node. If the node's children also need to request ready, this method needs to be called for each one of them. When the node and its children enter the tree again, the order of :ref:`_ready()<class_Node_private_method__ready>` callbacks will be the same as normal."
+msgstr ""
+
+#: ../../classes/class_node.rst:2951
+msgid "|void| **reset_physics_interpolation**\\ (\\ ) :ref:`🔗<class_Node_method_reset_physics_interpolation>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2953
+msgid "When physics interpolation is active, moving a node to a radically different transform (such as placement within a level) can result in a visible glitch as the object is rendered moving from the old to new position over the physics tick."
+msgstr ""
+
+#: ../../classes/class_node.rst:2955
+msgid "That glitch can be prevented by calling this method, which temporarily disables interpolation until the physics tick is complete."
+msgstr ""
+
+#: ../../classes/class_node.rst:2957
+msgid "The notification :ref:`NOTIFICATION_RESET_PHYSICS_INTERPOLATION<class_Node_constant_NOTIFICATION_RESET_PHYSICS_INTERPOLATION>` will be received by the node and all children recursively."
+msgstr ""
+
+#: ../../classes/class_node.rst:2959
+msgid "\\ **Note:** This function should be called **after** moving the node, rather than before."
+msgstr ""
+
+#: ../../classes/class_node.rst:2969
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **rpc**\\ (\\ method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg| :ref:`🔗<class_Node_method_rpc>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2971
+msgid "Sends a remote procedure call request for the given ``method`` to peers on the network (and locally), sending additional arguments to the method called by the RPC. The call request will only be received by nodes with the same :ref:`NodePath<class_NodePath>`, including the exact same :ref:`name<class_Node_property_name>`. Behavior depends on the RPC configuration for the given ``method`` (see :ref:`rpc_config()<class_Node_method_rpc_config>` and :ref:`@GDScript.@rpc<class_@GDScript_annotation_@rpc>`). By default, methods are not exposed to RPCs."
+msgstr ""
+
+#: ../../classes/class_node.rst:2973
+#: ../../classes/class_node.rst:3011
+msgid "May return :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` if the call is successful, :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` if the arguments passed in the ``method`` do not match, :ref:`@GlobalScope.ERR_UNCONFIGURED<class_@GlobalScope_constant_ERR_UNCONFIGURED>` if the node's :ref:`multiplayer<class_Node_property_multiplayer>` cannot be fetched (such as when the node is not inside the tree), :ref:`@GlobalScope.ERR_CONNECTION_ERROR<class_@GlobalScope_constant_ERR_CONNECTION_ERROR>` if :ref:`multiplayer<class_Node_property_multiplayer>`'s connection is not available."
+msgstr ""
+
+#: ../../classes/class_node.rst:2975
+msgid "\\ **Note:** You can only safely use RPCs on clients after you received the :ref:`MultiplayerAPI.connected_to_server<class_MultiplayerAPI_signal_connected_to_server>` signal from the :ref:`MultiplayerAPI<class_MultiplayerAPI>`. You also need to keep track of the connection state, either by the :ref:`MultiplayerAPI<class_MultiplayerAPI>` signals like :ref:`MultiplayerAPI.server_disconnected<class_MultiplayerAPI_signal_server_disconnected>` or by checking (``get_multiplayer().peer.get_connection_status() == CONNECTION_CONNECTED``)."
+msgstr ""
+
+#: ../../classes/class_node.rst:2985
+msgid "|void| **rpc_config**\\ (\\ method\\: :ref:`StringName<class_StringName>`, config\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Node_method_rpc_config>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:2987
+msgid "Changes the RPC configuration for the given ``method``. ``config`` should either be ``null`` to disable the feature (as by default), or a :ref:`Dictionary<class_Dictionary>` containing the following entries:"
+msgstr ""
+
+#: ../../classes/class_node.rst:2989
+msgid "``rpc_mode``: see :ref:`RPCMode<enum_MultiplayerAPI_RPCMode>`;"
+msgstr ""
+
+#: ../../classes/class_node.rst:2991
+msgid "``transfer_mode``: see :ref:`TransferMode<enum_MultiplayerPeer_TransferMode>`;"
+msgstr ""
+
+#: ../../classes/class_node.rst:2993
+msgid "``call_local``: if ``true``, the method will also be called locally;"
+msgstr ""
+
+#: ../../classes/class_node.rst:2995
+msgid "``channel``: an :ref:`int<class_int>` representing the channel to send the RPC on."
+msgstr ""
+
+#: ../../classes/class_node.rst:2997
+msgid "\\ **Note:** In GDScript, this method corresponds to the :ref:`@GDScript.@rpc<class_@GDScript_annotation_@rpc>` annotation, with various parameters passed (``@rpc(any)``, ``@rpc(authority)``...). See also the :doc:`high-level multiplayer <../tutorials/networking/high_level_multiplayer>` tutorial."
+msgstr ""
+
+#: ../../classes/class_node.rst:3007
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **rpc_id**\\ (\\ peer_id\\: :ref:`int<class_int>`, method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg| :ref:`🔗<class_Node_method_rpc_id>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3009
+msgid "Sends a :ref:`rpc()<class_Node_method_rpc>` to a specific peer identified by ``peer_id`` (see :ref:`MultiplayerPeer.set_target_peer()<class_MultiplayerPeer_method_set_target_peer>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:3021
+msgid "|void| **set_deferred_thread_group**\\ (\\ property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Node_method_set_deferred_thread_group>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3023
+msgid "Similar to :ref:`call_deferred_thread_group()<class_Node_method_call_deferred_thread_group>`, but for setting properties."
+msgstr ""
+
+#: ../../classes/class_node.rst:3033
+msgid "|void| **set_display_folded**\\ (\\ fold\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Node_method_set_display_folded>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3035
+msgid "If set to ``true``, the node appears folded in the Scene dock. As a result, all of its children are hidden. This method is intended to be used in editor plugins and tools, but it also works in release builds. See also :ref:`is_displayed_folded()<class_Node_method_is_displayed_folded>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:3045
+msgid "|void| **set_editable_instance**\\ (\\ node\\: :ref:`Node<class_Node>`, is_editable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Node_method_set_editable_instance>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3047
+msgid "Set to ``true`` to allow all nodes owned by ``node`` to be available, and editable, in the Scene dock, even if their :ref:`owner<class_Node_property_owner>` is not the scene root. This method is intended to be used in editor plugins and tools, but it also works in release builds. See also :ref:`is_editable_instance()<class_Node_method_is_editable_instance>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:3057
+msgid "|void| **set_multiplayer_authority**\\ (\\ id\\: :ref:`int<class_int>`, recursive\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_Node_method_set_multiplayer_authority>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3059
+msgid "Sets the node's multiplayer authority to the peer with the given peer ``id``. The multiplayer authority is the peer that has authority over the node on the network. Defaults to peer ID 1 (the server). Useful in conjunction with :ref:`rpc_config()<class_Node_method_rpc_config>` and the :ref:`MultiplayerAPI<class_MultiplayerAPI>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:3061
+msgid "If ``recursive`` is ``true``, the given peer is recursively set as the authority for all children of this node."
+msgstr ""
+
+#: ../../classes/class_node.rst:3063
+msgid "\\ **Warning:** This does **not** automatically replicate the new authority to other peers. It is the developer's responsibility to do so. You may replicate the new authority's information using :ref:`MultiplayerSpawner.spawn_function<class_MultiplayerSpawner_property_spawn_function>`, an RPC, or a :ref:`MultiplayerSynchronizer<class_MultiplayerSynchronizer>`. Furthermore, the parent's authority does **not** propagate to newly added children."
+msgstr ""
+
+#: ../../classes/class_node.rst:3073
+msgid "|void| **set_physics_process**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Node_method_set_physics_process>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3075
+msgid "If set to ``true``, enables physics (fixed framerate) processing. When a node is being processed, it will receive a :ref:`NOTIFICATION_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_PHYSICS_PROCESS>` at a fixed (usually 60 FPS, see :ref:`Engine.physics_ticks_per_second<class_Engine_property_physics_ticks_per_second>` to change) interval (and the :ref:`_physics_process()<class_Node_private_method__physics_process>` callback will be called if it exists)."
+msgstr ""
+
+#: ../../classes/class_node.rst:3077
+msgid "\\ **Note:** If :ref:`_physics_process()<class_Node_private_method__physics_process>` is overridden, this will be automatically enabled before :ref:`_ready()<class_Node_private_method__ready>` is called."
+msgstr ""
+
+#: ../../classes/class_node.rst:3087
+msgid "|void| **set_physics_process_internal**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Node_method_set_physics_process_internal>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3089
+msgid "If set to ``true``, enables internal physics for this node. Internal physics processing happens in isolation from the normal :ref:`_physics_process()<class_Node_private_method__physics_process>` calls and is used by some nodes internally to guarantee proper functioning even if the node is paused or physics processing is disabled for scripting (:ref:`set_physics_process()<class_Node_method_set_physics_process>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:3091
+#: ../../classes/class_node.rst:3135
+msgid "\\ **Warning:** Built-in nodes rely on internal processing for their internal logic. Disabling it is unsafe and may lead to unexpected behavior. Use this method if you know what you are doing."
+msgstr ""
+
+#: ../../classes/class_node.rst:3101
+msgid "|void| **set_process**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Node_method_set_process>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3103
+msgid "If set to ``true``, enables processing. When a node is being processed, it will receive a :ref:`NOTIFICATION_PROCESS<class_Node_constant_NOTIFICATION_PROCESS>` on every drawn frame (and the :ref:`_process()<class_Node_private_method__process>` callback will be called if it exists)."
+msgstr ""
+
+#: ../../classes/class_node.rst:3105
+msgid "\\ **Note:** If :ref:`_process()<class_Node_private_method__process>` is overridden, this will be automatically enabled before :ref:`_ready()<class_Node_private_method__ready>` is called."
+msgstr ""
+
+#: ../../classes/class_node.rst:3107
+msgid "\\ **Note:** This method only affects the :ref:`_process()<class_Node_private_method__process>` callback, i.e. it has no effect on other callbacks like :ref:`_physics_process()<class_Node_private_method__physics_process>`. If you want to disable all processing for the node, set :ref:`process_mode<class_Node_property_process_mode>` to :ref:`PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:3117
+msgid "|void| **set_process_input**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Node_method_set_process_input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3119
+msgid "If set to ``true``, enables input processing."
+msgstr ""
+
+#: ../../classes/class_node.rst:3121
+msgid "\\ **Note:** If :ref:`_input()<class_Node_private_method__input>` is overridden, this will be automatically enabled before :ref:`_ready()<class_Node_private_method__ready>` is called. Input processing is also already enabled for GUI controls, such as :ref:`Button<class_Button>` and :ref:`TextEdit<class_TextEdit>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:3131
+msgid "|void| **set_process_internal**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Node_method_set_process_internal>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3133
+msgid "If set to ``true``, enables internal processing for this node. Internal processing happens in isolation from the normal :ref:`_process()<class_Node_private_method__process>` calls and is used by some nodes internally to guarantee proper functioning even if the node is paused or processing is disabled for scripting (:ref:`set_process()<class_Node_method_set_process>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:3145
+msgid "|void| **set_process_shortcut_input**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Node_method_set_process_shortcut_input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3147
+msgid "If set to ``true``, enables shortcut processing for this node."
+msgstr ""
+
+#: ../../classes/class_node.rst:3149
+msgid "\\ **Note:** If :ref:`_shortcut_input()<class_Node_private_method__shortcut_input>` is overridden, this will be automatically enabled before :ref:`_ready()<class_Node_private_method__ready>` is called."
+msgstr ""
+
+#: ../../classes/class_node.rst:3159
+msgid "|void| **set_process_unhandled_input**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Node_method_set_process_unhandled_input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3161
+msgid "If set to ``true``, enables unhandled input processing. It enables the node to receive all input that was not previously handled (usually by a :ref:`Control<class_Control>`)."
+msgstr ""
+
+#: ../../classes/class_node.rst:3163
+msgid "\\ **Note:** If :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>` is overridden, this will be automatically enabled before :ref:`_ready()<class_Node_private_method__ready>` is called. Unhandled input processing is also already enabled for GUI controls, such as :ref:`Button<class_Button>` and :ref:`TextEdit<class_TextEdit>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:3173
+msgid "|void| **set_process_unhandled_key_input**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Node_method_set_process_unhandled_key_input>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3175
+msgid "If set to ``true``, enables unhandled key input processing."
+msgstr ""
+
+#: ../../classes/class_node.rst:3177
+msgid "\\ **Note:** If :ref:`_unhandled_key_input()<class_Node_private_method__unhandled_key_input>` is overridden, this will be automatically enabled before :ref:`_ready()<class_Node_private_method__ready>` is called."
+msgstr ""
+
+#: ../../classes/class_node.rst:3187
+msgid "|void| **set_scene_instance_load_placeholder**\\ (\\ load_placeholder\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Node_method_set_scene_instance_load_placeholder>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3189
+msgid "If set to ``true``, the node becomes an :ref:`InstancePlaceholder<class_InstancePlaceholder>` when packed and instantiated from a :ref:`PackedScene<class_PackedScene>`. See also :ref:`get_scene_instance_load_placeholder()<class_Node_method_get_scene_instance_load_placeholder>`."
+msgstr ""
+
+#: ../../classes/class_node.rst:3199
+msgid "|void| **set_thread_safe**\\ (\\ property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Node_method_set_thread_safe>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3201
+msgid "Similar to :ref:`call_thread_safe()<class_Node_method_call_thread_safe>`, but for setting properties."
+msgstr ""
+
+#: ../../classes/class_node.rst:3211
+msgid "|void| **set_translation_domain_inherited**\\ (\\ ) :ref:`🔗<class_Node_method_set_translation_domain_inherited>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3213
+msgid "Makes this node inherit the translation domain from its parent node. If this node has no parent, the main translation domain will be used."
+msgstr ""
+
+#: ../../classes/class_node.rst:3215
+msgid "This is the default behavior for all nodes. Calling :ref:`Object.set_translation_domain()<class_Object_method_set_translation_domain>` disables this behavior."
+msgstr ""
+
+#: ../../classes/class_node.rst:3225
+msgid "|void| **update_configuration_warnings**\\ (\\ ) :ref:`🔗<class_Node_method_update_configuration_warnings>`"
+msgstr ""
+
+#: ../../classes/class_node.rst:3227
+msgid "Refreshes the warnings displayed for this node in the Scene dock. Use :ref:`_get_configuration_warnings()<class_Node_private_method__get_configuration_warnings>` to customize the warning messages to display."
+msgstr ""

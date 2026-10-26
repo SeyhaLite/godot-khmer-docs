@@ -1,0 +1,186 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/inputs/input_examples.rst:4
+msgid "Input examples"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:7
+msgid "Introduction"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:9
+msgid "In this tutorial, you'll learn how to use Godot's :ref:`InputEvent <class_InputEvent>` system to capture player input. There are many different types of input your game may use - keyboard, gamepad, mouse, etc. - and many different ways to turn those inputs into actions in your game. This document will show you some of the most common scenarios, which you can use as starting points for your own projects."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:16
+msgid "For a detailed overview of how Godot's input event system works, see :ref:`doc_inputevent`."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:20
+msgid "Events versus polling"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:22
+msgid "Sometimes you want your game to respond to a certain input event - pressing the \"jump\" button, for example. For other situations, you might want something to happen as long as a key is pressed, such as movement. In the first case, you can use the ``_input()`` function, which will be called whenever an input event occurs. In the second case, Godot provides the :ref:`Input <class_Input>` singleton, which you can use to query the state of an input."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:29
+msgid "Examples:"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:63
+msgid "This gives you the flexibility to mix-and-match the type of input processing you do."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:66
+msgid "For the remainder of this tutorial, we'll focus on capturing individual events in ``_input()``."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:70
+msgid "Input events"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:72
+msgid "Input events are objects that inherit from :ref:`InputEvent <class_InputEvent>`. Depending on the event type, the object will contain specific properties related to that event. To see what events actually look like, add a Node and attach the following script:"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:98
+msgid "As you press keys, move the mouse, and perform other inputs, you'll see each event scroll by in the output window. Here's an example of the output:"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:117
+msgid "As you can see, the results are very different for the different types of input. Key events are even printed as their key symbols. For example, let's consider :ref:`InputEventMouseButton <class_InputEventMouseButton>`. It inherits from the following classes:"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:122
+msgid ":ref:`InputEvent <class_InputEvent>` - the base class for all input events"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:123
+msgid ":ref:`InputEventWithModifiers <class_InputEventWithModifiers>` - adds the ability to check if modifiers are pressed, such as :kbd:`Shift` or :kbd:`Alt`."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:124
+msgid ":ref:`InputEventMouse <class_InputEventMouse>` - adds mouse event properties, such as ``position``"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:125
+msgid ":ref:`InputEventMouseButton <class_InputEventMouseButton>` - contains the index of the button that was pressed, whether it was a double-click, etc."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:127
+msgid "It's a good idea to keep the class reference open while you're working with events so you can check the event type's available properties and methods."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:131
+msgid "You can encounter errors if you try to access a property on an input type that doesn't contain it - calling ``position`` on ``InputEventKey`` for example. To avoid this, make sure to test the event type first:"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:155
+msgid "InputMap"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:157
+msgid "The :ref:`InputMap <class_InputMap>` is the most flexible way to handle a variety of inputs. You use this by creating named input *actions*, to which you can assign any number of input events, such as keypresses or mouse clicks. To see them, and to add your own, open Project -> Project Settings and select the InputMap tab:"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:167
+msgid "A new Godot project includes a number of default actions already defined. To see them, turn on :button:`Show Built-in Actions` in the InputMap dialog."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:170
+msgid "While not strictly required, it's recommended to use the ``snake_case`` naming convention for input action names."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:174
+msgid "Capturing actions"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:176
+msgid "Once you've defined your actions, you can process them in your scripts using ``is_action_pressed()`` and ``is_action_released()`` by passing the name of the action you're looking for:"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:198
+msgid "Keyboard events"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:200
+msgid "Keyboard events are captured in :ref:`InputEventKey <class_InputEventKey>`. While it's recommended to use input actions instead, there may be cases where you want to specifically look at key events. For this example, let's check for the :kbd:`T`:"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:226
+#: ../../tutorials/inputs/input_examples.rst:277
+msgid "See :ref:`@GlobalScope_Key <enum_@GlobalScope_Key>` for a list of keycode constants."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:231
+msgid "Due to *keyboard ghosting*, not all key inputs may be registered at a given time if you press too many keys at once. Due to their location on the keyboard, certain keys are more prone to ghosting than others. Some keyboards feature antighosting at a hardware level, but this feature is generally not present on low-end keyboards and laptop keyboards."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:237
+msgid "As a result, it's recommended to use a default keyboard layout that is designed to work well on a keyboard without antighosting. See `this Gamedev Stack Exchange question <https://gamedev.stackexchange.com/a/109002>`__ for more information."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:243
+msgid "Keyboard modifiers"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:245
+msgid "Modifier properties are inherited from :ref:`InputEventWithModifiers <class_InputEventWithModifiers>`. This allows you to check for modifier combinations using boolean properties. Let's imagine you want one thing to happen when the :kbd:`T` is pressed, but something different when it's :kbd:`Shift + T`:"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:281
+msgid "Mouse events"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:283
+msgid "Mouse events stem from the :ref:`InputEventMouse <class_InputEventMouse>` class, and are separated into two types: :ref:`InputEventMouseButton <class_InputEventMouseButton>` and :ref:`InputEventMouseMotion <class_InputEventMouseMotion>`. Note that this means that all mouse events will contain a ``position`` property."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:289
+msgid "Mouse buttons"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:291
+msgid "Capturing mouse buttons is very similar to handling key events. :ref:`@GlobalScope_MouseButton <enum_@GlobalScope_MouseButton>` contains a list of ``MOUSE_BUTTON_*`` constants for each possible button, which will be reported in the event's ``button_index`` property. Note that the scrollwheel also counts as a button - two buttons, to be precise, with both ``MOUSE_BUTTON_WHEEL_UP`` and ``MOUSE_BUTTON_WHEEL_DOWN`` being separate events."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:326
+msgid "Mouse motion"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:328
+msgid ":ref:`InputEventMouseMotion <class_InputEventMouseMotion>` events occur whenever the mouse moves. You can find the move's distance with the ``relative`` property."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:332
+msgid "Here's an example using mouse events to drag-and-drop a :ref:`Sprite2D <class_Sprite2D>` node:"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:404
+msgid "Touch events"
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:406
+msgid "If you are using a touchscreen device, you can generate touch events. :ref:`InputEventScreenTouch <class_InputEventScreenTouch>` is equivalent to a mouse click event, and :ref:`InputEventScreenDrag <class_InputEventScreenDrag>` works much the same as mouse motion."
+msgstr ""
+
+#: ../../tutorials/inputs/input_examples.rst:411
+msgid "To test your touch events on a non-touchscreen device, open Project Settings and go to the \"Input Devices/Pointing\" section. Enable \"Emulate Touch From Mouse\" and your project will interpret mouse clicks and motion as touch events."
+msgstr ""

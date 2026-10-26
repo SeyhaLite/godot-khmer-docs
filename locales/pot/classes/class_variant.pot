@@ -1,0 +1,121 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_variant.rst:11
+msgid "Variant"
+msgstr ""
+
+#: ../../classes/class_variant.rst:13
+msgid "The most important data type in Godot."
+msgstr ""
+
+#: ../../classes/class_variant.rst:18
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_variant.rst:20
+msgid "In computer programming, a Variant class is a class that is designed to store a variety of other types. Dynamic programming languages like PHP, Lua, JavaScript and GDScript like to use them to store variables' data on the backend. With these Variants, properties are able to change value types freely."
+msgstr ""
+
+#: ../../classes/class_variant.rst:48
+msgid "Godot tracks all scripting API variables within Variants. Without even realizing it, you use Variants all the time. When a particular language enforces its own rules for keeping data typed, then that language is applying its own custom logic over the base Variant scripting API."
+msgstr ""
+
+#: ../../classes/class_variant.rst:50
+msgid "GDScript automatically wrap values in them. It keeps all data in plain Variants by default and then optionally enforces custom static typing rules on variable types."
+msgstr ""
+
+#: ../../classes/class_variant.rst:52
+msgid "C# is statically typed, but uses its own implementation of the Variant type in place of Godot's **Variant** class when it needs to represent a dynamic value. C# Variant can be assigned any compatible type implicitly but converting requires an explicit cast."
+msgstr ""
+
+#: ../../classes/class_variant.rst:54
+msgid "The global :ref:`@GlobalScope.typeof()<class_@GlobalScope_method_typeof>` function returns the enumerated value of the Variant type stored in the current variable (see :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>`)."
+msgstr ""
+
+#: ../../classes/class_variant.rst:94
+msgid "A Variant takes up only 20 bytes and can store almost any engine datatype inside of it. Variants are rarely used to hold information for long periods of time. Instead, they are used mainly for communication, editing, serialization and moving data around."
+msgstr ""
+
+#: ../../classes/class_variant.rst:96
+msgid "Godot has specifically invested in making its Variant class as flexible as possible; so much so that it is used for a multitude of operations to facilitate communication between all of Godot's systems."
+msgstr ""
+
+#: ../../classes/class_variant.rst:98
+msgid "A Variant:"
+msgstr ""
+
+#: ../../classes/class_variant.rst:100
+msgid "Can store almost any datatype."
+msgstr ""
+
+#: ../../classes/class_variant.rst:102
+msgid "Can perform operations between many variants. GDScript uses Variant as its atomic/native datatype."
+msgstr ""
+
+#: ../../classes/class_variant.rst:104
+msgid "Can be hashed, so it can be compared quickly to other variants."
+msgstr ""
+
+#: ../../classes/class_variant.rst:106
+msgid "Can be used to convert safely between datatypes."
+msgstr ""
+
+#: ../../classes/class_variant.rst:108
+msgid "Can be used to abstract calling methods and their arguments. Godot exports all its functions through variants."
+msgstr ""
+
+#: ../../classes/class_variant.rst:110
+msgid "Can be used to defer calls or move data between threads."
+msgstr ""
+
+#: ../../classes/class_variant.rst:112
+msgid "Can be serialized as binary and stored to disk, or transferred via network."
+msgstr ""
+
+#: ../../classes/class_variant.rst:114
+msgid "Can be serialized to text and use it for printing values and editable settings."
+msgstr ""
+
+#: ../../classes/class_variant.rst:116
+msgid "Can work as an exported property, so the editor can edit it universally."
+msgstr ""
+
+#: ../../classes/class_variant.rst:118
+msgid "Can be used for dictionaries, arrays, parsers, etc."
+msgstr ""
+
+#: ../../classes/class_variant.rst:120
+msgid "\\ **Containers (Array and Dictionary):** Both are implemented using variants. A :ref:`Dictionary<class_Dictionary>` can match any datatype used as key to any other datatype. An :ref:`Array<class_Array>` just holds an array of Variants. Of course, a Variant can also hold a :ref:`Dictionary<class_Dictionary>` and an :ref:`Array<class_Array>` inside, making it even more flexible."
+msgstr ""
+
+#: ../../classes/class_variant.rst:122
+msgid "Modifications to a container will modify all references to it. A :ref:`Mutex<class_Mutex>` should be created to lock it if multi-threaded access is desired."
+msgstr ""
+
+#: ../../classes/class_variant.rst:126
+msgid "There are notable differences when using this API with C#. See :ref:`doc_c_sharp_differences` for more information."
+msgstr ""
+
+#: ../../classes/class_variant.rst:131
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_variant.rst:133
+msgid ":doc:`Variant class introduction <../engine_details/architecture/variant_class>`"
+msgstr ""

@@ -1,0 +1,802 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_spinbox.rst:-1
+msgid "number, numeric, input"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:14
+msgid "SpinBox"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:16
+msgid "**Inherits:** :ref:`Range<class_Range>` **<** :ref:`Control<class_Control>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:18
+msgid "An input field for numbers."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:23
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:25
+msgid "**SpinBox** is a numerical input text field. It allows entering integers and floating-point numbers. The **SpinBox** also has up and down buttons that can be clicked to increase or decrease the value. The value can also be changed by dragging the mouse up or down over the **SpinBox**'s arrows."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:27
+msgid "Additionally, mathematical expressions can be entered. These are evaluated when the user presses :kbd:`Enter` while editing the **SpinBox**'s text field. This uses the :ref:`Expression<class_Expression>` class to parse and evaluate the expression. The result of the expression is then set as the value of the **SpinBox**. Some examples of valid expressions are ``5 + 2 * 3``, ``pow(2, 4)``, and ``PI + sin(0.5)``. Expressions are case-sensitive."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:29
+msgid "\\ **Example:** Create a **SpinBox**, disable its context menu and set its text alignment to right."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:52
+msgid "See :ref:`Range<class_Range>` class for more options over the **SpinBox**."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:54
+msgid "\\ **Note:** With the **SpinBox**'s context menu disabled, you can right-click the bottom half of the spinbox to set the value to its minimum, while right-clicking the top half sets the value to its maximum."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:56
+msgid "\\ **Note:** **SpinBox** relies on an underlying :ref:`LineEdit<class_LineEdit>` node. To theme a **SpinBox**'s background, add theme items for :ref:`LineEdit<class_LineEdit>` and customize them. The :ref:`LineEdit<class_LineEdit>` has the ``SpinBoxInnerLineEdit`` theme variation, so that you can give it a distinct appearance from regular :ref:`LineEdit<class_LineEdit>`\\ s."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:58
+msgid "\\ **Note:** If you want to implement drag and drop for the underlying :ref:`LineEdit<class_LineEdit>`, you can use :ref:`Control.set_drag_forwarding()<class_Control_method_set_drag_forwarding>` on the node returned by :ref:`get_line_edit()<class_SpinBox_method_get_line_edit>`."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:63
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:69
+msgid ":ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:69
+msgid ":ref:`alignment<class_SpinBox_property_alignment>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:69
+#: ../../classes/class_spinbox.rst:129
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:71
+#: ../../classes/class_spinbox.rst:75
+#: ../../classes/class_spinbox.rst:79
+#: ../../classes/class_spinbox.rst:87
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:71
+msgid ":ref:`custom_arrow_round<class_SpinBox_property_custom_arrow_round>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:71
+#: ../../classes/class_spinbox.rst:79
+#: ../../classes/class_spinbox.rst:87
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:73
+#: ../../classes/class_spinbox.rst:83
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:73
+msgid ":ref:`custom_arrow_step<class_SpinBox_property_custom_arrow_step>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:73
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:75
+msgid ":ref:`editable<class_SpinBox_property_editable>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:75
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:77
+#: ../../classes/class_spinbox.rst:85
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:77
+msgid ":ref:`prefix<class_SpinBox_property_prefix>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:77
+#: ../../classes/class_spinbox.rst:85
+msgid "``\"\"``"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:79
+msgid ":ref:`select_all_on_focus<class_SpinBox_property_select_all_on_focus>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:81
+msgid "|bitfield|\\[:ref:`SizeFlags<enum_Control_SizeFlags>`\\]"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:81
+msgid "size_flags_vertical"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:81
+msgid "``1`` (overrides :ref:`Control<class_Control_property_size_flags_vertical>`)"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:83
+msgid "step"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:83
+msgid "``1.0`` (overrides :ref:`Range<class_Range_property_step>`)"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:85
+msgid ":ref:`suffix<class_SpinBox_property_suffix>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:87
+msgid ":ref:`update_on_text_changed<class_SpinBox_property_update_on_text_changed>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:93
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:99
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:99
+msgid ":ref:`apply<class_SpinBox_method_apply>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:101
+msgid ":ref:`LineEdit<class_LineEdit>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:101
+msgid ":ref:`get_line_edit<class_SpinBox_method_get_line_edit>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:107
+msgid "Theme Properties"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:113
+#: ../../classes/class_spinbox.rst:115
+#: ../../classes/class_spinbox.rst:117
+#: ../../classes/class_spinbox.rst:119
+#: ../../classes/class_spinbox.rst:121
+#: ../../classes/class_spinbox.rst:123
+#: ../../classes/class_spinbox.rst:125
+#: ../../classes/class_spinbox.rst:127
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:113
+msgid ":ref:`down_disabled_icon_modulate<class_SpinBox_theme_color_down_disabled_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:113
+#: ../../classes/class_spinbox.rst:121
+msgid "``Color(0.875, 0.875, 0.875, 0.5)``"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:115
+msgid ":ref:`down_hover_icon_modulate<class_SpinBox_theme_color_down_hover_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:115
+#: ../../classes/class_spinbox.rst:119
+#: ../../classes/class_spinbox.rst:123
+#: ../../classes/class_spinbox.rst:127
+msgid "``Color(0.95, 0.95, 0.95, 1)``"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:117
+msgid ":ref:`down_icon_modulate<class_SpinBox_theme_color_down_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:117
+#: ../../classes/class_spinbox.rst:125
+msgid "``Color(0.875, 0.875, 0.875, 1)``"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:119
+msgid ":ref:`down_pressed_icon_modulate<class_SpinBox_theme_color_down_pressed_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:121
+msgid ":ref:`up_disabled_icon_modulate<class_SpinBox_theme_color_up_disabled_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:123
+msgid ":ref:`up_hover_icon_modulate<class_SpinBox_theme_color_up_hover_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:125
+msgid ":ref:`up_icon_modulate<class_SpinBox_theme_color_up_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:127
+msgid ":ref:`up_pressed_icon_modulate<class_SpinBox_theme_color_up_pressed_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:129
+#: ../../classes/class_spinbox.rst:131
+#: ../../classes/class_spinbox.rst:133
+#: ../../classes/class_spinbox.rst:135
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:129
+msgid ":ref:`buttons_vertical_separation<class_SpinBox_theme_constant_buttons_vertical_separation>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:131
+msgid ":ref:`buttons_width<class_SpinBox_theme_constant_buttons_width>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:131
+msgid "``16``"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:133
+msgid ":ref:`field_and_buttons_separation<class_SpinBox_theme_constant_field_and_buttons_separation>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:133
+msgid "``2``"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:135
+msgid ":ref:`set_min_buttons_width_from_icons<class_SpinBox_theme_constant_set_min_buttons_width_from_icons>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:135
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:137
+#: ../../classes/class_spinbox.rst:139
+#: ../../classes/class_spinbox.rst:141
+#: ../../classes/class_spinbox.rst:143
+#: ../../classes/class_spinbox.rst:145
+#: ../../classes/class_spinbox.rst:147
+#: ../../classes/class_spinbox.rst:149
+#: ../../classes/class_spinbox.rst:151
+#: ../../classes/class_spinbox.rst:153
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:137
+msgid ":ref:`down<class_SpinBox_theme_icon_down>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:139
+msgid ":ref:`down_disabled<class_SpinBox_theme_icon_down_disabled>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:141
+msgid ":ref:`down_hover<class_SpinBox_theme_icon_down_hover>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:143
+msgid ":ref:`down_pressed<class_SpinBox_theme_icon_down_pressed>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:145
+msgid ":ref:`up<class_SpinBox_theme_icon_up>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:147
+msgid ":ref:`up_disabled<class_SpinBox_theme_icon_up_disabled>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:149
+msgid ":ref:`up_hover<class_SpinBox_theme_icon_up_hover>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:151
+msgid ":ref:`up_pressed<class_SpinBox_theme_icon_up_pressed>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:153
+msgid ":ref:`updown<class_SpinBox_theme_icon_updown>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:155
+#: ../../classes/class_spinbox.rst:157
+#: ../../classes/class_spinbox.rst:159
+#: ../../classes/class_spinbox.rst:161
+#: ../../classes/class_spinbox.rst:163
+#: ../../classes/class_spinbox.rst:165
+#: ../../classes/class_spinbox.rst:167
+#: ../../classes/class_spinbox.rst:169
+#: ../../classes/class_spinbox.rst:171
+#: ../../classes/class_spinbox.rst:173
+msgid ":ref:`StyleBox<class_StyleBox>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:155
+msgid ":ref:`down_background<class_SpinBox_theme_style_down_background>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:157
+msgid ":ref:`down_background_disabled<class_SpinBox_theme_style_down_background_disabled>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:159
+msgid ":ref:`down_background_hovered<class_SpinBox_theme_style_down_background_hovered>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:161
+msgid ":ref:`down_background_pressed<class_SpinBox_theme_style_down_background_pressed>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:163
+msgid ":ref:`field_and_buttons_separator<class_SpinBox_theme_style_field_and_buttons_separator>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:165
+msgid ":ref:`up_background<class_SpinBox_theme_style_up_background>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:167
+msgid ":ref:`up_background_disabled<class_SpinBox_theme_style_up_background_disabled>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:169
+msgid ":ref:`up_background_hovered<class_SpinBox_theme_style_up_background_hovered>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:171
+msgid ":ref:`up_background_pressed<class_SpinBox_theme_style_up_background_pressed>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:173
+msgid ":ref:`up_down_buttons_separator<class_SpinBox_theme_style_up_down_buttons_separator>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:183
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:189
+msgid ":ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` **alignment** = ``0`` :ref:`🔗<class_SpinBox_property_alignment>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:193
+msgid "|void| **set_horizontal_alignment**\\ (\\ value\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>`\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:194
+msgid ":ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` **get_horizontal_alignment**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:196
+msgid "Changes the alignment of the underlying :ref:`LineEdit<class_LineEdit>`."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:206
+msgid ":ref:`bool<class_bool>` **custom_arrow_round** = ``false`` :ref:`🔗<class_SpinBox_property_custom_arrow_round>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:210
+msgid "|void| **set_custom_arrow_round**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:211
+msgid ":ref:`bool<class_bool>` **is_custom_arrow_rounding**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:213
+msgid "If ``true``, the value will be rounded to a multiple of :ref:`custom_arrow_step<class_SpinBox_property_custom_arrow_step>` when interacting with the arrow buttons. Otherwise, increments the value by :ref:`custom_arrow_step<class_SpinBox_property_custom_arrow_step>` and then rounds it according to :ref:`Range.step<class_Range_property_step>`."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:223
+msgid ":ref:`float<class_float>` **custom_arrow_step** = ``0.0`` :ref:`🔗<class_SpinBox_property_custom_arrow_step>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:227
+msgid "|void| **set_custom_arrow_step**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:228
+msgid ":ref:`float<class_float>` **get_custom_arrow_step**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:230
+msgid "If not ``0``, sets the step when interacting with the arrow buttons of the **SpinBox**."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:232
+msgid "\\ **Note:** :ref:`Range.value<class_Range_property_value>` will still be rounded to a multiple of :ref:`Range.step<class_Range_property_step>`."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:242
+msgid ":ref:`bool<class_bool>` **editable** = ``true`` :ref:`🔗<class_SpinBox_property_editable>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:246
+msgid "|void| **set_editable**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:247
+msgid ":ref:`bool<class_bool>` **is_editable**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:249
+msgid "If ``true``, the **SpinBox** will be editable. Otherwise, it will be read only."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:259
+msgid ":ref:`String<class_String>` **prefix** = ``\"\"`` :ref:`🔗<class_SpinBox_property_prefix>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:263
+msgid "|void| **set_prefix**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:264
+msgid ":ref:`String<class_String>` **get_prefix**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:266
+msgid "Adds the specified prefix string before the numerical value of the **SpinBox**."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:276
+msgid ":ref:`bool<class_bool>` **select_all_on_focus** = ``false`` :ref:`🔗<class_SpinBox_property_select_all_on_focus>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:280
+msgid "|void| **set_select_all_on_focus**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:281
+msgid ":ref:`bool<class_bool>` **is_select_all_on_focus**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:283
+msgid "If ``true``, the **SpinBox** will select the whole text when the :ref:`LineEdit<class_LineEdit>` gains focus. Clicking the up and down arrows won't trigger this behavior."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:293
+msgid ":ref:`String<class_String>` **suffix** = ``\"\"`` :ref:`🔗<class_SpinBox_property_suffix>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:297
+msgid "|void| **set_suffix**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:298
+msgid ":ref:`String<class_String>` **get_suffix**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:300
+msgid "Adds the specified suffix string after the numerical value of the **SpinBox**."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:310
+msgid ":ref:`bool<class_bool>` **update_on_text_changed** = ``false`` :ref:`🔗<class_SpinBox_property_update_on_text_changed>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:314
+msgid "|void| **set_update_on_text_changed**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:315
+msgid ":ref:`bool<class_bool>` **get_update_on_text_changed**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:317
+msgid "Sets the value of the :ref:`Range<class_Range>` for this **SpinBox** when the :ref:`LineEdit<class_LineEdit>` text is *changed* instead of *submitted*. See :ref:`LineEdit.text_changed<class_LineEdit_signal_text_changed>` and :ref:`LineEdit.text_submitted<class_LineEdit_signal_text_submitted>`."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:319
+msgid "\\ **Note:** If set to ``true``, this will interfere with entering mathematical expressions in the **SpinBox**. The **SpinBox** will try to evaluate the expression as you type, which means symbols like a trailing ``+`` are removed immediately by the expression being evaluated."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:328
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:334
+msgid "|void| **apply**\\ (\\ ) :ref:`🔗<class_SpinBox_method_apply>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:336
+msgid "Applies the current value of this **SpinBox**. This is equivalent to pressing :kbd:`Enter` while editing the :ref:`LineEdit<class_LineEdit>` used by the **SpinBox**. This will cause :ref:`LineEdit.text_submitted<class_LineEdit_signal_text_submitted>` to be emitted and its currently contained expression to be evaluated."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:346
+msgid ":ref:`LineEdit<class_LineEdit>` **get_line_edit**\\ (\\ ) :ref:`🔗<class_SpinBox_method_get_line_edit>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:348
+msgid "Returns the :ref:`LineEdit<class_LineEdit>` instance from this **SpinBox**. You can use it to access properties and methods of :ref:`LineEdit<class_LineEdit>`."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:350
+msgid "\\ **Warning:** This is a required internal node, removing and freeing it may cause a crash. If you wish to hide it or any of its children, use their :ref:`CanvasItem.visible<class_CanvasItem_property_visible>` property."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:359
+msgid "Theme Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:365
+msgid ":ref:`Color<class_Color>` **down_disabled_icon_modulate** = ``Color(0.875, 0.875, 0.875, 0.5)`` :ref:`🔗<class_SpinBox_theme_color_down_disabled_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:367
+msgid "Down button icon modulation color, when the button is disabled."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:377
+msgid ":ref:`Color<class_Color>` **down_hover_icon_modulate** = ``Color(0.95, 0.95, 0.95, 1)`` :ref:`🔗<class_SpinBox_theme_color_down_hover_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:379
+msgid "Down button icon modulation color, when the button is hovered."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:389
+msgid ":ref:`Color<class_Color>` **down_icon_modulate** = ``Color(0.875, 0.875, 0.875, 1)`` :ref:`🔗<class_SpinBox_theme_color_down_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:391
+msgid "Down button icon modulation color."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:401
+msgid ":ref:`Color<class_Color>` **down_pressed_icon_modulate** = ``Color(0.95, 0.95, 0.95, 1)`` :ref:`🔗<class_SpinBox_theme_color_down_pressed_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:403
+msgid "Down button icon modulation color, when the button is being pressed."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:413
+msgid ":ref:`Color<class_Color>` **up_disabled_icon_modulate** = ``Color(0.875, 0.875, 0.875, 0.5)`` :ref:`🔗<class_SpinBox_theme_color_up_disabled_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:415
+msgid "Up button icon modulation color, when the button is disabled."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:425
+msgid ":ref:`Color<class_Color>` **up_hover_icon_modulate** = ``Color(0.95, 0.95, 0.95, 1)`` :ref:`🔗<class_SpinBox_theme_color_up_hover_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:427
+msgid "Up button icon modulation color, when the button is hovered."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:437
+msgid ":ref:`Color<class_Color>` **up_icon_modulate** = ``Color(0.875, 0.875, 0.875, 1)`` :ref:`🔗<class_SpinBox_theme_color_up_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:439
+msgid "Up button icon modulation color."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:449
+msgid ":ref:`Color<class_Color>` **up_pressed_icon_modulate** = ``Color(0.95, 0.95, 0.95, 1)`` :ref:`🔗<class_SpinBox_theme_color_up_pressed_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:451
+msgid "Up button icon modulation color, when the button is being pressed."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:461
+msgid ":ref:`int<class_int>` **buttons_vertical_separation** = ``0`` :ref:`🔗<class_SpinBox_theme_constant_buttons_vertical_separation>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:463
+msgid "Vertical separation between the up and down buttons."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:473
+msgid ":ref:`int<class_int>` **buttons_width** = ``16`` :ref:`🔗<class_SpinBox_theme_constant_buttons_width>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:475
+msgid "Width of the up and down buttons. If smaller than any icon set on the buttons, the respective icon may overlap neighboring elements. If smaller than ``0``, the width is automatically adjusted from the icon size."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:485
+msgid ":ref:`int<class_int>` **field_and_buttons_separation** = ``2`` :ref:`🔗<class_SpinBox_theme_constant_field_and_buttons_separation>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:487
+msgid "Width of the horizontal separation between the text input field (:ref:`LineEdit<class_LineEdit>`) and the buttons."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:497
+msgid ":ref:`int<class_int>` **set_min_buttons_width_from_icons** = ``1`` :ref:`🔗<class_SpinBox_theme_constant_set_min_buttons_width_from_icons>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:499
+msgid "If not ``0``, the minimum button width corresponds to the widest of all icons set on those buttons, even if :ref:`buttons_width<class_SpinBox_theme_constant_buttons_width>` is smaller."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:509
+msgid ":ref:`Texture2D<class_Texture2D>` **down** :ref:`🔗<class_SpinBox_theme_icon_down>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:511
+msgid "Down button icon, displayed in the middle of the down (value-decreasing) button."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:521
+msgid ":ref:`Texture2D<class_Texture2D>` **down_disabled** :ref:`🔗<class_SpinBox_theme_icon_down_disabled>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:523
+msgid "Down button icon when the button is disabled."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:533
+msgid ":ref:`Texture2D<class_Texture2D>` **down_hover** :ref:`🔗<class_SpinBox_theme_icon_down_hover>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:535
+msgid "Down button icon when the button is hovered."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:545
+msgid ":ref:`Texture2D<class_Texture2D>` **down_pressed** :ref:`🔗<class_SpinBox_theme_icon_down_pressed>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:547
+msgid "Down button icon when the button is being pressed."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:557
+msgid ":ref:`Texture2D<class_Texture2D>` **up** :ref:`🔗<class_SpinBox_theme_icon_up>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:559
+msgid "Up button icon, displayed in the middle of the up (value-increasing) button."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:569
+msgid ":ref:`Texture2D<class_Texture2D>` **up_disabled** :ref:`🔗<class_SpinBox_theme_icon_up_disabled>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:571
+msgid "Up button icon when the button is disabled."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:581
+msgid ":ref:`Texture2D<class_Texture2D>` **up_hover** :ref:`🔗<class_SpinBox_theme_icon_up_hover>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:583
+msgid "Up button icon when the button is hovered."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:593
+msgid ":ref:`Texture2D<class_Texture2D>` **up_pressed** :ref:`🔗<class_SpinBox_theme_icon_up_pressed>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:595
+msgid "Up button icon when the button is being pressed."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:605
+msgid ":ref:`Texture2D<class_Texture2D>` **updown** :ref:`🔗<class_SpinBox_theme_icon_updown>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:607
+msgid "Single texture representing both the up and down buttons icons. It is displayed in the middle of the buttons and does not change upon interaction. If a valid icon is assigned, it will replace :ref:`up<class_SpinBox_theme_icon_up>` and :ref:`down<class_SpinBox_theme_icon_down>`."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:617
+msgid ":ref:`StyleBox<class_StyleBox>` **down_background** :ref:`🔗<class_SpinBox_theme_style_down_background>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:619
+msgid "Background style of the down button."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:629
+msgid ":ref:`StyleBox<class_StyleBox>` **down_background_disabled** :ref:`🔗<class_SpinBox_theme_style_down_background_disabled>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:631
+msgid "Background style of the down button when disabled."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:641
+msgid ":ref:`StyleBox<class_StyleBox>` **down_background_hovered** :ref:`🔗<class_SpinBox_theme_style_down_background_hovered>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:643
+msgid "Background style of the down button when hovered."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:653
+msgid ":ref:`StyleBox<class_StyleBox>` **down_background_pressed** :ref:`🔗<class_SpinBox_theme_style_down_background_pressed>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:655
+msgid "Background style of the down button when being pressed."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:665
+msgid ":ref:`StyleBox<class_StyleBox>` **field_and_buttons_separator** :ref:`🔗<class_SpinBox_theme_style_field_and_buttons_separator>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:667
+msgid ":ref:`StyleBox<class_StyleBox>` drawn in the space occupied by the separation between the input field and the buttons."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:677
+msgid ":ref:`StyleBox<class_StyleBox>` **up_background** :ref:`🔗<class_SpinBox_theme_style_up_background>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:679
+msgid "Background style of the up button."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:689
+msgid ":ref:`StyleBox<class_StyleBox>` **up_background_disabled** :ref:`🔗<class_SpinBox_theme_style_up_background_disabled>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:691
+msgid "Background style of the up button when disabled."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:701
+msgid ":ref:`StyleBox<class_StyleBox>` **up_background_hovered** :ref:`🔗<class_SpinBox_theme_style_up_background_hovered>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:703
+msgid "Background style of the up button when hovered."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:713
+msgid ":ref:`StyleBox<class_StyleBox>` **up_background_pressed** :ref:`🔗<class_SpinBox_theme_style_up_background_pressed>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:715
+msgid "Background style of the up button when being pressed."
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:725
+msgid ":ref:`StyleBox<class_StyleBox>` **up_down_buttons_separator** :ref:`🔗<class_SpinBox_theme_style_up_down_buttons_separator>`"
+msgstr ""
+
+#: ../../classes/class_spinbox.rst:727
+msgid ":ref:`StyleBox<class_StyleBox>` drawn in the space occupied by the separation between the up and down buttons."
+msgstr ""

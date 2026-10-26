@@ -1,0 +1,93 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:4
+msgid "Compiling with PCK encryption key"
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:8
+msgid "The export dialog gives you the option to encrypt your PCK file with a 256-bit AES key when releasing your project. This will make sure your scenes, scripts and other resources are not stored in plain text and can not easily be ripped by some script kiddie."
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:13
+msgid "Of course, the key needs to be stored in the binary, but if it's compiled, optimized and without symbols, it would take some effort to find it."
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:16
+msgid "For this to work, you need to build the export templates from source, with that same key."
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:21
+msgid "This will **not** work if you use official, precompiled export templates. It is absolutely **required** to compile your own export templates to use PCK encryption."
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:26
+msgid "Step by step"
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:28
+msgid "Generate a 256-bit AES key in hexadecimal format. You can use the aes-256-cbc variant from `this service <https://asecuritysite.com/encryption/keygen>`_."
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:31
+msgid "Alternatively, you can generate it yourself using `OpenSSL <https://www.openssl.org/>`__ command-line tools:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:38
+msgid "The output in ``godot.gdkey`` should be similar to:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:45
+msgid "You can generate the key without redirecting the output to a file, but that way you can minimize the risk of exposing the key."
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:48
+msgid "Set this key as environment variable in the console that you will use to compile Godot, like this:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:64
+msgid "Note that the commands suggested above do **not** persist the variables across terminal sessions."
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:67
+msgid "Compile Godot export templates and set them as custom export templates in the export preset options. If the environment variable is set correctly, the following message is printed at the beginning of compilation:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:76
+msgid "Set the encryption key in the **Encryption** tab of the export preset:"
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:80
+msgid "If performing an export from the :ref:`command line <doc_command_line_tutorial>`, before exporting, set the ``GODOT_SCRIPT_ENCRYPTION_KEY`` environment variable to the same value as the one used to compile the export templates (``SCRIPT_AES256_ENCRYPTION_KEY``)."
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:85
+msgid "Add filters for the files/folders to encrypt. **By default**, include filters are empty and **nothing will be encrypted**."
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:88
+msgid "Export the project. The project should run with the files encrypted now."
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:91
+msgid "Troubleshooting"
+msgstr ""
+
+#: ../../engine_details/development/compiling/compiling_with_script_encryption_key.rst:93
+msgid "If you get an error like below, it means the key wasn't properly included in your Godot build. Godot is encrypting PCK file during export, but can't read it at runtime."
+msgstr ""

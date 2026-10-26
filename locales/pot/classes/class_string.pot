@@ -1,0 +1,2052 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_string.rst:11
+msgid "String"
+msgstr ""
+
+#: ../../classes/class_string.rst:13
+msgid "A built-in type for strings."
+msgstr ""
+
+#: ../../classes/class_string.rst:18
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_string.rst:20
+msgid "This is the built-in string Variant type (and the one used by GDScript). Strings may contain any number of Unicode characters, and expose methods useful for manipulating and generating strings. Strings are reference-counted and use a copy-on-write approach (every modification to a string returns a new **String**), so passing them around is cheap in resources."
+msgstr ""
+
+#: ../../classes/class_string.rst:22
+msgid "Some string methods have corresponding variations. Variations suffixed with ``n`` (:ref:`countn()<class_String_method_countn>`, :ref:`findn()<class_String_method_findn>`, :ref:`replacen()<class_String_method_replacen>`, etc.) are **case-insensitive** (they make no distinction between uppercase and lowercase letters). Method variations prefixed with ``r`` (:ref:`rfind()<class_String_method_rfind>`, :ref:`rsplit()<class_String_method_rsplit>`, etc.) are reversed, and start from the end of the string, instead of the beginning."
+msgstr ""
+
+#: ../../classes/class_string.rst:24
+msgid "To convert any :ref:`Variant<class_Variant>` to or from a string, see :ref:`@GlobalScope.str()<class_@GlobalScope_method_str>`, :ref:`@GlobalScope.str_to_var()<class_@GlobalScope_method_str_to_var>`, and :ref:`@GlobalScope.var_to_str()<class_@GlobalScope_method_var_to_str>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:26
+msgid "\\ **Note:** In a boolean context, a string will evaluate to ``false`` if it is empty (``\"\"``). Otherwise, a string will always evaluate to ``true``."
+msgstr ""
+
+#: ../../classes/class_string.rst:30
+msgid "There are notable differences when using this API with C#. See :ref:`doc_c_sharp_differences` for more information."
+msgstr ""
+
+#: ../../classes/class_string.rst:35
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_string.rst:37
+msgid ":doc:`GDScript format strings <../tutorials/scripting/gdscript/gdscript_format_string>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:42
+msgid "Constructors"
+msgstr ""
+
+#: ../../classes/class_string.rst:48
+#: ../../classes/class_string.rst:50
+#: ../../classes/class_string.rst:52
+#: ../../classes/class_string.rst:54
+#: ../../classes/class_string.rst:72
+#: ../../classes/class_string.rst:74
+#: ../../classes/class_string.rst:76
+#: ../../classes/class_string.rst:80
+#: ../../classes/class_string.rst:90
+#: ../../classes/class_string.rst:94
+#: ../../classes/class_string.rst:104
+#: ../../classes/class_string.rst:106
+#: ../../classes/class_string.rst:108
+#: ../../classes/class_string.rst:110
+#: ../../classes/class_string.rst:112
+#: ../../classes/class_string.rst:114
+#: ../../classes/class_string.rst:118
+#: ../../classes/class_string.rst:126
+#: ../../classes/class_string.rst:128
+#: ../../classes/class_string.rst:130
+#: ../../classes/class_string.rst:160
+#: ../../classes/class_string.rst:162
+#: ../../classes/class_string.rst:164
+#: ../../classes/class_string.rst:168
+#: ../../classes/class_string.rst:170
+#: ../../classes/class_string.rst:178
+#: ../../classes/class_string.rst:186
+#: ../../classes/class_string.rst:188
+#: ../../classes/class_string.rst:190
+#: ../../classes/class_string.rst:192
+#: ../../classes/class_string.rst:194
+#: ../../classes/class_string.rst:196
+#: ../../classes/class_string.rst:198
+#: ../../classes/class_string.rst:200
+#: ../../classes/class_string.rst:202
+#: ../../classes/class_string.rst:204
+#: ../../classes/class_string.rst:206
+#: ../../classes/class_string.rst:208
+#: ../../classes/class_string.rst:210
+#: ../../classes/class_string.rst:212
+#: ../../classes/class_string.rst:214
+#: ../../classes/class_string.rst:220
+#: ../../classes/class_string.rst:222
+#: ../../classes/class_string.rst:226
+#: ../../classes/class_string.rst:230
+#: ../../classes/class_string.rst:234
+#: ../../classes/class_string.rst:238
+#: ../../classes/class_string.rst:244
+#: ../../classes/class_string.rst:246
+#: ../../classes/class_string.rst:248
+#: ../../classes/class_string.rst:252
+#: ../../classes/class_string.rst:258
+#: ../../classes/class_string.rst:260
+#: ../../classes/class_string.rst:264
+#: ../../classes/class_string.rst:266
+#: ../../classes/class_string.rst:268
+#: ../../classes/class_string.rst:278
+#: ../../classes/class_string.rst:280
+#: ../../classes/class_string.rst:284
+#: ../../classes/class_string.rst:286
+#: ../../classes/class_string.rst:288
+#: ../../classes/class_string.rst:290
+#: ../../classes/class_string.rst:292
+#: ../../classes/class_string.rst:294
+#: ../../classes/class_string.rst:296
+#: ../../classes/class_string.rst:312
+#: ../../classes/class_string.rst:314
+#: ../../classes/class_string.rst:316
+#: ../../classes/class_string.rst:330
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:48
+msgid ":ref:`String<class_String_constructor_String>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:50
+msgid ":ref:`String<class_String_constructor_String>`\\ (\\ from\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:52
+msgid ":ref:`String<class_String_constructor_String>`\\ (\\ from\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:54
+msgid ":ref:`String<class_String_constructor_String>`\\ (\\ from\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:60
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_string.rst:66
+#: ../../classes/class_string.rst:82
+#: ../../classes/class_string.rst:84
+#: ../../classes/class_string.rst:92
+#: ../../classes/class_string.rst:132
+#: ../../classes/class_string.rst:134
+#: ../../classes/class_string.rst:136
+#: ../../classes/class_string.rst:138
+#: ../../classes/class_string.rst:140
+#: ../../classes/class_string.rst:142
+#: ../../classes/class_string.rst:144
+#: ../../classes/class_string.rst:146
+#: ../../classes/class_string.rst:148
+#: ../../classes/class_string.rst:150
+#: ../../classes/class_string.rst:152
+#: ../../classes/class_string.rst:154
+#: ../../classes/class_string.rst:156
+#: ../../classes/class_string.rst:158
+#: ../../classes/class_string.rst:172
+#: ../../classes/class_string.rst:174
+#: ../../classes/class_string.rst:308
+#: ../../classes/class_string.rst:310
+#: ../../classes/class_string.rst:318
+#: ../../classes/class_string.rst:320
+#: ../../classes/class_string.rst:322
+#: ../../classes/class_string.rst:324
+#: ../../classes/class_string.rst:326
+#: ../../classes/class_string.rst:328
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:66
+msgid ":ref:`begins_with<class_String_method_begins_with>`\\ (\\ text\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:68
+#: ../../classes/class_string.rst:224
+#: ../../classes/class_string.rst:240
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:68
+msgid ":ref:`bigrams<class_String_method_bigrams>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:70
+#: ../../classes/class_string.rst:78
+#: ../../classes/class_string.rst:86
+#: ../../classes/class_string.rst:88
+#: ../../classes/class_string.rst:96
+#: ../../classes/class_string.rst:98
+#: ../../classes/class_string.rst:100
+#: ../../classes/class_string.rst:102
+#: ../../classes/class_string.rst:116
+#: ../../classes/class_string.rst:120
+#: ../../classes/class_string.rst:124
+#: ../../classes/class_string.rst:166
+#: ../../classes/class_string.rst:180
+#: ../../classes/class_string.rst:182
+#: ../../classes/class_string.rst:184
+#: ../../classes/class_string.rst:216
+#: ../../classes/class_string.rst:218
+#: ../../classes/class_string.rst:256
+#: ../../classes/class_string.rst:282
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:70
+msgid ":ref:`bin_to_int<class_String_method_bin_to_int>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:72
+msgid ":ref:`c_escape<class_String_method_c_escape>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:74
+msgid ":ref:`c_unescape<class_String_method_c_unescape>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:76
+msgid ":ref:`capitalize<class_String_method_capitalize>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:78
+msgid ":ref:`casecmp_to<class_String_method_casecmp_to>`\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:80
+msgid ":ref:`chr<class_String_method_chr>`\\ (\\ code\\: :ref:`int<class_int>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_string.rst:82
+msgid ":ref:`contains<class_String_method_contains>`\\ (\\ what\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:84
+msgid ":ref:`containsn<class_String_method_containsn>`\\ (\\ what\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:86
+msgid ":ref:`count<class_String_method_count>`\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = 0, to\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:88
+msgid ":ref:`countn<class_String_method_countn>`\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = 0, to\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:90
+msgid ":ref:`dedent<class_String_method_dedent>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:92
+msgid ":ref:`ends_with<class_String_method_ends_with>`\\ (\\ text\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:94
+msgid ":ref:`erase<class_String_method_erase>`\\ (\\ position\\: :ref:`int<class_int>`, chars\\: :ref:`int<class_int>` = 1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:96
+msgid ":ref:`filecasecmp_to<class_String_method_filecasecmp_to>`\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:98
+msgid ":ref:`filenocasecmp_to<class_String_method_filenocasecmp_to>`\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:100
+msgid ":ref:`find<class_String_method_find>`\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:102
+msgid ":ref:`findn<class_String_method_findn>`\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:104
+msgid ":ref:`format<class_String_method_format>`\\ (\\ values\\: :ref:`Variant<class_Variant>`, placeholder\\: :ref:`String<class_String>` = \"{_}\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:106
+msgid ":ref:`get_base_dir<class_String_method_get_base_dir>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:108
+msgid ":ref:`get_basename<class_String_method_get_basename>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:110
+msgid ":ref:`get_extension<class_String_method_get_extension>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:112
+msgid ":ref:`get_file<class_String_method_get_file>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:114
+msgid ":ref:`get_slice<class_String_method_get_slice>`\\ (\\ delimiter\\: :ref:`String<class_String>`, slice\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:116
+msgid ":ref:`get_slice_count<class_String_method_get_slice_count>`\\ (\\ delimiter\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:118
+msgid ":ref:`get_slicec<class_String_method_get_slicec>`\\ (\\ delimiter\\: :ref:`int<class_int>`, slice\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:120
+msgid ":ref:`hash<class_String_method_hash>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:122
+#: ../../classes/class_string.rst:176
+#: ../../classes/class_string.rst:228
+#: ../../classes/class_string.rst:232
+#: ../../classes/class_string.rst:250
+#: ../../classes/class_string.rst:262
+#: ../../classes/class_string.rst:270
+#: ../../classes/class_string.rst:272
+#: ../../classes/class_string.rst:274
+#: ../../classes/class_string.rst:276
+msgid ":ref:`PackedByteArray<class_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:122
+msgid ":ref:`hex_decode<class_String_method_hex_decode>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:124
+msgid ":ref:`hex_to_int<class_String_method_hex_to_int>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:126
+msgid ":ref:`humanize_size<class_String_method_humanize_size>`\\ (\\ size\\: :ref:`int<class_int>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_string.rst:128
+msgid ":ref:`indent<class_String_method_indent>`\\ (\\ prefix\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:130
+msgid ":ref:`insert<class_String_method_insert>`\\ (\\ position\\: :ref:`int<class_int>`, what\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:132
+msgid ":ref:`is_absolute_path<class_String_method_is_absolute_path>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:134
+msgid ":ref:`is_empty<class_String_method_is_empty>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:136
+msgid ":ref:`is_relative_path<class_String_method_is_relative_path>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:138
+msgid ":ref:`is_subsequence_of<class_String_method_is_subsequence_of>`\\ (\\ text\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:140
+msgid ":ref:`is_subsequence_ofn<class_String_method_is_subsequence_ofn>`\\ (\\ text\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:142
+msgid ":ref:`is_valid_ascii_identifier<class_String_method_is_valid_ascii_identifier>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:144
+msgid ":ref:`is_valid_filename<class_String_method_is_valid_filename>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:146
+msgid ":ref:`is_valid_float<class_String_method_is_valid_float>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:148
+msgid ":ref:`is_valid_hex_number<class_String_method_is_valid_hex_number>`\\ (\\ with_prefix\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:150
+msgid ":ref:`is_valid_html_color<class_String_method_is_valid_html_color>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:152
+msgid ":ref:`is_valid_identifier<class_String_method_is_valid_identifier>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:154
+msgid ":ref:`is_valid_int<class_String_method_is_valid_int>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:156
+msgid ":ref:`is_valid_ip_address<class_String_method_is_valid_ip_address>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:158
+msgid ":ref:`is_valid_unicode_identifier<class_String_method_is_valid_unicode_identifier>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:160
+msgid ":ref:`join<class_String_method_join>`\\ (\\ parts\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:162
+msgid ":ref:`json_escape<class_String_method_json_escape>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:164
+msgid ":ref:`left<class_String_method_left>`\\ (\\ length\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:166
+msgid ":ref:`length<class_String_method_length>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:168
+msgid ":ref:`lpad<class_String_method_lpad>`\\ (\\ min_length\\: :ref:`int<class_int>`, character\\: :ref:`String<class_String>` = \" \"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:170
+msgid ":ref:`lstrip<class_String_method_lstrip>`\\ (\\ chars\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:172
+msgid ":ref:`match<class_String_method_match>`\\ (\\ expr\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:174
+msgid ":ref:`matchn<class_String_method_matchn>`\\ (\\ expr\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:176
+msgid ":ref:`md5_buffer<class_String_method_md5_buffer>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:178
+msgid ":ref:`md5_text<class_String_method_md5_text>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:180
+msgid ":ref:`naturalcasecmp_to<class_String_method_naturalcasecmp_to>`\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:182
+msgid ":ref:`naturalnocasecmp_to<class_String_method_naturalnocasecmp_to>`\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:184
+msgid ":ref:`nocasecmp_to<class_String_method_nocasecmp_to>`\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:186
+msgid ":ref:`num<class_String_method_num>`\\ (\\ number\\: :ref:`float<class_float>`, decimals\\: :ref:`int<class_int>` = -1\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_string.rst:188
+msgid ":ref:`num_int64<class_String_method_num_int64>`\\ (\\ number\\: :ref:`int<class_int>`, base\\: :ref:`int<class_int>` = 10, capitalize_hex\\: :ref:`bool<class_bool>` = false\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_string.rst:190
+msgid ":ref:`num_scientific<class_String_method_num_scientific>`\\ (\\ number\\: :ref:`float<class_float>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_string.rst:192
+msgid ":ref:`num_uint64<class_String_method_num_uint64>`\\ (\\ number\\: :ref:`int<class_int>`, base\\: :ref:`int<class_int>` = 10, capitalize_hex\\: :ref:`bool<class_bool>` = false\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_string.rst:194
+msgid ":ref:`pad_decimals<class_String_method_pad_decimals>`\\ (\\ digits\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:196
+msgid ":ref:`pad_zeros<class_String_method_pad_zeros>`\\ (\\ digits\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:198
+msgid ":ref:`path_join<class_String_method_path_join>`\\ (\\ path\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:200
+msgid ":ref:`remove_char<class_String_method_remove_char>`\\ (\\ what\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:202
+msgid ":ref:`remove_chars<class_String_method_remove_chars>`\\ (\\ chars\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:204
+msgid ":ref:`repeat<class_String_method_repeat>`\\ (\\ count\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:206
+msgid ":ref:`replace<class_String_method_replace>`\\ (\\ what\\: :ref:`String<class_String>`, forwhat\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:208
+msgid ":ref:`replace_char<class_String_method_replace_char>`\\ (\\ key\\: :ref:`int<class_int>`, with\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:210
+msgid ":ref:`replace_chars<class_String_method_replace_chars>`\\ (\\ keys\\: :ref:`String<class_String>`, with\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:212
+msgid ":ref:`replacen<class_String_method_replacen>`\\ (\\ what\\: :ref:`String<class_String>`, forwhat\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:214
+msgid ":ref:`reverse<class_String_method_reverse>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:216
+msgid ":ref:`rfind<class_String_method_rfind>`\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:218
+msgid ":ref:`rfindn<class_String_method_rfindn>`\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:220
+msgid ":ref:`right<class_String_method_right>`\\ (\\ length\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:222
+msgid ":ref:`rpad<class_String_method_rpad>`\\ (\\ min_length\\: :ref:`int<class_int>`, character\\: :ref:`String<class_String>` = \" \"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:224
+msgid ":ref:`rsplit<class_String_method_rsplit>`\\ (\\ delimiter\\: :ref:`String<class_String>` = \"\", allow_empty\\: :ref:`bool<class_bool>` = true, maxsplit\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:226
+msgid ":ref:`rstrip<class_String_method_rstrip>`\\ (\\ chars\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:228
+msgid ":ref:`sha1_buffer<class_String_method_sha1_buffer>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:230
+msgid ":ref:`sha1_text<class_String_method_sha1_text>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:232
+msgid ":ref:`sha256_buffer<class_String_method_sha256_buffer>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:234
+msgid ":ref:`sha256_text<class_String_method_sha256_text>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:236
+#: ../../classes/class_string.rst:254
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:236
+msgid ":ref:`similarity<class_String_method_similarity>`\\ (\\ text\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:238
+msgid ":ref:`simplify_path<class_String_method_simplify_path>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:240
+msgid ":ref:`split<class_String_method_split>`\\ (\\ delimiter\\: :ref:`String<class_String>` = \"\", allow_empty\\: :ref:`bool<class_bool>` = true, maxsplit\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:242
+msgid ":ref:`PackedFloat64Array<class_PackedFloat64Array>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:242
+msgid ":ref:`split_floats<class_String_method_split_floats>`\\ (\\ delimiter\\: :ref:`String<class_String>`, allow_empty\\: :ref:`bool<class_bool>` = true\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:244
+msgid ":ref:`strip_edges<class_String_method_strip_edges>`\\ (\\ left\\: :ref:`bool<class_bool>` = true, right\\: :ref:`bool<class_bool>` = true\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:246
+msgid ":ref:`strip_escapes<class_String_method_strip_escapes>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:248
+msgid ":ref:`substr<class_String_method_substr>`\\ (\\ from\\: :ref:`int<class_int>`, len\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:250
+msgid ":ref:`to_ascii_buffer<class_String_method_to_ascii_buffer>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:252
+msgid ":ref:`to_camel_case<class_String_method_to_camel_case>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:254
+msgid ":ref:`to_float<class_String_method_to_float>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:256
+msgid ":ref:`to_int<class_String_method_to_int>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:258
+msgid ":ref:`to_kebab_case<class_String_method_to_kebab_case>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:260
+msgid ":ref:`to_lower<class_String_method_to_lower>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:262
+msgid ":ref:`to_multibyte_char_buffer<class_String_method_to_multibyte_char_buffer>`\\ (\\ encoding\\: :ref:`String<class_String>` = \"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:264
+msgid ":ref:`to_pascal_case<class_String_method_to_pascal_case>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:266
+msgid ":ref:`to_snake_case<class_String_method_to_snake_case>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:268
+msgid ":ref:`to_upper<class_String_method_to_upper>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:270
+msgid ":ref:`to_utf8_buffer<class_String_method_to_utf8_buffer>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:272
+msgid ":ref:`to_utf16_buffer<class_String_method_to_utf16_buffer>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:274
+msgid ":ref:`to_utf32_buffer<class_String_method_to_utf32_buffer>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:276
+msgid ":ref:`to_wchar_buffer<class_String_method_to_wchar_buffer>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:278
+msgid ":ref:`trim_prefix<class_String_method_trim_prefix>`\\ (\\ prefix\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:280
+msgid ":ref:`trim_suffix<class_String_method_trim_suffix>`\\ (\\ suffix\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:282
+msgid ":ref:`unicode_at<class_String_method_unicode_at>`\\ (\\ at\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:284
+msgid ":ref:`uri_decode<class_String_method_uri_decode>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:286
+msgid ":ref:`uri_encode<class_String_method_uri_encode>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:288
+msgid ":ref:`uri_file_decode<class_String_method_uri_file_decode>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:290
+msgid ":ref:`validate_filename<class_String_method_validate_filename>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:292
+msgid ":ref:`validate_node_name<class_String_method_validate_node_name>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:294
+msgid ":ref:`xml_escape<class_String_method_xml_escape>`\\ (\\ escape_quotes\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:296
+msgid ":ref:`xml_unescape<class_String_method_xml_unescape>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_string.rst:302
+msgid "Operators"
+msgstr ""
+
+#: ../../classes/class_string.rst:308
+msgid ":ref:`operator !=<class_String_operator_neq_String>`\\ (\\ right\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:310
+msgid ":ref:`operator !=<class_String_operator_neq_StringName>`\\ (\\ right\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:312
+msgid ":ref:`operator %<class_String_operator_mod_Variant>`\\ (\\ right\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:314
+msgid ":ref:`operator +<class_String_operator_sum_String>`\\ (\\ right\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:316
+msgid ":ref:`operator +<class_String_operator_sum_StringName>`\\ (\\ right\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:318
+msgid ":ref:`operator \\<<class_String_operator_lt_String>`\\ (\\ right\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:320
+msgid ":ref:`operator \\<=<class_String_operator_lte_String>`\\ (\\ right\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:322
+msgid ":ref:`operator ==<class_String_operator_eq_String>`\\ (\\ right\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:324
+msgid ":ref:`operator ==<class_String_operator_eq_StringName>`\\ (\\ right\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:326
+msgid ":ref:`operator ><class_String_operator_gt_String>`\\ (\\ right\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:328
+msgid ":ref:`operator >=<class_String_operator_gte_String>`\\ (\\ right\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:330
+msgid ":ref:`operator []<class_String_operator_idx_int>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:340
+msgid "Constructor Descriptions"
+msgstr ""
+
+#: ../../classes/class_string.rst:346
+msgid ":ref:`String<class_String>` **String**\\ (\\ ) :ref:`🔗<class_String_constructor_String>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:348
+msgid "Constructs an empty **String** (``\"\"``)."
+msgstr ""
+
+#: ../../classes/class_string.rst:356
+msgid ":ref:`String<class_String>` **String**\\ (\\ from\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:358
+msgid "Constructs a **String** as a copy of the given **String**."
+msgstr ""
+
+#: ../../classes/class_string.rst:366
+msgid ":ref:`String<class_String>` **String**\\ (\\ from\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:368
+msgid "Constructs a new **String** from the given :ref:`NodePath<class_NodePath>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:376
+msgid ":ref:`String<class_String>` **String**\\ (\\ from\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_string.rst:378
+msgid "Constructs a new **String** from the given :ref:`StringName<class_StringName>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:387
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_string.rst:393
+msgid ":ref:`bool<class_bool>` **begins_with**\\ (\\ text\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_begins_with>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:395
+msgid "Returns ``true`` if the string begins with the given ``text``. See also :ref:`ends_with()<class_String_method_ends_with>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:405
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **bigrams**\\ (\\ ) |const| :ref:`🔗<class_String_method_bigrams>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:407
+msgid "Returns an array containing the bigrams (pairs of consecutive characters) of this string."
+msgstr ""
+
+#: ../../classes/class_string.rst:421
+msgid ":ref:`int<class_int>` **bin_to_int**\\ (\\ ) |const| :ref:`🔗<class_String_method_bin_to_int>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:423
+msgid "Converts the string representing a binary number into an :ref:`int<class_int>`. The string may optionally be prefixed with ``\"0b\"``, and an additional ``-`` prefix for negative numbers."
+msgstr ""
+
+#: ../../classes/class_string.rst:450
+msgid ":ref:`String<class_String>` **c_escape**\\ (\\ ) |const| :ref:`🔗<class_String_method_c_escape>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:452
+msgid "Returns a copy of the string with special characters escaped using the C language standard."
+msgstr ""
+
+#: ../../classes/class_string.rst:462
+msgid ":ref:`String<class_String>` **c_unescape**\\ (\\ ) |const| :ref:`🔗<class_String_method_c_unescape>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:464
+msgid "Returns a copy of the string with escaped characters replaced by their meanings. Supported escape sequences are ``\\'``, ``\\\"``, ``\\\\``, ``\\a``, ``\\b``, ``\\f``, ``\\n``, ``\\r``, ``\\t``, ``\\v``."
+msgstr ""
+
+#: ../../classes/class_string.rst:466
+msgid "\\ **Note:** Unlike the GDScript parser, this method doesn't support the ``\\uXXXX`` escape sequence."
+msgstr ""
+
+#: ../../classes/class_string.rst:476
+msgid ":ref:`String<class_String>` **capitalize**\\ (\\ ) |const| :ref:`🔗<class_String_method_capitalize>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:478
+msgid "Returns a copy of the string with changed appearance. Replaces underscores (``_``) and hyphens (``-``) with spaces, adds spaces before uppercase letters in the middle of a word, converts all letters to lowercase, then converts the first one and each one following a space to uppercase."
+msgstr ""
+
+#: ../../classes/class_string.rst:507
+msgid ":ref:`int<class_int>` **casecmp_to**\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_casecmp_to>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:509
+msgid "Performs a case-sensitive comparison to another string. Returns ``-1`` if less than, ``1`` if greater than, or ``0`` if equal. \"Less than\" and \"greater than\" are determined by the `Unicode code points <https://en.wikipedia.org/wiki/List_of_Unicode_characters>`__ of each string, which roughly matches the alphabetical order."
+msgstr ""
+
+#: ../../classes/class_string.rst:511
+#: ../../classes/class_string.rst:1400
+#: ../../classes/class_string.rst:1418
+#: ../../classes/class_string.rst:1434
+msgid "If the character comparison reaches the end of one string, but the other string contains more characters, then it will use length as the deciding factor: ``1`` will be returned if this string is longer than the ``to`` string, or ``-1`` if shorter. Note that the length of empty strings is always ``0``."
+msgstr ""
+
+#: ../../classes/class_string.rst:513
+msgid "To get a :ref:`bool<class_bool>` result from a string comparison, use the ``==`` operator instead. See also :ref:`nocasecmp_to()<class_String_method_nocasecmp_to>`, :ref:`filecasecmp_to()<class_String_method_filecasecmp_to>`, and :ref:`naturalcasecmp_to()<class_String_method_naturalcasecmp_to>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:523
+msgid ":ref:`String<class_String>` **chr**\\ (\\ code\\: :ref:`int<class_int>`\\ ) |static| :ref:`🔗<class_String_method_chr>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:525
+msgid "Returns a single Unicode character from the integer ``code``. You may use `unicodelookup.com <https://unicodelookup.com/>`__ or `unicode.org <https://www.unicode.org/charts/>`__ as points of reference."
+msgstr ""
+
+#: ../../classes/class_string.rst:532
+msgid "See also :ref:`unicode_at()<class_String_method_unicode_at>`, :ref:`@GDScript.char()<class_@GDScript_method_char>`, and :ref:`@GDScript.ord()<class_@GDScript_method_ord>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:542
+msgid ":ref:`bool<class_bool>` **contains**\\ (\\ what\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_contains>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:544
+msgid "Returns ``true`` if the string contains ``what``. In GDScript, this corresponds to the ``in`` operator."
+msgstr ""
+
+#: ../../classes/class_string.rst:562
+msgid "If you need to know where ``what`` is within the string, use :ref:`find()<class_String_method_find>`. See also :ref:`containsn()<class_String_method_containsn>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:572
+msgid ":ref:`bool<class_bool>` **containsn**\\ (\\ what\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_containsn>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:574
+msgid "Returns ``true`` if the string contains ``what``, **ignoring case**."
+msgstr ""
+
+#: ../../classes/class_string.rst:576
+msgid "If you need to know where ``what`` is within the string, use :ref:`findn()<class_String_method_findn>`. See also :ref:`contains()<class_String_method_contains>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:586
+msgid ":ref:`int<class_int>` **count**\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = 0, to\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_String_method_count>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:588
+msgid "Returns the number of occurrences of the substring ``what`` between ``from`` and ``to`` positions. If ``to`` is 0, the search continues until the end of the string."
+msgstr ""
+
+#: ../../classes/class_string.rst:598
+msgid ":ref:`int<class_int>` **countn**\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = 0, to\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_String_method_countn>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:600
+msgid "Returns the number of occurrences of the substring ``what`` between ``from`` and ``to`` positions, **ignoring case**. If ``to`` is 0, the search continues until the end of the string."
+msgstr ""
+
+#: ../../classes/class_string.rst:610
+msgid ":ref:`String<class_String>` **dedent**\\ (\\ ) |const| :ref:`🔗<class_String_method_dedent>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:612
+msgid "Returns a copy of the string with indentation (leading tabs and spaces) removed. See also :ref:`indent()<class_String_method_indent>` to add indentation."
+msgstr ""
+
+#: ../../classes/class_string.rst:622
+msgid ":ref:`bool<class_bool>` **ends_with**\\ (\\ text\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_ends_with>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:624
+msgid "Returns ``true`` if the string ends with the given ``text``. See also :ref:`begins_with()<class_String_method_begins_with>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:634
+msgid ":ref:`String<class_String>` **erase**\\ (\\ position\\: :ref:`int<class_int>`, chars\\: :ref:`int<class_int>` = 1\\ ) |const| :ref:`🔗<class_String_method_erase>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:636
+msgid "Returns a string with ``chars`` characters erased starting from ``position``. If ``chars`` goes beyond the string's length given the specified ``position``, fewer characters will be erased from the returned string. Returns an empty string if either ``position`` or ``chars`` is negative. Returns the original string unmodified if ``chars`` is ``0``."
+msgstr ""
+
+#: ../../classes/class_string.rst:646
+msgid ":ref:`int<class_int>` **filecasecmp_to**\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_filecasecmp_to>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:648
+msgid "Like :ref:`naturalcasecmp_to()<class_String_method_naturalcasecmp_to>` but prioritizes strings that begin with periods (``.``) and underscores (``_``) before any other character. Useful when sorting folders or file names."
+msgstr ""
+
+#: ../../classes/class_string.rst:650
+msgid "To get a :ref:`bool<class_bool>` result from a string comparison, use the ``==`` operator instead. See also :ref:`filenocasecmp_to()<class_String_method_filenocasecmp_to>`, :ref:`naturalcasecmp_to()<class_String_method_naturalcasecmp_to>`, and :ref:`casecmp_to()<class_String_method_casecmp_to>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:660
+msgid ":ref:`int<class_int>` **filenocasecmp_to**\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_filenocasecmp_to>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:662
+msgid "Like :ref:`naturalnocasecmp_to()<class_String_method_naturalnocasecmp_to>` but prioritizes strings that begin with periods (``.``) and underscores (``_``) before any other character. Useful when sorting folders or file names."
+msgstr ""
+
+#: ../../classes/class_string.rst:664
+msgid "To get a :ref:`bool<class_bool>` result from a string comparison, use the ``==`` operator instead. See also :ref:`filecasecmp_to()<class_String_method_filecasecmp_to>`, :ref:`naturalnocasecmp_to()<class_String_method_naturalnocasecmp_to>`, and :ref:`nocasecmp_to()<class_String_method_nocasecmp_to>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:674
+msgid ":ref:`int<class_int>` **find**\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_String_method_find>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:676
+msgid "Returns the index of the **first** occurrence of ``what`` in this string, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the end of the string."
+msgstr ""
+
+#: ../../classes/class_string.rst:699
+msgid "\\ **Note:** If you just want to know whether the string contains ``what``, use :ref:`contains()<class_String_method_contains>`. In GDScript, you may also use the ``in`` operator."
+msgstr ""
+
+#: ../../classes/class_string.rst:701
+#: ../../classes/class_string.rst:1679
+msgid "\\ **Note:** A negative value of ``from`` is converted to a starting index by counting back from the last possible index with enough space to find ``what``."
+msgstr ""
+
+#: ../../classes/class_string.rst:711
+msgid ":ref:`int<class_int>` **findn**\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_String_method_findn>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:713
+msgid "Returns the index of the **first** **case-insensitive** occurrence of ``what`` in this string, or ``-1`` if there are none. The starting search index can be specified with ``from``, continuing to the end of the string."
+msgstr ""
+
+#: ../../classes/class_string.rst:723
+msgid ":ref:`String<class_String>` **format**\\ (\\ values\\: :ref:`Variant<class_Variant>`, placeholder\\: :ref:`String<class_String>` = \"{_}\"\\ ) |const| :ref:`🔗<class_String_method_format>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:725
+msgid "Formats the string by replacing all occurrences of ``placeholder`` with the elements of ``values``."
+msgstr ""
+
+#: ../../classes/class_string.rst:727
+msgid "\\ ``values`` can be a :ref:`Dictionary<class_Dictionary>`, an :ref:`Array<class_Array>`, or an :ref:`Object<class_Object>`. Any underscores in ``placeholder`` will be replaced with the corresponding keys in advance. Array elements use their index as keys."
+msgstr ""
+
+#: ../../classes/class_string.rst:738
+msgid "Some additional handling is performed when ``values`` is an :ref:`Array<class_Array>`. If ``placeholder`` does not contain an underscore, the elements of the ``values`` array will be used to replace one occurrence of the placeholder in order; If an element of ``values`` is another 2-element array, it'll be interpreted as a key-value pair."
+msgstr ""
+
+#: ../../classes/class_string.rst:746
+msgid "When passing an :ref:`Object<class_Object>`, the property names from :ref:`Object.get_property_list()<class_Object_method_get_property_list>` are used as keys."
+msgstr ""
+
+#: ../../classes/class_string.rst:754
+msgid "See also the :doc:`GDScript format string <../tutorials/scripting/gdscript/gdscript_format_string>` tutorial."
+msgstr ""
+
+#: ../../classes/class_string.rst:756
+msgid "\\ **Note:** Each replacement is done sequentially for each element of ``values``, **not** all at once. This means that if any element is inserted and it contains another placeholder, it may be changed by the next replacement. While this can be very useful, it often causes unexpected results. If not necessary, make sure ``values``'s elements do not contain placeholders."
+msgstr ""
+
+#: ../../classes/class_string.rst:765
+msgid "\\ **Note:** In C#, it's recommended to `interpolate strings with \"$\" <https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated>`__, instead."
+msgstr ""
+
+#: ../../classes/class_string.rst:775
+msgid ":ref:`String<class_String>` **get_base_dir**\\ (\\ ) |const| :ref:`🔗<class_String_method_get_base_dir>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:777
+msgid "If the string is a valid file path, returns the base directory name."
+msgstr ""
+
+#: ../../classes/class_string.rst:791
+msgid ":ref:`String<class_String>` **get_basename**\\ (\\ ) |const| :ref:`🔗<class_String_method_get_basename>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:793
+msgid "If the string is a valid file path, returns the full file path, without the extension."
+msgstr ""
+
+#: ../../classes/class_string.rst:807
+msgid ":ref:`String<class_String>` **get_extension**\\ (\\ ) |const| :ref:`🔗<class_String_method_get_extension>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:809
+msgid "If the string is a valid file name or path, returns the file extension without the leading period (``.``). Otherwise, returns an empty string."
+msgstr ""
+
+#: ../../classes/class_string.rst:831
+msgid ":ref:`String<class_String>` **get_file**\\ (\\ ) |const| :ref:`🔗<class_String_method_get_file>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:833
+msgid "If the string is a valid file path, returns the file name, including the extension."
+msgstr ""
+
+#: ../../classes/class_string.rst:847
+msgid ":ref:`String<class_String>` **get_slice**\\ (\\ delimiter\\: :ref:`String<class_String>`, slice\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_String_method_get_slice>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:849
+msgid "Splits the string using a ``delimiter`` and returns the substring at index ``slice``. Returns the original string if ``delimiter`` does not occur in the string. Returns an empty string if the ``slice`` does not exist."
+msgstr ""
+
+#: ../../classes/class_string.rst:851
+#: ../../classes/class_string.rst:888
+msgid "This is faster than :ref:`split()<class_String_method_split>`, if you only need one or two substrings."
+msgstr ""
+
+#: ../../classes/class_string.rst:865
+msgid ":ref:`int<class_int>` **get_slice_count**\\ (\\ delimiter\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_get_slice_count>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:867
+msgid "Returns the total number of slices when the string is split with the given ``delimiter`` (see :ref:`split()<class_String_method_split>`)."
+msgstr ""
+
+#: ../../classes/class_string.rst:869
+msgid "Use :ref:`get_slice()<class_String_method_get_slice>` to extract a specific slice."
+msgstr ""
+
+#: ../../classes/class_string.rst:884
+msgid ":ref:`String<class_String>` **get_slicec**\\ (\\ delimiter\\: :ref:`int<class_int>`, slice\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_String_method_get_slicec>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:886
+msgid "Splits the string using a Unicode character with code ``delimiter`` and returns the substring at index ``slice``. Returns an empty string if the ``slice`` does not exist."
+msgstr ""
+
+#: ../../classes/class_string.rst:890
+msgid "This is a Unicode version of :ref:`get_slice()<class_String_method_get_slice>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:900
+msgid ":ref:`int<class_int>` **hash**\\ (\\ ) |const| :ref:`🔗<class_String_method_hash>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:902
+msgid "Returns the 32-bit hash value representing the string's contents."
+msgstr ""
+
+#: ../../classes/class_string.rst:904
+msgid "\\ **Note:** Strings with equal hash values are *not* guaranteed to be the same, as a result of hash collisions. On the contrary, strings with different hash values are guaranteed to be different."
+msgstr ""
+
+#: ../../classes/class_string.rst:914
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **hex_decode**\\ (\\ ) |const| :ref:`🔗<class_String_method_hex_decode>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:916
+msgid "Decodes a hexadecimal string as a :ref:`PackedByteArray<class_PackedByteArray>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:943
+msgid ":ref:`int<class_int>` **hex_to_int**\\ (\\ ) |const| :ref:`🔗<class_String_method_hex_to_int>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:945
+msgid "Converts the string representing a hexadecimal number into an :ref:`int<class_int>`. The string may be optionally prefixed with ``\"0x\"``, and an additional ``-`` prefix for negative numbers."
+msgstr ""
+
+#: ../../classes/class_string.rst:970
+msgid ":ref:`String<class_String>` **humanize_size**\\ (\\ size\\: :ref:`int<class_int>`\\ ) |static| :ref:`🔗<class_String_method_humanize_size>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:972
+msgid "Converts ``size`` which represents a number of bytes into a human-readable form."
+msgstr ""
+
+#: ../../classes/class_string.rst:974
+msgid "The result is in `IEC prefix format <https://en.wikipedia.org/wiki/Binary_prefix#IEC_prefixes>`__, which may end in either ``\"B\"``, ``\"KiB\"``, ``\"MiB\"``, ``\"GiB\"``, ``\"TiB\"``, ``\"PiB\"``, or ``\"EiB\"``."
+msgstr ""
+
+#: ../../classes/class_string.rst:984
+msgid ":ref:`String<class_String>` **indent**\\ (\\ prefix\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_indent>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:986
+msgid "Indents every line of the string with the given ``prefix``. Empty lines are not indented. See also :ref:`dedent()<class_String_method_dedent>` to remove indentation."
+msgstr ""
+
+#: ../../classes/class_string.rst:988
+msgid "For example, the string can be indented with two tabulations using ``\"\\t\\t\"``, or four spaces using ``\"    \"``."
+msgstr ""
+
+#: ../../classes/class_string.rst:998
+msgid ":ref:`String<class_String>` **insert**\\ (\\ position\\: :ref:`int<class_int>`, what\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_insert>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1000
+msgid "Inserts ``what`` at the given ``position`` in the string."
+msgstr ""
+
+#: ../../classes/class_string.rst:1010
+msgid ":ref:`bool<class_bool>` **is_absolute_path**\\ (\\ ) |const| :ref:`🔗<class_String_method_is_absolute_path>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1012
+msgid "Returns ``true`` if the string is a path to a file or directory, and its starting point is explicitly defined. This method is the opposite of :ref:`is_relative_path()<class_String_method_is_relative_path>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1014
+msgid "This includes all paths starting with ``\"res://\"``, ``\"user://\"``, ``\"C:\\\"``, ``\"/\"``, etc."
+msgstr ""
+
+#: ../../classes/class_string.rst:1024
+msgid ":ref:`bool<class_bool>` **is_empty**\\ (\\ ) |const| :ref:`🔗<class_String_method_is_empty>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1026
+msgid "Returns ``true`` if the string's length is ``0`` (``\"\"``). See also :ref:`length()<class_String_method_length>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1036
+msgid ":ref:`bool<class_bool>` **is_relative_path**\\ (\\ ) |const| :ref:`🔗<class_String_method_is_relative_path>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1038
+msgid "Returns ``true`` if the string is a path, and its starting point is dependent on context. The path could begin from the current directory, or the current :ref:`Node<class_Node>` (if the string is derived from a :ref:`NodePath<class_NodePath>`), and may sometimes be prefixed with ``\"./\"``. This method is the opposite of :ref:`is_absolute_path()<class_String_method_is_absolute_path>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1048
+msgid ":ref:`bool<class_bool>` **is_subsequence_of**\\ (\\ text\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_is_subsequence_of>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1050
+msgid "Returns ``true`` if all characters of this string can be found in ``text`` in their original order. This is not the same as :ref:`contains()<class_String_method_contains>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1069
+msgid ":ref:`bool<class_bool>` **is_subsequence_ofn**\\ (\\ text\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_is_subsequence_ofn>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1071
+msgid "Returns ``true`` if all characters of this string can be found in ``text`` in their original order, **ignoring case**. This is not the same as :ref:`containsn()<class_String_method_containsn>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1081
+msgid ":ref:`bool<class_bool>` **is_valid_ascii_identifier**\\ (\\ ) |const| :ref:`🔗<class_String_method_is_valid_ascii_identifier>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1083
+msgid "Returns ``true`` if this string is a valid ASCII identifier. A valid ASCII identifier may contain only letters, digits, and underscores (``_``), and the first character may not be a digit."
+msgstr ""
+
+#: ../../classes/class_string.rst:1092
+msgid "See also :ref:`is_valid_unicode_identifier()<class_String_method_is_valid_unicode_identifier>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1102
+msgid ":ref:`bool<class_bool>` **is_valid_filename**\\ (\\ ) |const| :ref:`🔗<class_String_method_is_valid_filename>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1104
+msgid "Returns ``true`` if this string is a valid file name. A valid file name cannot be empty, begin or end with space characters, or contain characters that are not allowed (``:`` ``/`` ``\\`` ``?`` ``*`` ``\"`` ``|`` ``%`` ``<`` ``>``)."
+msgstr ""
+
+#: ../../classes/class_string.rst:1114
+msgid ":ref:`bool<class_bool>` **is_valid_float**\\ (\\ ) |const| :ref:`🔗<class_String_method_is_valid_float>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1116
+msgid "Returns ``true`` if this string represents a valid floating-point number. A valid float may contain only digits, one decimal point (``.``), and the exponent letter (``e``). It may also be prefixed with a positive (``+``) or negative (``-``) sign. Any valid integer is also a valid float (see :ref:`is_valid_int()<class_String_method_is_valid_int>`). See also :ref:`to_float()<class_String_method_to_float>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1133
+msgid ":ref:`bool<class_bool>` **is_valid_hex_number**\\ (\\ with_prefix\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_String_method_is_valid_hex_number>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1135
+msgid "Returns ``true`` if this string is a valid hexadecimal number. A valid hexadecimal number only contains digits or letters ``A`` to ``F`` (either uppercase or lowercase), and may be prefixed with a positive (``+``) or negative (``-``) sign."
+msgstr ""
+
+#: ../../classes/class_string.rst:1137
+msgid "If ``with_prefix`` is ``true``, the hexadecimal number needs to prefixed by ``\"0x\"`` to be considered valid."
+msgstr ""
+
+#: ../../classes/class_string.rst:1155
+msgid ":ref:`bool<class_bool>` **is_valid_html_color**\\ (\\ ) |const| :ref:`🔗<class_String_method_is_valid_html_color>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1157
+msgid "Returns ``true`` if this string is a valid color in hexadecimal HTML notation. The string must be a hexadecimal value (see :ref:`is_valid_hex_number()<class_String_method_is_valid_hex_number>`) of either 3, 4, 6 or 8 digits, and may be prefixed by a hash sign (``#``). Other HTML notations for colors, such as names or ``hsl()``, are not considered valid. See also :ref:`Color.html()<class_Color_method_html>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1167
+msgid ":ref:`bool<class_bool>` **is_valid_identifier**\\ (\\ ) |const| :ref:`🔗<class_String_method_is_valid_identifier>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1169
+msgid "**Deprecated:** Use :ref:`is_valid_ascii_identifier()<class_String_method_is_valid_ascii_identifier>` instead."
+msgstr ""
+
+#: ../../classes/class_string.rst:1171
+msgid "Returns ``true`` if this string is a valid identifier. A valid identifier may contain only letters, digits and underscores (``_``), and the first character may not be a digit."
+msgstr ""
+
+#: ../../classes/class_string.rst:1188
+msgid ":ref:`bool<class_bool>` **is_valid_int**\\ (\\ ) |const| :ref:`🔗<class_String_method_is_valid_int>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1190
+msgid "Returns ``true`` if this string represents a valid integer. A valid integer only contains digits, and may be prefixed with a positive (``+``) or negative (``-``) sign. See also :ref:`to_int()<class_String_method_to_int>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1208
+msgid ":ref:`bool<class_bool>` **is_valid_ip_address**\\ (\\ ) |const| :ref:`🔗<class_String_method_is_valid_ip_address>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1210
+msgid "Returns ``true`` if this string represents a well-formatted IPv4 or IPv6 address. This method considers `reserved IP addresses <https://en.wikipedia.org/wiki/Reserved_IP_addresses>`__ such as ``\"0.0.0.0\"`` and ``\"ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff\"`` as valid."
+msgstr ""
+
+#: ../../classes/class_string.rst:1220
+msgid ":ref:`bool<class_bool>` **is_valid_unicode_identifier**\\ (\\ ) |const| :ref:`🔗<class_String_method_is_valid_unicode_identifier>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1222
+msgid "Returns ``true`` if this string is a valid Unicode identifier."
+msgstr ""
+
+#: ../../classes/class_string.rst:1224
+msgid "A valid Unicode identifier must begin with a Unicode character of class ``XID_Start`` or ``\"_\"``, and may contain Unicode characters of class ``XID_Continue`` in the other positions."
+msgstr ""
+
+#: ../../classes/class_string.rst:1235
+msgid "See also :ref:`is_valid_ascii_identifier()<class_String_method_is_valid_ascii_identifier>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1237
+msgid "\\ **Note:** This method checks identifiers the same way as GDScript. See :ref:`TextServer.is_valid_identifier()<class_TextServer_method_is_valid_identifier>` for more advanced checks."
+msgstr ""
+
+#: ../../classes/class_string.rst:1247
+msgid ":ref:`String<class_String>` **join**\\ (\\ parts\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ ) |const| :ref:`🔗<class_String_method_join>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1249
+msgid "Returns the concatenation of ``parts``' elements, with each element separated by the string calling this method. This method is the opposite of :ref:`split()<class_String_method_split>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1279
+msgid ":ref:`String<class_String>` **json_escape**\\ (\\ ) |const| :ref:`🔗<class_String_method_json_escape>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1281
+msgid "Returns a copy of the string with special characters escaped using the JSON standard. Because it closely matches the C standard, it is possible to use :ref:`c_unescape()<class_String_method_c_unescape>` to unescape the string, if necessary."
+msgstr ""
+
+#: ../../classes/class_string.rst:1291
+msgid ":ref:`String<class_String>` **left**\\ (\\ length\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_String_method_left>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1293
+msgid "Returns the first ``length`` characters from the beginning of the string. If ``length`` is negative, strips the last ``length`` characters from the string's end."
+msgstr ""
+
+#: ../../classes/class_string.rst:1308
+msgid ":ref:`int<class_int>` **length**\\ (\\ ) |const| :ref:`🔗<class_String_method_length>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1310
+msgid "Returns the number of characters in the string. Empty strings (``\"\"``) always return ``0``. See also :ref:`is_empty()<class_String_method_is_empty>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1320
+msgid ":ref:`String<class_String>` **lpad**\\ (\\ min_length\\: :ref:`int<class_int>`, character\\: :ref:`String<class_String>` = \" \"\\ ) |const| :ref:`🔗<class_String_method_lpad>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1322
+msgid "Formats the string to be at least ``min_length`` long by adding ``character``\\ s to the left of the string, if necessary. See also :ref:`rpad()<class_String_method_rpad>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1332
+msgid ":ref:`String<class_String>` **lstrip**\\ (\\ chars\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_lstrip>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1334
+msgid "Removes a set of characters defined in ``chars`` from the string's beginning. See also :ref:`rstrip()<class_String_method_rstrip>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1336
+msgid "\\ **Note:** ``chars`` is not a prefix. Use :ref:`trim_prefix()<class_String_method_trim_prefix>` to remove a single prefix, rather than a set of characters."
+msgstr ""
+
+#: ../../classes/class_string.rst:1346
+msgid ":ref:`bool<class_bool>` **match**\\ (\\ expr\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_match>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1348
+msgid "Does a simple expression match (also called \"glob\" or \"globbing\"), where ``*`` matches zero or more arbitrary characters and ``?`` matches any single character except a period (``.``). An empty string or empty expression always evaluates to ``false``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1358
+msgid ":ref:`bool<class_bool>` **matchn**\\ (\\ expr\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_matchn>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1360
+msgid "Does a simple **case-insensitive** expression match, where ``*`` matches zero or more arbitrary characters and ``?`` matches any single character except a period (``.``). An empty string or empty expression always evaluates to ``false``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1370
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **md5_buffer**\\ (\\ ) |const| :ref:`🔗<class_String_method_md5_buffer>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1372
+msgid "Returns the `MD5 hash <https://en.wikipedia.org/wiki/MD5>`__ of the string as a :ref:`PackedByteArray<class_PackedByteArray>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1382
+msgid ":ref:`String<class_String>` **md5_text**\\ (\\ ) |const| :ref:`🔗<class_String_method_md5_text>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1384
+msgid "Returns the `MD5 hash <https://en.wikipedia.org/wiki/MD5>`__ of the string as another **String**."
+msgstr ""
+
+#: ../../classes/class_string.rst:1394
+msgid ":ref:`int<class_int>` **naturalcasecmp_to**\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_naturalcasecmp_to>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1396
+msgid "Performs a **case-sensitive**, *natural order* comparison to another string. Returns ``-1`` if less than, ``1`` if greater than, or ``0`` if equal. \"Less than\" or \"greater than\" are determined by the `Unicode code points <https://en.wikipedia.org/wiki/List_of_Unicode_characters>`__ of each string, which roughly matches the alphabetical order."
+msgstr ""
+
+#: ../../classes/class_string.rst:1398
+#: ../../classes/class_string.rst:1416
+msgid "When used for sorting, natural order comparison orders sequences of numbers by the combined value of each digit as is often expected, instead of the single digit's value. A sorted sequence of numbered strings will be ``[\"1\", \"2\", \"3\", ...]``, not ``[\"1\", \"10\", \"2\", \"3\", ...]``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1402
+msgid "To get a :ref:`bool<class_bool>` result from a string comparison, use the ``==`` operator instead. See also :ref:`naturalnocasecmp_to()<class_String_method_naturalnocasecmp_to>`, :ref:`filecasecmp_to()<class_String_method_filecasecmp_to>`, and :ref:`nocasecmp_to()<class_String_method_nocasecmp_to>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1412
+msgid ":ref:`int<class_int>` **naturalnocasecmp_to**\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_naturalnocasecmp_to>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1414
+msgid "Performs a **case-insensitive**, *natural order* comparison to another string. Returns ``-1`` if less than, ``1`` if greater than, or ``0`` if equal. \"Less than\" or \"greater than\" are determined by the `Unicode code points <https://en.wikipedia.org/wiki/List_of_Unicode_characters>`__ of each string, which roughly matches the alphabetical order. Internally, lowercase characters are converted to uppercase for the comparison."
+msgstr ""
+
+#: ../../classes/class_string.rst:1420
+msgid "To get a :ref:`bool<class_bool>` result from a string comparison, use the ``==`` operator instead. See also :ref:`naturalcasecmp_to()<class_String_method_naturalcasecmp_to>`, :ref:`filenocasecmp_to()<class_String_method_filenocasecmp_to>`, and :ref:`casecmp_to()<class_String_method_casecmp_to>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1430
+msgid ":ref:`int<class_int>` **nocasecmp_to**\\ (\\ to\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_nocasecmp_to>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1432
+msgid "Performs a **case-insensitive** comparison to another string. Returns ``-1`` if less than, ``1`` if greater than, or ``0`` if equal. \"Less than\" or \"greater than\" are determined by the `Unicode code points <https://en.wikipedia.org/wiki/List_of_Unicode_characters>`__ of each string, which roughly matches the alphabetical order. Internally, lowercase characters are converted to uppercase for the comparison."
+msgstr ""
+
+#: ../../classes/class_string.rst:1436
+msgid "To get a :ref:`bool<class_bool>` result from a string comparison, use the ``==`` operator instead. See also :ref:`casecmp_to()<class_String_method_casecmp_to>`, :ref:`filenocasecmp_to()<class_String_method_filenocasecmp_to>`, and :ref:`naturalnocasecmp_to()<class_String_method_naturalnocasecmp_to>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1446
+msgid ":ref:`String<class_String>` **num**\\ (\\ number\\: :ref:`float<class_float>`, decimals\\: :ref:`int<class_int>` = -1\\ ) |static| :ref:`🔗<class_String_method_num>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1448
+msgid "Converts a :ref:`float<class_float>` to a string representation of a decimal number, with the number of decimal places specified in ``decimals``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1450
+msgid "If ``decimals`` is ``-1`` as by default, the string representation may only have up to 14 significant digits, with digits before the decimal point having priority over digits after."
+msgstr ""
+
+#: ../../classes/class_string.rst:1452
+msgid "Trailing zeros are not included in the string. The last digit is rounded, not truncated."
+msgstr ""
+
+#: ../../classes/class_string.rst:1476
+msgid ":ref:`String<class_String>` **num_int64**\\ (\\ number\\: :ref:`int<class_int>`, base\\: :ref:`int<class_int>` = 10, capitalize_hex\\: :ref:`bool<class_bool>` = false\\ ) |static| :ref:`🔗<class_String_method_num_int64>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1478
+msgid "Converts the given ``number`` to a string representation, with the given ``base``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1480
+#: ../../classes/class_string.rst:1529
+msgid "By default, ``base`` is set to decimal (``10``). Other common bases in programming include binary (``2``), `octal <https://en.wikipedia.org/wiki/Octal>`__ (``8``), hexadecimal (``16``)."
+msgstr ""
+
+#: ../../classes/class_string.rst:1482
+#: ../../classes/class_string.rst:1531
+msgid "If ``capitalize_hex`` is ``true``, digits higher than 9 are represented in uppercase."
+msgstr ""
+
+#: ../../classes/class_string.rst:1492
+msgid ":ref:`String<class_String>` **num_scientific**\\ (\\ number\\: :ref:`float<class_float>`\\ ) |static| :ref:`🔗<class_String_method_num_scientific>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1494
+msgid "Converts the given ``number`` to a string representation, in scientific notation."
+msgstr ""
+
+#: ../../classes/class_string.rst:1515
+msgid "\\ **Note:** In C#, this method is not implemented. To achieve similar results, see C#'s `Standard numeric format strings <https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-strings>`__."
+msgstr ""
+
+#: ../../classes/class_string.rst:1525
+msgid ":ref:`String<class_String>` **num_uint64**\\ (\\ number\\: :ref:`int<class_int>`, base\\: :ref:`int<class_int>` = 10, capitalize_hex\\: :ref:`bool<class_bool>` = false\\ ) |static| :ref:`🔗<class_String_method_num_uint64>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1527
+msgid "Converts the given unsigned :ref:`int<class_int>` to a string representation, with the given ``base``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1541
+msgid ":ref:`String<class_String>` **pad_decimals**\\ (\\ digits\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_String_method_pad_decimals>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1543
+msgid "Formats the string representing a number to have an exact number of ``digits`` *after* the decimal point."
+msgstr ""
+
+#: ../../classes/class_string.rst:1553
+msgid ":ref:`String<class_String>` **pad_zeros**\\ (\\ digits\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_String_method_pad_zeros>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1555
+msgid "Formats the string representing a number to have an exact number of ``digits`` *before* the decimal point."
+msgstr ""
+
+#: ../../classes/class_string.rst:1565
+msgid ":ref:`String<class_String>` **path_join**\\ (\\ path\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_path_join>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1567
+msgid "Concatenates ``path`` at the end of the string as a subpath, adding ``/`` if necessary."
+msgstr ""
+
+#: ../../classes/class_string.rst:1569
+msgid "\\ **Example:** ``\"this/is\".path_join(\"path\") == \"this/is/path\"``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1579
+msgid ":ref:`String<class_String>` **remove_char**\\ (\\ what\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_String_method_remove_char>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1581
+msgid "Removes all occurrences of the Unicode character with code ``what``. Faster version of :ref:`replace()<class_String_method_replace>` when the key is only one character long and the replacement is ``\"\"``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1591
+msgid ":ref:`String<class_String>` **remove_chars**\\ (\\ chars\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_remove_chars>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1593
+msgid "Removes all occurrences of the characters in ``chars``. See also :ref:`remove_char()<class_String_method_remove_char>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1603
+msgid ":ref:`String<class_String>` **repeat**\\ (\\ count\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_String_method_repeat>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1605
+msgid "Repeats this string a number of times. ``count`` needs to be greater than ``0``. Otherwise, returns an empty string."
+msgstr ""
+
+#: ../../classes/class_string.rst:1615
+msgid ":ref:`String<class_String>` **replace**\\ (\\ what\\: :ref:`String<class_String>`, forwhat\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_replace>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1617
+msgid "Replaces all occurrences of ``what`` inside the string with the given ``forwhat``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1627
+msgid ":ref:`String<class_String>` **replace_char**\\ (\\ key\\: :ref:`int<class_int>`, with\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_String_method_replace_char>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1629
+msgid "Replaces all occurrences of the Unicode character with code ``key`` with the Unicode character with code ``with``. Faster version of :ref:`replace()<class_String_method_replace>` when the key is only one character long. To get a single character use ``\"X\".unicode_at(0)`` (note that some strings, like compound letters and emoji, can be composed of multiple unicode codepoints, and will not work with this method, use :ref:`length()<class_String_method_length>` to make sure)."
+msgstr ""
+
+#: ../../classes/class_string.rst:1639
+msgid ":ref:`String<class_String>` **replace_chars**\\ (\\ keys\\: :ref:`String<class_String>`, with\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_String_method_replace_chars>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1641
+msgid "Replaces any occurrence of the characters in ``keys`` with the Unicode character with code ``with``. See also :ref:`replace_char()<class_String_method_replace_char>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1651
+msgid ":ref:`String<class_String>` **replacen**\\ (\\ what\\: :ref:`String<class_String>`, forwhat\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_replacen>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1653
+msgid "Replaces all **case-insensitive** occurrences of ``what`` inside the string with the given ``forwhat``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1663
+msgid ":ref:`String<class_String>` **reverse**\\ (\\ ) |const| :ref:`🔗<class_String_method_reverse>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1665
+msgid "Returns the copy of this string in reverse order. This operation works on unicode codepoints, rather than sequences of codepoints, and may break things like compound letters or emojis."
+msgstr ""
+
+#: ../../classes/class_string.rst:1675
+msgid ":ref:`int<class_int>` **rfind**\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_String_method_rfind>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1677
+msgid "Returns the index of the **last** occurrence of ``what`` in this string, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the beginning of the string. This method is the reverse of :ref:`find()<class_String_method_find>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1681
+msgid "\\ **Note:** A value of ``from`` that is greater than the last possible index with enough space to find ``what`` is considered out-of-bounds, and returns ``-1``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1691
+msgid ":ref:`int<class_int>` **rfindn**\\ (\\ what\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_String_method_rfindn>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1693
+msgid "Returns the index of the **last** **case-insensitive** occurrence of ``what`` in this string, or ``-1`` if there are none. The starting search index can be specified with ``from``, continuing to the beginning of the string. This method is the reverse of :ref:`findn()<class_String_method_findn>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1703
+msgid ":ref:`String<class_String>` **right**\\ (\\ length\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_String_method_right>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1705
+msgid "Returns the last ``length`` characters from the end of the string. If ``length`` is negative, strips the first ``length`` characters from the string's beginning."
+msgstr ""
+
+#: ../../classes/class_string.rst:1720
+msgid ":ref:`String<class_String>` **rpad**\\ (\\ min_length\\: :ref:`int<class_int>`, character\\: :ref:`String<class_String>` = \" \"\\ ) |const| :ref:`🔗<class_String_method_rpad>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1722
+msgid "Formats the string to be at least ``min_length`` long, by adding ``character``\\ s to the right of the string, if necessary. See also :ref:`lpad()<class_String_method_lpad>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1732
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **rsplit**\\ (\\ delimiter\\: :ref:`String<class_String>` = \"\", allow_empty\\: :ref:`bool<class_bool>` = true, maxsplit\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_String_method_rsplit>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1734
+msgid "Splits the string using a ``delimiter`` and returns an array of the substrings, starting from the end of the string. The splits in the returned array appear in the same order as the original string. If ``delimiter`` is an empty string, each substring will be a single character."
+msgstr ""
+
+#: ../../classes/class_string.rst:1736
+#: ../../classes/class_string.rst:1868
+msgid "If ``allow_empty`` is ``false``, empty strings between adjacent delimiters are excluded from the array."
+msgstr ""
+
+#: ../../classes/class_string.rst:1738
+msgid "If ``maxsplit`` is greater than ``0``, the number of splits may not exceed ``maxsplit``. By default, the entire string is split, which is mostly identical to :ref:`split()<class_String_method_split>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1766
+msgid ":ref:`String<class_String>` **rstrip**\\ (\\ chars\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_rstrip>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1768
+msgid "Removes a set of characters defined in ``chars`` from the string's end. See also :ref:`lstrip()<class_String_method_lstrip>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1770
+msgid "\\ **Note:** ``chars`` is not a suffix. Use :ref:`trim_suffix()<class_String_method_trim_suffix>` to remove a single suffix, rather than a set of characters."
+msgstr ""
+
+#: ../../classes/class_string.rst:1780
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **sha1_buffer**\\ (\\ ) |const| :ref:`🔗<class_String_method_sha1_buffer>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1782
+msgid "Returns the `SHA-1 <https://en.wikipedia.org/wiki/SHA-1>`__ hash of the string as a :ref:`PackedByteArray<class_PackedByteArray>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1792
+msgid ":ref:`String<class_String>` **sha1_text**\\ (\\ ) |const| :ref:`🔗<class_String_method_sha1_text>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1794
+msgid "Returns the `SHA-1 <https://en.wikipedia.org/wiki/SHA-1>`__ hash of the string as another **String**."
+msgstr ""
+
+#: ../../classes/class_string.rst:1804
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **sha256_buffer**\\ (\\ ) |const| :ref:`🔗<class_String_method_sha256_buffer>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1806
+msgid "Returns the `SHA-256 <https://en.wikipedia.org/wiki/SHA-2>`__ hash of the string as a :ref:`PackedByteArray<class_PackedByteArray>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1816
+msgid ":ref:`String<class_String>` **sha256_text**\\ (\\ ) |const| :ref:`🔗<class_String_method_sha256_text>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1818
+msgid "Returns the `SHA-256 <https://en.wikipedia.org/wiki/SHA-2>`__ hash of the string as another **String**."
+msgstr ""
+
+#: ../../classes/class_string.rst:1828
+msgid ":ref:`float<class_float>` **similarity**\\ (\\ text\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_similarity>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1830
+msgid "Returns the similarity index (`Sørensen-Dice coefficient <https://en.wikipedia.org/wiki/S%C3%B8rensen%E2%80%93Dice_coefficient>`__) of this string compared to another. A result of ``1.0`` means totally similar, while ``0.0`` means totally dissimilar."
+msgstr ""
+
+#: ../../classes/class_string.rst:1847
+msgid ":ref:`String<class_String>` **simplify_path**\\ (\\ ) |const| :ref:`🔗<class_String_method_simplify_path>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1849
+msgid "If the string is a valid file path, converts the string into a canonical path. This is the shortest possible path, without ``\"./\"``, and all the unnecessary ``\"..\"`` and ``\"/\"``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1864
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **split**\\ (\\ delimiter\\: :ref:`String<class_String>` = \"\", allow_empty\\: :ref:`bool<class_bool>` = true, maxsplit\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_String_method_split>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1866
+msgid "Splits the string using a ``delimiter`` and returns an array of the substrings. If ``delimiter`` is an empty string, each substring will be a single character. This method is the opposite of :ref:`join()<class_String_method_join>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1870
+msgid "If ``maxsplit`` is greater than ``0``, the number of splits may not exceed ``maxsplit``. By default, the entire string is split."
+msgstr ""
+
+#: ../../classes/class_string.rst:1895
+msgid "\\ **Note:** If you only need one substring from the array, consider using :ref:`get_slice()<class_String_method_get_slice>` which is faster. If you need to split strings with more complex rules, use the :ref:`RegEx<class_RegEx>` class instead."
+msgstr ""
+
+#: ../../classes/class_string.rst:1905
+msgid ":ref:`PackedFloat64Array<class_PackedFloat64Array>` **split_floats**\\ (\\ delimiter\\: :ref:`String<class_String>`, allow_empty\\: :ref:`bool<class_bool>` = true\\ ) |const| :ref:`🔗<class_String_method_split_floats>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1907
+msgid "Splits the string into floats by using a ``delimiter`` and returns a :ref:`PackedFloat64Array<class_PackedFloat64Array>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1909
+msgid "If ``allow_empty`` is ``false``, empty or invalid :ref:`float<class_float>` conversions between adjacent delimiters are excluded."
+msgstr ""
+
+#: ../../classes/class_string.rst:1925
+msgid ":ref:`String<class_String>` **strip_edges**\\ (\\ left\\: :ref:`bool<class_bool>` = true, right\\: :ref:`bool<class_bool>` = true\\ ) |const| :ref:`🔗<class_String_method_strip_edges>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1927
+msgid "Strips all non-printable characters from the beginning and the end of the string. These include spaces, tabulations (``\\t``), and newlines (``\\n`` ``\\r``)."
+msgstr ""
+
+#: ../../classes/class_string.rst:1929
+msgid "If ``left`` is ``false``, ignores the string's beginning. Likewise, if ``right`` is ``false``, ignores the string's end."
+msgstr ""
+
+#: ../../classes/class_string.rst:1939
+msgid ":ref:`String<class_String>` **strip_escapes**\\ (\\ ) |const| :ref:`🔗<class_String_method_strip_escapes>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1941
+msgid "Strips all escape characters from the string. These include all non-printable control characters of the first page of the ASCII table (values from 0 to 31), such as tabulation (``\\t``) and newline (``\\n``, ``\\r``) characters, but *not* spaces."
+msgstr ""
+
+#: ../../classes/class_string.rst:1951
+msgid ":ref:`String<class_String>` **substr**\\ (\\ from\\: :ref:`int<class_int>`, len\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_String_method_substr>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1953
+msgid "Returns part of the string from the position ``from`` with length ``len``. If ``len`` is ``-1`` (as by default), returns the rest of the string starting from the given position."
+msgstr ""
+
+#: ../../classes/class_string.rst:1963
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **to_ascii_buffer**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_ascii_buffer>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1965
+msgid "Converts the string to an `ASCII <https://en.wikipedia.org/wiki/ASCII>`__/Latin-1 encoded :ref:`PackedByteArray<class_PackedByteArray>`. This method is slightly faster than :ref:`to_utf8_buffer()<class_String_method_to_utf8_buffer>`, but replaces all unsupported characters with spaces. This is the inverse of :ref:`PackedByteArray.get_string_from_ascii()<class_PackedByteArray_method_get_string_from_ascii>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:1975
+msgid ":ref:`String<class_String>` **to_camel_case**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_camel_case>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1977
+msgid "Returns the string converted to ``camelCase``."
+msgstr ""
+
+#: ../../classes/class_string.rst:1987
+msgid ":ref:`float<class_float>` **to_float**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_float>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:1989
+msgid "Converts the string representing a decimal number into a :ref:`float<class_float>`. This method stops on the first non-number character, except the first decimal point (``.``) and the exponent letter (``e``). See also :ref:`is_valid_float()<class_String_method_is_valid_float>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2007
+msgid ":ref:`int<class_int>` **to_int**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_int>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2009
+msgid "Converts the string representing an integer number into an :ref:`int<class_int>`. This method removes any non-number character and stops at the first decimal point (``.``). See also :ref:`is_valid_int()<class_String_method_is_valid_int>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2026
+msgid ":ref:`String<class_String>` **to_kebab_case**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_kebab_case>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2028
+msgid "Returns the string converted to ``kebab-case``."
+msgstr ""
+
+#: ../../classes/class_string.rst:2030
+#: ../../classes/class_string.rst:2103
+msgid "\\ **Note:** Numbers followed by a *single* letter are not separated in the conversion to keep some words (such as \"2D\") together."
+msgstr ""
+
+#: ../../classes/class_string.rst:2057
+msgid ":ref:`String<class_String>` **to_lower**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_lower>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2059
+msgid "Returns the string converted to ``lowercase``."
+msgstr ""
+
+#: ../../classes/class_string.rst:2069
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **to_multibyte_char_buffer**\\ (\\ encoding\\: :ref:`String<class_String>` = \"\"\\ ) |const| :ref:`🔗<class_String_method_to_multibyte_char_buffer>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2071
+msgid "Converts the string to system multibyte code page encoded :ref:`PackedByteArray<class_PackedByteArray>`. If conversion fails, empty array is returned."
+msgstr ""
+
+#: ../../classes/class_string.rst:2073
+msgid "The values permitted for ``encoding`` are system dependent. If ``encoding`` is empty string, system default encoding is used."
+msgstr ""
+
+#: ../../classes/class_string.rst:2075
+msgid "For Windows, see `Code Page Identifiers <https://learn.microsoft.com/en-us/windows/win32/Intl/code-page-identifiers>`__ .NET names."
+msgstr ""
+
+#: ../../classes/class_string.rst:2077
+msgid "For macOS and Linux/BSD, see ``libiconv`` library documentation and ``iconv --list`` for a list of supported encodings."
+msgstr ""
+
+#: ../../classes/class_string.rst:2087
+msgid ":ref:`String<class_String>` **to_pascal_case**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_pascal_case>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2089
+msgid "Returns the string converted to ``PascalCase``."
+msgstr ""
+
+#: ../../classes/class_string.rst:2099
+msgid ":ref:`String<class_String>` **to_snake_case**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_snake_case>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2101
+msgid "Returns the string converted to ``snake_case``."
+msgstr ""
+
+#: ../../classes/class_string.rst:2130
+msgid ":ref:`String<class_String>` **to_upper**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_upper>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2132
+msgid "Returns the string converted to ``UPPERCASE``."
+msgstr ""
+
+#: ../../classes/class_string.rst:2142
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **to_utf8_buffer**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_utf8_buffer>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2144
+msgid "Converts the string to a `UTF-8 <https://en.wikipedia.org/wiki/UTF-8>`__ encoded :ref:`PackedByteArray<class_PackedByteArray>`. This method is slightly slower than :ref:`to_ascii_buffer()<class_String_method_to_ascii_buffer>`, but supports all UTF-8 characters. For most cases, prefer using this method. This is the inverse of :ref:`PackedByteArray.get_string_from_utf8()<class_PackedByteArray_method_get_string_from_utf8>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2154
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **to_utf16_buffer**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_utf16_buffer>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2156
+msgid "Converts the string to a `UTF-16 <https://en.wikipedia.org/wiki/UTF-16>`__ encoded :ref:`PackedByteArray<class_PackedByteArray>`. This is the inverse of :ref:`PackedByteArray.get_string_from_utf16()<class_PackedByteArray_method_get_string_from_utf16>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2166
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **to_utf32_buffer**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_utf32_buffer>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2168
+msgid "Converts the string to a `UTF-32 <https://en.wikipedia.org/wiki/UTF-32>`__ encoded :ref:`PackedByteArray<class_PackedByteArray>`. This is the inverse of :ref:`PackedByteArray.get_string_from_utf32()<class_PackedByteArray_method_get_string_from_utf32>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2178
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **to_wchar_buffer**\\ (\\ ) |const| :ref:`🔗<class_String_method_to_wchar_buffer>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2180
+msgid "Converts the string to a `wide character <https://en.wikipedia.org/wiki/Wide_character>`__ (``wchar_t``, UTF-16 on Windows, UTF-32 on other platforms) encoded :ref:`PackedByteArray<class_PackedByteArray>`. This is the inverse of :ref:`PackedByteArray.get_string_from_wchar()<class_PackedByteArray_method_get_string_from_wchar>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2190
+msgid ":ref:`String<class_String>` **trim_prefix**\\ (\\ prefix\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_trim_prefix>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2192
+msgid "Removes the given ``prefix`` from the start of the string, or returns the string unchanged."
+msgstr ""
+
+#: ../../classes/class_string.rst:2202
+msgid ":ref:`String<class_String>` **trim_suffix**\\ (\\ suffix\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_String_method_trim_suffix>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2204
+msgid "Removes the given ``suffix`` from the end of the string, or returns the string unchanged."
+msgstr ""
+
+#: ../../classes/class_string.rst:2214
+msgid ":ref:`int<class_int>` **unicode_at**\\ (\\ at\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_String_method_unicode_at>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2216
+msgid "Returns the character code at position ``at``."
+msgstr ""
+
+#: ../../classes/class_string.rst:2218
+msgid "See also :ref:`chr()<class_String_method_chr>`, :ref:`@GDScript.char()<class_@GDScript_method_char>`, and :ref:`@GDScript.ord()<class_@GDScript_method_ord>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2228
+msgid ":ref:`String<class_String>` **uri_decode**\\ (\\ ) |const| :ref:`🔗<class_String_method_uri_decode>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2230
+msgid "Decodes the string from its URL-encoded format. This method is meant to properly decode the parameters in a URL when receiving an HTTP request. See also :ref:`uri_encode()<class_String_method_uri_encode>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2247
+msgid "\\ **Note:** This method decodes ``+`` as space."
+msgstr ""
+
+#: ../../classes/class_string.rst:2257
+msgid ":ref:`String<class_String>` **uri_encode**\\ (\\ ) |const| :ref:`🔗<class_String_method_uri_encode>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2259
+msgid "Encodes the string to URL-friendly format. This method is meant to properly encode the parameters in a URL when sending an HTTP request. See also :ref:`uri_decode()<class_String_method_uri_decode>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2288
+msgid ":ref:`String<class_String>` **uri_file_decode**\\ (\\ ) |const| :ref:`🔗<class_String_method_uri_file_decode>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2290
+msgid "Decodes the file path from its URL-encoded format. Unlike :ref:`uri_decode()<class_String_method_uri_decode>` this method leaves ``+`` as is."
+msgstr ""
+
+#: ../../classes/class_string.rst:2300
+msgid ":ref:`String<class_String>` **validate_filename**\\ (\\ ) |const| :ref:`🔗<class_String_method_validate_filename>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2302
+msgid "Returns a copy of the string with all characters that are not allowed in :ref:`is_valid_filename()<class_String_method_is_valid_filename>` replaced with underscores."
+msgstr ""
+
+#: ../../classes/class_string.rst:2312
+msgid ":ref:`String<class_String>` **validate_node_name**\\ (\\ ) |const| :ref:`🔗<class_String_method_validate_node_name>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2314
+msgid "Returns a copy of the string with all characters that are not allowed in :ref:`Node.name<class_Node_property_name>` (``.`` ``:`` ``@`` ``/`` ``\"`` ``%``) replaced with underscores."
+msgstr ""
+
+#: ../../classes/class_string.rst:2324
+msgid ":ref:`String<class_String>` **xml_escape**\\ (\\ escape_quotes\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_String_method_xml_escape>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2326
+msgid "Returns a copy of the string with special characters escaped using the XML standard. If ``escape_quotes`` is ``true``, the single quote (``'``) and double quote (``\"``) characters are also escaped."
+msgstr ""
+
+#: ../../classes/class_string.rst:2336
+msgid ":ref:`String<class_String>` **xml_unescape**\\ (\\ ) |const| :ref:`🔗<class_String_method_xml_unescape>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2338
+msgid "Returns a copy of the string with escaped characters replaced by their meanings according to the XML standard."
+msgstr ""
+
+#: ../../classes/class_string.rst:2347
+msgid "Operator Descriptions"
+msgstr ""
+
+#: ../../classes/class_string.rst:2353
+msgid ":ref:`bool<class_bool>` **operator !=**\\ (\\ right\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_String_operator_neq_String>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2355
+msgid "Returns ``true`` if both strings do not contain the same sequence of characters."
+msgstr ""
+
+#: ../../classes/class_string.rst:2365
+msgid ":ref:`bool<class_bool>` **operator !=**\\ (\\ right\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_String_operator_neq_StringName>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2367
+msgid "Returns ``true`` if this **String** is not equivalent to the given :ref:`StringName<class_StringName>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2377
+msgid ":ref:`String<class_String>` **operator %**\\ (\\ right\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_String_operator_mod_Variant>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2379
+msgid "Formats the **String**, replacing the placeholders with one or more parameters. To pass multiple parameters, ``right`` needs to be an :ref:`Array<class_Array>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2390
+msgid "For more information, see the :doc:`GDScript format strings <../tutorials/scripting/gdscript/gdscript_format_string>` tutorial."
+msgstr ""
+
+#: ../../classes/class_string.rst:2392
+msgid "\\ **Note:** In C#, this operator is not available. Instead, see `how to interpolate strings with \"$\" <https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated>`__."
+msgstr ""
+
+#: ../../classes/class_string.rst:2402
+msgid ":ref:`String<class_String>` **operator +**\\ (\\ right\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_String_operator_sum_String>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2404
+msgid "Appends ``right`` at the end of this **String**, also known as a string concatenation."
+msgstr ""
+
+#: ../../classes/class_string.rst:2414
+msgid ":ref:`String<class_String>` **operator +**\\ (\\ right\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_String_operator_sum_StringName>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2416
+msgid "Appends ``right`` at the end of this **String**, returning a **String**. This is also known as a string concatenation."
+msgstr ""
+
+#: ../../classes/class_string.rst:2426
+msgid ":ref:`bool<class_bool>` **operator <**\\ (\\ right\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_String_operator_lt_String>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2428
+msgid "Returns ``true`` if the left **String** comes before ``right`` in `Unicode order <https://en.wikipedia.org/wiki/List_of_Unicode_characters>`__, which roughly matches the alphabetical order. Useful for sorting."
+msgstr ""
+
+#: ../../classes/class_string.rst:2438
+msgid ":ref:`bool<class_bool>` **operator <=**\\ (\\ right\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_String_operator_lte_String>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2440
+msgid "Returns ``true`` if the left **String** comes before ``right`` in `Unicode order <https://en.wikipedia.org/wiki/List_of_Unicode_characters>`__, which roughly matches the alphabetical order, or if both are equal."
+msgstr ""
+
+#: ../../classes/class_string.rst:2450
+msgid ":ref:`bool<class_bool>` **operator ==**\\ (\\ right\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_String_operator_eq_String>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2452
+msgid "Returns ``true`` if both strings contain the same sequence of characters."
+msgstr ""
+
+#: ../../classes/class_string.rst:2462
+msgid ":ref:`bool<class_bool>` **operator ==**\\ (\\ right\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_String_operator_eq_StringName>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2464
+msgid "Returns ``true`` if this **String** is equivalent to the given :ref:`StringName<class_StringName>`."
+msgstr ""
+
+#: ../../classes/class_string.rst:2474
+msgid ":ref:`bool<class_bool>` **operator >**\\ (\\ right\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_String_operator_gt_String>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2476
+msgid "Returns ``true`` if the left **String** comes after ``right`` in `Unicode order <https://en.wikipedia.org/wiki/List_of_Unicode_characters>`__, which roughly matches the alphabetical order. Useful for sorting."
+msgstr ""
+
+#: ../../classes/class_string.rst:2486
+msgid ":ref:`bool<class_bool>` **operator >=**\\ (\\ right\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_String_operator_gte_String>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2488
+msgid "Returns ``true`` if the left **String** comes after ``right`` in `Unicode order <https://en.wikipedia.org/wiki/List_of_Unicode_characters>`__, which roughly matches the alphabetical order, or if both are equal."
+msgstr ""
+
+#: ../../classes/class_string.rst:2498
+msgid ":ref:`String<class_String>` **operator []**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_String_operator_idx_int>`"
+msgstr ""
+
+#: ../../classes/class_string.rst:2500
+msgid "Returns a new **String** that only contains the character at ``index``. Indices start from ``0``. If ``index`` is greater or equal to ``0``, the character is fetched starting from the beginning of the string. If ``index`` is a negative value, it is fetched starting from the end. Accessing a string out-of-bounds will cause a run-time error, pausing the project execution if run from the editor."
+msgstr ""

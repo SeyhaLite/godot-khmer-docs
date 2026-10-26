@@ -1,0 +1,349 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editorundoredomanager.rst:11
+msgid "EditorUndoRedoManager"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:15
+msgid "Manages undo history of scenes opened in the editor."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:22
+msgid "**EditorUndoRedoManager** is a manager for :ref:`UndoRedo<class_UndoRedo>` objects associated with edited scenes. Each scene has its own undo history and **EditorUndoRedoManager** ensures that each action performed in the editor gets associated with a proper scene. For actions not related to scenes (:ref:`ProjectSettings<class_ProjectSettings>` edits, external resources, etc.), a separate global history is used."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:24
+msgid "The usage is mostly the same as :ref:`UndoRedo<class_UndoRedo>`. You create and commit actions and the manager automatically decides under-the-hood what scenes it belongs to. The scene is deduced based on the first operation in an action, using the object from the operation. The rules are as follows:"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:26
+msgid "If the object is a :ref:`Node<class_Node>`, use the currently edited scene;"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:28
+msgid "If the object is a built-in resource, use the scene from its path;"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:30
+msgid "If the object is external resource or anything else, use global history."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:32
+msgid "This guessing can sometimes yield false results, so you can provide a custom context object when creating an action."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:34
+msgid "\\ **EditorUndoRedoManager** is intended to be used by Godot editor plugins. You can obtain it using :ref:`EditorPlugin.get_undo_redo()<class_EditorPlugin_method_get_undo_redo>`. For non-editor uses or plugins that don't need to integrate with the editor's undo history, use :ref:`UndoRedo<class_UndoRedo>` instead."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:36
+msgid "The manager's API is mostly the same as in :ref:`UndoRedo<class_UndoRedo>`, so you can refer to its documentation for more examples. The main difference is that **EditorUndoRedoManager** uses object + method name for actions, instead of :ref:`Callable<class_Callable>`."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:41
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:47
+#: ../../classes/class_editorundoredomanager.rst:49
+#: ../../classes/class_editorundoredomanager.rst:51
+#: ../../classes/class_editorundoredomanager.rst:53
+#: ../../classes/class_editorundoredomanager.rst:55
+#: ../../classes/class_editorundoredomanager.rst:57
+#: ../../classes/class_editorundoredomanager.rst:59
+#: ../../classes/class_editorundoredomanager.rst:61
+#: ../../classes/class_editorundoredomanager.rst:63
+#: ../../classes/class_editorundoredomanager.rst:65
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:47
+msgid ":ref:`add_do_method<class_EditorUndoRedoManager_method_add_do_method>`\\ (\\ object\\: :ref:`Object<class_Object>`, method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg|"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:49
+msgid ":ref:`add_do_property<class_EditorUndoRedoManager_method_add_do_property>`\\ (\\ object\\: :ref:`Object<class_Object>`, property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:51
+msgid ":ref:`add_do_reference<class_EditorUndoRedoManager_method_add_do_reference>`\\ (\\ object\\: :ref:`Object<class_Object>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:53
+msgid ":ref:`add_undo_method<class_EditorUndoRedoManager_method_add_undo_method>`\\ (\\ object\\: :ref:`Object<class_Object>`, method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg|"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:55
+msgid ":ref:`add_undo_property<class_EditorUndoRedoManager_method_add_undo_property>`\\ (\\ object\\: :ref:`Object<class_Object>`, property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:57
+msgid ":ref:`add_undo_reference<class_EditorUndoRedoManager_method_add_undo_reference>`\\ (\\ object\\: :ref:`Object<class_Object>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:59
+msgid ":ref:`clear_history<class_EditorUndoRedoManager_method_clear_history>`\\ (\\ id\\: :ref:`int<class_int>` = -99, increase_version\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:61
+msgid ":ref:`commit_action<class_EditorUndoRedoManager_method_commit_action>`\\ (\\ execute\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:63
+msgid ":ref:`create_action<class_EditorUndoRedoManager_method_create_action>`\\ (\\ name\\: :ref:`String<class_String>`, merge_mode\\: :ref:`MergeMode<enum_UndoRedo_MergeMode>` = 0, custom_context\\: :ref:`Object<class_Object>` = null, backward_undo_ops\\: :ref:`bool<class_bool>` = false, mark_unsaved\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:65
+msgid ":ref:`force_fixed_history<class_EditorUndoRedoManager_method_force_fixed_history>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:67
+msgid ":ref:`UndoRedo<class_UndoRedo>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:67
+msgid ":ref:`get_history_undo_redo<class_EditorUndoRedoManager_method_get_history_undo_redo>`\\ (\\ id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:69
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:69
+msgid ":ref:`get_object_history_id<class_EditorUndoRedoManager_method_get_object_history_id>`\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:71
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:71
+msgid ":ref:`is_committing_action<class_EditorUndoRedoManager_method_is_committing_action>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:81
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:87
+msgid "**history_changed**\\ (\\ ) :ref:`🔗<class_EditorUndoRedoManager_signal_history_changed>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:89
+msgid "Emitted when the list of actions in any history has changed, either when an action is committed or a history is cleared."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:99
+msgid "**version_changed**\\ (\\ ) :ref:`🔗<class_EditorUndoRedoManager_signal_version_changed>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:101
+msgid "Emitted when the version of any history has changed as a result of undo or redo call."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:110
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:116
+msgid "enum **SpecialHistory**: :ref:`🔗<enum_EditorUndoRedoManager_SpecialHistory>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:122
+msgid ":ref:`SpecialHistory<enum_EditorUndoRedoManager_SpecialHistory>` **GLOBAL_HISTORY** = ``0``"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:124
+msgid "Global history not associated with any scene, but with external resources etc."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:130
+msgid ":ref:`SpecialHistory<enum_EditorUndoRedoManager_SpecialHistory>` **REMOTE_HISTORY** = ``-9``"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:132
+msgid "History associated with remote inspector. Used when live editing a running project."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:138
+msgid ":ref:`SpecialHistory<enum_EditorUndoRedoManager_SpecialHistory>` **INVALID_HISTORY** = ``-99``"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:140
+msgid "Invalid \"null\" history. It's a special value, not associated with any object."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:149
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:155
+msgid "|void| **add_do_method**\\ (\\ object\\: :ref:`Object<class_Object>`, method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg| :ref:`🔗<class_EditorUndoRedoManager_method_add_do_method>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:157
+msgid "Register a method that will be called when the action is committed (i.e. the \"do\" action)."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:159
+#: ../../classes/class_editorundoredomanager.rst:173
+#: ../../classes/class_editorundoredomanager.rst:199
+#: ../../classes/class_editorundoredomanager.rst:213
+msgid "If this is the first operation, the ``object`` will be used to deduce target undo history."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:169
+msgid "|void| **add_do_property**\\ (\\ object\\: :ref:`Object<class_Object>`, property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_EditorUndoRedoManager_method_add_do_property>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:171
+msgid "Register a property value change for \"do\"."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:183
+msgid "|void| **add_do_reference**\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) :ref:`🔗<class_EditorUndoRedoManager_method_add_do_reference>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:185
+msgid "Register a reference for \"do\" that will be erased if the \"do\" history is lost. This is useful mostly for new nodes created for the \"do\" call. Do not use for resources."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:195
+msgid "|void| **add_undo_method**\\ (\\ object\\: :ref:`Object<class_Object>`, method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg| :ref:`🔗<class_EditorUndoRedoManager_method_add_undo_method>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:197
+msgid "Register a method that will be called when the action is undone (i.e. the \"undo\" action)."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:209
+msgid "|void| **add_undo_property**\\ (\\ object\\: :ref:`Object<class_Object>`, property\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_EditorUndoRedoManager_method_add_undo_property>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:211
+msgid "Register a property value change for \"undo\"."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:223
+msgid "|void| **add_undo_reference**\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) :ref:`🔗<class_EditorUndoRedoManager_method_add_undo_reference>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:225
+msgid "Register a reference for \"undo\" that will be erased if the \"undo\" history is lost. This is useful mostly for nodes removed with the \"do\" call (not the \"undo\" call!)."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:235
+msgid "|void| **clear_history**\\ (\\ id\\: :ref:`int<class_int>` = -99, increase_version\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_EditorUndoRedoManager_method_clear_history>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:237
+msgid "Clears the given undo history. You can clear history for a specific scene, global history, or for all histories at once (except :ref:`REMOTE_HISTORY<class_EditorUndoRedoManager_constant_REMOTE_HISTORY>`) if ``id`` is :ref:`INVALID_HISTORY<class_EditorUndoRedoManager_constant_INVALID_HISTORY>`."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:239
+msgid "If ``increase_version`` is ``true``, the undo history version will be increased, marking it as unsaved. Useful for operations that modify the scene, but don't support undo."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:247
+msgid "\\ **Note:** If you want to mark an edited scene as unsaved without clearing its history, use :ref:`EditorInterface.mark_scene_as_unsaved()<class_EditorInterface_method_mark_scene_as_unsaved>` instead."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:257
+msgid "|void| **commit_action**\\ (\\ execute\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_EditorUndoRedoManager_method_commit_action>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:259
+msgid "Commits the action. If ``execute`` is ``true`` (default), all \"do\" methods/properties are called/set when this function is called."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:269
+msgid "|void| **create_action**\\ (\\ name\\: :ref:`String<class_String>`, merge_mode\\: :ref:`MergeMode<enum_UndoRedo_MergeMode>` = 0, custom_context\\: :ref:`Object<class_Object>` = null, backward_undo_ops\\: :ref:`bool<class_bool>` = false, mark_unsaved\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_EditorUndoRedoManager_method_create_action>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:271
+msgid "Create a new action. After this is called, do all your calls to :ref:`add_do_method()<class_EditorUndoRedoManager_method_add_do_method>`, :ref:`add_undo_method()<class_EditorUndoRedoManager_method_add_undo_method>`, :ref:`add_do_property()<class_EditorUndoRedoManager_method_add_do_property>`, and :ref:`add_undo_property()<class_EditorUndoRedoManager_method_add_undo_property>`, then commit the action with :ref:`commit_action()<class_EditorUndoRedoManager_method_commit_action>`."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:273
+msgid "The way actions are merged is dictated by the ``merge_mode`` argument."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:275
+msgid "If ``custom_context`` object is provided, it will be used for deducing target history (instead of using the first operation)."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:277
+msgid "The way undo operation are ordered in actions is dictated by ``backward_undo_ops``. When ``backward_undo_ops`` is ``false`` undo option are ordered in the same order they were added. Which means the first operation to be added will be the first to be undone."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:279
+msgid "If ``mark_unsaved`` is ``false``, the action will not mark the history as unsaved. This is useful for example for actions that change a selection, or a setting that will be saved automatically. Otherwise, this should be left to ``true`` if the action requires saving by the user or if it can cause data loss when left unsaved."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:289
+msgid "|void| **force_fixed_history**\\ (\\ ) :ref:`🔗<class_EditorUndoRedoManager_method_force_fixed_history>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:291
+msgid "Forces the next operation (e.g. :ref:`add_do_method()<class_EditorUndoRedoManager_method_add_do_method>`) to use the action's history rather than guessing it from the object. This is sometimes needed when a history can't be correctly determined, like for a nested resource that doesn't have a path yet."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:293
+msgid "This method should only be used when absolutely necessary, otherwise it might cause invalid history state. For most of complex cases, the ``custom_context`` parameter of :ref:`create_action()<class_EditorUndoRedoManager_method_create_action>` is sufficient."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:303
+msgid ":ref:`UndoRedo<class_UndoRedo>` **get_history_undo_redo**\\ (\\ id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_EditorUndoRedoManager_method_get_history_undo_redo>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:305
+msgid "Returns the :ref:`UndoRedo<class_UndoRedo>` object associated with the given history ``id``."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:307
+msgid "\\ ``id`` above ``0`` are mapped to the opened scene tabs (but it doesn't match their order). ``id`` of ``0`` or lower have special meaning (see :ref:`SpecialHistory<enum_EditorUndoRedoManager_SpecialHistory>`)."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:309
+msgid "Best used with :ref:`get_object_history_id()<class_EditorUndoRedoManager_method_get_object_history_id>`. This method is only provided in case you need some more advanced methods of :ref:`UndoRedo<class_UndoRedo>` (but keep in mind that directly operating on the :ref:`UndoRedo<class_UndoRedo>` object might affect editor's stability)."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:319
+msgid ":ref:`int<class_int>` **get_object_history_id**\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) |const| :ref:`🔗<class_EditorUndoRedoManager_method_get_object_history_id>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:321
+msgid "Returns the history ID deduced from the given ``object``. It can be used with :ref:`get_history_undo_redo()<class_EditorUndoRedoManager_method_get_history_undo_redo>`."
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:331
+msgid ":ref:`bool<class_bool>` **is_committing_action**\\ (\\ ) |const| :ref:`🔗<class_EditorUndoRedoManager_method_is_committing_action>`"
+msgstr ""
+
+#: ../../classes/class_editorundoredomanager.rst:333
+msgid "Returns ``true`` if the **EditorUndoRedoManager** is currently committing the action, i.e. running its \"do\" method or property change (see :ref:`commit_action()<class_EditorUndoRedoManager_method_commit_action>`)."
+msgstr ""

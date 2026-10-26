@@ -1,0 +1,97 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_resourceimporter.rst:11
+msgid "ResourceImporter"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:15
+msgid "**Inherited By:** :ref:`EditorImportPlugin<class_EditorImportPlugin>`, :ref:`ResourceImporterBitMap<class_ResourceImporterBitMap>`, :ref:`ResourceImporterBMFont<class_ResourceImporterBMFont>`, :ref:`ResourceImporterCSVTranslation<class_ResourceImporterCSVTranslation>`, :ref:`ResourceImporterDynamicFont<class_ResourceImporterDynamicFont>`, :ref:`ResourceImporterImage<class_ResourceImporterImage>`, :ref:`ResourceImporterImageFont<class_ResourceImporterImageFont>`, :ref:`ResourceImporterLayeredTexture<class_ResourceImporterLayeredTexture>`, :ref:`ResourceImporterMP3<class_ResourceImporterMP3>`, :ref:`ResourceImporterOBJ<class_ResourceImporterOBJ>`, :ref:`ResourceImporterOggVorbis<class_ResourceImporterOggVorbis>`, :ref:`ResourceImporterScene<class_ResourceImporterScene>`, :ref:`ResourceImporterShaderFile<class_ResourceImporterShaderFile>`, :ref:`ResourceImporterSVG<class_ResourceImporterSVG>`, :ref:`ResourceImporterTexture<class_ResourceImporterTexture>`, :ref:`ResourceImporterTextureAtlas<class_ResourceImporterTextureAtlas>`, :ref:`ResourceImporterWAV<class_ResourceImporterWAV>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:17
+msgid "Base class for resource importers."
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:24
+msgid "This is the base class for Godot's resource importers. To implement your own resource importers using editor plugins, see :ref:`EditorImportPlugin<class_EditorImportPlugin>`."
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:31
+msgid ":doc:`Import plugins <../tutorials/plugins/editor/import_plugins>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:36
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:42
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:42
+msgid ":ref:`_get_build_dependencies<class_ResourceImporter_private_method__get_build_dependencies>`\\ (\\ path\\: :ref:`String<class_String>`\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:52
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:58
+msgid "enum **ImportOrder**: :ref:`🔗<enum_ResourceImporter_ImportOrder>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:64
+msgid ":ref:`ImportOrder<enum_ResourceImporter_ImportOrder>` **IMPORT_ORDER_DEFAULT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:66
+msgid "The default import order."
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:72
+msgid ":ref:`ImportOrder<enum_ResourceImporter_ImportOrder>` **IMPORT_ORDER_SCENE** = ``100``"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:74
+msgid "The import order for scenes, which ensures scenes are imported *after* all other core resources such as textures. Custom importers should generally have an import order lower than ``100`` to avoid issues when importing scenes that rely on custom resources."
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:83
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:89
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **_get_build_dependencies**\\ (\\ path\\: :ref:`String<class_String>`\\ ) |virtual| |const| :ref:`🔗<class_ResourceImporter_private_method__get_build_dependencies>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporter.rst:91
+msgid "Called when the engine compilation profile editor wants to check what build options an imported resource needs. For example, :ref:`ResourceImporterDynamicFont<class_ResourceImporterDynamicFont>` has a property called :ref:`ResourceImporterDynamicFont.multichannel_signed_distance_field<class_ResourceImporterDynamicFont_property_multichannel_signed_distance_field>`, that depends on the engine to be build with the \"msdfgen\" module. If that resource happened to be a custom one, it would be handled like this:"
+msgstr ""

@@ -1,0 +1,117 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_csgmesh3d.rst:11
+msgid "CSGMesh3D"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:13
+msgid "**Inherits:** :ref:`CSGPrimitive3D<class_CSGPrimitive3D>` **<** :ref:`CSGShape3D<class_CSGShape3D>` **<** :ref:`GeometryInstance3D<class_GeometryInstance3D>` **<** :ref:`VisualInstance3D<class_VisualInstance3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:15
+msgid "A CSG Mesh shape that uses a mesh resource."
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:22
+msgid "This CSG node allows you to use any mesh resource as a CSG shape, provided it is *manifold*. A manifold shape is closed, does not self-intersect, does not contain internal faces and has no edges that connect to more than two faces. See also :ref:`CSGPolygon3D<class_CSGPolygon3D>` for drawing 2D extruded polygons to be used as CSG nodes."
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:24
+msgid "\\ **Note:** CSG nodes are intended to be used for level prototyping. Creating CSG nodes has a significant CPU cost compared to creating a :ref:`MeshInstance3D<class_MeshInstance3D>` with a :ref:`PrimitiveMesh<class_PrimitiveMesh>`. Moving a CSG node within another CSG node also has a significant CPU cost, so it should be avoided during gameplay."
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:31
+msgid ":doc:`Prototyping levels with CSG <../tutorials/3d/csg_tools>`"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:36
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:42
+msgid ":ref:`Material<class_Material>`"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:42
+msgid ":ref:`material<class_CSGMesh3D_property_material>`"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:44
+msgid ":ref:`Mesh<class_Mesh>`"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:44
+msgid ":ref:`mesh<class_CSGMesh3D_property_mesh>`"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:54
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:60
+msgid ":ref:`Material<class_Material>` **material** :ref:`🔗<class_CSGMesh3D_property_material>`"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:64
+msgid "|void| **set_material**\\ (\\ value\\: :ref:`Material<class_Material>`\\ )"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:65
+msgid ":ref:`Material<class_Material>` **get_material**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:67
+msgid "The :ref:`Material<class_Material>` used in drawing the CSG shape."
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:77
+msgid ":ref:`Mesh<class_Mesh>` **mesh** :ref:`🔗<class_CSGMesh3D_property_mesh>`"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:81
+msgid "|void| **set_mesh**\\ (\\ value\\: :ref:`Mesh<class_Mesh>`\\ )"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:82
+msgid ":ref:`Mesh<class_Mesh>` **get_mesh**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:84
+msgid "The :ref:`Mesh<class_Mesh>` resource to use as a CSG shape."
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:86
+msgid "\\ **Note:** Some :ref:`Mesh<class_Mesh>` types such as :ref:`PlaneMesh<class_PlaneMesh>`, :ref:`PointMesh<class_PointMesh>`, :ref:`QuadMesh<class_QuadMesh>`, and :ref:`RibbonTrailMesh<class_RibbonTrailMesh>` are excluded from the type hint for this property, as these primitives are non-*manifold* and thus not compatible with the CSG algorithm."
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:88
+msgid "\\ **Note:** When using an :ref:`ArrayMesh<class_ArrayMesh>`, all vertex attributes except :ref:`Mesh.ARRAY_VERTEX<class_Mesh_constant_ARRAY_VERTEX>`, :ref:`Mesh.ARRAY_NORMAL<class_Mesh_constant_ARRAY_NORMAL>` and :ref:`Mesh.ARRAY_TEX_UV<class_Mesh_constant_ARRAY_TEX_UV>` are left unused. Only :ref:`Mesh.ARRAY_VERTEX<class_Mesh_constant_ARRAY_VERTEX>` and :ref:`Mesh.ARRAY_TEX_UV<class_Mesh_constant_ARRAY_TEX_UV>` will be passed to the GPU."
+msgstr ""
+
+#: ../../classes/class_csgmesh3d.rst:90
+msgid "\\ :ref:`Mesh.ARRAY_NORMAL<class_Mesh_constant_ARRAY_NORMAL>` is only used to determine which faces require the use of flat shading. By default, CSGMesh will ignore the mesh's vertex normals, recalculate them for each vertex and use a smooth shader. If a flat shader is required for a face, ensure that all vertex normals of the face are approximately equal."
+msgstr ""

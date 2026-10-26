@@ -1,0 +1,597 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_bonetwistdisperser3d.rst:11
+msgid "BoneTwistDisperser3D"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:13
+msgid "**Inherits:** :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:15
+msgid "A node that propagates and disperses the child bone's twist to the parent bones."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:22
+msgid "This **BoneTwistDisperser3D** allows for smooth twist interpolation between multiple bones by dispersing the end bone's twist to the parents. This only changes the twist without changing the global position of each joint."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:24
+msgid "This is useful for smoothly twisting bones in combination with :ref:`CopyTransformModifier3D<class_CopyTransformModifier3D>` and IK."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:26
+msgid "\\ **Note:** If an extracted twist is greater than 180 degrees, flipping occurs. This is similar to :ref:`ConvertTransformModifier3D<class_ConvertTransformModifier3D>`."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:28
+msgid "\\ **Note:** Most methods in this class take an ``index`` parameter. This parameter specifies which setting list entry to return if the IK has multiple entries (e.g. ``settings/<index>/root_bone_name``)."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:33
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:39
+#: ../../classes/class_bonetwistdisperser3d.rst:85
+#: ../../classes/class_bonetwistdisperser3d.rst:87
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:39
+msgid ":ref:`mutable_bone_axes<class_BoneTwistDisperser3D_property_mutable_bone_axes>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:39
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:41
+#: ../../classes/class_bonetwistdisperser3d.rst:59
+#: ../../classes/class_bonetwistdisperser3d.rst:65
+#: ../../classes/class_bonetwistdisperser3d.rst:69
+#: ../../classes/class_bonetwistdisperser3d.rst:73
+#: ../../classes/class_bonetwistdisperser3d.rst:77
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:41
+msgid ":ref:`setting_count<class_BoneTwistDisperser3D_property_setting_count>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:41
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:47
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:53
+#: ../../classes/class_bonetwistdisperser3d.rst:89
+#: ../../classes/class_bonetwistdisperser3d.rst:91
+#: ../../classes/class_bonetwistdisperser3d.rst:93
+#: ../../classes/class_bonetwistdisperser3d.rst:95
+#: ../../classes/class_bonetwistdisperser3d.rst:97
+#: ../../classes/class_bonetwistdisperser3d.rst:99
+#: ../../classes/class_bonetwistdisperser3d.rst:101
+#: ../../classes/class_bonetwistdisperser3d.rst:103
+#: ../../classes/class_bonetwistdisperser3d.rst:105
+#: ../../classes/class_bonetwistdisperser3d.rst:107
+#: ../../classes/class_bonetwistdisperser3d.rst:109
+#: ../../classes/class_bonetwistdisperser3d.rst:111
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:53
+msgid ":ref:`clear_settings<class_BoneTwistDisperser3D_method_clear_settings>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:55
+msgid ":ref:`Curve<class_Curve>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:55
+msgid ":ref:`get_damping_curve<class_BoneTwistDisperser3D_method_get_damping_curve>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:57
+msgid ":ref:`DisperseMode<enum_BoneTwistDisperser3D_DisperseMode>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:57
+msgid ":ref:`get_disperse_mode<class_BoneTwistDisperser3D_method_get_disperse_mode>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:59
+msgid ":ref:`get_end_bone<class_BoneTwistDisperser3D_method_get_end_bone>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:61
+msgid ":ref:`BoneDirection<enum_SkeletonModifier3D_BoneDirection>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:61
+msgid ":ref:`get_end_bone_direction<class_BoneTwistDisperser3D_method_get_end_bone_direction>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:63
+#: ../../classes/class_bonetwistdisperser3d.rst:67
+#: ../../classes/class_bonetwistdisperser3d.rst:75
+#: ../../classes/class_bonetwistdisperser3d.rst:79
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:63
+msgid ":ref:`get_end_bone_name<class_BoneTwistDisperser3D_method_get_end_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:65
+msgid ":ref:`get_joint_bone<class_BoneTwistDisperser3D_method_get_joint_bone>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:67
+msgid ":ref:`get_joint_bone_name<class_BoneTwistDisperser3D_method_get_joint_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:69
+msgid ":ref:`get_joint_count<class_BoneTwistDisperser3D_method_get_joint_count>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:71
+#: ../../classes/class_bonetwistdisperser3d.rst:83
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:71
+msgid ":ref:`get_joint_twist_amount<class_BoneTwistDisperser3D_method_get_joint_twist_amount>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:73
+msgid ":ref:`get_reference_bone<class_BoneTwistDisperser3D_method_get_reference_bone>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:75
+msgid ":ref:`get_reference_bone_name<class_BoneTwistDisperser3D_method_get_reference_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:77
+msgid ":ref:`get_root_bone<class_BoneTwistDisperser3D_method_get_root_bone>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:79
+msgid ":ref:`get_root_bone_name<class_BoneTwistDisperser3D_method_get_root_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:81
+msgid ":ref:`Quaternion<class_Quaternion>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:81
+msgid ":ref:`get_twist_from<class_BoneTwistDisperser3D_method_get_twist_from>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:83
+msgid ":ref:`get_weight_position<class_BoneTwistDisperser3D_method_get_weight_position>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:85
+msgid ":ref:`is_end_bone_extended<class_BoneTwistDisperser3D_method_is_end_bone_extended>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:87
+msgid ":ref:`is_twist_from_rest<class_BoneTwistDisperser3D_method_is_twist_from_rest>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:89
+msgid ":ref:`set_damping_curve<class_BoneTwistDisperser3D_method_set_damping_curve>`\\ (\\ index\\: :ref:`int<class_int>`, curve\\: :ref:`Curve<class_Curve>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:91
+msgid ":ref:`set_disperse_mode<class_BoneTwistDisperser3D_method_set_disperse_mode>`\\ (\\ index\\: :ref:`int<class_int>`, disperse_mode\\: :ref:`DisperseMode<enum_BoneTwistDisperser3D_DisperseMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:93
+msgid ":ref:`set_end_bone<class_BoneTwistDisperser3D_method_set_end_bone>`\\ (\\ index\\: :ref:`int<class_int>`, bone\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:95
+msgid ":ref:`set_end_bone_direction<class_BoneTwistDisperser3D_method_set_end_bone_direction>`\\ (\\ index\\: :ref:`int<class_int>`, bone_direction\\: :ref:`BoneDirection<enum_SkeletonModifier3D_BoneDirection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:97
+msgid ":ref:`set_end_bone_name<class_BoneTwistDisperser3D_method_set_end_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`, bone_name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:99
+msgid ":ref:`set_extend_end_bone<class_BoneTwistDisperser3D_method_set_extend_end_bone>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:101
+msgid ":ref:`set_joint_twist_amount<class_BoneTwistDisperser3D_method_set_joint_twist_amount>`\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, twist_amount\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:103
+msgid ":ref:`set_root_bone<class_BoneTwistDisperser3D_method_set_root_bone>`\\ (\\ index\\: :ref:`int<class_int>`, bone\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:105
+msgid ":ref:`set_root_bone_name<class_BoneTwistDisperser3D_method_set_root_bone_name>`\\ (\\ index\\: :ref:`int<class_int>`, bone_name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:107
+msgid ":ref:`set_twist_from<class_BoneTwistDisperser3D_method_set_twist_from>`\\ (\\ index\\: :ref:`int<class_int>`, from\\: :ref:`Quaternion<class_Quaternion>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:109
+msgid ":ref:`set_twist_from_rest<class_BoneTwistDisperser3D_method_set_twist_from_rest>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:111
+msgid ":ref:`set_weight_position<class_BoneTwistDisperser3D_method_set_weight_position>`\\ (\\ index\\: :ref:`int<class_int>`, weight_position\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:121
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:127
+msgid "enum **DisperseMode**: :ref:`🔗<enum_BoneTwistDisperser3D_DisperseMode>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:133
+msgid ":ref:`DisperseMode<enum_BoneTwistDisperser3D_DisperseMode>` **DISPERSE_MODE_EVEN** = ``0``"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:135
+msgid "Assign amounts so that they monotonically increase from ``0.0`` to ``1.0``, ensuring all weights are equal. For example, with five joints, the amounts would be ``0.2``, ``0.4``, ``0.6``, ``0.8``, and ``1.0`` starting from the root bone."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:141
+msgid ":ref:`DisperseMode<enum_BoneTwistDisperser3D_DisperseMode>` **DISPERSE_MODE_WEIGHTED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:143
+msgid "Assign amounts so that they monotonically increase from ``0.0`` to ``1.0``, based on the length of the bones between joint segments. See also :ref:`set_weight_position()<class_BoneTwistDisperser3D_method_set_weight_position>`."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:149
+msgid ":ref:`DisperseMode<enum_BoneTwistDisperser3D_DisperseMode>` **DISPERSE_MODE_CUSTOM** = ``2``"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:151
+msgid "You can assign arbitrary amounts to the joint list. See also :ref:`set_joint_twist_amount()<class_BoneTwistDisperser3D_method_set_joint_twist_amount>`."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:153
+msgid "When :ref:`is_end_bone_extended()<class_BoneTwistDisperser3D_method_is_end_bone_extended>` is ``false``, a child of the reference bone exists solely to determine the twist axis, so its custom amount has absolutely no effect at all."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:162
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:168
+msgid ":ref:`bool<class_bool>` **mutable_bone_axes** = ``true`` :ref:`🔗<class_BoneTwistDisperser3D_property_mutable_bone_axes>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:172
+msgid "|void| **set_mutable_bone_axes**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:173
+msgid ":ref:`bool<class_bool>` **are_bone_axes_mutable**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:175
+msgid "If ``true``, the solver retrieves the bone axis from the bone pose every frame."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:177
+msgid "If ``false``, the solver retrieves the bone axis from the bone rest and caches it."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:187
+msgid ":ref:`int<class_int>` **setting_count** = ``0`` :ref:`🔗<class_BoneTwistDisperser3D_property_setting_count>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:191
+msgid "|void| **set_setting_count**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:192
+msgid ":ref:`int<class_int>` **get_setting_count**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:194
+msgid "The number of settings."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:203
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:209
+msgid "|void| **clear_settings**\\ (\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_clear_settings>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:211
+msgid "Clears all settings."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:221
+msgid ":ref:`Curve<class_Curve>` **get_damping_curve**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_damping_curve>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:223
+msgid "Returns the damping curve when :ref:`get_disperse_mode()<class_BoneTwistDisperser3D_method_get_disperse_mode>` is :ref:`DISPERSE_MODE_CUSTOM<class_BoneTwistDisperser3D_constant_DISPERSE_MODE_CUSTOM>`."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:233
+msgid ":ref:`DisperseMode<enum_BoneTwistDisperser3D_DisperseMode>` **get_disperse_mode**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_disperse_mode>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:235
+msgid "Returns whether to use automatic amount assignment or to allow manual assignment."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:245
+msgid ":ref:`int<class_int>` **get_end_bone**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_end_bone>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:247
+msgid "Returns the end bone index of the bone chain."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:257
+msgid ":ref:`BoneDirection<enum_SkeletonModifier3D_BoneDirection>` **get_end_bone_direction**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_end_bone_direction>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:259
+msgid "Returns the tail direction of the end bone of the bone chain when :ref:`is_end_bone_extended()<class_BoneTwistDisperser3D_method_is_end_bone_extended>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:269
+msgid ":ref:`String<class_String>` **get_end_bone_name**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_end_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:271
+msgid "Returns the end bone name of the bone chain."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:281
+msgid ":ref:`int<class_int>` **get_joint_bone**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_joint_bone>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:283
+msgid "Returns the bone index at ``joint`` in the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:293
+msgid ":ref:`String<class_String>` **get_joint_bone_name**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_joint_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:295
+msgid "Returns the bone name at ``joint`` in the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:305
+msgid ":ref:`int<class_int>` **get_joint_count**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_joint_count>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:307
+msgid "Returns the joint count of the bone chain's joint list."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:317
+msgid ":ref:`float<class_float>` **get_joint_twist_amount**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_joint_twist_amount>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:319
+msgid "Returns the twist amount at ``joint`` in the bone chain's joint list when :ref:`get_disperse_mode()<class_BoneTwistDisperser3D_method_get_disperse_mode>` is :ref:`DISPERSE_MODE_CUSTOM<class_BoneTwistDisperser3D_constant_DISPERSE_MODE_CUSTOM>`."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:329
+msgid ":ref:`int<class_int>` **get_reference_bone**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_reference_bone>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:331
+msgid "Returns the reference bone to extract twist of the setting at ``index``."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:333
+#: ../../classes/class_bonetwistdisperser3d.rst:347
+msgid "This bone is either the end of the chain or its parent, depending on :ref:`is_end_bone_extended()<class_BoneTwistDisperser3D_method_is_end_bone_extended>`."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:343
+msgid ":ref:`String<class_String>` **get_reference_bone_name**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_reference_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:345
+msgid "Returns the reference bone name to extract twist of the setting at ``index``."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:357
+msgid ":ref:`int<class_int>` **get_root_bone**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_root_bone>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:359
+msgid "Returns the root bone index of the bone chain."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:369
+msgid ":ref:`String<class_String>` **get_root_bone_name**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_root_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:371
+msgid "Returns the root bone name of the bone chain."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:381
+msgid ":ref:`Quaternion<class_Quaternion>` **get_twist_from**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_twist_from>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:383
+msgid "Returns the rotation to an arbitrary state before twisting for the current bone pose to extract the twist when :ref:`is_twist_from_rest()<class_BoneTwistDisperser3D_method_is_twist_from_rest>` is ``false``."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:393
+msgid ":ref:`float<class_float>` **get_weight_position**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_get_weight_position>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:395
+msgid "Returns the position at which to divide the segment between joints for weight assignment when :ref:`get_disperse_mode()<class_BoneTwistDisperser3D_method_get_disperse_mode>` is :ref:`DISPERSE_MODE_WEIGHTED<class_BoneTwistDisperser3D_constant_DISPERSE_MODE_WEIGHTED>`."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:405
+msgid ":ref:`bool<class_bool>` **is_end_bone_extended**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_is_end_bone_extended>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:407
+msgid "Returns ``true`` if the end bone is extended to have a tail."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:417
+msgid ":ref:`bool<class_bool>` **is_twist_from_rest**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_BoneTwistDisperser3D_method_is_twist_from_rest>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:419
+msgid "Returns ``true`` if extracting the twist amount from the difference between the bone rest and the current bone pose."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:429
+msgid "|void| **set_damping_curve**\\ (\\ index\\: :ref:`int<class_int>`, curve\\: :ref:`Curve<class_Curve>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_damping_curve>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:431
+msgid "Sets the damping curve when :ref:`get_disperse_mode()<class_BoneTwistDisperser3D_method_get_disperse_mode>` is :ref:`DISPERSE_MODE_CUSTOM<class_BoneTwistDisperser3D_constant_DISPERSE_MODE_CUSTOM>`."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:441
+msgid "|void| **set_disperse_mode**\\ (\\ index\\: :ref:`int<class_int>`, disperse_mode\\: :ref:`DisperseMode<enum_BoneTwistDisperser3D_DisperseMode>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_disperse_mode>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:443
+msgid "Sets whether to use automatic amount assignment or to allow manual assignment."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:453
+msgid "|void| **set_end_bone**\\ (\\ index\\: :ref:`int<class_int>`, bone\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_end_bone>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:455
+msgid "Sets the end bone index of the bone chain."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:465
+msgid "|void| **set_end_bone_direction**\\ (\\ index\\: :ref:`int<class_int>`, bone_direction\\: :ref:`BoneDirection<enum_SkeletonModifier3D_BoneDirection>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_end_bone_direction>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:467
+msgid "Sets the end bone tail direction of the bone chain when :ref:`is_end_bone_extended()<class_BoneTwistDisperser3D_method_is_end_bone_extended>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:477
+msgid "|void| **set_end_bone_name**\\ (\\ index\\: :ref:`int<class_int>`, bone_name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_end_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:479
+msgid "Sets the end bone name of the bone chain."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:481
+msgid "\\ **Note:** The end bone must be a child of the root bone."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:491
+msgid "|void| **set_extend_end_bone**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_extend_end_bone>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:493
+msgid "If ``enabled`` is ``true``, the end bone is extended to have a tail."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:495
+msgid "If ``enabled`` is ``false``, :ref:`get_reference_bone()<class_BoneTwistDisperser3D_method_get_reference_bone>` becomes a parent of the end bone and it uses the vector to the end bone as a twist axis."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:505
+msgid "|void| **set_joint_twist_amount**\\ (\\ index\\: :ref:`int<class_int>`, joint\\: :ref:`int<class_int>`, twist_amount\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_joint_twist_amount>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:507
+msgid "Sets the twist amount at ``joint`` in the bone chain's joint list when :ref:`get_disperse_mode()<class_BoneTwistDisperser3D_method_get_disperse_mode>` is :ref:`DISPERSE_MODE_CUSTOM<class_BoneTwistDisperser3D_constant_DISPERSE_MODE_CUSTOM>`."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:517
+msgid "|void| **set_root_bone**\\ (\\ index\\: :ref:`int<class_int>`, bone\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_root_bone>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:519
+msgid "Sets the root bone index of the bone chain."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:529
+msgid "|void| **set_root_bone_name**\\ (\\ index\\: :ref:`int<class_int>`, bone_name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_root_bone_name>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:531
+msgid "Sets the root bone name of the bone chain."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:541
+msgid "|void| **set_twist_from**\\ (\\ index\\: :ref:`int<class_int>`, from\\: :ref:`Quaternion<class_Quaternion>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_twist_from>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:543
+msgid "Sets the rotation to an arbitrary state before twisting for the current bone pose to extract the twist when :ref:`is_twist_from_rest()<class_BoneTwistDisperser3D_method_is_twist_from_rest>` is ``false``."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:545
+msgid "In other words, by calling :ref:`set_twist_from()<class_BoneTwistDisperser3D_method_set_twist_from>` by :ref:`SkeletonModifier3D.modification_processed<class_SkeletonModifier3D_signal_modification_processed>` of a specific :ref:`SkeletonModifier3D<class_SkeletonModifier3D>`, you can extract only the twists generated by modifiers processed after that but before this **BoneTwistDisperser3D**."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:555
+msgid "|void| **set_twist_from_rest**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_twist_from_rest>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:557
+msgid "If ``enabled`` is ``true``, it extracts the twist amount from the difference between the bone rest and the current bone pose."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:559
+msgid "If ``enabled`` is ``false``, it extracts the twist amount from the difference between :ref:`get_twist_from()<class_BoneTwistDisperser3D_method_get_twist_from>` and the current bone pose. See also :ref:`set_twist_from()<class_BoneTwistDisperser3D_method_set_twist_from>`."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:569
+msgid "|void| **set_weight_position**\\ (\\ index\\: :ref:`int<class_int>`, weight_position\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_BoneTwistDisperser3D_method_set_weight_position>`"
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:571
+msgid "Sets the position at which to divide the segment between joints for weight assignment when :ref:`get_disperse_mode()<class_BoneTwistDisperser3D_method_get_disperse_mode>` is :ref:`DISPERSE_MODE_WEIGHTED<class_BoneTwistDisperser3D_constant_DISPERSE_MODE_WEIGHTED>`."
+msgstr ""
+
+#: ../../classes/class_bonetwistdisperser3d.rst:573
+msgid "For example, when ``weight_position`` is ``0.5``, if two bone segments with a length of ``1.0`` exist between three joints, weights are assigned to each joint from root to end at ratios of ``0.5``, ``1.0``, and ``0.5``. Then amounts become ``0.25``, ``0.75``, and ``1.0`` respectively."
+msgstr ""

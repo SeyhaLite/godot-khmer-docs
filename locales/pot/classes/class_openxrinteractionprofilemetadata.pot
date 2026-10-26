@@ -1,0 +1,125 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:11
+msgid "OpenXRInteractionProfileMetadata"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:15
+msgid "Meta class registering supported devices in OpenXR."
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:22
+msgid "This class allows OpenXR core and extensions to register metadata relating to supported interaction devices such as controllers, trackers, haptic devices, etc. It is primarily used by the action map editor and to sanitize any action map by removing extension-dependent entries when applicable."
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:27
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:33
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:35
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:37
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:39
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:41
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:33
+msgid ":ref:`register_interaction_profile<class_OpenXRInteractionProfileMetadata_method_register_interaction_profile>`\\ (\\ display_name\\: :ref:`String<class_String>`, openxr_path\\: :ref:`String<class_String>`, openxr_extension_names\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:35
+msgid ":ref:`register_io_path<class_OpenXRInteractionProfileMetadata_method_register_io_path>`\\ (\\ interaction_profile\\: :ref:`String<class_String>`, display_name\\: :ref:`String<class_String>`, toplevel_path\\: :ref:`String<class_String>`, openxr_path\\: :ref:`String<class_String>`, openxr_extension_names\\: :ref:`String<class_String>`, action_type\\: :ref:`ActionType<enum_OpenXRAction_ActionType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:37
+msgid ":ref:`register_path_rename<class_OpenXRInteractionProfileMetadata_method_register_path_rename>`\\ (\\ old_name\\: :ref:`String<class_String>`, new_name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:39
+msgid ":ref:`register_profile_rename<class_OpenXRInteractionProfileMetadata_method_register_profile_rename>`\\ (\\ old_name\\: :ref:`String<class_String>`, new_name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:41
+msgid ":ref:`register_top_level_path<class_OpenXRInteractionProfileMetadata_method_register_top_level_path>`\\ (\\ display_name\\: :ref:`String<class_String>`, openxr_path\\: :ref:`String<class_String>`, openxr_extension_names\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:51
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:57
+msgid "|void| **register_interaction_profile**\\ (\\ display_name\\: :ref:`String<class_String>`, openxr_path\\: :ref:`String<class_String>`, openxr_extension_names\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_OpenXRInteractionProfileMetadata_method_register_interaction_profile>`"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:59
+msgid "Registers an interaction profile using its OpenXR designation (e.g. ``/interaction_profiles/khr/simple_controller`` is the profile for OpenXR's simple controller profile)."
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:61
+msgid "\\ ``display_name`` is the description shown to the user. ``openxr_path`` is the interaction profile path being registered. ``openxr_extension_names`` optionally restricts this profile to the given extension being enabled/available. If the extension is not available, the profile and all related entries used in an action map are filtered out."
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:71
+msgid "|void| **register_io_path**\\ (\\ interaction_profile\\: :ref:`String<class_String>`, display_name\\: :ref:`String<class_String>`, toplevel_path\\: :ref:`String<class_String>`, openxr_path\\: :ref:`String<class_String>`, openxr_extension_names\\: :ref:`String<class_String>`, action_type\\: :ref:`ActionType<enum_OpenXRAction_ActionType>`\\ ) :ref:`🔗<class_OpenXRInteractionProfileMetadata_method_register_io_path>`"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:73
+msgid "Registers an input/output path for the given ``interaction_profile``. The profile should previously have been registered using :ref:`register_interaction_profile()<class_OpenXRInteractionProfileMetadata_method_register_interaction_profile>`. ``display_name`` is the description shown to the user. ``toplevel_path`` specifies the bind path this input/output can be bound to (e.g. ``/user/hand/left`` or ``/user/hand/right``). ``openxr_path`` is the action input/output being registered (e.g. ``/user/hand/left/input/aim/pose``). ``openxr_extension_names`` restricts this input/output to an enabled/available extension, this doesn't need to repeat the extension on the profile but relates to overlapping extension (e.g. ``XR_EXT_palm_pose`` that introduces ``…/input/palm_ext/pose`` input paths). ``action_type`` defines the type of input or output provided by OpenXR."
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:83
+msgid "|void| **register_path_rename**\\ (\\ old_name\\: :ref:`String<class_String>`, new_name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_OpenXRInteractionProfileMetadata_method_register_path_rename>`"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:85
+msgid "Allows for renaming old input/output paths to new paths in order to load and process older action maps."
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:95
+msgid "|void| **register_profile_rename**\\ (\\ old_name\\: :ref:`String<class_String>`, new_name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_OpenXRInteractionProfileMetadata_method_register_profile_rename>`"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:97
+msgid "Allows for renaming old interaction profile paths to new paths in order to load and process older action maps."
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:107
+msgid "|void| **register_top_level_path**\\ (\\ display_name\\: :ref:`String<class_String>`, openxr_path\\: :ref:`String<class_String>`, openxr_extension_names\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_OpenXRInteractionProfileMetadata_method_register_top_level_path>`"
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:109
+msgid "Registers a top level path to which profiles can be bound. For instance ``/user/hand/left`` refers to the bind point for the player's left hand. Extensions can register additional top level paths, for instance a haptic vest extension might register ``/user/body/vest``."
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:111
+msgid "\\ ``display_name`` is the name shown to the user. ``openxr_path`` is the top level path being registered. ``openxr_extension_names`` is optional and ensures the top level path is only used if the specified extension is available/enabled."
+msgstr ""
+
+#: ../../classes/class_openxrinteractionprofilemetadata.rst:113
+msgid "When a top level path ends up being bound by OpenXR, an :ref:`XRPositionalTracker<class_XRPositionalTracker>` is instantiated to manage the state of the device."
+msgstr ""

@@ -1,0 +1,4410 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_textedit.rst:-1
+msgid "textarea"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:14
+msgid "TextEdit"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:16
+msgid "**Inherits:** :ref:`Control<class_Control>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:18
+msgid "**Inherited By:** :ref:`CodeEdit<class_CodeEdit>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:20
+msgid "A multiline text editor."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:25
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:27
+msgid "A multiline text editor. It also has limited facilities for editing code, such as syntax highlighting support. For more advanced facilities for editing code, see :ref:`CodeEdit<class_CodeEdit>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:29
+msgid "While entering text, it is possible to insert special characters using Unicode, OEM or Windows alt codes:"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:31
+msgid "To enter Unicode codepoints, hold :kbd:`Alt` and type the codepoint on the numpad. For example, to enter the character ``á`` (U+00E1), hold :kbd:`Alt` and type :kbd:`+E1` on the numpad (the leading zeroes can be omitted)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:33
+msgid "To enter OEM codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (OEM 160), hold :kbd:`Alt` and type ``160`` on the numpad."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:35
+msgid "To enter Windows codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (Windows 0225), hold :kbd:`Alt` and type :kbd:`0`, :kbd:`2`, :kbd:`2`, :kbd:`5` on the numpad. The leading zero here must **not** be omitted, as this is how Windows codepoints are distinguished from OEM codepoints."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:37
+msgid "\\ **Note:** Most viewport, caret, and edit methods contain a ``caret_index`` argument for :ref:`caret_multiple<class_TextEdit_property_caret_multiple>` support. The argument should be one of the following: ``-1`` for all carets, ``0`` for the main caret, or greater than ``0`` for secondary carets in the order they were created."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:39
+msgid "\\ **Note:** When holding down :kbd:`Alt`, the vertical scroll wheel will scroll 5 times as fast as it would normally do. This also works in the Godot script editor."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:44
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:50
+msgid ":ref:`AutowrapMode<enum_TextServer_AutowrapMode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:50
+msgid ":ref:`autowrap_mode<class_TextEdit_property_autowrap_mode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:50
+msgid "``3``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:52
+#: ../../classes/class_textedit.rst:54
+#: ../../classes/class_textedit.rst:58
+#: ../../classes/class_textedit.rst:60
+#: ../../classes/class_textedit.rst:62
+#: ../../classes/class_textedit.rst:64
+#: ../../classes/class_textedit.rst:68
+#: ../../classes/class_textedit.rst:72
+#: ../../classes/class_textedit.rst:74
+#: ../../classes/class_textedit.rst:76
+#: ../../classes/class_textedit.rst:78
+#: ../../classes/class_textedit.rst:80
+#: ../../classes/class_textedit.rst:82
+#: ../../classes/class_textedit.rst:84
+#: ../../classes/class_textedit.rst:86
+#: ../../classes/class_textedit.rst:90
+#: ../../classes/class_textedit.rst:92
+#: ../../classes/class_textedit.rst:94
+#: ../../classes/class_textedit.rst:98
+#: ../../classes/class_textedit.rst:100
+#: ../../classes/class_textedit.rst:108
+#: ../../classes/class_textedit.rst:110
+#: ../../classes/class_textedit.rst:114
+#: ../../classes/class_textedit.rst:116
+#: ../../classes/class_textedit.rst:122
+#: ../../classes/class_textedit.rst:124
+#: ../../classes/class_textedit.rst:132
+#: ../../classes/class_textedit.rst:138
+#: ../../classes/class_textedit.rst:140
+#: ../../classes/class_textedit.rst:142
+#: ../../classes/class_textedit.rst:144
+#: ../../classes/class_textedit.rst:344
+#: ../../classes/class_textedit.rst:346
+#: ../../classes/class_textedit.rst:348
+#: ../../classes/class_textedit.rst:350
+#: ../../classes/class_textedit.rst:358
+#: ../../classes/class_textedit.rst:360
+#: ../../classes/class_textedit.rst:362
+#: ../../classes/class_textedit.rst:364
+#: ../../classes/class_textedit.rst:366
+#: ../../classes/class_textedit.rst:368
+#: ../../classes/class_textedit.rst:370
+#: ../../classes/class_textedit.rst:372
+#: ../../classes/class_textedit.rst:374
+#: ../../classes/class_textedit.rst:376
+#: ../../classes/class_textedit.rst:378
+#: ../../classes/class_textedit.rst:380
+#: ../../classes/class_textedit.rst:382
+#: ../../classes/class_textedit.rst:390
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:52
+msgid ":ref:`backspace_deletes_composite_character_enabled<class_TextEdit_property_backspace_deletes_composite_character_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:52
+#: ../../classes/class_textedit.rst:54
+#: ../../classes/class_textedit.rst:58
+#: ../../classes/class_textedit.rst:60
+#: ../../classes/class_textedit.rst:76
+#: ../../classes/class_textedit.rst:78
+#: ../../classes/class_textedit.rst:80
+#: ../../classes/class_textedit.rst:90
+#: ../../classes/class_textedit.rst:92
+#: ../../classes/class_textedit.rst:94
+#: ../../classes/class_textedit.rst:100
+#: ../../classes/class_textedit.rst:108
+#: ../../classes/class_textedit.rst:110
+#: ../../classes/class_textedit.rst:114
+#: ../../classes/class_textedit.rst:116
+#: ../../classes/class_textedit.rst:138
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:54
+msgid ":ref:`caret_blink<class_TextEdit_property_caret_blink>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:56
+#: ../../classes/class_textedit.rst:118
+#: ../../classes/class_textedit.rst:120
+#: ../../classes/class_textedit.rst:300
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:56
+msgid ":ref:`caret_blink_interval<class_TextEdit_property_caret_blink_interval>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:56
+msgid "``0.65``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:58
+msgid ":ref:`caret_draw_when_editable_disabled<class_TextEdit_property_caret_draw_when_editable_disabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:60
+msgid ":ref:`caret_mid_grapheme<class_TextEdit_property_caret_mid_grapheme>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:62
+msgid ":ref:`caret_move_on_right_click<class_TextEdit_property_caret_move_on_right_click>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:62
+#: ../../classes/class_textedit.rst:64
+#: ../../classes/class_textedit.rst:68
+#: ../../classes/class_textedit.rst:72
+#: ../../classes/class_textedit.rst:74
+#: ../../classes/class_textedit.rst:82
+#: ../../classes/class_textedit.rst:84
+#: ../../classes/class_textedit.rst:86
+#: ../../classes/class_textedit.rst:98
+#: ../../classes/class_textedit.rst:122
+#: ../../classes/class_textedit.rst:124
+#: ../../classes/class_textedit.rst:132
+#: ../../classes/class_textedit.rst:140
+#: ../../classes/class_textedit.rst:142
+#: ../../classes/class_textedit.rst:144
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:64
+msgid ":ref:`caret_multiple<class_TextEdit_property_caret_multiple>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:66
+msgid ":ref:`CaretType<enum_TextEdit_CaretType>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:66
+msgid ":ref:`caret_type<class_TextEdit_property_caret_type>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:66
+#: ../../classes/class_textedit.rst:112
+#: ../../classes/class_textedit.rst:126
+#: ../../classes/class_textedit.rst:136
+#: ../../classes/class_textedit.rst:146
+#: ../../classes/class_textedit.rst:520
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:68
+msgid ":ref:`context_menu_enabled<class_TextEdit_property_context_menu_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:70
+#: ../../classes/class_textedit.rst:96
+#: ../../classes/class_textedit.rst:106
+#: ../../classes/class_textedit.rst:134
+#: ../../classes/class_textedit.rst:232
+#: ../../classes/class_textedit.rst:248
+#: ../../classes/class_textedit.rst:262
+#: ../../classes/class_textedit.rst:270
+#: ../../classes/class_textedit.rst:302
+#: ../../classes/class_textedit.rst:340
+#: ../../classes/class_textedit.rst:342
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:70
+msgid ":ref:`custom_word_separators<class_TextEdit_property_custom_word_separators>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:70
+#: ../../classes/class_textedit.rst:96
+#: ../../classes/class_textedit.rst:106
+#: ../../classes/class_textedit.rst:134
+msgid "``\"\"``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:72
+msgid ":ref:`deselect_on_focus_loss_enabled<class_TextEdit_property_deselect_on_focus_loss_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:74
+msgid ":ref:`drag_and_drop_selection_enabled<class_TextEdit_property_drag_and_drop_selection_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:76
+msgid ":ref:`draw_control_chars<class_TextEdit_property_draw_control_chars>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:78
+msgid ":ref:`draw_spaces<class_TextEdit_property_draw_spaces>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:80
+msgid ":ref:`draw_tabs<class_TextEdit_property_draw_tabs>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:82
+msgid ":ref:`editable<class_TextEdit_property_editable>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:84
+msgid ":ref:`emoji_menu_enabled<class_TextEdit_property_emoji_menu_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:86
+msgid ":ref:`empty_selection_clipboard_enabled<class_TextEdit_property_empty_selection_clipboard_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:88
+msgid ":ref:`FocusMode<enum_Control_FocusMode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:88
+msgid "focus_mode"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:88
+msgid "``2`` (overrides :ref:`Control<class_Control_property_focus_mode>`)"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:90
+msgid ":ref:`highlight_all_occurrences<class_TextEdit_property_highlight_all_occurrences>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:92
+msgid ":ref:`highlight_current_line<class_TextEdit_property_highlight_current_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:94
+msgid ":ref:`indent_wrapped_lines<class_TextEdit_property_indent_wrapped_lines>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:96
+msgid ":ref:`language<class_TextEdit_property_language>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:98
+msgid ":ref:`middle_mouse_paste_enabled<class_TextEdit_property_middle_mouse_paste_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:100
+msgid ":ref:`minimap_draw<class_TextEdit_property_minimap_draw>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:102
+#: ../../classes/class_textedit.rst:112
+#: ../../classes/class_textedit.rst:170
+#: ../../classes/class_textedit.rst:214
+#: ../../classes/class_textedit.rst:216
+#: ../../classes/class_textedit.rst:222
+#: ../../classes/class_textedit.rst:224
+#: ../../classes/class_textedit.rst:226
+#: ../../classes/class_textedit.rst:228
+#: ../../classes/class_textedit.rst:230
+#: ../../classes/class_textedit.rst:236
+#: ../../classes/class_textedit.rst:240
+#: ../../classes/class_textedit.rst:242
+#: ../../classes/class_textedit.rst:244
+#: ../../classes/class_textedit.rst:246
+#: ../../classes/class_textedit.rst:254
+#: ../../classes/class_textedit.rst:264
+#: ../../classes/class_textedit.rst:268
+#: ../../classes/class_textedit.rst:272
+#: ../../classes/class_textedit.rst:274
+#: ../../classes/class_textedit.rst:282
+#: ../../classes/class_textedit.rst:284
+#: ../../classes/class_textedit.rst:286
+#: ../../classes/class_textedit.rst:290
+#: ../../classes/class_textedit.rst:294
+#: ../../classes/class_textedit.rst:298
+#: ../../classes/class_textedit.rst:304
+#: ../../classes/class_textedit.rst:306
+#: ../../classes/class_textedit.rst:308
+#: ../../classes/class_textedit.rst:310
+#: ../../classes/class_textedit.rst:312
+#: ../../classes/class_textedit.rst:316
+#: ../../classes/class_textedit.rst:318
+#: ../../classes/class_textedit.rst:320
+#: ../../classes/class_textedit.rst:322
+#: ../../classes/class_textedit.rst:326
+#: ../../classes/class_textedit.rst:328
+#: ../../classes/class_textedit.rst:330
+#: ../../classes/class_textedit.rst:334
+#: ../../classes/class_textedit.rst:336
+#: ../../classes/class_textedit.rst:338
+#: ../../classes/class_textedit.rst:516
+#: ../../classes/class_textedit.rst:518
+#: ../../classes/class_textedit.rst:520
+#: ../../classes/class_textedit.rst:522
+#: ../../classes/class_textedit.rst:526
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:102
+msgid ":ref:`minimap_width<class_TextEdit_property_minimap_width>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:102
+msgid "``80``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:104
+msgid ":ref:`CursorShape<enum_Control_CursorShape>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:104
+msgid "mouse_default_cursor_shape"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:104
+msgid "``1`` (overrides :ref:`Control<class_Control_property_mouse_default_cursor_shape>`)"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:106
+msgid ":ref:`placeholder_text<class_TextEdit_property_placeholder_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:108
+msgid ":ref:`scroll_fit_content_height<class_TextEdit_property_scroll_fit_content_height>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:110
+msgid ":ref:`scroll_fit_content_width<class_TextEdit_property_scroll_fit_content_width>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:112
+msgid ":ref:`scroll_horizontal<class_TextEdit_property_scroll_horizontal>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:114
+msgid ":ref:`scroll_past_end_of_file<class_TextEdit_property_scroll_past_end_of_file>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:116
+msgid ":ref:`scroll_smooth<class_TextEdit_property_scroll_smooth>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:118
+msgid ":ref:`scroll_v_scroll_speed<class_TextEdit_property_scroll_v_scroll_speed>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:118
+msgid "``80.0``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:120
+msgid ":ref:`scroll_vertical<class_TextEdit_property_scroll_vertical>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:120
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:122
+msgid ":ref:`selecting_enabled<class_TextEdit_property_selecting_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:124
+msgid ":ref:`shortcut_keys_enabled<class_TextEdit_property_shortcut_keys_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:126
+msgid ":ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:126
+msgid ":ref:`structured_text_bidi_override<class_TextEdit_property_structured_text_bidi_override>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:128
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:128
+msgid ":ref:`structured_text_bidi_override_options<class_TextEdit_property_structured_text_bidi_override_options>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:128
+msgid "``[]``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:130
+msgid ":ref:`SyntaxHighlighter<class_SyntaxHighlighter>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:130
+msgid ":ref:`syntax_highlighter<class_TextEdit_property_syntax_highlighter>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:132
+msgid ":ref:`tab_input_mode<class_TextEdit_property_tab_input_mode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:134
+msgid ":ref:`text<class_TextEdit_property_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:136
+msgid ":ref:`TextDirection<enum_Control_TextDirection>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:136
+msgid ":ref:`text_direction<class_TextEdit_property_text_direction>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:138
+msgid ":ref:`use_custom_word_separators<class_TextEdit_property_use_custom_word_separators>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:140
+msgid ":ref:`use_default_word_separators<class_TextEdit_property_use_default_word_separators>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:142
+msgid ":ref:`virtual_keyboard_enabled<class_TextEdit_property_virtual_keyboard_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:144
+msgid ":ref:`virtual_keyboard_show_on_focus<class_TextEdit_property_virtual_keyboard_show_on_focus>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:146
+msgid ":ref:`LineWrappingMode<enum_TextEdit_LineWrappingMode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:146
+msgid ":ref:`wrap_mode<class_TextEdit_property_wrap_mode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:152
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:158
+#: ../../classes/class_textedit.rst:160
+#: ../../classes/class_textedit.rst:162
+#: ../../classes/class_textedit.rst:164
+#: ../../classes/class_textedit.rst:166
+#: ../../classes/class_textedit.rst:168
+#: ../../classes/class_textedit.rst:172
+#: ../../classes/class_textedit.rst:174
+#: ../../classes/class_textedit.rst:176
+#: ../../classes/class_textedit.rst:178
+#: ../../classes/class_textedit.rst:180
+#: ../../classes/class_textedit.rst:182
+#: ../../classes/class_textedit.rst:184
+#: ../../classes/class_textedit.rst:186
+#: ../../classes/class_textedit.rst:188
+#: ../../classes/class_textedit.rst:190
+#: ../../classes/class_textedit.rst:192
+#: ../../classes/class_textedit.rst:194
+#: ../../classes/class_textedit.rst:196
+#: ../../classes/class_textedit.rst:198
+#: ../../classes/class_textedit.rst:200
+#: ../../classes/class_textedit.rst:202
+#: ../../classes/class_textedit.rst:204
+#: ../../classes/class_textedit.rst:206
+#: ../../classes/class_textedit.rst:208
+#: ../../classes/class_textedit.rst:210
+#: ../../classes/class_textedit.rst:212
+#: ../../classes/class_textedit.rst:352
+#: ../../classes/class_textedit.rst:354
+#: ../../classes/class_textedit.rst:356
+#: ../../classes/class_textedit.rst:384
+#: ../../classes/class_textedit.rst:386
+#: ../../classes/class_textedit.rst:388
+#: ../../classes/class_textedit.rst:392
+#: ../../classes/class_textedit.rst:394
+#: ../../classes/class_textedit.rst:396
+#: ../../classes/class_textedit.rst:398
+#: ../../classes/class_textedit.rst:400
+#: ../../classes/class_textedit.rst:402
+#: ../../classes/class_textedit.rst:404
+#: ../../classes/class_textedit.rst:406
+#: ../../classes/class_textedit.rst:410
+#: ../../classes/class_textedit.rst:412
+#: ../../classes/class_textedit.rst:414
+#: ../../classes/class_textedit.rst:416
+#: ../../classes/class_textedit.rst:418
+#: ../../classes/class_textedit.rst:420
+#: ../../classes/class_textedit.rst:422
+#: ../../classes/class_textedit.rst:424
+#: ../../classes/class_textedit.rst:426
+#: ../../classes/class_textedit.rst:428
+#: ../../classes/class_textedit.rst:430
+#: ../../classes/class_textedit.rst:432
+#: ../../classes/class_textedit.rst:434
+#: ../../classes/class_textedit.rst:436
+#: ../../classes/class_textedit.rst:438
+#: ../../classes/class_textedit.rst:440
+#: ../../classes/class_textedit.rst:442
+#: ../../classes/class_textedit.rst:444
+#: ../../classes/class_textedit.rst:446
+#: ../../classes/class_textedit.rst:448
+#: ../../classes/class_textedit.rst:450
+#: ../../classes/class_textedit.rst:452
+#: ../../classes/class_textedit.rst:454
+#: ../../classes/class_textedit.rst:456
+#: ../../classes/class_textedit.rst:458
+#: ../../classes/class_textedit.rst:460
+#: ../../classes/class_textedit.rst:462
+#: ../../classes/class_textedit.rst:464
+#: ../../classes/class_textedit.rst:466
+#: ../../classes/class_textedit.rst:468
+#: ../../classes/class_textedit.rst:470
+#: ../../classes/class_textedit.rst:472
+#: ../../classes/class_textedit.rst:474
+#: ../../classes/class_textedit.rst:476
+#: ../../classes/class_textedit.rst:478
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:158
+msgid ":ref:`_backspace<class_TextEdit_private_method__backspace>`\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:160
+msgid ":ref:`_copy<class_TextEdit_private_method__copy>`\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:162
+msgid ":ref:`_cut<class_TextEdit_private_method__cut>`\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:164
+msgid ":ref:`_handle_unicode_input<class_TextEdit_private_method__handle_unicode_input>`\\ (\\ unicode_char\\: :ref:`int<class_int>`, caret_index\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:166
+msgid ":ref:`_paste<class_TextEdit_private_method__paste>`\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:168
+msgid ":ref:`_paste_primary_clipboard<class_TextEdit_private_method__paste_primary_clipboard>`\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:170
+msgid ":ref:`add_caret<class_TextEdit_method_add_caret>`\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:172
+msgid ":ref:`add_caret_at_carets<class_TextEdit_method_add_caret_at_carets>`\\ (\\ below\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:174
+msgid ":ref:`add_gutter<class_TextEdit_method_add_gutter>`\\ (\\ at\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:176
+msgid ":ref:`add_selection_for_next_occurrence<class_TextEdit_method_add_selection_for_next_occurrence>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:178
+msgid ":ref:`adjust_carets_after_edit<class_TextEdit_method_adjust_carets_after_edit>`\\ (\\ caret\\: :ref:`int<class_int>`, from_line\\: :ref:`int<class_int>`, from_col\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`, to_col\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:180
+msgid ":ref:`adjust_viewport_to_caret<class_TextEdit_method_adjust_viewport_to_caret>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:182
+msgid ":ref:`apply_ime<class_TextEdit_method_apply_ime>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:184
+msgid ":ref:`backspace<class_TextEdit_method_backspace>`\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:186
+msgid ":ref:`begin_complex_operation<class_TextEdit_method_begin_complex_operation>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:188
+msgid ":ref:`begin_multicaret_edit<class_TextEdit_method_begin_multicaret_edit>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:190
+msgid ":ref:`cancel_ime<class_TextEdit_method_cancel_ime>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:192
+msgid ":ref:`center_viewport_to_caret<class_TextEdit_method_center_viewport_to_caret>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:194
+msgid ":ref:`clear<class_TextEdit_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:196
+msgid ":ref:`clear_undo_history<class_TextEdit_method_clear_undo_history>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:198
+msgid ":ref:`collapse_carets<class_TextEdit_method_collapse_carets>`\\ (\\ from_line\\: :ref:`int<class_int>`, from_column\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`, to_column\\: :ref:`int<class_int>`, inclusive\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:200
+msgid ":ref:`copy<class_TextEdit_method_copy>`\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:202
+msgid ":ref:`cut<class_TextEdit_method_cut>`\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:204
+msgid ":ref:`delete_selection<class_TextEdit_method_delete_selection>`\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:206
+msgid ":ref:`deselect<class_TextEdit_method_deselect>`\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:208
+msgid ":ref:`end_action<class_TextEdit_method_end_action>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:210
+msgid ":ref:`end_complex_operation<class_TextEdit_method_end_complex_operation>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:212
+msgid ":ref:`end_multicaret_edit<class_TextEdit_method_end_multicaret_edit>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:214
+msgid ":ref:`get_caret_column<class_TextEdit_method_get_caret_column>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:216
+msgid ":ref:`get_caret_count<class_TextEdit_method_get_caret_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:218
+#: ../../classes/class_textedit.rst:278
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:218
+msgid ":ref:`get_caret_draw_pos<class_TextEdit_method_get_caret_draw_pos>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:220
+#: ../../classes/class_textedit.rst:324
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:220
+msgid ":ref:`get_caret_index_edit_order<class_TextEdit_method_get_caret_index_edit_order>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:222
+msgid ":ref:`get_caret_line<class_TextEdit_method_get_caret_line>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:224
+msgid ":ref:`get_caret_wrap_index<class_TextEdit_method_get_caret_wrap_index>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:226
+msgid ":ref:`get_first_non_whitespace_column<class_TextEdit_method_get_first_non_whitespace_column>`\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:228
+msgid ":ref:`get_first_visible_line<class_TextEdit_method_get_first_visible_line>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:230
+msgid ":ref:`get_gutter_count<class_TextEdit_method_get_gutter_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:232
+msgid ":ref:`get_gutter_name<class_TextEdit_method_get_gutter_name>`\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:234
+msgid ":ref:`GutterType<enum_TextEdit_GutterType>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:234
+msgid ":ref:`get_gutter_type<class_TextEdit_method_get_gutter_type>`\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:236
+msgid ":ref:`get_gutter_width<class_TextEdit_method_get_gutter_width>`\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:238
+msgid ":ref:`HScrollBar<class_HScrollBar>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:238
+msgid ":ref:`get_h_scroll_bar<class_TextEdit_method_get_h_scroll_bar>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:240
+msgid ":ref:`get_indent_level<class_TextEdit_method_get_indent_level>`\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:242
+msgid ":ref:`get_last_full_visible_line<class_TextEdit_method_get_last_full_visible_line>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:244
+msgid ":ref:`get_last_full_visible_line_wrap_index<class_TextEdit_method_get_last_full_visible_line_wrap_index>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:246
+msgid ":ref:`get_last_unhidden_line<class_TextEdit_method_get_last_unhidden_line>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:248
+msgid ":ref:`get_line<class_TextEdit_method_get_line>`\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:250
+#: ../../classes/class_textedit.rst:258
+#: ../../classes/class_textedit.rst:490
+#: ../../classes/class_textedit.rst:492
+#: ../../classes/class_textedit.rst:494
+#: ../../classes/class_textedit.rst:496
+#: ../../classes/class_textedit.rst:498
+#: ../../classes/class_textedit.rst:500
+#: ../../classes/class_textedit.rst:502
+#: ../../classes/class_textedit.rst:504
+#: ../../classes/class_textedit.rst:506
+#: ../../classes/class_textedit.rst:508
+#: ../../classes/class_textedit.rst:510
+#: ../../classes/class_textedit.rst:512
+#: ../../classes/class_textedit.rst:514
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:250
+msgid ":ref:`get_line_background_color<class_TextEdit_method_get_line_background_color>`\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:252
+#: ../../classes/class_textedit.rst:288
+#: ../../classes/class_textedit.rst:292
+#: ../../classes/class_textedit.rst:408
+msgid ":ref:`Vector2i<class_Vector2i>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:252
+msgid ":ref:`get_line_column_at_pos<class_TextEdit_method_get_line_column_at_pos>`\\ (\\ position\\: :ref:`Vector2i<class_Vector2i>`, clamp_line\\: :ref:`bool<class_bool>` = true, clamp_column\\: :ref:`bool<class_bool>` = true\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:254
+msgid ":ref:`get_line_count<class_TextEdit_method_get_line_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:256
+#: ../../classes/class_textedit.rst:528
+#: ../../classes/class_textedit.rst:530
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:256
+msgid ":ref:`get_line_gutter_icon<class_TextEdit_method_get_line_gutter_icon>`\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:258
+msgid ":ref:`get_line_gutter_item_color<class_TextEdit_method_get_line_gutter_item_color>`\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:260
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:260
+msgid ":ref:`get_line_gutter_metadata<class_TextEdit_method_get_line_gutter_metadata>`\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:262
+msgid ":ref:`get_line_gutter_text<class_TextEdit_method_get_line_gutter_text>`\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:264
+msgid ":ref:`get_line_height<class_TextEdit_method_get_line_height>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:266
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\]"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:266
+msgid ":ref:`get_line_ranges_from_carets<class_TextEdit_method_get_line_ranges_from_carets>`\\ (\\ only_selections\\: :ref:`bool<class_bool>` = false, merge_adjacent\\: :ref:`bool<class_bool>` = true\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:268
+msgid ":ref:`get_line_width<class_TextEdit_method_get_line_width>`\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:270
+msgid ":ref:`get_line_with_ime<class_TextEdit_method_get_line_with_ime>`\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:272
+msgid ":ref:`get_line_wrap_count<class_TextEdit_method_get_line_wrap_count>`\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:274
+msgid ":ref:`get_line_wrap_index_at_column<class_TextEdit_method_get_line_wrap_index_at_column>`\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:276
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:276
+msgid ":ref:`get_line_wrapped_text<class_TextEdit_method_get_line_wrapped_text>`\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:278
+msgid ":ref:`get_local_mouse_pos<class_TextEdit_method_get_local_mouse_pos>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:280
+msgid ":ref:`PopupMenu<class_PopupMenu>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:280
+msgid ":ref:`get_menu<class_TextEdit_method_get_menu>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:282
+msgid ":ref:`get_minimap_line_at_pos<class_TextEdit_method_get_minimap_line_at_pos>`\\ (\\ position\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:284
+msgid ":ref:`get_minimap_visible_lines<class_TextEdit_method_get_minimap_visible_lines>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:286
+msgid ":ref:`get_next_composite_character_column<class_TextEdit_method_get_next_composite_character_column>`\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:288
+msgid ":ref:`get_next_visible_line_index_offset_from<class_TextEdit_method_get_next_visible_line_index_offset_from>`\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>`, visible_amount\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:290
+msgid ":ref:`get_next_visible_line_offset_from<class_TextEdit_method_get_next_visible_line_offset_from>`\\ (\\ line\\: :ref:`int<class_int>`, visible_amount\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:292
+msgid ":ref:`get_pos_at_line_column<class_TextEdit_method_get_pos_at_line_column>`\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:294
+msgid ":ref:`get_previous_composite_character_column<class_TextEdit_method_get_previous_composite_character_column>`\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:296
+msgid ":ref:`Rect2i<class_Rect2i>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:296
+msgid ":ref:`get_rect_at_line_column<class_TextEdit_method_get_rect_at_line_column>`\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:298
+msgid ":ref:`get_saved_version<class_TextEdit_method_get_saved_version>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:300
+msgid ":ref:`get_scroll_pos_for_line<class_TextEdit_method_get_scroll_pos_for_line>`\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:302
+msgid ":ref:`get_selected_text<class_TextEdit_method_get_selected_text>`\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:304
+msgid ":ref:`get_selection_at_line_column<class_TextEdit_method_get_selection_at_line_column>`\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`, include_edges\\: :ref:`bool<class_bool>` = true, only_selections\\: :ref:`bool<class_bool>` = true\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:306
+msgid ":ref:`get_selection_column<class_TextEdit_method_get_selection_column>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:308
+msgid ":ref:`get_selection_from_column<class_TextEdit_method_get_selection_from_column>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:310
+msgid ":ref:`get_selection_from_line<class_TextEdit_method_get_selection_from_line>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:312
+msgid ":ref:`get_selection_line<class_TextEdit_method_get_selection_line>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:314
+msgid ":ref:`SelectionMode<enum_TextEdit_SelectionMode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:314
+msgid ":ref:`get_selection_mode<class_TextEdit_method_get_selection_mode>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:316
+msgid ":ref:`get_selection_origin_column<class_TextEdit_method_get_selection_origin_column>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:318
+msgid ":ref:`get_selection_origin_line<class_TextEdit_method_get_selection_origin_line>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:320
+msgid ":ref:`get_selection_to_column<class_TextEdit_method_get_selection_to_column>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:322
+msgid ":ref:`get_selection_to_line<class_TextEdit_method_get_selection_to_line>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:324
+msgid ":ref:`get_sorted_carets<class_TextEdit_method_get_sorted_carets>`\\ (\\ include_ignored_carets\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:326
+msgid ":ref:`get_tab_size<class_TextEdit_method_get_tab_size>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:328
+msgid ":ref:`get_total_gutter_width<class_TextEdit_method_get_total_gutter_width>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:330
+msgid ":ref:`get_total_visible_line_count<class_TextEdit_method_get_total_visible_line_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:332
+msgid ":ref:`VScrollBar<class_VScrollBar>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:332
+msgid ":ref:`get_v_scroll_bar<class_TextEdit_method_get_v_scroll_bar>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:334
+msgid ":ref:`get_version<class_TextEdit_method_get_version>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:336
+msgid ":ref:`get_visible_line_count<class_TextEdit_method_get_visible_line_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:338
+msgid ":ref:`get_visible_line_count_in_range<class_TextEdit_method_get_visible_line_count_in_range>`\\ (\\ from_line\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:340
+msgid ":ref:`get_word_at_pos<class_TextEdit_method_get_word_at_pos>`\\ (\\ position\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:342
+msgid ":ref:`get_word_under_caret<class_TextEdit_method_get_word_under_caret>`\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:344
+msgid ":ref:`has_ime_text<class_TextEdit_method_has_ime_text>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:346
+msgid ":ref:`has_redo<class_TextEdit_method_has_redo>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:348
+msgid ":ref:`has_selection<class_TextEdit_method_has_selection>`\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:350
+msgid ":ref:`has_undo<class_TextEdit_method_has_undo>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:352
+msgid ":ref:`insert_line_at<class_TextEdit_method_insert_line_at>`\\ (\\ line\\: :ref:`int<class_int>`, text\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:354
+msgid ":ref:`insert_text<class_TextEdit_method_insert_text>`\\ (\\ text\\: :ref:`String<class_String>`, line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`, before_selection_begin\\: :ref:`bool<class_bool>` = true, before_selection_end\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:356
+msgid ":ref:`insert_text_at_caret<class_TextEdit_method_insert_text_at_caret>`\\ (\\ text\\: :ref:`String<class_String>`, caret_index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:358
+msgid ":ref:`is_caret_after_selection_origin<class_TextEdit_method_is_caret_after_selection_origin>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:360
+msgid ":ref:`is_caret_visible<class_TextEdit_method_is_caret_visible>`\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:362
+msgid ":ref:`is_dragging_cursor<class_TextEdit_method_is_dragging_cursor>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:364
+msgid ":ref:`is_gutter_clickable<class_TextEdit_method_is_gutter_clickable>`\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:366
+msgid ":ref:`is_gutter_drawn<class_TextEdit_method_is_gutter_drawn>`\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:368
+msgid ":ref:`is_gutter_overwritable<class_TextEdit_method_is_gutter_overwritable>`\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:370
+msgid ":ref:`is_in_mulitcaret_edit<class_TextEdit_method_is_in_mulitcaret_edit>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:372
+msgid ":ref:`is_line_gutter_clickable<class_TextEdit_method_is_line_gutter_clickable>`\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:374
+msgid ":ref:`is_line_in_viewport<class_TextEdit_method_is_line_in_viewport>`\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:376
+msgid ":ref:`is_line_wrapped<class_TextEdit_method_is_line_wrapped>`\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:378
+msgid ":ref:`is_menu_visible<class_TextEdit_method_is_menu_visible>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:380
+msgid ":ref:`is_mouse_over_selection<class_TextEdit_method_is_mouse_over_selection>`\\ (\\ edges\\: :ref:`bool<class_bool>`, caret_index\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:382
+msgid ":ref:`is_overtype_mode_enabled<class_TextEdit_method_is_overtype_mode_enabled>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:384
+msgid ":ref:`menu_option<class_TextEdit_method_menu_option>`\\ (\\ option\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:386
+msgid ":ref:`merge_gutters<class_TextEdit_method_merge_gutters>`\\ (\\ from_line\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:388
+msgid ":ref:`merge_overlapping_carets<class_TextEdit_method_merge_overlapping_carets>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:390
+msgid ":ref:`multicaret_edit_ignore_caret<class_TextEdit_method_multicaret_edit_ignore_caret>`\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:392
+msgid ":ref:`paste<class_TextEdit_method_paste>`\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:394
+msgid ":ref:`paste_primary_clipboard<class_TextEdit_method_paste_primary_clipboard>`\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:396
+msgid ":ref:`redo<class_TextEdit_method_redo>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:398
+msgid ":ref:`remove_caret<class_TextEdit_method_remove_caret>`\\ (\\ caret\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:400
+msgid ":ref:`remove_gutter<class_TextEdit_method_remove_gutter>`\\ (\\ gutter\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:402
+msgid ":ref:`remove_line_at<class_TextEdit_method_remove_line_at>`\\ (\\ line\\: :ref:`int<class_int>`, move_carets_down\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:404
+msgid ":ref:`remove_secondary_carets<class_TextEdit_method_remove_secondary_carets>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:406
+msgid ":ref:`remove_text<class_TextEdit_method_remove_text>`\\ (\\ from_line\\: :ref:`int<class_int>`, from_column\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`, to_column\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:408
+msgid ":ref:`search<class_TextEdit_method_search>`\\ (\\ text\\: :ref:`String<class_String>`, flags\\: :ref:`int<class_int>`, from_line\\: :ref:`int<class_int>`, from_column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:410
+msgid ":ref:`select<class_TextEdit_method_select>`\\ (\\ origin_line\\: :ref:`int<class_int>`, origin_column\\: :ref:`int<class_int>`, caret_line\\: :ref:`int<class_int>`, caret_column\\: :ref:`int<class_int>`, caret_index\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:412
+msgid ":ref:`select_all<class_TextEdit_method_select_all>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:414
+msgid ":ref:`select_word_under_caret<class_TextEdit_method_select_word_under_caret>`\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:416
+msgid ":ref:`set_caret_column<class_TextEdit_method_set_caret_column>`\\ (\\ column\\: :ref:`int<class_int>`, adjust_viewport\\: :ref:`bool<class_bool>` = true, caret_index\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:418
+msgid ":ref:`set_caret_line<class_TextEdit_method_set_caret_line>`\\ (\\ line\\: :ref:`int<class_int>`, adjust_viewport\\: :ref:`bool<class_bool>` = true, can_be_hidden\\: :ref:`bool<class_bool>` = true, wrap_index\\: :ref:`int<class_int>` = 0, caret_index\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:420
+msgid ":ref:`set_gutter_clickable<class_TextEdit_method_set_gutter_clickable>`\\ (\\ gutter\\: :ref:`int<class_int>`, clickable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:422
+msgid ":ref:`set_gutter_custom_draw<class_TextEdit_method_set_gutter_custom_draw>`\\ (\\ column\\: :ref:`int<class_int>`, draw_callback\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:424
+msgid ":ref:`set_gutter_draw<class_TextEdit_method_set_gutter_draw>`\\ (\\ gutter\\: :ref:`int<class_int>`, draw\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:426
+msgid ":ref:`set_gutter_name<class_TextEdit_method_set_gutter_name>`\\ (\\ gutter\\: :ref:`int<class_int>`, name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:428
+msgid ":ref:`set_gutter_overwritable<class_TextEdit_method_set_gutter_overwritable>`\\ (\\ gutter\\: :ref:`int<class_int>`, overwritable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:430
+msgid ":ref:`set_gutter_type<class_TextEdit_method_set_gutter_type>`\\ (\\ gutter\\: :ref:`int<class_int>`, type\\: :ref:`GutterType<enum_TextEdit_GutterType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:432
+msgid ":ref:`set_gutter_width<class_TextEdit_method_set_gutter_width>`\\ (\\ gutter\\: :ref:`int<class_int>`, width\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:434
+msgid ":ref:`set_line<class_TextEdit_method_set_line>`\\ (\\ line\\: :ref:`int<class_int>`, new_text\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:436
+msgid ":ref:`set_line_as_center_visible<class_TextEdit_method_set_line_as_center_visible>`\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:438
+msgid ":ref:`set_line_as_first_visible<class_TextEdit_method_set_line_as_first_visible>`\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:440
+msgid ":ref:`set_line_as_last_visible<class_TextEdit_method_set_line_as_last_visible>`\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:442
+msgid ":ref:`set_line_background_color<class_TextEdit_method_set_line_background_color>`\\ (\\ line\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:444
+msgid ":ref:`set_line_gutter_clickable<class_TextEdit_method_set_line_gutter_clickable>`\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`, clickable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:446
+msgid ":ref:`set_line_gutter_icon<class_TextEdit_method_set_line_gutter_icon>`\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`, icon\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:448
+msgid ":ref:`set_line_gutter_item_color<class_TextEdit_method_set_line_gutter_item_color>`\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:450
+msgid ":ref:`set_line_gutter_metadata<class_TextEdit_method_set_line_gutter_metadata>`\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`, metadata\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:452
+msgid ":ref:`set_line_gutter_text<class_TextEdit_method_set_line_gutter_text>`\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`, text\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:454
+msgid ":ref:`set_overtype_mode_enabled<class_TextEdit_method_set_overtype_mode_enabled>`\\ (\\ enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:456
+msgid ":ref:`set_search_flags<class_TextEdit_method_set_search_flags>`\\ (\\ flags\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:458
+msgid ":ref:`set_search_text<class_TextEdit_method_set_search_text>`\\ (\\ search_text\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:460
+msgid ":ref:`set_selection_mode<class_TextEdit_method_set_selection_mode>`\\ (\\ mode\\: :ref:`SelectionMode<enum_TextEdit_SelectionMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:462
+msgid ":ref:`set_selection_origin_column<class_TextEdit_method_set_selection_origin_column>`\\ (\\ column\\: :ref:`int<class_int>`, caret_index\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:464
+msgid ":ref:`set_selection_origin_line<class_TextEdit_method_set_selection_origin_line>`\\ (\\ line\\: :ref:`int<class_int>`, can_be_hidden\\: :ref:`bool<class_bool>` = true, wrap_index\\: :ref:`int<class_int>` = -1, caret_index\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:466
+msgid ":ref:`set_tab_size<class_TextEdit_method_set_tab_size>`\\ (\\ size\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:468
+msgid ":ref:`set_tooltip_request_func<class_TextEdit_method_set_tooltip_request_func>`\\ (\\ callback\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:470
+msgid ":ref:`skip_selection_for_next_occurrence<class_TextEdit_method_skip_selection_for_next_occurrence>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:472
+msgid ":ref:`start_action<class_TextEdit_method_start_action>`\\ (\\ action\\: :ref:`EditAction<enum_TextEdit_EditAction>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:474
+msgid ":ref:`swap_lines<class_TextEdit_method_swap_lines>`\\ (\\ from_line\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:476
+msgid ":ref:`tag_saved_version<class_TextEdit_method_tag_saved_version>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:478
+msgid ":ref:`undo<class_TextEdit_method_undo>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:484
+msgid "Theme Properties"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:490
+msgid ":ref:`background_color<class_TextEdit_theme_color_background_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:490
+#: ../../classes/class_textedit.rst:506
+msgid "``Color(0, 0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:492
+msgid ":ref:`caret_background_color<class_TextEdit_theme_color_caret_background_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:492
+#: ../../classes/class_textedit.rst:500
+msgid "``Color(0, 0, 0, 1)``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:494
+msgid ":ref:`caret_color<class_TextEdit_theme_color_caret_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:494
+#: ../../classes/class_textedit.rst:498
+msgid "``Color(0.875, 0.875, 0.875, 1)``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:496
+msgid ":ref:`current_line_color<class_TextEdit_theme_color_current_line_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:496
+msgid "``Color(0.25, 0.25, 0.26, 0.8)``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:498
+msgid ":ref:`font_color<class_TextEdit_theme_color_font_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:500
+msgid ":ref:`font_outline_color<class_TextEdit_theme_color_font_outline_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:502
+msgid ":ref:`font_placeholder_color<class_TextEdit_theme_color_font_placeholder_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:502
+msgid "``Color(0.875, 0.875, 0.875, 0.6)``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:504
+msgid ":ref:`font_readonly_color<class_TextEdit_theme_color_font_readonly_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:504
+msgid "``Color(0.875, 0.875, 0.875, 0.5)``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:506
+msgid ":ref:`font_selected_color<class_TextEdit_theme_color_font_selected_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:508
+msgid ":ref:`search_result_border_color<class_TextEdit_theme_color_search_result_border_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:508
+msgid "``Color(0.3, 0.3, 0.3, 0.4)``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:510
+msgid ":ref:`search_result_color<class_TextEdit_theme_color_search_result_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:510
+msgid "``Color(0.3, 0.3, 0.3, 1)``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:512
+msgid ":ref:`selection_color<class_TextEdit_theme_color_selection_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:512
+msgid "``Color(0.5, 0.5, 0.5, 1)``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:514
+msgid ":ref:`word_highlighted_color<class_TextEdit_theme_color_word_highlighted_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:514
+msgid "``Color(0.5, 0.5, 0.5, 0.25)``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:516
+msgid ":ref:`caret_width<class_TextEdit_theme_constant_caret_width>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:516
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:518
+msgid ":ref:`line_spacing<class_TextEdit_theme_constant_line_spacing>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:518
+msgid "``4``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:520
+msgid ":ref:`outline_size<class_TextEdit_theme_constant_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:522
+msgid ":ref:`wrap_offset<class_TextEdit_theme_constant_wrap_offset>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:522
+msgid "``10``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:524
+msgid ":ref:`Font<class_Font>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:524
+msgid ":ref:`font<class_TextEdit_theme_font_font>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:526
+msgid ":ref:`font_size<class_TextEdit_theme_font_size_font_size>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:528
+msgid ":ref:`space<class_TextEdit_theme_icon_space>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:530
+msgid ":ref:`tab<class_TextEdit_theme_icon_tab>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:532
+#: ../../classes/class_textedit.rst:534
+#: ../../classes/class_textedit.rst:536
+msgid ":ref:`StyleBox<class_StyleBox>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:532
+msgid ":ref:`focus<class_TextEdit_theme_style_focus>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:534
+msgid ":ref:`normal<class_TextEdit_theme_style_normal>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:536
+msgid ":ref:`read_only<class_TextEdit_theme_style_read_only>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:546
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:552
+msgid "**caret_changed**\\ (\\ ) :ref:`🔗<class_TextEdit_signal_caret_changed>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:554
+msgid "Emitted when any caret changes position."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:564
+msgid "**gutter_added**\\ (\\ ) :ref:`🔗<class_TextEdit_signal_gutter_added>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:566
+msgid "Emitted when a gutter is added."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:576
+msgid "**gutter_clicked**\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_signal_gutter_clicked>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:578
+msgid "Emitted when a gutter is clicked."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:588
+msgid "**gutter_removed**\\ (\\ ) :ref:`🔗<class_TextEdit_signal_gutter_removed>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:590
+msgid "Emitted when a gutter is removed."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:600
+msgid "**lines_edited_from**\\ (\\ from_line\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_signal_lines_edited_from>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:602
+msgid "Emitted immediately when the text changes."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:604
+msgid "When text is added ``from_line`` will be less than ``to_line``. On a remove ``to_line`` will be less than ``from_line``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:614
+msgid "**text_changed**\\ (\\ ) :ref:`🔗<class_TextEdit_signal_text_changed>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:616
+msgid "Emitted when the text changes."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:626
+msgid "**text_set**\\ (\\ ) :ref:`🔗<class_TextEdit_signal_text_set>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:628
+msgid "Emitted when :ref:`clear()<class_TextEdit_method_clear>` is called or :ref:`text<class_TextEdit_property_text>` is set."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:637
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:643
+msgid "enum **MenuItems**: :ref:`🔗<enum_TextEdit_MenuItems>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:649
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_CUT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:651
+msgid "Cuts (copies and clears) the selected text."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:657
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_COPY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:659
+msgid "Copies the selected text."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:665
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_PASTE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:667
+msgid "Pastes the clipboard text over the selected text (or at the cursor's position)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:673
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_CLEAR** = ``3``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:675
+msgid "Erases the whole **TextEdit** text."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:681
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_SELECT_ALL** = ``4``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:683
+msgid "Selects the whole **TextEdit** text."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:689
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_UNDO** = ``5``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:691
+msgid "Undoes the previous action."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:697
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_REDO** = ``6``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:699
+msgid "Redoes the previous action."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:705
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_SUBMENU_TEXT_DIR** = ``7``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:707
+msgid "ID of \"Text Writing Direction\" submenu."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:713
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_DIR_INHERITED** = ``8``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:715
+msgid "Sets text direction to inherited."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:721
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_DIR_AUTO** = ``9``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:723
+msgid "Sets text direction to automatic."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:729
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_DIR_LTR** = ``10``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:731
+msgid "Sets text direction to left-to-right."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:737
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_DIR_RTL** = ``11``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:739
+msgid "Sets text direction to right-to-left."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:745
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_DISPLAY_UCC** = ``12``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:747
+msgid "Toggles control character display."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:753
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_SUBMENU_INSERT_UCC** = ``13``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:755
+msgid "ID of \"Insert Control Character\" submenu."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:761
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_LRM** = ``14``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:763
+msgid "Inserts left-to-right mark (LRM) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:769
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_RLM** = ``15``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:771
+msgid "Inserts right-to-left mark (RLM) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:777
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_LRE** = ``16``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:779
+msgid "Inserts start of left-to-right embedding (LRE) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:785
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_RLE** = ``17``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:787
+msgid "Inserts start of right-to-left embedding (RLE) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:793
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_LRO** = ``18``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:795
+msgid "Inserts start of left-to-right override (LRO) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:801
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_RLO** = ``19``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:803
+msgid "Inserts start of right-to-left override (RLO) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:809
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_PDF** = ``20``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:811
+msgid "Inserts pop direction formatting (PDF) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:817
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_ALM** = ``21``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:819
+msgid "Inserts Arabic letter mark (ALM) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:825
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_LRI** = ``22``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:827
+msgid "Inserts left-to-right isolate (LRI) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:833
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_RLI** = ``23``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:835
+msgid "Inserts right-to-left isolate (RLI) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:841
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_FSI** = ``24``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:843
+msgid "Inserts first strong isolate (FSI) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:849
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_PDI** = ``25``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:851
+msgid "Inserts pop direction isolate (PDI) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:857
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_ZWJ** = ``26``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:859
+msgid "Inserts zero width joiner (ZWJ) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:865
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_ZWNJ** = ``27``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:867
+msgid "Inserts zero width non-joiner (ZWNJ) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:873
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_WJ** = ``28``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:875
+msgid "Inserts word joiner (WJ) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:881
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_INSERT_SHY** = ``29``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:883
+msgid "Inserts soft hyphen (SHY) character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:889
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_EMOJI_AND_SYMBOL** = ``30``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:891
+msgid "Opens system emoji and symbol picker."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:897
+msgid ":ref:`MenuItems<enum_TextEdit_MenuItems>` **MENU_MAX** = ``31``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:899
+msgid "Represents the size of the :ref:`MenuItems<enum_TextEdit_MenuItems>` enum."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:909
+msgid "enum **EditAction**: :ref:`🔗<enum_TextEdit_EditAction>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:915
+msgid ":ref:`EditAction<enum_TextEdit_EditAction>` **ACTION_NONE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:917
+msgid "No current action."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:923
+msgid ":ref:`EditAction<enum_TextEdit_EditAction>` **ACTION_TYPING** = ``1``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:925
+msgid "A typing action."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:931
+msgid ":ref:`EditAction<enum_TextEdit_EditAction>` **ACTION_BACKSPACE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:933
+msgid "A backwards delete action."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:939
+msgid ":ref:`EditAction<enum_TextEdit_EditAction>` **ACTION_DELETE** = ``3``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:941
+msgid "A forward delete action."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:951
+msgid "enum **SearchFlags**: :ref:`🔗<enum_TextEdit_SearchFlags>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:957
+msgid ":ref:`SearchFlags<enum_TextEdit_SearchFlags>` **SEARCH_MATCH_CASE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:959
+msgid "Match case when searching."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:965
+msgid ":ref:`SearchFlags<enum_TextEdit_SearchFlags>` **SEARCH_WHOLE_WORDS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:967
+msgid "Match whole words when searching."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:973
+msgid ":ref:`SearchFlags<enum_TextEdit_SearchFlags>` **SEARCH_BACKWARDS** = ``4``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:975
+msgid "Search from end to beginning."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:985
+msgid "enum **CaretType**: :ref:`🔗<enum_TextEdit_CaretType>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:991
+msgid ":ref:`CaretType<enum_TextEdit_CaretType>` **CARET_TYPE_LINE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:993
+msgid "Vertical line caret."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:999
+msgid ":ref:`CaretType<enum_TextEdit_CaretType>` **CARET_TYPE_BLOCK** = ``1``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1001
+msgid "Block caret."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1011
+msgid "enum **SelectionMode**: :ref:`🔗<enum_TextEdit_SelectionMode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1017
+msgid ":ref:`SelectionMode<enum_TextEdit_SelectionMode>` **SELECTION_MODE_NONE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1019
+msgid "Not selecting."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1025
+msgid ":ref:`SelectionMode<enum_TextEdit_SelectionMode>` **SELECTION_MODE_SHIFT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1027
+msgid "Select as if ``shift`` is pressed."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1033
+msgid ":ref:`SelectionMode<enum_TextEdit_SelectionMode>` **SELECTION_MODE_POINTER** = ``2``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1035
+msgid "Select single characters as if the user single clicked."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1041
+msgid ":ref:`SelectionMode<enum_TextEdit_SelectionMode>` **SELECTION_MODE_WORD** = ``3``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1043
+msgid "Select whole words as if the user double clicked."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1049
+msgid ":ref:`SelectionMode<enum_TextEdit_SelectionMode>` **SELECTION_MODE_LINE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1051
+msgid "Select whole lines as if the user triple clicked."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1061
+msgid "enum **LineWrappingMode**: :ref:`🔗<enum_TextEdit_LineWrappingMode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1067
+msgid ":ref:`LineWrappingMode<enum_TextEdit_LineWrappingMode>` **LINE_WRAPPING_NONE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1069
+msgid "Line wrapping is disabled."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1075
+msgid ":ref:`LineWrappingMode<enum_TextEdit_LineWrappingMode>` **LINE_WRAPPING_BOUNDARY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1077
+msgid "Line wrapping occurs at the control boundary, beyond what would normally be visible."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1087
+msgid "enum **GutterType**: :ref:`🔗<enum_TextEdit_GutterType>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1093
+msgid ":ref:`GutterType<enum_TextEdit_GutterType>` **GUTTER_TYPE_STRING** = ``0``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1095
+msgid "When a gutter is set to string using :ref:`set_gutter_type()<class_TextEdit_method_set_gutter_type>`, it is used to contain text set via the :ref:`set_line_gutter_text()<class_TextEdit_method_set_line_gutter_text>` method."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1101
+msgid ":ref:`GutterType<enum_TextEdit_GutterType>` **GUTTER_TYPE_ICON** = ``1``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1103
+msgid "When a gutter is set to icon using :ref:`set_gutter_type()<class_TextEdit_method_set_gutter_type>`, it is used to contain an icon set via the :ref:`set_line_gutter_icon()<class_TextEdit_method_set_line_gutter_icon>` method."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1109
+msgid ":ref:`GutterType<enum_TextEdit_GutterType>` **GUTTER_TYPE_CUSTOM** = ``2``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1111
+msgid "When a gutter is set to custom using :ref:`set_gutter_type()<class_TextEdit_method_set_gutter_type>`, it is used to contain custom visuals controlled by a callback method set via the :ref:`set_gutter_custom_draw()<class_TextEdit_method_set_gutter_custom_draw>` method."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1120
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1126
+msgid ":ref:`AutowrapMode<enum_TextServer_AutowrapMode>` **autowrap_mode** = ``3`` :ref:`🔗<class_TextEdit_property_autowrap_mode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1130
+msgid "|void| **set_autowrap_mode**\\ (\\ value\\: :ref:`AutowrapMode<enum_TextServer_AutowrapMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1131
+msgid ":ref:`AutowrapMode<enum_TextServer_AutowrapMode>` **get_autowrap_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1133
+msgid "If :ref:`wrap_mode<class_TextEdit_property_wrap_mode>` is set to :ref:`LINE_WRAPPING_BOUNDARY<class_TextEdit_constant_LINE_WRAPPING_BOUNDARY>`, sets text wrapping mode."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1143
+msgid ":ref:`bool<class_bool>` **backspace_deletes_composite_character_enabled** = ``false`` :ref:`🔗<class_TextEdit_property_backspace_deletes_composite_character_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1147
+msgid "|void| **set_backspace_deletes_composite_character_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1148
+msgid ":ref:`bool<class_bool>` **is_backspace_deletes_composite_character_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1150
+msgid "If ``true`` and :ref:`caret_mid_grapheme<class_TextEdit_property_caret_mid_grapheme>` is ``false``, backspace deletes an entire composite character such as ❤️‍🩹, instead of deleting part of the composite character."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1160
+msgid ":ref:`bool<class_bool>` **caret_blink** = ``false`` :ref:`🔗<class_TextEdit_property_caret_blink>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1164
+msgid "|void| **set_caret_blink_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1165
+msgid ":ref:`bool<class_bool>` **is_caret_blink_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1167
+msgid "If ``true``, makes the caret blink."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1177
+msgid ":ref:`float<class_float>` **caret_blink_interval** = ``0.65`` :ref:`🔗<class_TextEdit_property_caret_blink_interval>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1181
+msgid "|void| **set_caret_blink_interval**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1182
+msgid ":ref:`float<class_float>` **get_caret_blink_interval**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1184
+msgid "The interval at which the caret blinks (in seconds)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1194
+msgid ":ref:`bool<class_bool>` **caret_draw_when_editable_disabled** = ``false`` :ref:`🔗<class_TextEdit_property_caret_draw_when_editable_disabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1198
+msgid "|void| **set_draw_caret_when_editable_disabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1199
+msgid ":ref:`bool<class_bool>` **is_drawing_caret_when_editable_disabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1201
+msgid "If ``true``, caret will be visible when :ref:`editable<class_TextEdit_property_editable>` is disabled."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1211
+msgid ":ref:`bool<class_bool>` **caret_mid_grapheme** = ``false`` :ref:`🔗<class_TextEdit_property_caret_mid_grapheme>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1215
+msgid "|void| **set_caret_mid_grapheme_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1216
+msgid ":ref:`bool<class_bool>` **is_caret_mid_grapheme_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1218
+msgid "Allow moving caret, selecting and removing the individual composite character components."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1220
+msgid "\\ **Note:** :kbd:`Backspace` is always removing individual composite character components."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1230
+msgid ":ref:`bool<class_bool>` **caret_move_on_right_click** = ``true`` :ref:`🔗<class_TextEdit_property_caret_move_on_right_click>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1234
+msgid "|void| **set_move_caret_on_right_click_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1235
+msgid ":ref:`bool<class_bool>` **is_move_caret_on_right_click_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1237
+msgid "If ``true``, a right-click moves the caret at the mouse position before displaying the context menu."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1239
+msgid "If ``false``, the context menu ignores mouse location."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1249
+msgid ":ref:`bool<class_bool>` **caret_multiple** = ``true`` :ref:`🔗<class_TextEdit_property_caret_multiple>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1253
+msgid "|void| **set_multiple_carets_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1254
+msgid ":ref:`bool<class_bool>` **is_multiple_carets_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1256
+msgid "If ``true``, multiple carets are allowed. Left-clicking with :kbd:`Alt` adds a new caret. See :ref:`add_caret()<class_TextEdit_method_add_caret>` and :ref:`get_caret_count()<class_TextEdit_method_get_caret_count>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1266
+msgid ":ref:`CaretType<enum_TextEdit_CaretType>` **caret_type** = ``0`` :ref:`🔗<class_TextEdit_property_caret_type>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1270
+msgid "|void| **set_caret_type**\\ (\\ value\\: :ref:`CaretType<enum_TextEdit_CaretType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1271
+msgid ":ref:`CaretType<enum_TextEdit_CaretType>` **get_caret_type**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1273
+msgid "Set the type of caret to draw."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1283
+msgid ":ref:`bool<class_bool>` **context_menu_enabled** = ``true`` :ref:`🔗<class_TextEdit_property_context_menu_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1287
+msgid "|void| **set_context_menu_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1288
+msgid ":ref:`bool<class_bool>` **is_context_menu_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1290
+msgid "If ``true``, a right-click displays the context menu."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1300
+msgid ":ref:`String<class_String>` **custom_word_separators** = ``\"\"`` :ref:`🔗<class_TextEdit_property_custom_word_separators>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1304
+msgid "|void| **set_custom_word_separators**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1305
+msgid ":ref:`String<class_String>` **get_custom_word_separators**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1307
+msgid "The characters to consider as word delimiters if :ref:`use_custom_word_separators<class_TextEdit_property_use_custom_word_separators>` is ``true``. The characters should be defined without separation, for example ``#_!``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1317
+msgid ":ref:`bool<class_bool>` **deselect_on_focus_loss_enabled** = ``true`` :ref:`🔗<class_TextEdit_property_deselect_on_focus_loss_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1321
+msgid "|void| **set_deselect_on_focus_loss_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1322
+msgid ":ref:`bool<class_bool>` **is_deselect_on_focus_loss_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1324
+msgid "If ``true``, the selected text will be deselected when focus is lost."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1334
+msgid ":ref:`bool<class_bool>` **drag_and_drop_selection_enabled** = ``true`` :ref:`🔗<class_TextEdit_property_drag_and_drop_selection_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1338
+msgid "|void| **set_drag_and_drop_selection_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1339
+msgid ":ref:`bool<class_bool>` **is_drag_and_drop_selection_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1341
+msgid "If ``true``, allow drag and drop of selected text. Text can still be dropped from other sources."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1351
+msgid ":ref:`bool<class_bool>` **draw_control_chars** = ``false`` :ref:`🔗<class_TextEdit_property_draw_control_chars>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1355
+msgid "|void| **set_draw_control_chars**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1356
+msgid ":ref:`bool<class_bool>` **get_draw_control_chars**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1358
+msgid "If ``true``, control characters are displayed."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1368
+msgid ":ref:`bool<class_bool>` **draw_spaces** = ``false`` :ref:`🔗<class_TextEdit_property_draw_spaces>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1372
+msgid "|void| **set_draw_spaces**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1373
+msgid ":ref:`bool<class_bool>` **is_drawing_spaces**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1375
+msgid "If ``true``, the \"space\" character will have a visible representation."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1385
+msgid ":ref:`bool<class_bool>` **draw_tabs** = ``false`` :ref:`🔗<class_TextEdit_property_draw_tabs>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1389
+msgid "|void| **set_draw_tabs**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1390
+msgid ":ref:`bool<class_bool>` **is_drawing_tabs**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1392
+msgid "If ``true``, the \"tab\" character will have a visible representation."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1402
+msgid ":ref:`bool<class_bool>` **editable** = ``true`` :ref:`🔗<class_TextEdit_property_editable>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1406
+msgid "|void| **set_editable**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1407
+msgid ":ref:`bool<class_bool>` **is_editable**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1409
+msgid "If ``false``, existing text cannot be modified and new text cannot be added."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1419
+msgid ":ref:`bool<class_bool>` **emoji_menu_enabled** = ``true`` :ref:`🔗<class_TextEdit_property_emoji_menu_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1423
+msgid "|void| **set_emoji_menu_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1424
+msgid ":ref:`bool<class_bool>` **is_emoji_menu_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1426
+msgid "If ``true``, \"Emoji and Symbols\" menu is enabled."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1436
+msgid ":ref:`bool<class_bool>` **empty_selection_clipboard_enabled** = ``true`` :ref:`🔗<class_TextEdit_property_empty_selection_clipboard_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1440
+msgid "|void| **set_empty_selection_clipboard_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1441
+msgid ":ref:`bool<class_bool>` **is_empty_selection_clipboard_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1443
+msgid "If ``true``, copying or cutting without a selection is performed on all lines with a caret. Otherwise, copy and cut require a selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1453
+msgid ":ref:`bool<class_bool>` **highlight_all_occurrences** = ``false`` :ref:`🔗<class_TextEdit_property_highlight_all_occurrences>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1457
+msgid "|void| **set_highlight_all_occurrences**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1458
+msgid ":ref:`bool<class_bool>` **is_highlight_all_occurrences_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1460
+msgid "If ``true``, all occurrences of the selected text will be highlighted."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1470
+msgid ":ref:`bool<class_bool>` **highlight_current_line** = ``false`` :ref:`🔗<class_TextEdit_property_highlight_current_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1474
+msgid "|void| **set_highlight_current_line**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1475
+msgid ":ref:`bool<class_bool>` **is_highlight_current_line_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1477
+msgid "If ``true``, the line containing the cursor is highlighted."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1487
+msgid ":ref:`bool<class_bool>` **indent_wrapped_lines** = ``false`` :ref:`🔗<class_TextEdit_property_indent_wrapped_lines>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1491
+msgid "|void| **set_indent_wrapped_lines**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1492
+msgid ":ref:`bool<class_bool>` **is_indent_wrapped_lines**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1494
+msgid "If ``true``, all wrapped lines are indented to the same amount as the unwrapped line."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1504
+msgid ":ref:`String<class_String>` **language** = ``\"\"`` :ref:`🔗<class_TextEdit_property_language>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1508
+msgid "|void| **set_language**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1509
+msgid ":ref:`String<class_String>` **get_language**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1511
+msgid "Language code used for line-breaking and text shaping algorithms. If left empty, the current locale is used instead."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1521
+msgid ":ref:`bool<class_bool>` **middle_mouse_paste_enabled** = ``true`` :ref:`🔗<class_TextEdit_property_middle_mouse_paste_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1525
+msgid "|void| **set_middle_mouse_paste_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1526
+msgid ":ref:`bool<class_bool>` **is_middle_mouse_paste_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1528
+msgid "If ``false``, using middle mouse button to paste clipboard will be disabled."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1530
+#: ../../classes/class_textedit.rst:2004
+msgid "\\ **Note:** This method is only implemented on Linux."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1540
+msgid ":ref:`bool<class_bool>` **minimap_draw** = ``false`` :ref:`🔗<class_TextEdit_property_minimap_draw>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1544
+msgid "|void| **set_draw_minimap**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1545
+msgid ":ref:`bool<class_bool>` **is_drawing_minimap**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1547
+msgid "If ``true``, a minimap is shown, providing an outline of your source code. The minimap uses a fixed-width text size."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1557
+msgid ":ref:`int<class_int>` **minimap_width** = ``80`` :ref:`🔗<class_TextEdit_property_minimap_width>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1561
+msgid "|void| **set_minimap_width**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1562
+msgid ":ref:`int<class_int>` **get_minimap_width**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1564
+msgid "The width, in pixels, of the minimap."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1574
+msgid ":ref:`String<class_String>` **placeholder_text** = ``\"\"`` :ref:`🔗<class_TextEdit_property_placeholder_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1578
+msgid "|void| **set_placeholder**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1579
+msgid ":ref:`String<class_String>` **get_placeholder**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1581
+msgid "Text shown when the **TextEdit** is empty. It is **not** the **TextEdit**'s default value (see :ref:`text<class_TextEdit_property_text>`)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1591
+msgid ":ref:`bool<class_bool>` **scroll_fit_content_height** = ``false`` :ref:`🔗<class_TextEdit_property_scroll_fit_content_height>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1595
+msgid "|void| **set_fit_content_height_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1596
+msgid ":ref:`bool<class_bool>` **is_fit_content_height_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1598
+msgid "If ``true``, **TextEdit** fits its minimum height to the number of visible lines instead of scrolling vertically. If a maximum height is set (for example via :ref:`Control.custom_maximum_size<class_Control_property_custom_maximum_size>`) and content exceeds it, a vertical scrollbar is shown."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1608
+msgid ":ref:`bool<class_bool>` **scroll_fit_content_width** = ``false`` :ref:`🔗<class_TextEdit_property_scroll_fit_content_width>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1612
+msgid "|void| **set_fit_content_width_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1613
+msgid ":ref:`bool<class_bool>` **is_fit_content_width_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1615
+msgid "If ``true``, **TextEdit** fits its minimum width to the widest line instead of scrolling horizontally. If a maximum width is set (for example via :ref:`Control.custom_maximum_size<class_Control_property_custom_maximum_size>`) and content exceeds it, a horizontal scrollbar is shown."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1625
+msgid ":ref:`int<class_int>` **scroll_horizontal** = ``0`` :ref:`🔗<class_TextEdit_property_scroll_horizontal>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1629
+msgid "|void| **set_h_scroll**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1630
+msgid ":ref:`int<class_int>` **get_h_scroll**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1632
+msgid "If there is a horizontal scrollbar, this determines the current horizontal scroll value in pixels."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1642
+msgid ":ref:`bool<class_bool>` **scroll_past_end_of_file** = ``false`` :ref:`🔗<class_TextEdit_property_scroll_past_end_of_file>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1646
+msgid "|void| **set_scroll_past_end_of_file_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1647
+msgid ":ref:`bool<class_bool>` **is_scroll_past_end_of_file_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1649
+msgid "Allow scrolling past the last line into \"virtual\" space."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1659
+msgid ":ref:`bool<class_bool>` **scroll_smooth** = ``false`` :ref:`🔗<class_TextEdit_property_scroll_smooth>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1663
+msgid "|void| **set_smooth_scroll_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1664
+msgid ":ref:`bool<class_bool>` **is_smooth_scroll_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1666
+msgid "Scroll smoothly over the text rather than jumping to the next location."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1676
+msgid ":ref:`float<class_float>` **scroll_v_scroll_speed** = ``80.0`` :ref:`🔗<class_TextEdit_property_scroll_v_scroll_speed>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1680
+msgid "|void| **set_v_scroll_speed**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1681
+msgid ":ref:`float<class_float>` **get_v_scroll_speed**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1683
+msgid "Sets the scroll speed with the minimap or when :ref:`scroll_smooth<class_TextEdit_property_scroll_smooth>` is enabled."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1693
+msgid ":ref:`float<class_float>` **scroll_vertical** = ``0.0`` :ref:`🔗<class_TextEdit_property_scroll_vertical>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1697
+msgid "|void| **set_v_scroll**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1698
+msgid ":ref:`float<class_float>` **get_v_scroll**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1700
+msgid "If there is a vertical scrollbar, this determines the current vertical scroll value in line numbers, starting at 0 for the top line."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1710
+msgid ":ref:`bool<class_bool>` **selecting_enabled** = ``true`` :ref:`🔗<class_TextEdit_property_selecting_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1714
+msgid "|void| **set_selecting_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1715
+msgid ":ref:`bool<class_bool>` **is_selecting_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1717
+msgid "If ``true``, text can be selected."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1719
+msgid "If ``false``, text can not be selected by the user or by the :ref:`select()<class_TextEdit_method_select>` or :ref:`select_all()<class_TextEdit_method_select_all>` methods."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1729
+msgid ":ref:`bool<class_bool>` **shortcut_keys_enabled** = ``true`` :ref:`🔗<class_TextEdit_property_shortcut_keys_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1733
+msgid "|void| **set_shortcut_keys_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1734
+msgid ":ref:`bool<class_bool>` **is_shortcut_keys_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1736
+msgid "If ``true``, shortcut keys for context menu items are enabled, even if the context menu is disabled."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1746
+msgid ":ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>` **structured_text_bidi_override** = ``0`` :ref:`🔗<class_TextEdit_property_structured_text_bidi_override>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1750
+msgid "|void| **set_structured_text_bidi_override**\\ (\\ value\\: :ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1751
+msgid ":ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>` **get_structured_text_bidi_override**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1753
+msgid "Set BiDi algorithm override for the structured text."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1763
+msgid ":ref:`Array<class_Array>` **structured_text_bidi_override_options** = ``[]`` :ref:`🔗<class_TextEdit_property_structured_text_bidi_override_options>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1767
+msgid "|void| **set_structured_text_bidi_override_options**\\ (\\ value\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1768
+msgid ":ref:`Array<class_Array>` **get_structured_text_bidi_override_options**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1770
+msgid "Set additional options for BiDi override."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1780
+msgid ":ref:`SyntaxHighlighter<class_SyntaxHighlighter>` **syntax_highlighter** :ref:`🔗<class_TextEdit_property_syntax_highlighter>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1784
+msgid "|void| **set_syntax_highlighter**\\ (\\ value\\: :ref:`SyntaxHighlighter<class_SyntaxHighlighter>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1785
+msgid ":ref:`SyntaxHighlighter<class_SyntaxHighlighter>` **get_syntax_highlighter**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1787
+msgid "The syntax highlighter to use."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1789
+msgid "\\ **Note:** A :ref:`SyntaxHighlighter<class_SyntaxHighlighter>` instance should not be used across multiple **TextEdit** nodes."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1799
+msgid ":ref:`bool<class_bool>` **tab_input_mode** = ``true`` :ref:`🔗<class_TextEdit_property_tab_input_mode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1803
+msgid "|void| **set_tab_input_mode**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1804
+msgid ":ref:`bool<class_bool>` **get_tab_input_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1806
+msgid "If ``true``, :ref:`ProjectSettings.input/ui_text_indent<class_ProjectSettings_property_input/ui_text_indent>` input ``Tab`` character, otherwise it moves keyboard focus to the next :ref:`Control<class_Control>` in the scene."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1816
+msgid ":ref:`String<class_String>` **text** = ``\"\"`` :ref:`🔗<class_TextEdit_property_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1820
+msgid "|void| **set_text**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1821
+msgid ":ref:`String<class_String>` **get_text**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1823
+msgid "String value of the **TextEdit**."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1833
+msgid ":ref:`TextDirection<enum_Control_TextDirection>` **text_direction** = ``0`` :ref:`🔗<class_TextEdit_property_text_direction>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1837
+msgid "|void| **set_text_direction**\\ (\\ value\\: :ref:`TextDirection<enum_Control_TextDirection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1838
+msgid ":ref:`TextDirection<enum_Control_TextDirection>` **get_text_direction**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1840
+msgid "Base text writing direction."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1850
+msgid ":ref:`bool<class_bool>` **use_custom_word_separators** = ``false`` :ref:`🔗<class_TextEdit_property_use_custom_word_separators>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1854
+msgid "|void| **set_use_custom_word_separators**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1855
+msgid ":ref:`bool<class_bool>` **is_custom_word_separators_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1857
+msgid "If ``false``, using :kbd:`Ctrl + Left` or :kbd:`Ctrl + Right` (:kbd:`Cmd + Left` or :kbd:`Cmd + Right` on macOS) bindings will use the behavior of :ref:`use_default_word_separators<class_TextEdit_property_use_default_word_separators>`. If ``true``, it will also stop the caret if a character within :ref:`custom_word_separators<class_TextEdit_property_custom_word_separators>` is detected. Useful for subword moving. This behavior also will be applied to the behavior of text selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1867
+msgid ":ref:`bool<class_bool>` **use_default_word_separators** = ``true`` :ref:`🔗<class_TextEdit_property_use_default_word_separators>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1871
+msgid "|void| **set_use_default_word_separators**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1872
+msgid ":ref:`bool<class_bool>` **is_default_word_separators_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1874
+msgid "If ``false``, using :kbd:`Ctrl + Left` or :kbd:`Ctrl + Right` (:kbd:`Cmd + Left` or :kbd:`Cmd + Right` on macOS) bindings will stop moving caret only if a space or punctuation is detected. If ``true``, it will also stop the caret if a character is part of ``!\"#$%&'()*+,-./:;<=>?@[\\]^`{|}~``, the Unicode General Punctuation table, or the Unicode CJK Punctuation table. Useful for subword moving. This behavior also will be applied to the behavior of text selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1884
+msgid ":ref:`bool<class_bool>` **virtual_keyboard_enabled** = ``true`` :ref:`🔗<class_TextEdit_property_virtual_keyboard_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1888
+msgid "|void| **set_virtual_keyboard_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1889
+msgid ":ref:`bool<class_bool>` **is_virtual_keyboard_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1891
+msgid "If ``true``, the native virtual keyboard is enabled on platforms that support it."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1901
+msgid ":ref:`bool<class_bool>` **virtual_keyboard_show_on_focus** = ``true`` :ref:`🔗<class_TextEdit_property_virtual_keyboard_show_on_focus>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1905
+msgid "|void| **set_virtual_keyboard_show_on_focus**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1906
+msgid ":ref:`bool<class_bool>` **get_virtual_keyboard_show_on_focus**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1908
+msgid "If ``true``, the native virtual keyboard is shown on focus events on platforms that support it."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1918
+msgid ":ref:`LineWrappingMode<enum_TextEdit_LineWrappingMode>` **wrap_mode** = ``0`` :ref:`🔗<class_TextEdit_property_wrap_mode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1922
+msgid "|void| **set_line_wrapping_mode**\\ (\\ value\\: :ref:`LineWrappingMode<enum_TextEdit_LineWrappingMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1923
+msgid ":ref:`LineWrappingMode<enum_TextEdit_LineWrappingMode>` **get_line_wrapping_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1925
+msgid "Sets the line wrapping mode to use."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1934
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1940
+msgid "|void| **_backspace**\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_TextEdit_private_method__backspace>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1942
+msgid "Override this method to define what happens when the user presses the backspace key."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1952
+msgid "|void| **_copy**\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_TextEdit_private_method__copy>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1954
+msgid "Override this method to define what happens when the user performs a copy operation."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1964
+msgid "|void| **_cut**\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_TextEdit_private_method__cut>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1966
+msgid "Override this method to define what happens when the user performs a cut operation."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1976
+msgid "|void| **_handle_unicode_input**\\ (\\ unicode_char\\: :ref:`int<class_int>`, caret_index\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_TextEdit_private_method__handle_unicode_input>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1978
+msgid "Override this method to define what happens when the user types in the provided key ``unicode_char``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1988
+msgid "|void| **_paste**\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_TextEdit_private_method__paste>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:1990
+msgid "Override this method to define what happens when the user performs a paste operation."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2000
+msgid "|void| **_paste_primary_clipboard**\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_TextEdit_private_method__paste_primary_clipboard>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2002
+msgid "Override this method to define what happens when the user performs a paste operation with middle mouse button."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2014
+msgid ":ref:`int<class_int>` **add_caret**\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_method_add_caret>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2016
+msgid "Adds a new caret at the given location. Returns the index of the new caret, or ``-1`` if the location is invalid."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2026
+msgid "|void| **add_caret_at_carets**\\ (\\ below\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TextEdit_method_add_caret_at_carets>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2028
+msgid "Adds an additional caret above or below every caret. If ``below`` is ``true`` the new caret will be added below and above otherwise."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2038
+msgid "|void| **add_gutter**\\ (\\ at\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TextEdit_method_add_gutter>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2040
+msgid "Register a new gutter to this **TextEdit**. Use ``at`` to have a specific gutter order. A value of ``-1`` appends the gutter to the right."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2050
+msgid "|void| **add_selection_for_next_occurrence**\\ (\\ ) :ref:`🔗<class_TextEdit_method_add_selection_for_next_occurrence>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2052
+msgid "Adds a selection and a caret for the next occurrence of the current selection. If there is no active selection, selects word under caret."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2062
+msgid "|void| **adjust_carets_after_edit**\\ (\\ caret\\: :ref:`int<class_int>`, from_line\\: :ref:`int<class_int>`, from_col\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`, to_col\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_method_adjust_carets_after_edit>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2064
+msgid "**Deprecated:** No longer necessary since methods now adjust carets themselves."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2066
+msgid "This method does nothing."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2076
+msgid "|void| **adjust_viewport_to_caret**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TextEdit_method_adjust_viewport_to_caret>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2078
+msgid "Adjust the viewport so the caret is visible."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2088
+msgid "|void| **apply_ime**\\ (\\ ) :ref:`🔗<class_TextEdit_method_apply_ime>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2090
+msgid "Applies text from the `Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__ (IME) to each caret and closes the IME if it is open."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2100
+msgid "|void| **backspace**\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TextEdit_method_backspace>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2102
+msgid "Called when the user presses the backspace key. Can be overridden with :ref:`_backspace()<class_TextEdit_private_method__backspace>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2112
+msgid "|void| **begin_complex_operation**\\ (\\ ) :ref:`🔗<class_TextEdit_method_begin_complex_operation>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2114
+msgid "Starts a multipart edit. All edits will be treated as one action until :ref:`end_complex_operation()<class_TextEdit_method_end_complex_operation>` is called."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2124
+msgid "|void| **begin_multicaret_edit**\\ (\\ ) :ref:`🔗<class_TextEdit_method_begin_multicaret_edit>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2126
+msgid "Starts an edit for multiple carets. The edit must be ended with :ref:`end_multicaret_edit()<class_TextEdit_method_end_multicaret_edit>`. Multicaret edits can be used to edit text at multiple carets and delay merging the carets until the end, so the caret indexes aren't affected immediately. :ref:`begin_multicaret_edit()<class_TextEdit_method_begin_multicaret_edit>` and :ref:`end_multicaret_edit()<class_TextEdit_method_end_multicaret_edit>` can be nested, and the merge will happen at the last :ref:`end_multicaret_edit()<class_TextEdit_method_end_multicaret_edit>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2147
+msgid "|void| **cancel_ime**\\ (\\ ) :ref:`🔗<class_TextEdit_method_cancel_ime>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2149
+msgid "Closes the `Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__ (IME) if it is open. Any text in the IME will be lost."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2159
+msgid "|void| **center_viewport_to_caret**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TextEdit_method_center_viewport_to_caret>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2161
+msgid "Centers the viewport on the line the editing caret is at. This also resets the :ref:`scroll_horizontal<class_TextEdit_property_scroll_horizontal>` value to ``0``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2171
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_TextEdit_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2173
+msgid "Performs a full reset of **TextEdit**, including undo history."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2183
+msgid "|void| **clear_undo_history**\\ (\\ ) :ref:`🔗<class_TextEdit_method_clear_undo_history>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2185
+msgid "Clears the undo history."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2195
+msgid "|void| **collapse_carets**\\ (\\ from_line\\: :ref:`int<class_int>`, from_column\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`, to_column\\: :ref:`int<class_int>`, inclusive\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_TextEdit_method_collapse_carets>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2197
+msgid "Collapse all carets in the given range to the ``from_line`` and ``from_column`` position."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2199
+msgid "\\ ``inclusive`` applies to both ends."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2201
+msgid "If :ref:`is_in_mulitcaret_edit()<class_TextEdit_method_is_in_mulitcaret_edit>` is ``true``, carets that are collapsed will be ``true`` for :ref:`multicaret_edit_ignore_caret()<class_TextEdit_method_multicaret_edit_ignore_caret>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2203
+msgid "\\ :ref:`merge_overlapping_carets()<class_TextEdit_method_merge_overlapping_carets>` will be called if any carets were collapsed."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2213
+msgid "|void| **copy**\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TextEdit_method_copy>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2215
+msgid "Copies the current text selection. Can be overridden with :ref:`_copy()<class_TextEdit_private_method__copy>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2225
+msgid "|void| **cut**\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TextEdit_method_cut>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2227
+msgid "Cut's the current selection. Can be overridden with :ref:`_cut()<class_TextEdit_private_method__cut>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2237
+msgid "|void| **delete_selection**\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TextEdit_method_delete_selection>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2239
+msgid "Deletes the selected text."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2249
+msgid "|void| **deselect**\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TextEdit_method_deselect>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2251
+msgid "Deselects the current selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2261
+msgid "|void| **end_action**\\ (\\ ) :ref:`🔗<class_TextEdit_method_end_action>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2263
+msgid "Marks the end of steps in the current action started with :ref:`start_action()<class_TextEdit_method_start_action>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2273
+msgid "|void| **end_complex_operation**\\ (\\ ) :ref:`🔗<class_TextEdit_method_end_complex_operation>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2275
+msgid "Ends a multipart edit, started with :ref:`begin_complex_operation()<class_TextEdit_method_begin_complex_operation>`. If called outside a complex operation, the current operation is pushed onto the undo/redo stack."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2285
+msgid "|void| **end_multicaret_edit**\\ (\\ ) :ref:`🔗<class_TextEdit_method_end_multicaret_edit>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2287
+msgid "Ends an edit for multiple carets, that was started with :ref:`begin_multicaret_edit()<class_TextEdit_method_begin_multicaret_edit>`. If this was the last :ref:`end_multicaret_edit()<class_TextEdit_method_end_multicaret_edit>` and :ref:`merge_overlapping_carets()<class_TextEdit_method_merge_overlapping_carets>` was called, carets will be merged."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2297
+msgid ":ref:`int<class_int>` **get_caret_column**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_caret_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2299
+msgid "Returns the column the editing caret is at."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2309
+msgid ":ref:`int<class_int>` **get_caret_count**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_caret_count>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2311
+msgid "Returns the number of carets in this **TextEdit**."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2321
+msgid ":ref:`Vector2<class_Vector2>` **get_caret_draw_pos**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_caret_draw_pos>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2323
+msgid "Returns the caret pixel draw position."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2333
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>` **get_caret_index_edit_order**\\ (\\ ) :ref:`🔗<class_TextEdit_method_get_caret_index_edit_order>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2335
+msgid "**Deprecated:** Carets no longer need to be edited in any specific order. If the carets need to be sorted, use :ref:`get_sorted_carets()<class_TextEdit_method_get_sorted_carets>` instead."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2337
+msgid "Returns a list of caret indexes in their edit order, this done from bottom to top. Edit order refers to the way actions such as :ref:`insert_text_at_caret()<class_TextEdit_method_insert_text_at_caret>` are applied."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2347
+msgid ":ref:`int<class_int>` **get_caret_line**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_caret_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2349
+msgid "Returns the line the editing caret is on."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2359
+msgid ":ref:`int<class_int>` **get_caret_wrap_index**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_caret_wrap_index>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2361
+msgid "Returns the wrap index the editing caret is on."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2371
+msgid ":ref:`int<class_int>` **get_first_non_whitespace_column**\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_first_non_whitespace_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2373
+msgid "Returns the first column containing a non-whitespace character on the given line. If there is only whitespace, returns the number of characters."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2383
+msgid ":ref:`int<class_int>` **get_first_visible_line**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_first_visible_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2385
+msgid "Returns the first visible line."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2395
+msgid ":ref:`int<class_int>` **get_gutter_count**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_gutter_count>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2397
+msgid "Returns the number of gutters registered."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2407
+msgid ":ref:`String<class_String>` **get_gutter_name**\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_gutter_name>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2409
+msgid "Returns the name of the gutter at the given index."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2419
+msgid ":ref:`GutterType<enum_TextEdit_GutterType>` **get_gutter_type**\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_gutter_type>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2421
+msgid "Returns the type of the gutter at the given index. Gutters can contain icons, text, or custom visuals."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2431
+msgid ":ref:`int<class_int>` **get_gutter_width**\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_gutter_width>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2433
+msgid "Returns the width of the gutter at the given index."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2443
+msgid ":ref:`HScrollBar<class_HScrollBar>` **get_h_scroll_bar**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_h_scroll_bar>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2445
+msgid "Returns the :ref:`HScrollBar<class_HScrollBar>` used by **TextEdit**."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2455
+msgid ":ref:`int<class_int>` **get_indent_level**\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_indent_level>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2457
+msgid "Returns the indent level of the given line. This is the number of spaces and tabs at the beginning of the line, with the tabs taking the tab size into account (see :ref:`get_tab_size()<class_TextEdit_method_get_tab_size>`)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2467
+msgid ":ref:`int<class_int>` **get_last_full_visible_line**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_last_full_visible_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2469
+msgid "Returns the last visible line. Use :ref:`get_last_full_visible_line_wrap_index()<class_TextEdit_method_get_last_full_visible_line_wrap_index>` for the wrap index."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2479
+msgid ":ref:`int<class_int>` **get_last_full_visible_line_wrap_index**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_last_full_visible_line_wrap_index>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2481
+msgid "Returns the last visible wrap index of the last visible line."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2491
+msgid ":ref:`int<class_int>` **get_last_unhidden_line**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_last_unhidden_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2493
+msgid "Returns the last unhidden line in the entire **TextEdit**."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2503
+msgid ":ref:`String<class_String>` **get_line**\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2505
+msgid "Returns the text of a specific line."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2515
+msgid ":ref:`Color<class_Color>` **get_line_background_color**\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_background_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2517
+msgid "Returns the custom background color of the given line. If no color is set, returns ``Color(0, 0, 0, 0)``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2527
+msgid ":ref:`Vector2i<class_Vector2i>` **get_line_column_at_pos**\\ (\\ position\\: :ref:`Vector2i<class_Vector2i>`, clamp_line\\: :ref:`bool<class_bool>` = true, clamp_column\\: :ref:`bool<class_bool>` = true\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_column_at_pos>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2529
+msgid "Returns the line and column at the given position. In the returned vector, ``x`` is the column and ``y`` is the line."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2531
+msgid "If ``clamp_line`` is ``false`` and ``position`` is below the last line, ``Vector2i(-1, -1)`` is returned."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2533
+msgid "If ``clamp_column`` is ``false`` and ``position`` is outside the column range of the line, ``Vector2i(-1, -1)`` is returned."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2543
+msgid ":ref:`int<class_int>` **get_line_count**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_count>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2545
+msgid "Returns the number of lines in the text."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2555
+msgid ":ref:`Texture2D<class_Texture2D>` **get_line_gutter_icon**\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_gutter_icon>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2557
+msgid "Returns the icon currently in ``gutter`` at ``line``. This only works when the gutter type is :ref:`GUTTER_TYPE_ICON<class_TextEdit_constant_GUTTER_TYPE_ICON>` (see :ref:`set_gutter_type()<class_TextEdit_method_set_gutter_type>`)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2567
+msgid ":ref:`Color<class_Color>` **get_line_gutter_item_color**\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_gutter_item_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2569
+msgid "Returns the color currently in ``gutter`` at ``line``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2579
+msgid ":ref:`Variant<class_Variant>` **get_line_gutter_metadata**\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_gutter_metadata>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2581
+msgid "Returns the metadata currently in ``gutter`` at ``line``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2591
+msgid ":ref:`String<class_String>` **get_line_gutter_text**\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_gutter_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2593
+msgid "Returns the text currently in ``gutter`` at ``line``. This only works when the gutter type is :ref:`GUTTER_TYPE_STRING<class_TextEdit_constant_GUTTER_TYPE_STRING>` (see :ref:`set_gutter_type()<class_TextEdit_method_set_gutter_type>`)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2603
+msgid ":ref:`int<class_int>` **get_line_height**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_height>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2605
+msgid "Returns the maximum value of the line height among all lines."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2607
+msgid "\\ **Note:** The return value is influenced by :ref:`line_spacing<class_TextEdit_theme_constant_line_spacing>` and :ref:`font_size<class_TextEdit_theme_font_size_font_size>`. And it will not be less than ``1``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2617
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\] **get_line_ranges_from_carets**\\ (\\ only_selections\\: :ref:`bool<class_bool>` = false, merge_adjacent\\: :ref:`bool<class_bool>` = true\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_ranges_from_carets>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2619
+msgid "Returns an :ref:`Array<class_Array>` of line ranges where ``x`` is the first line and ``y`` is the last line. All lines within these ranges will have a caret on them or be part of a selection. Each line will only be part of one line range, even if it has multiple carets on it."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2621
+msgid "If a selection's end column (:ref:`get_selection_to_column()<class_TextEdit_method_get_selection_to_column>`) is at column ``0``, that line will not be included. If a selection begins on the line after another selection ends and ``merge_adjacent`` is ``true``, or they begin and end on the same line, one line range will include both selections."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2631
+msgid ":ref:`int<class_int>` **get_line_width**\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_width>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2633
+msgid "Returns the width in pixels of the ``wrap_index`` on ``line``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2643
+msgid ":ref:`String<class_String>` **get_line_with_ime**\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_with_ime>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2645
+msgid "Returns line text as it is currently displayed, including IME composition string."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2655
+msgid ":ref:`int<class_int>` **get_line_wrap_count**\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_wrap_count>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2657
+msgid "Returns the number of times the given line is wrapped."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2667
+msgid ":ref:`int<class_int>` **get_line_wrap_index_at_column**\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_wrap_index_at_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2669
+msgid "Returns the wrap index of the given column on the given line. This ranges from ``0`` to :ref:`get_line_wrap_count()<class_TextEdit_method_get_line_wrap_count>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2679
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_line_wrapped_text**\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_line_wrapped_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2681
+msgid "Returns an array of :ref:`String<class_String>`\\ s representing each wrapped index."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2691
+msgid ":ref:`Vector2<class_Vector2>` **get_local_mouse_pos**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_local_mouse_pos>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2693
+msgid "Returns the local mouse position adjusted for the text direction."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2703
+msgid ":ref:`PopupMenu<class_PopupMenu>` **get_menu**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_menu>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2705
+msgid "Returns the :ref:`PopupMenu<class_PopupMenu>` of this **TextEdit**. By default, this menu is displayed when right-clicking on the **TextEdit**."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2707
+msgid "You can add custom menu items or remove standard ones. Make sure your IDs don't conflict with the standard ones (see :ref:`MenuItems<enum_TextEdit_MenuItems>`). For example:"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2752
+msgid "\\ **Warning:** This is a required internal node, removing and freeing it may cause a crash. If you wish to hide it or any of its children, use their :ref:`Window.visible<class_Window_property_visible>` property."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2762
+msgid ":ref:`int<class_int>` **get_minimap_line_at_pos**\\ (\\ position\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_minimap_line_at_pos>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2764
+msgid "Returns the equivalent minimap line at ``position``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2774
+msgid ":ref:`int<class_int>` **get_minimap_visible_lines**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_minimap_visible_lines>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2776
+msgid "Returns the number of lines that may be drawn on the minimap."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2786
+msgid ":ref:`int<class_int>` **get_next_composite_character_column**\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_next_composite_character_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2788
+msgid "Returns the correct column at the end of a composite character like ❤️‍🩹 (mending heart; Unicode: ``U+2764 U+FE0F U+200D U+1FA79``) which is comprised of more than one Unicode code point, if the caret is at the start of the composite character. Also returns the correct column with the caret at mid grapheme and for non-composite characters."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2790
+msgid "\\ **Note:** To check at caret location use ``get_next_composite_character_column(get_caret_line(), get_caret_column())``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2800
+msgid ":ref:`Vector2i<class_Vector2i>` **get_next_visible_line_index_offset_from**\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>`, visible_amount\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_next_visible_line_index_offset_from>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2802
+msgid "Similar to :ref:`get_next_visible_line_offset_from()<class_TextEdit_method_get_next_visible_line_offset_from>`, but takes into account the line wrap indexes. In the returned vector, ``x`` is the line, ``y`` is the wrap index."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2812
+msgid ":ref:`int<class_int>` **get_next_visible_line_offset_from**\\ (\\ line\\: :ref:`int<class_int>`, visible_amount\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_next_visible_line_offset_from>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2814
+msgid "Returns the count to the next visible line from ``line`` to ``line + visible_amount``. Can also count backwards. For example if a **TextEdit** has 5 lines with lines 2 and 3 hidden, calling this with ``line = 1, visible_amount = 1`` would return 3."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2824
+msgid ":ref:`Vector2i<class_Vector2i>` **get_pos_at_line_column**\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_pos_at_line_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2826
+msgid "Returns the local position for the given ``line`` and ``column``. If ``x`` or ``y`` of the returned vector equal ``-1``, the position is outside of the viewable area of the control."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2828
+msgid "\\ **Note:** The Y position corresponds to the bottom side of the line. Use :ref:`get_rect_at_line_column()<class_TextEdit_method_get_rect_at_line_column>` to get the top side position."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2838
+msgid ":ref:`int<class_int>` **get_previous_composite_character_column**\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_previous_composite_character_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2840
+msgid "Returns the correct column at the start of a composite character like ❤️‍🩹 (mending heart; Unicode: ``U+2764 U+FE0F U+200D U+1FA79``) which is comprised of more than one Unicode code point, if the caret is at the end of the composite character. Also returns the correct column with the caret at mid grapheme and for non-composite characters."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2842
+msgid "\\ **Note:** To check at caret location use ``get_previous_composite_character_column(get_caret_line(), get_caret_column())``"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2852
+msgid ":ref:`Rect2i<class_Rect2i>` **get_rect_at_line_column**\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_rect_at_line_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2854
+msgid "Returns the local position and size for the grapheme at the given ``line`` and ``column``. If ``x`` or ``y`` position of the returned rect equal ``-1``, the position is outside of the viewable area of the control."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2856
+msgid "\\ **Note:** The Y position of the returned rect corresponds to the top side of the line, unlike :ref:`get_pos_at_line_column()<class_TextEdit_method_get_pos_at_line_column>` which returns the bottom side."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2866
+msgid ":ref:`int<class_int>` **get_saved_version**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_saved_version>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2868
+msgid "Returns the last tagged saved version from :ref:`tag_saved_version()<class_TextEdit_method_tag_saved_version>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2878
+msgid ":ref:`float<class_float>` **get_scroll_pos_for_line**\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_scroll_pos_for_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2880
+msgid "Returns the scroll position for ``wrap_index`` of ``line``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2890
+msgid ":ref:`String<class_String>` **get_selected_text**\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TextEdit_method_get_selected_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2892
+msgid "Returns the text inside the selection of a caret, or all the carets if ``caret_index`` is its default value ``-1``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2902
+msgid ":ref:`int<class_int>` **get_selection_at_line_column**\\ (\\ line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`, include_edges\\: :ref:`bool<class_bool>` = true, only_selections\\: :ref:`bool<class_bool>` = true\\ ) |const| :ref:`🔗<class_TextEdit_method_get_selection_at_line_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2904
+msgid "Returns the caret index of the selection at the given ``line`` and ``column``, or ``-1`` if there is none."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2906
+msgid "If ``include_edges`` is ``false``, the position must be inside the selection and not at either end. If ``only_selections`` is ``false``, carets without a selection will also be considered."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2916
+msgid ":ref:`int<class_int>` **get_selection_column**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_selection_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2918
+msgid "**Deprecated:** Use :ref:`get_selection_origin_column()<class_TextEdit_method_get_selection_origin_column>` instead."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2920
+msgid "Returns the original start column of the selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2930
+msgid ":ref:`int<class_int>` **get_selection_from_column**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_selection_from_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2932
+msgid "Returns the selection begin column. Returns the caret column if there is no selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2942
+msgid ":ref:`int<class_int>` **get_selection_from_line**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_selection_from_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2944
+msgid "Returns the selection begin line. Returns the caret line if there is no selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2954
+msgid ":ref:`int<class_int>` **get_selection_line**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_selection_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2956
+msgid "**Deprecated:** Use :ref:`get_selection_origin_line()<class_TextEdit_method_get_selection_origin_line>` instead."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2958
+msgid "Returns the original start line of the selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2968
+msgid ":ref:`SelectionMode<enum_TextEdit_SelectionMode>` **get_selection_mode**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_selection_mode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2970
+msgid "Returns the current selection mode."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2980
+msgid ":ref:`int<class_int>` **get_selection_origin_column**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_selection_origin_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2982
+msgid "Returns the origin column of the selection. This is the opposite end from the caret."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2992
+msgid ":ref:`int<class_int>` **get_selection_origin_line**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_selection_origin_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:2994
+msgid "Returns the origin line of the selection. This is the opposite end from the caret."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3004
+msgid ":ref:`int<class_int>` **get_selection_to_column**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_selection_to_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3006
+msgid "Returns the selection end column. Returns the caret column if there is no selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3016
+msgid ":ref:`int<class_int>` **get_selection_to_line**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_get_selection_to_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3018
+msgid "Returns the selection end line. Returns the caret line if there is no selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3028
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>` **get_sorted_carets**\\ (\\ include_ignored_carets\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_TextEdit_method_get_sorted_carets>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3030
+msgid "Returns the carets sorted by selection beginning from lowest line and column to highest (from top to bottom of text)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3032
+msgid "If ``include_ignored_carets`` is ``false``, carets from :ref:`multicaret_edit_ignore_caret()<class_TextEdit_method_multicaret_edit_ignore_caret>` will be ignored."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3042
+msgid ":ref:`int<class_int>` **get_tab_size**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_tab_size>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3044
+msgid "Returns the **TextEdit**'s' tab size."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3054
+msgid ":ref:`int<class_int>` **get_total_gutter_width**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_total_gutter_width>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3056
+msgid "Returns the total width of all gutters and internal padding."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3066
+msgid ":ref:`int<class_int>` **get_total_visible_line_count**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_total_visible_line_count>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3068
+msgid "Returns the total number of lines in the text. This includes wrapped lines and excludes folded lines. If :ref:`wrap_mode<class_TextEdit_property_wrap_mode>` is set to :ref:`LINE_WRAPPING_NONE<class_TextEdit_constant_LINE_WRAPPING_NONE>` and no lines are folded (see :ref:`CodeEdit.is_line_folded()<class_CodeEdit_method_is_line_folded>`) then this is equivalent to :ref:`get_line_count()<class_TextEdit_method_get_line_count>`. See :ref:`get_visible_line_count_in_range()<class_TextEdit_method_get_visible_line_count_in_range>` for a limited range of lines."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3078
+msgid ":ref:`VScrollBar<class_VScrollBar>` **get_v_scroll_bar**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_v_scroll_bar>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3080
+msgid "Returns the :ref:`VScrollBar<class_VScrollBar>` of the **TextEdit**."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3090
+msgid ":ref:`int<class_int>` **get_version**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_version>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3092
+msgid "Returns the current version of the **TextEdit**. The version is a count of recorded operations by the undo/redo history."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3102
+msgid ":ref:`int<class_int>` **get_visible_line_count**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_get_visible_line_count>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3104
+msgid "Returns the number of lines that can visually fit, rounded down, based on this control's height."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3114
+msgid ":ref:`int<class_int>` **get_visible_line_count_in_range**\\ (\\ from_line\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_visible_line_count_in_range>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3116
+msgid "Returns the total number of lines between ``from_line`` and ``to_line`` (inclusive) in the text. This includes wrapped lines and excludes folded lines. If the range covers all lines it is equivalent to :ref:`get_total_visible_line_count()<class_TextEdit_method_get_total_visible_line_count>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3126
+msgid ":ref:`String<class_String>` **get_word_at_pos**\\ (\\ position\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_TextEdit_method_get_word_at_pos>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3128
+msgid "Returns the word at ``position``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3138
+msgid ":ref:`String<class_String>` **get_word_under_caret**\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_TextEdit_method_get_word_under_caret>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3140
+msgid "Returns a :ref:`String<class_String>` text with the word under the caret's location."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3150
+msgid ":ref:`bool<class_bool>` **has_ime_text**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_has_ime_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3152
+msgid "Returns ``true`` if the user has text in the `Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__ (IME)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3162
+msgid ":ref:`bool<class_bool>` **has_redo**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_has_redo>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3164
+msgid "Returns ``true`` if a \"redo\" action is available."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3174
+msgid ":ref:`bool<class_bool>` **has_selection**\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_TextEdit_method_has_selection>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3176
+msgid "Returns ``true`` if the user has selected text."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3186
+msgid ":ref:`bool<class_bool>` **has_undo**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_has_undo>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3188
+msgid "Returns ``true`` if an \"undo\" action is available."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3198
+msgid "|void| **insert_line_at**\\ (\\ line\\: :ref:`int<class_int>`, text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TextEdit_method_insert_line_at>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3200
+msgid "Inserts a new line with ``text`` at ``line``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3210
+msgid "|void| **insert_text**\\ (\\ text\\: :ref:`String<class_String>`, line\\: :ref:`int<class_int>`, column\\: :ref:`int<class_int>`, before_selection_begin\\: :ref:`bool<class_bool>` = true, before_selection_end\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_TextEdit_method_insert_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3212
+msgid "Inserts the ``text`` at ``line`` and ``column``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3214
+msgid "If ``before_selection_begin`` is ``true``, carets and selections that begin at ``line`` and ``column`` will moved to the end of the inserted text, along with all carets after it."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3216
+msgid "If ``before_selection_end`` is ``true``, selections that end at ``line`` and ``column`` will be extended to the end of the inserted text. These parameters can be used to insert text inside of or outside of selections."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3226
+msgid "|void| **insert_text_at_caret**\\ (\\ text\\: :ref:`String<class_String>`, caret_index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TextEdit_method_insert_text_at_caret>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3228
+msgid "Insert the specified text at the caret position."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3238
+msgid ":ref:`bool<class_bool>` **is_caret_after_selection_origin**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_is_caret_after_selection_origin>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3240
+msgid "Returns ``true`` if the caret of the selection is after the selection origin. This can be used to determine the direction of the selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3250
+msgid ":ref:`bool<class_bool>` **is_caret_visible**\\ (\\ caret_index\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_TextEdit_method_is_caret_visible>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3252
+msgid "Returns ``true`` if the caret is visible, ``false`` otherwise. A caret will be considered hidden if it is outside the scrollable area when scrolling is enabled."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3254
+msgid "\\ **Note:** :ref:`is_caret_visible()<class_TextEdit_method_is_caret_visible>` does not account for a caret being off-screen if it is still within the scrollable area. It will return ``true`` even if the caret is off-screen as long as it meets **TextEdit**'s own conditions for being visible. This includes uses of :ref:`scroll_fit_content_width<class_TextEdit_property_scroll_fit_content_width>` and :ref:`scroll_fit_content_height<class_TextEdit_property_scroll_fit_content_height>` that cause the **TextEdit** to expand beyond the viewport's bounds."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3256
+msgid "\\ **Note:** This method does *not* guarantee an accurate visibility check immediately after setting the caret position. The correct value may only be available in the next frame after the **TextEdit** has finished drawing. This also applies to any operation that causes the **TextEdit** to change in size."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3266
+msgid ":ref:`bool<class_bool>` **is_dragging_cursor**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_is_dragging_cursor>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3268
+msgid "Returns ``true`` if the user is dragging their mouse for scrolling, selecting, or text dragging."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3278
+msgid ":ref:`bool<class_bool>` **is_gutter_clickable**\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_is_gutter_clickable>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3280
+msgid "Returns ``true`` if the gutter at the given index is clickable. See :ref:`set_gutter_clickable()<class_TextEdit_method_set_gutter_clickable>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3290
+msgid ":ref:`bool<class_bool>` **is_gutter_drawn**\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_is_gutter_drawn>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3292
+msgid "Returns ``true`` if the gutter at the given index is currently drawn. See :ref:`set_gutter_draw()<class_TextEdit_method_set_gutter_draw>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3302
+msgid ":ref:`bool<class_bool>` **is_gutter_overwritable**\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_is_gutter_overwritable>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3304
+msgid "Returns ``true`` if the gutter at the given index is overwritable. See :ref:`set_gutter_overwritable()<class_TextEdit_method_set_gutter_overwritable>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3314
+msgid ":ref:`bool<class_bool>` **is_in_mulitcaret_edit**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_is_in_mulitcaret_edit>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3316
+msgid "Returns ``true`` if a :ref:`begin_multicaret_edit()<class_TextEdit_method_begin_multicaret_edit>` has been called and :ref:`end_multicaret_edit()<class_TextEdit_method_end_multicaret_edit>` has not yet been called."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3326
+msgid ":ref:`bool<class_bool>` **is_line_gutter_clickable**\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_is_line_gutter_clickable>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3328
+msgid "Returns ``true`` if the gutter at the given index on the given line is clickable. See :ref:`set_line_gutter_clickable()<class_TextEdit_method_set_line_gutter_clickable>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3338
+msgid ":ref:`bool<class_bool>` **is_line_in_viewport**\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_is_line_in_viewport>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3340
+msgid "Returns ``true`` if the given line is within the scope of the scrollable area of the viewport."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3350
+msgid ":ref:`bool<class_bool>` **is_line_wrapped**\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_is_line_wrapped>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3352
+msgid "Returns if the given line is wrapped."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3362
+msgid ":ref:`bool<class_bool>` **is_menu_visible**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_is_menu_visible>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3364
+msgid "Returns ``true`` if the menu is visible. Use this instead of ``get_menu().visible`` to improve performance (so the creation of the menu is avoided). See :ref:`get_menu()<class_TextEdit_method_get_menu>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3374
+msgid ":ref:`bool<class_bool>` **is_mouse_over_selection**\\ (\\ edges\\: :ref:`bool<class_bool>`, caret_index\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_TextEdit_method_is_mouse_over_selection>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3376
+msgid "Returns ``true`` if the mouse is over a selection. If ``edges`` is ``true``, the edges are considered part of the selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3386
+msgid ":ref:`bool<class_bool>` **is_overtype_mode_enabled**\\ (\\ ) |const| :ref:`🔗<class_TextEdit_method_is_overtype_mode_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3388
+msgid "Returns ``true`` if overtype mode is enabled. See :ref:`set_overtype_mode_enabled()<class_TextEdit_method_set_overtype_mode_enabled>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3398
+msgid "|void| **menu_option**\\ (\\ option\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_method_menu_option>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3400
+msgid "Executes a given action as defined in the :ref:`MenuItems<enum_TextEdit_MenuItems>` enum."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3410
+msgid "|void| **merge_gutters**\\ (\\ from_line\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_method_merge_gutters>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3412
+msgid "Merge the gutters from ``from_line`` into ``to_line``. Only overwritable gutters will be copied. See :ref:`set_gutter_overwritable()<class_TextEdit_method_set_gutter_overwritable>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3422
+msgid "|void| **merge_overlapping_carets**\\ (\\ ) :ref:`🔗<class_TextEdit_method_merge_overlapping_carets>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3424
+msgid "Merges any overlapping carets. Will favor the newest caret, or the caret with a selection."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3426
+msgid "If :ref:`is_in_mulitcaret_edit()<class_TextEdit_method_is_in_mulitcaret_edit>` is ``true``, the merge will be queued to happen at the end of the multicaret edit. See :ref:`begin_multicaret_edit()<class_TextEdit_method_begin_multicaret_edit>` and :ref:`end_multicaret_edit()<class_TextEdit_method_end_multicaret_edit>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3428
+msgid "\\ **Note:** This is not called when a caret changes position but after certain actions, so it is possible to get into a state where carets overlap."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3438
+msgid ":ref:`bool<class_bool>` **multicaret_edit_ignore_caret**\\ (\\ caret_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_multicaret_edit_ignore_caret>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3440
+msgid "Returns ``true`` if the given ``caret_index`` should be ignored as part of a multicaret edit. See :ref:`begin_multicaret_edit()<class_TextEdit_method_begin_multicaret_edit>` and :ref:`end_multicaret_edit()<class_TextEdit_method_end_multicaret_edit>`. Carets that should be ignored are ones that were part of removed text and will likely be merged at the end of the edit, or carets that were added during the edit."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3442
+msgid "It is recommended to ``continue`` within a loop iterating on multiple carets if a caret should be ignored."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3452
+msgid "|void| **paste**\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TextEdit_method_paste>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3454
+msgid "Paste at the current location. Can be overridden with :ref:`_paste()<class_TextEdit_private_method__paste>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3464
+msgid "|void| **paste_primary_clipboard**\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TextEdit_method_paste_primary_clipboard>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3466
+msgid "Pastes the primary clipboard."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3476
+msgid "|void| **redo**\\ (\\ ) :ref:`🔗<class_TextEdit_method_redo>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3478
+msgid "Perform redo operation."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3488
+msgid "|void| **remove_caret**\\ (\\ caret\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_method_remove_caret>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3490
+msgid "Removes the given caret index."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3492
+msgid "\\ **Note:** This can result in adjustment of all other caret indices."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3502
+msgid "|void| **remove_gutter**\\ (\\ gutter\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_method_remove_gutter>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3504
+msgid "Removes the gutter at the given index."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3514
+msgid "|void| **remove_line_at**\\ (\\ line\\: :ref:`int<class_int>`, move_carets_down\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_TextEdit_method_remove_line_at>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3516
+msgid "Removes the line of text at ``line``. Carets on this line will attempt to match their previous visual x position."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3518
+msgid "If ``move_carets_down`` is ``true`` carets will move to the next line down, otherwise carets will move up."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3528
+msgid "|void| **remove_secondary_carets**\\ (\\ ) :ref:`🔗<class_TextEdit_method_remove_secondary_carets>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3530
+msgid "Removes all additional carets."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3540
+msgid "|void| **remove_text**\\ (\\ from_line\\: :ref:`int<class_int>`, from_column\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`, to_column\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_method_remove_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3542
+msgid "Removes text between the given positions."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3552
+msgid ":ref:`Vector2i<class_Vector2i>` **search**\\ (\\ text\\: :ref:`String<class_String>`, flags\\: :ref:`int<class_int>`, from_line\\: :ref:`int<class_int>`, from_column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextEdit_method_search>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3554
+msgid "Perform a search inside the text. Search flags can be specified in the :ref:`SearchFlags<enum_TextEdit_SearchFlags>` enum."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3556
+msgid "In the returned vector, ``x`` is the column, ``y`` is the line. If no results are found, both are equal to ``-1``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3589
+msgid "|void| **select**\\ (\\ origin_line\\: :ref:`int<class_int>`, origin_column\\: :ref:`int<class_int>`, caret_line\\: :ref:`int<class_int>`, caret_column\\: :ref:`int<class_int>`, caret_index\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TextEdit_method_select>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3591
+msgid "Selects text from ``origin_line`` and ``origin_column`` to ``caret_line`` and ``caret_column`` for the given ``caret_index``. This moves the selection origin and the caret. If the positions are the same, the selection will be deselected."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3593
+#: ../../classes/class_textedit.rst:3609
+msgid "If :ref:`selecting_enabled<class_TextEdit_property_selecting_enabled>` is ``false``, no selection will occur."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3595
+#: ../../classes/class_textedit.rst:3637
+#: ../../classes/class_textedit.rst:3657
+msgid "\\ **Note:** If supporting multiple carets this will not check for any overlap. See :ref:`merge_overlapping_carets()<class_TextEdit_method_merge_overlapping_carets>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3605
+msgid "|void| **select_all**\\ (\\ ) :ref:`🔗<class_TextEdit_method_select_all>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3607
+msgid "Select all the text."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3619
+msgid "|void| **select_word_under_caret**\\ (\\ caret_index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TextEdit_method_select_word_under_caret>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3621
+msgid "Selects the word under the caret."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3631
+msgid "|void| **set_caret_column**\\ (\\ column\\: :ref:`int<class_int>`, adjust_viewport\\: :ref:`bool<class_bool>` = true, caret_index\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TextEdit_method_set_caret_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3633
+msgid "Moves the caret to the specified ``column`` index."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3635
+#: ../../classes/class_textedit.rst:3651
+msgid "If ``adjust_viewport`` is ``true``, the viewport will center at the caret position after the move occurs."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3647
+msgid "|void| **set_caret_line**\\ (\\ line\\: :ref:`int<class_int>`, adjust_viewport\\: :ref:`bool<class_bool>` = true, can_be_hidden\\: :ref:`bool<class_bool>` = true, wrap_index\\: :ref:`int<class_int>` = 0, caret_index\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TextEdit_method_set_caret_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3649
+msgid "Moves the caret to the specified ``line`` index. The caret column will be moved to the same visual position it was at the last time :ref:`set_caret_column()<class_TextEdit_method_set_caret_column>` was called, or clamped to the end of the line."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3653
+msgid "If ``can_be_hidden`` is ``true``, the specified ``line`` can be hidden."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3655
+msgid "If ``wrap_index`` is ``-1``, the caret column will be clamped to the ``line``'s length. If ``wrap_index`` is greater than ``-1``, the column will be moved to attempt to match the visual x position on the line's ``wrap_index`` to the position from the last time :ref:`set_caret_column()<class_TextEdit_method_set_caret_column>` was called."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3667
+msgid "|void| **set_gutter_clickable**\\ (\\ gutter\\: :ref:`int<class_int>`, clickable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TextEdit_method_set_gutter_clickable>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3669
+msgid "If ``true``, the mouse cursor will change to a pointing hand (:ref:`Control.CURSOR_POINTING_HAND<class_Control_constant_CURSOR_POINTING_HAND>`) when hovering over the gutter at the given index. See :ref:`is_gutter_clickable()<class_TextEdit_method_is_gutter_clickable>` and :ref:`set_line_gutter_clickable()<class_TextEdit_method_set_line_gutter_clickable>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3679
+msgid "|void| **set_gutter_custom_draw**\\ (\\ column\\: :ref:`int<class_int>`, draw_callback\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_TextEdit_method_set_gutter_custom_draw>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3681
+msgid "Set a custom draw callback for the gutter at the given index. ``draw_callback`` must take the following arguments: A line index :ref:`int<class_int>`, a gutter index :ref:`int<class_int>`, and an area :ref:`Rect2<class_Rect2>`. This callback only works when the gutter type is :ref:`GUTTER_TYPE_CUSTOM<class_TextEdit_constant_GUTTER_TYPE_CUSTOM>` (see :ref:`set_gutter_type()<class_TextEdit_method_set_gutter_type>`)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3691
+msgid "|void| **set_gutter_draw**\\ (\\ gutter\\: :ref:`int<class_int>`, draw\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TextEdit_method_set_gutter_draw>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3693
+msgid "If ``true``, the gutter at the given index is drawn. The gutter type (:ref:`set_gutter_type()<class_TextEdit_method_set_gutter_type>`) determines how it is drawn. See :ref:`is_gutter_drawn()<class_TextEdit_method_is_gutter_drawn>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3703
+msgid "|void| **set_gutter_name**\\ (\\ gutter\\: :ref:`int<class_int>`, name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TextEdit_method_set_gutter_name>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3705
+msgid "Sets the name of the gutter at the given index."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3715
+msgid "|void| **set_gutter_overwritable**\\ (\\ gutter\\: :ref:`int<class_int>`, overwritable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TextEdit_method_set_gutter_overwritable>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3717
+msgid "If ``true``, the line data of the gutter at the given index can be overridden when using :ref:`merge_gutters()<class_TextEdit_method_merge_gutters>`. See :ref:`is_gutter_overwritable()<class_TextEdit_method_is_gutter_overwritable>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3727
+msgid "|void| **set_gutter_type**\\ (\\ gutter\\: :ref:`int<class_int>`, type\\: :ref:`GutterType<enum_TextEdit_GutterType>`\\ ) :ref:`🔗<class_TextEdit_method_set_gutter_type>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3729
+msgid "Sets the type of gutter at the given index. Gutters can contain icons, text, or custom visuals."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3739
+msgid "|void| **set_gutter_width**\\ (\\ gutter\\: :ref:`int<class_int>`, width\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_method_set_gutter_width>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3741
+msgid "Set the width of the gutter at the given index."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3751
+msgid "|void| **set_line**\\ (\\ line\\: :ref:`int<class_int>`, new_text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TextEdit_method_set_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3753
+msgid "Sets the text for a specific ``line``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3755
+msgid "Carets on the line will attempt to keep their visual x position."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3765
+msgid "|void| **set_line_as_center_visible**\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TextEdit_method_set_line_as_center_visible>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3767
+msgid "Positions the ``wrap_index`` of ``line`` at the center of the viewport."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3777
+msgid "|void| **set_line_as_first_visible**\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TextEdit_method_set_line_as_first_visible>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3779
+msgid "Positions the ``wrap_index`` of ``line`` at the top of the viewport."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3789
+msgid "|void| **set_line_as_last_visible**\\ (\\ line\\: :ref:`int<class_int>`, wrap_index\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TextEdit_method_set_line_as_last_visible>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3791
+msgid "Positions the ``wrap_index`` of ``line`` at the bottom of the viewport."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3801
+msgid "|void| **set_line_background_color**\\ (\\ line\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_TextEdit_method_set_line_background_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3803
+msgid "Sets the custom background color of the given line. If transparent, this color is applied on top of the default background color (See :ref:`background_color<class_TextEdit_theme_color_background_color>`). If set to ``Color(0, 0, 0, 0)``, no additional color is applied."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3813
+msgid "|void| **set_line_gutter_clickable**\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`, clickable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TextEdit_method_set_line_gutter_clickable>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3815
+msgid "If ``clickable`` is ``true``, makes the ``gutter`` on the given ``line`` clickable. This is like :ref:`set_gutter_clickable()<class_TextEdit_method_set_gutter_clickable>`, but for a single line. If :ref:`is_gutter_clickable()<class_TextEdit_method_is_gutter_clickable>` is ``true``, this will not have any effect. See :ref:`is_line_gutter_clickable()<class_TextEdit_method_is_line_gutter_clickable>` and :ref:`gutter_clicked<class_TextEdit_signal_gutter_clicked>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3825
+msgid "|void| **set_line_gutter_icon**\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`, icon\\: :ref:`Texture2D<class_Texture2D>`\\ ) :ref:`🔗<class_TextEdit_method_set_line_gutter_icon>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3827
+msgid "Sets the icon for ``gutter`` on ``line`` to ``icon``. This only works when the gutter type is :ref:`GUTTER_TYPE_ICON<class_TextEdit_constant_GUTTER_TYPE_ICON>` (see :ref:`set_gutter_type()<class_TextEdit_method_set_gutter_type>`)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3837
+msgid "|void| **set_line_gutter_item_color**\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_TextEdit_method_set_line_gutter_item_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3839
+msgid "Sets the color for ``gutter`` on ``line`` to ``color``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3849
+msgid "|void| **set_line_gutter_metadata**\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`, metadata\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_TextEdit_method_set_line_gutter_metadata>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3851
+msgid "Sets the metadata for ``gutter`` on ``line`` to ``metadata``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3861
+msgid "|void| **set_line_gutter_text**\\ (\\ line\\: :ref:`int<class_int>`, gutter\\: :ref:`int<class_int>`, text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TextEdit_method_set_line_gutter_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3863
+msgid "Sets the text for ``gutter`` on ``line`` to ``text``. This only works when the gutter type is :ref:`GUTTER_TYPE_STRING<class_TextEdit_constant_GUTTER_TYPE_STRING>` (see :ref:`set_gutter_type()<class_TextEdit_method_set_gutter_type>`)."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3873
+msgid "|void| **set_overtype_mode_enabled**\\ (\\ enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TextEdit_method_set_overtype_mode_enabled>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3875
+msgid "If ``true``, enables overtype mode. In this mode, typing overrides existing text instead of inserting text. The :ref:`ProjectSettings.input/ui_text_toggle_insert_mode<class_ProjectSettings_property_input/ui_text_toggle_insert_mode>` action toggles overtype mode. See :ref:`is_overtype_mode_enabled()<class_TextEdit_method_is_overtype_mode_enabled>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3885
+msgid "|void| **set_search_flags**\\ (\\ flags\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_method_set_search_flags>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3887
+msgid "Sets the search ``flags``. This is used with :ref:`set_search_text()<class_TextEdit_method_set_search_text>` to highlight occurrences of the searched text. Search flags can be specified from the :ref:`SearchFlags<enum_TextEdit_SearchFlags>` enum."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3897
+msgid "|void| **set_search_text**\\ (\\ search_text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TextEdit_method_set_search_text>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3899
+msgid "Sets the search text. See :ref:`set_search_flags()<class_TextEdit_method_set_search_flags>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3909
+msgid "|void| **set_selection_mode**\\ (\\ mode\\: :ref:`SelectionMode<enum_TextEdit_SelectionMode>`\\ ) :ref:`🔗<class_TextEdit_method_set_selection_mode>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3911
+msgid "Sets the current selection mode."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3921
+msgid "|void| **set_selection_origin_column**\\ (\\ column\\: :ref:`int<class_int>`, caret_index\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TextEdit_method_set_selection_origin_column>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3923
+msgid "Sets the selection origin column to the ``column`` for the given ``caret_index``. If the selection origin is moved to the caret position, the selection will deselect."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3933
+msgid "|void| **set_selection_origin_line**\\ (\\ line\\: :ref:`int<class_int>`, can_be_hidden\\: :ref:`bool<class_bool>` = true, wrap_index\\: :ref:`int<class_int>` = -1, caret_index\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_TextEdit_method_set_selection_origin_line>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3935
+msgid "Sets the selection origin line to the ``line`` for the given ``caret_index``. If the selection origin is moved to the caret position, the selection will deselect."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3937
+msgid "If ``can_be_hidden`` is ``false``, The line will be set to the nearest unhidden line below or above."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3939
+msgid "If ``wrap_index`` is ``-1``, the selection origin column will be clamped to the ``line``'s length. If ``wrap_index`` is greater than ``-1``, the column will be moved to attempt to match the visual x position on the line's ``wrap_index`` to the position from the last time :ref:`set_selection_origin_column()<class_TextEdit_method_set_selection_origin_column>` or :ref:`select()<class_TextEdit_method_select>` was called."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3949
+msgid "|void| **set_tab_size**\\ (\\ size\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_method_set_tab_size>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3951
+msgid "Sets the tab size for the **TextEdit** to use."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3961
+msgid "|void| **set_tooltip_request_func**\\ (\\ callback\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_TextEdit_method_set_tooltip_request_func>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3963
+msgid "Provide custom tooltip text. The callback method must take the following args: ``hovered_word: String``."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3973
+msgid "|void| **skip_selection_for_next_occurrence**\\ (\\ ) :ref:`🔗<class_TextEdit_method_skip_selection_for_next_occurrence>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3975
+msgid "Moves a selection and a caret for the next occurrence of the current selection. If there is no active selection, moves to the next occurrence of the word under caret."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3985
+msgid "|void| **start_action**\\ (\\ action\\: :ref:`EditAction<enum_TextEdit_EditAction>`\\ ) :ref:`🔗<class_TextEdit_method_start_action>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3987
+msgid "Starts an action, will end the current action if ``action`` is different."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3989
+msgid "An action will also end after a call to :ref:`end_action()<class_TextEdit_method_end_action>`, after :ref:`ProjectSettings.gui/timers/text_edit_idle_detect_sec<class_ProjectSettings_property_gui/timers/text_edit_idle_detect_sec>` is triggered or a new undoable step outside the :ref:`start_action()<class_TextEdit_method_start_action>` and :ref:`end_action()<class_TextEdit_method_end_action>` calls."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:3999
+msgid "|void| **swap_lines**\\ (\\ from_line\\: :ref:`int<class_int>`, to_line\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TextEdit_method_swap_lines>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4001
+msgid "Swaps the two lines. Carets will be swapped with the lines."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4011
+msgid "|void| **tag_saved_version**\\ (\\ ) :ref:`🔗<class_TextEdit_method_tag_saved_version>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4013
+msgid "Tag the current version as saved."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4023
+msgid "|void| **undo**\\ (\\ ) :ref:`🔗<class_TextEdit_method_undo>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4025
+msgid "Perform undo operation."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4034
+msgid "Theme Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4040
+msgid ":ref:`Color<class_Color>` **background_color** = ``Color(0, 0, 0, 0)`` :ref:`🔗<class_TextEdit_theme_color_background_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4042
+msgid "Sets the background :ref:`Color<class_Color>` of this **TextEdit**."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4052
+msgid ":ref:`Color<class_Color>` **caret_background_color** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_TextEdit_theme_color_caret_background_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4054
+msgid ":ref:`Color<class_Color>` of the text behind the caret when using a block caret."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4064
+msgid ":ref:`Color<class_Color>` **caret_color** = ``Color(0.875, 0.875, 0.875, 1)`` :ref:`🔗<class_TextEdit_theme_color_caret_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4066
+msgid ":ref:`Color<class_Color>` of the caret. This can be set to a fully transparent color to hide the caret entirely."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4076
+msgid ":ref:`Color<class_Color>` **current_line_color** = ``Color(0.25, 0.25, 0.26, 0.8)`` :ref:`🔗<class_TextEdit_theme_color_current_line_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4078
+msgid "Background :ref:`Color<class_Color>` of the line containing the caret."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4088
+msgid ":ref:`Color<class_Color>` **font_color** = ``Color(0.875, 0.875, 0.875, 1)`` :ref:`🔗<class_TextEdit_theme_color_font_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4090
+msgid "Sets the font :ref:`Color<class_Color>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4100
+msgid ":ref:`Color<class_Color>` **font_outline_color** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_TextEdit_theme_color_font_outline_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4102
+msgid "The tint of text outline of the **TextEdit**."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4112
+msgid ":ref:`Color<class_Color>` **font_placeholder_color** = ``Color(0.875, 0.875, 0.875, 0.6)`` :ref:`🔗<class_TextEdit_theme_color_font_placeholder_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4114
+msgid "Font color for :ref:`placeholder_text<class_TextEdit_property_placeholder_text>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4124
+msgid ":ref:`Color<class_Color>` **font_readonly_color** = ``Color(0.875, 0.875, 0.875, 0.5)`` :ref:`🔗<class_TextEdit_theme_color_font_readonly_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4126
+msgid "Sets the font :ref:`Color<class_Color>` when :ref:`editable<class_TextEdit_property_editable>` is disabled."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4136
+msgid ":ref:`Color<class_Color>` **font_selected_color** = ``Color(0, 0, 0, 0)`` :ref:`🔗<class_TextEdit_theme_color_font_selected_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4138
+msgid "Sets the :ref:`Color<class_Color>` of the selected text. If equal to ``Color(0, 0, 0, 0)``, it will be ignored."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4148
+msgid ":ref:`Color<class_Color>` **search_result_border_color** = ``Color(0.3, 0.3, 0.3, 0.4)`` :ref:`🔗<class_TextEdit_theme_color_search_result_border_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4150
+msgid ":ref:`Color<class_Color>` of the border around text that matches the search query."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4160
+msgid ":ref:`Color<class_Color>` **search_result_color** = ``Color(0.3, 0.3, 0.3, 1)`` :ref:`🔗<class_TextEdit_theme_color_search_result_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4162
+msgid ":ref:`Color<class_Color>` behind the text that matches the search query."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4172
+msgid ":ref:`Color<class_Color>` **selection_color** = ``Color(0.5, 0.5, 0.5, 1)`` :ref:`🔗<class_TextEdit_theme_color_selection_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4174
+msgid "Sets the highlight :ref:`Color<class_Color>` of text selections."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4184
+msgid ":ref:`Color<class_Color>` **word_highlighted_color** = ``Color(0.5, 0.5, 0.5, 0.25)`` :ref:`🔗<class_TextEdit_theme_color_word_highlighted_color>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4186
+msgid "Sets the highlight :ref:`Color<class_Color>` of multiple occurrences. :ref:`highlight_all_occurrences<class_TextEdit_property_highlight_all_occurrences>` has to be enabled."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4196
+msgid ":ref:`int<class_int>` **caret_width** = ``1`` :ref:`🔗<class_TextEdit_theme_constant_caret_width>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4198
+msgid "The caret's width in pixels. Greater values can be used to improve accessibility by ensuring the caret is easily visible, or to ensure consistency with a large font size. If set to ``0`` or lower, the caret width is automatically set to 1 pixel and multiplied by the display scaling factor."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4208
+msgid ":ref:`int<class_int>` **line_spacing** = ``4`` :ref:`🔗<class_TextEdit_theme_constant_line_spacing>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4210
+msgid "Additional vertical spacing between lines (in pixels), spacing is added to line descent. This value can be negative."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4220
+msgid ":ref:`int<class_int>` **outline_size** = ``0`` :ref:`🔗<class_TextEdit_theme_constant_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4222
+msgid "The size of the text outline."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4224
+msgid "\\ **Note:** If using a font with :ref:`FontFile.multichannel_signed_distance_field<class_FontFile_property_multichannel_signed_distance_field>` enabled, its :ref:`FontFile.msdf_pixel_range<class_FontFile_property_msdf_pixel_range>` must be set to at least *twice* the value of :ref:`outline_size<class_TextEdit_theme_constant_outline_size>` for outline rendering to look correct. Otherwise, the outline may appear to be cut off earlier than intended."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4234
+msgid ":ref:`int<class_int>` **wrap_offset** = ``10`` :ref:`🔗<class_TextEdit_theme_constant_wrap_offset>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4236
+msgid "Sets an additional margin for line wrapping width."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4246
+msgid ":ref:`Font<class_Font>` **font** :ref:`🔗<class_TextEdit_theme_font_font>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4248
+msgid "Sets the default :ref:`Font<class_Font>`."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4258
+msgid ":ref:`int<class_int>` **font_size** :ref:`🔗<class_TextEdit_theme_font_size_font_size>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4260
+msgid "Sets default font size."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4270
+msgid ":ref:`Texture2D<class_Texture2D>` **space** :ref:`🔗<class_TextEdit_theme_icon_space>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4272
+msgid "Sets a custom :ref:`Texture2D<class_Texture2D>` for space text characters."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4282
+msgid ":ref:`Texture2D<class_Texture2D>` **tab** :ref:`🔗<class_TextEdit_theme_icon_tab>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4284
+msgid "Sets a custom :ref:`Texture2D<class_Texture2D>` for tab text characters."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4294
+msgid ":ref:`StyleBox<class_StyleBox>` **focus** :ref:`🔗<class_TextEdit_theme_style_focus>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4296
+msgid "Sets the :ref:`StyleBox<class_StyleBox>` when in focus. The :ref:`focus<class_TextEdit_theme_style_focus>` :ref:`StyleBox<class_StyleBox>` is displayed *over* the base :ref:`StyleBox<class_StyleBox>`, so a partially transparent :ref:`StyleBox<class_StyleBox>` should be used to ensure the base :ref:`StyleBox<class_StyleBox>` remains visible. A :ref:`StyleBox<class_StyleBox>` that represents an outline or an underline works well for this purpose. To disable the focus visual effect, assign a :ref:`StyleBoxEmpty<class_StyleBoxEmpty>` resource. Note that disabling the focus visual effect will harm keyboard/controller navigation usability, so this is not recommended for accessibility reasons."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4306
+msgid ":ref:`StyleBox<class_StyleBox>` **normal** :ref:`🔗<class_TextEdit_theme_style_normal>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4308
+msgid "Sets the :ref:`StyleBox<class_StyleBox>` of this **TextEdit**."
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4318
+msgid ":ref:`StyleBox<class_StyleBox>` **read_only** :ref:`🔗<class_TextEdit_theme_style_read_only>`"
+msgstr ""
+
+#: ../../classes/class_textedit.rst:4320
+msgid "Sets the :ref:`StyleBox<class_StyleBox>` of this **TextEdit** when :ref:`editable<class_TextEdit_property_editable>` is disabled."
+msgstr ""

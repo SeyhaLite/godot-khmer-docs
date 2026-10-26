@@ -1,0 +1,141 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/groups.rst:4
+msgid "Groups"
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:6
+msgid "Groups in Godot work like tags in other software. You can add a node to as many groups as you want. Then, in code, you can use the SceneTree to:"
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:9
+msgid "Get a list of nodes in a group."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:10
+msgid "Call a method on all nodes in a group."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:11
+msgid "Send a notification to all nodes in a group."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:13
+msgid "This is a useful feature to organize large scenes and decouple code."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:17
+msgid "Managing groups"
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:19
+msgid "Groups are created by adding a node to a new group name, and likewise they are removed by removing all nodes from a given group."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:22
+msgid "There are two ways to add/remove nodes to groups:"
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:24
+msgid "During design, by using the Groups dock in the editor, or the Groups tab in the Globals dock in project settings."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:25
+msgid "During execution, by calling :ref:`Node.add_to_group() <class_Node_method_add_to_group>` or :ref:`Node.remove_from_group() <class_Node_method_remove_from_group>`."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:30
+msgid "While not strictly required, it's recommended to use the ``snake_case`` naming convention for group names."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:34
+msgid "Using the Groups dock"
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:36
+msgid "You can create new groups using the Groups dock."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:40
+msgid "Select a node in the Scene dock then click the add button with the + symbol."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:44
+msgid "You should now see the Create New Group modal appear. Write the group name in the field."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:46
+msgid "You can optionally mark the option \"Global\", which will make the group visible project-wide, and able to be reused in any project scene. This will also allow you to give it a description."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:49
+msgid "When done, press Ok to create it."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:53
+msgid "You should see the new groups appear in the Groups dock under Scene Groups if the Global option was unmarked, or under Global Groups if that option was marked."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:56
+msgid "A selected Node from the Scene dock can be added into groups by marking the checkbox on the left side of the groups in the Groups dock. The node you had selected when creating a new group will be automatically checked."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:61
+msgid "All groups present in the project that were marked as Global, created from any scene, will be visible under Global Groups."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:63
+msgid "Any other group derived from nodes in the current scene will appear under Scene Groups."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:65
+msgid "The same underlying logic is used for both Global and Scene groups. Groups with the same name are considered one and the same. This feature is purely organizational."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:70
+msgid "You can manage Global Groups in the Groups tab of the Globals dock, inside Project Settings. There, you will be able to add new global groups, or change existing groups' names and descriptions."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:76
+msgid "Using code"
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:78
+msgid "You can also manage groups from scripts. The following code adds the node to which you attach the script to the ``guards`` group as soon as it enters the scene tree."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:97
+msgid "Imagine you're creating an infiltration game. When an enemy spots the player, you want all guards and robots to be on alert."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:100
+msgid "In the fictional example below, we use ``SceneTree.call_group()`` to alert all enemies that the player was spotted."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:116
+msgid "The above code calls the function ``enter_alert_mode`` on every member of the group ``guards``."
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:119
+msgid "To get the full list of nodes in the ``guards`` group as an array, you can call :ref:`SceneTree.get_nodes_in_group() <class_SceneTree_method_get_nodes_in_group>`:"
+msgstr ""
+
+#: ../../tutorials/scripting/groups.rst:132
+msgid "The :ref:`SceneTree <class_SceneTree>` class provides many more useful methods to interact with scenes, their node hierarchy, and groups. It allows you to switch scenes easily or reload them, quit the game or pause and unpause it. It also provides useful signals."
+msgstr ""

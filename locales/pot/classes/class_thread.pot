@@ -1,0 +1,267 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_thread.rst:11
+msgid "Thread"
+msgstr ""
+
+#: ../../classes/class_thread.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:15
+msgid "A unit of execution in a process."
+msgstr ""
+
+#: ../../classes/class_thread.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_thread.rst:22
+msgid "A unit of execution in a process. Can run methods on :ref:`Object<class_Object>`\\ s simultaneously. The use of synchronization via :ref:`Mutex<class_Mutex>` or :ref:`Semaphore<class_Semaphore>` is advised if working with shared objects."
+msgstr ""
+
+#: ../../classes/class_thread.rst:24
+msgid "\\ **Warning:** To ensure proper cleanup without crashes or deadlocks, when a **Thread**'s reference count reaches zero and it is therefore destroyed, the following conditions must be met:"
+msgstr ""
+
+#: ../../classes/class_thread.rst:26
+msgid "It must not have any :ref:`Mutex<class_Mutex>` objects locked."
+msgstr ""
+
+#: ../../classes/class_thread.rst:28
+msgid "It must not be waiting on any :ref:`Semaphore<class_Semaphore>` objects."
+msgstr ""
+
+#: ../../classes/class_thread.rst:30
+msgid ":ref:`wait_to_finish()<class_Thread_method_wait_to_finish>` should have been called on it."
+msgstr ""
+
+#: ../../classes/class_thread.rst:35
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_thread.rst:37
+msgid ":doc:`Using multiple threads <../tutorials/performance/using_multiple_threads>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:39
+msgid ":doc:`Thread-safe APIs <../tutorials/performance/thread_safe_apis>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:41
+msgid "`3D Voxel Demo <https://godotengine.org/asset-library/asset/2755>`__"
+msgstr ""
+
+#: ../../classes/class_thread.rst:46
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_thread.rst:52
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:52
+msgid ":ref:`get_id<class_Thread_method_get_id>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_thread.rst:54
+#: ../../classes/class_thread.rst:56
+#: ../../classes/class_thread.rst:58
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:54
+msgid ":ref:`is_alive<class_Thread_method_is_alive>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_thread.rst:56
+msgid ":ref:`is_main_thread<class_Thread_method_is_main_thread>`\\ (\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_thread.rst:58
+msgid ":ref:`is_started<class_Thread_method_is_started>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_thread.rst:60
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_thread.rst:60
+msgid ":ref:`set_thread_safety_checks_enabled<class_Thread_method_set_thread_safety_checks_enabled>`\\ (\\ enabled\\: :ref:`bool<class_bool>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_thread.rst:62
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:62
+msgid ":ref:`start<class_Thread_method_start>`\\ (\\ callable\\: :ref:`Callable<class_Callable>`, priority\\: :ref:`Priority<enum_Thread_Priority>` = 1\\ )"
+msgstr ""
+
+#: ../../classes/class_thread.rst:64
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:64
+msgid ":ref:`wait_to_finish<class_Thread_method_wait_to_finish>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_thread.rst:74
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_thread.rst:80
+msgid "enum **Priority**: :ref:`🔗<enum_Thread_Priority>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:86
+msgid ":ref:`Priority<enum_Thread_Priority>` **PRIORITY_LOW** = ``0``"
+msgstr ""
+
+#: ../../classes/class_thread.rst:88
+msgid "A thread running with lower priority than normally."
+msgstr ""
+
+#: ../../classes/class_thread.rst:94
+msgid ":ref:`Priority<enum_Thread_Priority>` **PRIORITY_NORMAL** = ``1``"
+msgstr ""
+
+#: ../../classes/class_thread.rst:96
+msgid "A thread with a standard priority."
+msgstr ""
+
+#: ../../classes/class_thread.rst:102
+msgid ":ref:`Priority<enum_Thread_Priority>` **PRIORITY_HIGH** = ``2``"
+msgstr ""
+
+#: ../../classes/class_thread.rst:104
+msgid "A thread running with higher priority than normally."
+msgstr ""
+
+#: ../../classes/class_thread.rst:113
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_thread.rst:119
+msgid ":ref:`String<class_String>` **get_id**\\ (\\ ) |const| :ref:`🔗<class_Thread_method_get_id>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:121
+msgid "Returns the current **Thread**'s ID, uniquely identifying it among all threads. If the **Thread** has not started running or if :ref:`wait_to_finish()<class_Thread_method_wait_to_finish>` has been called, this returns an empty string."
+msgstr ""
+
+#: ../../classes/class_thread.rst:131
+msgid ":ref:`bool<class_bool>` **is_alive**\\ (\\ ) |const| :ref:`🔗<class_Thread_method_is_alive>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:133
+msgid "Returns ``true`` if this **Thread** is currently running the provided function. This is useful for determining if :ref:`wait_to_finish()<class_Thread_method_wait_to_finish>` can be called without blocking the calling thread."
+msgstr ""
+
+#: ../../classes/class_thread.rst:135
+msgid "To check if a **Thread** is joinable, use :ref:`is_started()<class_Thread_method_is_started>`."
+msgstr ""
+
+#: ../../classes/class_thread.rst:145
+msgid ":ref:`bool<class_bool>` **is_main_thread**\\ (\\ ) |static| :ref:`🔗<class_Thread_method_is_main_thread>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:147
+msgid "Returns ``true`` if the thread this method was called from is the main thread."
+msgstr ""
+
+#: ../../classes/class_thread.rst:149
+msgid "\\ **Note:** This is a static method and isn't associated with a specific **Thread** object."
+msgstr ""
+
+#: ../../classes/class_thread.rst:159
+msgid ":ref:`bool<class_bool>` **is_started**\\ (\\ ) |const| :ref:`🔗<class_Thread_method_is_started>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:161
+msgid "Returns ``true`` if this **Thread** has been started. Once started, this will return ``true`` until it is joined using :ref:`wait_to_finish()<class_Thread_method_wait_to_finish>`. For checking if a **Thread** is still executing its task, use :ref:`is_alive()<class_Thread_method_is_alive>`."
+msgstr ""
+
+#: ../../classes/class_thread.rst:171
+msgid "|void| **set_thread_safety_checks_enabled**\\ (\\ enabled\\: :ref:`bool<class_bool>`\\ ) |static| :ref:`🔗<class_Thread_method_set_thread_safety_checks_enabled>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:173
+msgid "Sets whether the thread safety checks the engine normally performs in methods of certain classes (e.g., :ref:`Node<class_Node>`) should happen **on the current thread**."
+msgstr ""
+
+#: ../../classes/class_thread.rst:175
+msgid "The default, for every thread, is that they are enabled (as if called with ``enabled`` being ``true``)."
+msgstr ""
+
+#: ../../classes/class_thread.rst:177
+msgid "Those checks are conservative. That means that they will only succeed in considering a call thread-safe (and therefore allow it to happen) if the engine can guarantee such safety."
+msgstr ""
+
+#: ../../classes/class_thread.rst:179
+msgid "Because of that, there may be cases where the user may want to disable them (``enabled`` being ``false``) to make certain operations allowed again. By doing so, it becomes the user's responsibility to ensure thread safety (e.g., by using :ref:`Mutex<class_Mutex>`) for those objects that are otherwise protected by the engine."
+msgstr ""
+
+#: ../../classes/class_thread.rst:181
+msgid "\\ **Note:** This is an advanced usage of the engine. You are advised to use it only if you know what you are doing and there is no safer way."
+msgstr ""
+
+#: ../../classes/class_thread.rst:183
+msgid "\\ **Note:** This is useful for scripts running on either arbitrary **Thread** objects or tasks submitted to the :ref:`WorkerThreadPool<class_WorkerThreadPool>`. It doesn't apply to code running during :ref:`Node<class_Node>` group processing, where the checks will be always performed."
+msgstr ""
+
+#: ../../classes/class_thread.rst:185
+msgid "\\ **Note:** Even in the case of having disabled the checks in a :ref:`WorkerThreadPool<class_WorkerThreadPool>` task, there's no need to re-enable them at the end. The engine will do so."
+msgstr ""
+
+#: ../../classes/class_thread.rst:195
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **start**\\ (\\ callable\\: :ref:`Callable<class_Callable>`, priority\\: :ref:`Priority<enum_Thread_Priority>` = 1\\ ) :ref:`🔗<class_Thread_method_start>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:197
+msgid "Starts a new **Thread** that calls ``callable``."
+msgstr ""
+
+#: ../../classes/class_thread.rst:199
+msgid "If the method takes some arguments, you can pass them using :ref:`Callable.bind()<class_Callable_method_bind>`."
+msgstr ""
+
+#: ../../classes/class_thread.rst:201
+msgid "The ``priority`` of the **Thread** can be changed by passing a value from the :ref:`Priority<enum_Thread_Priority>` enum."
+msgstr ""
+
+#: ../../classes/class_thread.rst:203
+msgid "Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` on success, or :ref:`@GlobalScope.ERR_CANT_CREATE<class_@GlobalScope_constant_ERR_CANT_CREATE>` on failure."
+msgstr ""
+
+#: ../../classes/class_thread.rst:213
+msgid ":ref:`Variant<class_Variant>` **wait_to_finish**\\ (\\ ) :ref:`🔗<class_Thread_method_wait_to_finish>`"
+msgstr ""
+
+#: ../../classes/class_thread.rst:215
+msgid "Joins the **Thread** and waits for it to finish. Returns the output of the :ref:`Callable<class_Callable>` passed to :ref:`start()<class_Thread_method_start>`."
+msgstr ""
+
+#: ../../classes/class_thread.rst:217
+msgid "Should either be used when you want to retrieve the value returned from the method called by the **Thread** or before freeing the instance that contains the **Thread**."
+msgstr ""
+
+#: ../../classes/class_thread.rst:219
+msgid "To determine if this can be called without blocking the calling thread, check if :ref:`is_alive()<class_Thread_method_is_alive>` is ``false``."
+msgstr ""

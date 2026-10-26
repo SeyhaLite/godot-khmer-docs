@@ -1,0 +1,997 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_mesh.rst:11
+msgid "Mesh"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:13
+msgid "**Inherits:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:15
+msgid "**Inherited By:** :ref:`ArrayMesh<class_ArrayMesh>`, :ref:`ImmediateMesh<class_ImmediateMesh>`, :ref:`PlaceholderMesh<class_PlaceholderMesh>`, :ref:`PrimitiveMesh<class_PrimitiveMesh>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:17
+msgid "A :ref:`Resource<class_Resource>` that contains vertex array-based geometry."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:24
+msgid "Mesh is a type of :ref:`Resource<class_Resource>` that contains vertex array-based geometry, divided in *surfaces*. Each surface contains a completely separate array and a material used to draw it. Design wise, a mesh with multiple surfaces is preferred to a single surface, because objects created in 3D editing software commonly contain multiple materials. The maximum number of surfaces per mesh is :ref:`RenderingServer.MAX_MESH_SURFACES<class_RenderingServer_constant_MAX_MESH_SURFACES>`."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:31
+msgid "`3D Material Testers Demo <https://godotengine.org/asset-library/asset/2742>`__"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:33
+msgid "`3D Kinematic Character Demo <https://godotengine.org/asset-library/asset/2739>`__"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:35
+msgid "`3D Platformer Demo <https://godotengine.org/asset-library/asset/2748>`__"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:37
+msgid "`Third Person Shooter (TPS) Demo <https://godotengine.org/asset-library/asset/2710>`__"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:42
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:48
+msgid ":ref:`Vector2i<class_Vector2i>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:48
+msgid ":ref:`lightmap_size_hint<class_Mesh_property_lightmap_size_hint>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:48
+msgid "``Vector2i(0, 0)``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:54
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:60
+#: ../../classes/class_mesh.rst:98
+msgid ":ref:`AABB<class_AABB>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:60
+msgid ":ref:`_get_aabb<class_Mesh_private_method__get_aabb>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:62
+#: ../../classes/class_mesh.rst:66
+#: ../../classes/class_mesh.rst:70
+#: ../../classes/class_mesh.rst:72
+#: ../../classes/class_mesh.rst:78
+#: ../../classes/class_mesh.rst:84
+#: ../../classes/class_mesh.rst:102
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:62
+msgid ":ref:`_get_blend_shape_count<class_Mesh_private_method__get_blend_shape_count>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:64
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:64
+msgid ":ref:`_get_blend_shape_name<class_Mesh_private_method__get_blend_shape_name>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:66
+msgid ":ref:`_get_surface_count<class_Mesh_private_method__get_surface_count>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:68
+#: ../../classes/class_mesh.rst:86
+#: ../../classes/class_mesh.rst:110
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:68
+msgid ":ref:`_set_blend_shape_name<class_Mesh_private_method__set_blend_shape_name>`\\ (\\ index\\: :ref:`int<class_int>`, name\\: :ref:`StringName<class_StringName>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:70
+msgid ":ref:`_surface_get_array_index_len<class_Mesh_private_method__surface_get_array_index_len>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:72
+msgid ":ref:`_surface_get_array_len<class_Mesh_private_method__surface_get_array_len>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:74
+#: ../../classes/class_mesh.rst:104
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:74
+msgid ":ref:`_surface_get_arrays<class_Mesh_private_method__surface_get_arrays>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:76
+#: ../../classes/class_mesh.rst:106
+msgid ":ref:`Array<class_Array>`\\[:ref:`Array<class_Array>`\\]"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:76
+msgid ":ref:`_surface_get_blend_shape_arrays<class_Mesh_private_method__surface_get_blend_shape_arrays>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:78
+msgid ":ref:`_surface_get_format<class_Mesh_private_method__surface_get_format>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:80
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:80
+msgid ":ref:`_surface_get_lods<class_Mesh_private_method__surface_get_lods>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:82
+#: ../../classes/class_mesh.rst:108
+msgid ":ref:`Material<class_Material>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:82
+msgid ":ref:`_surface_get_material<class_Mesh_private_method__surface_get_material>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:84
+msgid ":ref:`_surface_get_primitive_type<class_Mesh_private_method__surface_get_primitive_type>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:86
+msgid ":ref:`_surface_set_material<class_Mesh_private_method__surface_set_material>`\\ (\\ index\\: :ref:`int<class_int>`, material\\: :ref:`Material<class_Material>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:88
+msgid ":ref:`ConvexPolygonShape3D<class_ConvexPolygonShape3D>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:88
+msgid ":ref:`create_convex_shape<class_Mesh_method_create_convex_shape>`\\ (\\ clean\\: :ref:`bool<class_bool>` = true, simplify\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:90
+msgid ":ref:`Mesh<class_Mesh>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:90
+msgid ":ref:`create_outline<class_Mesh_method_create_outline>`\\ (\\ margin\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:92
+msgid ":ref:`Resource<class_Resource>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:92
+msgid ":ref:`create_placeholder<class_Mesh_method_create_placeholder>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:94
+msgid ":ref:`ConcavePolygonShape3D<class_ConcavePolygonShape3D>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:94
+msgid ":ref:`create_trimesh_shape<class_Mesh_method_create_trimesh_shape>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:96
+msgid ":ref:`TriangleMesh<class_TriangleMesh>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:96
+msgid ":ref:`generate_triangle_mesh<class_Mesh_method_generate_triangle_mesh>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:98
+msgid ":ref:`get_aabb<class_Mesh_method_get_aabb>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:100
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:100
+msgid ":ref:`get_faces<class_Mesh_method_get_faces>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:102
+msgid ":ref:`get_surface_count<class_Mesh_method_get_surface_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:104
+msgid ":ref:`surface_get_arrays<class_Mesh_method_surface_get_arrays>`\\ (\\ surf_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:106
+msgid ":ref:`surface_get_blend_shape_arrays<class_Mesh_method_surface_get_blend_shape_arrays>`\\ (\\ surf_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:108
+msgid ":ref:`surface_get_material<class_Mesh_method_surface_get_material>`\\ (\\ surf_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:110
+msgid ":ref:`surface_set_material<class_Mesh_method_surface_set_material>`\\ (\\ surf_idx\\: :ref:`int<class_int>`, material\\: :ref:`Material<class_Material>`\\ )"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:120
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:126
+msgid "enum **PrimitiveType**: :ref:`🔗<enum_Mesh_PrimitiveType>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:132
+msgid ":ref:`PrimitiveType<enum_Mesh_PrimitiveType>` **PRIMITIVE_POINTS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:134
+msgid "Render array as points (one vertex equals one point)."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:140
+msgid ":ref:`PrimitiveType<enum_Mesh_PrimitiveType>` **PRIMITIVE_LINES** = ``1``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:142
+msgid "Render array as lines (every two vertices a line is created)."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:148
+msgid ":ref:`PrimitiveType<enum_Mesh_PrimitiveType>` **PRIMITIVE_LINE_STRIP** = ``2``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:150
+msgid "Render array as line strip."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:156
+msgid ":ref:`PrimitiveType<enum_Mesh_PrimitiveType>` **PRIMITIVE_TRIANGLES** = ``3``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:158
+msgid "Render array as triangles (every three vertices a triangle is created)."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:164
+msgid ":ref:`PrimitiveType<enum_Mesh_PrimitiveType>` **PRIMITIVE_TRIANGLE_STRIP** = ``4``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:166
+msgid "Render array as triangle strips."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:176
+msgid "enum **ArrayType**: :ref:`🔗<enum_Mesh_ArrayType>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:182
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_VERTEX** = ``0``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:184
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>`, :ref:`PackedVector2Array<class_PackedVector2Array>`, or :ref:`Array<class_Array>` of vertex positions."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:190
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_NORMAL** = ``1``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:192
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` of vertex normals."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:194
+msgid "\\ **Note:** The array has to consist of normal vectors, otherwise they will be normalized by the engine, potentially causing visual discrepancies."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:200
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_TANGENT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:202
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>` of vertex tangents. Each element in groups of 4 floats, first 3 floats determine the tangent, and the last the binormal direction as -1 or 1."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:208
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_COLOR** = ``3``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:210
+msgid ":ref:`PackedColorArray<class_PackedColorArray>` of vertex colors."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:216
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_TEX_UV** = ``4``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:218
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>` for UV coordinates."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:224
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_TEX_UV2** = ``5``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:226
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>` for second UV coordinates."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:232
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_CUSTOM0** = ``6``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:234
+msgid "Contains custom color channel 0. :ref:`PackedByteArray<class_PackedByteArray>` if ``(format >> Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT) & Mesh.ARRAY_FORMAT_CUSTOM_MASK`` is :ref:`ARRAY_CUSTOM_RGBA8_UNORM<class_Mesh_constant_ARRAY_CUSTOM_RGBA8_UNORM>`, :ref:`ARRAY_CUSTOM_RGBA8_SNORM<class_Mesh_constant_ARRAY_CUSTOM_RGBA8_SNORM>`, :ref:`ARRAY_CUSTOM_RG_HALF<class_Mesh_constant_ARRAY_CUSTOM_RG_HALF>`, or :ref:`ARRAY_CUSTOM_RGBA_HALF<class_Mesh_constant_ARRAY_CUSTOM_RGBA_HALF>`. :ref:`PackedFloat32Array<class_PackedFloat32Array>` otherwise."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:240
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_CUSTOM1** = ``7``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:242
+msgid "Contains custom color channel 1. :ref:`PackedByteArray<class_PackedByteArray>` if ``(format >> Mesh.ARRAY_FORMAT_CUSTOM1_SHIFT) & Mesh.ARRAY_FORMAT_CUSTOM_MASK`` is :ref:`ARRAY_CUSTOM_RGBA8_UNORM<class_Mesh_constant_ARRAY_CUSTOM_RGBA8_UNORM>`, :ref:`ARRAY_CUSTOM_RGBA8_SNORM<class_Mesh_constant_ARRAY_CUSTOM_RGBA8_SNORM>`, :ref:`ARRAY_CUSTOM_RG_HALF<class_Mesh_constant_ARRAY_CUSTOM_RG_HALF>`, or :ref:`ARRAY_CUSTOM_RGBA_HALF<class_Mesh_constant_ARRAY_CUSTOM_RGBA_HALF>`. :ref:`PackedFloat32Array<class_PackedFloat32Array>` otherwise."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:248
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_CUSTOM2** = ``8``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:250
+msgid "Contains custom color channel 2. :ref:`PackedByteArray<class_PackedByteArray>` if ``(format >> Mesh.ARRAY_FORMAT_CUSTOM2_SHIFT) & Mesh.ARRAY_FORMAT_CUSTOM_MASK`` is :ref:`ARRAY_CUSTOM_RGBA8_UNORM<class_Mesh_constant_ARRAY_CUSTOM_RGBA8_UNORM>`, :ref:`ARRAY_CUSTOM_RGBA8_SNORM<class_Mesh_constant_ARRAY_CUSTOM_RGBA8_SNORM>`, :ref:`ARRAY_CUSTOM_RG_HALF<class_Mesh_constant_ARRAY_CUSTOM_RG_HALF>`, or :ref:`ARRAY_CUSTOM_RGBA_HALF<class_Mesh_constant_ARRAY_CUSTOM_RGBA_HALF>`. :ref:`PackedFloat32Array<class_PackedFloat32Array>` otherwise."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:256
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_CUSTOM3** = ``9``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:258
+msgid "Contains custom color channel 3. :ref:`PackedByteArray<class_PackedByteArray>` if ``(format >> Mesh.ARRAY_FORMAT_CUSTOM3_SHIFT) & Mesh.ARRAY_FORMAT_CUSTOM_MASK`` is :ref:`ARRAY_CUSTOM_RGBA8_UNORM<class_Mesh_constant_ARRAY_CUSTOM_RGBA8_UNORM>`, :ref:`ARRAY_CUSTOM_RGBA8_SNORM<class_Mesh_constant_ARRAY_CUSTOM_RGBA8_SNORM>`, :ref:`ARRAY_CUSTOM_RG_HALF<class_Mesh_constant_ARRAY_CUSTOM_RG_HALF>`, or :ref:`ARRAY_CUSTOM_RGBA_HALF<class_Mesh_constant_ARRAY_CUSTOM_RGBA_HALF>`. :ref:`PackedFloat32Array<class_PackedFloat32Array>` otherwise."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:264
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_BONES** = ``10``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:266
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>` or :ref:`PackedInt32Array<class_PackedInt32Array>` of bone indices. Contains either 4 or 8 numbers per vertex depending on the presence of the :ref:`ARRAY_FLAG_USE_8_BONE_WEIGHTS<class_Mesh_constant_ARRAY_FLAG_USE_8_BONE_WEIGHTS>` flag."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:272
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_WEIGHTS** = ``11``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:274
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>` or :ref:`PackedFloat64Array<class_PackedFloat64Array>` of bone weights in the range ``0.0`` to ``1.0`` (inclusive). Contains either 4 or 8 numbers per vertex depending on the presence of the :ref:`ARRAY_FLAG_USE_8_BONE_WEIGHTS<class_Mesh_constant_ARRAY_FLAG_USE_8_BONE_WEIGHTS>` flag."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:280
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_INDEX** = ``12``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:282
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>` of integers used as indices referencing vertices, colors, normals, tangents, and textures. All of those arrays must have the same number of elements as the vertex array. No index can be beyond the vertex array size. When this index array is present, it puts the function into \"index mode,\" where the index selects the *i*'th vertex, normal, tangent, color, UV, etc. This means if you want to have different normals or colors along an edge, you have to duplicate the vertices."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:284
+msgid "For triangles, the index array is interpreted as triples, referring to the vertices of each triangle. For lines, the index array is in pairs indicating the start and end of each line."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:290
+msgid ":ref:`ArrayType<enum_Mesh_ArrayType>` **ARRAY_MAX** = ``13``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:292
+msgid "Represents the size of the :ref:`ArrayType<enum_Mesh_ArrayType>` enum."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:302
+msgid "enum **ArrayCustomFormat**: :ref:`🔗<enum_Mesh_ArrayCustomFormat>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:308
+msgid ":ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` **ARRAY_CUSTOM_RGBA8_UNORM** = ``0``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:310
+msgid "Indicates this custom channel contains unsigned normalized byte colors from 0 to 1, encoded as :ref:`PackedByteArray<class_PackedByteArray>`."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:316
+msgid ":ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` **ARRAY_CUSTOM_RGBA8_SNORM** = ``1``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:318
+msgid "Indicates this custom channel contains signed normalized byte colors from -1 to 1, encoded as :ref:`PackedByteArray<class_PackedByteArray>`."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:324
+msgid ":ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` **ARRAY_CUSTOM_RG_HALF** = ``2``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:326
+msgid "Indicates this custom channel contains half precision float colors, encoded as :ref:`PackedByteArray<class_PackedByteArray>`. Only red and green channels are used."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:332
+msgid ":ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` **ARRAY_CUSTOM_RGBA_HALF** = ``3``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:334
+msgid "Indicates this custom channel contains half precision float colors, encoded as :ref:`PackedByteArray<class_PackedByteArray>`."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:340
+msgid ":ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` **ARRAY_CUSTOM_R_FLOAT** = ``4``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:342
+msgid "Indicates this custom channel contains full float colors, in a :ref:`PackedFloat32Array<class_PackedFloat32Array>`. Only the red channel is used."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:348
+msgid ":ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` **ARRAY_CUSTOM_RG_FLOAT** = ``5``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:350
+msgid "Indicates this custom channel contains full float colors, in a :ref:`PackedFloat32Array<class_PackedFloat32Array>`. Only red and green channels are used."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:356
+msgid ":ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` **ARRAY_CUSTOM_RGB_FLOAT** = ``6``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:358
+msgid "Indicates this custom channel contains full float colors, in a :ref:`PackedFloat32Array<class_PackedFloat32Array>`. Only red, green and blue channels are used."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:364
+msgid ":ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` **ARRAY_CUSTOM_RGBA_FLOAT** = ``7``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:366
+msgid "Indicates this custom channel contains full float colors, in a :ref:`PackedFloat32Array<class_PackedFloat32Array>`."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:372
+msgid ":ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` **ARRAY_CUSTOM_MAX** = ``8``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:374
+msgid "Represents the size of the :ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` enum."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:384
+msgid "flags **ArrayFormat**: :ref:`🔗<enum_Mesh_ArrayFormat>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:390
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_VERTEX** = ``1``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:392
+msgid "Mesh array contains vertices. All meshes require a vertex array so this should always be present."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:398
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_NORMAL** = ``2``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:400
+msgid "Mesh array contains normals."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:406
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_TANGENT** = ``4``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:408
+msgid "Mesh array contains tangents."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:414
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_COLOR** = ``8``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:416
+msgid "Mesh array contains colors."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:422
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_TEX_UV** = ``16``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:424
+msgid "Mesh array contains UVs."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:430
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_TEX_UV2** = ``32``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:432
+msgid "Mesh array contains second UV."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:438
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_CUSTOM0** = ``64``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:440
+msgid "Mesh array contains custom channel index 0."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:446
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_CUSTOM1** = ``128``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:448
+msgid "Mesh array contains custom channel index 1."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:454
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_CUSTOM2** = ``256``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:456
+msgid "Mesh array contains custom channel index 2."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:462
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_CUSTOM3** = ``512``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:464
+msgid "Mesh array contains custom channel index 3."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:470
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_BONES** = ``1024``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:472
+msgid "Mesh array contains bones."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:478
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_WEIGHTS** = ``2048``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:480
+msgid "Mesh array contains bone weights."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:486
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_INDEX** = ``4096``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:488
+msgid "Mesh array uses indices."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:494
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_BLEND_SHAPE_MASK** = ``7``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:496
+msgid "Mask of mesh channels permitted in blend shapes."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:502
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_CUSTOM_BASE** = ``13``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:504
+msgid "Shift of first custom channel."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:510
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_CUSTOM_BITS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:512
+msgid "Number of format bits per custom channel. See :ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>`."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:518
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_CUSTOM0_SHIFT** = ``13``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:520
+msgid "Amount to shift :ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` for custom channel index 0."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:526
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_CUSTOM1_SHIFT** = ``16``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:528
+msgid "Amount to shift :ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` for custom channel index 1."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:534
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_CUSTOM2_SHIFT** = ``19``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:536
+msgid "Amount to shift :ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` for custom channel index 2."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:542
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_CUSTOM3_SHIFT** = ``22``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:544
+msgid "Amount to shift :ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>` for custom channel index 3."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:550
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FORMAT_CUSTOM_MASK** = ``7``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:552
+msgid "Mask of custom format bits per custom channel. Must be shifted by one of the SHIFT constants. See :ref:`ArrayCustomFormat<enum_Mesh_ArrayCustomFormat>`."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:558
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_COMPRESS_FLAGS_BASE** = ``25``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:560
+msgid "Shift of first compress flag. Compress flags should be passed to :ref:`ArrayMesh.add_surface_from_arrays()<class_ArrayMesh_method_add_surface_from_arrays>` and :ref:`SurfaceTool.commit()<class_SurfaceTool_method_commit>`."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:566
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FLAG_USE_2D_VERTICES** = ``33554432``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:568
+msgid "Flag used to mark that the array contains 2D vertices."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:574
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FLAG_USE_DYNAMIC_UPDATE** = ``67108864``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:576
+msgid "Flag used to mark that the mesh data will use ``GL_DYNAMIC_DRAW`` on GLES. Unused on Vulkan."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:582
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FLAG_USE_8_BONE_WEIGHTS** = ``134217728``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:584
+msgid "Flag used to mark that the mesh contains up to 8 bone influences per vertex. This flag indicates that :ref:`ARRAY_BONES<class_Mesh_constant_ARRAY_BONES>` and :ref:`ARRAY_WEIGHTS<class_Mesh_constant_ARRAY_WEIGHTS>` elements will have double length."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:590
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FLAG_USES_EMPTY_VERTEX_ARRAY** = ``268435456``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:592
+msgid "Flag used to mark that the mesh intentionally contains no vertex array."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:598
+msgid ":ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FLAG_COMPRESS_ATTRIBUTES** = ``536870912``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:600
+msgid "Flag used to mark that a mesh is using compressed attributes (vertices, normals, tangents, UVs). When this form of compression is enabled, vertex positions will be packed into an RGBA16UNORM attribute and scaled in the vertex shader. The normal and tangent will be packed into an RG16UNORM representing an axis, and a 16-bit float stored in the A-channel of the vertex. UVs will use 16-bit normalized floats instead of full 32-bit signed floats. When using this compression mode you must use either vertices, normals, and tangents or only vertices. You cannot use normals without tangents. Importers will automatically enable this compression if they can."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:610
+msgid "enum **BlendShapeMode**: :ref:`🔗<enum_Mesh_BlendShapeMode>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:616
+msgid ":ref:`BlendShapeMode<enum_Mesh_BlendShapeMode>` **BLEND_SHAPE_MODE_NORMALIZED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:618
+msgid "Blend shapes are normalized."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:624
+msgid ":ref:`BlendShapeMode<enum_Mesh_BlendShapeMode>` **BLEND_SHAPE_MODE_RELATIVE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:626
+msgid "Blend shapes are relative to base weight."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:635
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:641
+msgid ":ref:`Vector2i<class_Vector2i>` **lightmap_size_hint** = ``Vector2i(0, 0)`` :ref:`🔗<class_Mesh_property_lightmap_size_hint>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:645
+msgid "|void| **set_lightmap_size_hint**\\ (\\ value\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:646
+msgid ":ref:`Vector2i<class_Vector2i>` **get_lightmap_size_hint**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:648
+msgid "Sets a hint to be used for lightmap resolution."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:657
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:663
+msgid ":ref:`AABB<class_AABB>` **_get_aabb**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__get_aabb>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:665
+msgid "Virtual method to override the :ref:`AABB<class_AABB>` for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:675
+msgid ":ref:`int<class_int>` **_get_blend_shape_count**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__get_blend_shape_count>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:677
+msgid "Virtual method to override the number of blend shapes for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:687
+msgid ":ref:`StringName<class_StringName>` **_get_blend_shape_name**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__get_blend_shape_name>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:689
+msgid "Virtual method to override the retrieval of blend shape names for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:699
+msgid ":ref:`int<class_int>` **_get_surface_count**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__get_surface_count>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:701
+msgid "Virtual method to override the surface count for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:711
+msgid "|void| **_set_blend_shape_name**\\ (\\ index\\: :ref:`int<class_int>`, name\\: :ref:`StringName<class_StringName>`\\ ) |virtual| |required| :ref:`🔗<class_Mesh_private_method__set_blend_shape_name>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:713
+msgid "Virtual method to override the names of blend shapes for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:723
+msgid ":ref:`int<class_int>` **_surface_get_array_index_len**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__surface_get_array_index_len>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:725
+msgid "Virtual method to override the surface array index length for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:735
+msgid ":ref:`int<class_int>` **_surface_get_array_len**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__surface_get_array_len>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:737
+msgid "Virtual method to override the surface array length for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:747
+msgid ":ref:`Array<class_Array>` **_surface_get_arrays**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__surface_get_arrays>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:749
+msgid "Virtual method to override the surface arrays for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:759
+msgid ":ref:`Array<class_Array>`\\[:ref:`Array<class_Array>`\\] **_surface_get_blend_shape_arrays**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__surface_get_blend_shape_arrays>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:761
+msgid "Virtual method to override the blend shape arrays for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:771
+msgid ":ref:`int<class_int>` **_surface_get_format**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__surface_get_format>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:773
+msgid "Virtual method to override the surface format for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:783
+msgid ":ref:`Dictionary<class_Dictionary>` **_surface_get_lods**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__surface_get_lods>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:785
+msgid "Virtual method to override the surface LODs for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:795
+msgid ":ref:`Material<class_Material>` **_surface_get_material**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__surface_get_material>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:797
+msgid "Virtual method to override the surface material for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:807
+msgid ":ref:`int<class_int>` **_surface_get_primitive_type**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_Mesh_private_method__surface_get_primitive_type>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:809
+msgid "Virtual method to override the surface primitive type for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:819
+msgid "|void| **_surface_set_material**\\ (\\ index\\: :ref:`int<class_int>`, material\\: :ref:`Material<class_Material>`\\ ) |virtual| |required| :ref:`🔗<class_Mesh_private_method__surface_set_material>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:821
+msgid "Virtual method to override the setting of a ``material`` at the given ``index`` for a custom class extending **Mesh**."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:831
+msgid ":ref:`ConvexPolygonShape3D<class_ConvexPolygonShape3D>` **create_convex_shape**\\ (\\ clean\\: :ref:`bool<class_bool>` = true, simplify\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Mesh_method_create_convex_shape>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:833
+msgid "Calculate a :ref:`ConvexPolygonShape3D<class_ConvexPolygonShape3D>` from the mesh."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:835
+msgid "If ``clean`` is ``true`` (default), duplicate and interior vertices are removed automatically. You can set it to ``false`` to make the process faster if not needed."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:837
+msgid "If ``simplify`` is ``true``, the geometry can be further simplified to reduce the number of vertices. Disabled by default."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:847
+msgid ":ref:`Mesh<class_Mesh>` **create_outline**\\ (\\ margin\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Mesh_method_create_outline>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:849
+msgid "Calculate an outline mesh at a defined offset (margin) from the original mesh."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:851
+msgid "\\ **Note:** This method typically returns the vertices in reverse order (e.g. clockwise to counterclockwise)."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:861
+msgid ":ref:`Resource<class_Resource>` **create_placeholder**\\ (\\ ) |const| :ref:`🔗<class_Mesh_method_create_placeholder>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:863
+msgid "Creates a placeholder version of this resource (:ref:`PlaceholderMesh<class_PlaceholderMesh>`)."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:873
+msgid ":ref:`ConcavePolygonShape3D<class_ConcavePolygonShape3D>` **create_trimesh_shape**\\ (\\ ) |const| :ref:`🔗<class_Mesh_method_create_trimesh_shape>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:875
+msgid "Calculate a :ref:`ConcavePolygonShape3D<class_ConcavePolygonShape3D>` from the mesh."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:885
+msgid ":ref:`TriangleMesh<class_TriangleMesh>` **generate_triangle_mesh**\\ (\\ ) |const| :ref:`🔗<class_Mesh_method_generate_triangle_mesh>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:887
+msgid "Generate a :ref:`TriangleMesh<class_TriangleMesh>` from the mesh. Considers only surfaces using one of these primitive types: :ref:`PRIMITIVE_TRIANGLES<class_Mesh_constant_PRIMITIVE_TRIANGLES>`, :ref:`PRIMITIVE_TRIANGLE_STRIP<class_Mesh_constant_PRIMITIVE_TRIANGLE_STRIP>`."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:897
+msgid ":ref:`AABB<class_AABB>` **get_aabb**\\ (\\ ) |const| :ref:`🔗<class_Mesh_method_get_aabb>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:899
+msgid "Returns the smallest :ref:`AABB<class_AABB>` enclosing this mesh in local space. Not affected by ``custom_aabb``."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:901
+msgid "\\ **Note:** This is only implemented for :ref:`ArrayMesh<class_ArrayMesh>` and :ref:`PrimitiveMesh<class_PrimitiveMesh>`."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:911
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **get_faces**\\ (\\ ) |const| :ref:`🔗<class_Mesh_method_get_faces>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:913
+msgid "Returns all the vertices that make up the faces of the mesh. Each three vertices represent one triangle."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:923
+msgid ":ref:`int<class_int>` **get_surface_count**\\ (\\ ) |const| :ref:`🔗<class_Mesh_method_get_surface_count>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:925
+msgid "Returns the number of surfaces that the **Mesh** holds. This is equivalent to :ref:`MeshInstance3D.get_surface_override_material_count()<class_MeshInstance3D_method_get_surface_override_material_count>`."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:935
+msgid ":ref:`Array<class_Array>` **surface_get_arrays**\\ (\\ surf_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Mesh_method_surface_get_arrays>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:937
+msgid "Returns the arrays for the vertices, normals, UVs, etc. that make up the requested surface (see :ref:`ArrayMesh.add_surface_from_arrays()<class_ArrayMesh_method_add_surface_from_arrays>`)."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:947
+msgid ":ref:`Array<class_Array>`\\[:ref:`Array<class_Array>`\\] **surface_get_blend_shape_arrays**\\ (\\ surf_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Mesh_method_surface_get_blend_shape_arrays>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:949
+msgid "Returns the blend shape arrays for the requested surface."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:959
+msgid ":ref:`Material<class_Material>` **surface_get_material**\\ (\\ surf_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Mesh_method_surface_get_material>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:961
+msgid "Returns a :ref:`Material<class_Material>` in a given surface. Surface is rendered using this material."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:963
+msgid "\\ **Note:** This returns the material within the **Mesh** resource, not the :ref:`Material<class_Material>` associated to the :ref:`MeshInstance3D<class_MeshInstance3D>`'s Surface Material Override properties. To get the :ref:`Material<class_Material>` associated to the :ref:`MeshInstance3D<class_MeshInstance3D>`'s Surface Material Override properties, use :ref:`MeshInstance3D.get_surface_override_material()<class_MeshInstance3D_method_get_surface_override_material>` instead."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:973
+msgid "|void| **surface_set_material**\\ (\\ surf_idx\\: :ref:`int<class_int>`, material\\: :ref:`Material<class_Material>`\\ ) :ref:`🔗<class_Mesh_method_surface_set_material>`"
+msgstr ""
+
+#: ../../classes/class_mesh.rst:975
+msgid "Sets a :ref:`Material<class_Material>` for a given surface. Surface will be rendered using this material."
+msgstr ""
+
+#: ../../classes/class_mesh.rst:977
+msgid "\\ **Note:** This assigns the material within the **Mesh** resource, not the :ref:`Material<class_Material>` associated to the :ref:`MeshInstance3D<class_MeshInstance3D>`'s Surface Material Override properties. To set the :ref:`Material<class_Material>` associated to the :ref:`MeshInstance3D<class_MeshInstance3D>`'s Surface Material Override properties, use :ref:`MeshInstance3D.set_surface_override_material()<class_MeshInstance3D_method_set_surface_override_material>` instead."
+msgstr ""

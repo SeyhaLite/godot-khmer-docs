@@ -1,0 +1,202 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_omnilight3d.rst:-1
+msgid "point"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:14
+msgid "OmniLight3D"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:16
+msgid "**Inherits:** :ref:`Light3D<class_Light3D>` **<** :ref:`VisualInstance3D<class_VisualInstance3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:18
+msgid "Omnidirectional light, such as a light bulb or a candle."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:23
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:25
+msgid "An Omnidirectional light is a type of :ref:`Light3D<class_Light3D>` that emits light in all directions. The light is attenuated by distance and this attenuation can be configured by changing its energy, radius, and attenuation parameters."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:27
+msgid "\\ **Note:** When using the Mobile rendering method, only 8 omni lights can be displayed on each mesh resource. Attempting to display more than 8 omni lights on a single mesh resource will result in omni lights flickering in and out as the camera moves. When using the Compatibility rendering method, only 8 omni lights can be displayed on each mesh resource by default, but this can be increased by adjusting :ref:`ProjectSettings.rendering/limits/opengl/max_lights_per_object<class_ProjectSettings_property_rendering/limits/opengl/max_lights_per_object>`."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:29
+msgid "\\ **Note:** When using the Mobile or Compatibility rendering methods, omni lights will only correctly affect meshes whose visibility AABB intersects with the light's AABB. If using a shader to deform the mesh in a way that makes it go outside its AABB, :ref:`GeometryInstance3D.extra_cull_margin<class_GeometryInstance3D_property_extra_cull_margin>` must be increased on the mesh. Otherwise, the light may not be visible on the mesh."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:34
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:36
+msgid "`3D lights and shadows <../tutorials/3d/lights_and_shadows.html#omni-light>`__"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:38
+msgid ":doc:`Faking global illumination <../tutorials/3d/global_illumination/faking_global_illumination>`"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:43
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:49
+#: ../../classes/class_omnilight3d.rst:51
+#: ../../classes/class_omnilight3d.rst:53
+#: ../../classes/class_omnilight3d.rst:57
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:49
+msgid "light_specular"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:49
+msgid "``0.5`` (overrides :ref:`Light3D<class_Light3D_property_light_specular>`)"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:51
+msgid ":ref:`omni_attenuation<class_OmniLight3D_property_omni_attenuation>`"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:51
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:53
+msgid ":ref:`omni_range<class_OmniLight3D_property_omni_range>`"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:53
+msgid "``5.0``"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:55
+msgid ":ref:`ShadowMode<enum_OmniLight3D_ShadowMode>`"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:55
+msgid ":ref:`omni_shadow_mode<class_OmniLight3D_property_omni_shadow_mode>`"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:55
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:57
+msgid "shadow_normal_bias"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:57
+msgid "``1.0`` (overrides :ref:`Light3D<class_Light3D_property_shadow_normal_bias>`)"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:67
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:73
+msgid "enum **ShadowMode**: :ref:`🔗<enum_OmniLight3D_ShadowMode>`"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:79
+msgid ":ref:`ShadowMode<enum_OmniLight3D_ShadowMode>` **SHADOW_DUAL_PARABOLOID** = ``0``"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:81
+msgid "Shadows are rendered to a dual-paraboloid texture. Faster than :ref:`SHADOW_CUBE<class_OmniLight3D_constant_SHADOW_CUBE>`, but lower-quality."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:87
+msgid ":ref:`ShadowMode<enum_OmniLight3D_ShadowMode>` **SHADOW_CUBE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:89
+msgid "Shadows are rendered to a cubemap. Slower than :ref:`SHADOW_DUAL_PARABOLOID<class_OmniLight3D_constant_SHADOW_DUAL_PARABOLOID>`, but higher-quality."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:98
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:104
+msgid ":ref:`float<class_float>` **omni_attenuation** = ``1.0`` :ref:`🔗<class_OmniLight3D_property_omni_attenuation>`"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:108
+#: ../../classes/class_omnilight3d.rst:131
+msgid "|void| **set_param**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:109
+#: ../../classes/class_omnilight3d.rst:132
+msgid ":ref:`float<class_float>` **get_param**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:111
+msgid "Controls the distance attenuation function for omnilights."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:113
+msgid "A value of ``0.0`` will maintain a constant brightness through most of the range, but smoothly attenuate the light at the edge of the range. Use a value of ``2.0`` for physically accurate lights as it results in the proper inverse square attenutation."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:115
+msgid "\\ **Note:** Setting attenuation to ``2.0`` or higher may result in distant objects receiving minimal light, even within range. For example, with a range of ``4096``, an object at ``100`` units is attenuated by a factor of ``0.0001``. With a default brightness of ``1``, the light would not be visible at that distance."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:117
+msgid "\\ **Note:** Using negative or values higher than ``10.0`` may lead to unexpected results."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:127
+msgid ":ref:`float<class_float>` **omni_range** = ``5.0`` :ref:`🔗<class_OmniLight3D_property_omni_range>`"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:134
+msgid "The light's radius. Note that the effectively lit area may appear to be smaller depending on the :ref:`omni_attenuation<class_OmniLight3D_property_omni_attenuation>` in use. No matter the :ref:`omni_attenuation<class_OmniLight3D_property_omni_attenuation>` in use, the light will never reach anything outside this radius."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:136
+msgid "\\ **Note:** :ref:`omni_range<class_OmniLight3D_property_omni_range>` is not affected by :ref:`Node3D.scale<class_Node3D_property_scale>` (the light's scale or its parent's scale)."
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:146
+msgid ":ref:`ShadowMode<enum_OmniLight3D_ShadowMode>` **omni_shadow_mode** = ``1`` :ref:`🔗<class_OmniLight3D_property_omni_shadow_mode>`"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:150
+msgid "|void| **set_shadow_mode**\\ (\\ value\\: :ref:`ShadowMode<enum_OmniLight3D_ShadowMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:151
+msgid ":ref:`ShadowMode<enum_OmniLight3D_ShadowMode>` **get_shadow_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_omnilight3d.rst:155
+msgid "There is currently no description for this property. Please help us by `contributing one <https://contributing.godotengine.org/en/latest/documentation/class_reference.html>`__!"
+msgstr ""

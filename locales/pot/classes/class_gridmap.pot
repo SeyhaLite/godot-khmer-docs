@@ -1,0 +1,923 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_gridmap.rst:-1
+msgid "tilemap"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:14
+msgid "GridMap"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:16
+msgid "**Inherits:** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:18
+msgid "Node for 3D tile-based maps."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:23
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:25
+msgid "GridMap lets you place meshes on a grid interactively. It works both from the editor and from scripts, which can help you create in-game level editors."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:27
+msgid "GridMaps use a :ref:`MeshLibrary<class_MeshLibrary>` which contains a list of tiles. Each tile is a mesh with materials plus optional collision and navigation shapes."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:29
+msgid "A GridMap contains a collection of cells. Each grid cell refers to a tile in the :ref:`MeshLibrary<class_MeshLibrary>`. All cells in the map have the same dimensions."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:31
+msgid "Internally, a GridMap is split into a sparse collection of octants for efficient rendering and physics processing. Every octant has the same dimensions and can contain several cells."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:33
+msgid "\\ **Note:** GridMap doesn't extend :ref:`VisualInstance3D<class_VisualInstance3D>` and therefore can't be hidden or cull masked based on :ref:`VisualInstance3D.layers<class_VisualInstance3D_property_layers>`. If you make a light not affect the first layer, the whole GridMap won't be lit by the light in question."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:38
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:40
+msgid ":doc:`Using gridmaps <../tutorials/3d/using_gridmaps>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:42
+msgid "`3D Platformer Demo <https://godotengine.org/asset-library/asset/2748>`__"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:44
+msgid "`3D Kinematic Character Demo <https://godotengine.org/asset-library/asset/2739>`__"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:49
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:55
+#: ../../classes/class_gridmap.rst:57
+#: ../../classes/class_gridmap.rst:59
+#: ../../classes/class_gridmap.rst:61
+#: ../../classes/class_gridmap.rst:107
+#: ../../classes/class_gridmap.rst:109
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:55
+msgid ":ref:`bake_navigation<class_GridMap_property_bake_navigation>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:55
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:57
+msgid ":ref:`cell_center_x<class_GridMap_property_cell_center_x>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:57
+#: ../../classes/class_gridmap.rst:59
+#: ../../classes/class_gridmap.rst:61
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:59
+msgid ":ref:`cell_center_y<class_GridMap_property_cell_center_y>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:61
+msgid ":ref:`cell_center_z<class_GridMap_property_cell_center_z>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:63
+#: ../../classes/class_gridmap.rst:69
+#: ../../classes/class_gridmap.rst:71
+#: ../../classes/class_gridmap.rst:101
+#: ../../classes/class_gridmap.rst:105
+#: ../../classes/class_gridmap.rst:119
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:63
+msgid ":ref:`cell_octant_size<class_GridMap_property_cell_octant_size>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:63
+msgid "``8``"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:65
+#: ../../classes/class_gridmap.rst:73
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:65
+msgid ":ref:`cell_scale<class_GridMap_property_cell_scale>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:65
+#: ../../classes/class_gridmap.rst:73
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:67
+#: ../../classes/class_gridmap.rst:139
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:67
+msgid ":ref:`cell_size<class_GridMap_property_cell_size>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:67
+msgid "``Vector3(2, 2, 2)``"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:69
+msgid ":ref:`collision_layer<class_GridMap_property_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:69
+#: ../../classes/class_gridmap.rst:71
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:71
+msgid ":ref:`collision_mask<class_GridMap_property_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:73
+msgid ":ref:`collision_priority<class_GridMap_property_collision_priority>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:75
+msgid ":ref:`DebugVisibilityMode<enum_GridMap_DebugVisibilityMode>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:75
+msgid ":ref:`collision_visibility_mode<class_GridMap_property_collision_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:75
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:77
+msgid ":ref:`MeshLibrary<class_MeshLibrary>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:77
+msgid ":ref:`mesh_library<class_GridMap_property_mesh_library>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:79
+msgid ":ref:`PhysicsMaterial<class_PhysicsMaterial>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:79
+msgid ":ref:`physics_material<class_GridMap_property_physics_material>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:85
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:91
+#: ../../classes/class_gridmap.rst:93
+#: ../../classes/class_gridmap.rst:137
+#: ../../classes/class_gridmap.rst:141
+#: ../../classes/class_gridmap.rst:143
+#: ../../classes/class_gridmap.rst:145
+#: ../../classes/class_gridmap.rst:147
+#: ../../classes/class_gridmap.rst:149
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:91
+msgid ":ref:`clear<class_GridMap_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:93
+msgid ":ref:`clear_baked_meshes<class_GridMap_method_clear_baked_meshes>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:95
+#: ../../classes/class_gridmap.rst:113
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:95
+msgid ":ref:`get_bake_mesh_instance<class_GridMap_method_get_bake_mesh_instance>`\\ (\\ idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:97
+#: ../../classes/class_gridmap.rst:111
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:97
+msgid ":ref:`get_bake_meshes<class_GridMap_method_get_bake_meshes>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:99
+#: ../../classes/class_gridmap.rst:103
+msgid ":ref:`Basis<class_Basis>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:99
+msgid ":ref:`get_basis_with_orthogonal_index<class_GridMap_method_get_basis_with_orthogonal_index>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:101
+msgid ":ref:`get_cell_item<class_GridMap_method_get_cell_item>`\\ (\\ position\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:103
+msgid ":ref:`get_cell_item_basis<class_GridMap_method_get_cell_item_basis>`\\ (\\ position\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:105
+msgid ":ref:`get_cell_item_orientation<class_GridMap_method_get_cell_item_orientation>`\\ (\\ position\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:107
+msgid ":ref:`get_collision_layer_value<class_GridMap_method_get_collision_layer_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:109
+msgid ":ref:`get_collision_mask_value<class_GridMap_method_get_collision_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:111
+msgid ":ref:`get_meshes<class_GridMap_method_get_meshes>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:113
+msgid ":ref:`get_navigation_map<class_GridMap_method_get_navigation_map>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:115
+#: ../../classes/class_gridmap.rst:135
+msgid ":ref:`Vector3i<class_Vector3i>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:115
+msgid ":ref:`get_octant_coords_from_cell_coords<class_GridMap_method_get_octant_coords_from_cell_coords>`\\ (\\ cell_coords\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:117
+#: ../../classes/class_gridmap.rst:121
+#: ../../classes/class_gridmap.rst:123
+#: ../../classes/class_gridmap.rst:125
+#: ../../classes/class_gridmap.rst:127
+#: ../../classes/class_gridmap.rst:129
+#: ../../classes/class_gridmap.rst:131
+#: ../../classes/class_gridmap.rst:133
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector3i<class_Vector3i>`\\]"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:117
+msgid ":ref:`get_octants_in_bounds<class_GridMap_method_get_octants_in_bounds>`\\ (\\ bounds\\: :ref:`AABB<class_AABB>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:119
+msgid ":ref:`get_orthogonal_index_from_basis<class_GridMap_method_get_orthogonal_index_from_basis>`\\ (\\ basis\\: :ref:`Basis<class_Basis>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:121
+msgid ":ref:`get_used_cells<class_GridMap_method_get_used_cells>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:123
+msgid ":ref:`get_used_cells_by_item<class_GridMap_method_get_used_cells_by_item>`\\ (\\ item\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:125
+msgid ":ref:`get_used_cells_in_octant<class_GridMap_method_get_used_cells_in_octant>`\\ (\\ octant_coords\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:127
+msgid ":ref:`get_used_cells_in_octant_by_item<class_GridMap_method_get_used_cells_in_octant_by_item>`\\ (\\ octant_coords\\: :ref:`Vector3i<class_Vector3i>`, item\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:129
+msgid ":ref:`get_used_octants<class_GridMap_method_get_used_octants>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:131
+msgid ":ref:`get_used_octants_by_item<class_GridMap_method_get_used_octants_by_item>`\\ (\\ item\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:133
+msgid ":ref:`get_used_octants_in_bounds<class_GridMap_method_get_used_octants_in_bounds>`\\ (\\ bounds\\: :ref:`AABB<class_AABB>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:135
+msgid ":ref:`local_to_map<class_GridMap_method_local_to_map>`\\ (\\ local_position\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:137
+msgid ":ref:`make_baked_meshes<class_GridMap_method_make_baked_meshes>`\\ (\\ gen_lightmap_uv\\: :ref:`bool<class_bool>` = false, lightmap_uv_texel_size\\: :ref:`float<class_float>` = 0.1\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:139
+msgid ":ref:`map_to_local<class_GridMap_method_map_to_local>`\\ (\\ map_position\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:141
+msgid ":ref:`resource_changed<class_GridMap_method_resource_changed>`\\ (\\ resource\\: :ref:`Resource<class_Resource>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:143
+msgid ":ref:`set_cell_item<class_GridMap_method_set_cell_item>`\\ (\\ position\\: :ref:`Vector3i<class_Vector3i>`, item\\: :ref:`int<class_int>`, orientation\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:145
+msgid ":ref:`set_collision_layer_value<class_GridMap_method_set_collision_layer_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:147
+msgid ":ref:`set_collision_mask_value<class_GridMap_method_set_collision_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:149
+msgid ":ref:`set_navigation_map<class_GridMap_method_set_navigation_map>`\\ (\\ navigation_map\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:159
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:165
+msgid "**cell_size_changed**\\ (\\ cell_size\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_GridMap_signal_cell_size_changed>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:167
+msgid "Emitted when :ref:`cell_size<class_GridMap_property_cell_size>` changes."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:177
+msgid "**changed**\\ (\\ ) :ref:`🔗<class_GridMap_signal_changed>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:179
+msgid "Emitted when the :ref:`MeshLibrary<class_MeshLibrary>` of this GridMap changes."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:188
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:194
+msgid "enum **DebugVisibilityMode**: :ref:`🔗<enum_GridMap_DebugVisibilityMode>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:200
+msgid ":ref:`DebugVisibilityMode<enum_GridMap_DebugVisibilityMode>` **DEBUG_VISIBILITY_MODE_DEFAULT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:202
+msgid "Hide the collisions debug shapes in the editor, and use the debug settings to determine their visibility in game (i.e. :ref:`SceneTree.debug_collisions_hint<class_SceneTree_property_debug_collisions_hint>` or :ref:`SceneTree.debug_navigation_hint<class_SceneTree_property_debug_navigation_hint>`)."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:208
+msgid ":ref:`DebugVisibilityMode<enum_GridMap_DebugVisibilityMode>` **DEBUG_VISIBILITY_MODE_FORCE_SHOW** = ``1``"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:210
+msgid "Always show the collisions debug shapes."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:216
+msgid ":ref:`DebugVisibilityMode<enum_GridMap_DebugVisibilityMode>` **DEBUG_VISIBILITY_MODE_FORCE_HIDE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:218
+msgid "Always hide the collisions debug shapes."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:227
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:233
+msgid "**INVALID_CELL_ITEM** = ``-1`` :ref:`🔗<class_GridMap_constant_INVALID_CELL_ITEM>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:235
+msgid "Invalid cell item that can be used in :ref:`set_cell_item()<class_GridMap_method_set_cell_item>` to clear cells (or represent an empty cell in :ref:`get_cell_item()<class_GridMap_method_get_cell_item>`)."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:244
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:250
+msgid ":ref:`bool<class_bool>` **bake_navigation** = ``false`` :ref:`🔗<class_GridMap_property_bake_navigation>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:254
+msgid "|void| **set_bake_navigation**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:255
+msgid ":ref:`bool<class_bool>` **is_baking_navigation**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:257
+msgid "If ``true``, this GridMap creates a navigation region for each cell that uses a :ref:`mesh_library<class_GridMap_property_mesh_library>` item with a navigation mesh. The created navigation region will use the navigation layers bitmask assigned to the :ref:`MeshLibrary<class_MeshLibrary>`'s item."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:267
+msgid ":ref:`bool<class_bool>` **cell_center_x** = ``true`` :ref:`🔗<class_GridMap_property_cell_center_x>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:271
+msgid "|void| **set_center_x**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:272
+msgid ":ref:`bool<class_bool>` **get_center_x**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:274
+msgid "If ``true``, grid items are centered on the X axis."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:284
+msgid ":ref:`bool<class_bool>` **cell_center_y** = ``true`` :ref:`🔗<class_GridMap_property_cell_center_y>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:288
+msgid "|void| **set_center_y**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:289
+msgid ":ref:`bool<class_bool>` **get_center_y**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:291
+msgid "If ``true``, grid items are centered on the Y axis."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:301
+msgid ":ref:`bool<class_bool>` **cell_center_z** = ``true`` :ref:`🔗<class_GridMap_property_cell_center_z>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:305
+msgid "|void| **set_center_z**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:306
+msgid ":ref:`bool<class_bool>` **get_center_z**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:308
+msgid "If ``true``, grid items are centered on the Z axis."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:318
+msgid ":ref:`int<class_int>` **cell_octant_size** = ``8`` :ref:`🔗<class_GridMap_property_cell_octant_size>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:322
+msgid "|void| **set_octant_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:323
+msgid ":ref:`int<class_int>` **get_octant_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:325
+msgid "The size of each octant measured in number of cells. This applies to all three axis."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:335
+msgid ":ref:`float<class_float>` **cell_scale** = ``1.0`` :ref:`🔗<class_GridMap_property_cell_scale>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:339
+msgid "|void| **set_cell_scale**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:340
+msgid ":ref:`float<class_float>` **get_cell_scale**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:342
+msgid "The scale of the cell items."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:344
+msgid "This does not affect the size of the grid cells themselves, only the items in them. This can be used to make cell items overlap their neighbors."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:354
+msgid ":ref:`Vector3<class_Vector3>` **cell_size** = ``Vector3(2, 2, 2)`` :ref:`🔗<class_GridMap_property_cell_size>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:358
+msgid "|void| **set_cell_size**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:359
+msgid ":ref:`Vector3<class_Vector3>` **get_cell_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:361
+msgid "The dimensions of the grid's cells."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:363
+msgid "This does not affect the size of the meshes. See :ref:`cell_scale<class_GridMap_property_cell_scale>`."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:373
+msgid ":ref:`int<class_int>` **collision_layer** = ``1`` :ref:`🔗<class_GridMap_property_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:377
+msgid "|void| **set_collision_layer**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:378
+msgid ":ref:`int<class_int>` **get_collision_layer**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:380
+msgid "The physics layers this GridMap is in."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:382
+msgid "GridMaps act as static bodies, meaning they aren't affected by gravity or other forces. They only affect other physics bodies that collide with them."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:392
+msgid ":ref:`int<class_int>` **collision_mask** = ``1`` :ref:`🔗<class_GridMap_property_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:396
+msgid "|void| **set_collision_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:397
+msgid ":ref:`int<class_int>` **get_collision_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:399
+msgid "The physics layers this GridMap detects collisions in. See `Collision layers and masks <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ in the documentation for more information."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:409
+msgid ":ref:`float<class_float>` **collision_priority** = ``1.0`` :ref:`🔗<class_GridMap_property_collision_priority>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:413
+msgid "|void| **set_collision_priority**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:414
+msgid ":ref:`float<class_float>` **get_collision_priority**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:416
+msgid "The priority used to solve colliding when occurring penetration. The higher the priority is, the lower the penetration into the object will be. This can for example be used to prevent the player from breaking through the boundaries of a level."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:426
+msgid ":ref:`DebugVisibilityMode<enum_GridMap_DebugVisibilityMode>` **collision_visibility_mode** = ``0`` :ref:`🔗<class_GridMap_property_collision_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:430
+msgid "|void| **set_collision_visibility_mode**\\ (\\ value\\: :ref:`DebugVisibilityMode<enum_GridMap_DebugVisibilityMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:431
+msgid ":ref:`DebugVisibilityMode<enum_GridMap_DebugVisibilityMode>` **get_collision_visibility_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:433
+msgid "Show or hide the **GridMap**'s collision shapes. If set to :ref:`DEBUG_VISIBILITY_MODE_DEFAULT<class_GridMap_constant_DEBUG_VISIBILITY_MODE_DEFAULT>`, this depends on the show collision debug settings."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:443
+msgid ":ref:`MeshLibrary<class_MeshLibrary>` **mesh_library** :ref:`🔗<class_GridMap_property_mesh_library>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:447
+msgid "|void| **set_mesh_library**\\ (\\ value\\: :ref:`MeshLibrary<class_MeshLibrary>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:448
+msgid ":ref:`MeshLibrary<class_MeshLibrary>` **get_mesh_library**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:450
+msgid "The assigned :ref:`MeshLibrary<class_MeshLibrary>`."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:460
+msgid ":ref:`PhysicsMaterial<class_PhysicsMaterial>` **physics_material** :ref:`🔗<class_GridMap_property_physics_material>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:464
+msgid "|void| **set_physics_material**\\ (\\ value\\: :ref:`PhysicsMaterial<class_PhysicsMaterial>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:465
+msgid ":ref:`PhysicsMaterial<class_PhysicsMaterial>` **get_physics_material**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:467
+msgid "Overrides the default friction and bounce physics properties for the whole **GridMap**."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:476
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:482
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_GridMap_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:484
+msgid "Clear all cells."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:494
+msgid "|void| **clear_baked_meshes**\\ (\\ ) :ref:`🔗<class_GridMap_method_clear_baked_meshes>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:496
+msgid "Clears all baked meshes. See :ref:`make_baked_meshes()<class_GridMap_method_make_baked_meshes>`."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:506
+msgid ":ref:`RID<class_RID>` **get_bake_mesh_instance**\\ (\\ idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_GridMap_method_get_bake_mesh_instance>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:508
+msgid "Returns :ref:`RID<class_RID>` of a baked mesh with the given ``idx``."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:518
+msgid ":ref:`Array<class_Array>` **get_bake_meshes**\\ (\\ ) :ref:`🔗<class_GridMap_method_get_bake_meshes>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:520
+msgid "Returns an array of :ref:`ArrayMesh<class_ArrayMesh>`\\ es and :ref:`Transform3D<class_Transform3D>` references of all bake meshes that exist within the current GridMap. Even indices contain :ref:`ArrayMesh<class_ArrayMesh>`\\ es, while odd indices contain :ref:`Transform3D<class_Transform3D>`\\ s that are always equal to :ref:`Transform3D.IDENTITY<class_Transform3D_constant_IDENTITY>`."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:522
+msgid "This method relies on the output of :ref:`make_baked_meshes()<class_GridMap_method_make_baked_meshes>`, which will be called with ``gen_lightmap_uv`` set to ``true`` and ``lightmap_uv_texel_size`` set to ``0.1`` if it hasn't been called yet."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:532
+msgid ":ref:`Basis<class_Basis>` **get_basis_with_orthogonal_index**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_basis_with_orthogonal_index>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:534
+msgid "Returns one of 24 possible rotations that lie along the vectors (x,y,z) with each component being either -1, 0, or 1. For further details, refer to the Godot source code."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:544
+msgid ":ref:`int<class_int>` **get_cell_item**\\ (\\ position\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_cell_item>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:546
+msgid "The :ref:`MeshLibrary<class_MeshLibrary>` item index located at the given grid coordinates. If the cell is empty, :ref:`INVALID_CELL_ITEM<class_GridMap_constant_INVALID_CELL_ITEM>` will be returned."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:556
+msgid ":ref:`Basis<class_Basis>` **get_cell_item_basis**\\ (\\ position\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_cell_item_basis>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:558
+msgid "Returns the basis that gives the specified cell its orientation."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:568
+msgid ":ref:`int<class_int>` **get_cell_item_orientation**\\ (\\ position\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_cell_item_orientation>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:570
+msgid "The orientation of the cell at the given grid coordinates. ``-1`` is returned if the cell is empty."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:580
+msgid ":ref:`bool<class_bool>` **get_collision_layer_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_collision_layer_value>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:582
+msgid "Returns whether or not the specified layer of the :ref:`collision_layer<class_GridMap_property_collision_layer>` is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:592
+msgid ":ref:`bool<class_bool>` **get_collision_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_collision_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:594
+msgid "Returns whether or not the specified layer of the :ref:`collision_mask<class_GridMap_property_collision_mask>` is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:604
+msgid ":ref:`Array<class_Array>` **get_meshes**\\ (\\ ) |const| :ref:`🔗<class_GridMap_method_get_meshes>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:606
+msgid "Returns an array of :ref:`Transform3D<class_Transform3D>` and :ref:`Mesh<class_Mesh>` references corresponding to the non-empty cells in the grid. The transforms are specified in local space. Even indices contain :ref:`Transform3D<class_Transform3D>`\\ s, while odd indices contain :ref:`Mesh<class_Mesh>`\\ es related to the :ref:`Transform3D<class_Transform3D>` in the index preceding it."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:616
+msgid ":ref:`RID<class_RID>` **get_navigation_map**\\ (\\ ) |const| :ref:`🔗<class_GridMap_method_get_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:618
+msgid "Returns the :ref:`RID<class_RID>` of the navigation map this GridMap node uses for its cell baked navigation meshes."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:620
+msgid "This function returns always the map set on the GridMap node and not the map on the NavigationServer. If the map is changed directly with the NavigationServer API the GridMap node will not be aware of the map change."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:630
+msgid ":ref:`Vector3i<class_Vector3i>` **get_octant_coords_from_cell_coords**\\ (\\ cell_coords\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_octant_coords_from_cell_coords>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:632
+msgid "Returns the :ref:`Vector3i<class_Vector3i>` octant coordinates of the octant that the cell at ``cell_coords`` belongs to."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:642
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector3i<class_Vector3i>`\\] **get_octants_in_bounds**\\ (\\ bounds\\: :ref:`AABB<class_AABB>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_octants_in_bounds>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:644
+msgid "Returns an array of :ref:`Vector3i<class_Vector3i>` octant coordinates that are inside the given ``bounds``, including octants that have no cells in use."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:654
+msgid ":ref:`int<class_int>` **get_orthogonal_index_from_basis**\\ (\\ basis\\: :ref:`Basis<class_Basis>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_orthogonal_index_from_basis>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:656
+msgid "This function considers a discretization of rotations into 24 points on unit sphere, lying along the vectors (x,y,z) with each component being either -1, 0, or 1, and returns the index (in the range from 0 to 23) of the point best representing the orientation of the object. For further details, refer to the Godot source code."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:666
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector3i<class_Vector3i>`\\] **get_used_cells**\\ (\\ ) |const| :ref:`🔗<class_GridMap_method_get_used_cells>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:668
+msgid "Returns an array of :ref:`Vector3<class_Vector3>` with the non-empty cell coordinates in the grid map."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:678
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector3i<class_Vector3i>`\\] **get_used_cells_by_item**\\ (\\ item\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_used_cells_by_item>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:680
+msgid "Returns an array of all cells with the given item index specified in ``item``."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:690
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector3i<class_Vector3i>`\\] **get_used_cells_in_octant**\\ (\\ octant_coords\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_used_cells_in_octant>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:692
+msgid "Returns an array of :ref:`Vector3i<class_Vector3i>`\\ s with the cell coordinates of non-empty cells inside the octant at ``octant_coords``."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:702
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector3i<class_Vector3i>`\\] **get_used_cells_in_octant_by_item**\\ (\\ octant_coords\\: :ref:`Vector3i<class_Vector3i>`, item\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_used_cells_in_octant_by_item>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:704
+msgid "Returns an array of :ref:`Vector3i<class_Vector3i>`\\ s with the cell coordinates of cells inside the octant at ``octant_coords`` that use the specified cell ``item``."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:714
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector3i<class_Vector3i>`\\] **get_used_octants**\\ (\\ ) |const| :ref:`🔗<class_GridMap_method_get_used_octants>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:716
+msgid "Returns an array of :ref:`Vector3i<class_Vector3i>`\\ s with the octant coordinates of the non-empty octants in the grid map."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:726
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector3i<class_Vector3i>`\\] **get_used_octants_by_item**\\ (\\ item\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_used_octants_by_item>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:728
+msgid "Returns an array of :ref:`Vector3i<class_Vector3i>`\\ s with the octant coordinates of the octants that use the specified ``item`` in the grid map."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:738
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector3i<class_Vector3i>`\\] **get_used_octants_in_bounds**\\ (\\ bounds\\: :ref:`AABB<class_AABB>`\\ ) |const| :ref:`🔗<class_GridMap_method_get_used_octants_in_bounds>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:740
+msgid "Returns an array of :ref:`Vector3i<class_Vector3i>`\\ s with the octant coordinates of non-empty octants that are inside the local ``bounds``."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:750
+msgid ":ref:`Vector3i<class_Vector3i>` **local_to_map**\\ (\\ local_position\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_GridMap_method_local_to_map>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:752
+msgid "Returns the map coordinates of the cell containing the given ``local_position``. If ``local_position`` is in global coordinates, consider using :ref:`Node3D.to_local()<class_Node3D_method_to_local>` before passing it to this method. See also :ref:`map_to_local()<class_GridMap_method_map_to_local>`."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:762
+msgid "|void| **make_baked_meshes**\\ (\\ gen_lightmap_uv\\: :ref:`bool<class_bool>` = false, lightmap_uv_texel_size\\: :ref:`float<class_float>` = 0.1\\ ) :ref:`🔗<class_GridMap_method_make_baked_meshes>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:764
+msgid "Generates a baked mesh that represents all meshes in the assigned :ref:`MeshLibrary<class_MeshLibrary>` for use with :ref:`LightmapGI<class_LightmapGI>`. If ``gen_lightmap_uv`` is ``true``, UV2 data will be generated for each mesh currently used in the **GridMap**. Otherwise, only meshes that already have UV2 data present will be able to use baked lightmaps. When generating UV2, ``lightmap_uv_texel_size`` controls the texel density for lightmaps, with lower values resulting in more detailed lightmaps. ``lightmap_uv_texel_size`` is ignored if ``gen_lightmap_uv`` is ``false``. See also :ref:`get_bake_meshes()<class_GridMap_method_get_bake_meshes>`, which relies on the output of this method."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:766
+msgid "\\ **Note:** Calling this method will not actually bake lightmaps, as lightmap baking is performed using the :ref:`LightmapGI<class_LightmapGI>` node."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:776
+msgid ":ref:`Vector3<class_Vector3>` **map_to_local**\\ (\\ map_position\\: :ref:`Vector3i<class_Vector3i>`\\ ) |const| :ref:`🔗<class_GridMap_method_map_to_local>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:778
+msgid "Returns the position of a grid cell in the GridMap's local coordinate space. To convert the returned value into global coordinates, use :ref:`Node3D.to_global()<class_Node3D_method_to_global>`. See also :ref:`local_to_map()<class_GridMap_method_local_to_map>`."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:788
+msgid "|void| **resource_changed**\\ (\\ resource\\: :ref:`Resource<class_Resource>`\\ ) :ref:`🔗<class_GridMap_method_resource_changed>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:790
+msgid "**Deprecated:** Use :ref:`Resource.changed<class_Resource_signal_changed>` instead."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:792
+msgid "This method does nothing."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:802
+msgid "|void| **set_cell_item**\\ (\\ position\\: :ref:`Vector3i<class_Vector3i>`, item\\: :ref:`int<class_int>`, orientation\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_GridMap_method_set_cell_item>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:804
+msgid "Sets the mesh index for the cell referenced by its grid coordinates."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:806
+msgid "A negative item index such as :ref:`INVALID_CELL_ITEM<class_GridMap_constant_INVALID_CELL_ITEM>` will clear the cell."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:808
+msgid "Optionally, the item's orientation can be passed. For valid orientation values, see :ref:`get_orthogonal_index_from_basis()<class_GridMap_method_get_orthogonal_index_from_basis>`."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:818
+msgid "|void| **set_collision_layer_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_GridMap_method_set_collision_layer_value>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:820
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`collision_layer<class_GridMap_property_collision_layer>`, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:830
+msgid "|void| **set_collision_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_GridMap_method_set_collision_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:832
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`collision_mask<class_GridMap_property_collision_mask>`, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:842
+msgid "|void| **set_navigation_map**\\ (\\ navigation_map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_GridMap_method_set_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_gridmap.rst:844
+msgid "Sets the :ref:`RID<class_RID>` of the navigation map this GridMap node should use for its cell baked navigation meshes."
+msgstr ""

@@ -1,0 +1,152 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:11
+msgid "EditorResourcePreviewGenerator"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:15
+msgid "Custom generator of previews."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:22
+msgid "Custom code to generate previews. Check :ref:`EditorSettings.filesystem/file_dialog/thumbnail_size<class_EditorSettings_property_filesystem/file_dialog/thumbnail_size>` to find a proper size to generate previews at."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:27
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:33
+#: ../../classes/class_editorresourcepreviewgenerator.rst:39
+#: ../../classes/class_editorresourcepreviewgenerator.rst:41
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:33
+msgid ":ref:`_can_generate_small_preview<class_EditorResourcePreviewGenerator_private_method__can_generate_small_preview>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:35
+#: ../../classes/class_editorresourcepreviewgenerator.rst:37
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:35
+msgid ":ref:`_generate<class_EditorResourcePreviewGenerator_private_method__generate>`\\ (\\ resource\\: :ref:`Resource<class_Resource>`, size\\: :ref:`Vector2i<class_Vector2i>`, metadata\\: :ref:`Dictionary<class_Dictionary>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:37
+msgid ":ref:`_generate_from_path<class_EditorResourcePreviewGenerator_private_method__generate_from_path>`\\ (\\ path\\: :ref:`String<class_String>`, size\\: :ref:`Vector2i<class_Vector2i>`, metadata\\: :ref:`Dictionary<class_Dictionary>`\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:39
+msgid ":ref:`_generate_small_preview_automatically<class_EditorResourcePreviewGenerator_private_method__generate_small_preview_automatically>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:41
+msgid ":ref:`_handles<class_EditorResourcePreviewGenerator_private_method__handles>`\\ (\\ type\\: :ref:`String<class_String>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:43
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:43
+msgid ":ref:`request_draw_and_wait<class_EditorResourcePreviewGenerator_method_request_draw_and_wait>`\\ (\\ viewport\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:53
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:59
+msgid ":ref:`bool<class_bool>` **_can_generate_small_preview**\\ (\\ ) |virtual| |const| :ref:`🔗<class_EditorResourcePreviewGenerator_private_method__can_generate_small_preview>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:61
+msgid "If this function returns ``true``, the generator will call :ref:`_generate()<class_EditorResourcePreviewGenerator_private_method__generate>` or :ref:`_generate_from_path()<class_EditorResourcePreviewGenerator_private_method__generate_from_path>` for small previews as well."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:63
+#: ../../classes/class_editorresourcepreviewgenerator.rst:113
+msgid "By default, it returns ``false``."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:73
+msgid ":ref:`Texture2D<class_Texture2D>` **_generate**\\ (\\ resource\\: :ref:`Resource<class_Resource>`, size\\: :ref:`Vector2i<class_Vector2i>`, metadata\\: :ref:`Dictionary<class_Dictionary>`\\ ) |virtual| |required| |const| :ref:`🔗<class_EditorResourcePreviewGenerator_private_method__generate>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:75
+msgid "Generate a preview from a given resource with the specified size. This must always be implemented."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:77
+#: ../../classes/class_editorresourcepreviewgenerator.rst:95
+msgid "Returning ``null`` is an OK way to fail and let another generator take care."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:79
+#: ../../classes/class_editorresourcepreviewgenerator.rst:97
+msgid "Care must be taken because this function is always called from a thread (not the main thread)."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:81
+#: ../../classes/class_editorresourcepreviewgenerator.rst:99
+msgid "\\ ``metadata`` dictionary can be modified to store file-specific metadata that can be used in :ref:`EditorResourceTooltipPlugin._make_tooltip_for_path()<class_EditorResourceTooltipPlugin_private_method__make_tooltip_for_path>` (like image size, sample length etc.)."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:91
+msgid ":ref:`Texture2D<class_Texture2D>` **_generate_from_path**\\ (\\ path\\: :ref:`String<class_String>`, size\\: :ref:`Vector2i<class_Vector2i>`, metadata\\: :ref:`Dictionary<class_Dictionary>`\\ ) |virtual| |const| :ref:`🔗<class_EditorResourcePreviewGenerator_private_method__generate_from_path>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:93
+msgid "Generate a preview directly from a path with the specified size. Implementing this is optional, as default code will load and call :ref:`_generate()<class_EditorResourcePreviewGenerator_private_method__generate>`."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:109
+msgid ":ref:`bool<class_bool>` **_generate_small_preview_automatically**\\ (\\ ) |virtual| |const| :ref:`🔗<class_EditorResourcePreviewGenerator_private_method__generate_small_preview_automatically>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:111
+msgid "If this function returns ``true``, the generator will automatically generate the small previews from the normal preview texture generated by the methods :ref:`_generate()<class_EditorResourcePreviewGenerator_private_method__generate>` or :ref:`_generate_from_path()<class_EditorResourcePreviewGenerator_private_method__generate_from_path>`."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:123
+msgid ":ref:`bool<class_bool>` **_handles**\\ (\\ type\\: :ref:`String<class_String>`\\ ) |virtual| |required| |const| :ref:`🔗<class_EditorResourcePreviewGenerator_private_method__handles>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:125
+msgid "Returns ``true`` if your generator supports the resource of type ``type``."
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:135
+msgid "|void| **request_draw_and_wait**\\ (\\ viewport\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_EditorResourcePreviewGenerator_method_request_draw_and_wait>`"
+msgstr ""
+
+#: ../../classes/class_editorresourcepreviewgenerator.rst:137
+msgid "Call from within :ref:`_generate()<class_EditorResourcePreviewGenerator_private_method__generate>` to request the rendering server draw to the ``viewport``."
+msgstr ""

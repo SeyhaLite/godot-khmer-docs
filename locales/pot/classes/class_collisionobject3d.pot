@@ -1,0 +1,619 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_collisionobject3d.rst:11
+msgid "CollisionObject3D"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:13
+msgid "**Inherits:** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:15
+msgid "**Inherited By:** :ref:`Area3D<class_Area3D>`, :ref:`PhysicsBody3D<class_PhysicsBody3D>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:17
+msgid "Abstract base class for 3D physics objects."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:24
+msgid "Abstract base class for 3D physics objects. **CollisionObject3D** can hold any number of :ref:`Shape3D<class_Shape3D>`\\ s for collision. Each shape must be assigned to a *shape owner*. Shape owners are not nodes and do not appear in the editor, but are accessible through code using the ``shape_owner_*`` methods."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:26
+msgid "\\ **Warning:** With a non-uniform scale, this node will likely not behave as expected. It is advised to keep its scale the same on all axes and adjust its collision shape(s) instead."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:31
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:37
+#: ../../classes/class_collisionobject3d.rst:39
+#: ../../classes/class_collisionobject3d.rst:65
+#: ../../classes/class_collisionobject3d.rst:83
+#: ../../classes/class_collisionobject3d.rst:93
+#: ../../classes/class_collisionobject3d.rst:95
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:37
+msgid ":ref:`collision_layer<class_CollisionObject3D_property_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:37
+#: ../../classes/class_collisionobject3d.rst:39
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:39
+msgid ":ref:`collision_mask<class_CollisionObject3D_property_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:41
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:41
+msgid ":ref:`collision_priority<class_CollisionObject3D_property_collision_priority>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:41
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:43
+msgid ":ref:`DisableMode<enum_CollisionObject3D_DisableMode>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:43
+msgid ":ref:`disable_mode<class_CollisionObject3D_property_disable_mode>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:43
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:45
+#: ../../classes/class_collisionobject3d.rst:47
+#: ../../classes/class_collisionobject3d.rst:67
+#: ../../classes/class_collisionobject3d.rst:69
+#: ../../classes/class_collisionobject3d.rst:75
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:45
+msgid ":ref:`input_capture_on_drag<class_CollisionObject3D_property_input_capture_on_drag>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:45
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:47
+msgid ":ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:47
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:53
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:59
+#: ../../classes/class_collisionobject3d.rst:61
+#: ../../classes/class_collisionobject3d.rst:63
+#: ../../classes/class_collisionobject3d.rst:77
+#: ../../classes/class_collisionobject3d.rst:79
+#: ../../classes/class_collisionobject3d.rst:81
+#: ../../classes/class_collisionobject3d.rst:85
+#: ../../classes/class_collisionobject3d.rst:87
+#: ../../classes/class_collisionobject3d.rst:99
+#: ../../classes/class_collisionobject3d.rst:101
+#: ../../classes/class_collisionobject3d.rst:103
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:59
+msgid ":ref:`_input_event<class_CollisionObject3D_private_method__input_event>`\\ (\\ camera\\: :ref:`Camera3D<class_Camera3D>`, event\\: :ref:`InputEvent<class_InputEvent>`, event_position\\: :ref:`Vector3<class_Vector3>`, normal\\: :ref:`Vector3<class_Vector3>`, shape_idx\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:61
+msgid ":ref:`_mouse_enter<class_CollisionObject3D_private_method__mouse_enter>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:63
+msgid ":ref:`_mouse_exit<class_CollisionObject3D_private_method__mouse_exit>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:65
+msgid ":ref:`create_shape_owner<class_CollisionObject3D_method_create_shape_owner>`\\ (\\ owner\\: :ref:`Object<class_Object>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:67
+msgid ":ref:`get_collision_layer_value<class_CollisionObject3D_method_get_collision_layer_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:69
+msgid ":ref:`get_collision_mask_value<class_CollisionObject3D_method_get_collision_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:71
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:71
+msgid ":ref:`get_rid<class_CollisionObject3D_method_get_rid>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:73
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:73
+msgid ":ref:`get_shape_owners<class_CollisionObject3D_method_get_shape_owners>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:75
+msgid ":ref:`is_shape_owner_disabled<class_CollisionObject3D_method_is_shape_owner_disabled>`\\ (\\ owner_id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:77
+msgid ":ref:`remove_shape_owner<class_CollisionObject3D_method_remove_shape_owner>`\\ (\\ owner_id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:79
+msgid ":ref:`set_collision_layer_value<class_CollisionObject3D_method_set_collision_layer_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:81
+msgid ":ref:`set_collision_mask_value<class_CollisionObject3D_method_set_collision_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:83
+msgid ":ref:`shape_find_owner<class_CollisionObject3D_method_shape_find_owner>`\\ (\\ shape_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:85
+msgid ":ref:`shape_owner_add_shape<class_CollisionObject3D_method_shape_owner_add_shape>`\\ (\\ owner_id\\: :ref:`int<class_int>`, shape\\: :ref:`Shape3D<class_Shape3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:87
+msgid ":ref:`shape_owner_clear_shapes<class_CollisionObject3D_method_shape_owner_clear_shapes>`\\ (\\ owner_id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:89
+msgid ":ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:89
+msgid ":ref:`shape_owner_get_owner<class_CollisionObject3D_method_shape_owner_get_owner>`\\ (\\ owner_id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:91
+msgid ":ref:`Shape3D<class_Shape3D>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:91
+msgid ":ref:`shape_owner_get_shape<class_CollisionObject3D_method_shape_owner_get_shape>`\\ (\\ owner_id\\: :ref:`int<class_int>`, shape_id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:93
+msgid ":ref:`shape_owner_get_shape_count<class_CollisionObject3D_method_shape_owner_get_shape_count>`\\ (\\ owner_id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:95
+msgid ":ref:`shape_owner_get_shape_index<class_CollisionObject3D_method_shape_owner_get_shape_index>`\\ (\\ owner_id\\: :ref:`int<class_int>`, shape_id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:97
+msgid ":ref:`Transform3D<class_Transform3D>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:97
+msgid ":ref:`shape_owner_get_transform<class_CollisionObject3D_method_shape_owner_get_transform>`\\ (\\ owner_id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:99
+msgid ":ref:`shape_owner_remove_shape<class_CollisionObject3D_method_shape_owner_remove_shape>`\\ (\\ owner_id\\: :ref:`int<class_int>`, shape_id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:101
+msgid ":ref:`shape_owner_set_disabled<class_CollisionObject3D_method_shape_owner_set_disabled>`\\ (\\ owner_id\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:103
+msgid ":ref:`shape_owner_set_transform<class_CollisionObject3D_method_shape_owner_set_transform>`\\ (\\ owner_id\\: :ref:`int<class_int>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:113
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:119
+msgid "**input_event**\\ (\\ camera\\: :ref:`Node<class_Node>`, event\\: :ref:`InputEvent<class_InputEvent>`, event_position\\: :ref:`Vector3<class_Vector3>`, normal\\: :ref:`Vector3<class_Vector3>`, shape_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_CollisionObject3D_signal_input_event>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:121
+msgid "Emitted when the object receives an unhandled :ref:`InputEvent<class_InputEvent>`. ``event_position`` is the location in world space of the mouse pointer on the surface of the shape with index ``shape_idx`` and ``normal`` is the normal vector of the surface at that point."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:131
+msgid "**mouse_entered**\\ (\\ ) :ref:`🔗<class_CollisionObject3D_signal_mouse_entered>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:133
+msgid "Emitted when the mouse pointer enters any of this object's shapes. Requires :ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>` to be ``true`` and at least one :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` bit to be set."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:135
+#: ../../classes/class_collisionobject3d.rst:149
+msgid "\\ **Note:** Due to the lack of continuous collision detection, this signal may not be emitted in the expected order if the mouse moves fast enough and the **CollisionObject3D**'s area is small. This signal may also not be emitted if another **CollisionObject3D** is overlapping the **CollisionObject3D** in question."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:145
+msgid "**mouse_exited**\\ (\\ ) :ref:`🔗<class_CollisionObject3D_signal_mouse_exited>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:147
+msgid "Emitted when the mouse pointer exits all this object's shapes. Requires :ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>` to be ``true`` and at least one :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` bit to be set."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:158
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:164
+msgid "enum **DisableMode**: :ref:`🔗<enum_CollisionObject3D_DisableMode>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:170
+msgid ":ref:`DisableMode<enum_CollisionObject3D_DisableMode>` **DISABLE_MODE_REMOVE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:172
+msgid "When :ref:`Node.process_mode<class_Node_property_process_mode>` is set to :ref:`Node.PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`, remove from the physics simulation to stop all physics interactions with this **CollisionObject3D**."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:174
+msgid "Automatically re-added to the physics simulation when the :ref:`Node<class_Node>` is processed again."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:180
+msgid ":ref:`DisableMode<enum_CollisionObject3D_DisableMode>` **DISABLE_MODE_MAKE_STATIC** = ``1``"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:182
+msgid "When :ref:`Node.process_mode<class_Node_property_process_mode>` is set to :ref:`Node.PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`, make the body static. Doesn't affect :ref:`Area3D<class_Area3D>`. :ref:`PhysicsBody3D<class_PhysicsBody3D>` can't be affected by forces or other bodies while static."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:184
+msgid "Automatically set :ref:`PhysicsBody3D<class_PhysicsBody3D>` back to its original mode when the :ref:`Node<class_Node>` is processed again."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:190
+msgid ":ref:`DisableMode<enum_CollisionObject3D_DisableMode>` **DISABLE_MODE_KEEP_ACTIVE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:192
+msgid "When :ref:`Node.process_mode<class_Node_property_process_mode>` is set to :ref:`Node.PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`, do not affect the physics simulation."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:201
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:207
+msgid ":ref:`int<class_int>` **collision_layer** = ``1`` :ref:`🔗<class_CollisionObject3D_property_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:211
+msgid "|void| **set_collision_layer**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:212
+msgid ":ref:`int<class_int>` **get_collision_layer**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:214
+msgid "The physics layers this CollisionObject3D **is in**. Collision objects can exist in one or more of 32 different layers. See also :ref:`collision_mask<class_CollisionObject3D_property_collision_mask>`."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:216
+#: ../../classes/class_collisionobject3d.rst:235
+msgid "\\ **Note:** Object A can detect a contact with object B only if object B is in any of the layers that object A scans. See `Collision layers and masks <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ in the documentation for more information."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:226
+msgid ":ref:`int<class_int>` **collision_mask** = ``1`` :ref:`🔗<class_CollisionObject3D_property_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:230
+msgid "|void| **set_collision_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:231
+msgid ":ref:`int<class_int>` **get_collision_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:233
+msgid "The physics layers this CollisionObject3D **scans**. Collision objects can scan one or more of 32 different layers. See also :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>`."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:245
+msgid ":ref:`float<class_float>` **collision_priority** = ``1.0`` :ref:`🔗<class_CollisionObject3D_property_collision_priority>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:249
+msgid "|void| **set_collision_priority**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:250
+msgid ":ref:`float<class_float>` **get_collision_priority**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:252
+msgid "The priority used to solve colliding when occurring penetration. The higher the priority is, the lower the penetration into the object will be. This can for example be used to prevent the player from breaking through the boundaries of a level."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:262
+msgid ":ref:`DisableMode<enum_CollisionObject3D_DisableMode>` **disable_mode** = ``0`` :ref:`🔗<class_CollisionObject3D_property_disable_mode>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:266
+msgid "|void| **set_disable_mode**\\ (\\ value\\: :ref:`DisableMode<enum_CollisionObject3D_DisableMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:267
+msgid ":ref:`DisableMode<enum_CollisionObject3D_DisableMode>` **get_disable_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:269
+msgid "Defines the behavior in physics when :ref:`Node.process_mode<class_Node_property_process_mode>` is set to :ref:`Node.PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:279
+msgid ":ref:`bool<class_bool>` **input_capture_on_drag** = ``false`` :ref:`🔗<class_CollisionObject3D_property_input_capture_on_drag>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:283
+msgid "|void| **set_capture_input_on_drag**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:284
+msgid ":ref:`bool<class_bool>` **get_capture_input_on_drag**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:286
+msgid "If ``true``, the **CollisionObject3D** will continue to receive input events as the mouse is dragged across its shapes."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:296
+msgid ":ref:`bool<class_bool>` **input_ray_pickable** = ``true`` :ref:`🔗<class_CollisionObject3D_property_input_ray_pickable>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:300
+msgid "|void| **set_ray_pickable**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:301
+msgid ":ref:`bool<class_bool>` **is_ray_pickable**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:303
+msgid "If ``true``, this object is pickable. A pickable object can detect the mouse pointer entering/leaving, and if the mouse is inside it, report input events. Requires at least one :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` bit to be set."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:312
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:318
+msgid "|void| **_input_event**\\ (\\ camera\\: :ref:`Camera3D<class_Camera3D>`, event\\: :ref:`InputEvent<class_InputEvent>`, event_position\\: :ref:`Vector3<class_Vector3>`, normal\\: :ref:`Vector3<class_Vector3>`, shape_idx\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_CollisionObject3D_private_method__input_event>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:320
+msgid "Receives unhandled :ref:`InputEvent<class_InputEvent>`\\ s. ``event_position`` is the location in world space of the mouse pointer on the surface of the shape with index ``shape_idx`` and ``normal`` is the normal vector of the surface at that point. Connect to the :ref:`input_event<class_CollisionObject3D_signal_input_event>` signal to easily pick up these events."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:322
+msgid "\\ **Note:** :ref:`_input_event()<class_CollisionObject3D_private_method__input_event>` requires :ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>` to be ``true`` and at least one :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` bit to be set."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:332
+msgid "|void| **_mouse_enter**\\ (\\ ) |virtual| :ref:`🔗<class_CollisionObject3D_private_method__mouse_enter>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:334
+msgid "Called when the mouse pointer enters any of this object's shapes. Requires :ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>` to be ``true`` and at least one :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` bit to be set. Note that moving between different shapes within a single **CollisionObject3D** won't cause this function to be called."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:344
+msgid "|void| **_mouse_exit**\\ (\\ ) |virtual| :ref:`🔗<class_CollisionObject3D_private_method__mouse_exit>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:346
+msgid "Called when the mouse pointer exits all this object's shapes. Requires :ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>` to be ``true`` and at least one :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` bit to be set. Note that moving between different shapes within a single **CollisionObject3D** won't cause this function to be called."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:356
+msgid ":ref:`int<class_int>` **create_shape_owner**\\ (\\ owner\\: :ref:`Object<class_Object>`\\ ) :ref:`🔗<class_CollisionObject3D_method_create_shape_owner>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:358
+msgid "Creates a new shape owner for the given object. Returns ``owner_id`` of the new owner for future reference."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:368
+msgid ":ref:`bool<class_bool>` **get_collision_layer_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CollisionObject3D_method_get_collision_layer_value>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:370
+msgid "Returns whether or not the specified layer of the :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:380
+msgid ":ref:`bool<class_bool>` **get_collision_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CollisionObject3D_method_get_collision_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:382
+msgid "Returns whether or not the specified layer of the :ref:`collision_mask<class_CollisionObject3D_property_collision_mask>` is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:392
+msgid ":ref:`RID<class_RID>` **get_rid**\\ (\\ ) |const| :ref:`🔗<class_CollisionObject3D_method_get_rid>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:394
+msgid "Returns the object's :ref:`RID<class_RID>`."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:404
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>` **get_shape_owners**\\ (\\ ) :ref:`🔗<class_CollisionObject3D_method_get_shape_owners>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:406
+msgid "Returns an :ref:`Array<class_Array>` of ``owner_id`` identifiers. You can use these ids in other methods that take ``owner_id`` as an argument."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:416
+msgid ":ref:`bool<class_bool>` **is_shape_owner_disabled**\\ (\\ owner_id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CollisionObject3D_method_is_shape_owner_disabled>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:418
+msgid "If ``true``, the shape owner and its shapes are disabled."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:428
+msgid "|void| **remove_shape_owner**\\ (\\ owner_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_CollisionObject3D_method_remove_shape_owner>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:430
+msgid "Removes the given shape owner."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:440
+msgid "|void| **set_collision_layer_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CollisionObject3D_method_set_collision_layer_value>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:442
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>`, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:452
+msgid "|void| **set_collision_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CollisionObject3D_method_set_collision_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:454
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`collision_mask<class_CollisionObject3D_property_collision_mask>`, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:464
+msgid ":ref:`int<class_int>` **shape_find_owner**\\ (\\ shape_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CollisionObject3D_method_shape_find_owner>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:466
+msgid "Returns the ``owner_id`` of the given shape."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:476
+msgid "|void| **shape_owner_add_shape**\\ (\\ owner_id\\: :ref:`int<class_int>`, shape\\: :ref:`Shape3D<class_Shape3D>`\\ ) :ref:`🔗<class_CollisionObject3D_method_shape_owner_add_shape>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:478
+msgid "Adds a :ref:`Shape3D<class_Shape3D>` to the shape owner."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:488
+msgid "|void| **shape_owner_clear_shapes**\\ (\\ owner_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_CollisionObject3D_method_shape_owner_clear_shapes>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:490
+msgid "Removes all shapes from the shape owner."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:500
+msgid ":ref:`Object<class_Object>` **shape_owner_get_owner**\\ (\\ owner_id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CollisionObject3D_method_shape_owner_get_owner>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:502
+msgid "Returns the parent object of the given shape owner."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:512
+msgid ":ref:`Shape3D<class_Shape3D>` **shape_owner_get_shape**\\ (\\ owner_id\\: :ref:`int<class_int>`, shape_id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CollisionObject3D_method_shape_owner_get_shape>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:514
+msgid "Returns the :ref:`Shape3D<class_Shape3D>` with the given ID from the given shape owner."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:524
+msgid ":ref:`int<class_int>` **shape_owner_get_shape_count**\\ (\\ owner_id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CollisionObject3D_method_shape_owner_get_shape_count>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:526
+msgid "Returns the number of shapes the given shape owner contains."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:536
+msgid ":ref:`int<class_int>` **shape_owner_get_shape_index**\\ (\\ owner_id\\: :ref:`int<class_int>`, shape_id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CollisionObject3D_method_shape_owner_get_shape_index>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:538
+msgid "Returns the child index of the :ref:`Shape3D<class_Shape3D>` with the given ID from the given shape owner."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:548
+msgid ":ref:`Transform3D<class_Transform3D>` **shape_owner_get_transform**\\ (\\ owner_id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CollisionObject3D_method_shape_owner_get_transform>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:550
+msgid "Returns the shape owner's :ref:`Transform3D<class_Transform3D>`."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:560
+msgid "|void| **shape_owner_remove_shape**\\ (\\ owner_id\\: :ref:`int<class_int>`, shape_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_CollisionObject3D_method_shape_owner_remove_shape>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:562
+msgid "Removes a shape from the given shape owner."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:572
+msgid "|void| **shape_owner_set_disabled**\\ (\\ owner_id\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CollisionObject3D_method_shape_owner_set_disabled>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:574
+msgid "If ``true``, disables the given shape owner."
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:584
+msgid "|void| **shape_owner_set_transform**\\ (\\ owner_id\\: :ref:`int<class_int>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_CollisionObject3D_method_shape_owner_set_transform>`"
+msgstr ""
+
+#: ../../classes/class_collisionobject3d.rst:586
+msgid "Sets the :ref:`Transform3D<class_Transform3D>` of the given shape owner."
+msgstr ""

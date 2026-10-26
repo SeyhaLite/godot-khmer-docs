@@ -1,0 +1,996 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_animationplayer.rst:11
+msgid "AnimationPlayer"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:13
+msgid "**Inherits:** :ref:`AnimationMixer<class_AnimationMixer>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:15
+msgid "A node used for animation playback."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:22
+msgid "An animation player is used for general-purpose playback of animations. It contains a dictionary of :ref:`AnimationLibrary<class_AnimationLibrary>` resources and custom blend times between animation transitions."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:24
+msgid "Some methods and properties use a single key to reference an animation directly. These keys are formatted as the key for the library, followed by a forward slash, then the key for the animation within the library, for example ``\"movement/run\"``. If the library's key is an empty string (known as the default library), the forward slash is omitted, being the same key used by the library."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:26
+msgid "\\ **AnimationPlayer** is better-suited than :ref:`Tween<class_Tween>` for more complex animations, for example ones with non-trivial timings. It can also be used over :ref:`Tween<class_Tween>` if the animation track editor is more convenient than doing it in code."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:28
+msgid "Updating the target properties of animations occurs at the process frame."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:33
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:35
+msgid ":doc:`2D Sprite animation <../tutorials/2d/2d_sprite_animation>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:37
+msgid ":doc:`Animation documentation index <../tutorials/animation/index>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:39
+msgid "`Third Person Shooter (TPS) Demo <https://godotengine.org/asset-library/asset/2710>`__"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:44
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:50
+#: ../../classes/class_animationplayer.rst:52
+#: ../../classes/class_animationplayer.rst:54
+#: ../../classes/class_animationplayer.rst:84
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:50
+msgid ":ref:`assigned_animation<class_AnimationPlayer_property_assigned_animation>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:52
+msgid ":ref:`autoplay<class_AnimationPlayer_property_autoplay>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:52
+#: ../../classes/class_animationplayer.rst:54
+msgid "``&\"\"``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:54
+msgid ":ref:`current_animation<class_AnimationPlayer_property_current_animation>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:56
+#: ../../classes/class_animationplayer.rst:58
+#: ../../classes/class_animationplayer.rst:64
+#: ../../classes/class_animationplayer.rst:70
+#: ../../classes/class_animationplayer.rst:72
+#: ../../classes/class_animationplayer.rst:90
+#: ../../classes/class_animationplayer.rst:94
+#: ../../classes/class_animationplayer.rst:102
+#: ../../classes/class_animationplayer.rst:104
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:56
+msgid ":ref:`current_animation_length<class_AnimationPlayer_property_current_animation_length>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:58
+msgid ":ref:`current_animation_position<class_AnimationPlayer_property_current_animation_position>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:60
+#: ../../classes/class_animationplayer.rst:62
+#: ../../classes/class_animationplayer.rst:106
+#: ../../classes/class_animationplayer.rst:108
+#: ../../classes/class_animationplayer.rst:110
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:60
+msgid ":ref:`movie_quit_on_finish<class_AnimationPlayer_property_movie_quit_on_finish>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:60
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:62
+msgid ":ref:`playback_auto_capture<class_AnimationPlayer_property_playback_auto_capture>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:62
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:64
+msgid ":ref:`playback_auto_capture_duration<class_AnimationPlayer_property_playback_auto_capture_duration>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:64
+msgid "``-1.0``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:66
+msgid ":ref:`EaseType<enum_Tween_EaseType>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:66
+msgid ":ref:`playback_auto_capture_ease_type<class_AnimationPlayer_property_playback_auto_capture_ease_type>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:66
+#: ../../classes/class_animationplayer.rst:68
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:68
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:68
+msgid ":ref:`playback_auto_capture_transition_type<class_AnimationPlayer_property_playback_auto_capture_transition_type>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:70
+msgid ":ref:`playback_default_blend_time<class_AnimationPlayer_property_playback_default_blend_time>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:70
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:72
+msgid ":ref:`speed_scale<class_AnimationPlayer_property_speed_scale>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:72
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:78
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:84
+msgid ":ref:`animation_get_next<class_AnimationPlayer_method_animation_get_next>`\\ (\\ animation_from\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:86
+#: ../../classes/class_animationplayer.rst:88
+#: ../../classes/class_animationplayer.rst:112
+#: ../../classes/class_animationplayer.rst:114
+#: ../../classes/class_animationplayer.rst:116
+#: ../../classes/class_animationplayer.rst:118
+#: ../../classes/class_animationplayer.rst:120
+#: ../../classes/class_animationplayer.rst:122
+#: ../../classes/class_animationplayer.rst:124
+#: ../../classes/class_animationplayer.rst:126
+#: ../../classes/class_animationplayer.rst:128
+#: ../../classes/class_animationplayer.rst:130
+#: ../../classes/class_animationplayer.rst:132
+#: ../../classes/class_animationplayer.rst:134
+#: ../../classes/class_animationplayer.rst:136
+#: ../../classes/class_animationplayer.rst:138
+#: ../../classes/class_animationplayer.rst:140
+#: ../../classes/class_animationplayer.rst:142
+#: ../../classes/class_animationplayer.rst:144
+#: ../../classes/class_animationplayer.rst:146
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:86
+msgid ":ref:`animation_set_next<class_AnimationPlayer_method_animation_set_next>`\\ (\\ animation_from\\: :ref:`StringName<class_StringName>`, animation_to\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:88
+msgid ":ref:`clear_queue<class_AnimationPlayer_method_clear_queue>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:90
+msgid ":ref:`get_blend_time<class_AnimationPlayer_method_get_blend_time>`\\ (\\ animation_from\\: :ref:`StringName<class_StringName>`, animation_to\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:92
+msgid ":ref:`AnimationMethodCallMode<enum_AnimationPlayer_AnimationMethodCallMode>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:92
+msgid ":ref:`get_method_call_mode<class_AnimationPlayer_method_get_method_call_mode>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:94
+msgid ":ref:`get_playing_speed<class_AnimationPlayer_method_get_playing_speed>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:96
+msgid ":ref:`AnimationProcessCallback<enum_AnimationPlayer_AnimationProcessCallback>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:96
+msgid ":ref:`get_process_callback<class_AnimationPlayer_method_get_process_callback>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:98
+msgid ":ref:`Array<class_Array>`\\[:ref:`StringName<class_StringName>`\\]"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:98
+msgid ":ref:`get_queue<class_AnimationPlayer_method_get_queue>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:100
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:100
+msgid ":ref:`get_root<class_AnimationPlayer_method_get_root>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:102
+msgid ":ref:`get_section_end_time<class_AnimationPlayer_method_get_section_end_time>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:104
+msgid ":ref:`get_section_start_time<class_AnimationPlayer_method_get_section_start_time>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:106
+msgid ":ref:`has_section<class_AnimationPlayer_method_has_section>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:108
+msgid ":ref:`is_animation_active<class_AnimationPlayer_method_is_animation_active>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:110
+msgid ":ref:`is_playing<class_AnimationPlayer_method_is_playing>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:112
+msgid ":ref:`pause<class_AnimationPlayer_method_pause>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:114
+msgid ":ref:`play<class_AnimationPlayer_method_play>`\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", custom_blend\\: :ref:`float<class_float>` = -1, custom_speed\\: :ref:`float<class_float>` = 1.0, from_end\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:116
+msgid ":ref:`play_backwards<class_AnimationPlayer_method_play_backwards>`\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", custom_blend\\: :ref:`float<class_float>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:118
+msgid ":ref:`play_section<class_AnimationPlayer_method_play_section>`\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", start_time\\: :ref:`float<class_float>` = -1, end_time\\: :ref:`float<class_float>` = -1, custom_blend\\: :ref:`float<class_float>` = -1, custom_speed\\: :ref:`float<class_float>` = 1.0, from_end\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:120
+msgid ":ref:`play_section_backwards<class_AnimationPlayer_method_play_section_backwards>`\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", start_time\\: :ref:`float<class_float>` = -1, end_time\\: :ref:`float<class_float>` = -1, custom_blend\\: :ref:`float<class_float>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:122
+msgid ":ref:`play_section_with_markers<class_AnimationPlayer_method_play_section_with_markers>`\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", start_marker\\: :ref:`StringName<class_StringName>` = &\"\", end_marker\\: :ref:`StringName<class_StringName>` = &\"\", custom_blend\\: :ref:`float<class_float>` = -1, custom_speed\\: :ref:`float<class_float>` = 1.0, from_end\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:124
+msgid ":ref:`play_section_with_markers_backwards<class_AnimationPlayer_method_play_section_with_markers_backwards>`\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", start_marker\\: :ref:`StringName<class_StringName>` = &\"\", end_marker\\: :ref:`StringName<class_StringName>` = &\"\", custom_blend\\: :ref:`float<class_float>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:126
+msgid ":ref:`play_with_capture<class_AnimationPlayer_method_play_with_capture>`\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", duration\\: :ref:`float<class_float>` = -1.0, custom_blend\\: :ref:`float<class_float>` = -1, custom_speed\\: :ref:`float<class_float>` = 1.0, from_end\\: :ref:`bool<class_bool>` = false, trans_type\\: :ref:`TransitionType<enum_Tween_TransitionType>` = 0, ease_type\\: :ref:`EaseType<enum_Tween_EaseType>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:128
+msgid ":ref:`queue<class_AnimationPlayer_method_queue>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:130
+msgid ":ref:`reset_section<class_AnimationPlayer_method_reset_section>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:132
+msgid ":ref:`seek<class_AnimationPlayer_method_seek>`\\ (\\ seconds\\: :ref:`float<class_float>`, update\\: :ref:`bool<class_bool>` = false, update_only\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:134
+msgid ":ref:`set_blend_time<class_AnimationPlayer_method_set_blend_time>`\\ (\\ animation_from\\: :ref:`StringName<class_StringName>`, animation_to\\: :ref:`StringName<class_StringName>`, sec\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:136
+msgid ":ref:`set_method_call_mode<class_AnimationPlayer_method_set_method_call_mode>`\\ (\\ mode\\: :ref:`AnimationMethodCallMode<enum_AnimationPlayer_AnimationMethodCallMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:138
+msgid ":ref:`set_process_callback<class_AnimationPlayer_method_set_process_callback>`\\ (\\ mode\\: :ref:`AnimationProcessCallback<enum_AnimationPlayer_AnimationProcessCallback>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:140
+msgid ":ref:`set_root<class_AnimationPlayer_method_set_root>`\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:142
+msgid ":ref:`set_section<class_AnimationPlayer_method_set_section>`\\ (\\ start_time\\: :ref:`float<class_float>` = -1, end_time\\: :ref:`float<class_float>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:144
+msgid ":ref:`set_section_with_markers<class_AnimationPlayer_method_set_section_with_markers>`\\ (\\ start_marker\\: :ref:`StringName<class_StringName>` = &\"\", end_marker\\: :ref:`StringName<class_StringName>` = &\"\"\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:146
+msgid ":ref:`stop<class_AnimationPlayer_method_stop>`\\ (\\ keep_state\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:156
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:162
+msgid "**animation_changed**\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, new_name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_AnimationPlayer_signal_animation_changed>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:164
+msgid "Emitted when a queued animation plays after the previous animation finished. See also :ref:`queue()<class_AnimationPlayer_method_queue>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:166
+msgid "\\ **Note:** The signal is not emitted when the animation is changed via :ref:`play()<class_AnimationPlayer_method_play>` or by an :ref:`AnimationTree<class_AnimationTree>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:176
+msgid "**current_animation_changed**\\ (\\ anim_name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_AnimationPlayer_signal_current_animation_changed>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:178
+msgid "Emitted when :ref:`current_animation<class_AnimationPlayer_property_current_animation>` changes."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:187
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:193
+msgid "enum **AnimationProcessCallback**: :ref:`🔗<enum_AnimationPlayer_AnimationProcessCallback>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:199
+msgid ":ref:`AnimationProcessCallback<enum_AnimationPlayer_AnimationProcessCallback>` **ANIMATION_PROCESS_PHYSICS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:201
+msgid "**Deprecated:** See :ref:`AnimationMixer.ANIMATION_CALLBACK_MODE_PROCESS_PHYSICS<class_AnimationMixer_constant_ANIMATION_CALLBACK_MODE_PROCESS_PHYSICS>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:209
+msgid ":ref:`AnimationProcessCallback<enum_AnimationPlayer_AnimationProcessCallback>` **ANIMATION_PROCESS_IDLE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:211
+msgid "**Deprecated:** See :ref:`AnimationMixer.ANIMATION_CALLBACK_MODE_PROCESS_IDLE<class_AnimationMixer_constant_ANIMATION_CALLBACK_MODE_PROCESS_IDLE>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:219
+msgid ":ref:`AnimationProcessCallback<enum_AnimationPlayer_AnimationProcessCallback>` **ANIMATION_PROCESS_MANUAL** = ``2``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:221
+msgid "**Deprecated:** See :ref:`AnimationMixer.ANIMATION_CALLBACK_MODE_PROCESS_MANUAL<class_AnimationMixer_constant_ANIMATION_CALLBACK_MODE_PROCESS_MANUAL>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:233
+msgid "enum **AnimationMethodCallMode**: :ref:`🔗<enum_AnimationPlayer_AnimationMethodCallMode>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:239
+msgid ":ref:`AnimationMethodCallMode<enum_AnimationPlayer_AnimationMethodCallMode>` **ANIMATION_METHOD_CALL_DEFERRED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:241
+msgid "**Deprecated:** See :ref:`AnimationMixer.ANIMATION_CALLBACK_MODE_METHOD_DEFERRED<class_AnimationMixer_constant_ANIMATION_CALLBACK_MODE_METHOD_DEFERRED>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:249
+msgid ":ref:`AnimationMethodCallMode<enum_AnimationPlayer_AnimationMethodCallMode>` **ANIMATION_METHOD_CALL_IMMEDIATE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:251
+msgid "**Deprecated:** See :ref:`AnimationMixer.ANIMATION_CALLBACK_MODE_METHOD_IMMEDIATE<class_AnimationMixer_constant_ANIMATION_CALLBACK_MODE_METHOD_IMMEDIATE>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:262
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:268
+msgid ":ref:`StringName<class_StringName>` **assigned_animation** :ref:`🔗<class_AnimationPlayer_property_assigned_animation>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:272
+msgid "|void| **set_assigned_animation**\\ (\\ value\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:273
+msgid ":ref:`StringName<class_StringName>` **get_assigned_animation**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:275
+msgid "If playing, the current animation's key, otherwise, the animation last played. When set, this changes the animation, but will not play it unless already playing. See also :ref:`current_animation<class_AnimationPlayer_property_current_animation>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:285
+msgid ":ref:`StringName<class_StringName>` **autoplay** = ``&\"\"`` :ref:`🔗<class_AnimationPlayer_property_autoplay>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:289
+msgid "|void| **set_autoplay**\\ (\\ value\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:290
+msgid ":ref:`StringName<class_StringName>` **get_autoplay**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:292
+msgid "The key of the animation to play when the scene loads."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:302
+msgid ":ref:`StringName<class_StringName>` **current_animation** = ``&\"\"`` :ref:`🔗<class_AnimationPlayer_property_current_animation>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:306
+msgid "|void| **set_current_animation**\\ (\\ value\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:307
+msgid ":ref:`StringName<class_StringName>` **get_current_animation**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:309
+msgid "The key of the currently playing animation. If no animation is playing, the property's value is an empty string. Changing this value does not restart the animation. See :ref:`play()<class_AnimationPlayer_method_play>` for more information on playing animations."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:311
+msgid "\\ **Note:** While this property appears in the Inspector, it's not meant to be edited, and it's not saved in the scene. This property is mainly used to get the currently playing animation, and internally for animation playback tracks. For more information, see :ref:`Animation<class_Animation>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:321
+msgid ":ref:`float<class_float>` **current_animation_length** :ref:`🔗<class_AnimationPlayer_property_current_animation_length>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:325
+msgid ":ref:`float<class_float>` **get_current_animation_length**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:327
+msgid "The length (in seconds) of the currently playing animation."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:337
+msgid ":ref:`float<class_float>` **current_animation_position** :ref:`🔗<class_AnimationPlayer_property_current_animation_position>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:341
+msgid ":ref:`float<class_float>` **get_current_animation_position**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:343
+msgid "The position (in seconds) of the currently playing animation."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:353
+msgid ":ref:`bool<class_bool>` **movie_quit_on_finish** = ``false`` :ref:`🔗<class_AnimationPlayer_property_movie_quit_on_finish>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:357
+msgid "|void| **set_movie_quit_on_finish_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:358
+msgid ":ref:`bool<class_bool>` **is_movie_quit_on_finish_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:360
+msgid "If ``true`` and the engine is running in Movie Maker mode (see :ref:`MovieWriter<class_MovieWriter>`), exits the engine with :ref:`SceneTree.quit()<class_SceneTree_method_quit>` as soon as an animation is done playing in this **AnimationPlayer**. A message is printed when the engine quits for this reason."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:362
+msgid "\\ **Note:** This obeys the same logic as the :ref:`AnimationMixer.animation_finished<class_AnimationMixer_signal_animation_finished>` signal, so it will not quit the engine if the animation is set to be looping."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:372
+msgid ":ref:`bool<class_bool>` **playback_auto_capture** = ``true`` :ref:`🔗<class_AnimationPlayer_property_playback_auto_capture>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:376
+msgid "|void| **set_auto_capture**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:377
+msgid ":ref:`bool<class_bool>` **is_auto_capture**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:379
+msgid "If ``true``, performs :ref:`AnimationMixer.capture()<class_AnimationMixer_method_capture>` before playback automatically. This means just :ref:`play_with_capture()<class_AnimationPlayer_method_play_with_capture>` is executed with default arguments instead of :ref:`play()<class_AnimationPlayer_method_play>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:381
+msgid "\\ **Note:** Capture interpolation is only performed if the animation contains a capture track. See also :ref:`Animation.UPDATE_CAPTURE<class_Animation_constant_UPDATE_CAPTURE>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:391
+msgid ":ref:`float<class_float>` **playback_auto_capture_duration** = ``-1.0`` :ref:`🔗<class_AnimationPlayer_property_playback_auto_capture_duration>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:395
+msgid "|void| **set_auto_capture_duration**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:396
+msgid ":ref:`float<class_float>` **get_auto_capture_duration**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:398
+msgid "See also :ref:`play_with_capture()<class_AnimationPlayer_method_play_with_capture>` and :ref:`AnimationMixer.capture()<class_AnimationMixer_method_capture>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:400
+msgid "If :ref:`playback_auto_capture_duration<class_AnimationPlayer_property_playback_auto_capture_duration>` is negative value, the duration is set to the interval between the current position and the first key."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:410
+msgid ":ref:`EaseType<enum_Tween_EaseType>` **playback_auto_capture_ease_type** = ``0`` :ref:`🔗<class_AnimationPlayer_property_playback_auto_capture_ease_type>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:414
+msgid "|void| **set_auto_capture_ease_type**\\ (\\ value\\: :ref:`EaseType<enum_Tween_EaseType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:415
+msgid ":ref:`EaseType<enum_Tween_EaseType>` **get_auto_capture_ease_type**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:417
+msgid "The ease type of the capture interpolation. See also :ref:`EaseType<enum_Tween_EaseType>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:427
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **playback_auto_capture_transition_type** = ``0`` :ref:`🔗<class_AnimationPlayer_property_playback_auto_capture_transition_type>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:431
+msgid "|void| **set_auto_capture_transition_type**\\ (\\ value\\: :ref:`TransitionType<enum_Tween_TransitionType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:432
+msgid ":ref:`TransitionType<enum_Tween_TransitionType>` **get_auto_capture_transition_type**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:434
+msgid "The transition type of the capture interpolation. See also :ref:`TransitionType<enum_Tween_TransitionType>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:444
+msgid ":ref:`float<class_float>` **playback_default_blend_time** = ``0.0`` :ref:`🔗<class_AnimationPlayer_property_playback_default_blend_time>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:448
+msgid "|void| **set_default_blend_time**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:449
+msgid ":ref:`float<class_float>` **get_default_blend_time**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:451
+msgid "The default time in which to blend animations. Ranges from 0 to 4096 with 0.01 precision."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:461
+msgid ":ref:`float<class_float>` **speed_scale** = ``1.0`` :ref:`🔗<class_AnimationPlayer_property_speed_scale>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:465
+msgid "|void| **set_speed_scale**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:466
+msgid ":ref:`float<class_float>` **get_speed_scale**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:468
+msgid "The speed scaling ratio. For example, if this value is ``1``, then the animation plays at normal speed. If it's ``0.5``, then it plays at half speed. If it's ``2``, then it plays at double speed."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:470
+msgid "If set to a negative value, the animation is played in reverse. If set to ``0``, the animation will not advance."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:479
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:485
+msgid ":ref:`StringName<class_StringName>` **animation_get_next**\\ (\\ animation_from\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_AnimationPlayer_method_animation_get_next>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:487
+msgid "Returns the key of the animation which is queued to play after the ``animation_from`` animation."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:497
+msgid "|void| **animation_set_next**\\ (\\ animation_from\\: :ref:`StringName<class_StringName>`, animation_to\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_AnimationPlayer_method_animation_set_next>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:499
+msgid "Triggers the ``animation_to`` animation when the ``animation_from`` animation completes."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:509
+msgid "|void| **clear_queue**\\ (\\ ) :ref:`🔗<class_AnimationPlayer_method_clear_queue>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:511
+msgid "Clears all queued, unplayed animations."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:521
+msgid ":ref:`float<class_float>` **get_blend_time**\\ (\\ animation_from\\: :ref:`StringName<class_StringName>`, animation_to\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_AnimationPlayer_method_get_blend_time>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:523
+msgid "Returns the blend time (in seconds) between two animations, referenced by their keys."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:533
+msgid ":ref:`AnimationMethodCallMode<enum_AnimationPlayer_AnimationMethodCallMode>` **get_method_call_mode**\\ (\\ ) |const| :ref:`🔗<class_AnimationPlayer_method_get_method_call_mode>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:535
+#: ../../classes/class_animationplayer.rst:851
+msgid "**Deprecated:** Use :ref:`AnimationMixer.callback_mode_method<class_AnimationMixer_property_callback_mode_method>` instead."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:537
+msgid "Returns the call mode used for \"Call Method\" tracks."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:547
+msgid ":ref:`float<class_float>` **get_playing_speed**\\ (\\ ) |const| :ref:`🔗<class_AnimationPlayer_method_get_playing_speed>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:549
+msgid "Returns the actual playing speed of current animation or ``0`` if not playing. This speed is the :ref:`speed_scale<class_AnimationPlayer_property_speed_scale>` property multiplied by ``custom_speed`` argument specified when calling the :ref:`play()<class_AnimationPlayer_method_play>` method."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:551
+msgid "Returns a negative value if the current animation is playing backwards."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:561
+msgid ":ref:`AnimationProcessCallback<enum_AnimationPlayer_AnimationProcessCallback>` **get_process_callback**\\ (\\ ) |const| :ref:`🔗<class_AnimationPlayer_method_get_process_callback>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:563
+#: ../../classes/class_animationplayer.rst:865
+msgid "**Deprecated:** Use :ref:`AnimationMixer.callback_mode_process<class_AnimationMixer_property_callback_mode_process>` instead."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:565
+msgid "Returns the process notification in which to update animations."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:575
+msgid ":ref:`Array<class_Array>`\\[:ref:`StringName<class_StringName>`\\] **get_queue**\\ (\\ ) :ref:`🔗<class_AnimationPlayer_method_get_queue>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:577
+msgid "Returns a list of the animation keys that are currently queued to play."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:587
+msgid ":ref:`NodePath<class_NodePath>` **get_root**\\ (\\ ) |const| :ref:`🔗<class_AnimationPlayer_method_get_root>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:589
+#: ../../classes/class_animationplayer.rst:879
+msgid "**Deprecated:** Use :ref:`AnimationMixer.root_node<class_AnimationMixer_property_root_node>` instead."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:591
+msgid "Returns the node which node path references will travel from."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:601
+msgid ":ref:`float<class_float>` **get_section_end_time**\\ (\\ ) |const| :ref:`🔗<class_AnimationPlayer_method_get_section_end_time>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:603
+msgid "Returns the end time of the section currently being played."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:613
+msgid ":ref:`float<class_float>` **get_section_start_time**\\ (\\ ) |const| :ref:`🔗<class_AnimationPlayer_method_get_section_start_time>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:615
+msgid "Returns the start time of the section currently being played."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:625
+msgid ":ref:`bool<class_bool>` **has_section**\\ (\\ ) |const| :ref:`🔗<class_AnimationPlayer_method_has_section>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:627
+msgid "Returns ``true`` if an animation is currently playing with a section."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:637
+msgid ":ref:`bool<class_bool>` **is_animation_active**\\ (\\ ) |const| :ref:`🔗<class_AnimationPlayer_method_is_animation_active>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:639
+msgid "Returns ``true`` if the an animation is currently active. An animation is active if it was played by calling :ref:`play()<class_AnimationPlayer_method_play>` and was not finished yet, or was stopped by calling :ref:`stop()<class_AnimationPlayer_method_stop>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:641
+msgid "This can be used to check whether an animation is currently paused or stopped."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:656
+msgid ":ref:`bool<class_bool>` **is_playing**\\ (\\ ) |const| :ref:`🔗<class_AnimationPlayer_method_is_playing>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:658
+msgid "Returns ``true`` if an animation is currently playing (even if :ref:`speed_scale<class_AnimationPlayer_property_speed_scale>` and/or ``custom_speed`` are ``0``)."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:668
+msgid "|void| **pause**\\ (\\ ) :ref:`🔗<class_AnimationPlayer_method_pause>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:670
+msgid "Pauses the currently playing animation. The :ref:`current_animation_position<class_AnimationPlayer_property_current_animation_position>` will be kept and calling :ref:`play()<class_AnimationPlayer_method_play>` or :ref:`play_backwards()<class_AnimationPlayer_method_play_backwards>` without arguments or with the same animation name as :ref:`assigned_animation<class_AnimationPlayer_property_assigned_animation>` will resume the animation."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:672
+msgid "See also :ref:`stop()<class_AnimationPlayer_method_stop>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:682
+msgid "|void| **play**\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", custom_blend\\: :ref:`float<class_float>` = -1, custom_speed\\: :ref:`float<class_float>` = 1.0, from_end\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_AnimationPlayer_method_play>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:684
+msgid "Plays the animation with key ``name``. Custom blend times and speed can be set."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:686
+msgid "The ``from_end`` option only affects when switching to a new animation track, or if the same track but at the start or end. It does not affect resuming playback that was paused in the middle of an animation. If ``custom_speed`` is negative and ``from_end`` is ``true``, the animation will play backwards (which is equivalent to calling :ref:`play_backwards()<class_AnimationPlayer_method_play_backwards>`)."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:688
+msgid "The **AnimationPlayer** keeps track of its current or last played animation with :ref:`assigned_animation<class_AnimationPlayer_property_assigned_animation>`. If this method is called with that same animation ``name``, or with no ``name`` parameter, the assigned animation will resume playing if it was paused."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:690
+msgid "\\ **Note:** The animation will be updated the next time the **AnimationPlayer** is processed. If other variables are updated at the same time this is called, they may be updated too early. To perform the update immediately, call ``advance(0)``."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:700
+msgid "|void| **play_backwards**\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", custom_blend\\: :ref:`float<class_float>` = -1\\ ) :ref:`🔗<class_AnimationPlayer_method_play_backwards>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:702
+msgid "Plays the animation with key ``name`` in reverse."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:704
+msgid "This method is a shorthand for :ref:`play()<class_AnimationPlayer_method_play>` with ``custom_speed = -1.0`` and ``from_end = true``, so see its description for more information."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:714
+msgid "|void| **play_section**\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", start_time\\: :ref:`float<class_float>` = -1, end_time\\: :ref:`float<class_float>` = -1, custom_blend\\: :ref:`float<class_float>` = -1, custom_speed\\: :ref:`float<class_float>` = 1.0, from_end\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_AnimationPlayer_method_play_section>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:716
+msgid "Plays the animation with key ``name`` and the section starting from ``start_time`` and ending on ``end_time``. See also :ref:`play()<class_AnimationPlayer_method_play>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:718
+msgid "Setting ``start_time`` to a value outside the range of the animation means the start of the animation will be used instead, and setting ``end_time`` to a value outside the range of the animation means the end of the animation will be used instead. ``start_time`` cannot be equal to ``end_time``."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:728
+msgid "|void| **play_section_backwards**\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", start_time\\: :ref:`float<class_float>` = -1, end_time\\: :ref:`float<class_float>` = -1, custom_blend\\: :ref:`float<class_float>` = -1\\ ) :ref:`🔗<class_AnimationPlayer_method_play_section_backwards>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:730
+msgid "Plays the animation with key ``name`` and the section starting from ``start_time`` and ending on ``end_time`` in reverse."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:732
+msgid "This method is a shorthand for :ref:`play_section()<class_AnimationPlayer_method_play_section>` with ``custom_speed = -1.0`` and ``from_end = true``, see its description for more information."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:742
+msgid "|void| **play_section_with_markers**\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", start_marker\\: :ref:`StringName<class_StringName>` = &\"\", end_marker\\: :ref:`StringName<class_StringName>` = &\"\", custom_blend\\: :ref:`float<class_float>` = -1, custom_speed\\: :ref:`float<class_float>` = 1.0, from_end\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_AnimationPlayer_method_play_section_with_markers>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:744
+msgid "Plays the animation with key ``name`` and the section starting from ``start_marker`` and ending on ``end_marker``."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:746
+msgid "If the start marker is empty, the section starts from the beginning of the animation. If the end marker is empty, the section ends on the end of the animation. See also :ref:`play()<class_AnimationPlayer_method_play>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:756
+msgid "|void| **play_section_with_markers_backwards**\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", start_marker\\: :ref:`StringName<class_StringName>` = &\"\", end_marker\\: :ref:`StringName<class_StringName>` = &\"\", custom_blend\\: :ref:`float<class_float>` = -1\\ ) :ref:`🔗<class_AnimationPlayer_method_play_section_with_markers_backwards>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:758
+msgid "Plays the animation with key ``name`` and the section starting from ``start_marker`` and ending on ``end_marker`` in reverse."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:760
+msgid "This method is a shorthand for :ref:`play_section_with_markers()<class_AnimationPlayer_method_play_section_with_markers>` with ``custom_speed = -1.0`` and ``from_end = true``, see its description for more information."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:770
+msgid "|void| **play_with_capture**\\ (\\ name\\: :ref:`StringName<class_StringName>` = &\"\", duration\\: :ref:`float<class_float>` = -1.0, custom_blend\\: :ref:`float<class_float>` = -1, custom_speed\\: :ref:`float<class_float>` = 1.0, from_end\\: :ref:`bool<class_bool>` = false, trans_type\\: :ref:`TransitionType<enum_Tween_TransitionType>` = 0, ease_type\\: :ref:`EaseType<enum_Tween_EaseType>` = 0\\ ) :ref:`🔗<class_AnimationPlayer_method_play_with_capture>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:772
+msgid "See also :ref:`AnimationMixer.capture()<class_AnimationMixer_method_capture>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:774
+msgid "You can use this method to use more detailed options for capture than those performed by :ref:`playback_auto_capture<class_AnimationPlayer_property_playback_auto_capture>`. When :ref:`playback_auto_capture<class_AnimationPlayer_property_playback_auto_capture>` is ``false``, this method is almost the same as the following:"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:781
+msgid "If ``name`` is blank, it specifies :ref:`assigned_animation<class_AnimationPlayer_property_assigned_animation>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:783
+msgid "If ``duration`` is a negative value, the duration is set to the interval between the current position and the first key, when ``from_end`` is ``true``, uses the interval between the current position and the last key instead."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:785
+msgid "\\ **Note:** The ``duration`` takes :ref:`speed_scale<class_AnimationPlayer_property_speed_scale>` into account, but ``custom_speed`` does not, because the capture cache is interpolated with the blend result and the result may contain multiple animations."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:795
+msgid "|void| **queue**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_AnimationPlayer_method_queue>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:797
+msgid "Queues an animation for playback once the current animation and all previously queued animations are done."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:799
+msgid "\\ **Note:** If a looped animation is currently playing, the queued animation will never play unless the looped animation is stopped somehow."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:809
+msgid "|void| **reset_section**\\ (\\ ) :ref:`🔗<class_AnimationPlayer_method_reset_section>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:811
+msgid "Resets the current section. Does nothing if a section has not been set."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:821
+msgid "|void| **seek**\\ (\\ seconds\\: :ref:`float<class_float>`, update\\: :ref:`bool<class_bool>` = false, update_only\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_AnimationPlayer_method_seek>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:823
+msgid "Seeks the animation to the ``seconds`` point in time (in seconds). If ``update`` is ``true``, the animation updates too, otherwise it updates at process time. Events between the current frame and ``seconds`` are skipped."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:825
+msgid "If ``update_only`` is ``true``, the method / audio / animation playback tracks will not be processed."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:827
+msgid "\\ **Note:** Seeking to the end of the animation doesn't emit :ref:`AnimationMixer.animation_finished<class_AnimationMixer_signal_animation_finished>`. If you want to skip animation and emit the signal, use :ref:`AnimationMixer.advance()<class_AnimationMixer_method_advance>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:837
+msgid "|void| **set_blend_time**\\ (\\ animation_from\\: :ref:`StringName<class_StringName>`, animation_to\\: :ref:`StringName<class_StringName>`, sec\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_AnimationPlayer_method_set_blend_time>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:839
+msgid "Specifies a blend time (in seconds) between two animations, referenced by their keys."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:849
+msgid "|void| **set_method_call_mode**\\ (\\ mode\\: :ref:`AnimationMethodCallMode<enum_AnimationPlayer_AnimationMethodCallMode>`\\ ) :ref:`🔗<class_AnimationPlayer_method_set_method_call_mode>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:853
+msgid "Sets the call mode used for \"Call Method\" tracks."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:863
+msgid "|void| **set_process_callback**\\ (\\ mode\\: :ref:`AnimationProcessCallback<enum_AnimationPlayer_AnimationProcessCallback>`\\ ) :ref:`🔗<class_AnimationPlayer_method_set_process_callback>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:867
+msgid "Sets the process notification in which to update animations."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:877
+msgid "|void| **set_root**\\ (\\ path\\: :ref:`NodePath<class_NodePath>`\\ ) :ref:`🔗<class_AnimationPlayer_method_set_root>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:881
+msgid "Sets the node which node path references will travel from."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:891
+msgid "|void| **set_section**\\ (\\ start_time\\: :ref:`float<class_float>` = -1, end_time\\: :ref:`float<class_float>` = -1\\ ) :ref:`🔗<class_AnimationPlayer_method_set_section>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:893
+msgid "Changes the start and end times of the section being played. The current playback position will be clamped within the new section. See also :ref:`play_section()<class_AnimationPlayer_method_play_section>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:903
+msgid "|void| **set_section_with_markers**\\ (\\ start_marker\\: :ref:`StringName<class_StringName>` = &\"\", end_marker\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) :ref:`🔗<class_AnimationPlayer_method_set_section_with_markers>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:905
+msgid "Changes the start and end markers of the section being played. The current playback position will be clamped within the new section. See also :ref:`play_section_with_markers()<class_AnimationPlayer_method_play_section_with_markers>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:907
+msgid "If the argument is empty, the section uses the beginning or end of the animation. If both are empty, it means that the section is not set."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:917
+msgid "|void| **stop**\\ (\\ keep_state\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_AnimationPlayer_method_stop>`"
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:919
+msgid "Stops the currently playing animation. The animation position is reset to ``0`` and the ``custom_speed`` is reset to ``1.0``. See also :ref:`pause()<class_AnimationPlayer_method_pause>`."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:921
+msgid "If ``keep_state`` is ``true``, the animation state is not updated visually."
+msgstr ""
+
+#: ../../classes/class_animationplayer.rst:923
+msgid "\\ **Note:** The method / audio / animation playback tracks will not be processed by this method."
+msgstr ""

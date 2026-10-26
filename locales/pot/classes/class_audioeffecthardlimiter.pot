@@ -1,0 +1,147 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_audioeffecthardlimiter.rst:11
+msgid "AudioEffectHardLimiter"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:13
+msgid "**Inherits:** :ref:`AudioEffect<class_AudioEffect>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:15
+msgid "Adds a limiter audio effect to an audio bus."
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:17
+msgid "Prevents audio signals from exceeding a specified volume level."
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:24
+msgid "A \"limiter\" disallows audio signals from exceeding a given volume threshold level in dB. Hard limiters predict volume peaks, and will smoothly apply gain reduction when a peak crosses the ceiling threshold level to prevent clipping. It preserves the waveform and prevents it from crossing the ceiling threshold level. Adding one in the Master bus is recommended as a safety measure to prevent sudden volume peaks from occurring, and to prevent distortion caused by clipping, when the volume exceeds 0 dB."
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:26
+msgid "If clipping is desired, consider :ref:`AudioEffectDistortion.MODE_CLIP<class_AudioEffectDistortion_constant_MODE_CLIP>`."
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:33
+msgid ":doc:`Audio buses <../tutorials/audio/audio_buses>`"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:35
+msgid ":doc:`Audio effects <../tutorials/audio/audio_effects>`"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:46
+#: ../../classes/class_audioeffecthardlimiter.rst:48
+#: ../../classes/class_audioeffecthardlimiter.rst:50
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:46
+msgid ":ref:`ceiling_db<class_AudioEffectHardLimiter_property_ceiling_db>`"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:46
+msgid "``-0.3``"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:48
+msgid ":ref:`pre_gain_db<class_AudioEffectHardLimiter_property_pre_gain_db>`"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:48
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:50
+msgid ":ref:`release<class_AudioEffectHardLimiter_property_release>`"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:50
+msgid "``0.1``"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:60
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:66
+msgid ":ref:`float<class_float>` **ceiling_db** = ``-0.3`` :ref:`🔗<class_AudioEffectHardLimiter_property_ceiling_db>`"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:70
+msgid "|void| **set_ceiling_db**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:71
+msgid ":ref:`float<class_float>` **get_ceiling_db**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:73
+msgid "The waveform's maximum allowed value, in dB. This value can range from -24 to 0."
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:75
+msgid "The default value of -0.3 prevents potential inter-sample peaks (ISP) from crossing over 0 dB, which can cause slight distortion on some older hardware."
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:85
+msgid ":ref:`float<class_float>` **pre_gain_db** = ``0.0`` :ref:`🔗<class_AudioEffectHardLimiter_property_pre_gain_db>`"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:89
+msgid "|void| **set_pre_gain_db**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:90
+msgid ":ref:`float<class_float>` **get_pre_gain_db**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:92
+msgid "Gain before limiting, in dB. Value can range from -24 to 24."
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:102
+msgid ":ref:`float<class_float>` **release** = ``0.1`` :ref:`🔗<class_AudioEffectHardLimiter_property_release>`"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:106
+msgid "|void| **set_release**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:107
+msgid ":ref:`float<class_float>` **get_release**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffecthardlimiter.rst:109
+msgid "Time it takes in seconds for the gain reduction to fully release. Value can range from 0.01 to 3."
+msgstr ""

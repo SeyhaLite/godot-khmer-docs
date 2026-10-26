@@ -1,0 +1,105 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/networking/http_request_class.rst:4
+msgid "Making HTTP requests"
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:7
+msgid "Why use HTTP?"
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:9
+msgid "`HTTP requests <https://developer.mozilla.org/en-US/docs/Web/HTTP>`_ are useful to communicate with web servers and other non-Godot programs."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:12
+msgid "Compared to Godot's other networking features (like :ref:`High-level multiplayer <doc_high_level_multiplayer>`), HTTP requests have more overhead and take more time to get going, so they aren't suited for real-time communication, and aren't great to send lots of small updates as is common for multiplayer gameplay."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:18
+msgid "HTTP, however, offers interoperability with external web resources and is great at sending and receiving large amounts of data, for example to transfer files like game assets. These assets can then be loaded using :ref:`runtime file loading and saving <doc_runtime_loading_and_saving>`."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:24
+msgid "So HTTP may be useful for your game's login system, lobby browser, to retrieve some information from the web or to download game assets."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:28
+msgid "HTTP requests in Godot"
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:30
+msgid "The :ref:`HTTPRequest <class_HTTPRequest>` node is the easiest way to make HTTP requests in Godot. It is backed by the more low-level :ref:`HTTPClient <class_HTTPClient>`, for which a tutorial is available :ref:`here <doc_http_client_class>`."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:34
+msgid "For this example, we will make an HTTP request to GitHub to retrieve the name of the latest Godot release."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:39
+msgid "When exporting to **Android**, make sure to enable the **Internet** permission in the Android export preset before exporting the project or using one-click deploy. Otherwise, network communication of any kind will be blocked by the Android OS."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:45
+msgid "Preparing the scene"
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:47
+msgid "Create a new empty scene, add a root :ref:`Node <class_Node>` and add a script to it. Then add an :ref:`HTTPRequest <class_HTTPRequest>` node as a child."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:53
+msgid "Scripting the request"
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:55
+msgid "When the project is started (so in ``_ready()``), we're going to send an HTTP request to Github using our :ref:`HTTPRequest <class_HTTPRequest>` node, and once the request completes, we're going to parse the returned JSON data, look for the ``name`` field and print that to console."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:95
+msgid "Save the script and the scene, and run the project. The name of the most recent Godot release on Github should be printed to the output log. For more information on parsing JSON, see the class references for :ref:`JSON <class_JSON>`."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:99
+msgid "Note that you may want to check whether the ``result`` equals ``RESULT_SUCCESS`` and whether a JSON parsing error occurred, see the JSON class reference and :ref:`HTTPRequest <class_HTTPRequest>` for more."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:103
+msgid "You have to wait for a request to finish before sending another one. Making multiple request at once requires you to have one node per request. A common strategy is to create and delete HTTPRequest nodes at runtime as necessary."
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:108
+msgid "Sending data to the server"
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:110
+msgid "Until now, we have limited ourselves to requesting data from a server. But what if you need to send data to the server? Here is a common way of doing it:"
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:129
+msgid "Setting custom HTTP headers"
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:131
+msgid "Of course, you can also set custom HTTP headers. These are given as a string array, with each string containing a header in the format ``\"header: value\"``. For example, to set a custom user agent (the HTTP ``User-Agent`` header) you could use the following:"
+msgstr ""
+
+#: ../../tutorials/networking/http_request_class.rst:148
+msgid "Be aware that someone might analyse and decompile your released application and thus may gain access to any embedded authorization information like tokens, usernames or passwords. That means it is usually not a good idea to embed things such as database access credentials inside your game. Avoid providing information useful to an attacker whenever possible."
+msgstr ""

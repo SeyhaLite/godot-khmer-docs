@@ -1,0 +1,322 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_configfile.rst:11
+msgid "ConfigFile"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:15
+msgid "Helper class to handle INI-style files."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:22
+msgid "This helper class can be used to store :ref:`Variant<class_Variant>` values on the filesystem using INI-style formatting. The stored values are identified by a section and a key:"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:31
+msgid "The stored data can be saved to or parsed from a file, though ConfigFile objects can also be used directly without accessing the filesystem."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:33
+msgid "The following example shows how to create a simple **ConfigFile** and save it on disc:"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:68
+msgid "This example shows how the above file could be loaded:"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:117
+msgid "Any operation that mutates the ConfigFile such as :ref:`set_value()<class_ConfigFile_method_set_value>`, :ref:`clear()<class_ConfigFile_method_clear>`, or :ref:`erase_section()<class_ConfigFile_method_erase_section>`, only changes what is loaded in memory. If you want to write the change to a file, you have to save the changes with :ref:`save()<class_ConfigFile_method_save>`, :ref:`save_encrypted()<class_ConfigFile_method_save_encrypted>`, or :ref:`save_encrypted_pass()<class_ConfigFile_method_save_encrypted_pass>`."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:119
+msgid "Keep in mind that section and property names can't contain spaces. Anything after a space will be ignored on save and on load."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:121
+msgid "ConfigFiles can also contain manually written comment lines starting with a semicolon (``;``). Those lines will be ignored when parsing the file. Note that comments will be lost when saving the ConfigFile. This can still be useful for dedicated server configuration files, which are typically never overwritten without explicit user action."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:123
+msgid "\\ **Note:** The file extension given to a ConfigFile does not have any impact on its formatting or behavior. By convention, the ``.cfg`` extension is used here, but any other extension such as ``.ini`` is also valid. Since neither ``.cfg`` nor ``.ini`` are standardized, Godot's ConfigFile formatting may differ from files written by other programs."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:128
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:134
+#: ../../classes/class_configfile.rst:138
+#: ../../classes/class_configfile.rst:140
+#: ../../classes/class_configfile.rst:166
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:134
+msgid ":ref:`clear<class_ConfigFile_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:136
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:136
+msgid ":ref:`encode_to_text<class_ConfigFile_method_encode_to_text>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:138
+msgid ":ref:`erase_section<class_ConfigFile_method_erase_section>`\\ (\\ section\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:140
+msgid ":ref:`erase_section_key<class_ConfigFile_method_erase_section_key>`\\ (\\ section\\: :ref:`String<class_String>`, key\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:142
+#: ../../classes/class_configfile.rst:144
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:142
+msgid ":ref:`get_section_keys<class_ConfigFile_method_get_section_keys>`\\ (\\ section\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:144
+msgid ":ref:`get_sections<class_ConfigFile_method_get_sections>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:146
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:146
+msgid ":ref:`get_value<class_ConfigFile_method_get_value>`\\ (\\ section\\: :ref:`String<class_String>`, key\\: :ref:`String<class_String>`, default\\: :ref:`Variant<class_Variant>` = null\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:148
+#: ../../classes/class_configfile.rst:150
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:148
+msgid ":ref:`has_section<class_ConfigFile_method_has_section>`\\ (\\ section\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:150
+msgid ":ref:`has_section_key<class_ConfigFile_method_has_section_key>`\\ (\\ section\\: :ref:`String<class_String>`, key\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:152
+#: ../../classes/class_configfile.rst:154
+#: ../../classes/class_configfile.rst:156
+#: ../../classes/class_configfile.rst:158
+#: ../../classes/class_configfile.rst:160
+#: ../../classes/class_configfile.rst:162
+#: ../../classes/class_configfile.rst:164
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:152
+msgid ":ref:`load<class_ConfigFile_method_load>`\\ (\\ path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:154
+msgid ":ref:`load_encrypted<class_ConfigFile_method_load_encrypted>`\\ (\\ path\\: :ref:`String<class_String>`, key\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:156
+msgid ":ref:`load_encrypted_pass<class_ConfigFile_method_load_encrypted_pass>`\\ (\\ path\\: :ref:`String<class_String>`, password\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:158
+msgid ":ref:`parse<class_ConfigFile_method_parse>`\\ (\\ data\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:160
+msgid ":ref:`save<class_ConfigFile_method_save>`\\ (\\ path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:162
+msgid ":ref:`save_encrypted<class_ConfigFile_method_save_encrypted>`\\ (\\ path\\: :ref:`String<class_String>`, key\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:164
+msgid ":ref:`save_encrypted_pass<class_ConfigFile_method_save_encrypted_pass>`\\ (\\ path\\: :ref:`String<class_String>`, password\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:166
+msgid ":ref:`set_value<class_ConfigFile_method_set_value>`\\ (\\ section\\: :ref:`String<class_String>`, key\\: :ref:`String<class_String>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:176
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:182
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_ConfigFile_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:184
+msgid "Removes the entire contents of the config."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:194
+msgid ":ref:`String<class_String>` **encode_to_text**\\ (\\ ) |const| :ref:`🔗<class_ConfigFile_method_encode_to_text>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:196
+msgid "Obtain the text version of this config file (the same text that would be written to a file)."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:206
+msgid "|void| **erase_section**\\ (\\ section\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_ConfigFile_method_erase_section>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:208
+msgid "Deletes the specified section along with all the key-value pairs inside. Raises an error if the section does not exist."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:218
+msgid "|void| **erase_section_key**\\ (\\ section\\: :ref:`String<class_String>`, key\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_ConfigFile_method_erase_section_key>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:220
+msgid "Deletes the specified key in a section. Raises an error if either the section or the key do not exist."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:230
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_section_keys**\\ (\\ section\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_ConfigFile_method_get_section_keys>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:232
+msgid "Returns an array of all defined key identifiers in the specified section. Raises an error and returns an empty array if the section does not exist."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:242
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_sections**\\ (\\ ) |const| :ref:`🔗<class_ConfigFile_method_get_sections>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:244
+msgid "Returns an array of all defined section identifiers."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:254
+msgid ":ref:`Variant<class_Variant>` **get_value**\\ (\\ section\\: :ref:`String<class_String>`, key\\: :ref:`String<class_String>`, default\\: :ref:`Variant<class_Variant>` = null\\ ) |const| :ref:`🔗<class_ConfigFile_method_get_value>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:256
+msgid "Returns the current value for the specified section and key. If either the section or the key do not exist, the method returns the fallback ``default`` value. If ``default`` is not specified or set to ``null``, an error is also raised."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:266
+msgid ":ref:`bool<class_bool>` **has_section**\\ (\\ section\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_ConfigFile_method_has_section>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:268
+msgid "Returns ``true`` if the specified section exists."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:278
+msgid ":ref:`bool<class_bool>` **has_section_key**\\ (\\ section\\: :ref:`String<class_String>`, key\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_ConfigFile_method_has_section_key>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:280
+msgid "Returns ``true`` if the specified section-key pair exists."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:290
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **load**\\ (\\ path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_ConfigFile_method_load>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:292
+msgid "Loads the config file specified as a parameter. The file's contents are parsed and loaded in the **ConfigFile** object which the method was called on."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:294
+#: ../../classes/class_configfile.rst:308
+#: ../../classes/class_configfile.rst:322
+#: ../../classes/class_configfile.rst:336
+#: ../../classes/class_configfile.rst:350
+#: ../../classes/class_configfile.rst:364
+#: ../../classes/class_configfile.rst:378
+msgid "Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` on success, or one of the other :ref:`Error<enum_@GlobalScope_Error>` values if the operation failed."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:304
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **load_encrypted**\\ (\\ path\\: :ref:`String<class_String>`, key\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_ConfigFile_method_load_encrypted>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:306
+msgid "Loads the encrypted config file specified as a parameter, using the provided ``key`` to decrypt it. The file's contents are parsed and loaded in the **ConfigFile** object which the method was called on."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:318
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **load_encrypted_pass**\\ (\\ path\\: :ref:`String<class_String>`, password\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_ConfigFile_method_load_encrypted_pass>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:320
+msgid "Loads the encrypted config file specified as a parameter, using the provided ``password`` to decrypt it. The file's contents are parsed and loaded in the **ConfigFile** object which the method was called on."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:332
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **parse**\\ (\\ data\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_ConfigFile_method_parse>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:334
+msgid "Parses the passed string as the contents of a config file. The string is parsed and loaded in the ConfigFile object which the method was called on."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:346
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **save**\\ (\\ path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_ConfigFile_method_save>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:348
+msgid "Saves the contents of the **ConfigFile** object to the file specified as a parameter. The output file uses an INI-style structure."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:360
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **save_encrypted**\\ (\\ path\\: :ref:`String<class_String>`, key\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_ConfigFile_method_save_encrypted>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:362
+msgid "Saves the contents of the **ConfigFile** object to the AES-256 encrypted file specified as a parameter, using the provided ``key`` to encrypt it. The output file uses an INI-style structure."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:374
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **save_encrypted_pass**\\ (\\ path\\: :ref:`String<class_String>`, password\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_ConfigFile_method_save_encrypted_pass>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:376
+msgid "Saves the contents of the **ConfigFile** object to the AES-256 encrypted file specified as a parameter, using the provided ``password`` to encrypt it. The output file uses an INI-style structure."
+msgstr ""
+
+#: ../../classes/class_configfile.rst:388
+msgid "|void| **set_value**\\ (\\ section\\: :ref:`String<class_String>`, key\\: :ref:`String<class_String>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_ConfigFile_method_set_value>`"
+msgstr ""
+
+#: ../../classes/class_configfile.rst:390
+msgid "Assigns a value to the specified key of the specified section. If either the section or the key do not exist, they are created. Passing a ``null`` value deletes the specified key if it exists, and deletes the section if it ends up empty once the key has been removed."
+msgstr ""

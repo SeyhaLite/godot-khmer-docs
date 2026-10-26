@@ -1,0 +1,2335 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_navigationserver3d.rst:11
+msgid "NavigationServer3D"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:13
+msgid "**Experimental:** This class may be changed or removed in future versions."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:15
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:17
+msgid "A server interface for low-level 3D navigation access."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:24
+msgid "NavigationServer3D is the server that handles navigation maps, regions and agents. It does not handle A\\* navigation from :ref:`AStar3D<class_AStar3D>`."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:26
+msgid "Maps are divided into regions, which are composed of navigation meshes. Together, they define the navigable areas in the 3D world."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:28
+msgid "\\ **Note:** Most **NavigationServer3D** changes take effect after the next physics frame and not immediately. This includes all changes made to maps, regions or agents by navigation-related nodes in the scene tree or made through scripts."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:30
+msgid "For two regions to be connected to each other, they must share a similar edge. An edge is considered connected to another if both of its two vertices are at a distance less than ``edge_connection_margin`` to the respective other edge's vertex."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:32
+msgid "You may assign navigation layers to regions with :ref:`region_set_navigation_layers()<class_NavigationServer3D_method_region_set_navigation_layers>`, which then can be checked upon when requesting a path with :ref:`map_get_path()<class_NavigationServer3D_method_map_get_path>`. This can be used to allow or deny certain areas for some objects."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:34
+msgid "To use the collision avoidance system, you may use agents. You can set an agent's target velocity, then the servers will emit a callback with a modified velocity."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:36
+msgid "\\ **Note:** The collision avoidance system ignores regions. Using the modified velocity directly may move an agent outside of the traversable area. This is a limitation of the collision avoidance system, any more complex situation may require the use of the physics engine."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:38
+msgid "This server keeps tracks of any call and executes them during the sync phase. This means that you can request any change to the map, using any thread, without worrying."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:43
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:45
+msgid ":doc:`Using NavigationServer <../tutorials/navigation/navigation_using_navigationservers>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:47
+msgid "`3D Navigation Demo <https://godotengine.org/asset-library/asset/2743>`__"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:52
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:58
+#: ../../classes/class_navigationserver3d.rst:70
+#: ../../classes/class_navigationserver3d.rst:146
+#: ../../classes/class_navigationserver3d.rst:156
+#: ../../classes/class_navigationserver3d.rst:186
+#: ../../classes/class_navigationserver3d.rst:200
+#: ../../classes/class_navigationserver3d.rst:248
+#: ../../classes/class_navigationserver3d.rst:256
+#: ../../classes/class_navigationserver3d.rst:296
+#: ../../classes/class_navigationserver3d.rst:318
+#: ../../classes/class_navigationserver3d.rst:362
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:58
+msgid ":ref:`agent_create<class_NavigationServer3D_method_agent_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:60
+#: ../../classes/class_navigationserver3d.rst:78
+#: ../../classes/class_navigationserver3d.rst:88
+#: ../../classes/class_navigationserver3d.rst:92
+#: ../../classes/class_navigationserver3d.rst:94
+#: ../../classes/class_navigationserver3d.rst:138
+#: ../../classes/class_navigationserver3d.rst:144
+#: ../../classes/class_navigationserver3d.rst:148
+#: ../../classes/class_navigationserver3d.rst:166
+#: ../../classes/class_navigationserver3d.rst:224
+#: ../../classes/class_navigationserver3d.rst:226
+#: ../../classes/class_navigationserver3d.rst:228
+#: ../../classes/class_navigationserver3d.rst:250
+#: ../../classes/class_navigationserver3d.rst:258
+#: ../../classes/class_navigationserver3d.rst:264
+#: ../../classes/class_navigationserver3d.rst:312
+#: ../../classes/class_navigationserver3d.rst:330
+#: ../../classes/class_navigationserver3d.rst:332
+#: ../../classes/class_navigationserver3d.rst:334
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:60
+msgid ":ref:`agent_get_avoidance_enabled<class_NavigationServer3D_method_agent_get_avoidance_enabled>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:62
+#: ../../classes/class_navigationserver3d.rst:64
+#: ../../classes/class_navigationserver3d.rst:72
+#: ../../classes/class_navigationserver3d.rst:142
+#: ../../classes/class_navigationserver3d.rst:154
+#: ../../classes/class_navigationserver3d.rst:158
+#: ../../classes/class_navigationserver3d.rst:160
+#: ../../classes/class_navigationserver3d.rst:206
+#: ../../classes/class_navigationserver3d.rst:252
+#: ../../classes/class_navigationserver3d.rst:310
+#: ../../classes/class_navigationserver3d.rst:316
+#: ../../classes/class_navigationserver3d.rst:320
+#: ../../classes/class_navigationserver3d.rst:322
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:62
+msgid ":ref:`agent_get_avoidance_layers<class_NavigationServer3D_method_agent_get_avoidance_layers>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:64
+msgid ":ref:`agent_get_avoidance_mask<class_NavigationServer3D_method_agent_get_avoidance_mask>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:66
+#: ../../classes/class_navigationserver3d.rst:68
+#: ../../classes/class_navigationserver3d.rst:74
+#: ../../classes/class_navigationserver3d.rst:76
+#: ../../classes/class_navigationserver3d.rst:82
+#: ../../classes/class_navigationserver3d.rst:84
+#: ../../classes/class_navigationserver3d.rst:86
+#: ../../classes/class_navigationserver3d.rst:152
+#: ../../classes/class_navigationserver3d.rst:164
+#: ../../classes/class_navigationserver3d.rst:192
+#: ../../classes/class_navigationserver3d.rst:194
+#: ../../classes/class_navigationserver3d.rst:204
+#: ../../classes/class_navigationserver3d.rst:208
+#: ../../classes/class_navigationserver3d.rst:212
+#: ../../classes/class_navigationserver3d.rst:254
+#: ../../classes/class_navigationserver3d.rst:262
+#: ../../classes/class_navigationserver3d.rst:314
+#: ../../classes/class_navigationserver3d.rst:328
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:66
+msgid ":ref:`agent_get_avoidance_priority<class_NavigationServer3D_method_agent_get_avoidance_priority>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:68
+msgid ":ref:`agent_get_height<class_NavigationServer3D_method_agent_get_height>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:70
+msgid ":ref:`agent_get_map<class_NavigationServer3D_method_agent_get_map>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:72
+msgid ":ref:`agent_get_max_neighbors<class_NavigationServer3D_method_agent_get_max_neighbors>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:74
+msgid ":ref:`agent_get_max_speed<class_NavigationServer3D_method_agent_get_max_speed>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:76
+msgid ":ref:`agent_get_neighbor_distance<class_NavigationServer3D_method_agent_get_neighbor_distance>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:78
+msgid ":ref:`agent_get_paused<class_NavigationServer3D_method_agent_get_paused>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:80
+#: ../../classes/class_navigationserver3d.rst:90
+#: ../../classes/class_navigationserver3d.rst:150
+#: ../../classes/class_navigationserver3d.rst:162
+#: ../../classes/class_navigationserver3d.rst:196
+#: ../../classes/class_navigationserver3d.rst:198
+#: ../../classes/class_navigationserver3d.rst:202
+#: ../../classes/class_navigationserver3d.rst:218
+#: ../../classes/class_navigationserver3d.rst:222
+#: ../../classes/class_navigationserver3d.rst:260
+#: ../../classes/class_navigationserver3d.rst:266
+#: ../../classes/class_navigationserver3d.rst:300
+#: ../../classes/class_navigationserver3d.rst:302
+#: ../../classes/class_navigationserver3d.rst:304
+#: ../../classes/class_navigationserver3d.rst:306
+#: ../../classes/class_navigationserver3d.rst:308
+#: ../../classes/class_navigationserver3d.rst:324
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:80
+msgid ":ref:`agent_get_position<class_NavigationServer3D_method_agent_get_position>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:82
+msgid ":ref:`agent_get_radius<class_NavigationServer3D_method_agent_get_radius>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:84
+msgid ":ref:`agent_get_time_horizon_agents<class_NavigationServer3D_method_agent_get_time_horizon_agents>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:86
+msgid ":ref:`agent_get_time_horizon_obstacles<class_NavigationServer3D_method_agent_get_time_horizon_obstacles>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:88
+msgid ":ref:`agent_get_use_3d_avoidance<class_NavigationServer3D_method_agent_get_use_3d_avoidance>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:90
+msgid ":ref:`agent_get_velocity<class_NavigationServer3D_method_agent_get_velocity>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:92
+msgid ":ref:`agent_has_avoidance_callback<class_NavigationServer3D_method_agent_has_avoidance_callback>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:94
+msgid ":ref:`agent_is_map_changed<class_NavigationServer3D_method_agent_is_map_changed>`\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:96
+#: ../../classes/class_navigationserver3d.rst:98
+#: ../../classes/class_navigationserver3d.rst:100
+#: ../../classes/class_navigationserver3d.rst:102
+#: ../../classes/class_navigationserver3d.rst:104
+#: ../../classes/class_navigationserver3d.rst:106
+#: ../../classes/class_navigationserver3d.rst:108
+#: ../../classes/class_navigationserver3d.rst:110
+#: ../../classes/class_navigationserver3d.rst:112
+#: ../../classes/class_navigationserver3d.rst:114
+#: ../../classes/class_navigationserver3d.rst:116
+#: ../../classes/class_navigationserver3d.rst:118
+#: ../../classes/class_navigationserver3d.rst:120
+#: ../../classes/class_navigationserver3d.rst:122
+#: ../../classes/class_navigationserver3d.rst:124
+#: ../../classes/class_navigationserver3d.rst:126
+#: ../../classes/class_navigationserver3d.rst:128
+#: ../../classes/class_navigationserver3d.rst:130
+#: ../../classes/class_navigationserver3d.rst:132
+#: ../../classes/class_navigationserver3d.rst:134
+#: ../../classes/class_navigationserver3d.rst:136
+#: ../../classes/class_navigationserver3d.rst:168
+#: ../../classes/class_navigationserver3d.rst:170
+#: ../../classes/class_navigationserver3d.rst:172
+#: ../../classes/class_navigationserver3d.rst:174
+#: ../../classes/class_navigationserver3d.rst:176
+#: ../../classes/class_navigationserver3d.rst:178
+#: ../../classes/class_navigationserver3d.rst:180
+#: ../../classes/class_navigationserver3d.rst:182
+#: ../../classes/class_navigationserver3d.rst:184
+#: ../../classes/class_navigationserver3d.rst:188
+#: ../../classes/class_navigationserver3d.rst:230
+#: ../../classes/class_navigationserver3d.rst:232
+#: ../../classes/class_navigationserver3d.rst:234
+#: ../../classes/class_navigationserver3d.rst:236
+#: ../../classes/class_navigationserver3d.rst:238
+#: ../../classes/class_navigationserver3d.rst:240
+#: ../../classes/class_navigationserver3d.rst:242
+#: ../../classes/class_navigationserver3d.rst:244
+#: ../../classes/class_navigationserver3d.rst:246
+#: ../../classes/class_navigationserver3d.rst:270
+#: ../../classes/class_navigationserver3d.rst:272
+#: ../../classes/class_navigationserver3d.rst:274
+#: ../../classes/class_navigationserver3d.rst:276
+#: ../../classes/class_navigationserver3d.rst:278
+#: ../../classes/class_navigationserver3d.rst:280
+#: ../../classes/class_navigationserver3d.rst:282
+#: ../../classes/class_navigationserver3d.rst:284
+#: ../../classes/class_navigationserver3d.rst:286
+#: ../../classes/class_navigationserver3d.rst:288
+#: ../../classes/class_navigationserver3d.rst:290
+#: ../../classes/class_navigationserver3d.rst:292
+#: ../../classes/class_navigationserver3d.rst:294
+#: ../../classes/class_navigationserver3d.rst:336
+#: ../../classes/class_navigationserver3d.rst:338
+#: ../../classes/class_navigationserver3d.rst:340
+#: ../../classes/class_navigationserver3d.rst:342
+#: ../../classes/class_navigationserver3d.rst:344
+#: ../../classes/class_navigationserver3d.rst:346
+#: ../../classes/class_navigationserver3d.rst:348
+#: ../../classes/class_navigationserver3d.rst:350
+#: ../../classes/class_navigationserver3d.rst:352
+#: ../../classes/class_navigationserver3d.rst:354
+#: ../../classes/class_navigationserver3d.rst:356
+#: ../../classes/class_navigationserver3d.rst:358
+#: ../../classes/class_navigationserver3d.rst:364
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:96
+msgid ":ref:`agent_set_avoidance_callback<class_NavigationServer3D_method_agent_set_avoidance_callback>`\\ (\\ agent\\: :ref:`RID<class_RID>`, callback\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:98
+msgid ":ref:`agent_set_avoidance_enabled<class_NavigationServer3D_method_agent_set_avoidance_enabled>`\\ (\\ agent\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:100
+msgid ":ref:`agent_set_avoidance_layers<class_NavigationServer3D_method_agent_set_avoidance_layers>`\\ (\\ agent\\: :ref:`RID<class_RID>`, layers\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:102
+msgid ":ref:`agent_set_avoidance_mask<class_NavigationServer3D_method_agent_set_avoidance_mask>`\\ (\\ agent\\: :ref:`RID<class_RID>`, mask\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:104
+msgid ":ref:`agent_set_avoidance_priority<class_NavigationServer3D_method_agent_set_avoidance_priority>`\\ (\\ agent\\: :ref:`RID<class_RID>`, priority\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:106
+msgid ":ref:`agent_set_height<class_NavigationServer3D_method_agent_set_height>`\\ (\\ agent\\: :ref:`RID<class_RID>`, height\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:108
+msgid ":ref:`agent_set_map<class_NavigationServer3D_method_agent_set_map>`\\ (\\ agent\\: :ref:`RID<class_RID>`, map\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:110
+msgid ":ref:`agent_set_max_neighbors<class_NavigationServer3D_method_agent_set_max_neighbors>`\\ (\\ agent\\: :ref:`RID<class_RID>`, count\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:112
+msgid ":ref:`agent_set_max_speed<class_NavigationServer3D_method_agent_set_max_speed>`\\ (\\ agent\\: :ref:`RID<class_RID>`, max_speed\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:114
+msgid ":ref:`agent_set_neighbor_distance<class_NavigationServer3D_method_agent_set_neighbor_distance>`\\ (\\ agent\\: :ref:`RID<class_RID>`, distance\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:116
+msgid ":ref:`agent_set_paused<class_NavigationServer3D_method_agent_set_paused>`\\ (\\ agent\\: :ref:`RID<class_RID>`, paused\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:118
+msgid ":ref:`agent_set_position<class_NavigationServer3D_method_agent_set_position>`\\ (\\ agent\\: :ref:`RID<class_RID>`, position\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:120
+msgid ":ref:`agent_set_radius<class_NavigationServer3D_method_agent_set_radius>`\\ (\\ agent\\: :ref:`RID<class_RID>`, radius\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:122
+msgid ":ref:`agent_set_time_horizon_agents<class_NavigationServer3D_method_agent_set_time_horizon_agents>`\\ (\\ agent\\: :ref:`RID<class_RID>`, time_horizon\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:124
+msgid ":ref:`agent_set_time_horizon_obstacles<class_NavigationServer3D_method_agent_set_time_horizon_obstacles>`\\ (\\ agent\\: :ref:`RID<class_RID>`, time_horizon\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:126
+msgid ":ref:`agent_set_use_3d_avoidance<class_NavigationServer3D_method_agent_set_use_3d_avoidance>`\\ (\\ agent\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:128
+msgid ":ref:`agent_set_velocity<class_NavigationServer3D_method_agent_set_velocity>`\\ (\\ agent\\: :ref:`RID<class_RID>`, velocity\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:130
+msgid ":ref:`agent_set_velocity_forced<class_NavigationServer3D_method_agent_set_velocity_forced>`\\ (\\ agent\\: :ref:`RID<class_RID>`, velocity\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:132
+msgid ":ref:`bake_from_source_geometry_data<class_NavigationServer3D_method_bake_from_source_geometry_data>`\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, source_geometry_data\\: :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:134
+msgid ":ref:`bake_from_source_geometry_data_async<class_NavigationServer3D_method_bake_from_source_geometry_data_async>`\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, source_geometry_data\\: :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:136
+msgid ":ref:`free_rid<class_NavigationServer3D_method_free_rid>`\\ (\\ rid\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:138
+msgid ":ref:`get_debug_enabled<class_NavigationServer3D_method_get_debug_enabled>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:140
+#: ../../classes/class_navigationserver3d.rst:190
+#: ../../classes/class_navigationserver3d.rst:210
+#: ../../classes/class_navigationserver3d.rst:214
+#: ../../classes/class_navigationserver3d.rst:220
+msgid ":ref:`Array<class_Array>`\\[:ref:`RID<class_RID>`\\]"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:140
+msgid ":ref:`get_maps<class_NavigationServer3D_method_get_maps>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:142
+msgid ":ref:`get_process_info<class_NavigationServer3D_method_get_process_info>`\\ (\\ process_info\\: :ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:144
+msgid ":ref:`is_baking_navigation_mesh<class_NavigationServer3D_method_is_baking_navigation_mesh>`\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:146
+msgid ":ref:`link_create<class_NavigationServer3D_method_link_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:148
+msgid ":ref:`link_get_enabled<class_NavigationServer3D_method_link_get_enabled>`\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:150
+msgid ":ref:`link_get_end_position<class_NavigationServer3D_method_link_get_end_position>`\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:152
+msgid ":ref:`link_get_enter_cost<class_NavigationServer3D_method_link_get_enter_cost>`\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:154
+msgid ":ref:`link_get_iteration_id<class_NavigationServer3D_method_link_get_iteration_id>`\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:156
+msgid ":ref:`link_get_map<class_NavigationServer3D_method_link_get_map>`\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:158
+msgid ":ref:`link_get_navigation_layers<class_NavigationServer3D_method_link_get_navigation_layers>`\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:160
+msgid ":ref:`link_get_owner_id<class_NavigationServer3D_method_link_get_owner_id>`\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:162
+msgid ":ref:`link_get_start_position<class_NavigationServer3D_method_link_get_start_position>`\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:164
+msgid ":ref:`link_get_travel_cost<class_NavigationServer3D_method_link_get_travel_cost>`\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:166
+msgid ":ref:`link_is_bidirectional<class_NavigationServer3D_method_link_is_bidirectional>`\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:168
+msgid ":ref:`link_set_bidirectional<class_NavigationServer3D_method_link_set_bidirectional>`\\ (\\ link\\: :ref:`RID<class_RID>`, bidirectional\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:170
+msgid ":ref:`link_set_enabled<class_NavigationServer3D_method_link_set_enabled>`\\ (\\ link\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:172
+msgid ":ref:`link_set_end_position<class_NavigationServer3D_method_link_set_end_position>`\\ (\\ link\\: :ref:`RID<class_RID>`, position\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:174
+msgid ":ref:`link_set_enter_cost<class_NavigationServer3D_method_link_set_enter_cost>`\\ (\\ link\\: :ref:`RID<class_RID>`, enter_cost\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:176
+msgid ":ref:`link_set_map<class_NavigationServer3D_method_link_set_map>`\\ (\\ link\\: :ref:`RID<class_RID>`, map\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:178
+msgid ":ref:`link_set_navigation_layers<class_NavigationServer3D_method_link_set_navigation_layers>`\\ (\\ link\\: :ref:`RID<class_RID>`, navigation_layers\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:180
+msgid ":ref:`link_set_owner_id<class_NavigationServer3D_method_link_set_owner_id>`\\ (\\ link\\: :ref:`RID<class_RID>`, owner_id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:182
+msgid ":ref:`link_set_start_position<class_NavigationServer3D_method_link_set_start_position>`\\ (\\ link\\: :ref:`RID<class_RID>`, position\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:184
+msgid ":ref:`link_set_travel_cost<class_NavigationServer3D_method_link_set_travel_cost>`\\ (\\ link\\: :ref:`RID<class_RID>`, travel_cost\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:186
+msgid ":ref:`map_create<class_NavigationServer3D_method_map_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:188
+msgid ":ref:`map_force_update<class_NavigationServer3D_method_map_force_update>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:190
+msgid ":ref:`map_get_agents<class_NavigationServer3D_method_map_get_agents>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:192
+msgid ":ref:`map_get_cell_height<class_NavigationServer3D_method_map_get_cell_height>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:194
+msgid ":ref:`map_get_cell_size<class_NavigationServer3D_method_map_get_cell_size>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:196
+msgid ":ref:`map_get_closest_point<class_NavigationServer3D_method_map_get_closest_point>`\\ (\\ map\\: :ref:`RID<class_RID>`, to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:198
+msgid ":ref:`map_get_closest_point_normal<class_NavigationServer3D_method_map_get_closest_point_normal>`\\ (\\ map\\: :ref:`RID<class_RID>`, to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:200
+msgid ":ref:`map_get_closest_point_owner<class_NavigationServer3D_method_map_get_closest_point_owner>`\\ (\\ map\\: :ref:`RID<class_RID>`, to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:202
+msgid ":ref:`map_get_closest_point_to_segment<class_NavigationServer3D_method_map_get_closest_point_to_segment>`\\ (\\ map\\: :ref:`RID<class_RID>`, start\\: :ref:`Vector3<class_Vector3>`, end\\: :ref:`Vector3<class_Vector3>`, use_collision\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:204
+msgid ":ref:`map_get_edge_connection_margin<class_NavigationServer3D_method_map_get_edge_connection_margin>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:206
+msgid ":ref:`map_get_iteration_id<class_NavigationServer3D_method_map_get_iteration_id>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:208
+msgid ":ref:`map_get_link_connection_radius<class_NavigationServer3D_method_map_get_link_connection_radius>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:210
+msgid ":ref:`map_get_links<class_NavigationServer3D_method_map_get_links>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:212
+msgid ":ref:`map_get_merge_rasterizer_cell_scale<class_NavigationServer3D_method_map_get_merge_rasterizer_cell_scale>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:214
+msgid ":ref:`map_get_obstacles<class_NavigationServer3D_method_map_get_obstacles>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:216
+#: ../../classes/class_navigationserver3d.rst:268
+#: ../../classes/class_navigationserver3d.rst:360
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:216
+msgid ":ref:`map_get_path<class_NavigationServer3D_method_map_get_path>`\\ (\\ map\\: :ref:`RID<class_RID>`, origin\\: :ref:`Vector3<class_Vector3>`, destination\\: :ref:`Vector3<class_Vector3>`, optimize\\: :ref:`bool<class_bool>`, navigation_layers\\: :ref:`int<class_int>` = 1\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:218
+msgid ":ref:`map_get_random_point<class_NavigationServer3D_method_map_get_random_point>`\\ (\\ map\\: :ref:`RID<class_RID>`, navigation_layers\\: :ref:`int<class_int>`, uniformly\\: :ref:`bool<class_bool>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:220
+msgid ":ref:`map_get_regions<class_NavigationServer3D_method_map_get_regions>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:222
+msgid ":ref:`map_get_up<class_NavigationServer3D_method_map_get_up>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:224
+msgid ":ref:`map_get_use_async_iterations<class_NavigationServer3D_method_map_get_use_async_iterations>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:226
+msgid ":ref:`map_get_use_edge_connections<class_NavigationServer3D_method_map_get_use_edge_connections>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:228
+msgid ":ref:`map_is_active<class_NavigationServer3D_method_map_is_active>`\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:230
+msgid ":ref:`map_set_active<class_NavigationServer3D_method_map_set_active>`\\ (\\ map\\: :ref:`RID<class_RID>`, active\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:232
+msgid ":ref:`map_set_cell_height<class_NavigationServer3D_method_map_set_cell_height>`\\ (\\ map\\: :ref:`RID<class_RID>`, cell_height\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:234
+msgid ":ref:`map_set_cell_size<class_NavigationServer3D_method_map_set_cell_size>`\\ (\\ map\\: :ref:`RID<class_RID>`, cell_size\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:236
+msgid ":ref:`map_set_edge_connection_margin<class_NavigationServer3D_method_map_set_edge_connection_margin>`\\ (\\ map\\: :ref:`RID<class_RID>`, margin\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:238
+msgid ":ref:`map_set_link_connection_radius<class_NavigationServer3D_method_map_set_link_connection_radius>`\\ (\\ map\\: :ref:`RID<class_RID>`, radius\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:240
+msgid ":ref:`map_set_merge_rasterizer_cell_scale<class_NavigationServer3D_method_map_set_merge_rasterizer_cell_scale>`\\ (\\ map\\: :ref:`RID<class_RID>`, scale\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:242
+msgid ":ref:`map_set_up<class_NavigationServer3D_method_map_set_up>`\\ (\\ map\\: :ref:`RID<class_RID>`, up\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:244
+msgid ":ref:`map_set_use_async_iterations<class_NavigationServer3D_method_map_set_use_async_iterations>`\\ (\\ map\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:246
+msgid ":ref:`map_set_use_edge_connections<class_NavigationServer3D_method_map_set_use_edge_connections>`\\ (\\ map\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:248
+msgid ":ref:`obstacle_create<class_NavigationServer3D_method_obstacle_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:250
+msgid ":ref:`obstacle_get_avoidance_enabled<class_NavigationServer3D_method_obstacle_get_avoidance_enabled>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:252
+msgid ":ref:`obstacle_get_avoidance_layers<class_NavigationServer3D_method_obstacle_get_avoidance_layers>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:254
+msgid ":ref:`obstacle_get_height<class_NavigationServer3D_method_obstacle_get_height>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:256
+msgid ":ref:`obstacle_get_map<class_NavigationServer3D_method_obstacle_get_map>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:258
+msgid ":ref:`obstacle_get_paused<class_NavigationServer3D_method_obstacle_get_paused>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:260
+msgid ":ref:`obstacle_get_position<class_NavigationServer3D_method_obstacle_get_position>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:262
+msgid ":ref:`obstacle_get_radius<class_NavigationServer3D_method_obstacle_get_radius>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:264
+msgid ":ref:`obstacle_get_use_3d_avoidance<class_NavigationServer3D_method_obstacle_get_use_3d_avoidance>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:266
+msgid ":ref:`obstacle_get_velocity<class_NavigationServer3D_method_obstacle_get_velocity>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:268
+msgid ":ref:`obstacle_get_vertices<class_NavigationServer3D_method_obstacle_get_vertices>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:270
+msgid ":ref:`obstacle_set_avoidance_enabled<class_NavigationServer3D_method_obstacle_set_avoidance_enabled>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:272
+msgid ":ref:`obstacle_set_avoidance_layers<class_NavigationServer3D_method_obstacle_set_avoidance_layers>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`, layers\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:274
+msgid ":ref:`obstacle_set_height<class_NavigationServer3D_method_obstacle_set_height>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`, height\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:276
+msgid ":ref:`obstacle_set_map<class_NavigationServer3D_method_obstacle_set_map>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`, map\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:278
+msgid ":ref:`obstacle_set_paused<class_NavigationServer3D_method_obstacle_set_paused>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`, paused\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:280
+msgid ":ref:`obstacle_set_position<class_NavigationServer3D_method_obstacle_set_position>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`, position\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:282
+msgid ":ref:`obstacle_set_radius<class_NavigationServer3D_method_obstacle_set_radius>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`, radius\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:284
+msgid ":ref:`obstacle_set_use_3d_avoidance<class_NavigationServer3D_method_obstacle_set_use_3d_avoidance>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:286
+msgid ":ref:`obstacle_set_velocity<class_NavigationServer3D_method_obstacle_set_velocity>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`, velocity\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:288
+msgid ":ref:`obstacle_set_vertices<class_NavigationServer3D_method_obstacle_set_vertices>`\\ (\\ obstacle\\: :ref:`RID<class_RID>`, vertices\\: :ref:`PackedVector3Array<class_PackedVector3Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:290
+msgid ":ref:`parse_source_geometry_data<class_NavigationServer3D_method_parse_source_geometry_data>`\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, source_geometry_data\\: :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>`, root_node\\: :ref:`Node<class_Node>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:292
+msgid ":ref:`query_path<class_NavigationServer3D_method_query_path>`\\ (\\ parameters\\: :ref:`NavigationPathQueryParameters3D<class_NavigationPathQueryParameters3D>`, result\\: :ref:`NavigationPathQueryResult3D<class_NavigationPathQueryResult3D>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:294
+msgid ":ref:`region_bake_navigation_mesh<class_NavigationServer3D_method_region_bake_navigation_mesh>`\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, root_node\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:296
+msgid ":ref:`region_create<class_NavigationServer3D_method_region_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:298
+msgid ":ref:`AABB<class_AABB>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:298
+msgid ":ref:`region_get_bounds<class_NavigationServer3D_method_region_get_bounds>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:300
+msgid ":ref:`region_get_closest_point<class_NavigationServer3D_method_region_get_closest_point>`\\ (\\ region\\: :ref:`RID<class_RID>`, to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:302
+msgid ":ref:`region_get_closest_point_normal<class_NavigationServer3D_method_region_get_closest_point_normal>`\\ (\\ region\\: :ref:`RID<class_RID>`, to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:304
+msgid ":ref:`region_get_closest_point_to_segment<class_NavigationServer3D_method_region_get_closest_point_to_segment>`\\ (\\ region\\: :ref:`RID<class_RID>`, start\\: :ref:`Vector3<class_Vector3>`, end\\: :ref:`Vector3<class_Vector3>`, use_collision\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:306
+msgid ":ref:`region_get_connection_pathway_end<class_NavigationServer3D_method_region_get_connection_pathway_end>`\\ (\\ region\\: :ref:`RID<class_RID>`, connection\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:308
+msgid ":ref:`region_get_connection_pathway_start<class_NavigationServer3D_method_region_get_connection_pathway_start>`\\ (\\ region\\: :ref:`RID<class_RID>`, connection\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:310
+msgid ":ref:`region_get_connections_count<class_NavigationServer3D_method_region_get_connections_count>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:312
+msgid ":ref:`region_get_enabled<class_NavigationServer3D_method_region_get_enabled>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:314
+msgid ":ref:`region_get_enter_cost<class_NavigationServer3D_method_region_get_enter_cost>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:316
+msgid ":ref:`region_get_iteration_id<class_NavigationServer3D_method_region_get_iteration_id>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:318
+msgid ":ref:`region_get_map<class_NavigationServer3D_method_region_get_map>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:320
+msgid ":ref:`region_get_navigation_layers<class_NavigationServer3D_method_region_get_navigation_layers>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:322
+msgid ":ref:`region_get_owner_id<class_NavigationServer3D_method_region_get_owner_id>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:324
+msgid ":ref:`region_get_random_point<class_NavigationServer3D_method_region_get_random_point>`\\ (\\ region\\: :ref:`RID<class_RID>`, navigation_layers\\: :ref:`int<class_int>`, uniformly\\: :ref:`bool<class_bool>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:326
+msgid ":ref:`Transform3D<class_Transform3D>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:326
+msgid ":ref:`region_get_transform<class_NavigationServer3D_method_region_get_transform>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:328
+msgid ":ref:`region_get_travel_cost<class_NavigationServer3D_method_region_get_travel_cost>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:330
+msgid ":ref:`region_get_use_async_iterations<class_NavigationServer3D_method_region_get_use_async_iterations>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:332
+msgid ":ref:`region_get_use_edge_connections<class_NavigationServer3D_method_region_get_use_edge_connections>`\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:334
+msgid ":ref:`region_owns_point<class_NavigationServer3D_method_region_owns_point>`\\ (\\ region\\: :ref:`RID<class_RID>`, point\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:336
+msgid ":ref:`region_set_enabled<class_NavigationServer3D_method_region_set_enabled>`\\ (\\ region\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:338
+msgid ":ref:`region_set_enter_cost<class_NavigationServer3D_method_region_set_enter_cost>`\\ (\\ region\\: :ref:`RID<class_RID>`, enter_cost\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:340
+msgid ":ref:`region_set_map<class_NavigationServer3D_method_region_set_map>`\\ (\\ region\\: :ref:`RID<class_RID>`, map\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:342
+msgid ":ref:`region_set_navigation_layers<class_NavigationServer3D_method_region_set_navigation_layers>`\\ (\\ region\\: :ref:`RID<class_RID>`, navigation_layers\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:344
+msgid ":ref:`region_set_navigation_mesh<class_NavigationServer3D_method_region_set_navigation_mesh>`\\ (\\ region\\: :ref:`RID<class_RID>`, navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:346
+msgid ":ref:`region_set_owner_id<class_NavigationServer3D_method_region_set_owner_id>`\\ (\\ region\\: :ref:`RID<class_RID>`, owner_id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:348
+msgid ":ref:`region_set_transform<class_NavigationServer3D_method_region_set_transform>`\\ (\\ region\\: :ref:`RID<class_RID>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:350
+msgid ":ref:`region_set_travel_cost<class_NavigationServer3D_method_region_set_travel_cost>`\\ (\\ region\\: :ref:`RID<class_RID>`, travel_cost\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:352
+msgid ":ref:`region_set_use_async_iterations<class_NavigationServer3D_method_region_set_use_async_iterations>`\\ (\\ region\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:354
+msgid ":ref:`region_set_use_edge_connections<class_NavigationServer3D_method_region_set_use_edge_connections>`\\ (\\ region\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:356
+msgid ":ref:`set_active<class_NavigationServer3D_method_set_active>`\\ (\\ active\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:358
+msgid ":ref:`set_debug_enabled<class_NavigationServer3D_method_set_debug_enabled>`\\ (\\ enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:360
+msgid ":ref:`simplify_path<class_NavigationServer3D_method_simplify_path>`\\ (\\ path\\: :ref:`PackedVector3Array<class_PackedVector3Array>`, epsilon\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:362
+msgid ":ref:`source_geometry_parser_create<class_NavigationServer3D_method_source_geometry_parser_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:364
+msgid ":ref:`source_geometry_parser_set_callback<class_NavigationServer3D_method_source_geometry_parser_set_callback>`\\ (\\ parser\\: :ref:`RID<class_RID>`, callback\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:374
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:380
+msgid "**avoidance_debug_changed**\\ (\\ ) :ref:`🔗<class_NavigationServer3D_signal_avoidance_debug_changed>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:382
+msgid "Emitted when avoidance debug settings are changed. Only available in debug builds."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:392
+msgid "**map_changed**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_NavigationServer3D_signal_map_changed>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:394
+msgid "Emitted when a navigation map is updated, when a region moves or is modified."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:404
+msgid "**navigation_debug_changed**\\ (\\ ) :ref:`🔗<class_NavigationServer3D_signal_navigation_debug_changed>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:406
+msgid "Emitted when navigation debug settings are changed. Only available in debug builds."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:415
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:421
+msgid "enum **ProcessInfo**: :ref:`🔗<enum_NavigationServer3D_ProcessInfo>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:427
+msgid ":ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>` **INFO_ACTIVE_MAPS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:429
+msgid "Constant to get the number of active navigation maps."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:435
+msgid ":ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>` **INFO_REGION_COUNT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:437
+msgid "Constant to get the number of active navigation regions."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:443
+msgid ":ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>` **INFO_AGENT_COUNT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:445
+msgid "Constant to get the number of active navigation agents processing avoidance."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:451
+msgid ":ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>` **INFO_LINK_COUNT** = ``3``"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:453
+msgid "Constant to get the number of active navigation links."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:459
+msgid ":ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>` **INFO_POLYGON_COUNT** = ``4``"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:461
+msgid "Constant to get the number of navigation mesh polygons."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:467
+msgid ":ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>` **INFO_EDGE_COUNT** = ``5``"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:469
+msgid "Constant to get the number of navigation mesh polygon edges."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:475
+msgid ":ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>` **INFO_EDGE_MERGE_COUNT** = ``6``"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:477
+msgid "Constant to get the number of navigation mesh polygon edges that were merged due to edge key overlap."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:483
+msgid ":ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>` **INFO_EDGE_CONNECTION_COUNT** = ``7``"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:485
+msgid "Constant to get the number of navigation mesh polygon edges that are considered connected by edge proximity."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:491
+msgid ":ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>` **INFO_EDGE_FREE_COUNT** = ``8``"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:493
+msgid "Constant to get the number of navigation mesh polygon edges that could not be merged but may be still connected by edge proximity or with links."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:499
+msgid ":ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>` **INFO_OBSTACLE_COUNT** = ``9``"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:501
+msgid "Constant to get the number of active navigation obstacles."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:510
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:516
+msgid ":ref:`RID<class_RID>` **agent_create**\\ (\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_create>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:518
+msgid "Creates the agent."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:528
+msgid ":ref:`bool<class_bool>` **agent_get_avoidance_enabled**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_avoidance_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:530
+msgid "Returns ``true`` if the provided ``agent`` has avoidance enabled."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:540
+msgid ":ref:`int<class_int>` **agent_get_avoidance_layers**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_avoidance_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:542
+msgid "Returns the ``avoidance_layers`` bitmask of the specified ``agent``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:552
+msgid ":ref:`int<class_int>` **agent_get_avoidance_mask**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_avoidance_mask>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:554
+msgid "Returns the ``avoidance_mask`` bitmask of the specified ``agent``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:564
+msgid ":ref:`float<class_float>` **agent_get_avoidance_priority**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_avoidance_priority>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:566
+msgid "Returns the ``avoidance_priority`` of the specified ``agent``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:576
+msgid ":ref:`float<class_float>` **agent_get_height**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_height>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:578
+msgid "Returns the ``height`` of the specified ``agent``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:588
+msgid ":ref:`RID<class_RID>` **agent_get_map**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:590
+msgid "Returns the navigation map :ref:`RID<class_RID>` the requested ``agent`` is currently assigned to."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:600
+msgid ":ref:`int<class_int>` **agent_get_max_neighbors**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_max_neighbors>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:602
+msgid "Returns the maximum number of other agents the specified ``agent`` takes into account in the navigation."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:612
+msgid ":ref:`float<class_float>` **agent_get_max_speed**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_max_speed>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:614
+msgid "Returns the maximum speed of the specified ``agent``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:624
+msgid ":ref:`float<class_float>` **agent_get_neighbor_distance**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_neighbor_distance>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:626
+msgid "Returns the maximum distance to other agents the specified ``agent`` takes into account in the navigation."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:636
+msgid ":ref:`bool<class_bool>` **agent_get_paused**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_paused>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:638
+msgid "Returns ``true`` if the specified ``agent`` is paused."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:648
+msgid ":ref:`Vector3<class_Vector3>` **agent_get_position**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_position>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:650
+msgid "Returns the position of the specified ``agent`` in world space."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:660
+msgid ":ref:`float<class_float>` **agent_get_radius**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_radius>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:662
+msgid "Returns the radius of the specified ``agent``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:672
+msgid ":ref:`float<class_float>` **agent_get_time_horizon_agents**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_time_horizon_agents>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:674
+msgid "Returns the minimal amount of time for which the specified ``agent``'s velocities that are computed by the simulation are safe with respect to other agents."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:684
+msgid ":ref:`float<class_float>` **agent_get_time_horizon_obstacles**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_time_horizon_obstacles>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:686
+msgid "Returns the minimal amount of time for which the specified ``agent``'s velocities that are computed by the simulation are safe with respect to static avoidance obstacles."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:696
+msgid ":ref:`bool<class_bool>` **agent_get_use_3d_avoidance**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_use_3d_avoidance>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:698
+msgid "Returns ``true`` if the provided ``agent`` uses avoidance in 3D space Vector3(x,y,z) instead of horizontal 2D Vector2(x,y) / Vector3(x,0.0,z)."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:708
+msgid ":ref:`Vector3<class_Vector3>` **agent_get_velocity**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_get_velocity>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:710
+msgid "Returns the velocity of the specified ``agent``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:720
+msgid ":ref:`bool<class_bool>` **agent_has_avoidance_callback**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_has_avoidance_callback>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:722
+msgid "Return ``true`` if the specified ``agent`` has an avoidance callback."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:732
+msgid ":ref:`bool<class_bool>` **agent_is_map_changed**\\ (\\ agent\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_agent_is_map_changed>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:734
+msgid "Returns ``true`` if the map got changed the previous frame."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:744
+msgid "|void| **agent_set_avoidance_callback**\\ (\\ agent\\: :ref:`RID<class_RID>`, callback\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_avoidance_callback>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:746
+msgid "Sets the callback :ref:`Callable<class_Callable>` that gets called after each avoidance processing step for the ``agent``. The calculated ``safe_velocity`` will be dispatched with a signal to the object just before the physics calculations."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:748
+msgid "\\ **Note:** Created callbacks are always processed independently of the SceneTree state as long as the agent is on a navigation map and not freed. To disable the dispatch of a callback from an agent use :ref:`agent_set_avoidance_callback()<class_NavigationServer3D_method_agent_set_avoidance_callback>` again with an empty :ref:`Callable<class_Callable>`."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:758
+msgid "|void| **agent_set_avoidance_enabled**\\ (\\ agent\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_avoidance_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:760
+msgid "If ``enabled`` is ``true``, the provided ``agent`` calculates avoidance."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:770
+msgid "|void| **agent_set_avoidance_layers**\\ (\\ agent\\: :ref:`RID<class_RID>`, layers\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_avoidance_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:772
+msgid "Set the agent's ``avoidance_layers`` bitmask."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:782
+msgid "|void| **agent_set_avoidance_mask**\\ (\\ agent\\: :ref:`RID<class_RID>`, mask\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_avoidance_mask>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:784
+msgid "Set the agent's ``avoidance_mask`` bitmask."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:794
+msgid "|void| **agent_set_avoidance_priority**\\ (\\ agent\\: :ref:`RID<class_RID>`, priority\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_avoidance_priority>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:796
+msgid "Set the agent's ``avoidance_priority`` with a ``priority`` between 0.0 (lowest priority) to 1.0 (highest priority)."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:798
+msgid "The specified ``agent`` does not adjust the velocity for other agents that would match the ``avoidance_mask`` but have a lower ``avoidance_priority``. This in turn makes the other agents with lower priority adjust their velocities even more to avoid collision with this agent."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:808
+msgid "|void| **agent_set_height**\\ (\\ agent\\: :ref:`RID<class_RID>`, height\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_height>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:810
+msgid "Updates the provided ``agent`` ``height``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:820
+msgid "|void| **agent_set_map**\\ (\\ agent\\: :ref:`RID<class_RID>`, map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:822
+msgid "Puts the agent in the map."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:832
+msgid "|void| **agent_set_max_neighbors**\\ (\\ agent\\: :ref:`RID<class_RID>`, count\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_max_neighbors>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:834
+msgid "Sets the maximum number of other agents the agent takes into account in the navigation. The larger this number, the longer the running time of the simulation. If the number is too low, the simulation will not be safe."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:844
+msgid "|void| **agent_set_max_speed**\\ (\\ agent\\: :ref:`RID<class_RID>`, max_speed\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_max_speed>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:846
+msgid "Sets the maximum speed of the agent. Must be positive."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:856
+msgid "|void| **agent_set_neighbor_distance**\\ (\\ agent\\: :ref:`RID<class_RID>`, distance\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_neighbor_distance>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:858
+msgid "Sets the maximum distance to other agents this agent takes into account in the navigation. The larger this number, the longer the running time of the simulation. If the number is too low, the simulation will not be safe."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:868
+msgid "|void| **agent_set_paused**\\ (\\ agent\\: :ref:`RID<class_RID>`, paused\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_paused>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:870
+msgid "If ``paused`` is ``true`` the specified ``agent`` will not be processed. For example, it will not calculate avoidance velocities or receive avoidance callbacks."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:880
+msgid "|void| **agent_set_position**\\ (\\ agent\\: :ref:`RID<class_RID>`, position\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_position>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:882
+msgid "Sets the position of the agent in world space."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:892
+msgid "|void| **agent_set_radius**\\ (\\ agent\\: :ref:`RID<class_RID>`, radius\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_radius>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:894
+msgid "Sets the radius of the agent."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:904
+msgid "|void| **agent_set_time_horizon_agents**\\ (\\ agent\\: :ref:`RID<class_RID>`, time_horizon\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_time_horizon_agents>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:906
+msgid "The minimal amount of time for which the agent's velocities that are computed by the simulation are safe with respect to other agents. The larger this number, the sooner this agent will respond to the presence of other agents, but the less freedom this agent has in choosing its velocities. A too high value will slow down agents movement considerably. Must be positive."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:916
+msgid "|void| **agent_set_time_horizon_obstacles**\\ (\\ agent\\: :ref:`RID<class_RID>`, time_horizon\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_time_horizon_obstacles>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:918
+msgid "The minimal amount of time for which the agent's velocities that are computed by the simulation are safe with respect to static avoidance obstacles. The larger this number, the sooner this agent will respond to the presence of static avoidance obstacles, but the less freedom this agent has in choosing its velocities. A too high value will slow down agents movement considerably. Must be positive."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:928
+msgid "|void| **agent_set_use_3d_avoidance**\\ (\\ agent\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_use_3d_avoidance>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:930
+msgid "Sets if the agent uses the 2D avoidance or the 3D avoidance while avoidance is enabled."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:932
+msgid "If ``true`` the agent calculates avoidance velocities in 3D for the xyz-axis, e.g. for games that take place in air, underwater or space. The 3D using agent only avoids other 3D avoidance using agent's. The 3D using agent only reacts to radius based avoidance obstacles. The 3D using agent ignores any vertices based obstacles. The 3D using agent only avoids other 3D using agent's."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:934
+msgid "If ``false`` the agent calculates avoidance velocities in 2D along the xz-axis ignoring the y-axis. The 2D using agent only avoids other 2D avoidance using agent's. The 2D using agent reacts to radius avoidance obstacles. The 2D using agent reacts to vertices based avoidance obstacles. The 2D using agent only avoids other 2D using agent's. 2D using agents will ignore other 2D using agents or obstacles that are below their current position or above their current position including the agents height in 2D avoidance."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:944
+msgid "|void| **agent_set_velocity**\\ (\\ agent\\: :ref:`RID<class_RID>`, velocity\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_velocity>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:946
+msgid "Sets ``velocity`` as the new wanted velocity for the specified ``agent``. The avoidance simulation will try to fulfill this velocity if possible but will modify it to avoid collision with other agent's and obstacles. When an agent is teleported to a new position use :ref:`agent_set_velocity_forced()<class_NavigationServer3D_method_agent_set_velocity_forced>` as well to reset the internal simulation velocity."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:956
+msgid "|void| **agent_set_velocity_forced**\\ (\\ agent\\: :ref:`RID<class_RID>`, velocity\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_NavigationServer3D_method_agent_set_velocity_forced>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:958
+msgid "Replaces the internal velocity in the collision avoidance simulation with ``velocity`` for the specified ``agent``. When an agent is teleported to a new position this function should be used in the same frame. If called frequently this function can get agents stuck."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:968
+msgid "|void| **bake_from_source_geometry_data**\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, source_geometry_data\\: :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ ) :ref:`🔗<class_NavigationServer3D_method_bake_from_source_geometry_data>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:970
+msgid "Bakes the provided ``navigation_mesh`` with the data from the provided ``source_geometry_data``. After the process is finished the optional ``callback`` will be called."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:980
+msgid "|void| **bake_from_source_geometry_data_async**\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, source_geometry_data\\: :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ ) :ref:`🔗<class_NavigationServer3D_method_bake_from_source_geometry_data_async>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:982
+msgid "Bakes the provided ``navigation_mesh`` with the data from the provided ``source_geometry_data`` as an async task running on a background thread. After the process is finished the optional ``callback`` will be called."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:992
+msgid "|void| **free_rid**\\ (\\ rid\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_NavigationServer3D_method_free_rid>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:994
+msgid "Destroys the given RID."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1004
+msgid ":ref:`bool<class_bool>` **get_debug_enabled**\\ (\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_get_debug_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1006
+msgid "Returns ``true`` when the NavigationServer has debug enabled."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1016
+msgid ":ref:`Array<class_Array>`\\[:ref:`RID<class_RID>`\\] **get_maps**\\ (\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_get_maps>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1018
+msgid "Returns all created navigation map :ref:`RID<class_RID>`\\ s on the NavigationServer. This returns both 2D and 3D created navigation maps as there is technically no distinction between them."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1028
+msgid ":ref:`int<class_int>` **get_process_info**\\ (\\ process_info\\: :ref:`ProcessInfo<enum_NavigationServer3D_ProcessInfo>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_get_process_info>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1030
+msgid "Returns information about the current state of the NavigationServer."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1040
+msgid ":ref:`bool<class_bool>` **is_baking_navigation_mesh**\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_is_baking_navigation_mesh>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1042
+msgid "Returns ``true`` when the provided navigation mesh is being baked on a background thread."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1052
+msgid ":ref:`RID<class_RID>` **link_create**\\ (\\ ) :ref:`🔗<class_NavigationServer3D_method_link_create>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1054
+msgid "Create a new link between two positions on a map."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1064
+msgid ":ref:`bool<class_bool>` **link_get_enabled**\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_link_get_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1066
+msgid "Returns ``true`` if the specified ``link`` is enabled."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1076
+msgid ":ref:`Vector3<class_Vector3>` **link_get_end_position**\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_link_get_end_position>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1078
+msgid "Returns the ending position of this ``link``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1088
+msgid ":ref:`float<class_float>` **link_get_enter_cost**\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_link_get_enter_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1090
+msgid "Returns the enter cost of this ``link``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1100
+msgid ":ref:`int<class_int>` **link_get_iteration_id**\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_link_get_iteration_id>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1102
+msgid "Returns the current iteration ID of the navigation link. Every time the navigation link changes and synchronizes, the iteration ID increases. An iteration ID of ``0`` means the navigation link has never synchronized."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1104
+#: ../../classes/class_navigationserver3d.rst:2102
+msgid "\\ **Note:** The iteration ID will wrap around to ``1`` after reaching its range limit."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1114
+msgid ":ref:`RID<class_RID>` **link_get_map**\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_link_get_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1116
+msgid "Returns the navigation map :ref:`RID<class_RID>` the requested ``link`` is currently assigned to."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1126
+msgid ":ref:`int<class_int>` **link_get_navigation_layers**\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_link_get_navigation_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1128
+msgid "Returns the navigation layers for this ``link``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1138
+msgid ":ref:`int<class_int>` **link_get_owner_id**\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_link_get_owner_id>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1140
+msgid "Returns the ``ObjectID`` of the object which manages this link."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1150
+msgid ":ref:`Vector3<class_Vector3>` **link_get_start_position**\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_link_get_start_position>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1152
+msgid "Returns the starting position of this ``link``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1162
+msgid ":ref:`float<class_float>` **link_get_travel_cost**\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_link_get_travel_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1164
+msgid "Returns the travel cost of this ``link``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1174
+msgid ":ref:`bool<class_bool>` **link_is_bidirectional**\\ (\\ link\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_link_is_bidirectional>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1176
+msgid "Returns whether this ``link`` can be travelled in both directions."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1186
+msgid "|void| **link_set_bidirectional**\\ (\\ link\\: :ref:`RID<class_RID>`, bidirectional\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_link_set_bidirectional>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1188
+msgid "Sets whether this ``link`` can be travelled in both directions."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1198
+msgid "|void| **link_set_enabled**\\ (\\ link\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_link_set_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1200
+msgid "If ``enabled`` is ``true``, the specified ``link`` will contribute to its current navigation map."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1210
+msgid "|void| **link_set_end_position**\\ (\\ link\\: :ref:`RID<class_RID>`, position\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_NavigationServer3D_method_link_set_end_position>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1212
+msgid "Sets the exit position for the ``link``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1222
+msgid "|void| **link_set_enter_cost**\\ (\\ link\\: :ref:`RID<class_RID>`, enter_cost\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_link_set_enter_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1224
+msgid "Sets the ``enter_cost`` for this ``link``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1234
+msgid "|void| **link_set_map**\\ (\\ link\\: :ref:`RID<class_RID>`, map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_NavigationServer3D_method_link_set_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1236
+msgid "Sets the navigation map :ref:`RID<class_RID>` for the link."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1246
+msgid "|void| **link_set_navigation_layers**\\ (\\ link\\: :ref:`RID<class_RID>`, navigation_layers\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_NavigationServer3D_method_link_set_navigation_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1248
+msgid "Set the links's navigation layers. This allows selecting links from a path request (when using :ref:`map_get_path()<class_NavigationServer3D_method_map_get_path>`)."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1258
+msgid "|void| **link_set_owner_id**\\ (\\ link\\: :ref:`RID<class_RID>`, owner_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_NavigationServer3D_method_link_set_owner_id>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1260
+msgid "Set the ``ObjectID`` of the object which manages this link."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1270
+msgid "|void| **link_set_start_position**\\ (\\ link\\: :ref:`RID<class_RID>`, position\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_NavigationServer3D_method_link_set_start_position>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1272
+msgid "Sets the entry position for this ``link``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1282
+msgid "|void| **link_set_travel_cost**\\ (\\ link\\: :ref:`RID<class_RID>`, travel_cost\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_link_set_travel_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1284
+msgid "Sets the ``travel_cost`` for this ``link``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1294
+msgid ":ref:`RID<class_RID>` **map_create**\\ (\\ ) :ref:`🔗<class_NavigationServer3D_method_map_create>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1296
+msgid "Create a new map."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1306
+msgid "|void| **map_force_update**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_NavigationServer3D_method_map_force_update>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1308
+msgid "**Deprecated:** This method is no longer supported, as it is incompatible with asynchronous updates. It can only be used in a single-threaded context, at your own risk."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1310
+msgid "This function immediately forces synchronization of the specified navigation ``map`` :ref:`RID<class_RID>`. By default navigation maps are only synchronized at the end of each physics frame. This function can be used to immediately (re)calculate all the navigation meshes and region connections of the navigation map. This makes it possible to query a navigation path for a changed map immediately and in the same frame (multiple times if needed)."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1312
+msgid "Due to technical restrictions the current NavigationServer command queue will be flushed. This means all already queued update commands for this physics frame will be executed, even those intended for other maps, regions and agents not part of the specified map. The expensive computation of the navigation meshes and region connections of a map will only be done for the specified map. Other maps will receive the normal synchronization at the end of the physics frame. Should the specified map receive changes after the forced update it will update again as well when the other maps receive their update."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1314
+msgid "Avoidance processing and dispatch of the ``safe_velocity`` signals is unaffected by this function and continues to happen for all maps and agents at the end of the physics frame."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1316
+msgid "\\ **Note:** With great power comes great responsibility. This function should only be used by users that really know what they are doing and have a good reason for it. Forcing an immediate update of a navigation map requires locking the NavigationServer and flushing the entire NavigationServer command queue. Not only can this severely impact the performance of a game but it can also introduce bugs if used inappropriately without much foresight."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1326
+msgid ":ref:`Array<class_Array>`\\[:ref:`RID<class_RID>`\\] **map_get_agents**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_agents>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1328
+msgid "Returns all navigation agents :ref:`RID<class_RID>`\\ s that are currently assigned to the requested navigation ``map``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1338
+msgid ":ref:`float<class_float>` **map_get_cell_height**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_cell_height>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1340
+msgid "Returns the map cell height used to rasterize the navigation mesh vertices on the Y axis."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1350
+msgid ":ref:`float<class_float>` **map_get_cell_size**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_cell_size>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1352
+msgid "Returns the map cell size used to rasterize the navigation mesh vertices on the XZ plane."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1362
+msgid ":ref:`Vector3<class_Vector3>` **map_get_closest_point**\\ (\\ map\\: :ref:`RID<class_RID>`, to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_closest_point>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1364
+msgid "Returns the navigation mesh surface point closest to the provided ``to_point`` on the navigation ``map``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1374
+msgid ":ref:`Vector3<class_Vector3>` **map_get_closest_point_normal**\\ (\\ map\\: :ref:`RID<class_RID>`, to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_closest_point_normal>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1376
+msgid "Returns the navigation mesh surface normal closest to the provided ``to_point`` on the navigation ``map``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1386
+msgid ":ref:`RID<class_RID>` **map_get_closest_point_owner**\\ (\\ map\\: :ref:`RID<class_RID>`, to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_closest_point_owner>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1388
+msgid "Returns the owner region RID for the navigation mesh surface point closest to the provided ``to_point`` on the navigation ``map``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1398
+msgid ":ref:`Vector3<class_Vector3>` **map_get_closest_point_to_segment**\\ (\\ map\\: :ref:`RID<class_RID>`, start\\: :ref:`Vector3<class_Vector3>`, end\\: :ref:`Vector3<class_Vector3>`, use_collision\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_closest_point_to_segment>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1400
+msgid "Returns the navigation mesh surface point closest to the provided ``start`` and ``end`` segment on the navigation ``map``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1402
+#: ../../classes/class_navigationserver3d.rst:2028
+msgid "If ``use_collision`` is ``true``, a closest point test is only done when the segment intersects with the navigation mesh surface."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1412
+msgid ":ref:`float<class_float>` **map_get_edge_connection_margin**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_edge_connection_margin>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1414
+msgid "Returns the edge connection margin of the map. This distance is the minimum vertex distance needed to connect two edges from different regions."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1424
+msgid ":ref:`int<class_int>` **map_get_iteration_id**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_iteration_id>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1426
+msgid "Returns the current iteration id of the navigation map. Every time the navigation map changes and synchronizes the iteration id increases. An iteration id of 0 means the navigation map has never synchronized."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1428
+msgid "\\ **Note:** The iteration id will wrap back to 1 after reaching its range limit."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1438
+msgid ":ref:`float<class_float>` **map_get_link_connection_radius**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_link_connection_radius>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1440
+msgid "Returns the link connection radius of the map. This distance is the maximum range any link will search for navigation mesh polygons to connect to."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1450
+msgid ":ref:`Array<class_Array>`\\[:ref:`RID<class_RID>`\\] **map_get_links**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_links>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1452
+msgid "Returns all navigation link :ref:`RID<class_RID>`\\ s that are currently assigned to the requested navigation ``map``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1462
+msgid ":ref:`float<class_float>` **map_get_merge_rasterizer_cell_scale**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_merge_rasterizer_cell_scale>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1464
+msgid "Returns map's internal merge rasterizer cell scale."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1474
+msgid ":ref:`Array<class_Array>`\\[:ref:`RID<class_RID>`\\] **map_get_obstacles**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_obstacles>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1476
+msgid "Returns all navigation obstacle :ref:`RID<class_RID>`\\ s that are currently assigned to the requested navigation ``map``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1486
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **map_get_path**\\ (\\ map\\: :ref:`RID<class_RID>`, origin\\: :ref:`Vector3<class_Vector3>`, destination\\: :ref:`Vector3<class_Vector3>`, optimize\\: :ref:`bool<class_bool>`, navigation_layers\\: :ref:`int<class_int>` = 1\\ ) :ref:`🔗<class_NavigationServer3D_method_map_get_path>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1488
+msgid "Returns the navigation path to reach the destination from the origin. ``navigation_layers`` is a bitmask of all region navigation layers that are allowed to be in the path."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1498
+msgid ":ref:`Vector3<class_Vector3>` **map_get_random_point**\\ (\\ map\\: :ref:`RID<class_RID>`, navigation_layers\\: :ref:`int<class_int>`, uniformly\\: :ref:`bool<class_bool>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_random_point>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1500
+msgid "Returns a random position picked from all map region polygons with matching ``navigation_layers``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1502
+msgid "If ``uniformly`` is ``true``, all map regions, polygons, and faces are weighted by their surface area (slower)."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1504
+msgid "If ``uniformly`` is ``false``, just a random region and a random polygon are picked (faster)."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1514
+msgid ":ref:`Array<class_Array>`\\[:ref:`RID<class_RID>`\\] **map_get_regions**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_regions>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1516
+msgid "Returns all navigation regions :ref:`RID<class_RID>`\\ s that are currently assigned to the requested navigation ``map``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1526
+msgid ":ref:`Vector3<class_Vector3>` **map_get_up**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_up>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1528
+msgid "Returns the map's up direction."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1538
+msgid ":ref:`bool<class_bool>` **map_get_use_async_iterations**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_use_async_iterations>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1540
+msgid "Returns ``true`` if the ``map`` synchronization uses an async process that runs on a background thread."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1550
+msgid ":ref:`bool<class_bool>` **map_get_use_edge_connections**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_get_use_edge_connections>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1552
+msgid "Returns ``true`` if the navigation ``map`` allows navigation regions to use edge connections to connect with other navigation regions within proximity of the navigation map edge connection margin."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1562
+msgid ":ref:`bool<class_bool>` **map_is_active**\\ (\\ map\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_map_is_active>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1564
+msgid "Returns ``true`` if the map is active."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1574
+msgid "|void| **map_set_active**\\ (\\ map\\: :ref:`RID<class_RID>`, active\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_map_set_active>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1576
+msgid "Sets the map active."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1586
+msgid "|void| **map_set_cell_height**\\ (\\ map\\: :ref:`RID<class_RID>`, cell_height\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_map_set_cell_height>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1588
+msgid "Sets the map cell height used to rasterize the navigation mesh vertices on the Y axis. Must match with the cell height of the used navigation meshes."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1598
+msgid "|void| **map_set_cell_size**\\ (\\ map\\: :ref:`RID<class_RID>`, cell_size\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_map_set_cell_size>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1600
+msgid "Sets the map cell size used to rasterize the navigation mesh vertices on the XZ plane. Must match with the cell size of the used navigation meshes."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1610
+msgid "|void| **map_set_edge_connection_margin**\\ (\\ map\\: :ref:`RID<class_RID>`, margin\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_map_set_edge_connection_margin>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1612
+msgid "Set the map edge connection margin used to weld the compatible region edges."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1622
+msgid "|void| **map_set_link_connection_radius**\\ (\\ map\\: :ref:`RID<class_RID>`, radius\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_map_set_link_connection_radius>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1624
+msgid "Set the map's link connection radius used to connect links to navigation polygons."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1634
+msgid "|void| **map_set_merge_rasterizer_cell_scale**\\ (\\ map\\: :ref:`RID<class_RID>`, scale\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_map_set_merge_rasterizer_cell_scale>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1636
+msgid "Set the map's internal merge rasterizer cell scale used to control merging sensitivity."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1646
+msgid "|void| **map_set_up**\\ (\\ map\\: :ref:`RID<class_RID>`, up\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_NavigationServer3D_method_map_set_up>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1648
+msgid "Sets the map up direction."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1658
+msgid "|void| **map_set_use_async_iterations**\\ (\\ map\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_map_set_use_async_iterations>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1660
+msgid "If ``enabled`` is ``true`` the ``map`` synchronization uses an async process that runs on a background thread."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1670
+msgid "|void| **map_set_use_edge_connections**\\ (\\ map\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_map_set_use_edge_connections>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1672
+msgid "Set the navigation ``map`` edge connection use. If ``enabled`` is ``true``, the navigation map allows navigation regions to use edge connections to connect with other navigation regions within proximity of the navigation map edge connection margin."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1682
+msgid ":ref:`RID<class_RID>` **obstacle_create**\\ (\\ ) :ref:`🔗<class_NavigationServer3D_method_obstacle_create>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1684
+msgid "Creates a new obstacle."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1694
+msgid ":ref:`bool<class_bool>` **obstacle_get_avoidance_enabled**\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_obstacle_get_avoidance_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1696
+msgid "Returns ``true`` if the provided ``obstacle`` has avoidance enabled."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1706
+msgid ":ref:`int<class_int>` **obstacle_get_avoidance_layers**\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_obstacle_get_avoidance_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1708
+msgid "Returns the ``avoidance_layers`` bitmask of the specified ``obstacle``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1718
+msgid ":ref:`float<class_float>` **obstacle_get_height**\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_obstacle_get_height>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1720
+msgid "Returns the ``height`` of the specified ``obstacle``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1730
+msgid ":ref:`RID<class_RID>` **obstacle_get_map**\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_obstacle_get_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1732
+msgid "Returns the navigation map :ref:`RID<class_RID>` the requested ``obstacle`` is currently assigned to."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1742
+msgid ":ref:`bool<class_bool>` **obstacle_get_paused**\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_obstacle_get_paused>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1744
+msgid "Returns ``true`` if the specified ``obstacle`` is paused."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1754
+msgid ":ref:`Vector3<class_Vector3>` **obstacle_get_position**\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_obstacle_get_position>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1756
+msgid "Returns the position of the specified ``obstacle`` in world space."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1766
+msgid ":ref:`float<class_float>` **obstacle_get_radius**\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_obstacle_get_radius>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1768
+msgid "Returns the radius of the specified dynamic ``obstacle``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1778
+msgid ":ref:`bool<class_bool>` **obstacle_get_use_3d_avoidance**\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_obstacle_get_use_3d_avoidance>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1780
+msgid "Returns ``true`` if the provided ``obstacle`` uses avoidance in 3D space Vector3(x,y,z) instead of horizontal 2D Vector2(x,y) / Vector3(x,0.0,z)."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1790
+msgid ":ref:`Vector3<class_Vector3>` **obstacle_get_velocity**\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_obstacle_get_velocity>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1792
+msgid "Returns the velocity of the specified dynamic ``obstacle``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1802
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **obstacle_get_vertices**\\ (\\ obstacle\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_obstacle_get_vertices>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1804
+msgid "Returns the outline vertices for the specified ``obstacle``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1814
+msgid "|void| **obstacle_set_avoidance_enabled**\\ (\\ obstacle\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_obstacle_set_avoidance_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1816
+msgid "If ``enabled`` is ``true``, the provided ``obstacle`` affects avoidance using agents."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1826
+msgid "|void| **obstacle_set_avoidance_layers**\\ (\\ obstacle\\: :ref:`RID<class_RID>`, layers\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_NavigationServer3D_method_obstacle_set_avoidance_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1828
+msgid "Set the obstacles's ``avoidance_layers`` bitmask."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1838
+msgid "|void| **obstacle_set_height**\\ (\\ obstacle\\: :ref:`RID<class_RID>`, height\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_obstacle_set_height>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1840
+msgid "Sets the ``height`` for the ``obstacle``. In 3D agents will ignore obstacles that are above or below them while using 2D avoidance."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1850
+msgid "|void| **obstacle_set_map**\\ (\\ obstacle\\: :ref:`RID<class_RID>`, map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_NavigationServer3D_method_obstacle_set_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1852
+msgid "Assigns the ``obstacle`` to a navigation map."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1862
+msgid "|void| **obstacle_set_paused**\\ (\\ obstacle\\: :ref:`RID<class_RID>`, paused\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_obstacle_set_paused>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1864
+msgid "If ``paused`` is ``true`` the specified ``obstacle`` will not be processed. For example, it will no longer affect avoidance velocities."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1874
+msgid "|void| **obstacle_set_position**\\ (\\ obstacle\\: :ref:`RID<class_RID>`, position\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_NavigationServer3D_method_obstacle_set_position>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1876
+msgid "Updates the ``position`` in world space for the ``obstacle``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1886
+msgid "|void| **obstacle_set_radius**\\ (\\ obstacle\\: :ref:`RID<class_RID>`, radius\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_obstacle_set_radius>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1888
+msgid "Sets the radius of the dynamic obstacle."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1898
+msgid "|void| **obstacle_set_use_3d_avoidance**\\ (\\ obstacle\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_obstacle_set_use_3d_avoidance>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1900
+msgid "Sets if the ``obstacle`` uses the 2D avoidance or the 3D avoidance while avoidance is enabled."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1910
+msgid "|void| **obstacle_set_velocity**\\ (\\ obstacle\\: :ref:`RID<class_RID>`, velocity\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_NavigationServer3D_method_obstacle_set_velocity>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1912
+msgid "Sets ``velocity`` of the dynamic ``obstacle``. Allows other agents to better predict the movement of the dynamic obstacle. Only works in combination with the radius of the obstacle."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1922
+msgid "|void| **obstacle_set_vertices**\\ (\\ obstacle\\: :ref:`RID<class_RID>`, vertices\\: :ref:`PackedVector3Array<class_PackedVector3Array>`\\ ) :ref:`🔗<class_NavigationServer3D_method_obstacle_set_vertices>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1924
+msgid "Sets the outline vertices for the obstacle. If the vertices are winded in clockwise order agents will be pushed in by the obstacle, else they will be pushed out."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1934
+msgid "|void| **parse_source_geometry_data**\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, source_geometry_data\\: :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>`, root_node\\: :ref:`Node<class_Node>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ ) :ref:`🔗<class_NavigationServer3D_method_parse_source_geometry_data>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1936
+msgid "Parses the :ref:`SceneTree<class_SceneTree>` for source geometry according to the properties of ``navigation_mesh``. Updates the provided ``source_geometry_data`` resource with the resulting data. The resource can then be used to bake a navigation mesh with :ref:`bake_from_source_geometry_data()<class_NavigationServer3D_method_bake_from_source_geometry_data>`. After the process is finished the optional ``callback`` will be called."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1938
+msgid "\\ **Note:** This function needs to run on the main thread or with a deferred call as the SceneTree is not thread-safe."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1940
+msgid "\\ **Performance:** While convenient, reading data arrays from :ref:`Mesh<class_Mesh>` resources can affect the frame rate negatively. The data needs to be received from the GPU, stalling the :ref:`RenderingServer<class_RenderingServer>` in the process. For performance prefer the use of e.g. collision shapes or creating the data arrays entirely in code."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1950
+msgid "|void| **query_path**\\ (\\ parameters\\: :ref:`NavigationPathQueryParameters3D<class_NavigationPathQueryParameters3D>`, result\\: :ref:`NavigationPathQueryResult3D<class_NavigationPathQueryResult3D>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ ) :ref:`🔗<class_NavigationServer3D_method_query_path>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1952
+msgid "Queries a path in a given navigation map. Start and target position and other parameters are defined through :ref:`NavigationPathQueryParameters3D<class_NavigationPathQueryParameters3D>`. Updates the provided :ref:`NavigationPathQueryResult3D<class_NavigationPathQueryResult3D>` result object with the path among other results requested by the query. After the process is finished the optional ``callback`` will be called."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1962
+msgid "|void| **region_bake_navigation_mesh**\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, root_node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_NavigationServer3D_method_region_bake_navigation_mesh>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1964
+msgid "**Deprecated:** This method is deprecated due to core threading changes. To upgrade existing code, first create a :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>` resource. Use this resource with :ref:`parse_source_geometry_data()<class_NavigationServer3D_method_parse_source_geometry_data>` to parse the :ref:`SceneTree<class_SceneTree>` for nodes that should contribute to the navigation mesh baking. The :ref:`SceneTree<class_SceneTree>` parsing needs to happen on the main thread. After the parsing is finished use the resource with :ref:`bake_from_source_geometry_data()<class_NavigationServer3D_method_bake_from_source_geometry_data>` to bake a navigation mesh."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1966
+msgid "Bakes the ``navigation_mesh`` with bake source geometry collected starting from the ``root_node``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1976
+msgid ":ref:`RID<class_RID>` **region_create**\\ (\\ ) :ref:`🔗<class_NavigationServer3D_method_region_create>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1978
+msgid "Creates a new region."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1988
+msgid ":ref:`AABB<class_AABB>` **region_get_bounds**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_bounds>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:1990
+msgid "Returns the axis-aligned bounding box for the ``region``'s transformed navigation mesh."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2000
+msgid ":ref:`Vector3<class_Vector3>` **region_get_closest_point**\\ (\\ region\\: :ref:`RID<class_RID>`, to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_closest_point>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2002
+msgid "Returns the navigation mesh surface point closest to the provided ``to_point`` on the navigation ``region``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2012
+msgid ":ref:`Vector3<class_Vector3>` **region_get_closest_point_normal**\\ (\\ region\\: :ref:`RID<class_RID>`, to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_closest_point_normal>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2014
+msgid "Returns the navigation mesh surface normal closest to the provided ``to_point`` on the navigation ``region``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2024
+msgid ":ref:`Vector3<class_Vector3>` **region_get_closest_point_to_segment**\\ (\\ region\\: :ref:`RID<class_RID>`, start\\: :ref:`Vector3<class_Vector3>`, end\\: :ref:`Vector3<class_Vector3>`, use_collision\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_closest_point_to_segment>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2026
+msgid "Returns the navigation mesh surface point closest to the provided ``start`` and ``end`` segment on the navigation ``region``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2038
+msgid ":ref:`Vector3<class_Vector3>` **region_get_connection_pathway_end**\\ (\\ region\\: :ref:`RID<class_RID>`, connection\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_connection_pathway_end>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2040
+msgid "Returns the ending point of a connection door. ``connection`` is an index between 0 and the return value of :ref:`region_get_connections_count()<class_NavigationServer3D_method_region_get_connections_count>`."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2050
+msgid ":ref:`Vector3<class_Vector3>` **region_get_connection_pathway_start**\\ (\\ region\\: :ref:`RID<class_RID>`, connection\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_connection_pathway_start>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2052
+msgid "Returns the starting point of a connection door. ``connection`` is an index between 0 and the return value of :ref:`region_get_connections_count()<class_NavigationServer3D_method_region_get_connections_count>`."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2062
+msgid ":ref:`int<class_int>` **region_get_connections_count**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_connections_count>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2064
+msgid "Returns how many connections this ``region`` has with other regions in the map."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2074
+msgid ":ref:`bool<class_bool>` **region_get_enabled**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2076
+msgid "Returns ``true`` if the specified ``region`` is enabled."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2086
+msgid ":ref:`float<class_float>` **region_get_enter_cost**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_enter_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2088
+msgid "Returns the enter cost of this ``region``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2098
+msgid ":ref:`int<class_int>` **region_get_iteration_id**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_iteration_id>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2100
+msgid "Returns the current iteration ID of the navigation region. Every time the navigation region changes and synchronizes, the iteration ID increases. An iteration ID of ``0`` means the navigation region has never synchronized."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2112
+msgid ":ref:`RID<class_RID>` **region_get_map**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2114
+msgid "Returns the navigation map :ref:`RID<class_RID>` the requested ``region`` is currently assigned to."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2124
+msgid ":ref:`int<class_int>` **region_get_navigation_layers**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_navigation_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2126
+msgid "Returns the region's navigation layers."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2136
+msgid ":ref:`int<class_int>` **region_get_owner_id**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_owner_id>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2138
+msgid "Returns the ``ObjectID`` of the object which manages this region."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2148
+msgid ":ref:`Vector3<class_Vector3>` **region_get_random_point**\\ (\\ region\\: :ref:`RID<class_RID>`, navigation_layers\\: :ref:`int<class_int>`, uniformly\\: :ref:`bool<class_bool>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_random_point>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2150
+msgid "Returns a random position picked from all region polygons with matching ``navigation_layers``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2152
+msgid "If ``uniformly`` is ``true``, all region polygons and faces are weighted by their surface area (slower)."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2154
+msgid "If ``uniformly`` is ``false``, just a random polygon and face is picked (faster)."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2164
+msgid ":ref:`Transform3D<class_Transform3D>` **region_get_transform**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_transform>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2166
+msgid "Returns the global transformation of this ``region``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2176
+msgid ":ref:`float<class_float>` **region_get_travel_cost**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_travel_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2178
+msgid "Returns the travel cost of this ``region``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2188
+msgid ":ref:`bool<class_bool>` **region_get_use_async_iterations**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_use_async_iterations>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2190
+msgid "Returns ``true`` if the ``region`` uses an async synchronization process that runs on a background thread."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2200
+msgid ":ref:`bool<class_bool>` **region_get_use_edge_connections**\\ (\\ region\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_get_use_edge_connections>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2202
+msgid "Returns ``true`` if the navigation ``region`` is set to use edge connections to connect with other navigation regions within proximity of the navigation map edge connection margin."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2212
+msgid ":ref:`bool<class_bool>` **region_owns_point**\\ (\\ region\\: :ref:`RID<class_RID>`, point\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_NavigationServer3D_method_region_owns_point>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2214
+msgid "Returns ``true`` if the provided ``point`` in world space is currently owned by the provided navigation ``region``. Owned in this context means that one of the region's navigation mesh polygon faces has a possible position at the closest distance to this point compared to all other navigation meshes from other navigation regions that are also registered on the navigation map of the provided region."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2216
+msgid "If multiple navigation meshes have positions at equal distance the navigation region whose polygons are processed first wins the ownership. Polygons are processed in the same order that navigation regions were registered on the NavigationServer."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2218
+msgid "\\ **Note:** If navigation meshes from different navigation regions overlap (which should be avoided in general) the result might not be what is expected."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2228
+msgid "|void| **region_set_enabled**\\ (\\ region\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_region_set_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2230
+msgid "If ``enabled`` is ``true``, the specified ``region`` will contribute to its current navigation map."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2240
+msgid "|void| **region_set_enter_cost**\\ (\\ region\\: :ref:`RID<class_RID>`, enter_cost\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_region_set_enter_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2242
+msgid "Sets the ``enter_cost`` for this ``region``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2252
+msgid "|void| **region_set_map**\\ (\\ region\\: :ref:`RID<class_RID>`, map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_NavigationServer3D_method_region_set_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2254
+msgid "Sets the map for the region."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2264
+msgid "|void| **region_set_navigation_layers**\\ (\\ region\\: :ref:`RID<class_RID>`, navigation_layers\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_NavigationServer3D_method_region_set_navigation_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2266
+msgid "Set the region's navigation layers. This allows selecting regions from a path request (when using :ref:`map_get_path()<class_NavigationServer3D_method_map_get_path>`)."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2276
+msgid "|void| **region_set_navigation_mesh**\\ (\\ region\\: :ref:`RID<class_RID>`, navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`\\ ) :ref:`🔗<class_NavigationServer3D_method_region_set_navigation_mesh>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2278
+msgid "Sets the navigation mesh for the region."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2288
+msgid "|void| **region_set_owner_id**\\ (\\ region\\: :ref:`RID<class_RID>`, owner_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_NavigationServer3D_method_region_set_owner_id>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2290
+msgid "Set the ``ObjectID`` of the object which manages this region."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2300
+msgid "|void| **region_set_transform**\\ (\\ region\\: :ref:`RID<class_RID>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_NavigationServer3D_method_region_set_transform>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2302
+msgid "Sets the global transformation for the region."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2312
+msgid "|void| **region_set_travel_cost**\\ (\\ region\\: :ref:`RID<class_RID>`, travel_cost\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_region_set_travel_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2314
+msgid "Sets the ``travel_cost`` for this ``region``."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2324
+msgid "|void| **region_set_use_async_iterations**\\ (\\ region\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_region_set_use_async_iterations>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2326
+msgid "If ``enabled`` is ``true`` the ``region`` uses an async synchronization process that runs on a background thread."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2336
+msgid "|void| **region_set_use_edge_connections**\\ (\\ region\\: :ref:`RID<class_RID>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_region_set_use_edge_connections>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2338
+msgid "If ``enabled`` is ``true``, the navigation ``region`` will use edge connections to connect with other navigation regions within proximity of the navigation map edge connection margin."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2348
+msgid "|void| **set_active**\\ (\\ active\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_set_active>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2350
+msgid "Control activation of this server."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2360
+msgid "|void| **set_debug_enabled**\\ (\\ enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationServer3D_method_set_debug_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2362
+msgid "If ``true`` enables debug mode on the NavigationServer."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2372
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **simplify_path**\\ (\\ path\\: :ref:`PackedVector3Array<class_PackedVector3Array>`, epsilon\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_NavigationServer3D_method_simplify_path>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2374
+msgid "Returns a simplified version of ``path`` with less critical path points removed. The simplification amount is in worlds units and controlled by ``epsilon``. The simplification uses a variant of Ramer-Douglas-Peucker algorithm for curve point decimation."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2376
+msgid "Path simplification can be helpful to mitigate various path following issues that can arise with certain agent types and script behaviors. E.g. \"steering\" agents or avoidance in \"open fields\"."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2386
+msgid ":ref:`RID<class_RID>` **source_geometry_parser_create**\\ (\\ ) :ref:`🔗<class_NavigationServer3D_method_source_geometry_parser_create>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2388
+msgid "Creates a new source geometry parser. If a :ref:`Callable<class_Callable>` is set for the parser with :ref:`source_geometry_parser_set_callback()<class_NavigationServer3D_method_source_geometry_parser_set_callback>` the callback will be called for every single node that gets parsed whenever :ref:`parse_source_geometry_data()<class_NavigationServer3D_method_parse_source_geometry_data>` is used."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2398
+msgid "|void| **source_geometry_parser_set_callback**\\ (\\ parser\\: :ref:`RID<class_RID>`, callback\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_NavigationServer3D_method_source_geometry_parser_set_callback>`"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2400
+msgid "Sets the ``callback`` :ref:`Callable<class_Callable>` for the specific source geometry ``parser``. The :ref:`Callable<class_Callable>` will receive a call with the following parameters:"
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2402
+msgid "``navigation_mesh`` - The :ref:`NavigationMesh<class_NavigationMesh>` reference used to define the parse settings. Do NOT edit or add directly to the navigation mesh."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2404
+msgid "``source_geometry_data`` - The :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>` reference. Add custom source geometry for navigation mesh baking to this object."
+msgstr ""
+
+#: ../../classes/class_navigationserver3d.rst:2406
+msgid "``node`` - The :ref:`Node<class_Node>` that is parsed."
+msgstr ""

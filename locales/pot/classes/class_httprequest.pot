@@ -1,0 +1,576 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_httprequest.rst:11
+msgid "HTTPRequest"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:13
+msgid "**Inherits:** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:15
+msgid "A node with the ability to send HTTP(S) requests."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:22
+msgid "A node with the ability to send HTTP requests. Uses :ref:`HTTPClient<class_HTTPClient>` internally."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:24
+msgid "Can be used to make HTTP requests, i.e. download or upload files or web content via HTTP."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:26
+msgid "\\ **Warning:** See the notes and warnings on :ref:`HTTPClient<class_HTTPClient>` for limitations, especially regarding TLS security."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:28
+msgid "\\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using one-click deploy. Otherwise, network communication of any kind will be blocked by Android."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:30
+msgid "\\ **Example:** Contact a REST API and print one of its returned fields:"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:108
+msgid "\\ **Example:** Load an image using **HTTPRequest** and display it:"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:184
+msgid "\\ **Note:** **HTTPRequest** nodes will automatically handle decompression of response bodies. An ``Accept-Encoding`` header will be automatically added to each of your requests, unless one is already specified. Any response with a ``Content-Encoding: gzip`` header will automatically be decompressed and delivered to you as uncompressed bytes."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:189
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:191
+msgid ":doc:`Making HTTP requests <../tutorials/networking/http_request_class>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:193
+msgid ":doc:`TLS certificates <../tutorials/networking/ssl_certificates>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:198
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:204
+#: ../../classes/class_httprequest.rst:216
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:204
+msgid ":ref:`accept_gzip<class_HTTPRequest_property_accept_gzip>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:204
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:206
+#: ../../classes/class_httprequest.rst:208
+#: ../../classes/class_httprequest.rst:212
+#: ../../classes/class_httprequest.rst:230
+#: ../../classes/class_httprequest.rst:232
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:206
+msgid ":ref:`body_size_limit<class_HTTPRequest_property_body_size_limit>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:206
+msgid "``-1``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:208
+msgid ":ref:`download_chunk_size<class_HTTPRequest_property_download_chunk_size>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:208
+msgid "``65536``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:210
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:210
+msgid ":ref:`download_file<class_HTTPRequest_property_download_file>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:210
+msgid "``\"\"``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:212
+msgid ":ref:`max_redirects<class_HTTPRequest_property_max_redirects>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:212
+msgid "``8``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:214
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:214
+msgid ":ref:`timeout<class_HTTPRequest_property_timeout>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:214
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:216
+msgid ":ref:`use_threads<class_HTTPRequest_property_use_threads>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:216
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:222
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:228
+#: ../../classes/class_httprequest.rst:240
+#: ../../classes/class_httprequest.rst:242
+#: ../../classes/class_httprequest.rst:244
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:228
+msgid ":ref:`cancel_request<class_HTTPRequest_method_cancel_request>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:230
+msgid ":ref:`get_body_size<class_HTTPRequest_method_get_body_size>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:232
+msgid ":ref:`get_downloaded_bytes<class_HTTPRequest_method_get_downloaded_bytes>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:234
+msgid ":ref:`Status<enum_HTTPClient_Status>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:234
+msgid ":ref:`get_http_client_status<class_HTTPRequest_method_get_http_client_status>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:236
+#: ../../classes/class_httprequest.rst:238
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:236
+msgid ":ref:`request<class_HTTPRequest_method_request>`\\ (\\ url\\: :ref:`String<class_String>`, custom_headers\\: :ref:`PackedStringArray<class_PackedStringArray>` = PackedStringArray(), method\\: :ref:`Method<enum_HTTPClient_Method>` = 0, request_data\\: :ref:`String<class_String>` = \"\"\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:238
+msgid ":ref:`request_raw<class_HTTPRequest_method_request_raw>`\\ (\\ url\\: :ref:`String<class_String>`, custom_headers\\: :ref:`PackedStringArray<class_PackedStringArray>` = PackedStringArray(), method\\: :ref:`Method<enum_HTTPClient_Method>` = 0, request_data_raw\\: :ref:`PackedByteArray<class_PackedByteArray>` = PackedByteArray()\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:240
+msgid ":ref:`set_http_proxy<class_HTTPRequest_method_set_http_proxy>`\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:242
+msgid ":ref:`set_https_proxy<class_HTTPRequest_method_set_https_proxy>`\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:244
+msgid ":ref:`set_tls_options<class_HTTPRequest_method_set_tls_options>`\\ (\\ client_options\\: :ref:`TLSOptions<class_TLSOptions>`\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:254
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:260
+msgid "**request_completed**\\ (\\ result\\: :ref:`int<class_int>`, response_code\\: :ref:`int<class_int>`, headers\\: :ref:`PackedStringArray<class_PackedStringArray>`, body\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_HTTPRequest_signal_request_completed>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:262
+msgid "Emitted when a request is completed."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:271
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:277
+msgid "enum **Result**: :ref:`🔗<enum_HTTPRequest_Result>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:283
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_SUCCESS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:285
+msgid "Request successful."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:291
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_CHUNKED_BODY_SIZE_MISMATCH** = ``1``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:293
+msgid "Request failed due to a mismatch between the expected and actual chunked body size during transfer. Possible causes include network errors, server misconfiguration, or issues with chunked encoding."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:299
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_CANT_CONNECT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:301
+msgid "Request failed while connecting."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:307
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_CANT_RESOLVE** = ``3``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:309
+msgid "Request failed while resolving."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:315
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_CONNECTION_ERROR** = ``4``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:317
+msgid "Request failed due to connection (read/write) error."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:323
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_TLS_HANDSHAKE_ERROR** = ``5``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:325
+msgid "Request failed on TLS handshake."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:331
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_NO_RESPONSE** = ``6``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:333
+msgid "Request does not have a response (yet)."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:339
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_BODY_SIZE_LIMIT_EXCEEDED** = ``7``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:341
+msgid "Request exceeded its maximum size limit, see :ref:`body_size_limit<class_HTTPRequest_property_body_size_limit>`."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:347
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_BODY_DECOMPRESS_FAILED** = ``8``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:349
+msgid "Request failed due to an error while decompressing the response body. Possible causes include unsupported or incorrect compression format, corrupted data, or incomplete transfer."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:355
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_REQUEST_FAILED** = ``9``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:357
+msgid "Request failed (currently unused)."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:363
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_DOWNLOAD_FILE_CANT_OPEN** = ``10``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:365
+msgid "HTTPRequest couldn't open the download file."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:371
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_DOWNLOAD_FILE_WRITE_ERROR** = ``11``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:373
+msgid "HTTPRequest couldn't write to the download file."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:379
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_REDIRECT_LIMIT_REACHED** = ``12``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:381
+msgid "Request reached its maximum redirect limit, see :ref:`max_redirects<class_HTTPRequest_property_max_redirects>`."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:387
+msgid ":ref:`Result<enum_HTTPRequest_Result>` **RESULT_TIMEOUT** = ``13``"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:389
+msgid "Request failed due to a timeout. If you expect requests to take a long time, try increasing the value of :ref:`timeout<class_HTTPRequest_property_timeout>` or setting it to ``0.0`` to remove the timeout completely."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:398
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:404
+msgid ":ref:`bool<class_bool>` **accept_gzip** = ``true`` :ref:`🔗<class_HTTPRequest_property_accept_gzip>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:408
+msgid "|void| **set_accept_gzip**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:409
+msgid ":ref:`bool<class_bool>` **is_accepting_gzip**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:411
+msgid "If ``true``, this header will be added to each request: ``Accept-Encoding: gzip, deflate`` telling servers that it's okay to compress response bodies."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:413
+msgid "Any Response body declaring a ``Content-Encoding`` of either ``gzip`` or ``deflate`` will then be automatically decompressed, and the uncompressed bytes will be delivered via :ref:`request_completed<class_HTTPRequest_signal_request_completed>`."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:415
+msgid "If the user has specified their own ``Accept-Encoding`` header, then no header will be added regardless of :ref:`accept_gzip<class_HTTPRequest_property_accept_gzip>`."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:417
+msgid "If ``false`` no header will be added, and no decompression will be performed on response bodies. The raw bytes of the response body will be returned via :ref:`request_completed<class_HTTPRequest_signal_request_completed>`."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:427
+msgid ":ref:`int<class_int>` **body_size_limit** = ``-1`` :ref:`🔗<class_HTTPRequest_property_body_size_limit>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:431
+msgid "|void| **set_body_size_limit**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:432
+msgid ":ref:`int<class_int>` **get_body_size_limit**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:434
+msgid "Maximum allowed size for response bodies. If the response body is compressed, this will be used as the maximum allowed size for the decompressed body."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:444
+msgid ":ref:`int<class_int>` **download_chunk_size** = ``65536`` :ref:`🔗<class_HTTPRequest_property_download_chunk_size>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:448
+msgid "|void| **set_download_chunk_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:449
+msgid ":ref:`int<class_int>` **get_download_chunk_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:451
+msgid "The size of the buffer used and maximum bytes to read per iteration. See :ref:`HTTPClient.read_chunk_size<class_HTTPClient_property_read_chunk_size>`."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:453
+msgid "Set this to a lower value (e.g. 4096 for 4 KiB) when downloading small files to decrease memory usage at the cost of download speeds."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:463
+msgid ":ref:`String<class_String>` **download_file** = ``\"\"`` :ref:`🔗<class_HTTPRequest_property_download_file>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:467
+msgid "|void| **set_download_file**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:468
+msgid ":ref:`String<class_String>` **get_download_file**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:470
+msgid "The file to download into. Will output any received file into it."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:480
+msgid ":ref:`int<class_int>` **max_redirects** = ``8`` :ref:`🔗<class_HTTPRequest_property_max_redirects>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:484
+msgid "|void| **set_max_redirects**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:485
+msgid ":ref:`int<class_int>` **get_max_redirects**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:487
+msgid "Maximum number of allowed redirects."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:497
+msgid ":ref:`float<class_float>` **timeout** = ``0.0`` :ref:`🔗<class_HTTPRequest_property_timeout>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:501
+msgid "|void| **set_timeout**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:502
+msgid ":ref:`float<class_float>` **get_timeout**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:504
+msgid "The duration to wait before a request times out, in seconds (independent of :ref:`Engine.time_scale<class_Engine_property_time_scale>`). If :ref:`timeout<class_HTTPRequest_property_timeout>` is set to ``0.0``, the request will never time out."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:506
+msgid "For simple requests, such as communication with a REST API, it is recommended to set :ref:`timeout<class_HTTPRequest_property_timeout>` to a value suitable for the server response time (commonly between ``1.0`` and ``10.0``). This will help prevent unwanted timeouts caused by variation in response times while still allowing the application to detect when a request has timed out. For larger requests such as file downloads, it is recommended to set :ref:`timeout<class_HTTPRequest_property_timeout>` to ``0.0``, disabling the timeout functionality. This will help prevent large transfers from failing due to exceeding the timeout value."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:516
+msgid ":ref:`bool<class_bool>` **use_threads** = ``false`` :ref:`🔗<class_HTTPRequest_property_use_threads>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:520
+msgid "|void| **set_use_threads**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:521
+msgid ":ref:`bool<class_bool>` **is_using_threads**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:523
+msgid "If ``true``, multithreading is used to improve performance."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:532
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:538
+msgid "|void| **cancel_request**\\ (\\ ) :ref:`🔗<class_HTTPRequest_method_cancel_request>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:540
+msgid "Cancels the current request."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:550
+msgid ":ref:`int<class_int>` **get_body_size**\\ (\\ ) |const| :ref:`🔗<class_HTTPRequest_method_get_body_size>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:552
+msgid "Returns the response body length."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:554
+msgid "\\ **Note:** Some Web servers may not send a body length. In this case, the value returned will be ``-1``. If using chunked transfer encoding, the body length will also be ``-1``."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:564
+msgid ":ref:`int<class_int>` **get_downloaded_bytes**\\ (\\ ) |const| :ref:`🔗<class_HTTPRequest_method_get_downloaded_bytes>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:566
+msgid "Returns the number of bytes this HTTPRequest downloaded."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:576
+msgid ":ref:`Status<enum_HTTPClient_Status>` **get_http_client_status**\\ (\\ ) |const| :ref:`🔗<class_HTTPRequest_method_get_http_client_status>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:578
+msgid "Returns the current status of the underlying :ref:`HTTPClient<class_HTTPClient>`."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:588
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **request**\\ (\\ url\\: :ref:`String<class_String>`, custom_headers\\: :ref:`PackedStringArray<class_PackedStringArray>` = PackedStringArray(), method\\: :ref:`Method<enum_HTTPClient_Method>` = 0, request_data\\: :ref:`String<class_String>` = \"\"\\ ) :ref:`🔗<class_HTTPRequest_method_request>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:590
+msgid "Creates request on the underlying :ref:`HTTPClient<class_HTTPClient>`. If there is no configuration errors, it tries to connect using :ref:`HTTPClient.connect_to_host()<class_HTTPClient_method_connect_to_host>` and passes parameters onto :ref:`HTTPClient.request()<class_HTTPClient_method_request>`."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:592
+#: ../../classes/class_httprequest.rst:610
+msgid "Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` if request is successfully created. (Does not imply that the server has responded), :ref:`@GlobalScope.ERR_UNCONFIGURED<class_@GlobalScope_constant_ERR_UNCONFIGURED>` if not in the tree, :ref:`@GlobalScope.ERR_BUSY<class_@GlobalScope_constant_ERR_BUSY>` if still processing previous request, :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` if given string is not a valid URL format, or :ref:`@GlobalScope.ERR_CANT_CONNECT<class_@GlobalScope_constant_ERR_CANT_CONNECT>` if not using thread and the :ref:`HTTPClient<class_HTTPClient>` cannot connect to host."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:594
+msgid "\\ **Note:** When ``method`` is :ref:`HTTPClient.METHOD_GET<class_HTTPClient_constant_METHOD_GET>`, the payload sent via ``request_data`` might be ignored by the server or even cause the server to reject the request (check `RFC 7231 section 4.3.1 <https://datatracker.ietf.org/doc/html/rfc7231#section-4.3.1>`__ for more details). As a workaround, you can send data as a query string in the URL (see :ref:`String.uri_encode()<class_String_method_uri_encode>` for an example)."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:596
+msgid "\\ **Note:** It's recommended to use transport encryption (TLS) and to avoid sending sensitive information (such as login credentials) in HTTP GET URL parameters. Consider using HTTP POST requests or HTTP headers for such information instead."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:606
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **request_raw**\\ (\\ url\\: :ref:`String<class_String>`, custom_headers\\: :ref:`PackedStringArray<class_PackedStringArray>` = PackedStringArray(), method\\: :ref:`Method<enum_HTTPClient_Method>` = 0, request_data_raw\\: :ref:`PackedByteArray<class_PackedByteArray>` = PackedByteArray()\\ ) :ref:`🔗<class_HTTPRequest_method_request_raw>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:608
+msgid "Creates request on the underlying :ref:`HTTPClient<class_HTTPClient>` using a raw array of bytes for the request body. If there is no configuration errors, it tries to connect using :ref:`HTTPClient.connect_to_host()<class_HTTPClient_method_connect_to_host>` and passes parameters onto :ref:`HTTPClient.request()<class_HTTPClient_method_request>`."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:620
+msgid "|void| **set_http_proxy**\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_HTTPRequest_method_set_http_proxy>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:622
+msgid "Sets the proxy server for HTTP requests."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:624
+#: ../../classes/class_httprequest.rst:638
+msgid "The proxy server is unset if ``host`` is empty or ``port`` is -1."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:634
+msgid "|void| **set_https_proxy**\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_HTTPRequest_method_set_https_proxy>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:636
+msgid "Sets the proxy server for HTTPS requests."
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:648
+msgid "|void| **set_tls_options**\\ (\\ client_options\\: :ref:`TLSOptions<class_TLSOptions>`\\ ) :ref:`🔗<class_HTTPRequest_method_set_tls_options>`"
+msgstr ""
+
+#: ../../classes/class_httprequest.rst:650
+msgid "Sets the :ref:`TLSOptions<class_TLSOptions>` to be used when connecting to an HTTPS server. See :ref:`TLSOptions.client()<class_TLSOptions_method_client>`."
+msgstr ""

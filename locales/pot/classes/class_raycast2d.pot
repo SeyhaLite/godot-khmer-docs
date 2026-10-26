@@ -1,0 +1,459 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_raycast2d.rst:11
+msgid "RayCast2D"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:13
+msgid "**Inherits:** :ref:`Node2D<class_Node2D>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:15
+msgid "A ray in 2D space, used to find the first collision object it intersects."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:22
+msgid "A raycast represents a ray from its origin to its :ref:`target_position<class_RayCast2D_property_target_position>` that finds the closest object along its path, if it intersects any."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:24
+msgid "\\ **RayCast2D** can ignore some objects by adding them to an exception list, by making its detection reporting ignore :ref:`Area2D<class_Area2D>`\\ s (:ref:`collide_with_areas<class_RayCast2D_property_collide_with_areas>`) or :ref:`PhysicsBody2D<class_PhysicsBody2D>`\\ s (:ref:`collide_with_bodies<class_RayCast2D_property_collide_with_bodies>`), or by configuring physics layers."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:26
+msgid "\\ **RayCast2D** calculates intersection every physics frame, and it holds the result until the next physics frame. For an immediate raycast, or if you want to configure a **RayCast2D** multiple times within the same physics frame, use :ref:`force_raycast_update()<class_RayCast2D_method_force_raycast_update>`."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:28
+msgid "To sweep over a region of 2D space, you can approximate the region with multiple **RayCast2D**\\ s or use :ref:`ShapeCast2D<class_ShapeCast2D>`."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:33
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:35
+msgid ":doc:`Ray-casting <../tutorials/physics/ray-casting>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:46
+#: ../../classes/class_raycast2d.rst:48
+#: ../../classes/class_raycast2d.rst:52
+#: ../../classes/class_raycast2d.rst:54
+#: ../../classes/class_raycast2d.rst:56
+#: ../../classes/class_raycast2d.rst:84
+#: ../../classes/class_raycast2d.rst:90
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:46
+msgid ":ref:`collide_with_areas<class_RayCast2D_property_collide_with_areas>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:46
+#: ../../classes/class_raycast2d.rst:56
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:48
+msgid ":ref:`collide_with_bodies<class_RayCast2D_property_collide_with_bodies>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:48
+#: ../../classes/class_raycast2d.rst:52
+#: ../../classes/class_raycast2d.rst:54
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:50
+#: ../../classes/class_raycast2d.rst:82
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:50
+msgid ":ref:`collision_mask<class_RayCast2D_property_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:50
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:52
+msgid ":ref:`enabled<class_RayCast2D_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:54
+msgid ":ref:`exclude_parent<class_RayCast2D_property_exclude_parent>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:56
+msgid ":ref:`hit_from_inside<class_RayCast2D_property_hit_from_inside>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:58
+#: ../../classes/class_raycast2d.rst:86
+#: ../../classes/class_raycast2d.rst:88
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:58
+msgid ":ref:`target_position<class_RayCast2D_property_target_position>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:58
+msgid "``Vector2(0, 50)``"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:64
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:70
+#: ../../classes/class_raycast2d.rst:72
+#: ../../classes/class_raycast2d.rst:74
+#: ../../classes/class_raycast2d.rst:76
+#: ../../classes/class_raycast2d.rst:92
+#: ../../classes/class_raycast2d.rst:94
+#: ../../classes/class_raycast2d.rst:96
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:70
+msgid ":ref:`add_exception<class_RayCast2D_method_add_exception>`\\ (\\ node\\: :ref:`CollisionObject2D<class_CollisionObject2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:72
+msgid ":ref:`add_exception_rid<class_RayCast2D_method_add_exception_rid>`\\ (\\ rid\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:74
+msgid ":ref:`clear_exceptions<class_RayCast2D_method_clear_exceptions>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:76
+msgid ":ref:`force_raycast_update<class_RayCast2D_method_force_raycast_update>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:78
+msgid ":ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:78
+msgid ":ref:`get_collider<class_RayCast2D_method_get_collider>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:80
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:80
+msgid ":ref:`get_collider_rid<class_RayCast2D_method_get_collider_rid>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:82
+msgid ":ref:`get_collider_shape<class_RayCast2D_method_get_collider_shape>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:84
+msgid ":ref:`get_collision_mask_value<class_RayCast2D_method_get_collision_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:86
+msgid ":ref:`get_collision_normal<class_RayCast2D_method_get_collision_normal>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:88
+msgid ":ref:`get_collision_point<class_RayCast2D_method_get_collision_point>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:90
+msgid ":ref:`is_colliding<class_RayCast2D_method_is_colliding>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:92
+msgid ":ref:`remove_exception<class_RayCast2D_method_remove_exception>`\\ (\\ node\\: :ref:`CollisionObject2D<class_CollisionObject2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:94
+msgid ":ref:`remove_exception_rid<class_RayCast2D_method_remove_exception_rid>`\\ (\\ rid\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:96
+msgid ":ref:`set_collision_mask_value<class_RayCast2D_method_set_collision_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:106
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:112
+msgid ":ref:`bool<class_bool>` **collide_with_areas** = ``false`` :ref:`🔗<class_RayCast2D_property_collide_with_areas>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:116
+msgid "|void| **set_collide_with_areas**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:117
+msgid ":ref:`bool<class_bool>` **is_collide_with_areas_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:119
+msgid "If ``true``, collisions with :ref:`Area2D<class_Area2D>`\\ s will be reported."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:129
+msgid ":ref:`bool<class_bool>` **collide_with_bodies** = ``true`` :ref:`🔗<class_RayCast2D_property_collide_with_bodies>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:133
+msgid "|void| **set_collide_with_bodies**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:134
+msgid ":ref:`bool<class_bool>` **is_collide_with_bodies_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:136
+msgid "If ``true``, collisions with :ref:`PhysicsBody2D<class_PhysicsBody2D>`\\ s will be reported."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:146
+msgid ":ref:`int<class_int>` **collision_mask** = ``1`` :ref:`🔗<class_RayCast2D_property_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:150
+msgid "|void| **set_collision_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:151
+msgid ":ref:`int<class_int>` **get_collision_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:153
+msgid "The ray's collision mask. Only objects in at least one collision layer enabled in the mask will be detected. See `Collision layers and masks <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ in the documentation for more information."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:163
+msgid ":ref:`bool<class_bool>` **enabled** = ``true`` :ref:`🔗<class_RayCast2D_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:167
+msgid "|void| **set_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:168
+msgid ":ref:`bool<class_bool>` **is_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:170
+msgid "If ``true``, collisions will be reported."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:180
+msgid ":ref:`bool<class_bool>` **exclude_parent** = ``true`` :ref:`🔗<class_RayCast2D_property_exclude_parent>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:184
+msgid "|void| **set_exclude_parent_body**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:185
+msgid ":ref:`bool<class_bool>` **get_exclude_parent_body**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:187
+msgid "If ``true``, this raycast will not report collisions with its parent node. This property only has an effect if the parent node is a :ref:`CollisionObject2D<class_CollisionObject2D>`. See also :ref:`Node.get_parent()<class_Node_method_get_parent>` and :ref:`add_exception()<class_RayCast2D_method_add_exception>`."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:197
+msgid ":ref:`bool<class_bool>` **hit_from_inside** = ``false`` :ref:`🔗<class_RayCast2D_property_hit_from_inside>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:201
+msgid "|void| **set_hit_from_inside**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:202
+msgid ":ref:`bool<class_bool>` **is_hit_from_inside_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:204
+msgid "If ``true``, the ray will detect a hit when starting inside shapes. In this case the collision normal will be ``Vector2(0, 0)``. Does not affect concave polygon shapes."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:214
+msgid ":ref:`Vector2<class_Vector2>` **target_position** = ``Vector2(0, 50)`` :ref:`🔗<class_RayCast2D_property_target_position>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:218
+msgid "|void| **set_target_position**\\ (\\ value\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:219
+msgid ":ref:`Vector2<class_Vector2>` **get_target_position**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:221
+msgid "The ray's destination point, relative to this raycast's :ref:`Node2D.position<class_Node2D_property_position>`."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:230
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:236
+msgid "|void| **add_exception**\\ (\\ node\\: :ref:`CollisionObject2D<class_CollisionObject2D>`\\ ) :ref:`🔗<class_RayCast2D_method_add_exception>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:238
+msgid "Adds a collision exception so the ray does not report collisions with the specified ``node``."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:248
+msgid "|void| **add_exception_rid**\\ (\\ rid\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_RayCast2D_method_add_exception_rid>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:250
+msgid "Adds a collision exception so the ray does not report collisions with the specified :ref:`RID<class_RID>`."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:260
+msgid "|void| **clear_exceptions**\\ (\\ ) :ref:`🔗<class_RayCast2D_method_clear_exceptions>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:262
+msgid "Removes all collision exceptions for this ray."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:272
+msgid "|void| **force_raycast_update**\\ (\\ ) :ref:`🔗<class_RayCast2D_method_force_raycast_update>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:274
+msgid "Updates the collision information for the ray immediately, without waiting for the next ``_physics_process`` call. Use this method, for example, when the ray or its parent has changed state."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:276
+msgid "\\ **Note:** :ref:`enabled<class_RayCast2D_property_enabled>` does not need to be ``true`` for this to work."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:286
+msgid ":ref:`Object<class_Object>` **get_collider**\\ (\\ ) |const| :ref:`🔗<class_RayCast2D_method_get_collider>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:288
+msgid "Returns the first object that the ray intersects, or ``null`` if no object is intersecting the ray (i.e. :ref:`is_colliding()<class_RayCast2D_method_is_colliding>` returns ``false``)."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:290
+msgid "\\ **Note:** This object is not guaranteed to be a :ref:`CollisionObject2D<class_CollisionObject2D>`. For example, if the ray intersects a :ref:`TileMapLayer<class_TileMapLayer>`, the method will return a :ref:`TileMapLayer<class_TileMapLayer>` instance."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:300
+msgid ":ref:`RID<class_RID>` **get_collider_rid**\\ (\\ ) |const| :ref:`🔗<class_RayCast2D_method_get_collider_rid>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:302
+msgid "Returns the :ref:`RID<class_RID>` of the first object that the ray intersects, or an empty :ref:`RID<class_RID>` if no object is intersecting the ray (i.e. :ref:`is_colliding()<class_RayCast2D_method_is_colliding>` returns ``false``)."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:312
+msgid ":ref:`int<class_int>` **get_collider_shape**\\ (\\ ) |const| :ref:`🔗<class_RayCast2D_method_get_collider_shape>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:314
+msgid "Returns the shape ID of the first object that the ray intersects, or ``0`` if no object is intersecting the ray (i.e. :ref:`is_colliding()<class_RayCast2D_method_is_colliding>` returns ``false``)."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:316
+msgid "To get the intersected shape node, for a :ref:`CollisionObject2D<class_CollisionObject2D>` target, use:"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:345
+msgid ":ref:`bool<class_bool>` **get_collision_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_RayCast2D_method_get_collision_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:347
+msgid "Returns whether or not the specified layer of the :ref:`collision_mask<class_RayCast2D_property_collision_mask>` is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:357
+msgid ":ref:`Vector2<class_Vector2>` **get_collision_normal**\\ (\\ ) |const| :ref:`🔗<class_RayCast2D_method_get_collision_normal>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:359
+msgid "Returns the normal of the intersecting object's shape at the collision point, or ``Vector2(0, 0)`` if the ray starts inside the shape and :ref:`hit_from_inside<class_RayCast2D_property_hit_from_inside>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:361
+msgid "\\ **Note:** Check that :ref:`is_colliding()<class_RayCast2D_method_is_colliding>` returns ``true`` before calling this method to ensure the returned normal is valid and up-to-date."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:371
+msgid ":ref:`Vector2<class_Vector2>` **get_collision_point**\\ (\\ ) |const| :ref:`🔗<class_RayCast2D_method_get_collision_point>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:373
+msgid "Returns the collision point at which the ray intersects the closest object, in the global coordinate system. If :ref:`hit_from_inside<class_RayCast2D_property_hit_from_inside>` is ``true`` and the ray starts inside of a collision shape, this function will return the origin point of the ray."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:375
+msgid "\\ **Note:** Check that :ref:`is_colliding()<class_RayCast2D_method_is_colliding>` returns ``true`` before calling this method to ensure the returned point is valid and up-to-date."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:385
+msgid ":ref:`bool<class_bool>` **is_colliding**\\ (\\ ) |const| :ref:`🔗<class_RayCast2D_method_is_colliding>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:387
+msgid "Returns whether any object is intersecting with the ray's vector (considering the vector length)."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:397
+msgid "|void| **remove_exception**\\ (\\ node\\: :ref:`CollisionObject2D<class_CollisionObject2D>`\\ ) :ref:`🔗<class_RayCast2D_method_remove_exception>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:399
+msgid "Removes a collision exception so the ray can report collisions with the specified ``node``."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:409
+msgid "|void| **remove_exception_rid**\\ (\\ rid\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_RayCast2D_method_remove_exception_rid>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:411
+msgid "Removes a collision exception so the ray can report collisions with the specified :ref:`RID<class_RID>`."
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:421
+msgid "|void| **set_collision_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_RayCast2D_method_set_collision_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_raycast2d.rst:423
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`collision_mask<class_RayCast2D_property_collision_mask>`, given a ``layer_number`` between 1 and 32."
+msgstr ""

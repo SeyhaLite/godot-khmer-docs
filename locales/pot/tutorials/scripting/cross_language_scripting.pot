@@ -1,0 +1,145 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:4
+msgid "Cross-language scripting"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:6
+msgid "Godot allows you to mix and match scripting languages to suit your needs. This means a single project can define nodes in both C# and GDScript. This page will go through the possible interactions between two nodes written in different languages."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:11
+msgid "The following two scripts will be used as references throughout this page."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:89
+msgid "Instantiating nodes"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:91
+msgid "If you're not using nodes from the scene tree, you'll probably want to instantiate nodes directly from the code."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:95
+msgid "Instantiating C# nodes from GDScript"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:97
+msgid "Using C# from GDScript doesn't need much work. Once loaded (see :ref:`doc_gdscript_classes_as_resources`), the script can be instantiated with :ref:`new() <class_CSharpScript_method_new>`."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:108
+msgid "When creating ``.cs`` scripts, you should always keep in mind that the class Godot will use is the one named like the ``.cs`` file itself. If that class does not exist in the file, you'll see the following error: ``Invalid call. Nonexistent function `new` in base``."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:113
+msgid "For example, MyCoolNode.cs should contain a class named MyCoolNode."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:115
+msgid "The C# class needs to derive a Godot class, for example ``GodotObject``. Otherwise, the same error will occur."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:118
+msgid "You also need to check your ``.cs`` file is referenced in the project's ``.csproj`` file. Otherwise, the same error will occur."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:122
+msgid "Instantiating GDScript nodes from C#"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:124
+msgid "From the C# side, everything work the same way. Once loaded, the GDScript can be instantiated with :ref:`GDScript.New() <class_GDScript_method_new>`."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:132
+msgid "Here we are using an :ref:`class_Object`, but you can use type conversion like explained in :ref:`doc_c_sharp_features_type_conversion_and_casting`."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:136
+msgid "Accessing fields"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:139
+msgid "Accessing C# fields from GDScript"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:141
+msgid "Accessing C# fields from GDScript is straightforward, you shouldn't have anything to worry about."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:153
+msgid "Accessing GDScript fields from C#"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:155
+msgid "As C# is statically typed, accessing GDScript from C# is a bit more convoluted. You will have to use :ref:`GodotObject.Get() <class_Object_method_get>` and :ref:`GodotObject.Set() <class_Object_method_set>`. The first argument is the name of the field you want to access."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:167
+msgid "Keep in mind that when setting a field value you should only use types the GDScript side knows about. Essentially, you want to work with built-in types as described in :ref:`doc_gdscript_builtin_types` or classes extending :ref:`class_Object`."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:173
+msgid "Calling methods"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:176
+msgid "Calling C# methods from GDScript"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:178
+msgid "Again, calling C# methods from GDScript should be straightforward. The marshalling process will do its best to cast the arguments to match function signatures. If that's impossible, you'll see the following error: ``Invalid call. Nonexistent function `FunctionName```."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:199
+msgid "Calling GDScript methods from C#"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:201
+msgid "To call GDScript methods from C# you'll need to use :ref:`GodotObject.Call() <class_Object_method_call>`. The first argument is the name of the method you want to call. The following arguments will be passed to said method."
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:227
+msgid "Connecting to signals"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:230
+msgid "Connecting to C# signals from GDScript"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:232
+msgid "Connecting to a C# signal from GDScript is the same as connecting to a signal defined in GDScript:"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:242
+msgid "Connecting to GDScript signals from C#"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:244
+msgid "Connecting to a GDScript signal from C# only works with the ``Connect`` method because no C# static types exist for signals defined by GDScript:"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:254
+msgid "Inheritance"
+msgstr ""
+
+#: ../../tutorials/scripting/cross_language_scripting.rst:256
+msgid "A GDScript file may not inherit from a C# script. Likewise, a C# script may not inherit from a GDScript file. Due to how complex this would be to implement, this limitation is unlikely to be lifted in the future. See `this GitHub issue <https://github.com/godotengine/godot/issues/38352>`__ for more information."
+msgstr ""

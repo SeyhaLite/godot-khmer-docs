@@ -1,0 +1,185 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_textservermanager.rst:11
+msgid "TextServerManager"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:15
+msgid "A singleton for managing :ref:`TextServer<class_TextServer>` implementations."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:22
+msgid "**TextServerManager** is the API backend for loading, enumerating, and switching :ref:`TextServer<class_TextServer>`\\ s."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:24
+msgid "\\ **Note:** Switching text server at runtime is possible, but will invalidate all fonts and text buffers. Make sure to unload all controls, fonts, and themes before doing so."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:29
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:35
+#: ../../classes/class_textservermanager.rst:47
+#: ../../classes/class_textservermanager.rst:49
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:35
+msgid ":ref:`add_interface<class_TextServerManager_method_add_interface>`\\ (\\ interface\\: :ref:`TextServer<class_TextServer>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:37
+#: ../../classes/class_textservermanager.rst:39
+#: ../../classes/class_textservermanager.rst:45
+msgid ":ref:`TextServer<class_TextServer>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:37
+msgid ":ref:`find_interface<class_TextServerManager_method_find_interface>`\\ (\\ name\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:39
+msgid ":ref:`get_interface<class_TextServerManager_method_get_interface>`\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:41
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:41
+msgid ":ref:`get_interface_count<class_TextServerManager_method_get_interface_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:43
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\]"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:43
+msgid ":ref:`get_interfaces<class_TextServerManager_method_get_interfaces>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:45
+msgid ":ref:`get_primary_interface<class_TextServerManager_method_get_primary_interface>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:47
+msgid ":ref:`remove_interface<class_TextServerManager_method_remove_interface>`\\ (\\ interface\\: :ref:`TextServer<class_TextServer>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:49
+msgid ":ref:`set_primary_interface<class_TextServerManager_method_set_primary_interface>`\\ (\\ index\\: :ref:`TextServer<class_TextServer>`\\ )"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:59
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:65
+msgid "**interface_added**\\ (\\ interface_name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_TextServerManager_signal_interface_added>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:67
+msgid "Emitted when a new interface has been added."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:77
+msgid "**interface_removed**\\ (\\ interface_name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_TextServerManager_signal_interface_removed>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:79
+msgid "Emitted when an interface is removed."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:88
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:94
+msgid "|void| **add_interface**\\ (\\ interface\\: :ref:`TextServer<class_TextServer>`\\ ) :ref:`🔗<class_TextServerManager_method_add_interface>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:96
+msgid "Registers a :ref:`TextServer<class_TextServer>` interface."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:106
+msgid ":ref:`TextServer<class_TextServer>` **find_interface**\\ (\\ name\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_TextServerManager_method_find_interface>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:108
+msgid "Finds an interface by its ``name``."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:118
+msgid ":ref:`TextServer<class_TextServer>` **get_interface**\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextServerManager_method_get_interface>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:120
+msgid "Returns the interface registered at a given index."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:130
+msgid ":ref:`int<class_int>` **get_interface_count**\\ (\\ ) |const| :ref:`🔗<class_TextServerManager_method_get_interface_count>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:132
+msgid "Returns the number of interfaces currently registered."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:142
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\] **get_interfaces**\\ (\\ ) |const| :ref:`🔗<class_TextServerManager_method_get_interfaces>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:144
+msgid "Returns a list of available interfaces, with the index and name of each interface."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:154
+msgid ":ref:`TextServer<class_TextServer>` **get_primary_interface**\\ (\\ ) |const| :ref:`🔗<class_TextServerManager_method_get_primary_interface>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:156
+msgid "Returns the primary :ref:`TextServer<class_TextServer>` interface currently in use."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:166
+msgid "|void| **remove_interface**\\ (\\ interface\\: :ref:`TextServer<class_TextServer>`\\ ) :ref:`🔗<class_TextServerManager_method_remove_interface>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:168
+msgid "Removes an interface. All fonts and shaped text caches should be freed before removing an interface."
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:178
+msgid "|void| **set_primary_interface**\\ (\\ index\\: :ref:`TextServer<class_TextServer>`\\ ) :ref:`🔗<class_TextServerManager_method_set_primary_interface>`"
+msgstr ""
+
+#: ../../classes/class_textservermanager.rst:180
+msgid "Sets the primary :ref:`TextServer<class_TextServer>` interface."
+msgstr ""

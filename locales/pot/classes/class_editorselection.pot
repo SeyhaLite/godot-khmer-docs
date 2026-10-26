@@ -1,0 +1,157 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editorselection.rst:11
+msgid "EditorSelection"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:15
+msgid "Manages the SceneTree selection in the editor."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:22
+msgid "This object manages the SceneTree selection in the editor."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:24
+msgid "\\ **Note:** This class shouldn't be instantiated directly. Instead, access the singleton using :ref:`EditorInterface.get_selection()<class_EditorInterface_method_get_selection>`."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:29
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:35
+#: ../../classes/class_editorselection.rst:37
+#: ../../classes/class_editorselection.rst:45
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:35
+msgid ":ref:`add_node<class_EditorSelection_method_add_node>`\\ (\\ node\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:37
+msgid ":ref:`clear<class_EditorSelection_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:39
+#: ../../classes/class_editorselection.rst:41
+#: ../../classes/class_editorselection.rst:43
+msgid ":ref:`Array<class_Array>`\\[:ref:`Node<class_Node>`\\]"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:39
+msgid ":ref:`get_selected_nodes<class_EditorSelection_method_get_selected_nodes>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:41
+msgid ":ref:`get_top_selected_nodes<class_EditorSelection_method_get_top_selected_nodes>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:43
+msgid ":ref:`get_transformable_selected_nodes<class_EditorSelection_method_get_transformable_selected_nodes>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:45
+msgid ":ref:`remove_node<class_EditorSelection_method_remove_node>`\\ (\\ node\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:55
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:61
+msgid "**selection_changed**\\ (\\ ) :ref:`🔗<class_EditorSelection_signal_selection_changed>`"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:63
+msgid "Emitted when the selection changes."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:72
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:78
+msgid "|void| **add_node**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_EditorSelection_method_add_node>`"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:80
+msgid "Adds a node to the selection."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:82
+msgid "\\ **Note:** The newly selected node will not be automatically edited in the inspector. If you want to edit a node, use :ref:`EditorInterface.edit_node()<class_EditorInterface_method_edit_node>`."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:92
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_EditorSelection_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:94
+msgid "Clear the selection."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:104
+msgid ":ref:`Array<class_Array>`\\[:ref:`Node<class_Node>`\\] **get_selected_nodes**\\ (\\ ) :ref:`🔗<class_EditorSelection_method_get_selected_nodes>`"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:106
+msgid "Returns the list of selected nodes."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:116
+msgid ":ref:`Array<class_Array>`\\[:ref:`Node<class_Node>`\\] **get_top_selected_nodes**\\ (\\ ) :ref:`🔗<class_EditorSelection_method_get_top_selected_nodes>`"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:118
+msgid "Returns the list of top selected nodes only, excluding any children. This is useful for performing transform operations (moving them, rotating, etc.)."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:120
+msgid "For example, if there is a node A with a child B and a sibling C, then selecting all three will cause this method to return only A and C. Changing the global transform of A will affect the global transform of B, so there is no need to change B separately."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:130
+msgid ":ref:`Array<class_Array>`\\[:ref:`Node<class_Node>`\\] **get_transformable_selected_nodes**\\ (\\ ) :ref:`🔗<class_EditorSelection_method_get_transformable_selected_nodes>`"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:132
+msgid "**Deprecated:** Use :ref:`get_top_selected_nodes()<class_EditorSelection_method_get_top_selected_nodes>` instead."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:134
+msgid "Returns the list of top selected nodes only, excluding any children. This is useful for performing transform operations (moving them, rotating, etc.). See :ref:`get_top_selected_nodes()<class_EditorSelection_method_get_top_selected_nodes>`."
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:144
+msgid "|void| **remove_node**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_EditorSelection_method_remove_node>`"
+msgstr ""
+
+#: ../../classes/class_editorselection.rst:146
+msgid "Removes a node from the selection."
+msgstr ""

@@ -1,0 +1,307 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_compositoreffect.rst:11
+msgid "CompositorEffect"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:13
+msgid "**Experimental:** The implementation may change as more of the rendering internals are exposed over time."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:15
+msgid "**Inherits:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:17
+msgid "This resource allows for creating a custom rendering effect."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:24
+msgid "This resource defines a custom rendering effect that can be applied to :ref:`Viewport<class_Viewport>`\\ s through the viewports' :ref:`Environment<class_Environment>`. You can implement a callback that is called during rendering at a given stage of the rendering pipeline and allows you to insert additional passes. Note that this callback happens on the rendering thread. CompositorEffect is an abstract base class and must be extended to implement specific rendering logic."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:31
+msgid ":doc:`The Compositor <../tutorials/rendering/compositor>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:36
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:42
+#: ../../classes/class_compositoreffect.rst:44
+#: ../../classes/class_compositoreffect.rst:48
+#: ../../classes/class_compositoreffect.rst:50
+#: ../../classes/class_compositoreffect.rst:52
+#: ../../classes/class_compositoreffect.rst:54
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:42
+msgid ":ref:`access_resolved_color<class_CompositorEffect_property_access_resolved_color>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:44
+msgid ":ref:`access_resolved_depth<class_CompositorEffect_property_access_resolved_depth>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:46
+msgid ":ref:`EffectCallbackType<enum_CompositorEffect_EffectCallbackType>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:46
+msgid ":ref:`effect_callback_type<class_CompositorEffect_property_effect_callback_type>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:48
+msgid ":ref:`enabled<class_CompositorEffect_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:50
+msgid ":ref:`needs_motion_vectors<class_CompositorEffect_property_needs_motion_vectors>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:52
+msgid ":ref:`needs_normal_roughness<class_CompositorEffect_property_needs_normal_roughness>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:54
+msgid ":ref:`needs_separate_specular<class_CompositorEffect_property_needs_separate_specular>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:60
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:66
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:66
+msgid ":ref:`_render_callback<class_CompositorEffect_private_method__render_callback>`\\ (\\ effect_callback_type\\: :ref:`int<class_int>`, render_data\\: :ref:`RenderData<class_RenderData>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:76
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:82
+msgid "enum **EffectCallbackType**: :ref:`🔗<enum_CompositorEffect_EffectCallbackType>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:88
+msgid ":ref:`EffectCallbackType<enum_CompositorEffect_EffectCallbackType>` **EFFECT_CALLBACK_TYPE_PRE_OPAQUE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:90
+msgid "The callback is called before our opaque rendering pass, but after depth prepass (if applicable)."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:96
+msgid ":ref:`EffectCallbackType<enum_CompositorEffect_EffectCallbackType>` **EFFECT_CALLBACK_TYPE_POST_OPAQUE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:98
+msgid "The callback is called after our opaque rendering pass, but before our sky is rendered."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:104
+msgid ":ref:`EffectCallbackType<enum_CompositorEffect_EffectCallbackType>` **EFFECT_CALLBACK_TYPE_POST_SKY** = ``2``"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:106
+msgid "The callback is called after our sky is rendered, but before our back buffers are created (and if enabled, before subsurface scattering and/or screen space reflections)."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:112
+msgid ":ref:`EffectCallbackType<enum_CompositorEffect_EffectCallbackType>` **EFFECT_CALLBACK_TYPE_PRE_TRANSPARENT** = ``3``"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:114
+msgid "The callback is called before our transparent rendering pass, but after our sky is rendered and we've created our back buffers."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:120
+msgid ":ref:`EffectCallbackType<enum_CompositorEffect_EffectCallbackType>` **EFFECT_CALLBACK_TYPE_POST_TRANSPARENT** = ``4``"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:122
+msgid "The callback is called after our transparent rendering pass, but before any built-in post-processing effects and output to our render target."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:128
+msgid ":ref:`EffectCallbackType<enum_CompositorEffect_EffectCallbackType>` **EFFECT_CALLBACK_TYPE_MAX** = ``5``"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:130
+msgid "Represents the size of the :ref:`EffectCallbackType<enum_CompositorEffect_EffectCallbackType>` enum."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:139
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:145
+msgid ":ref:`bool<class_bool>` **access_resolved_color** :ref:`🔗<class_CompositorEffect_property_access_resolved_color>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:149
+msgid "|void| **set_access_resolved_color**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:150
+msgid ":ref:`bool<class_bool>` **get_access_resolved_color**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:152
+msgid "If ``true`` and MSAA is enabled, this will trigger a color buffer resolve before the effect is run."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:154
+#: ../../classes/class_compositoreffect.rst:178
+msgid "\\ **Note:** In :ref:`_render_callback()<class_CompositorEffect_private_method__render_callback>`, to access the resolved buffer use:"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:169
+msgid ":ref:`bool<class_bool>` **access_resolved_depth** :ref:`🔗<class_CompositorEffect_property_access_resolved_depth>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:173
+msgid "|void| **set_access_resolved_depth**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:174
+msgid ":ref:`bool<class_bool>` **get_access_resolved_depth**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:176
+msgid "If ``true`` and MSAA is enabled, this will trigger a depth buffer resolve before the effect is run."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:193
+msgid ":ref:`EffectCallbackType<enum_CompositorEffect_EffectCallbackType>` **effect_callback_type** :ref:`🔗<class_CompositorEffect_property_effect_callback_type>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:197
+msgid "|void| **set_effect_callback_type**\\ (\\ value\\: :ref:`EffectCallbackType<enum_CompositorEffect_EffectCallbackType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:198
+msgid ":ref:`EffectCallbackType<enum_CompositorEffect_EffectCallbackType>` **get_effect_callback_type**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:200
+msgid "The type of effect that is implemented, determines at what stage of rendering the callback is called."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:210
+msgid ":ref:`bool<class_bool>` **enabled** :ref:`🔗<class_CompositorEffect_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:214
+msgid "|void| **set_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:215
+msgid ":ref:`bool<class_bool>` **get_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:217
+msgid "If ``true`` this rendering effect is applied to any viewport it is added to."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:227
+msgid ":ref:`bool<class_bool>` **needs_motion_vectors** :ref:`🔗<class_CompositorEffect_property_needs_motion_vectors>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:231
+msgid "|void| **set_needs_motion_vectors**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:232
+msgid ":ref:`bool<class_bool>` **get_needs_motion_vectors**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:234
+msgid "If ``true`` this triggers motion vectors being calculated during the opaque render state."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:236
+msgid "\\ **Note:** In :ref:`_render_callback()<class_CompositorEffect_private_method__render_callback>`, to access the motion vector buffer use:"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:251
+msgid ":ref:`bool<class_bool>` **needs_normal_roughness** :ref:`🔗<class_CompositorEffect_property_needs_normal_roughness>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:255
+msgid "|void| **set_needs_normal_roughness**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:256
+msgid ":ref:`bool<class_bool>` **get_needs_normal_roughness**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:258
+msgid "If ``true`` this triggers normal and roughness data to be output during our depth pre-pass, only applicable for the Forward+ renderer."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:260
+msgid "\\ **Note:** In :ref:`_render_callback()<class_CompositorEffect_private_method__render_callback>`, to access the roughness buffer use:"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:267
+msgid "The raw normal and roughness buffer is stored in an optimized format, different than the one available in Spatial shaders. When sampling the buffer, a conversion function must be applied. Use this function, copied from `here <https://github.com/godotengine/godot/blob/da5f39889f155658cef7f7ec3cc1abb94e17d815/servers/rendering/renderer_rd/shaders/forward_clustered/scene_forward_clustered_inc.glsl#L334-L341>`__:"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:288
+msgid ":ref:`bool<class_bool>` **needs_separate_specular** :ref:`🔗<class_CompositorEffect_property_needs_separate_specular>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:292
+msgid "|void| **set_needs_separate_specular**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:293
+msgid ":ref:`bool<class_bool>` **get_needs_separate_specular**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:295
+msgid "If ``true`` this triggers specular data being rendered to a separate buffer and combined after effects have been applied, only applicable for the Forward+ renderer."
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:304
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:310
+msgid "|void| **_render_callback**\\ (\\ effect_callback_type\\: :ref:`int<class_int>`, render_data\\: :ref:`RenderData<class_RenderData>`\\ ) |virtual| :ref:`🔗<class_CompositorEffect_private_method__render_callback>`"
+msgstr ""
+
+#: ../../classes/class_compositoreffect.rst:312
+msgid "Implement this function with your custom rendering code. ``effect_callback_type`` should always match the effect callback type you've specified in :ref:`effect_callback_type<class_CompositorEffect_property_effect_callback_type>`. ``render_data`` provides access to the rendering state, it is only valid during rendering and should not be stored."
+msgstr ""

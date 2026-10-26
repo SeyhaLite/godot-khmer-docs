@@ -1,0 +1,194 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_tlsoptions.rst:11
+msgid "TLSOptions"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:15
+msgid "TLS configuration for clients and servers."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:22
+msgid "TLSOptions abstracts the configuration options for the :ref:`StreamPeerTLS<class_StreamPeerTLS>` and :ref:`PacketPeerDTLS<class_PacketPeerDTLS>` classes."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:24
+msgid "Objects of this class cannot be instantiated directly, and one of the static methods :ref:`client()<class_TLSOptions_method_client>`, :ref:`client_unsafe()<class_TLSOptions_method_client_unsafe>`, or :ref:`server()<class_TLSOptions_method_server>` should be used instead."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:45
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:51
+#: ../../classes/class_tlsoptions.rst:53
+#: ../../classes/class_tlsoptions.rst:67
+msgid ":ref:`TLSOptions<class_TLSOptions>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:51
+msgid ":ref:`client<class_TLSOptions_method_client>`\\ (\\ trusted_chain\\: :ref:`X509Certificate<class_X509Certificate>` = null, common_name_override\\: :ref:`String<class_String>` = \"\"\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:53
+msgid ":ref:`client_unsafe<class_TLSOptions_method_client_unsafe>`\\ (\\ trusted_chain\\: :ref:`X509Certificate<class_X509Certificate>` = null\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:55
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:55
+msgid ":ref:`get_common_name_override<class_TLSOptions_method_get_common_name_override>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:57
+#: ../../classes/class_tlsoptions.rst:61
+msgid ":ref:`X509Certificate<class_X509Certificate>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:57
+msgid ":ref:`get_own_certificate<class_TLSOptions_method_get_own_certificate>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:59
+msgid ":ref:`CryptoKey<class_CryptoKey>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:59
+msgid ":ref:`get_private_key<class_TLSOptions_method_get_private_key>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:61
+msgid ":ref:`get_trusted_ca_chain<class_TLSOptions_method_get_trusted_ca_chain>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:63
+#: ../../classes/class_tlsoptions.rst:65
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:63
+msgid ":ref:`is_server<class_TLSOptions_method_is_server>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:65
+msgid ":ref:`is_unsafe_client<class_TLSOptions_method_is_unsafe_client>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:67
+msgid ":ref:`server<class_TLSOptions_method_server>`\\ (\\ key\\: :ref:`CryptoKey<class_CryptoKey>`, certificate\\: :ref:`X509Certificate<class_X509Certificate>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:77
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:83
+msgid ":ref:`TLSOptions<class_TLSOptions>` **client**\\ (\\ trusted_chain\\: :ref:`X509Certificate<class_X509Certificate>` = null, common_name_override\\: :ref:`String<class_String>` = \"\"\\ ) |static| :ref:`🔗<class_TLSOptions_method_client>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:85
+msgid "Creates a TLS client configuration which validates certificates and their common names (fully qualified domain names)."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:87
+msgid "You can specify a custom ``trusted_chain`` of certification authorities (the default CA list will be used if ``null``), and optionally provide a ``common_name_override`` if you expect the certificate to have a common name other than the server FQDN."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:89
+#: ../../classes/class_tlsoptions.rst:103
+msgid "\\ **Note:** On the Web platform, TLS verification is always enforced against the CA list of the web browser. This is considered a security feature."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:99
+msgid ":ref:`TLSOptions<class_TLSOptions>` **client_unsafe**\\ (\\ trusted_chain\\: :ref:`X509Certificate<class_X509Certificate>` = null\\ ) |static| :ref:`🔗<class_TLSOptions_method_client_unsafe>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:101
+msgid "Creates an **unsafe** TLS client configuration where certificate validation is optional. You can optionally provide a valid ``trusted_chain``, but the common name of the certificates will never be checked. Using this configuration for purposes other than testing **is not recommended**."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:113
+msgid ":ref:`String<class_String>` **get_common_name_override**\\ (\\ ) |const| :ref:`🔗<class_TLSOptions_method_get_common_name_override>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:115
+msgid "Returns the common name (domain name) override specified when creating with :ref:`client()<class_TLSOptions_method_client>`."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:125
+msgid ":ref:`X509Certificate<class_X509Certificate>` **get_own_certificate**\\ (\\ ) |const| :ref:`🔗<class_TLSOptions_method_get_own_certificate>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:127
+msgid "Returns the :ref:`X509Certificate<class_X509Certificate>` specified when creating with :ref:`server()<class_TLSOptions_method_server>`."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:137
+msgid ":ref:`CryptoKey<class_CryptoKey>` **get_private_key**\\ (\\ ) |const| :ref:`🔗<class_TLSOptions_method_get_private_key>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:139
+msgid "Returns the :ref:`CryptoKey<class_CryptoKey>` specified when creating with :ref:`server()<class_TLSOptions_method_server>`."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:149
+msgid ":ref:`X509Certificate<class_X509Certificate>` **get_trusted_ca_chain**\\ (\\ ) |const| :ref:`🔗<class_TLSOptions_method_get_trusted_ca_chain>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:151
+msgid "Returns the CA :ref:`X509Certificate<class_X509Certificate>` chain specified when creating with :ref:`client()<class_TLSOptions_method_client>` or :ref:`client_unsafe()<class_TLSOptions_method_client_unsafe>`."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:161
+msgid ":ref:`bool<class_bool>` **is_server**\\ (\\ ) |const| :ref:`🔗<class_TLSOptions_method_is_server>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:163
+msgid "Returns ``true`` if created with :ref:`server()<class_TLSOptions_method_server>`, ``false`` otherwise."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:173
+msgid ":ref:`bool<class_bool>` **is_unsafe_client**\\ (\\ ) |const| :ref:`🔗<class_TLSOptions_method_is_unsafe_client>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:175
+msgid "Returns ``true`` if created with :ref:`client_unsafe()<class_TLSOptions_method_client_unsafe>`, ``false`` otherwise."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:185
+msgid ":ref:`TLSOptions<class_TLSOptions>` **server**\\ (\\ key\\: :ref:`CryptoKey<class_CryptoKey>`, certificate\\: :ref:`X509Certificate<class_X509Certificate>`\\ ) |static| :ref:`🔗<class_TLSOptions_method_server>`"
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:187
+msgid "Creates a TLS server configuration using the provided ``key`` and ``certificate``."
+msgstr ""
+
+#: ../../classes/class_tlsoptions.rst:189
+msgid "\\ **Note:** The ``certificate`` should include the full certificate chain up to the signing CA (certificates file can be concatenated using a general purpose text editor)."
+msgstr ""

@@ -1,0 +1,453 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:4
+msgid "C# Variant"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:6
+msgid "For a detailed explanation of Variant in general, see the :ref:`Variant <class_Variant>` documentation page."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:8
+msgid "``Godot.Variant`` is used to represent Godot's native :ref:`Variant <class_Variant>` type. Any :ref:`Variant-compatible type <c_sharp_variant_compatible_types>` can be converted from/to it. We recommend avoiding ``Godot.Variant`` unless it is necessary to interact with untyped engine APIs. Take advantage of C#'s type safety when possible."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:13
+msgid "Converting from a Variant-compatible C# type to ``Godot.Variant`` can be done using implicit conversions. There are also ``CreateFrom`` method overloads and the generic ``Variant.From<T>`` methods. Only the syntax is different: the behavior is the same."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:26
+msgid "Implicit conversions to ``Godot.Variant`` make passing variants as method arguments very convenient. For example, the third argument of :ref:`tween_property<class_Tween_method_tween_property>` specifying the final color of the tween is a ``Godot.Variant``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:35
+msgid "Converting from ``Godot.Variant`` to a C# type can be done using explicit conversions. There are also ``Variant.As{TYPE}`` methods and the generic ``Variant.As<T>`` method. All of these behave the same."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:49
+msgid "The ``Variant.As{TYPE}`` methods are typically named after C# types (``Int32``), not C# keywords (``int``)."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:52
+msgid "If the Variant type doesn't match the conversion target type, the consequences vary depending on the source and target values."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:55
+msgid "The conversion may examine the value and return a similar but potentially unexpected value of the target type. For example, the string ``\"42a\"`` may be converted to the integer ``42``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:57
+msgid "The default value of the target type may be returned."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:58
+msgid "An empty array may be returned."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:59
+msgid "An exception may be thrown."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:61
+msgid "Converting to the correct type avoids complicated behavior and should be preferred."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:63
+msgid "The ``Variant.Obj`` property returns a C# ``object`` with the correct value for any variant. This may be useful when the type of Variant is completely unknown. However, when possible, prefer more specific conversions. ``Variant.Obj`` evaluates a ``switch`` on ``Variant.VariantType`` and it may not be necessary. Also, if the result is a value type, it is boxed."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:68
+msgid "For example, if the potential for ``Variant.As<MyNode>()`` to throw an invalid cast exception isn't acceptable, consider using a ``Variant.As<GodotObject>() is MyNode n`` type pattern instead."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:73
+msgid "Since the Variant type in C# is a struct, it can't be null. To create a \"null\" Variant, use the ``default`` keyword or the ``Godot.Variant`` parameterless constructor."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:79
+msgid "Variant-compatible types"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:81
+msgid "A Variant-compatible type can be converted to and from a ``Godot.Variant``. These C# types are Variant-compatible:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:84
+msgid "All the `built-in value types <https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/built-in-types-table>`_, except ``decimal``, ``nint`` and ``nuint``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:86
+msgid "``string``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:87
+msgid "Classes derived from :ref:`GodotObject <class_Object>`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:88
+msgid "Collections types defined in the ``Godot.Collections`` namespace."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:90
+msgid "Full list of Variant types and their equivalent C# type:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:93
+msgid "Variant.Type"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:93
+msgid "C# Type"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:95
+msgid "``Nil``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:95
+msgid "``null`` (Not a type)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:96
+msgid "``Bool``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:96
+msgid "``bool``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:97
+msgid "``Int``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:97
+msgid "``long`` (Godot stores 64-bit integers in Variant)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:98
+msgid "``Float``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:98
+msgid "``double`` (Godot stores 64-bit floats in Variant)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:99
+msgid "``String``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:99
+msgid "``string``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:100
+msgid "``Vector2``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:100
+msgid "``Godot.Vector2``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:101
+msgid "``Vector2I``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:101
+msgid "``Godot.Vector2I``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:102
+msgid "``Rect2``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:102
+msgid "``Godot.Rect2``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:103
+msgid "``Rect2I``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:103
+msgid "``Godot.Rect2I``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:104
+msgid "``Vector3``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:104
+msgid "``Godot.Vector3``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:105
+msgid "``Vector3I``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:105
+msgid "``Godot.Vector3I``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:106
+msgid "``Transform2D``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:106
+msgid "``Godot.Transform2D``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:107
+msgid "``Vector4``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:107
+msgid "``Godot.Vector4``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:108
+msgid "``Vector4I``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:108
+msgid "``Godot.Vector4I``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:109
+msgid "``Plane``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:109
+msgid "``Godot.Plane``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:110
+msgid "``Quaternion``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:110
+msgid "``Godot.Quaternion``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:111
+msgid "``Aabb``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:111
+msgid "``Godot.Aabb``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:112
+msgid "``Basis``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:112
+msgid "``Godot.Basis``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:113
+msgid "``Transform3D``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:113
+msgid "``Godot.Transform3D``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:114
+msgid "``Projection``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:114
+msgid "``Godot.Projection``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:115
+msgid "``Color``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:115
+msgid "``Godot.Color``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:116
+msgid "``StringName``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:116
+msgid "``Godot.StringName``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:117
+msgid "``NodePath``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:117
+msgid "``Godot.NodePath``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:118
+msgid "``Rid``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:118
+msgid "``Godot.Rid``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:119
+msgid "``Object``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:119
+msgid "``Godot.GodotObject`` or any derived type."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:120
+msgid "``Callable``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:120
+msgid "``Godot.Callable``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:121
+msgid "``Signal``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:121
+msgid "``Godot.Signal``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:122
+msgid "``Dictionary``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:122
+msgid "``Godot.Collections.Dictionary``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:123
+msgid "``Array``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:123
+msgid "``Godot.Collections.Array``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:124
+msgid "``PackedByteArray``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:124
+msgid "``byte[]``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:125
+msgid "``PackedInt32Array``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:125
+msgid "``int[]``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:126
+msgid "``PackedInt64Array``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:126
+msgid "``long[]``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:127
+msgid "``PackedFloat32Array``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:127
+msgid "``float[]``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:128
+msgid "``PackedFloat64Array``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:128
+msgid "``double[]``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:129
+msgid "``PackedStringArray``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:129
+msgid "``string[]``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:130
+msgid "``PackedVector2Array``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:130
+msgid "``Godot.Vector2[]``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:131
+msgid "``PackedVector3Array``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:131
+msgid "``Godot.Vector3[]``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:132
+msgid "``PackedVector4Array``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:132
+msgid "``Godot.Vector4[]``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:133
+msgid "``PackedColorArray``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:133
+msgid "``Godot.Color[]``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:138
+msgid "Godot uses 64-bit integers and floats in Variant. Smaller integer and float types such as ``int``, ``short`` and ``float`` are supported since they can fit in the bigger type. Be aware that when a conversion is performed, using the wrong type will result in potential precision loss."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:145
+msgid "Enums are supported by ``Godot.Variant`` since their underlying type is an integer type which are all compatible. However, implicit conversions don't exist, enums must be manually converted to their underlying integer type before they can converted to/from ``Godot.Variant`` or use the generic ``Variant.As<T>`` and ``Variant.From<T>`` methods to convert them."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:162
+msgid "Using Variant in a generic context"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:164
+msgid "When using generics, you may be interested in restricting the generic ``T`` type to be only one of the Variant-compatible types. This can be achieved using the ``[MustBeVariant]`` attribute."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:175
+msgid "Combined with the generic ``Variant.From<T>`` allows you to obtain an instance of ``Godot.Variant`` from an instance of a generic ``T`` type. Then it can be used in any API that only supports the ``Godot.Variant`` struct."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_variant.rst:192
+msgid "In order to invoke a method with a generic parameter annotated with the ``[MustBeVariant]`` attribute, the value must be a Variant-compatible type or a generic ``T`` type annotated with the ``[MustBeVariant]`` attribute as well."
+msgstr ""

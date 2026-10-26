@@ -1,0 +1,1878 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_treeitem.rst:11
+msgid "TreeItem"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:15
+msgid "An internal control for a single item inside :ref:`Tree<class_Tree>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:22
+msgid "A single item of a :ref:`Tree<class_Tree>` control. It can contain other **TreeItem**\\ s as children, which allows it to create a hierarchy. It can also contain text and buttons. **TreeItem** is not a :ref:`Node<class_Node>`, it is internal to the :ref:`Tree<class_Tree>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:24
+msgid "To create a **TreeItem**, use :ref:`Tree.create_item()<class_Tree_method_create_item>` or :ref:`create_child()<class_TreeItem_method_create_child>`. To remove a **TreeItem**, use :ref:`Object.free()<class_Object_method_free>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:26
+msgid "\\ **Note:** The ID values used for buttons are 32-bit, unlike :ref:`int<class_int>` which is always 64-bit. They go from ``-2147483648`` to ``2147483647``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:31
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:37
+#: ../../classes/class_treeitem.rst:41
+#: ../../classes/class_treeitem.rst:43
+#: ../../classes/class_treeitem.rst:113
+#: ../../classes/class_treeitem.rst:169
+#: ../../classes/class_treeitem.rst:171
+#: ../../classes/class_treeitem.rst:173
+#: ../../classes/class_treeitem.rst:175
+#: ../../classes/class_treeitem.rst:177
+#: ../../classes/class_treeitem.rst:179
+#: ../../classes/class_treeitem.rst:181
+#: ../../classes/class_treeitem.rst:183
+#: ../../classes/class_treeitem.rst:185
+#: ../../classes/class_treeitem.rst:187
+#: ../../classes/class_treeitem.rst:189
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:37
+msgid ":ref:`collapsed<class_TreeItem_property_collapsed>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:39
+#: ../../classes/class_treeitem.rst:81
+#: ../../classes/class_treeitem.rst:85
+#: ../../classes/class_treeitem.rst:87
+#: ../../classes/class_treeitem.rst:95
+#: ../../classes/class_treeitem.rst:107
+#: ../../classes/class_treeitem.rst:119
+#: ../../classes/class_treeitem.rst:127
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:39
+msgid ":ref:`custom_minimum_height<class_TreeItem_property_custom_minimum_height>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:41
+msgid ":ref:`disable_folding<class_TreeItem_property_disable_folding>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:43
+msgid ":ref:`visible<class_TreeItem_property_visible>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:49
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:55
+#: ../../classes/class_treeitem.rst:57
+#: ../../classes/class_treeitem.rst:59
+#: ../../classes/class_treeitem.rst:61
+#: ../../classes/class_treeitem.rst:63
+#: ../../classes/class_treeitem.rst:65
+#: ../../classes/class_treeitem.rst:69
+#: ../../classes/class_treeitem.rst:71
+#: ../../classes/class_treeitem.rst:191
+#: ../../classes/class_treeitem.rst:193
+#: ../../classes/class_treeitem.rst:195
+#: ../../classes/class_treeitem.rst:197
+#: ../../classes/class_treeitem.rst:199
+#: ../../classes/class_treeitem.rst:201
+#: ../../classes/class_treeitem.rst:203
+#: ../../classes/class_treeitem.rst:205
+#: ../../classes/class_treeitem.rst:207
+#: ../../classes/class_treeitem.rst:209
+#: ../../classes/class_treeitem.rst:211
+#: ../../classes/class_treeitem.rst:213
+#: ../../classes/class_treeitem.rst:215
+#: ../../classes/class_treeitem.rst:217
+#: ../../classes/class_treeitem.rst:219
+#: ../../classes/class_treeitem.rst:221
+#: ../../classes/class_treeitem.rst:223
+#: ../../classes/class_treeitem.rst:225
+#: ../../classes/class_treeitem.rst:227
+#: ../../classes/class_treeitem.rst:229
+#: ../../classes/class_treeitem.rst:231
+#: ../../classes/class_treeitem.rst:233
+#: ../../classes/class_treeitem.rst:235
+#: ../../classes/class_treeitem.rst:237
+#: ../../classes/class_treeitem.rst:239
+#: ../../classes/class_treeitem.rst:241
+#: ../../classes/class_treeitem.rst:243
+#: ../../classes/class_treeitem.rst:245
+#: ../../classes/class_treeitem.rst:247
+#: ../../classes/class_treeitem.rst:249
+#: ../../classes/class_treeitem.rst:251
+#: ../../classes/class_treeitem.rst:253
+#: ../../classes/class_treeitem.rst:255
+#: ../../classes/class_treeitem.rst:257
+#: ../../classes/class_treeitem.rst:259
+#: ../../classes/class_treeitem.rst:261
+#: ../../classes/class_treeitem.rst:263
+#: ../../classes/class_treeitem.rst:265
+#: ../../classes/class_treeitem.rst:267
+#: ../../classes/class_treeitem.rst:269
+#: ../../classes/class_treeitem.rst:271
+#: ../../classes/class_treeitem.rst:273
+#: ../../classes/class_treeitem.rst:275
+#: ../../classes/class_treeitem.rst:277
+#: ../../classes/class_treeitem.rst:279
+#: ../../classes/class_treeitem.rst:281
+#: ../../classes/class_treeitem.rst:283
+#: ../../classes/class_treeitem.rst:285
+#: ../../classes/class_treeitem.rst:287
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:55
+msgid ":ref:`add_button<class_TreeItem_method_add_button>`\\ (\\ column\\: :ref:`int<class_int>`, button\\: :ref:`Texture2D<class_Texture2D>`, id\\: :ref:`int<class_int>` = -1, disabled\\: :ref:`bool<class_bool>` = false, tooltip_text\\: :ref:`String<class_String>` = \"\", description\\: :ref:`String<class_String>` = \"\"\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:57
+msgid ":ref:`add_child<class_TreeItem_method_add_child>`\\ (\\ child\\: :ref:`TreeItem<class_TreeItem>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:59
+msgid ":ref:`call_recursive<class_TreeItem_method_call_recursive>`\\ (\\ method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:61
+msgid ":ref:`clear_buttons<class_TreeItem_method_clear_buttons>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:63
+msgid ":ref:`clear_custom_bg_color<class_TreeItem_method_clear_custom_bg_color>`\\ (\\ column\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:65
+msgid ":ref:`clear_custom_color<class_TreeItem_method_clear_custom_color>`\\ (\\ column\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:67
+#: ../../classes/class_treeitem.rst:93
+#: ../../classes/class_treeitem.rst:115
+#: ../../classes/class_treeitem.rst:133
+#: ../../classes/class_treeitem.rst:135
+#: ../../classes/class_treeitem.rst:137
+#: ../../classes/class_treeitem.rst:139
+#: ../../classes/class_treeitem.rst:141
+#: ../../classes/class_treeitem.rst:143
+#: ../../classes/class_treeitem.rst:145
+msgid ":ref:`TreeItem<class_TreeItem>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:67
+msgid ":ref:`create_child<class_TreeItem_method_create_child>`\\ (\\ index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:69
+msgid ":ref:`deselect<class_TreeItem_method_deselect>`\\ (\\ column\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:71
+msgid ":ref:`erase_button<class_TreeItem_method_erase_button>`\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:73
+msgid ":ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:73
+msgid ":ref:`get_auto_translate_mode<class_TreeItem_method_get_auto_translate_mode>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:75
+msgid ":ref:`AutowrapMode<enum_TextServer_AutowrapMode>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:75
+msgid ":ref:`get_autowrap_mode<class_TreeItem_method_get_autowrap_mode>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:77
+msgid "|bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\]"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:77
+msgid ":ref:`get_autowrap_trim_flags<class_TreeItem_method_get_autowrap_trim_flags>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:79
+#: ../../classes/class_treeitem.rst:117
+#: ../../classes/class_treeitem.rst:123
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:79
+msgid ":ref:`get_button<class_TreeItem_method_get_button>`\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:81
+msgid ":ref:`get_button_by_id<class_TreeItem_method_get_button_by_id>`\\ (\\ column\\: :ref:`int<class_int>`, id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:83
+#: ../../classes/class_treeitem.rst:99
+#: ../../classes/class_treeitem.rst:101
+#: ../../classes/class_treeitem.rst:121
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:83
+msgid ":ref:`get_button_color<class_TreeItem_method_get_button_color>`\\ (\\ column\\: :ref:`int<class_int>`, id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:85
+msgid ":ref:`get_button_count<class_TreeItem_method_get_button_count>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:87
+msgid ":ref:`get_button_id<class_TreeItem_method_get_button_id>`\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:89
+#: ../../classes/class_treeitem.rst:111
+#: ../../classes/class_treeitem.rst:129
+#: ../../classes/class_treeitem.rst:155
+#: ../../classes/class_treeitem.rst:157
+#: ../../classes/class_treeitem.rst:165
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:89
+msgid ":ref:`get_button_tooltip_text<class_TreeItem_method_get_button_tooltip_text>`\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:91
+msgid ":ref:`TreeCellMode<enum_TreeItem_TreeCellMode>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:91
+msgid ":ref:`get_cell_mode<class_TreeItem_method_get_cell_mode>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:93
+msgid ":ref:`get_child<class_TreeItem_method_get_child>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:95
+msgid ":ref:`get_child_count<class_TreeItem_method_get_child_count>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:97
+msgid ":ref:`Array<class_Array>`\\[:ref:`TreeItem<class_TreeItem>`\\]"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:97
+msgid ":ref:`get_children<class_TreeItem_method_get_children>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:99
+msgid ":ref:`get_custom_bg_color<class_TreeItem_method_get_custom_bg_color>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:101
+msgid ":ref:`get_custom_color<class_TreeItem_method_get_custom_color>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:103
+msgid ":ref:`Callable<class_Callable>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:103
+msgid ":ref:`get_custom_draw_callback<class_TreeItem_method_get_custom_draw_callback>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:105
+msgid ":ref:`Font<class_Font>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:105
+msgid ":ref:`get_custom_font<class_TreeItem_method_get_custom_font>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:107
+msgid ":ref:`get_custom_font_size<class_TreeItem_method_get_custom_font_size>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:109
+msgid ":ref:`StyleBox<class_StyleBox>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:109
+msgid ":ref:`get_custom_stylebox<class_TreeItem_method_get_custom_stylebox>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:111
+msgid ":ref:`get_description<class_TreeItem_method_get_description>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:113
+msgid ":ref:`get_expand_right<class_TreeItem_method_get_expand_right>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:115
+msgid ":ref:`get_first_child<class_TreeItem_method_get_first_child>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:117
+msgid ":ref:`get_icon<class_TreeItem_method_get_icon>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:119
+msgid ":ref:`get_icon_max_width<class_TreeItem_method_get_icon_max_width>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:121
+msgid ":ref:`get_icon_modulate<class_TreeItem_method_get_icon_modulate>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:123
+msgid ":ref:`get_icon_overlay<class_TreeItem_method_get_icon_overlay>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:125
+msgid ":ref:`Rect2<class_Rect2>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:125
+msgid ":ref:`get_icon_region<class_TreeItem_method_get_icon_region>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:127
+msgid ":ref:`get_index<class_TreeItem_method_get_index>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:129
+msgid ":ref:`get_language<class_TreeItem_method_get_language>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:131
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:131
+msgid ":ref:`get_metadata<class_TreeItem_method_get_metadata>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:133
+msgid ":ref:`get_next<class_TreeItem_method_get_next>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:135
+msgid ":ref:`get_next_in_tree<class_TreeItem_method_get_next_in_tree>`\\ (\\ wrap\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:137
+msgid ":ref:`get_next_visible<class_TreeItem_method_get_next_visible>`\\ (\\ wrap\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:139
+msgid ":ref:`get_parent<class_TreeItem_method_get_parent>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:141
+msgid ":ref:`get_prev<class_TreeItem_method_get_prev>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:143
+msgid ":ref:`get_prev_in_tree<class_TreeItem_method_get_prev_in_tree>`\\ (\\ wrap\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:145
+msgid ":ref:`get_prev_visible<class_TreeItem_method_get_prev_visible>`\\ (\\ wrap\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:147
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:147
+msgid ":ref:`get_range<class_TreeItem_method_get_range>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:149
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:149
+msgid ":ref:`get_range_config<class_TreeItem_method_get_range_config>`\\ (\\ column\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:151
+msgid ":ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:151
+msgid ":ref:`get_structured_text_bidi_override<class_TreeItem_method_get_structured_text_bidi_override>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:153
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:153
+msgid ":ref:`get_structured_text_bidi_override_options<class_TreeItem_method_get_structured_text_bidi_override_options>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:155
+msgid ":ref:`get_suffix<class_TreeItem_method_get_suffix>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:157
+msgid ":ref:`get_text<class_TreeItem_method_get_text>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:159
+msgid ":ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:159
+msgid ":ref:`get_text_alignment<class_TreeItem_method_get_text_alignment>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:161
+msgid ":ref:`TextDirection<enum_Control_TextDirection>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:161
+msgid ":ref:`get_text_direction<class_TreeItem_method_get_text_direction>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:163
+msgid ":ref:`OverrunBehavior<enum_TextServer_OverrunBehavior>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:163
+msgid ":ref:`get_text_overrun_behavior<class_TreeItem_method_get_text_overrun_behavior>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:165
+msgid ":ref:`get_tooltip_text<class_TreeItem_method_get_tooltip_text>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:167
+msgid ":ref:`Tree<class_Tree>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:167
+msgid ":ref:`get_tree<class_TreeItem_method_get_tree>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:169
+msgid ":ref:`is_accepting_children<class_TreeItem_method_is_accepting_children>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:171
+msgid ":ref:`is_any_collapsed<class_TreeItem_method_is_any_collapsed>`\\ (\\ only_visible\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:173
+msgid ":ref:`is_button_disabled<class_TreeItem_method_is_button_disabled>`\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:175
+msgid ":ref:`is_checked<class_TreeItem_method_is_checked>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:177
+msgid ":ref:`is_custom_set_as_button<class_TreeItem_method_is_custom_set_as_button>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:179
+msgid ":ref:`is_edit_multiline<class_TreeItem_method_is_edit_multiline>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:181
+msgid ":ref:`is_editable<class_TreeItem_method_is_editable>`\\ (\\ column\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:183
+msgid ":ref:`is_indeterminate<class_TreeItem_method_is_indeterminate>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:185
+msgid ":ref:`is_selectable<class_TreeItem_method_is_selectable>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:187
+msgid ":ref:`is_selected<class_TreeItem_method_is_selected>`\\ (\\ column\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:189
+msgid ":ref:`is_visible_in_tree<class_TreeItem_method_is_visible_in_tree>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:191
+msgid ":ref:`move_after<class_TreeItem_method_move_after>`\\ (\\ item\\: :ref:`TreeItem<class_TreeItem>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:193
+msgid ":ref:`move_before<class_TreeItem_method_move_before>`\\ (\\ item\\: :ref:`TreeItem<class_TreeItem>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:195
+msgid ":ref:`propagate_check<class_TreeItem_method_propagate_check>`\\ (\\ column\\: :ref:`int<class_int>`, emit_signal\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:197
+msgid ":ref:`remove_child<class_TreeItem_method_remove_child>`\\ (\\ child\\: :ref:`TreeItem<class_TreeItem>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:199
+msgid ":ref:`select<class_TreeItem_method_select>`\\ (\\ column\\: :ref:`int<class_int>`, set_as_cursor\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:201
+msgid ":ref:`set_accept_children<class_TreeItem_method_set_accept_children>`\\ (\\ allowed\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:203
+msgid ":ref:`set_auto_translate_mode<class_TreeItem_method_set_auto_translate_mode>`\\ (\\ column\\: :ref:`int<class_int>`, mode\\: :ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:205
+msgid ":ref:`set_autowrap_mode<class_TreeItem_method_set_autowrap_mode>`\\ (\\ column\\: :ref:`int<class_int>`, autowrap_mode\\: :ref:`AutowrapMode<enum_TextServer_AutowrapMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:207
+msgid ":ref:`set_autowrap_trim_flags<class_TreeItem_method_set_autowrap_trim_flags>`\\ (\\ column\\: :ref:`int<class_int>`, flags\\: |bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:209
+msgid ":ref:`set_button<class_TreeItem_method_set_button>`\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`, button\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:211
+msgid ":ref:`set_button_color<class_TreeItem_method_set_button_color>`\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:213
+msgid ":ref:`set_button_description<class_TreeItem_method_set_button_description>`\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`, description\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:215
+msgid ":ref:`set_button_disabled<class_TreeItem_method_set_button_disabled>`\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:217
+msgid ":ref:`set_button_tooltip_text<class_TreeItem_method_set_button_tooltip_text>`\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`, tooltip\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:219
+msgid ":ref:`set_cell_mode<class_TreeItem_method_set_cell_mode>`\\ (\\ column\\: :ref:`int<class_int>`, mode\\: :ref:`TreeCellMode<enum_TreeItem_TreeCellMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:221
+msgid ":ref:`set_checked<class_TreeItem_method_set_checked>`\\ (\\ column\\: :ref:`int<class_int>`, checked\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:223
+msgid ":ref:`set_collapsed_recursive<class_TreeItem_method_set_collapsed_recursive>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:225
+msgid ":ref:`set_custom_as_button<class_TreeItem_method_set_custom_as_button>`\\ (\\ column\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:227
+msgid ":ref:`set_custom_bg_color<class_TreeItem_method_set_custom_bg_color>`\\ (\\ column\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`, just_outline\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:229
+msgid ":ref:`set_custom_color<class_TreeItem_method_set_custom_color>`\\ (\\ column\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:231
+msgid ":ref:`set_custom_draw<class_TreeItem_method_set_custom_draw>`\\ (\\ column\\: :ref:`int<class_int>`, object\\: :ref:`Object<class_Object>`, callback\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:233
+msgid ":ref:`set_custom_draw_callback<class_TreeItem_method_set_custom_draw_callback>`\\ (\\ column\\: :ref:`int<class_int>`, callback\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:235
+msgid ":ref:`set_custom_font<class_TreeItem_method_set_custom_font>`\\ (\\ column\\: :ref:`int<class_int>`, font\\: :ref:`Font<class_Font>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:237
+msgid ":ref:`set_custom_font_size<class_TreeItem_method_set_custom_font_size>`\\ (\\ column\\: :ref:`int<class_int>`, font_size\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:239
+msgid ":ref:`set_custom_stylebox<class_TreeItem_method_set_custom_stylebox>`\\ (\\ column\\: :ref:`int<class_int>`, stylebox\\: :ref:`StyleBox<class_StyleBox>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:241
+msgid ":ref:`set_description<class_TreeItem_method_set_description>`\\ (\\ column\\: :ref:`int<class_int>`, description\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:243
+msgid ":ref:`set_edit_multiline<class_TreeItem_method_set_edit_multiline>`\\ (\\ column\\: :ref:`int<class_int>`, multiline\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:245
+msgid ":ref:`set_editable<class_TreeItem_method_set_editable>`\\ (\\ column\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:247
+msgid ":ref:`set_expand_right<class_TreeItem_method_set_expand_right>`\\ (\\ column\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:249
+msgid ":ref:`set_icon<class_TreeItem_method_set_icon>`\\ (\\ column\\: :ref:`int<class_int>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:251
+msgid ":ref:`set_icon_max_width<class_TreeItem_method_set_icon_max_width>`\\ (\\ column\\: :ref:`int<class_int>`, width\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:253
+msgid ":ref:`set_icon_modulate<class_TreeItem_method_set_icon_modulate>`\\ (\\ column\\: :ref:`int<class_int>`, modulate\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:255
+msgid ":ref:`set_icon_overlay<class_TreeItem_method_set_icon_overlay>`\\ (\\ column\\: :ref:`int<class_int>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:257
+msgid ":ref:`set_icon_region<class_TreeItem_method_set_icon_region>`\\ (\\ column\\: :ref:`int<class_int>`, region\\: :ref:`Rect2<class_Rect2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:259
+msgid ":ref:`set_indeterminate<class_TreeItem_method_set_indeterminate>`\\ (\\ column\\: :ref:`int<class_int>`, indeterminate\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:261
+msgid ":ref:`set_language<class_TreeItem_method_set_language>`\\ (\\ column\\: :ref:`int<class_int>`, language\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:263
+msgid ":ref:`set_metadata<class_TreeItem_method_set_metadata>`\\ (\\ column\\: :ref:`int<class_int>`, meta\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:265
+msgid ":ref:`set_range<class_TreeItem_method_set_range>`\\ (\\ column\\: :ref:`int<class_int>`, value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:267
+msgid ":ref:`set_range_config<class_TreeItem_method_set_range_config>`\\ (\\ column\\: :ref:`int<class_int>`, min\\: :ref:`float<class_float>`, max\\: :ref:`float<class_float>`, step\\: :ref:`float<class_float>`, expr\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:269
+msgid ":ref:`set_selectable<class_TreeItem_method_set_selectable>`\\ (\\ column\\: :ref:`int<class_int>`, selectable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:271
+msgid ":ref:`set_structured_text_bidi_override<class_TreeItem_method_set_structured_text_bidi_override>`\\ (\\ column\\: :ref:`int<class_int>`, parser\\: :ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:273
+msgid ":ref:`set_structured_text_bidi_override_options<class_TreeItem_method_set_structured_text_bidi_override_options>`\\ (\\ column\\: :ref:`int<class_int>`, args\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:275
+msgid ":ref:`set_suffix<class_TreeItem_method_set_suffix>`\\ (\\ column\\: :ref:`int<class_int>`, text\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:277
+msgid ":ref:`set_text<class_TreeItem_method_set_text>`\\ (\\ column\\: :ref:`int<class_int>`, text\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:279
+msgid ":ref:`set_text_alignment<class_TreeItem_method_set_text_alignment>`\\ (\\ column\\: :ref:`int<class_int>`, text_alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:281
+msgid ":ref:`set_text_direction<class_TreeItem_method_set_text_direction>`\\ (\\ column\\: :ref:`int<class_int>`, direction\\: :ref:`TextDirection<enum_Control_TextDirection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:283
+msgid ":ref:`set_text_overrun_behavior<class_TreeItem_method_set_text_overrun_behavior>`\\ (\\ column\\: :ref:`int<class_int>`, overrun_behavior\\: :ref:`OverrunBehavior<enum_TextServer_OverrunBehavior>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:285
+msgid ":ref:`set_tooltip_text<class_TreeItem_method_set_tooltip_text>`\\ (\\ column\\: :ref:`int<class_int>`, tooltip\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:287
+msgid ":ref:`uncollapse_tree<class_TreeItem_method_uncollapse_tree>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:297
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:303
+msgid "enum **TreeCellMode**: :ref:`🔗<enum_TreeItem_TreeCellMode>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:309
+msgid ":ref:`TreeCellMode<enum_TreeItem_TreeCellMode>` **CELL_MODE_STRING** = ``0``"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:311
+msgid "Cell shows a string label, optionally with an icon. When editable, the text can be edited using a :ref:`LineEdit<class_LineEdit>`, or a :ref:`TextEdit<class_TextEdit>` popup if :ref:`set_edit_multiline()<class_TreeItem_method_set_edit_multiline>` is used."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:317
+msgid ":ref:`TreeCellMode<enum_TreeItem_TreeCellMode>` **CELL_MODE_CHECK** = ``1``"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:319
+msgid "Cell shows a checkbox, optionally with text and an icon. The checkbox can be pressed, released, or indeterminate (via :ref:`set_indeterminate()<class_TreeItem_method_set_indeterminate>`). The checkbox can't be clicked unless the cell is editable."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:325
+msgid ":ref:`TreeCellMode<enum_TreeItem_TreeCellMode>` **CELL_MODE_RANGE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:327
+msgid "Cell shows a numeric range. When editable, it can be edited using a range slider. Use :ref:`set_range()<class_TreeItem_method_set_range>` to set the value and :ref:`set_range_config()<class_TreeItem_method_set_range_config>` to configure the range."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:329
+msgid "This cell can also be used in a text dropdown mode when you assign a text with :ref:`set_text()<class_TreeItem_method_set_text>`. Separate options with a comma, e.g. ``\"Option1,Option2,Option3\"``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:335
+msgid ":ref:`TreeCellMode<enum_TreeItem_TreeCellMode>` **CELL_MODE_ICON** = ``3``"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:337
+msgid "Cell shows an icon. It can't be edited nor display text. The icon is always centered within the cell."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:343
+msgid ":ref:`TreeCellMode<enum_TreeItem_TreeCellMode>` **CELL_MODE_CUSTOM** = ``4``"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:345
+msgid "Cell shows as a clickable button. It will display an arrow similar to :ref:`OptionButton<class_OptionButton>`, but doesn't feature a dropdown (for that you can use :ref:`CELL_MODE_RANGE<class_TreeItem_constant_CELL_MODE_RANGE>`). Clicking the button emits the :ref:`Tree.item_edited<class_Tree_signal_item_edited>` signal. The button is flat by default, you can use :ref:`set_custom_as_button()<class_TreeItem_method_set_custom_as_button>` to display it with a :ref:`StyleBox<class_StyleBox>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:347
+msgid "This mode also supports custom drawing using :ref:`set_custom_draw_callback()<class_TreeItem_method_set_custom_draw_callback>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:356
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:362
+msgid ":ref:`bool<class_bool>` **collapsed** :ref:`🔗<class_TreeItem_property_collapsed>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:366
+msgid "|void| **set_collapsed**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:367
+msgid ":ref:`bool<class_bool>` **is_collapsed**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:369
+msgid "If ``true``, the TreeItem is collapsed."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:379
+msgid ":ref:`int<class_int>` **custom_minimum_height** :ref:`🔗<class_TreeItem_property_custom_minimum_height>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:383
+msgid "|void| **set_custom_minimum_height**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:384
+msgid ":ref:`int<class_int>` **get_custom_minimum_height**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:386
+msgid "The custom minimum height."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:396
+msgid ":ref:`bool<class_bool>` **disable_folding** :ref:`🔗<class_TreeItem_property_disable_folding>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:400
+msgid "|void| **set_disable_folding**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:401
+msgid ":ref:`bool<class_bool>` **is_folding_disabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:403
+msgid "If ``true``, folding is disabled for this TreeItem."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:413
+msgid ":ref:`bool<class_bool>` **visible** :ref:`🔗<class_TreeItem_property_visible>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:417
+msgid "|void| **set_visible**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:418
+msgid ":ref:`bool<class_bool>` **is_visible**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:420
+msgid "If ``true``, the **TreeItem** is visible (default)."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:422
+msgid "Note that if a **TreeItem** is set to not be visible, none of its children will be visible either."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:431
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:437
+msgid "|void| **add_button**\\ (\\ column\\: :ref:`int<class_int>`, button\\: :ref:`Texture2D<class_Texture2D>`, id\\: :ref:`int<class_int>` = -1, disabled\\: :ref:`bool<class_bool>` = false, tooltip_text\\: :ref:`String<class_String>` = \"\", description\\: :ref:`String<class_String>` = \"\"\\ ) :ref:`🔗<class_TreeItem_method_add_button>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:439
+msgid "Adds a button with :ref:`Texture2D<class_Texture2D>` ``button`` to the end of the cell at column ``column``. The ``id`` is used to identify the button in the according :ref:`Tree.button_clicked<class_Tree_signal_button_clicked>` signal and can be different from the buttons index. If not specified, the next available index is used, which may be retrieved by calling :ref:`get_button_count()<class_TreeItem_method_get_button_count>` immediately before this method. Optionally, the button can be ``disabled`` and have a ``tooltip_text``. ``description`` is used as the button description for assistive apps."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:449
+msgid "|void| **add_child**\\ (\\ child\\: :ref:`TreeItem<class_TreeItem>`\\ ) :ref:`🔗<class_TreeItem_method_add_child>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:451
+msgid "Adds a previously unparented **TreeItem** as a direct child of this one. The ``child`` item must not be a part of any :ref:`Tree<class_Tree>` or parented to any **TreeItem**. See also :ref:`remove_child()<class_TreeItem_method_remove_child>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:461
+msgid "|void| **call_recursive**\\ (\\ method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg| :ref:`🔗<class_TreeItem_method_call_recursive>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:463
+msgid "Calls the ``method`` on the actual TreeItem and its children recursively. Pass parameters as a comma separated list."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:473
+msgid "|void| **clear_buttons**\\ (\\ ) :ref:`🔗<class_TreeItem_method_clear_buttons>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:475
+msgid "Removes all buttons from all columns of this item."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:485
+msgid "|void| **clear_custom_bg_color**\\ (\\ column\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TreeItem_method_clear_custom_bg_color>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:487
+msgid "Resets the background color for the given column to default."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:497
+msgid "|void| **clear_custom_color**\\ (\\ column\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TreeItem_method_clear_custom_color>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:499
+msgid "Resets the color for the given column to default."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:509
+msgid ":ref:`TreeItem<class_TreeItem>` **create_child**\\ (\\ index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_TreeItem_method_create_child>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:511
+msgid "Creates an item and adds it as a child."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:513
+msgid "The new item will be inserted as position ``index`` (the default value ``-1`` means the last position), or it will be the last child if ``index`` is higher than the child count."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:523
+msgid "|void| **deselect**\\ (\\ column\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TreeItem_method_deselect>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:525
+msgid "Deselects the given column."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:535
+msgid "|void| **erase_button**\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TreeItem_method_erase_button>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:537
+msgid "Removes the button at index ``button_index`` in column ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:547
+msgid ":ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>` **get_auto_translate_mode**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_auto_translate_mode>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:549
+msgid "Returns the column's auto translate mode."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:559
+msgid ":ref:`AutowrapMode<enum_TextServer_AutowrapMode>` **get_autowrap_mode**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_autowrap_mode>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:561
+msgid "Returns the text autowrap mode in the given ``column``. By default it is :ref:`TextServer.AUTOWRAP_OFF<class_TextServer_constant_AUTOWRAP_OFF>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:571
+msgid "|bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\] **get_autowrap_trim_flags**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_autowrap_trim_flags>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:573
+msgid "Returns the autowrap trim flags for the given ``column``. By default, both :ref:`TextServer.BREAK_TRIM_START_EDGE_SPACES<class_TextServer_constant_BREAK_TRIM_START_EDGE_SPACES>` and :ref:`TextServer.BREAK_TRIM_END_EDGE_SPACES<class_TextServer_constant_BREAK_TRIM_END_EDGE_SPACES>` are enabled."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:583
+msgid ":ref:`Texture2D<class_Texture2D>` **get_button**\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_button>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:585
+msgid "Returns the :ref:`Texture2D<class_Texture2D>` of the button at index ``button_index`` in column ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:595
+msgid ":ref:`int<class_int>` **get_button_by_id**\\ (\\ column\\: :ref:`int<class_int>`, id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_button_by_id>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:597
+msgid "Returns the button index if there is a button with ID ``id`` in column ``column``, otherwise returns -1."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:607
+msgid ":ref:`Color<class_Color>` **get_button_color**\\ (\\ column\\: :ref:`int<class_int>`, id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_button_color>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:609
+msgid "Returns the color of the button with ID ``id`` in column ``column``. If the specified button does not exist, returns :ref:`Color.BLACK<class_Color_constant_BLACK>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:619
+msgid ":ref:`int<class_int>` **get_button_count**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_button_count>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:621
+msgid "Returns the number of buttons in column ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:631
+msgid ":ref:`int<class_int>` **get_button_id**\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_button_id>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:633
+msgid "Returns the ID for the button at index ``button_index`` in column ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:643
+msgid ":ref:`String<class_String>` **get_button_tooltip_text**\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_button_tooltip_text>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:645
+msgid "Returns the tooltip text for the button at index ``button_index`` in column ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:655
+msgid ":ref:`TreeCellMode<enum_TreeItem_TreeCellMode>` **get_cell_mode**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_cell_mode>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:657
+msgid "Returns the column's cell mode."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:667
+msgid ":ref:`TreeItem<class_TreeItem>` **get_child**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TreeItem_method_get_child>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:669
+msgid "Returns a child item by its ``index`` (see :ref:`get_child_count()<class_TreeItem_method_get_child_count>`). This method is often used for iterating all children of an item."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:671
+msgid "Negative indices access the children from the last one."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:681
+msgid ":ref:`int<class_int>` **get_child_count**\\ (\\ ) :ref:`🔗<class_TreeItem_method_get_child_count>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:683
+msgid "Returns the number of child items."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:693
+msgid ":ref:`Array<class_Array>`\\[:ref:`TreeItem<class_TreeItem>`\\] **get_children**\\ (\\ ) :ref:`🔗<class_TreeItem_method_get_children>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:695
+msgid "Returns an array of references to the item's children."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:705
+msgid ":ref:`Color<class_Color>` **get_custom_bg_color**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_custom_bg_color>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:707
+msgid "Returns the custom background color of column ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:717
+msgid ":ref:`Color<class_Color>` **get_custom_color**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_custom_color>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:719
+msgid "Returns the custom color of column ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:729
+msgid ":ref:`Callable<class_Callable>` **get_custom_draw_callback**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_custom_draw_callback>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:731
+msgid "Returns the custom callback of column ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:741
+msgid ":ref:`Font<class_Font>` **get_custom_font**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_custom_font>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:743
+msgid "Returns custom font used to draw text in the column ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:753
+msgid ":ref:`int<class_int>` **get_custom_font_size**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_custom_font_size>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:755
+msgid "Returns custom font size used to draw text in the column ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:765
+msgid ":ref:`StyleBox<class_StyleBox>` **get_custom_stylebox**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_custom_stylebox>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:767
+msgid "Returns the given column's custom :ref:`StyleBox<class_StyleBox>` used to draw the background."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:777
+msgid ":ref:`String<class_String>` **get_description**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_description>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:779
+msgid "Returns the given column's description for assistive apps."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:789
+msgid ":ref:`bool<class_bool>` **get_expand_right**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_expand_right>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:791
+msgid "Returns ``true`` if ``expand_right`` is set."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:801
+msgid ":ref:`TreeItem<class_TreeItem>` **get_first_child**\\ (\\ ) |const| :ref:`🔗<class_TreeItem_method_get_first_child>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:803
+msgid "Returns the TreeItem's first child."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:813
+msgid ":ref:`Texture2D<class_Texture2D>` **get_icon**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_icon>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:815
+msgid "Returns the given column's icon :ref:`Texture2D<class_Texture2D>`. Error if no icon is set."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:825
+msgid ":ref:`int<class_int>` **get_icon_max_width**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_icon_max_width>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:827
+msgid "Returns the maximum allowed width of the icon in the given ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:837
+msgid ":ref:`Color<class_Color>` **get_icon_modulate**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:839
+msgid "Returns the :ref:`Color<class_Color>` modulating the column's icon."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:849
+msgid ":ref:`Texture2D<class_Texture2D>` **get_icon_overlay**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_icon_overlay>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:851
+msgid "Returns the given column's icon overlay :ref:`Texture2D<class_Texture2D>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:861
+msgid ":ref:`Rect2<class_Rect2>` **get_icon_region**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_icon_region>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:863
+msgid "Returns the icon :ref:`Texture2D<class_Texture2D>` region as :ref:`Rect2<class_Rect2>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:873
+msgid ":ref:`int<class_int>` **get_index**\\ (\\ ) :ref:`🔗<class_TreeItem_method_get_index>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:875
+msgid "Returns the node's order in the tree. For example, if called on the first child item the position is ``0``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:885
+msgid ":ref:`String<class_String>` **get_language**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_language>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:887
+msgid "Returns item's text language code."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:897
+msgid ":ref:`Variant<class_Variant>` **get_metadata**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_metadata>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:899
+msgid "Returns the metadata value that was set for the given column using :ref:`set_metadata()<class_TreeItem_method_set_metadata>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:909
+msgid ":ref:`TreeItem<class_TreeItem>` **get_next**\\ (\\ ) |const| :ref:`🔗<class_TreeItem_method_get_next>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:911
+msgid "Returns the next sibling TreeItem in the tree or a ``null`` object if there is none."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:921
+msgid ":ref:`TreeItem<class_TreeItem>` **get_next_in_tree**\\ (\\ wrap\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_TreeItem_method_get_next_in_tree>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:923
+msgid "Returns the next TreeItem in the tree (in the context of a depth-first search) or a ``null`` object if there is none."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:925
+msgid "If ``wrap`` is enabled, the method will wrap around to the first element in the tree when called on the last element, otherwise it returns ``null``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:935
+msgid ":ref:`TreeItem<class_TreeItem>` **get_next_visible**\\ (\\ wrap\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_TreeItem_method_get_next_visible>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:937
+msgid "Returns the next visible TreeItem in the tree (in the context of a depth-first search) or a ``null`` object if there is none."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:939
+msgid "If ``wrap`` is enabled, the method will wrap around to the first visible element in the tree when called on the last visible element, otherwise it returns ``null``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:949
+msgid ":ref:`TreeItem<class_TreeItem>` **get_parent**\\ (\\ ) |const| :ref:`🔗<class_TreeItem_method_get_parent>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:951
+msgid "Returns the parent TreeItem or a ``null`` object if there is none."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:961
+msgid ":ref:`TreeItem<class_TreeItem>` **get_prev**\\ (\\ ) :ref:`🔗<class_TreeItem_method_get_prev>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:963
+msgid "Returns the previous sibling TreeItem in the tree or a ``null`` object if there is none."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:973
+msgid ":ref:`TreeItem<class_TreeItem>` **get_prev_in_tree**\\ (\\ wrap\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_TreeItem_method_get_prev_in_tree>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:975
+msgid "Returns the previous TreeItem in the tree (in the context of a depth-first search) or a ``null`` object if there is none."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:977
+msgid "If ``wrap`` is enabled, the method will wrap around to the last element in the tree when called on the first visible element, otherwise it returns ``null``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:987
+msgid ":ref:`TreeItem<class_TreeItem>` **get_prev_visible**\\ (\\ wrap\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_TreeItem_method_get_prev_visible>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:989
+msgid "Returns the previous visible sibling TreeItem in the tree (in the context of a depth-first search) or a ``null`` object if there is none."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:991
+msgid "If ``wrap`` is enabled, the method will wrap around to the last visible element in the tree when called on the first visible element, otherwise it returns ``null``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1001
+msgid ":ref:`float<class_float>` **get_range**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_range>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1003
+msgid "Returns the value of a :ref:`CELL_MODE_RANGE<class_TreeItem_constant_CELL_MODE_RANGE>` column."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1013
+msgid ":ref:`Dictionary<class_Dictionary>` **get_range_config**\\ (\\ column\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TreeItem_method_get_range_config>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1015
+msgid "Returns a dictionary containing the range parameters for a given column. The keys are \"min\", \"max\", \"step\", and \"expr\"."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1025
+msgid ":ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>` **get_structured_text_bidi_override**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_structured_text_bidi_override>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1027
+msgid "Returns the BiDi algorithm override set for this cell."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1037
+msgid ":ref:`Array<class_Array>` **get_structured_text_bidi_override_options**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_structured_text_bidi_override_options>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1039
+msgid "Returns the additional BiDi options set for this cell."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1049
+msgid ":ref:`String<class_String>` **get_suffix**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_suffix>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1051
+msgid "Gets the suffix string shown after the column value."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1061
+msgid ":ref:`String<class_String>` **get_text**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_text>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1063
+msgid "Returns the given column's text."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1073
+msgid ":ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` **get_text_alignment**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_text_alignment>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1075
+msgid "Returns the given column's text alignment."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1085
+msgid ":ref:`TextDirection<enum_Control_TextDirection>` **get_text_direction**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_text_direction>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1087
+msgid "Returns item's text base writing direction."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1097
+msgid ":ref:`OverrunBehavior<enum_TextServer_OverrunBehavior>` **get_text_overrun_behavior**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_text_overrun_behavior>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1099
+msgid "Returns the clipping behavior when the text exceeds the item's bounding rectangle in the given ``column``. By default it is :ref:`TextServer.OVERRUN_TRIM_ELLIPSIS<class_TextServer_constant_OVERRUN_TRIM_ELLIPSIS>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1109
+msgid ":ref:`String<class_String>` **get_tooltip_text**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_get_tooltip_text>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1111
+msgid "Returns the given column's tooltip text."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1121
+msgid ":ref:`Tree<class_Tree>` **get_tree**\\ (\\ ) |const| :ref:`🔗<class_TreeItem_method_get_tree>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1123
+msgid "Returns the :ref:`Tree<class_Tree>` that owns this TreeItem."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1133
+msgid ":ref:`bool<class_bool>` **is_accepting_children**\\ (\\ ) |const| :ref:`🔗<class_TreeItem_method_is_accepting_children>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1135
+msgid "Returns ``true`` if this **TreeItem** is allowed to accept children."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1145
+msgid ":ref:`bool<class_bool>` **is_any_collapsed**\\ (\\ only_visible\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_TreeItem_method_is_any_collapsed>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1147
+msgid "Returns ``true`` if this **TreeItem**, or any of its descendants, is collapsed."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1149
+msgid "If ``only_visible`` is ``true`` it ignores non-visible **TreeItem**\\ s."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1159
+msgid ":ref:`bool<class_bool>` **is_button_disabled**\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_is_button_disabled>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1161
+msgid "Returns ``true`` if the button at index ``button_index`` for the given ``column`` is disabled."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1171
+msgid ":ref:`bool<class_bool>` **is_checked**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_is_checked>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1173
+msgid "Returns ``true`` if the given ``column`` is checked."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1183
+msgid ":ref:`bool<class_bool>` **is_custom_set_as_button**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_is_custom_set_as_button>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1185
+msgid "Returns ``true`` if the cell was made into a button with :ref:`set_custom_as_button()<class_TreeItem_method_set_custom_as_button>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1195
+msgid ":ref:`bool<class_bool>` **is_edit_multiline**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_is_edit_multiline>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1197
+msgid "Returns ``true`` if the given ``column`` is multiline editable."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1207
+msgid ":ref:`bool<class_bool>` **is_editable**\\ (\\ column\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TreeItem_method_is_editable>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1209
+msgid "Returns ``true`` if the given ``column`` is editable."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1219
+msgid ":ref:`bool<class_bool>` **is_indeterminate**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_is_indeterminate>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1221
+msgid "Returns ``true`` if the given ``column`` is indeterminate."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1231
+msgid ":ref:`bool<class_bool>` **is_selectable**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TreeItem_method_is_selectable>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1233
+msgid "Returns ``true`` if the given ``column`` is selectable."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1243
+msgid ":ref:`bool<class_bool>` **is_selected**\\ (\\ column\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TreeItem_method_is_selected>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1245
+msgid "Returns ``true`` if the given ``column`` is selected."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1255
+msgid ":ref:`bool<class_bool>` **is_visible_in_tree**\\ (\\ ) |const| :ref:`🔗<class_TreeItem_method_is_visible_in_tree>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1257
+msgid "Returns ``true`` if :ref:`visible<class_TreeItem_property_visible>` is ``true`` and all its ancestors are also visible."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1267
+msgid "|void| **move_after**\\ (\\ item\\: :ref:`TreeItem<class_TreeItem>`\\ ) :ref:`🔗<class_TreeItem_method_move_after>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1269
+msgid "Moves this TreeItem right after the given ``item``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1271
+#: ../../classes/class_treeitem.rst:1285
+msgid "\\ **Note:** You can't move to the root or move the root."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1281
+msgid "|void| **move_before**\\ (\\ item\\: :ref:`TreeItem<class_TreeItem>`\\ ) :ref:`🔗<class_TreeItem_method_move_before>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1283
+msgid "Moves this TreeItem right before the given ``item``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1295
+msgid "|void| **propagate_check**\\ (\\ column\\: :ref:`int<class_int>`, emit_signal\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_TreeItem_method_propagate_check>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1297
+msgid "Propagates this item's checked status to its children and parents for the given ``column``. It is possible to process the items affected by this method call by connecting to :ref:`Tree.check_propagated_to_item<class_Tree_signal_check_propagated_to_item>`. The order that the items affected will be processed is as follows: the item invoking this method, children of that item, and finally parents of that item. If ``emit_signal`` is ``false``, then :ref:`Tree.check_propagated_to_item<class_Tree_signal_check_propagated_to_item>` will not be emitted."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1307
+msgid "|void| **remove_child**\\ (\\ child\\: :ref:`TreeItem<class_TreeItem>`\\ ) :ref:`🔗<class_TreeItem_method_remove_child>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1309
+msgid "Removes the given child **TreeItem** and all its children from the :ref:`Tree<class_Tree>`. Note that it doesn't free the item from memory, so it can be reused later (see :ref:`add_child()<class_TreeItem_method_add_child>`). To completely remove a **TreeItem** use :ref:`Object.free()<class_Object_method_free>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1311
+msgid "\\ **Note:** If you want to move a child from one :ref:`Tree<class_Tree>` to another, then instead of removing and adding it manually you can use :ref:`move_before()<class_TreeItem_method_move_before>` or :ref:`move_after()<class_TreeItem_method_move_after>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1321
+msgid "|void| **select**\\ (\\ column\\: :ref:`int<class_int>`, set_as_cursor\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_TreeItem_method_select>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1323
+msgid "Selects the given ``column``. If ``set_as_cursor`` is ``true``, the :ref:`Tree<class_Tree>`'s cursor will be moved to this item (only matters if :ref:`Tree.select_mode<class_Tree_property_select_mode>` is set to :ref:`Tree.SELECT_MULTI<class_Tree_constant_SELECT_MULTI>`)."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1333
+msgid "|void| **set_accept_children**\\ (\\ allowed\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TreeItem_method_set_accept_children>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1335
+msgid "Sets **TreeItem**'s ability to accept children."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1345
+msgid "|void| **set_auto_translate_mode**\\ (\\ column\\: :ref:`int<class_int>`, mode\\: :ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>`\\ ) :ref:`🔗<class_TreeItem_method_set_auto_translate_mode>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1347
+msgid "Sets the given column's auto translate mode to ``mode``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1349
+msgid "All columns use :ref:`Node.AUTO_TRANSLATE_MODE_INHERIT<class_Node_constant_AUTO_TRANSLATE_MODE_INHERIT>` by default, which uses the same auto translate mode as the :ref:`Tree<class_Tree>` itself."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1359
+msgid "|void| **set_autowrap_mode**\\ (\\ column\\: :ref:`int<class_int>`, autowrap_mode\\: :ref:`AutowrapMode<enum_TextServer_AutowrapMode>`\\ ) :ref:`🔗<class_TreeItem_method_set_autowrap_mode>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1361
+msgid "Sets the autowrap mode in the given ``column``. If set to something other than :ref:`TextServer.AUTOWRAP_OFF<class_TextServer_constant_AUTOWRAP_OFF>`, the text gets wrapped inside the cell's bounding rectangle."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1371
+msgid "|void| **set_autowrap_trim_flags**\\ (\\ column\\: :ref:`int<class_int>`, flags\\: |bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\]\\ ) :ref:`🔗<class_TreeItem_method_set_autowrap_trim_flags>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1373
+msgid "Sets the autowrap trim flags for the given ``column``. These flags control whether leading and trailing spaces are trimmed on wrapped lines. Set to ``0`` to disable all trimming."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1383
+msgid "|void| **set_button**\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`, button\\: :ref:`Texture2D<class_Texture2D>`\\ ) :ref:`🔗<class_TreeItem_method_set_button>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1385
+msgid "Sets the given column's button :ref:`Texture2D<class_Texture2D>` at index ``button_index`` to ``button``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1395
+msgid "|void| **set_button_color**\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_TreeItem_method_set_button_color>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1397
+msgid "Sets the given column's button color at index ``button_index`` to ``color``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1407
+msgid "|void| **set_button_description**\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`, description\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TreeItem_method_set_button_description>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1409
+msgid "Sets the given column's button description at index ``button_index`` for assistive apps."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1419
+msgid "|void| **set_button_disabled**\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TreeItem_method_set_button_disabled>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1421
+msgid "If ``true``, disables the button at index ``button_index`` in the given ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1431
+msgid "|void| **set_button_tooltip_text**\\ (\\ column\\: :ref:`int<class_int>`, button_index\\: :ref:`int<class_int>`, tooltip\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TreeItem_method_set_button_tooltip_text>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1433
+msgid "Sets the tooltip text for the button at index ``button_index`` in the given ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1443
+msgid "|void| **set_cell_mode**\\ (\\ column\\: :ref:`int<class_int>`, mode\\: :ref:`TreeCellMode<enum_TreeItem_TreeCellMode>`\\ ) :ref:`🔗<class_TreeItem_method_set_cell_mode>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1445
+msgid "Sets the given column's cell mode to ``mode``. This determines how the cell is displayed and edited."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1455
+msgid "|void| **set_checked**\\ (\\ column\\: :ref:`int<class_int>`, checked\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TreeItem_method_set_checked>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1457
+msgid "If ``checked`` is ``true``, the given ``column`` is checked. Clears column's indeterminate status."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1467
+msgid "|void| **set_collapsed_recursive**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TreeItem_method_set_collapsed_recursive>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1469
+msgid "Collapses or uncollapses this **TreeItem** and all the descendants of this item."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1479
+msgid "|void| **set_custom_as_button**\\ (\\ column\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TreeItem_method_set_custom_as_button>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1481
+msgid "Makes a cell with :ref:`CELL_MODE_CUSTOM<class_TreeItem_constant_CELL_MODE_CUSTOM>` display as a non-flat button with a :ref:`StyleBox<class_StyleBox>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1491
+msgid "|void| **set_custom_bg_color**\\ (\\ column\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`, just_outline\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_TreeItem_method_set_custom_bg_color>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1493
+msgid "Sets the given column's custom background color and whether to just use it as an outline."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1495
+msgid "\\ **Note:** If a custom :ref:`StyleBox<class_StyleBox>` is set, the background color will be drawn behind it."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1505
+msgid "|void| **set_custom_color**\\ (\\ column\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_TreeItem_method_set_custom_color>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1507
+msgid "Sets the given column's custom color."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1517
+msgid "|void| **set_custom_draw**\\ (\\ column\\: :ref:`int<class_int>`, object\\: :ref:`Object<class_Object>`, callback\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_TreeItem_method_set_custom_draw>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1519
+msgid "**Deprecated:** Use :ref:`set_custom_draw_callback()<class_TreeItem_method_set_custom_draw_callback>` instead."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1521
+msgid "Sets the given column's custom draw callback to the ``callback`` method on ``object``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1523
+msgid "The method named ``callback`` should accept two arguments: the **TreeItem** that is drawn and its position and size as a :ref:`Rect2<class_Rect2>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1533
+msgid "|void| **set_custom_draw_callback**\\ (\\ column\\: :ref:`int<class_int>`, callback\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_TreeItem_method_set_custom_draw_callback>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1535
+msgid "Sets the given column's custom draw callback. Use an empty :ref:`Callable<class_Callable>` (``Callable()``) to clear the custom callback. The cell has to be in :ref:`CELL_MODE_CUSTOM<class_TreeItem_constant_CELL_MODE_CUSTOM>` to use this feature."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1537
+msgid "The ``callback`` should accept two arguments: the **TreeItem** that is drawn and its position and size as a :ref:`Rect2<class_Rect2>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1539
+msgid "To draw custom content over the native style, please use :ref:`Tree.get_custom_drawing_canvas_item()<class_Tree_method_get_custom_drawing_canvas_item>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1549
+msgid "|void| **set_custom_font**\\ (\\ column\\: :ref:`int<class_int>`, font\\: :ref:`Font<class_Font>`\\ ) :ref:`🔗<class_TreeItem_method_set_custom_font>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1551
+msgid "Sets custom font used to draw text in the given ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1561
+msgid "|void| **set_custom_font_size**\\ (\\ column\\: :ref:`int<class_int>`, font_size\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TreeItem_method_set_custom_font_size>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1563
+msgid "Sets custom font size used to draw text in the given ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1573
+msgid "|void| **set_custom_stylebox**\\ (\\ column\\: :ref:`int<class_int>`, stylebox\\: :ref:`StyleBox<class_StyleBox>`\\ ) :ref:`🔗<class_TreeItem_method_set_custom_stylebox>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1575
+msgid "Sets the given column's custom :ref:`StyleBox<class_StyleBox>` used to draw the background."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1577
+msgid "\\ **Note:** If a custom background color is set, the :ref:`StyleBox<class_StyleBox>` will be drawn in front of it."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1587
+msgid "|void| **set_description**\\ (\\ column\\: :ref:`int<class_int>`, description\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TreeItem_method_set_description>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1589
+msgid "Sets the given column's description for assistive apps."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1599
+msgid "|void| **set_edit_multiline**\\ (\\ column\\: :ref:`int<class_int>`, multiline\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TreeItem_method_set_edit_multiline>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1601
+msgid "If ``multiline`` is ``true``, the given ``column`` is multiline editable."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1603
+msgid "\\ **Note:** This option only affects the type of control (:ref:`LineEdit<class_LineEdit>` or :ref:`TextEdit<class_TextEdit>`) that appears when editing the column. You can set multiline values with :ref:`set_text()<class_TreeItem_method_set_text>` even if the column is not multiline editable."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1613
+msgid "|void| **set_editable**\\ (\\ column\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TreeItem_method_set_editable>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1615
+msgid "If ``enabled`` is ``true``, the given ``column`` is editable."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1625
+msgid "|void| **set_expand_right**\\ (\\ column\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TreeItem_method_set_expand_right>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1627
+msgid "If ``enable`` is ``true``, the given ``column`` is expanded to the right."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1637
+msgid "|void| **set_icon**\\ (\\ column\\: :ref:`int<class_int>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ ) :ref:`🔗<class_TreeItem_method_set_icon>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1639
+msgid "Sets the given cell's icon :ref:`Texture2D<class_Texture2D>`. If the cell is in :ref:`CELL_MODE_ICON<class_TreeItem_constant_CELL_MODE_ICON>` mode, the icon is displayed in the center of the cell. Otherwise, the icon is displayed before the cell's text. :ref:`CELL_MODE_RANGE<class_TreeItem_constant_CELL_MODE_RANGE>` does not display an icon."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1649
+msgid "|void| **set_icon_max_width**\\ (\\ column\\: :ref:`int<class_int>`, width\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_TreeItem_method_set_icon_max_width>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1651
+msgid "Sets the maximum allowed width of the icon in the given ``column``. This limit is applied on top of the default size of the icon and on top of :ref:`Tree.icon_max_width<class_Tree_theme_constant_icon_max_width>`. The height is adjusted according to the icon's ratio."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1661
+msgid "|void| **set_icon_modulate**\\ (\\ column\\: :ref:`int<class_int>`, modulate\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_TreeItem_method_set_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1663
+msgid "Modulates the given column's icon with ``modulate``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1673
+msgid "|void| **set_icon_overlay**\\ (\\ column\\: :ref:`int<class_int>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ ) :ref:`🔗<class_TreeItem_method_set_icon_overlay>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1675
+msgid "Sets the given cell's icon overlay :ref:`Texture2D<class_Texture2D>`. The cell has to be in :ref:`CELL_MODE_ICON<class_TreeItem_constant_CELL_MODE_ICON>` mode, and icon has to be set. Overlay is drawn on top of icon, in the bottom left corner."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1685
+msgid "|void| **set_icon_region**\\ (\\ column\\: :ref:`int<class_int>`, region\\: :ref:`Rect2<class_Rect2>`\\ ) :ref:`🔗<class_TreeItem_method_set_icon_region>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1687
+msgid "Sets the given column's icon's texture region."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1697
+msgid "|void| **set_indeterminate**\\ (\\ column\\: :ref:`int<class_int>`, indeterminate\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TreeItem_method_set_indeterminate>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1699
+msgid "If ``indeterminate`` is ``true``, the given ``column`` is marked indeterminate."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1701
+msgid "\\ **Note:** If set ``true`` from ``false``, then column is cleared of checked status."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1711
+msgid "|void| **set_language**\\ (\\ column\\: :ref:`int<class_int>`, language\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TreeItem_method_set_language>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1713
+msgid "Sets the language code of the given ``column``'s text to ``language``. This is used for line-breaking and text shaping algorithms. If ``language`` is empty, the current locale is used."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1723
+msgid "|void| **set_metadata**\\ (\\ column\\: :ref:`int<class_int>`, meta\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_TreeItem_method_set_metadata>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1725
+msgid "Sets the metadata value for the given column, which can be retrieved later using :ref:`get_metadata()<class_TreeItem_method_get_metadata>`. This can be used, for example, to store a reference to the original data."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1735
+msgid "|void| **set_range**\\ (\\ column\\: :ref:`int<class_int>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_TreeItem_method_set_range>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1737
+msgid "Sets the value of a :ref:`CELL_MODE_RANGE<class_TreeItem_constant_CELL_MODE_RANGE>` column."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1747
+msgid "|void| **set_range_config**\\ (\\ column\\: :ref:`int<class_int>`, min\\: :ref:`float<class_float>`, max\\: :ref:`float<class_float>`, step\\: :ref:`float<class_float>`, expr\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_TreeItem_method_set_range_config>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1749
+msgid "Sets the range of accepted values for a column. The column must be in the :ref:`CELL_MODE_RANGE<class_TreeItem_constant_CELL_MODE_RANGE>` mode."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1751
+msgid "If ``expr`` is ``true``, the edit mode slider will use an exponential scale as with :ref:`Range.exp_edit<class_Range_property_exp_edit>`."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1761
+msgid "|void| **set_selectable**\\ (\\ column\\: :ref:`int<class_int>`, selectable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_TreeItem_method_set_selectable>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1763
+msgid "If ``selectable`` is ``true``, the given ``column`` is selectable."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1773
+msgid "|void| **set_structured_text_bidi_override**\\ (\\ column\\: :ref:`int<class_int>`, parser\\: :ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>`\\ ) :ref:`🔗<class_TreeItem_method_set_structured_text_bidi_override>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1775
+msgid "Set BiDi algorithm override for the structured text. Has effect for cells that display text."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1785
+msgid "|void| **set_structured_text_bidi_override_options**\\ (\\ column\\: :ref:`int<class_int>`, args\\: :ref:`Array<class_Array>`\\ ) :ref:`🔗<class_TreeItem_method_set_structured_text_bidi_override_options>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1787
+msgid "Set additional options for BiDi override. Has effect for cells that display text."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1797
+msgid "|void| **set_suffix**\\ (\\ column\\: :ref:`int<class_int>`, text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TreeItem_method_set_suffix>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1799
+msgid "Sets a string to be shown after a column's value (for example, a unit abbreviation)."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1809
+msgid "|void| **set_text**\\ (\\ column\\: :ref:`int<class_int>`, text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TreeItem_method_set_text>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1811
+msgid "Sets the given column's text value."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1821
+msgid "|void| **set_text_alignment**\\ (\\ column\\: :ref:`int<class_int>`, text_alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>`\\ ) :ref:`🔗<class_TreeItem_method_set_text_alignment>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1823
+msgid "Sets the given column's text alignment to ``text_alignment``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1833
+msgid "|void| **set_text_direction**\\ (\\ column\\: :ref:`int<class_int>`, direction\\: :ref:`TextDirection<enum_Control_TextDirection>`\\ ) :ref:`🔗<class_TreeItem_method_set_text_direction>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1835
+msgid "Sets item's text base writing direction."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1845
+msgid "|void| **set_text_overrun_behavior**\\ (\\ column\\: :ref:`int<class_int>`, overrun_behavior\\: :ref:`OverrunBehavior<enum_TextServer_OverrunBehavior>`\\ ) :ref:`🔗<class_TreeItem_method_set_text_overrun_behavior>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1847
+msgid "Sets the clipping behavior when the text exceeds the item's bounding rectangle in the given ``column``."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1857
+msgid "|void| **set_tooltip_text**\\ (\\ column\\: :ref:`int<class_int>`, tooltip\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_TreeItem_method_set_tooltip_text>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1859
+msgid "Sets the given column's tooltip text."
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1869
+msgid "|void| **uncollapse_tree**\\ (\\ ) :ref:`🔗<class_TreeItem_method_uncollapse_tree>`"
+msgstr ""
+
+#: ../../classes/class_treeitem.rst:1871
+msgid "Uncollapses all **TreeItem**\\ s necessary to reveal this **TreeItem**, i.e. all ancestor **TreeItem**\\ s."
+msgstr ""

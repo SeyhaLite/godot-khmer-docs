@@ -1,0 +1,197 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:4
+msgid "Visual Studio Code"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:8
+msgid "This documentation is for contributions to the game engine, and not using Visual Studio Code as a C# or GDScript editor. To code C# or GDScript in an external editor, see :ref:`the C# guide to configure an external editor <doc_c_sharp_setup_external_editor>` or :ref:`the GDScript guide to using an external text editor <doc_external_editor>`."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:13
+msgid "`Visual Studio Code <https://code.visualstudio.com>`_ is a free cross-platform code editor by `Microsoft <https://microsoft.com>`_ (not to be confused with :ref:`doc_configuring_an_ide_vs`)."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:17
+msgid "Importing the project"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:19
+msgid "Make sure the C/C++ extension is installed. You can find instructions in the `official documentation <https://code.visualstudio.com/docs/languages/cpp>`_. Alternatively, `clangd <https://open-vsx.org/extension/llvm-vs-code-extensions/vscode-clangd>`_ can be used instead."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:23
+msgid "When using the clangd extension, run ``scons compiledb=yes``."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:24
+msgid "From the Visual Studio Code's main screen open the Godot root folder with **File > Open Folder...**."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:26
+msgid "Press :kbd:`Ctrl + Shift + P` to open the command prompt window and enter *Configure Task*."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:31
+msgid "Select the **Create tasks.json file from template** option."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:36
+msgid "Then select **Others**."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:41
+msgid "If there is no such option as **Create tasks.json file from template** available, either delete the file if it already exists in your folder or create a ``.vscode/tasks.json`` file manually. See `Tasks in Visual Studio Code <https://code.visualstudio.com/docs/editor/tasks#_custom-tasks>`_ for more details on tasks."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:43
+msgid "Within the ``tasks.json`` file find the ``\"tasks\"`` array and add a new section to it:"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:45
+msgid ".vscode/tasks.json"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:64
+msgid "An example of a filled out ``tasks.json``."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:66
+msgid "Arguments can be different based on your own setup and needs. See :ref:`doc_introduction_to_the_buildsystem` for a full list of arguments."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:70
+msgid "Debugging the project"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:72
+msgid "To run and debug the project you need to create a new configuration in the ``launch.json`` file."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:74
+msgid "Press :kbd:`Ctrl + Shift + D` to open the Run panel."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:75
+msgid "If ``launch.json`` file is missing you will be prompted to create a new one."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:80
+msgid "Select **C++ (GDB/LLDB)**. There may be another platform-specific option here. If selected, adjust the configuration example provided accordingly."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:82
+msgid "Within the ``launch.json`` file find the ``\"configurations\"`` array and add a new section to it:"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:182
+msgid "An example of a filled out ``launch.json``."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:187
+msgid "Due to sporadic performance issues, it is recommended to use LLDB over GDB on Unix-based systems. Make sure that the `CodeLLDB extension <https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb>`_ is installed for configurations using `lldb`."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:191
+msgid "If you encounter issues with lldb, you may consider using gdb (see the LinuxBSD_gdb configuration)."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:193
+msgid "Do note that lldb may work better with LLVM-based builds. See :ref:`doc_compiling_for_linuxbsd` for further information."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:195
+msgid "The name under ``program`` depends on your build configuration, e.g. ``godot.linuxbsd.editor.dev.x86_64`` for 64-bit LinuxBSD platform with ``target=editor`` and ``dev_build=yes``."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:200
+msgid "Configuring IntelliSense"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:202
+msgid "For the C/C++ extension:"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:204
+msgid "To fix include errors you may be having, you need to configure some settings in the ``c_cpp_properties.json`` file."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:206
+msgid "First, make sure to build the project since some files need to be generated."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:208
+msgid "Edit the C/C++ Configuration file either with the UI or with text:"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:213
+msgid "Add an include path for your platform, for example, ``${workspaceFolder}/platform/windows``."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:215
+msgid "Add defines for the editor ``TOOLS_ENABLED``, debug builds ``DEBUG_ENABLED``, and tests ``TESTS_ENABLED``."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:217
+msgid "Make sure the compiler path is configured correctly to the compiler you are using. See :ref:`doc_introduction_to_the_buildsystem` for further information on your platform."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:219
+msgid "The ``c_cpp_properties.json`` file should look similar to this for Windows:"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:221
+msgid ".vscode/c_cpp_properties.json"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:250
+msgid "Alternatively, you can use the scons argument ``compiledb=yes`` and set the compile commands setting ``compileCommands`` to ``compile_commands.json``, found in the advanced section of the C/C++ Configuration UI."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:252
+msgid "This argument can be added to your build task in ``tasks.json`` since it will need to be run whenever files are added or moved."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:255
+msgid "Linting class reference XML files"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:257
+msgid "To get linting on class reference XML files, install the `vscode-xml extension <https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml>`__."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:261
+msgid "Displaying documentation on hover"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:263
+msgid "By installing the `Godot Hover Docs extension <https://marketplace.visualstudio.com/items?itemName=RedMser.godot-hover-docs>`__, you can make class reference documentation appear when hovering symbols in C++ source or header files. The information is sourced from local XML files, so it works offline."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:270
+msgid "This is only effective for symbols that are documented in the class reference XML, i.e. those that are exposed to the scripting API. Internal engine symbols will not show documentation on hover, unless they have a comment right above their declaration."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:275
+msgid "Troubleshooting"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/visual_studio_code.rst:277
+msgid "If you run into any issues, ask for help in one of `Godot's community channels <https://godotengine.org/community>`__."
+msgstr ""

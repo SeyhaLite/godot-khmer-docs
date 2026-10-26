@@ -1,0 +1,736 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:4
+msgid "Upgrading from Godot 4.0 to Godot 4.1"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:6
+msgid "For most games and apps made with 4.0, it should be relatively safe to migrate to 4.1. This page intends to cover everything you need to pay attention to when migrating your project."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:11
+msgid "Breaking changes"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:13
+msgid "If you are migrating from 4.0 to 4.1, the breaking changes listed here might affect you. Changes are grouped by areas/systems."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:18
+msgid "The GDExtension API completely breaks compatibility in 4.1, so it's not included in the table below. See the :ref:`updating_your_gdextension_for_godot_4_1` section for more information."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:22
+msgid "This article indicates whether each breaking change affects GDScript and whether the C# breaking change is *binary compatible* or *source compatible*:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:25
+msgid "**Binary compatible** - Existing binaries will load and execute successfully without recompilation, and the runtime behavior won't change."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:27
+msgid "**Source compatible** - Source code will compile successfully without changes when upgrading Godot."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:31
+msgid "Core"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:34
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:52
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:66
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:76
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:91
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:107
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:123
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:139
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:169
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:179
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:201
+msgid "Change"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:34
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:52
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:66
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:76
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:91
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:107
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:123
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:139
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:169
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:179
+msgid "GDScript Compatible"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:34
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:52
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:66
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:76
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:91
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:107
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:123
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:139
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:169
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:179
+msgid "C# Binary Compatible"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:34
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:52
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:66
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:76
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:91
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:107
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:123
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:139
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:169
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:179
+msgid "C# Source Compatible"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:34
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:52
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:66
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:76
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:91
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:107
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:123
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:139
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:169
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:179
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:201
+msgid "Introduced"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:36
+msgid "**Basis**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:37
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:41
+msgid "Method ``looking_at`` adds a new ``use_model_front`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:37
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:39
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:41
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:43
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:45
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:56
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:57
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:59
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:79
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:81
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:83
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:84
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:94
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:96
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:97
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:98
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:100
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:126
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:128
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:130
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:132
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:142
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:147
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:172
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:184
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:185
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:186
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:191
+msgid "|✔️|"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:37
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:41
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:83
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:84
+msgid "`GH-76082`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:38
+msgid "**Object**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:39
+msgid "Method ``get_meta_list`` changes return type from ``PackedStringArray`` to ``Array[StringName]``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:39
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:45
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:55
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:59
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:69
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:79
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:110
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:112
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:114
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:116
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:126
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:128
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:130
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:132
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:142
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:143
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:145
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:146
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:147
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:148
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:150
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:151
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:153
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:154
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:156
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:157
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:158
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:160
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:161
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:162
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:172
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:182
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:184
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:185
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:186
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:188
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:189
+msgid "|❌|"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:39
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:59
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:79
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:126
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:128
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:130
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:132
+msgid "`GH-76418`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:40
+msgid "**Transform3D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:42
+msgid "**UndoRedo**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:43
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:191
+msgid "Method ``create_action`` adds a new ``backward_undo_ops`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:43
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:56
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:57
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:79
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:81
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:83
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:84
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:94
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:96
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:97
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:98
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:100
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:128
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:132
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:191
+msgid "|✔️ with compat|"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:43
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:191
+msgid "`GH-76688`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:44
+msgid "**WorkerThreadPool**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:45
+msgid "Method ``wait_for_task_completion`` changes return type from ``void`` to ``Error``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:45
+msgid "`GH-77143`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:49
+msgid "Animation"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:54
+msgid "**AnimationNode**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:55
+msgid "Method ``_process`` adds a new ``test_only`` parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:55
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:56
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:57
+msgid "`GH-75759`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:56
+msgid "Method ``blend_input`` adds a new ``test_only`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:57
+msgid "Method ``blend_node`` adds a new ``test_only`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:58
+msgid "**AnimationNodeStateMachinePlayback**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:59
+msgid "Method ``get_travel_path`` changes return type from ``PackedStringArray`` to ``Array[StringName]``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:63
+msgid "2D nodes"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:68
+msgid "**PathFollow2D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:69
+msgid "Property ``lookahead`` removed"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:69
+msgid "`GH-72842`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:73
+msgid "3D nodes"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:78
+msgid "**Geometry3D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:79
+msgid "Method ``segment_intersects_convex`` changes ``planes`` parameter type from untyped ``Array`` to ``Array[Plane]``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:80
+msgid "**MeshInstance3D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:81
+msgid "Method ``create_multiple_convex_collisions`` adds a new ``settings`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:81
+msgid "`GH-72152`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:82
+msgid "**Node3D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:83
+msgid "Method ``look_at`` adds a new ``use_model_front`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:84
+msgid "Method ``look_at_from_position`` adds a new ``use_model_front`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:88
+msgid "GUI nodes"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:93
+msgid "**CodeEdit**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:94
+msgid "Method ``add_code_completion_option`` adds a new ``location`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:94
+msgid "`GH-75746`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:95
+msgid "**RichTextLabel**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:96
+msgid "Method ``push_list`` adds a new ``bullet`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:96
+msgid "`GH-75017`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:97
+msgid "Method ``push_paragraph`` adds a new ``justification_flags`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:97
+msgid "`GH-75250`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:98
+msgid "Method ``push_paragraph`` adds a new ``tab_stops`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:98
+msgid "`GH-76401`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:99
+msgid "**Tree**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:100
+msgid "Method ``edit_selected`` adds a new ``force_edit`` optional parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:100
+msgid "`GH-76794`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:104
+msgid "Physics"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:109
+msgid "**Area2D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:110
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:112
+msgid "Property ``priority`` changes type from ``float`` to ``int``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:110
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:112
+msgid "`GH-72749`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:111
+msgid "**Area3D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:113
+msgid "**PhysicsDirectSpaceState2D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:114
+msgid "Method ``collide_shape`` changes return type from ``Array[PackedVector2Array]`` to ``Array[Vector2]``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:114
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:116
+msgid "`GH-75260`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:115
+msgid "**PhysicsDirectSpaceState3D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:116
+msgid "Method ``collide_shape`` changes return type from ``Array[PackedVector3Array]`` to ``Array[Vector3]``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:120
+msgid "Rendering"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:125
+msgid "**RDShaderFile**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:126
+msgid "Method ``get_version_list`` changes return type from ``PackedStringArray`` to ``Array[StringName]``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:127
+msgid "**RenderingDevice**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:128
+msgid "Method ``draw_list_begin`` changes ``storage_textures`` parameter type from untyped ``Array`` to ``Array[RID]``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:129
+msgid "**RenderingServer**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:130
+msgid "Method ``global_shader_parameter_get_list`` changes return type from ``PackedStringArray`` to ``Array[StringName]``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:131
+msgid "**SurfaceTool**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:132
+msgid "Method ``add_triangle_fan`` changes ``tangents`` parameter type from untyped ``Array`` to ``Array[Plane]``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:136
+msgid "Navigation"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:141
+msgid "**NavigationAgent2D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:142
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:147
+msgid "Method ``set_velocity`` replaced with ``velocity`` property"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:142
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:143
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:145
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:146
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:147
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:148
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:150
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:151
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:153
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:154
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:156
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:157
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:158
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:160
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:161
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:162
+msgid "`GH-69988`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:143
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:148
+msgid "Property ``time_horizon`` split into ``time_horizon_agents`` and ``time_horizon_obstacles``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:144
+msgid "**NavigationAgent3D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:145
+msgid "Property ``agent_height_offset`` renamed to ``path_height_offset``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:146
+msgid "Property ``ignore_y`` removed"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:149
+msgid "**NavigationObstacle2D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:150
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:153
+msgid "Property ``estimate_radius`` removed"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:151
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:154
+msgid "Method ``get_rid`` renamed to ``get_agent_rid``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:152
+msgid "**NavigationObstacle3D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:155
+msgid "**NavigationServer2D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:156
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:160
+msgid "Method ``agent_set_callback`` renamed to ``agent_set_avoidance_callback``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:157
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:161
+msgid "Method ``agent_set_target_velocity`` removed"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:158
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:162
+msgid "Method ``agent_set_time_horizon`` split into ``agent_set_time_horizon_agents`` and ``agent_set_time_horizon_obstacles``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:159
+msgid "**NavigationServer3D**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:166
+msgid "Networking"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:171
+msgid "**WebRTCPeerConnectionExtension**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:172
+msgid "Method ``_create_data_channel`` changes return type from ``Object`` to ``WebRTCDataChannel``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:172
+msgid "`GH-78237`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:176
+msgid "Editor plugins"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:181
+msgid "**AnimationTrackEditPlugin**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:182
+msgid "Type ``AnimationTrackEditPlugin`` removed"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:182
+msgid "`GH-76413`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:183
+msgid "**EditorInterface**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:184
+msgid "Type ``EditorInterface`` changes inheritance from ``Node`` to ``Object``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:184
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:185
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:186
+msgid "`GH-76176`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:185
+msgid "Method ``set_movie_maker_enabled`` replaced with ``movie_maker_enabled`` property"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:186
+msgid "Method ``is_movie_maker_enabled`` replaced with ``movie_maker_enabled`` property"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:187
+msgid "**EditorResourcePreviewGenerator**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:188
+msgid "Method ``_generate`` adds a new ``metadata`` parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:188
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:189
+msgid "`GH-64628`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:189
+msgid "Method ``_generate_from_path`` adds a new ``metadata`` parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:190
+msgid "**EditorUndoRedoManager**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:196
+msgid "Behavior changes"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:198
+msgid "In 4.1, some behavior changes have been introduced, which might require you to adjust your project."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:203
+msgid "**SubViewportContainer**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:204
+msgid "When input events should reach SubViewports and their children, ``SubViewportContainer.mouse_filter`` now needs to be ``MOUSE_FILTER_STOP`` or ``MOUSE_FILTER_PASS``. See `GH-79271`_ for details."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:204
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:205
+msgid "`GH-57894`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:205
+msgid "Multiple layered ``SubViewportContainer`` nodes, that should all receive mouse input events, now need to be replaced by ``Area2D`` nodes. See `GH-79128`_ for details."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:206
+msgid "**Viewport**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:207
+msgid "``Viewport`` nodes, that have Physics Picking enabled, now automatically set InputEvents as handled. See `GH-79897`_ for workarounds."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:207
+msgid "`GH-77595`_"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:243
+msgid "Updating your GDExtension for 4.1"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:245
+msgid "In order to fix a serious bug, in Godot 4.1 we had to break binary compatibility in a big way and source compatibility in a small way."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:248
+msgid "This means that GDExtensions made for Godot 4.0 will need to be recompiled for Godot 4.1 (using the  ``4.1`` branch of godot-cpp), with a small change to their source code."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:251
+msgid "In Godot 4.0, your \"entry_symbol\" function looks something like this:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:265
+msgid "However, for Godot 4.1, it should look like:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:279
+msgid "There are two small changes:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:281
+msgid "The first argument changes from ``const GDExtensionInterface *p_interface`` to ``GDExtensionInterfaceGetProcAddress p_get_proc_address``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:282
+msgid "The constructor for the ``init_obj`` variable now receives ``p_get_proc_address`` as its first parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:284
+msgid "You also need to add an extra ``compatibility_minimum`` line to your ``.gdextension`` file, so that it looks something like:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.1.rst:293
+msgid "This lets Godot know that your GDExtension has been updated and is safe to load in Godot 4.1."
+msgstr ""

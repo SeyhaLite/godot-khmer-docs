@@ -1,0 +1,472 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_camerafeed.rst:11
+msgid "CameraFeed"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:15
+msgid "A camera feed gives you access to a single physical camera attached to your device."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:22
+msgid "A camera feed gives you access to a single physical camera attached to your device. When enabled, Godot will start capturing frames from the camera which can then be used. See also :ref:`CameraServer<class_CameraServer>`."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:24
+msgid "\\ **Note:** Many cameras will return YCbCr images which are split into two textures and need to be combined in a shader. Godot does this automatically for you if you set the environment to show the camera image in the background."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:26
+msgid "\\ **Note:** This class is currently only implemented on Linux, Android, macOS, and iOS. On other platforms no **CameraFeed**\\ s will be available. To get a **CameraFeed** on iOS, enable :ref:`EditorExportPlatformIOS.modules/camera<class_EditorExportPlatformIOS_property_modules/camera>`."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:31
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:37
+#: ../../classes/class_camerafeed.rst:53
+#: ../../classes/class_camerafeed.rst:59
+#: ../../classes/class_camerafeed.rst:73
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:37
+msgid ":ref:`feed_is_active<class_CameraFeed_property_feed_is_active>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:37
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:39
+msgid ":ref:`Transform2D<class_Transform2D>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:39
+msgid ":ref:`feed_transform<class_CameraFeed_property_feed_transform>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:39
+msgid "``Transform2D(1, 0, 0, -1, 0, 1)``"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:41
+#: ../../classes/class_camerafeed.rst:57
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:41
+msgid ":ref:`formats<class_CameraFeed_property_formats>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:41
+msgid "``[]``"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:47
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:53
+msgid ":ref:`_activate_feed<class_CameraFeed_private_method__activate_feed>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:55
+#: ../../classes/class_camerafeed.rst:71
+#: ../../classes/class_camerafeed.rst:75
+#: ../../classes/class_camerafeed.rst:77
+#: ../../classes/class_camerafeed.rst:79
+#: ../../classes/class_camerafeed.rst:81
+#: ../../classes/class_camerafeed.rst:83
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:55
+msgid ":ref:`_deactivate_feed<class_CameraFeed_private_method__deactivate_feed>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:57
+msgid ":ref:`_get_formats<class_CameraFeed_private_method__get_formats>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:59
+msgid ":ref:`_set_format<class_CameraFeed_private_method__set_format>`\\ (\\ index\\: :ref:`int<class_int>`, parameters\\: :ref:`Dictionary<class_Dictionary>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:61
+msgid ":ref:`FeedDataType<enum_CameraFeed_FeedDataType>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:61
+msgid ":ref:`get_datatype<class_CameraFeed_method_get_datatype>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:63
+#: ../../classes/class_camerafeed.rst:69
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:63
+msgid ":ref:`get_id<class_CameraFeed_method_get_id>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:65
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:65
+msgid ":ref:`get_name<class_CameraFeed_method_get_name>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:67
+msgid ":ref:`FeedPosition<enum_CameraFeed_FeedPosition>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:67
+msgid ":ref:`get_position<class_CameraFeed_method_get_position>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:69
+msgid ":ref:`get_texture_tex_id<class_CameraFeed_method_get_texture_tex_id>`\\ (\\ feed_image_type\\: :ref:`FeedImage<enum_CameraServer_FeedImage>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:71
+msgid ":ref:`set_external<class_CameraFeed_method_set_external>`\\ (\\ width\\: :ref:`int<class_int>`, height\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:73
+msgid ":ref:`set_format<class_CameraFeed_method_set_format>`\\ (\\ index\\: :ref:`int<class_int>`, parameters\\: :ref:`Dictionary<class_Dictionary>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:75
+msgid ":ref:`set_name<class_CameraFeed_method_set_name>`\\ (\\ name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:77
+msgid ":ref:`set_position<class_CameraFeed_method_set_position>`\\ (\\ position\\: :ref:`FeedPosition<enum_CameraFeed_FeedPosition>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:79
+msgid ":ref:`set_rgb_image<class_CameraFeed_method_set_rgb_image>`\\ (\\ rgb_image\\: :ref:`Image<class_Image>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:81
+msgid ":ref:`set_ycbcr_image<class_CameraFeed_method_set_ycbcr_image>`\\ (\\ ycbcr_image\\: :ref:`Image<class_Image>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:83
+msgid ":ref:`set_ycbcr_images<class_CameraFeed_method_set_ycbcr_images>`\\ (\\ y_image\\: :ref:`Image<class_Image>`, cbcr_image\\: :ref:`Image<class_Image>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:93
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:99
+msgid "**format_changed**\\ (\\ ) :ref:`🔗<class_CameraFeed_signal_format_changed>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:101
+msgid "Emitted when the format has changed."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:111
+msgid "**frame_changed**\\ (\\ ) :ref:`🔗<class_CameraFeed_signal_frame_changed>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:113
+msgid "Emitted when a new frame is available."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:122
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:128
+msgid "enum **FeedDataType**: :ref:`🔗<enum_CameraFeed_FeedDataType>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:134
+msgid ":ref:`FeedDataType<enum_CameraFeed_FeedDataType>` **FEED_NOIMAGE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:136
+msgid "No image set for the feed."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:142
+msgid ":ref:`FeedDataType<enum_CameraFeed_FeedDataType>` **FEED_RGB** = ``1``"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:144
+msgid "Feed supplies RGB images."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:150
+msgid ":ref:`FeedDataType<enum_CameraFeed_FeedDataType>` **FEED_YCBCR** = ``2``"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:152
+msgid "Feed supplies YCbCr images that need to be converted to RGB."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:158
+msgid ":ref:`FeedDataType<enum_CameraFeed_FeedDataType>` **FEED_YCBCR_SEP** = ``3``"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:160
+msgid "Feed supplies separate Y and CbCr images that need to be combined and converted to RGB."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:166
+msgid ":ref:`FeedDataType<enum_CameraFeed_FeedDataType>` **FEED_EXTERNAL** = ``4``"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:168
+msgid "Feed supplies external image."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:178
+msgid "enum **FeedPosition**: :ref:`🔗<enum_CameraFeed_FeedPosition>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:184
+msgid ":ref:`FeedPosition<enum_CameraFeed_FeedPosition>` **FEED_UNSPECIFIED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:186
+msgid "Unspecified position."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:192
+msgid ":ref:`FeedPosition<enum_CameraFeed_FeedPosition>` **FEED_FRONT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:194
+msgid "Camera is mounted at the front of the device."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:200
+msgid ":ref:`FeedPosition<enum_CameraFeed_FeedPosition>` **FEED_BACK** = ``2``"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:202
+msgid "Camera is mounted at the back of the device."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:211
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:217
+msgid ":ref:`bool<class_bool>` **feed_is_active** = ``false`` :ref:`🔗<class_CameraFeed_property_feed_is_active>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:221
+msgid "|void| **set_active**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:222
+msgid ":ref:`bool<class_bool>` **is_active**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:224
+msgid "If ``true``, the feed is active."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:234
+msgid ":ref:`Transform2D<class_Transform2D>` **feed_transform** = ``Transform2D(1, 0, 0, -1, 0, 1)`` :ref:`🔗<class_CameraFeed_property_feed_transform>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:238
+msgid "|void| **set_transform**\\ (\\ value\\: :ref:`Transform2D<class_Transform2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:239
+msgid ":ref:`Transform2D<class_Transform2D>` **get_transform**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:241
+msgid "The transform applied to the camera's image."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:251
+msgid ":ref:`Array<class_Array>` **formats** = ``[]`` :ref:`🔗<class_CameraFeed_property_formats>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:255
+msgid ":ref:`Array<class_Array>` **get_formats**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:257
+msgid "Formats supported by the feed. Each entry is a :ref:`Dictionary<class_Dictionary>` describing format parameters."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:266
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:272
+msgid ":ref:`bool<class_bool>` **_activate_feed**\\ (\\ ) |virtual| :ref:`🔗<class_CameraFeed_private_method__activate_feed>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:274
+msgid "Called when the camera feed is activated."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:284
+msgid "|void| **_deactivate_feed**\\ (\\ ) |virtual| :ref:`🔗<class_CameraFeed_private_method__deactivate_feed>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:286
+msgid "Called when the camera feed is deactivated."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:296
+msgid ":ref:`Array<class_Array>` **_get_formats**\\ (\\ ) |virtual| |const| :ref:`🔗<class_CameraFeed_private_method__get_formats>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:298
+msgid "Override this method to define supported formats of the camera feed."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:308
+msgid ":ref:`bool<class_bool>` **_set_format**\\ (\\ index\\: :ref:`int<class_int>`, parameters\\: :ref:`Dictionary<class_Dictionary>`\\ ) |virtual| :ref:`🔗<class_CameraFeed_private_method__set_format>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:310
+msgid "Override this method to set the format of the camera feed."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:320
+msgid ":ref:`FeedDataType<enum_CameraFeed_FeedDataType>` **get_datatype**\\ (\\ ) |const| :ref:`🔗<class_CameraFeed_method_get_datatype>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:322
+msgid "Returns feed image data type."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:332
+msgid ":ref:`int<class_int>` **get_id**\\ (\\ ) |const| :ref:`🔗<class_CameraFeed_method_get_id>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:334
+msgid "Returns the unique ID for this feed."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:344
+msgid ":ref:`String<class_String>` **get_name**\\ (\\ ) |const| :ref:`🔗<class_CameraFeed_method_get_name>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:346
+msgid "Returns the camera's name."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:356
+msgid ":ref:`FeedPosition<enum_CameraFeed_FeedPosition>` **get_position**\\ (\\ ) |const| :ref:`🔗<class_CameraFeed_method_get_position>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:358
+msgid "Returns the position of camera on the device."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:368
+msgid ":ref:`int<class_int>` **get_texture_tex_id**\\ (\\ feed_image_type\\: :ref:`FeedImage<enum_CameraServer_FeedImage>`\\ ) :ref:`🔗<class_CameraFeed_method_get_texture_tex_id>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:370
+msgid "Returns the texture backend ID (usable by some external libraries that need a handle to a texture to write data)."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:380
+msgid "|void| **set_external**\\ (\\ width\\: :ref:`int<class_int>`, height\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_CameraFeed_method_set_external>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:382
+msgid "Sets the feed as external feed provided by another library."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:392
+msgid ":ref:`bool<class_bool>` **set_format**\\ (\\ index\\: :ref:`int<class_int>`, parameters\\: :ref:`Dictionary<class_Dictionary>`\\ ) :ref:`🔗<class_CameraFeed_method_set_format>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:394
+msgid "Sets the feed format parameters for the given ``index`` in the :ref:`formats<class_CameraFeed_property_formats>` array. Returns ``true`` on success. By default, the YUYV encoded stream is transformed to :ref:`FEED_RGB<class_CameraFeed_constant_FEED_RGB>`. The YUYV encoded stream output format can be changed by setting ``parameters``'s ``output`` entry to one of the following:"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:396
+msgid "``\"separate\"`` will result in :ref:`FEED_YCBCR_SEP<class_CameraFeed_constant_FEED_YCBCR_SEP>`;"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:398
+msgid "``\"grayscale\"`` will result in desaturated :ref:`FEED_RGB<class_CameraFeed_constant_FEED_RGB>`;"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:400
+msgid "``\"copy\"`` will result in :ref:`FEED_YCBCR<class_CameraFeed_constant_FEED_YCBCR>`."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:410
+msgid "|void| **set_name**\\ (\\ name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_CameraFeed_method_set_name>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:412
+msgid "Sets the camera's name."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:422
+msgid "|void| **set_position**\\ (\\ position\\: :ref:`FeedPosition<enum_CameraFeed_FeedPosition>`\\ ) :ref:`🔗<class_CameraFeed_method_set_position>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:424
+msgid "Sets the position of this camera."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:434
+msgid "|void| **set_rgb_image**\\ (\\ rgb_image\\: :ref:`Image<class_Image>`\\ ) :ref:`🔗<class_CameraFeed_method_set_rgb_image>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:436
+msgid "Sets RGB image for this feed."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:446
+msgid "|void| **set_ycbcr_image**\\ (\\ ycbcr_image\\: :ref:`Image<class_Image>`\\ ) :ref:`🔗<class_CameraFeed_method_set_ycbcr_image>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:448
+msgid "Sets YCbCr image for this feed."
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:458
+msgid "|void| **set_ycbcr_images**\\ (\\ y_image\\: :ref:`Image<class_Image>`, cbcr_image\\: :ref:`Image<class_Image>`\\ ) :ref:`🔗<class_CameraFeed_method_set_ycbcr_images>`"
+msgstr ""
+
+#: ../../classes/class_camerafeed.rst:460
+msgid "Sets Y and CbCr images for this feed."
+msgstr ""

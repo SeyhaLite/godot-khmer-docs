@@ -1,0 +1,192 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_udpserver.rst:11
+msgid "UDPServer"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:15
+msgid "Helper class to implement a UDP server."
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:22
+msgid "A simple server that opens a UDP socket and returns connected :ref:`PacketPeerUDP<class_PacketPeerUDP>` upon receiving new packets. See also :ref:`PacketPeerUDP.connect_to_host()<class_PacketPeerUDP_method_connect_to_host>`."
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:24
+msgid "After starting the server (:ref:`listen()<class_UDPServer_method_listen>`), you will need to :ref:`poll()<class_UDPServer_method_poll>` it at regular intervals (e.g. inside :ref:`Node._process()<class_Node_private_method__process>`) for it to process new packets, delivering them to the appropriate :ref:`PacketPeerUDP<class_PacketPeerUDP>`, and taking new connections."
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:26
+msgid "Below a small example of how it can be used:"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:155
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:161
+#: ../../classes/class_udpserver.rst:173
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:161
+msgid ":ref:`max_pending_connections<class_UDPServer_property_max_pending_connections>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:161
+msgid "``16``"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:167
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:173
+msgid ":ref:`get_local_port<class_UDPServer_method_get_local_port>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:175
+#: ../../classes/class_udpserver.rst:177
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:175
+msgid ":ref:`is_connection_available<class_UDPServer_method_is_connection_available>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:177
+msgid ":ref:`is_listening<class_UDPServer_method_is_listening>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:179
+#: ../../classes/class_udpserver.rst:181
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:179
+msgid ":ref:`listen<class_UDPServer_method_listen>`\\ (\\ port\\: :ref:`int<class_int>`, bind_address\\: :ref:`String<class_String>` = \"*\"\\ )"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:181
+msgid ":ref:`poll<class_UDPServer_method_poll>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:183
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:183
+msgid ":ref:`stop<class_UDPServer_method_stop>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:185
+msgid ":ref:`PacketPeerUDP<class_PacketPeerUDP>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:185
+msgid ":ref:`take_connection<class_UDPServer_method_take_connection>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:195
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:201
+msgid ":ref:`int<class_int>` **max_pending_connections** = ``16`` :ref:`🔗<class_UDPServer_property_max_pending_connections>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:205
+msgid "|void| **set_max_pending_connections**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:206
+msgid ":ref:`int<class_int>` **get_max_pending_connections**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:208
+msgid "Define the maximum number of pending connections, during :ref:`poll()<class_UDPServer_method_poll>`, any new pending connection exceeding that value will be automatically dropped. Setting this value to ``0`` effectively prevents any new pending connection to be accepted (e.g. when all your players have connected)."
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:217
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:223
+msgid ":ref:`int<class_int>` **get_local_port**\\ (\\ ) |const| :ref:`🔗<class_UDPServer_method_get_local_port>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:225
+msgid "Returns the local port this server is listening to."
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:235
+msgid ":ref:`bool<class_bool>` **is_connection_available**\\ (\\ ) |const| :ref:`🔗<class_UDPServer_method_is_connection_available>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:237
+msgid "Returns ``true`` if a packet with a new address/port combination was received on the socket."
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:247
+msgid ":ref:`bool<class_bool>` **is_listening**\\ (\\ ) |const| :ref:`🔗<class_UDPServer_method_is_listening>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:249
+msgid "Returns ``true`` if the socket is open and listening on a port."
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:259
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **listen**\\ (\\ port\\: :ref:`int<class_int>`, bind_address\\: :ref:`String<class_String>` = \"*\"\\ ) :ref:`🔗<class_UDPServer_method_listen>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:261
+msgid "Starts the server by opening a UDP socket listening on the given ``port``. You can optionally specify a ``bind_address`` to only listen for packets sent to that address. See also :ref:`PacketPeerUDP.bind()<class_PacketPeerUDP_method_bind>`."
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:271
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **poll**\\ (\\ ) :ref:`🔗<class_UDPServer_method_poll>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:273
+msgid "Call this method at regular intervals (e.g. inside :ref:`Node._process()<class_Node_private_method__process>`) to process new packets. Any packet from a known address/port pair will be delivered to the appropriate :ref:`PacketPeerUDP<class_PacketPeerUDP>`, while any packet received from an unknown address/port pair will be added as a pending connection (see :ref:`is_connection_available()<class_UDPServer_method_is_connection_available>` and :ref:`take_connection()<class_UDPServer_method_take_connection>`). The maximum number of pending connections is defined via :ref:`max_pending_connections<class_UDPServer_property_max_pending_connections>`."
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:283
+msgid "|void| **stop**\\ (\\ ) :ref:`🔗<class_UDPServer_method_stop>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:285
+msgid "Stops the server, closing the UDP socket if open. Will close all connected :ref:`PacketPeerUDP<class_PacketPeerUDP>` accepted via :ref:`take_connection()<class_UDPServer_method_take_connection>` (remote peers will not be notified)."
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:295
+msgid ":ref:`PacketPeerUDP<class_PacketPeerUDP>` **take_connection**\\ (\\ ) :ref:`🔗<class_UDPServer_method_take_connection>`"
+msgstr ""
+
+#: ../../classes/class_udpserver.rst:297
+msgid "Returns the first pending connection (connected to the appropriate address/port). Will return ``null`` if no new connection is available. See also :ref:`is_connection_available()<class_UDPServer_method_is_connection_available>`, :ref:`PacketPeerUDP.connect_to_host()<class_PacketPeerUDP_method_connect_to_host>`."
+msgstr ""

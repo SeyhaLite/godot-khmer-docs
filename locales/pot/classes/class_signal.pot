@@ -1,0 +1,345 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_signal.rst:11
+msgid "Signal"
+msgstr ""
+
+#: ../../classes/class_signal.rst:13
+msgid "A built-in type representing a signal of an :ref:`Object<class_Object>`."
+msgstr ""
+
+#: ../../classes/class_signal.rst:18
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_signal.rst:20
+msgid "**Signal** is a built-in :ref:`Variant<class_Variant>` type that represents a signal of an :ref:`Object<class_Object>` instance. Like all :ref:`Variant<class_Variant>` types, it can be stored in variables and passed to functions. Signals allow all connected :ref:`Callable<class_Callable>`\\ s (and by extension their respective objects) to listen and react to events, without directly referencing one another. This keeps the code flexible and easier to manage. You can check whether an :ref:`Object<class_Object>` has a given signal name using :ref:`Object.has_signal()<class_Object_method_has_signal>`."
+msgstr ""
+
+#: ../../classes/class_signal.rst:22
+msgid "In GDScript, signals can be declared with the ``signal`` keyword. In C#, you may use the ``[Signal]`` attribute on a delegate."
+msgstr ""
+
+#: ../../classes/class_signal.rst:47
+msgid "Connecting signals is one of the most common operations in Godot and the API gives many options to do so, which are described further down. The code block below shows the recommended approach."
+msgstr ""
+
+#: ../../classes/class_signal.rst:98
+msgid "\\ ``Object.connect()`` **or** ``Signal.connect()``\\ **?**\\"
+msgstr ""
+
+#: ../../classes/class_signal.rst:100
+msgid "As seen above, the recommended method to connect signals is not :ref:`Object.connect()<class_Object_method_connect>`. The code block below shows the four options for connecting signals, using either this legacy method or the recommended :ref:`connect()<class_Signal_method_connect>`, and using either an implicit :ref:`Callable<class_Callable>` or a manually defined one."
+msgstr ""
+
+#: ../../classes/class_signal.rst:141
+msgid "While all options have the same outcome (``button``'s :ref:`BaseButton.button_down<class_BaseButton_signal_button_down>` signal will be connected to ``_on_button_down``), **option 3** offers the best validation: it will print a compile-time error if either the ``button_down`` **Signal** or the ``_on_button_down`` :ref:`Callable<class_Callable>` are not defined. On the other hand, **option 2** only relies on string names and will only be able to validate either names at runtime: it will generate an error at runtime if ``\"button_down\"`` is not a signal, or if ``\"_on_button_down\"`` is not a method in the object ``self``. The main reason for using options 1, 2, or 4 would be if you actually need to use strings (e.g. to connect signals programmatically based on strings read from a configuration file). Otherwise, option 3 is the recommended (and fastest) method."
+msgstr ""
+
+#: ../../classes/class_signal.rst:143
+msgid "\\ **Binding and passing parameters:**\\"
+msgstr ""
+
+#: ../../classes/class_signal.rst:145
+msgid "The syntax to bind parameters is through :ref:`Callable.bind()<class_Callable_method_bind>`, which returns a copy of the :ref:`Callable<class_Callable>` with its parameters bound."
+msgstr ""
+
+#: ../../classes/class_signal.rst:147
+msgid "When calling :ref:`emit()<class_Signal_method_emit>` or :ref:`Object.emit_signal()<class_Object_method_emit_signal>`, the signal parameters can be also passed. The examples below show the relationship between these signal parameters and bound parameters."
+msgstr ""
+
+#: ../../classes/class_signal.rst:191
+msgid "\\ **Note:** In a boolean context, a signal will evaluate to ``false`` if it's null (see :ref:`is_null()<class_Signal_method_is_null>`). Otherwise, a signal will always evaluate to ``true``."
+msgstr ""
+
+#: ../../classes/class_signal.rst:195
+msgid "There are notable differences when using this API with C#. See :ref:`doc_c_sharp_differences` for more information."
+msgstr ""
+
+#: ../../classes/class_signal.rst:200
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_signal.rst:202
+msgid ":doc:`Using Signals <../getting_started/step_by_step/signals>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:204
+msgid "`GDScript Basics <../tutorials/scripting/gdscript/gdscript_basics.html#signals>`__"
+msgstr ""
+
+#: ../../classes/class_signal.rst:209
+msgid "Constructors"
+msgstr ""
+
+#: ../../classes/class_signal.rst:215
+#: ../../classes/class_signal.rst:217
+#: ../../classes/class_signal.rst:219
+msgid ":ref:`Signal<class_Signal>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:215
+msgid ":ref:`Signal<class_Signal_constructor_Signal>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_signal.rst:217
+msgid ":ref:`Signal<class_Signal_constructor_Signal>`\\ (\\ from\\: :ref:`Signal<class_Signal>`\\ )"
+msgstr ""
+
+#: ../../classes/class_signal.rst:219
+msgid ":ref:`Signal<class_Signal_constructor_Signal>`\\ (\\ object\\: :ref:`Object<class_Object>`, signal\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_signal.rst:225
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_signal.rst:231
+#: ../../classes/class_signal.rst:243
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:231
+msgid ":ref:`connect<class_Signal_method_connect>`\\ (\\ callable\\: :ref:`Callable<class_Callable>`, flags\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_signal.rst:233
+#: ../../classes/class_signal.rst:235
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_signal.rst:233
+msgid ":ref:`disconnect<class_Signal_method_disconnect>`\\ (\\ callable\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_signal.rst:235
+msgid ":ref:`emit<class_Signal_method_emit>`\\ (\\ ...\\ ) |vararg| |const|"
+msgstr ""
+
+#: ../../classes/class_signal.rst:237
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:237
+msgid ":ref:`get_connections<class_Signal_method_get_connections>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_signal.rst:239
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:239
+msgid ":ref:`get_name<class_Signal_method_get_name>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_signal.rst:241
+msgid ":ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:241
+msgid ":ref:`get_object<class_Signal_method_get_object>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_signal.rst:243
+msgid ":ref:`get_object_id<class_Signal_method_get_object_id>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_signal.rst:245
+#: ../../classes/class_signal.rst:247
+#: ../../classes/class_signal.rst:249
+#: ../../classes/class_signal.rst:261
+#: ../../classes/class_signal.rst:263
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:245
+msgid ":ref:`has_connections<class_Signal_method_has_connections>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_signal.rst:247
+msgid ":ref:`is_connected<class_Signal_method_is_connected>`\\ (\\ callable\\: :ref:`Callable<class_Callable>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_signal.rst:249
+msgid ":ref:`is_null<class_Signal_method_is_null>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_signal.rst:255
+msgid "Operators"
+msgstr ""
+
+#: ../../classes/class_signal.rst:261
+msgid ":ref:`operator !=<class_Signal_operator_neq_Signal>`\\ (\\ right\\: :ref:`Signal<class_Signal>`\\ )"
+msgstr ""
+
+#: ../../classes/class_signal.rst:263
+msgid ":ref:`operator ==<class_Signal_operator_eq_Signal>`\\ (\\ right\\: :ref:`Signal<class_Signal>`\\ )"
+msgstr ""
+
+#: ../../classes/class_signal.rst:273
+msgid "Constructor Descriptions"
+msgstr ""
+
+#: ../../classes/class_signal.rst:279
+msgid ":ref:`Signal<class_Signal>` **Signal**\\ (\\ ) :ref:`🔗<class_Signal_constructor_Signal>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:281
+msgid "Constructs an empty **Signal** with no object nor signal name bound."
+msgstr ""
+
+#: ../../classes/class_signal.rst:289
+msgid ":ref:`Signal<class_Signal>` **Signal**\\ (\\ from\\: :ref:`Signal<class_Signal>`\\ )"
+msgstr ""
+
+#: ../../classes/class_signal.rst:291
+msgid "Constructs a **Signal** as a copy of the given **Signal**."
+msgstr ""
+
+#: ../../classes/class_signal.rst:299
+msgid ":ref:`Signal<class_Signal>` **Signal**\\ (\\ object\\: :ref:`Object<class_Object>`, signal\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_signal.rst:301
+msgid "Creates a **Signal** object referencing a signal named ``signal`` in the specified ``object``."
+msgstr ""
+
+#: ../../classes/class_signal.rst:310
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_signal.rst:316
+msgid ":ref:`int<class_int>` **connect**\\ (\\ callable\\: :ref:`Callable<class_Callable>`, flags\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_Signal_method_connect>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:318
+msgid "Connects this signal to the specified ``callable``. Optional ``flags`` can be also added to configure the connection's behavior (see :ref:`ConnectFlags<enum_Object_ConnectFlags>` constants). You can provide additional arguments to the connected ``callable`` by using :ref:`Callable.bind()<class_Callable_method_bind>`."
+msgstr ""
+
+#: ../../classes/class_signal.rst:320
+msgid "A signal can only be connected once to the same :ref:`Callable<class_Callable>`. If the signal is already connected, this method returns :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` and generates an error, unless the signal is connected with :ref:`Object.CONNECT_REFERENCE_COUNTED<class_Object_constant_CONNECT_REFERENCE_COUNTED>`. To prevent this, use :ref:`is_connected()<class_Signal_method_is_connected>` first to check for existing connections."
+msgstr ""
+
+#: ../../classes/class_signal.rst:330
+msgid "\\ **Note:** If the ``callable``'s object is freed, the connection will be lost."
+msgstr ""
+
+#: ../../classes/class_signal.rst:340
+msgid "|void| **disconnect**\\ (\\ callable\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_Signal_method_disconnect>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:342
+msgid "Disconnects this signal from the specified :ref:`Callable<class_Callable>`. If the connection does not exist, generates an error. Use :ref:`is_connected()<class_Signal_method_is_connected>` to make sure that the connection exists."
+msgstr ""
+
+#: ../../classes/class_signal.rst:352
+msgid "|void| **emit**\\ (\\ ...\\ ) |vararg| |const| :ref:`🔗<class_Signal_method_emit>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:354
+msgid "Emits this signal. All :ref:`Callable<class_Callable>`\\ s connected to this signal will be triggered. This method supports a variable number of arguments, so parameters can be passed as a comma separated list."
+msgstr ""
+
+#: ../../classes/class_signal.rst:364
+msgid ":ref:`Array<class_Array>` **get_connections**\\ (\\ ) |const| :ref:`🔗<class_Signal_method_get_connections>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:366
+msgid "Returns an :ref:`Array<class_Array>` of connections for this signal. Each connection is represented as a :ref:`Dictionary<class_Dictionary>` that contains three entries:"
+msgstr ""
+
+#: ../../classes/class_signal.rst:368
+msgid "``signal`` is a reference to this signal;"
+msgstr ""
+
+#: ../../classes/class_signal.rst:370
+msgid "``callable`` is a reference to the connected :ref:`Callable<class_Callable>`;"
+msgstr ""
+
+#: ../../classes/class_signal.rst:372
+msgid "``flags`` is a combination of :ref:`ConnectFlags<enum_Object_ConnectFlags>`."
+msgstr ""
+
+#: ../../classes/class_signal.rst:382
+msgid ":ref:`StringName<class_StringName>` **get_name**\\ (\\ ) |const| :ref:`🔗<class_Signal_method_get_name>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:384
+msgid "Returns the name of this signal."
+msgstr ""
+
+#: ../../classes/class_signal.rst:394
+msgid ":ref:`Object<class_Object>` **get_object**\\ (\\ ) |const| :ref:`🔗<class_Signal_method_get_object>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:396
+msgid "Returns the object emitting this signal."
+msgstr ""
+
+#: ../../classes/class_signal.rst:406
+msgid ":ref:`int<class_int>` **get_object_id**\\ (\\ ) |const| :ref:`🔗<class_Signal_method_get_object_id>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:408
+msgid "Returns the ID of the object emitting this signal (see :ref:`Object.get_instance_id()<class_Object_method_get_instance_id>`)."
+msgstr ""
+
+#: ../../classes/class_signal.rst:418
+msgid ":ref:`bool<class_bool>` **has_connections**\\ (\\ ) |const| :ref:`🔗<class_Signal_method_has_connections>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:420
+msgid "Returns ``true`` if any :ref:`Callable<class_Callable>` is connected to this signal."
+msgstr ""
+
+#: ../../classes/class_signal.rst:430
+msgid ":ref:`bool<class_bool>` **is_connected**\\ (\\ callable\\: :ref:`Callable<class_Callable>`\\ ) |const| :ref:`🔗<class_Signal_method_is_connected>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:432
+msgid "Returns ``true`` if the specified :ref:`Callable<class_Callable>` is connected to this signal."
+msgstr ""
+
+#: ../../classes/class_signal.rst:442
+msgid ":ref:`bool<class_bool>` **is_null**\\ (\\ ) |const| :ref:`🔗<class_Signal_method_is_null>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:444
+msgid "Returns ``true`` if this **Signal** has no object and the signal name is empty. Equivalent to ``signal == Signal()``."
+msgstr ""
+
+#: ../../classes/class_signal.rst:453
+msgid "Operator Descriptions"
+msgstr ""
+
+#: ../../classes/class_signal.rst:459
+msgid ":ref:`bool<class_bool>` **operator !=**\\ (\\ right\\: :ref:`Signal<class_Signal>`\\ ) :ref:`🔗<class_Signal_operator_neq_Signal>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:461
+msgid "Returns ``true`` if the signals do not share the same object and name."
+msgstr ""
+
+#: ../../classes/class_signal.rst:471
+msgid ":ref:`bool<class_bool>` **operator ==**\\ (\\ right\\: :ref:`Signal<class_Signal>`\\ ) :ref:`🔗<class_Signal_operator_eq_Signal>`"
+msgstr ""
+
+#: ../../classes/class_signal.rst:473
+msgid "Returns ``true`` if both signals share the same object and name."
+msgstr ""

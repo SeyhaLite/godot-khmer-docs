@@ -1,0 +1,105 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_animationnodeextension.rst:11
+msgid "AnimationNodeExtension"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:13
+msgid "**Experimental:** This class may be changed or removed in future versions."
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:15
+msgid "**Inherits:** :ref:`AnimationNode<class_AnimationNode>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:17
+msgid "Base class for extending :ref:`AnimationRootNode<class_AnimationRootNode>`\\ s from GDScript, C#, or C++."
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:24
+msgid "**AnimationNodeExtension** exposes the APIs of :ref:`AnimationRootNode<class_AnimationRootNode>` to allow users to extend it from GDScript, C#, or C++. This class is not meant to be used directly, but to be extended by other classes. It is used to create custom nodes for the :ref:`AnimationTree<class_AnimationTree>` system."
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:29
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:35
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:35
+msgid ":ref:`_process_animation_node<class_AnimationNodeExtension_private_method__process_animation_node>`\\ (\\ playback_info\\: :ref:`PackedFloat64Array<class_PackedFloat64Array>`, test_only\\: :ref:`bool<class_bool>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:37
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:37
+msgid ":ref:`get_remaining_time<class_AnimationNodeExtension_method_get_remaining_time>`\\ (\\ node_info\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>`, break_loop\\: :ref:`bool<class_bool>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:39
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:39
+msgid ":ref:`is_looping<class_AnimationNodeExtension_method_is_looping>`\\ (\\ node_info\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:49
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:55
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>` **_process_animation_node**\\ (\\ playback_info\\: :ref:`PackedFloat64Array<class_PackedFloat64Array>`, test_only\\: :ref:`bool<class_bool>`\\ ) |virtual| |required| :ref:`🔗<class_AnimationNodeExtension_private_method__process_animation_node>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:57
+msgid "A version of the :ref:`AnimationNode._process()<class_AnimationNode_private_method__process>` method that is meant to be overridden by custom nodes. It returns a :ref:`PackedFloat32Array<class_PackedFloat32Array>` with the processed animation data."
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:59
+msgid "The :ref:`PackedFloat64Array<class_PackedFloat64Array>` parameter contains the playback information, containing the following values encoded as floating point numbers (in order): playback time and delta, start and end times, whether a seek was requested (encoded as a float greater than ``0``), whether the seek request was externally requested (encoded as a float greater than ``0``), the current :ref:`LoopedFlag<enum_Animation_LoopedFlag>` (encoded as a float), and the current blend weight."
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:61
+msgid "The function must return a :ref:`PackedFloat32Array<class_PackedFloat32Array>` of the node's time info, containing the following values (in order): animation length, time position, delta, :ref:`LoopMode<enum_Animation_LoopMode>` (encoded as a float), whether the animation is about to end (encoded as a float greater than ``0``) and whether the animation is infinite (encoded as a float greater than ``0``). All values must be included in the returned array."
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:71
+msgid ":ref:`float<class_float>` **get_remaining_time**\\ (\\ node_info\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>`, break_loop\\: :ref:`bool<class_bool>`\\ ) |static| :ref:`🔗<class_AnimationNodeExtension_method_get_remaining_time>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:73
+msgid "Returns the animation's remaining time for the given node info. For looping animations, it will only return the remaining time if ``break_loop`` is ``true``, a large integer value will be returned otherwise."
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:83
+msgid ":ref:`bool<class_bool>` **is_looping**\\ (\\ node_info\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>`\\ ) |static| :ref:`🔗<class_AnimationNodeExtension_method_is_looping>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeextension.rst:85
+msgid "Returns ``true`` if the animation for the given ``node_info`` is looping."
+msgstr ""

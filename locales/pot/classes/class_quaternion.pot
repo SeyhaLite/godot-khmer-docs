@@ -1,0 +1,762 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_quaternion.rst:11
+msgid "Quaternion"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:13
+msgid "A unit quaternion used for representing 3D rotations."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:18
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:20
+msgid "The **Quaternion** built-in :ref:`Variant<class_Variant>` type is a 4D data structure that represents rotation in the form of a `Hamilton convention quaternion <https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation>`__. Compared to the :ref:`Basis<class_Basis>` type which can store both rotation and scale, quaternions can *only* store rotation."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:22
+msgid "A **Quaternion** is composed by 4 floating-point components: :ref:`w<class_Quaternion_property_w>`, :ref:`x<class_Quaternion_property_x>`, :ref:`y<class_Quaternion_property_y>`, and :ref:`z<class_Quaternion_property_z>`. These components are very compact in memory, and because of this some operations are more efficient and less likely to cause floating-point errors. Methods such as :ref:`get_angle()<class_Quaternion_method_get_angle>`, :ref:`get_axis()<class_Quaternion_method_get_axis>`, and :ref:`slerp()<class_Quaternion_method_slerp>` are faster than their :ref:`Basis<class_Basis>` counterparts."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:24
+msgid "For a great introduction to quaternions, see `this video by 3Blue1Brown <https://www.youtube.com/watch?v=d4EgbgTm0Bg>`__. You do not need to know the math behind quaternions, as Godot provides several helper methods that handle it for you. These include :ref:`slerp()<class_Quaternion_method_slerp>` and :ref:`spherical_cubic_interpolate()<class_Quaternion_method_spherical_cubic_interpolate>`, as well as the ``*`` operator."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:26
+msgid "\\ **Note:** Quaternions must be normalized before being used for rotation (see :ref:`normalized()<class_Quaternion_method_normalized>`)."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:28
+msgid "\\ **Note:** Similarly to :ref:`Vector2<class_Vector2>` and :ref:`Vector3<class_Vector3>`, the components of a quaternion use 32-bit precision by default, unlike :ref:`float<class_float>` which is always 64-bit. If double precision is needed, compile the engine with the option ``precision=double``."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:30
+msgid "\\ **Note:** In a boolean context, a quaternion will evaluate to ``false`` if it's equal to :ref:`IDENTITY<class_Quaternion_constant_IDENTITY>`. Otherwise, a quaternion will always evaluate to ``true``."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:34
+msgid "There are notable differences when using this API with C#. See :ref:`doc_c_sharp_differences` for more information."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:39
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:41
+msgid "`3Blue1Brown's video on Quaternions <https://www.youtube.com/watch?v=d4EgbgTm0Bg>`__"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:43
+msgid "`Online Quaternion Visualization <https://quaternions.online/>`__"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:45
+msgid "`Using 3D transforms <../tutorials/3d/using_transforms.html#interpolating-with-quaternions>`__"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:47
+msgid "`Third Person Shooter (TPS) Demo <https://godotengine.org/asset-library/asset/2710>`__"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:49
+msgid "`Advanced Quaternion Visualization <https://iwatake2222.github.io/rotation_master/rotation_master.html>`__"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:54
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:60
+#: ../../classes/class_quaternion.rst:62
+#: ../../classes/class_quaternion.rst:64
+#: ../../classes/class_quaternion.rst:66
+#: ../../classes/class_quaternion.rst:100
+#: ../../classes/class_quaternion.rst:102
+#: ../../classes/class_quaternion.rst:108
+#: ../../classes/class_quaternion.rst:122
+#: ../../classes/class_quaternion.rst:124
+#: ../../classes/class_quaternion.rst:168
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:60
+msgid ":ref:`w<class_Quaternion_property_w>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:60
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:62
+msgid ":ref:`x<class_Quaternion_property_x>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:62
+#: ../../classes/class_quaternion.rst:64
+#: ../../classes/class_quaternion.rst:66
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:64
+msgid ":ref:`y<class_Quaternion_property_y>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:66
+msgid ":ref:`z<class_Quaternion_property_z>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:72
+msgid "Constructors"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:78
+#: ../../classes/class_quaternion.rst:80
+#: ../../classes/class_quaternion.rst:82
+#: ../../classes/class_quaternion.rst:84
+#: ../../classes/class_quaternion.rst:86
+#: ../../classes/class_quaternion.rst:88
+#: ../../classes/class_quaternion.rst:104
+#: ../../classes/class_quaternion.rst:106
+#: ../../classes/class_quaternion.rst:114
+#: ../../classes/class_quaternion.rst:126
+#: ../../classes/class_quaternion.rst:128
+#: ../../classes/class_quaternion.rst:130
+#: ../../classes/class_quaternion.rst:132
+#: ../../classes/class_quaternion.rst:134
+#: ../../classes/class_quaternion.rst:136
+#: ../../classes/class_quaternion.rst:150
+#: ../../classes/class_quaternion.rst:154
+#: ../../classes/class_quaternion.rst:156
+#: ../../classes/class_quaternion.rst:158
+#: ../../classes/class_quaternion.rst:160
+#: ../../classes/class_quaternion.rst:162
+#: ../../classes/class_quaternion.rst:164
+#: ../../classes/class_quaternion.rst:170
+#: ../../classes/class_quaternion.rst:172
+msgid ":ref:`Quaternion<class_Quaternion>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:78
+msgid ":ref:`Quaternion<class_Quaternion_constructor_Quaternion>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:80
+msgid ":ref:`Quaternion<class_Quaternion_constructor_Quaternion>`\\ (\\ from\\: :ref:`Quaternion<class_Quaternion>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:82
+msgid ":ref:`Quaternion<class_Quaternion_constructor_Quaternion>`\\ (\\ arc_from\\: :ref:`Vector3<class_Vector3>`, arc_to\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:84
+msgid ":ref:`Quaternion<class_Quaternion_constructor_Quaternion>`\\ (\\ axis\\: :ref:`Vector3<class_Vector3>`, angle\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:86
+msgid ":ref:`Quaternion<class_Quaternion_constructor_Quaternion>`\\ (\\ from\\: :ref:`Basis<class_Basis>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:88
+msgid ":ref:`Quaternion<class_Quaternion_constructor_Quaternion>`\\ (\\ x\\: :ref:`float<class_float>`, y\\: :ref:`float<class_float>`, z\\: :ref:`float<class_float>`, w\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:94
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:100
+msgid ":ref:`angle_to<class_Quaternion_method_angle_to>`\\ (\\ to\\: :ref:`Quaternion<class_Quaternion>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:102
+msgid ":ref:`dot<class_Quaternion_method_dot>`\\ (\\ with\\: :ref:`Quaternion<class_Quaternion>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:104
+msgid ":ref:`exp<class_Quaternion_method_exp>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:106
+msgid ":ref:`from_euler<class_Quaternion_method_from_euler>`\\ (\\ euler\\: :ref:`Vector3<class_Vector3>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:108
+msgid ":ref:`get_angle<class_Quaternion_method_get_angle>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:110
+#: ../../classes/class_quaternion.rst:112
+#: ../../classes/class_quaternion.rst:152
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:110
+msgid ":ref:`get_axis<class_Quaternion_method_get_axis>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:112
+msgid ":ref:`get_euler<class_Quaternion_method_get_euler>`\\ (\\ order\\: :ref:`int<class_int>` = 2\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:114
+msgid ":ref:`inverse<class_Quaternion_method_inverse>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:116
+#: ../../classes/class_quaternion.rst:118
+#: ../../classes/class_quaternion.rst:120
+#: ../../classes/class_quaternion.rst:148
+#: ../../classes/class_quaternion.rst:166
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:116
+msgid ":ref:`is_equal_approx<class_Quaternion_method_is_equal_approx>`\\ (\\ to\\: :ref:`Quaternion<class_Quaternion>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:118
+msgid ":ref:`is_finite<class_Quaternion_method_is_finite>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:120
+msgid ":ref:`is_normalized<class_Quaternion_method_is_normalized>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:122
+msgid ":ref:`length<class_Quaternion_method_length>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:124
+msgid ":ref:`length_squared<class_Quaternion_method_length_squared>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:126
+msgid ":ref:`log<class_Quaternion_method_log>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:128
+msgid ":ref:`normalized<class_Quaternion_method_normalized>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:130
+msgid ":ref:`slerp<class_Quaternion_method_slerp>`\\ (\\ to\\: :ref:`Quaternion<class_Quaternion>`, weight\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:132
+msgid ":ref:`slerpni<class_Quaternion_method_slerpni>`\\ (\\ to\\: :ref:`Quaternion<class_Quaternion>`, weight\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:134
+msgid ":ref:`spherical_cubic_interpolate<class_Quaternion_method_spherical_cubic_interpolate>`\\ (\\ b\\: :ref:`Quaternion<class_Quaternion>`, pre_a\\: :ref:`Quaternion<class_Quaternion>`, post_b\\: :ref:`Quaternion<class_Quaternion>`, weight\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:136
+msgid ":ref:`spherical_cubic_interpolate_in_time<class_Quaternion_method_spherical_cubic_interpolate_in_time>`\\ (\\ b\\: :ref:`Quaternion<class_Quaternion>`, pre_a\\: :ref:`Quaternion<class_Quaternion>`, post_b\\: :ref:`Quaternion<class_Quaternion>`, weight\\: :ref:`float<class_float>`, b_t\\: :ref:`float<class_float>`, pre_a_t\\: :ref:`float<class_float>`, post_b_t\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:142
+msgid "Operators"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:148
+msgid ":ref:`operator !=<class_Quaternion_operator_neq_Quaternion>`\\ (\\ right\\: :ref:`Quaternion<class_Quaternion>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:150
+msgid ":ref:`operator *<class_Quaternion_operator_mul_Quaternion>`\\ (\\ right\\: :ref:`Quaternion<class_Quaternion>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:152
+msgid ":ref:`operator *<class_Quaternion_operator_mul_Vector3>`\\ (\\ right\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:154
+msgid ":ref:`operator *<class_Quaternion_operator_mul_float>`\\ (\\ right\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:156
+msgid ":ref:`operator *<class_Quaternion_operator_mul_int>`\\ (\\ right\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:158
+msgid ":ref:`operator +<class_Quaternion_operator_sum_Quaternion>`\\ (\\ right\\: :ref:`Quaternion<class_Quaternion>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:160
+msgid ":ref:`operator -<class_Quaternion_operator_dif_Quaternion>`\\ (\\ right\\: :ref:`Quaternion<class_Quaternion>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:162
+msgid ":ref:`operator /<class_Quaternion_operator_div_float>`\\ (\\ right\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:164
+msgid ":ref:`operator /<class_Quaternion_operator_div_int>`\\ (\\ right\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:166
+msgid ":ref:`operator ==<class_Quaternion_operator_eq_Quaternion>`\\ (\\ right\\: :ref:`Quaternion<class_Quaternion>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:168
+msgid ":ref:`operator []<class_Quaternion_operator_idx_int>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:170
+msgid ":ref:`operator unary+<class_Quaternion_operator_unplus>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:172
+msgid ":ref:`operator unary-<class_Quaternion_operator_unminus>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:182
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:188
+msgid "**IDENTITY** = ``Quaternion(0, 0, 0, 1)`` :ref:`🔗<class_Quaternion_constant_IDENTITY>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:190
+msgid "The identity quaternion, representing no rotation. This has the same rotation as :ref:`Basis.IDENTITY<class_Basis_constant_IDENTITY>`."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:192
+msgid "If a :ref:`Vector3<class_Vector3>` is rotated (multiplied) by this quaternion, it does not change."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:194
+msgid "\\ **Note:** In GDScript, this constant is equivalent to creating a :ref:`Quaternion<class_Quaternion_constructor_Quaternion>` without any arguments. It can be used to make your code clearer, and for consistency with C#."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:203
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:209
+msgid ":ref:`float<class_float>` **w** = ``1.0`` :ref:`🔗<class_Quaternion_property_w>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:211
+msgid "W component of the quaternion. This is the \"real\" part."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:213
+#: ../../classes/class_quaternion.rst:227
+#: ../../classes/class_quaternion.rst:241
+#: ../../classes/class_quaternion.rst:255
+msgid "\\ **Note:** Quaternion components should usually not be manipulated directly."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:223
+msgid ":ref:`float<class_float>` **x** = ``0.0`` :ref:`🔗<class_Quaternion_property_x>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:225
+msgid "X component of the quaternion. This is the value along the \"imaginary\" ``i`` axis."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:237
+msgid ":ref:`float<class_float>` **y** = ``0.0`` :ref:`🔗<class_Quaternion_property_y>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:239
+msgid "Y component of the quaternion. This is the value along the \"imaginary\" ``j`` axis."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:251
+msgid ":ref:`float<class_float>` **z** = ``0.0`` :ref:`🔗<class_Quaternion_property_z>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:253
+msgid "Z component of the quaternion. This is the value along the \"imaginary\" ``k`` axis."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:264
+msgid "Constructor Descriptions"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:270
+msgid ":ref:`Quaternion<class_Quaternion>` **Quaternion**\\ (\\ ) :ref:`🔗<class_Quaternion_constructor_Quaternion>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:272
+msgid "Constructs a **Quaternion** identical to :ref:`IDENTITY<class_Quaternion_constant_IDENTITY>`."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:274
+msgid "\\ **Note:** In C#, this constructs a **Quaternion** with all of its components set to ``0.0``."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:282
+msgid ":ref:`Quaternion<class_Quaternion>` **Quaternion**\\ (\\ from\\: :ref:`Quaternion<class_Quaternion>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:284
+msgid "Constructs a **Quaternion** as a copy of the given **Quaternion**."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:292
+msgid ":ref:`Quaternion<class_Quaternion>` **Quaternion**\\ (\\ arc_from\\: :ref:`Vector3<class_Vector3>`, arc_to\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:294
+msgid "Constructs a **Quaternion** representing the shortest arc between ``arc_from`` and ``arc_to``. These can be imagined as two points intersecting a sphere's surface, with a radius of ``1.0``."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:302
+msgid ":ref:`Quaternion<class_Quaternion>` **Quaternion**\\ (\\ axis\\: :ref:`Vector3<class_Vector3>`, angle\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:304
+msgid "Constructs a **Quaternion** representing rotation around the ``axis`` by the given ``angle``, in radians. The axis must be a normalized vector."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:312
+msgid ":ref:`Quaternion<class_Quaternion>` **Quaternion**\\ (\\ from\\: :ref:`Basis<class_Basis>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:314
+msgid "Constructs a **Quaternion** from the given rotation :ref:`Basis<class_Basis>`."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:316
+msgid "This constructor is faster than :ref:`Basis.get_rotation_quaternion()<class_Basis_method_get_rotation_quaternion>`, but the given basis must be *orthonormalized* (see :ref:`Basis.orthonormalized()<class_Basis_method_orthonormalized>`). Otherwise, the constructor fails and returns :ref:`IDENTITY<class_Quaternion_constant_IDENTITY>`."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:324
+msgid ":ref:`Quaternion<class_Quaternion>` **Quaternion**\\ (\\ x\\: :ref:`float<class_float>`, y\\: :ref:`float<class_float>`, z\\: :ref:`float<class_float>`, w\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:326
+msgid "Constructs a **Quaternion** defined by the given values."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:328
+msgid "\\ **Note:** Only normalized quaternions represent rotation; if these values are not normalized, the new **Quaternion** will not be a valid rotation."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:337
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:343
+msgid ":ref:`float<class_float>` **angle_to**\\ (\\ to\\: :ref:`Quaternion<class_Quaternion>`\\ ) |const| :ref:`🔗<class_Quaternion_method_angle_to>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:345
+msgid "Returns the angle between this quaternion and ``to``. This is the magnitude of the angle you would need to rotate by to get from one to the other."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:347
+msgid "\\ **Note:** The magnitude of the floating-point error for this method is abnormally high, so methods such as ``is_zero_approx`` will not work reliably."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:357
+msgid ":ref:`float<class_float>` **dot**\\ (\\ with\\: :ref:`Quaternion<class_Quaternion>`\\ ) |const| :ref:`🔗<class_Quaternion_method_dot>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:359
+msgid "Returns the dot product between this quaternion and ``with``."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:361
+msgid "This is equivalent to ``(quat.x * with.x) + (quat.y * with.y) + (quat.z * with.z) + (quat.w * with.w)``."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:371
+msgid ":ref:`Quaternion<class_Quaternion>` **exp**\\ (\\ ) |const| :ref:`🔗<class_Quaternion_method_exp>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:373
+msgid "Returns the exponential of this quaternion. The rotation axis of the result is the normalized rotation axis of this quaternion, the angle of the result is the length of the vector part of this quaternion."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:383
+msgid ":ref:`Quaternion<class_Quaternion>` **from_euler**\\ (\\ euler\\: :ref:`Vector3<class_Vector3>`\\ ) |static| :ref:`🔗<class_Quaternion_method_from_euler>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:385
+msgid "Constructs a new **Quaternion** from the given :ref:`Vector3<class_Vector3>` of `Euler angles <https://en.wikipedia.org/wiki/Euler_angles>`__, in radians. In Godot, Euler angles always use intrinsic order. This method always uses the intrinsic YXZ convention (:ref:`@GlobalScope.EULER_ORDER_YXZ<class_@GlobalScope_constant_EULER_ORDER_YXZ>`)."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:395
+msgid ":ref:`float<class_float>` **get_angle**\\ (\\ ) |const| :ref:`🔗<class_Quaternion_method_get_angle>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:397
+msgid "Returns the angle of the rotation represented by this quaternion."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:399
+msgid "\\ **Note:** The quaternion must be normalized."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:409
+msgid ":ref:`Vector3<class_Vector3>` **get_axis**\\ (\\ ) |const| :ref:`🔗<class_Quaternion_method_get_axis>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:411
+msgid "Returns the rotation axis of the rotation represented by this quaternion."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:421
+msgid ":ref:`Vector3<class_Vector3>` **get_euler**\\ (\\ order\\: :ref:`int<class_int>` = 2\\ ) |const| :ref:`🔗<class_Quaternion_method_get_euler>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:423
+msgid "Returns this quaternion's rotation as a :ref:`Vector3<class_Vector3>` of `Euler angles <https://en.wikipedia.org/wiki/Euler_angles>`__, in radians."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:425
+msgid "The order of each consecutive rotation can be changed with ``order`` (see :ref:`EulerOrder<enum_@GlobalScope_EulerOrder>` constants). In Godot, Euler angles always use intrinsic order. By default, the intrinsic YXZ convention is used (:ref:`@GlobalScope.EULER_ORDER_YXZ<class_@GlobalScope_constant_EULER_ORDER_YXZ>`): since we are decomposing, local Z (roll) is calculated first, then local X (pitch), and lastly local Y (yaw). When using the opposite method :ref:`from_euler()<class_Quaternion_method_from_euler>` to compose a rotation, this order is reversed."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:435
+msgid ":ref:`Quaternion<class_Quaternion>` **inverse**\\ (\\ ) |const| :ref:`🔗<class_Quaternion_method_inverse>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:437
+msgid "Returns the inverse version of this quaternion, inverting the sign of every component except :ref:`w<class_Quaternion_property_w>`."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:447
+msgid ":ref:`bool<class_bool>` **is_equal_approx**\\ (\\ to\\: :ref:`Quaternion<class_Quaternion>`\\ ) |const| :ref:`🔗<class_Quaternion_method_is_equal_approx>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:449
+msgid "Returns ``true`` if this quaternion and ``to`` are approximately equal, by calling :ref:`@GlobalScope.is_equal_approx()<class_@GlobalScope_method_is_equal_approx>` on each component."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:459
+msgid ":ref:`bool<class_bool>` **is_finite**\\ (\\ ) |const| :ref:`🔗<class_Quaternion_method_is_finite>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:461
+msgid "Returns ``true`` if this quaternion is finite, by calling :ref:`@GlobalScope.is_finite()<class_@GlobalScope_method_is_finite>` on each component."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:471
+msgid ":ref:`bool<class_bool>` **is_normalized**\\ (\\ ) |const| :ref:`🔗<class_Quaternion_method_is_normalized>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:473
+msgid "Returns ``true`` if this quaternion is normalized. See also :ref:`normalized()<class_Quaternion_method_normalized>`."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:483
+msgid ":ref:`float<class_float>` **length**\\ (\\ ) |const| :ref:`🔗<class_Quaternion_method_length>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:485
+msgid "Returns this quaternion's length, also called magnitude."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:495
+msgid ":ref:`float<class_float>` **length_squared**\\ (\\ ) |const| :ref:`🔗<class_Quaternion_method_length_squared>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:497
+msgid "Returns this quaternion's length, squared."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:499
+msgid "\\ **Note:** This method is faster than :ref:`length()<class_Quaternion_method_length>`, so prefer it if you only need to compare quaternion lengths."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:509
+msgid ":ref:`Quaternion<class_Quaternion>` **log**\\ (\\ ) |const| :ref:`🔗<class_Quaternion_method_log>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:511
+msgid "Returns the logarithm of this quaternion. Multiplies this quaternion's rotation axis by its rotation angle, and stores the result in the returned quaternion's vector part (:ref:`x<class_Quaternion_property_x>`, :ref:`y<class_Quaternion_property_y>`, and :ref:`z<class_Quaternion_property_z>`). The returned quaternion's real part (:ref:`w<class_Quaternion_property_w>`) is always ``0.0``."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:521
+msgid ":ref:`Quaternion<class_Quaternion>` **normalized**\\ (\\ ) |const| :ref:`🔗<class_Quaternion_method_normalized>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:523
+msgid "Returns a copy of this quaternion, normalized so that its length is ``1.0``. See also :ref:`is_normalized()<class_Quaternion_method_is_normalized>`."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:533
+msgid ":ref:`Quaternion<class_Quaternion>` **slerp**\\ (\\ to\\: :ref:`Quaternion<class_Quaternion>`, weight\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Quaternion_method_slerp>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:535
+msgid "Performs a spherical-linear interpolation with the ``to`` quaternion, given a ``weight`` and returns the result. Both this quaternion and ``to`` must be normalized."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:545
+msgid ":ref:`Quaternion<class_Quaternion>` **slerpni**\\ (\\ to\\: :ref:`Quaternion<class_Quaternion>`, weight\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Quaternion_method_slerpni>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:547
+msgid "Performs a spherical-linear interpolation with the ``to`` quaternion, given a ``weight`` and returns the result. Unlike :ref:`slerp()<class_Quaternion_method_slerp>`, this method does not check if the rotation path is smaller than 90 degrees. Both this quaternion and ``to`` must be normalized."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:557
+msgid ":ref:`Quaternion<class_Quaternion>` **spherical_cubic_interpolate**\\ (\\ b\\: :ref:`Quaternion<class_Quaternion>`, pre_a\\: :ref:`Quaternion<class_Quaternion>`, post_b\\: :ref:`Quaternion<class_Quaternion>`, weight\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Quaternion_method_spherical_cubic_interpolate>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:559
+#: ../../classes/class_quaternion.rst:571
+msgid "Performs a spherical cubic interpolation between quaternions ``pre_a``, this vector, ``b``, and ``post_b``, by the given amount ``weight``."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:569
+msgid ":ref:`Quaternion<class_Quaternion>` **spherical_cubic_interpolate_in_time**\\ (\\ b\\: :ref:`Quaternion<class_Quaternion>`, pre_a\\: :ref:`Quaternion<class_Quaternion>`, post_b\\: :ref:`Quaternion<class_Quaternion>`, weight\\: :ref:`float<class_float>`, b_t\\: :ref:`float<class_float>`, pre_a_t\\: :ref:`float<class_float>`, post_b_t\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Quaternion_method_spherical_cubic_interpolate_in_time>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:573
+msgid "It can perform smoother interpolation than :ref:`spherical_cubic_interpolate()<class_Quaternion_method_spherical_cubic_interpolate>` by the time values."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:582
+msgid "Operator Descriptions"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:588
+msgid ":ref:`bool<class_bool>` **operator !=**\\ (\\ right\\: :ref:`Quaternion<class_Quaternion>`\\ ) :ref:`🔗<class_Quaternion_operator_neq_Quaternion>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:590
+msgid "Returns ``true`` if the components of both quaternions are not exactly equal."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:592
+#: ../../classes/class_quaternion.rst:714
+msgid "\\ **Note:** Due to floating-point precision errors, consider using :ref:`is_equal_approx()<class_Quaternion_method_is_equal_approx>` instead, which is more reliable."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:602
+msgid ":ref:`Quaternion<class_Quaternion>` **operator ***\\ (\\ right\\: :ref:`Quaternion<class_Quaternion>`\\ ) :ref:`🔗<class_Quaternion_operator_mul_Quaternion>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:604
+msgid "Composes (multiplies) two quaternions. This rotates the ``right`` quaternion (the child) by this quaternion (the parent)."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:614
+msgid ":ref:`Vector3<class_Vector3>` **operator ***\\ (\\ right\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_Quaternion_operator_mul_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:616
+msgid "Rotates (multiplies) the ``right`` vector by this quaternion, returning a :ref:`Vector3<class_Vector3>`."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:626
+msgid ":ref:`Quaternion<class_Quaternion>` **operator ***\\ (\\ right\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Quaternion_operator_mul_float>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:628
+msgid "Multiplies each component of the **Quaternion** by the right :ref:`float<class_float>` value."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:630
+#: ../../classes/class_quaternion.rst:644
+#: ../../classes/class_quaternion.rst:672
+#: ../../classes/class_quaternion.rst:686
+#: ../../classes/class_quaternion.rst:700
+msgid "This operation is not meaningful on its own, but it can be used as a part of a larger expression."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:640
+msgid ":ref:`Quaternion<class_Quaternion>` **operator ***\\ (\\ right\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Quaternion_operator_mul_int>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:642
+msgid "Multiplies each component of the **Quaternion** by the right :ref:`int<class_int>` value."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:654
+msgid ":ref:`Quaternion<class_Quaternion>` **operator +**\\ (\\ right\\: :ref:`Quaternion<class_Quaternion>`\\ ) :ref:`🔗<class_Quaternion_operator_sum_Quaternion>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:656
+msgid "Adds each component of the left **Quaternion** to the right **Quaternion**."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:658
+msgid "This operation is not meaningful on its own, but it can be used as a part of a larger expression, such as approximating an intermediate rotation between two nearby rotations."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:668
+msgid ":ref:`Quaternion<class_Quaternion>` **operator -**\\ (\\ right\\: :ref:`Quaternion<class_Quaternion>`\\ ) :ref:`🔗<class_Quaternion_operator_dif_Quaternion>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:670
+msgid "Subtracts each component of the left **Quaternion** by the right **Quaternion**."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:682
+msgid ":ref:`Quaternion<class_Quaternion>` **operator /**\\ (\\ right\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Quaternion_operator_div_float>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:684
+msgid "Divides each component of the **Quaternion** by the right :ref:`float<class_float>` value."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:696
+msgid ":ref:`Quaternion<class_Quaternion>` **operator /**\\ (\\ right\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Quaternion_operator_div_int>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:698
+msgid "Divides each component of the **Quaternion** by the right :ref:`int<class_int>` value."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:710
+msgid ":ref:`bool<class_bool>` **operator ==**\\ (\\ right\\: :ref:`Quaternion<class_Quaternion>`\\ ) :ref:`🔗<class_Quaternion_operator_eq_Quaternion>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:712
+msgid "Returns ``true`` if the components of both quaternions are exactly equal."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:724
+msgid ":ref:`float<class_float>` **operator []**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Quaternion_operator_idx_int>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:726
+msgid "Accesses each component of this quaternion by their index."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:728
+msgid "Index ``0`` is the same as :ref:`x<class_Quaternion_property_x>`, index ``1`` is the same as :ref:`y<class_Quaternion_property_y>`, index ``2`` is the same as :ref:`z<class_Quaternion_property_z>`, and index ``3`` is the same as :ref:`w<class_Quaternion_property_w>`."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:738
+msgid ":ref:`Quaternion<class_Quaternion>` **operator unary+**\\ (\\ ) :ref:`🔗<class_Quaternion_operator_unplus>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:740
+msgid "Returns the same value as if the ``+`` was not there. Unary ``+`` does nothing, but sometimes it can make your code more readable."
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:750
+msgid ":ref:`Quaternion<class_Quaternion>` **operator unary-**\\ (\\ ) :ref:`🔗<class_Quaternion_operator_unminus>`"
+msgstr ""
+
+#: ../../classes/class_quaternion.rst:752
+msgid "Returns the negative value of the **Quaternion**. This is the same as multiplying all components by ``-1``. This operation results in a quaternion that represents the same rotation."
+msgstr ""

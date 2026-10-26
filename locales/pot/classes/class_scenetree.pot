@@ -1,0 +1,958 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_scenetree.rst:11
+msgid "SceneTree"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:13
+msgid "**Inherits:** :ref:`MainLoop<class_MainLoop>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:15
+msgid "Manages the game loop via a hierarchy of nodes."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:22
+msgid "As one of the most important classes, the **SceneTree** manages the hierarchy of nodes in a scene, as well as scenes themselves. Nodes can be added, fetched and removed. The whole scene tree (and thus the current scene) can be paused. Scenes can be loaded, switched and reloaded."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:24
+msgid "You can also use the **SceneTree** to organize your nodes into **groups**: every node can be added to as many groups as you want to create, e.g. an \"enemy\" group. You can then iterate these groups or even call methods and set properties on all the nodes belonging to any given group."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:26
+msgid "\\ **SceneTree** is the default :ref:`MainLoop<class_MainLoop>` implementation used by the engine, and is thus in charge of the game loop."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:33
+msgid ":doc:`SceneTree <../tutorials/scripting/scene_tree>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:35
+msgid ":doc:`Multiple resolutions <../tutorials/rendering/multiple_resolutions>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:46
+#: ../../classes/class_scenetree.rst:50
+#: ../../classes/class_scenetree.rst:52
+#: ../../classes/class_scenetree.rst:54
+#: ../../classes/class_scenetree.rst:58
+#: ../../classes/class_scenetree.rst:60
+#: ../../classes/class_scenetree.rst:62
+#: ../../classes/class_scenetree.rst:64
+#: ../../classes/class_scenetree.rst:106
+#: ../../classes/class_scenetree.rst:108
+#: ../../classes/class_scenetree.rst:110
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:46
+msgid ":ref:`auto_accept_quit<class_SceneTree_property_auto_accept_quit>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:46
+#: ../../classes/class_scenetree.rst:58
+#: ../../classes/class_scenetree.rst:64
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:48
+#: ../../classes/class_scenetree.rst:56
+#: ../../classes/class_scenetree.rst:92
+msgid ":ref:`Node<class_Node>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:48
+msgid ":ref:`current_scene<class_SceneTree_property_current_scene>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:50
+msgid ":ref:`debug_collisions_hint<class_SceneTree_property_debug_collisions_hint>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:50
+#: ../../classes/class_scenetree.rst:52
+#: ../../classes/class_scenetree.rst:54
+#: ../../classes/class_scenetree.rst:60
+#: ../../classes/class_scenetree.rst:62
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:52
+msgid ":ref:`debug_navigation_hint<class_SceneTree_property_debug_navigation_hint>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:54
+msgid ":ref:`debug_paths_hint<class_SceneTree_property_debug_paths_hint>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:56
+msgid ":ref:`edited_scene_root<class_SceneTree_property_edited_scene_root>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:58
+msgid ":ref:`multiplayer_poll<class_SceneTree_property_multiplayer_poll>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:60
+msgid ":ref:`paused<class_SceneTree_property_paused>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:62
+msgid ":ref:`physics_interpolation<class_SceneTree_property_physics_interpolation>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:64
+msgid ":ref:`quit_on_go_back<class_SceneTree_property_quit_on_go_back>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:66
+msgid ":ref:`Window<class_Window>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:66
+msgid ":ref:`root<class_SceneTree_property_root>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:72
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:78
+#: ../../classes/class_scenetree.rst:80
+#: ../../classes/class_scenetree.rst:112
+#: ../../classes/class_scenetree.rst:114
+#: ../../classes/class_scenetree.rst:116
+#: ../../classes/class_scenetree.rst:118
+#: ../../classes/class_scenetree.rst:122
+#: ../../classes/class_scenetree.rst:124
+#: ../../classes/class_scenetree.rst:126
+#: ../../classes/class_scenetree.rst:128
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:78
+msgid ":ref:`call_group<class_SceneTree_method_call_group>`\\ (\\ group\\: :ref:`StringName<class_StringName>`, method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg|"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:80
+msgid ":ref:`call_group_flags<class_SceneTree_method_call_group_flags>`\\ (\\ flags\\: :ref:`int<class_int>`, group\\: :ref:`StringName<class_StringName>`, method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg|"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:82
+#: ../../classes/class_scenetree.rst:84
+#: ../../classes/class_scenetree.rst:86
+#: ../../classes/class_scenetree.rst:120
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:82
+msgid ":ref:`change_scene_to_file<class_SceneTree_method_change_scene_to_file>`\\ (\\ path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:84
+msgid ":ref:`change_scene_to_node<class_SceneTree_method_change_scene_to_node>`\\ (\\ node\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:86
+msgid ":ref:`change_scene_to_packed<class_SceneTree_method_change_scene_to_packed>`\\ (\\ packed_scene\\: :ref:`PackedScene<class_PackedScene>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:88
+msgid ":ref:`SceneTreeTimer<class_SceneTreeTimer>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:88
+msgid ":ref:`create_timer<class_SceneTree_method_create_timer>`\\ (\\ time_sec\\: :ref:`float<class_float>`, process_always\\: :ref:`bool<class_bool>` = true, process_in_physics\\: :ref:`bool<class_bool>` = false, ignore_time_scale\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:90
+msgid ":ref:`Tween<class_Tween>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:90
+msgid ":ref:`create_tween<class_SceneTree_method_create_tween>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:92
+msgid ":ref:`get_first_node_in_group<class_SceneTree_method_get_first_node_in_group>`\\ (\\ group\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:94
+#: ../../classes/class_scenetree.rst:98
+#: ../../classes/class_scenetree.rst:100
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:94
+msgid ":ref:`get_frame<class_SceneTree_method_get_frame>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:96
+msgid ":ref:`MultiplayerAPI<class_MultiplayerAPI>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:96
+msgid ":ref:`get_multiplayer<class_SceneTree_method_get_multiplayer>`\\ (\\ for_path\\: :ref:`NodePath<class_NodePath>` = NodePath(\"\")\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:98
+msgid ":ref:`get_node_count<class_SceneTree_method_get_node_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:100
+msgid ":ref:`get_node_count_in_group<class_SceneTree_method_get_node_count_in_group>`\\ (\\ group\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:102
+msgid ":ref:`Array<class_Array>`\\[:ref:`Node<class_Node>`\\]"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:102
+msgid ":ref:`get_nodes_in_group<class_SceneTree_method_get_nodes_in_group>`\\ (\\ group\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:104
+msgid ":ref:`Array<class_Array>`\\[:ref:`Tween<class_Tween>`\\]"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:104
+msgid ":ref:`get_processed_tweens<class_SceneTree_method_get_processed_tweens>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:106
+msgid ":ref:`has_group<class_SceneTree_method_has_group>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:108
+msgid ":ref:`is_accessibility_enabled<class_SceneTree_method_is_accessibility_enabled>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:110
+msgid ":ref:`is_accessibility_supported<class_SceneTree_method_is_accessibility_supported>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:112
+msgid ":ref:`notify_group<class_SceneTree_method_notify_group>`\\ (\\ group\\: :ref:`StringName<class_StringName>`, notification\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:114
+msgid ":ref:`notify_group_flags<class_SceneTree_method_notify_group_flags>`\\ (\\ call_flags\\: :ref:`int<class_int>`, group\\: :ref:`StringName<class_StringName>`, notification\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:116
+msgid ":ref:`queue_delete<class_SceneTree_method_queue_delete>`\\ (\\ obj\\: :ref:`Object<class_Object>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:118
+msgid ":ref:`quit<class_SceneTree_method_quit>`\\ (\\ exit_code\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:120
+msgid ":ref:`reload_current_scene<class_SceneTree_method_reload_current_scene>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:122
+msgid ":ref:`set_group<class_SceneTree_method_set_group>`\\ (\\ group\\: :ref:`StringName<class_StringName>`, property\\: :ref:`String<class_String>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:124
+msgid ":ref:`set_group_flags<class_SceneTree_method_set_group_flags>`\\ (\\ call_flags\\: :ref:`int<class_int>`, group\\: :ref:`StringName<class_StringName>`, property\\: :ref:`String<class_String>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:126
+msgid ":ref:`set_multiplayer<class_SceneTree_method_set_multiplayer>`\\ (\\ multiplayer\\: :ref:`MultiplayerAPI<class_MultiplayerAPI>`, root_path\\: :ref:`NodePath<class_NodePath>` = NodePath(\"\")\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:128
+msgid ":ref:`unload_current_scene<class_SceneTree_method_unload_current_scene>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:138
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:144
+msgid "**node_added**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_SceneTree_signal_node_added>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:146
+msgid "Emitted when the ``node`` enters this tree."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:156
+msgid "**node_configuration_warning_changed**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_SceneTree_signal_node_configuration_warning_changed>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:158
+msgid "Emitted when the ``node``'s :ref:`Node.update_configuration_warnings()<class_Node_method_update_configuration_warnings>` is called. Only emitted in the editor."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:168
+msgid "**node_removed**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_SceneTree_signal_node_removed>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:170
+msgid "Emitted when the ``node`` exits this tree."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:180
+msgid "**node_renamed**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_SceneTree_signal_node_renamed>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:182
+msgid "Emitted when the ``node``'s :ref:`Node.name<class_Node_property_name>` is changed."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:192
+msgid "**physics_frame**\\ (\\ ) :ref:`🔗<class_SceneTree_signal_physics_frame>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:194
+msgid "Emitted immediately before :ref:`Node._physics_process()<class_Node_private_method__physics_process>` is called on every node in this tree."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:204
+msgid "**process_frame**\\ (\\ ) :ref:`🔗<class_SceneTree_signal_process_frame>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:206
+msgid "Emitted immediately before :ref:`Node._process()<class_Node_private_method__process>` is called on every node in this tree."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:216
+msgid "**scene_changed**\\ (\\ ) :ref:`🔗<class_SceneTree_signal_scene_changed>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:218
+msgid "Emitted after the new scene is added to scene tree and initialized. Can be used to reliably access :ref:`current_scene<class_SceneTree_property_current_scene>` when changing scenes."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:235
+msgid "**tree_changed**\\ (\\ ) :ref:`🔗<class_SceneTree_signal_tree_changed>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:237
+msgid "Emitted any time the tree's hierarchy changes (nodes being moved, renamed, etc.)."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:247
+msgid "**tree_process_mode_changed**\\ (\\ ) :ref:`🔗<class_SceneTree_signal_tree_process_mode_changed>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:249
+msgid "Emitted when the :ref:`Node.process_mode<class_Node_property_process_mode>` of any node inside the tree is changed. Only emitted in the editor, to update the visibility of disabled nodes."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:258
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:264
+msgid "enum **GroupCallFlags**: :ref:`🔗<enum_SceneTree_GroupCallFlags>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:270
+msgid ":ref:`GroupCallFlags<enum_SceneTree_GroupCallFlags>` **GROUP_CALL_DEFAULT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:272
+msgid "Call nodes within a group with no special behavior (default)."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:278
+msgid ":ref:`GroupCallFlags<enum_SceneTree_GroupCallFlags>` **GROUP_CALL_REVERSE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:280
+msgid "Call nodes within a group in reverse tree hierarchy order (all nested children are called before their respective parent nodes)."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:286
+msgid ":ref:`GroupCallFlags<enum_SceneTree_GroupCallFlags>` **GROUP_CALL_DEFERRED** = ``2``"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:288
+msgid "Call nodes within a group at the end of the current frame (can be either process or physics frame), similar to :ref:`Object.call_deferred()<class_Object_method_call_deferred>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:294
+msgid ":ref:`GroupCallFlags<enum_SceneTree_GroupCallFlags>` **GROUP_CALL_UNIQUE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:296
+msgid "Call nodes within a group only once, even if the call is executed many times in the same frame. Must be combined with :ref:`GROUP_CALL_DEFERRED<class_SceneTree_constant_GROUP_CALL_DEFERRED>` to work."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:298
+msgid "\\ **Note:** Different arguments are not taken into account. Therefore, when the same call is executed with different arguments, only the first call will be performed."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:307
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:313
+msgid ":ref:`bool<class_bool>` **auto_accept_quit** = ``true`` :ref:`🔗<class_SceneTree_property_auto_accept_quit>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:317
+msgid "|void| **set_auto_accept_quit**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:318
+msgid ":ref:`bool<class_bool>` **is_auto_accept_quit**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:320
+msgid "If ``true``, the application automatically accepts quitting requests."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:322
+msgid "For mobile platforms, see :ref:`quit_on_go_back<class_SceneTree_property_quit_on_go_back>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:332
+msgid ":ref:`Node<class_Node>` **current_scene** :ref:`🔗<class_SceneTree_property_current_scene>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:336
+msgid "|void| **set_current_scene**\\ (\\ value\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:337
+msgid ":ref:`Node<class_Node>` **get_current_scene**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:339
+msgid "The root node of the currently loaded main scene, usually as a direct child of :ref:`root<class_SceneTree_property_root>`. See also :ref:`change_scene_to_file()<class_SceneTree_method_change_scene_to_file>`, :ref:`change_scene_to_packed()<class_SceneTree_method_change_scene_to_packed>`, and :ref:`reload_current_scene()<class_SceneTree_method_reload_current_scene>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:341
+msgid "\\ **Warning:** Setting this property directly may not work as expected, as it does *not* add or remove any nodes from this tree."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:351
+msgid ":ref:`bool<class_bool>` **debug_collisions_hint** = ``false`` :ref:`🔗<class_SceneTree_property_debug_collisions_hint>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:355
+msgid "|void| **set_debug_collisions_hint**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:356
+msgid ":ref:`bool<class_bool>` **is_debugging_collisions_hint**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:358
+msgid "If ``true``, collision shapes will be visible when running the game from the editor for debugging purposes."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:360
+msgid "\\ **Note:** This property is not designed to be changed at run-time. Changing the value of :ref:`debug_collisions_hint<class_SceneTree_property_debug_collisions_hint>` while the project is running will not have the desired effect."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:370
+msgid ":ref:`bool<class_bool>` **debug_navigation_hint** = ``false`` :ref:`🔗<class_SceneTree_property_debug_navigation_hint>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:374
+msgid "|void| **set_debug_navigation_hint**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:375
+msgid ":ref:`bool<class_bool>` **is_debugging_navigation_hint**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:377
+msgid "If ``true``, navigation polygons will be visible when running the game from the editor for debugging purposes."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:379
+msgid "\\ **Note:** This property is not designed to be changed at run-time. Changing the value of :ref:`debug_navigation_hint<class_SceneTree_property_debug_navigation_hint>` while the project is running will not have the desired effect."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:389
+msgid ":ref:`bool<class_bool>` **debug_paths_hint** = ``false`` :ref:`🔗<class_SceneTree_property_debug_paths_hint>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:393
+msgid "|void| **set_debug_paths_hint**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:394
+msgid ":ref:`bool<class_bool>` **is_debugging_paths_hint**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:396
+msgid "If ``true``, curves from :ref:`Path2D<class_Path2D>` and :ref:`Path3D<class_Path3D>` nodes will be visible when running the game from the editor for debugging purposes."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:398
+msgid "\\ **Note:** This property is not designed to be changed at run-time. Changing the value of :ref:`debug_paths_hint<class_SceneTree_property_debug_paths_hint>` while the project is running will not have the desired effect."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:408
+msgid ":ref:`Node<class_Node>` **edited_scene_root** :ref:`🔗<class_SceneTree_property_edited_scene_root>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:412
+msgid "|void| **set_edited_scene_root**\\ (\\ value\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:413
+msgid ":ref:`Node<class_Node>` **get_edited_scene_root**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:415
+msgid "The root of the scene currently being edited in the editor. This is usually a direct child of :ref:`root<class_SceneTree_property_root>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:417
+msgid "\\ **Note:** This property does nothing in release builds."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:427
+msgid ":ref:`bool<class_bool>` **multiplayer_poll** = ``true`` :ref:`🔗<class_SceneTree_property_multiplayer_poll>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:431
+msgid "|void| **set_multiplayer_poll_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:432
+msgid ":ref:`bool<class_bool>` **is_multiplayer_poll_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:434
+msgid "If ``true`` (default value), enables automatic polling of the :ref:`MultiplayerAPI<class_MultiplayerAPI>` for this SceneTree during :ref:`process_frame<class_SceneTree_signal_process_frame>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:436
+msgid "If ``false``, you need to manually call :ref:`MultiplayerAPI.poll()<class_MultiplayerAPI_method_poll>` to process network packets and deliver RPCs. This allows running RPCs in a different loop (e.g. physics, thread, specific time step) and for manual :ref:`Mutex<class_Mutex>` protection when accessing the :ref:`MultiplayerAPI<class_MultiplayerAPI>` from threads."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:446
+msgid ":ref:`bool<class_bool>` **paused** = ``false`` :ref:`🔗<class_SceneTree_property_paused>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:450
+msgid "|void| **set_pause**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:451
+msgid ":ref:`bool<class_bool>` **is_paused**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:453
+msgid "If ``true``, the scene tree is considered paused. This causes the following behavior:"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:455
+msgid "2D and 3D physics will be stopped, as well as collision detection and related signals."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:457
+msgid "Depending on each node's :ref:`Node.process_mode<class_Node_property_process_mode>`, their :ref:`Node._process()<class_Node_private_method__process>`, :ref:`Node._physics_process()<class_Node_private_method__physics_process>` and :ref:`Node._input()<class_Node_private_method__input>` callback methods may not called anymore."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:467
+msgid ":ref:`bool<class_bool>` **physics_interpolation** = ``false`` :ref:`🔗<class_SceneTree_property_physics_interpolation>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:471
+msgid "|void| **set_physics_interpolation_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:472
+msgid ":ref:`bool<class_bool>` **is_physics_interpolation_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:474
+msgid "If ``true``, the renderer will interpolate the transforms of objects (both physics and non-physics) between the last two transforms, so that smooth motion is seen even when physics ticks do not coincide with rendered frames."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:476
+msgid "The default value of this property is controlled by :ref:`ProjectSettings.physics/common/physics_interpolation<class_ProjectSettings_property_physics/common/physics_interpolation>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:478
+msgid "\\ **Note:** Although this is a global setting, finer control of individual branches of the **SceneTree** is possible using :ref:`Node.physics_interpolation_mode<class_Node_property_physics_interpolation_mode>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:488
+msgid ":ref:`bool<class_bool>` **quit_on_go_back** = ``true`` :ref:`🔗<class_SceneTree_property_quit_on_go_back>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:492
+msgid "|void| **set_quit_on_go_back**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:493
+msgid ":ref:`bool<class_bool>` **is_quit_on_go_back**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:495
+msgid "If ``true``, the application quits automatically when navigating back (e.g. using the system \"Back\" button on Android)."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:497
+msgid "To handle 'Go Back' button when this option is disabled, use :ref:`DisplayServer.WINDOW_EVENT_GO_BACK_REQUEST<class_DisplayServer_constant_WINDOW_EVENT_GO_BACK_REQUEST>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:507
+msgid ":ref:`Window<class_Window>` **root** :ref:`🔗<class_SceneTree_property_root>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:511
+msgid ":ref:`Window<class_Window>` **get_root**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:513
+msgid "The tree's root :ref:`Window<class_Window>`. This is top-most :ref:`Node<class_Node>` of the scene tree, and is always present. An absolute :ref:`NodePath<class_NodePath>` always starts from this node. Children of the root node may include the loaded :ref:`current_scene<class_SceneTree_property_current_scene>`, as well as any :doc:`AutoLoad <../tutorials/scripting/singletons_autoload>` configured in the Project Settings."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:515
+msgid "\\ **Warning:** Do not delete this node. This will result in unstable behavior, followed by a crash."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:524
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:530
+msgid "|void| **call_group**\\ (\\ group\\: :ref:`StringName<class_StringName>`, method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg| :ref:`🔗<class_SceneTree_method_call_group>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:532
+msgid "Calls ``method`` on each node inside this tree added to the given ``group``. You can pass arguments to ``method`` by specifying them at the end of this method call. Nodes that cannot call ``method`` (either because the method doesn't exist or the arguments do not match) are ignored. See also :ref:`set_group()<class_SceneTree_method_set_group>` and :ref:`notify_group()<class_SceneTree_method_notify_group>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:534
+#: ../../classes/class_scenetree.rst:806
+#: ../../classes/class_scenetree.rst:874
+msgid "\\ **Note:** This method acts immediately on all selected nodes at once, which may cause stuttering in some performance-intensive situations."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:536
+#: ../../classes/class_scenetree.rst:557
+msgid "\\ **Note:** In C#, ``method`` must be in snake_case when referring to built-in Godot methods. Prefer using the names exposed in the ``MethodName`` class to avoid allocating a new :ref:`StringName<class_StringName>` on each call."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:546
+msgid "|void| **call_group_flags**\\ (\\ flags\\: :ref:`int<class_int>`, group\\: :ref:`StringName<class_StringName>`, method\\: :ref:`StringName<class_StringName>`, ...\\ ) |vararg| :ref:`🔗<class_SceneTree_method_call_group_flags>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:548
+msgid "Calls the given ``method`` on each node inside this tree added to the given ``group``. Use ``flags`` to customize this method's behavior (see :ref:`GroupCallFlags<enum_SceneTree_GroupCallFlags>`). Additional arguments for ``method`` can be passed at the end of this method. Nodes that cannot call ``method`` (either because the method doesn't exist or the arguments do not match) are ignored."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:567
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **change_scene_to_file**\\ (\\ path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_SceneTree_method_change_scene_to_file>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:569
+msgid "Changes the running scene to the one at the given ``path``, after loading it into a :ref:`PackedScene<class_PackedScene>` and creating a new instance."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:571
+msgid "Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` on success, :ref:`@GlobalScope.ERR_CANT_OPEN<class_@GlobalScope_constant_ERR_CANT_OPEN>` if the ``path`` cannot be loaded into a :ref:`PackedScene<class_PackedScene>`, or :ref:`@GlobalScope.ERR_CANT_CREATE<class_@GlobalScope_constant_ERR_CANT_CREATE>` if that scene cannot be instantiated."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:573
+#: ../../classes/class_scenetree.rst:615
+msgid "\\ **Note:** See :ref:`change_scene_to_node()<class_SceneTree_method_change_scene_to_node>` for details on the order of operations."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:583
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **change_scene_to_node**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_SceneTree_method_change_scene_to_node>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:585
+msgid "Changes the running scene to the provided :ref:`Node<class_Node>`. Useful when you want to set up the new scene before changing."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:587
+msgid "Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` on success, :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` if the ``node`` is ``null``, or :ref:`@GlobalScope.ERR_UNCONFIGURED<class_@GlobalScope_constant_ERR_UNCONFIGURED>` if the ``node`` is already inside the scene tree."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:589
+msgid "\\ **Note:** Operations happen in the following order when :ref:`change_scene_to_node()<class_SceneTree_method_change_scene_to_node>` is called:"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:591
+msgid "The current scene node is immediately removed from the tree. From that point, :ref:`Node.get_tree()<class_Node_method_get_tree>` called on the current (outgoing) scene will return ``null``. :ref:`current_scene<class_SceneTree_property_current_scene>` will be ``null`` too, because the new scene is not available yet."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:593
+msgid "At the end of the frame, the formerly current scene, already removed from the tree, will be deleted (freed from memory) and then the new scene node will be added to the tree. :ref:`Node.get_tree()<class_Node_method_get_tree>` and :ref:`current_scene<class_SceneTree_property_current_scene>` will be back to working as usual."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:595
+msgid "This ensures that both scenes aren't running at the same time, while still freeing the previous scene in a safe way similar to :ref:`Node.queue_free()<class_Node_method_queue_free>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:597
+msgid "If you want to reliably access the new scene, await the :ref:`scene_changed<class_SceneTree_signal_scene_changed>` signal."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:599
+msgid "\\ **Warning:** After using this method, the **SceneTree** will take ownership of the node and will free it automatically when changing scene again. Any references you had to that node will become invalid."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:609
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **change_scene_to_packed**\\ (\\ packed_scene\\: :ref:`PackedScene<class_PackedScene>`\\ ) :ref:`🔗<class_SceneTree_method_change_scene_to_packed>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:611
+msgid "Changes the running scene to a new instance of the given :ref:`PackedScene<class_PackedScene>` (which must be valid)."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:613
+msgid "Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` on success, :ref:`@GlobalScope.ERR_CANT_CREATE<class_@GlobalScope_constant_ERR_CANT_CREATE>` if the scene cannot be instantiated, or :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` if the scene is invalid."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:625
+msgid ":ref:`SceneTreeTimer<class_SceneTreeTimer>` **create_timer**\\ (\\ time_sec\\: :ref:`float<class_float>`, process_always\\: :ref:`bool<class_bool>` = true, process_in_physics\\: :ref:`bool<class_bool>` = false, ignore_time_scale\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_SceneTree_method_create_timer>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:627
+msgid "Returns a new :ref:`SceneTreeTimer<class_SceneTreeTimer>`. After ``time_sec`` in seconds have passed, the timer will emit :ref:`SceneTreeTimer.timeout<class_SceneTreeTimer_signal_timeout>` and will be automatically freed."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:629
+msgid "If ``process_always`` is ``false``, the timer will be paused when setting :ref:`paused<class_SceneTree_property_paused>` to ``true``."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:631
+msgid "If ``process_in_physics`` is ``true``, the timer will update at the end of the physics frame, instead of the process frame."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:633
+msgid "If ``ignore_time_scale`` is ``true``, the timer will ignore :ref:`Engine.time_scale<class_Engine_property_time_scale>` and update with the real, elapsed time."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:635
+msgid "This method is commonly used to create a one-shot delay timer, as in the following example:"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:658
+msgid "\\ **Note:** The timer is always updated *after* all of the nodes in the tree. A node's :ref:`Node._process()<class_Node_private_method__process>` method would be called before the timer updates (or :ref:`Node._physics_process()<class_Node_private_method__physics_process>` if ``process_in_physics`` is set to ``true``)."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:668
+msgid ":ref:`Tween<class_Tween>` **create_tween**\\ (\\ ) :ref:`🔗<class_SceneTree_method_create_tween>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:670
+msgid "Creates and returns a new :ref:`Tween<class_Tween>` processed in this tree. The Tween will start automatically on the next process frame or physics frame (depending on its :ref:`TweenProcessMode<enum_Tween_TweenProcessMode>`)."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:672
+msgid "\\ **Note:** A :ref:`Tween<class_Tween>` created using this method is not bound to any :ref:`Node<class_Node>`. It may keep working until there is nothing left to animate. If you want the :ref:`Tween<class_Tween>` to be automatically killed when the :ref:`Node<class_Node>` is freed, use :ref:`Node.create_tween()<class_Node_method_create_tween>` or :ref:`Tween.bind_node()<class_Tween_method_bind_node>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:682
+msgid ":ref:`Node<class_Node>` **get_first_node_in_group**\\ (\\ group\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_SceneTree_method_get_first_node_in_group>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:684
+msgid "Returns the first :ref:`Node<class_Node>` found inside the tree, that has been added to the given ``group``, in scene hierarchy order. Returns ``null`` if no match is found. See also :ref:`get_nodes_in_group()<class_SceneTree_method_get_nodes_in_group>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:694
+msgid ":ref:`int<class_int>` **get_frame**\\ (\\ ) |const| :ref:`🔗<class_SceneTree_method_get_frame>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:696
+msgid "Returns how many physics process steps have been processed, since the application started. This is *not* a measurement of elapsed time. See also :ref:`physics_frame<class_SceneTree_signal_physics_frame>`. For the number of frames rendered, see :ref:`Engine.get_process_frames()<class_Engine_method_get_process_frames>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:706
+msgid ":ref:`MultiplayerAPI<class_MultiplayerAPI>` **get_multiplayer**\\ (\\ for_path\\: :ref:`NodePath<class_NodePath>` = NodePath(\"\")\\ ) |const| :ref:`🔗<class_SceneTree_method_get_multiplayer>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:708
+msgid "Searches for the :ref:`MultiplayerAPI<class_MultiplayerAPI>` configured for the given path, if one does not exist it searches the parent paths until one is found. If the path is empty, or none is found, the default one is returned. See :ref:`set_multiplayer()<class_SceneTree_method_set_multiplayer>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:718
+msgid ":ref:`int<class_int>` **get_node_count**\\ (\\ ) |const| :ref:`🔗<class_SceneTree_method_get_node_count>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:720
+msgid "Returns the number of nodes inside this tree."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:730
+msgid ":ref:`int<class_int>` **get_node_count_in_group**\\ (\\ group\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_SceneTree_method_get_node_count_in_group>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:732
+msgid "Returns the number of nodes assigned to the given group."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:742
+msgid ":ref:`Array<class_Array>`\\[:ref:`Node<class_Node>`\\] **get_nodes_in_group**\\ (\\ group\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_SceneTree_method_get_nodes_in_group>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:744
+msgid "Returns an :ref:`Array<class_Array>` containing all nodes inside this tree, that have been added to the given ``group``, in scene hierarchy order."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:754
+msgid ":ref:`Array<class_Array>`\\[:ref:`Tween<class_Tween>`\\] **get_processed_tweens**\\ (\\ ) :ref:`🔗<class_SceneTree_method_get_processed_tweens>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:756
+msgid "Returns an :ref:`Array<class_Array>` of currently existing :ref:`Tween<class_Tween>`\\ s in the tree, including paused tweens."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:766
+msgid ":ref:`bool<class_bool>` **has_group**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_SceneTree_method_has_group>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:768
+msgid "Returns ``true`` if a node added to the given group ``name`` exists in the tree."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:778
+msgid ":ref:`bool<class_bool>` **is_accessibility_enabled**\\ (\\ ) |const| :ref:`🔗<class_SceneTree_method_is_accessibility_enabled>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:780
+msgid "Returns ``true`` if accessibility features are enabled, and accessibility information updates are actively processed."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:790
+msgid ":ref:`bool<class_bool>` **is_accessibility_supported**\\ (\\ ) |const| :ref:`🔗<class_SceneTree_method_is_accessibility_supported>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:792
+msgid "Returns ``true`` if accessibility features are supported by the OS and enabled in project settings."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:802
+msgid "|void| **notify_group**\\ (\\ group\\: :ref:`StringName<class_StringName>`, notification\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SceneTree_method_notify_group>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:804
+msgid "Calls :ref:`Object.notification()<class_Object_method_notification>` with the given ``notification`` to all nodes inside this tree added to the ``group``. See also :doc:`Godot notifications <../tutorials/best_practices/godot_notifications>` and :ref:`call_group()<class_SceneTree_method_call_group>` and :ref:`set_group()<class_SceneTree_method_set_group>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:816
+msgid "|void| **notify_group_flags**\\ (\\ call_flags\\: :ref:`int<class_int>`, group\\: :ref:`StringName<class_StringName>`, notification\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SceneTree_method_notify_group_flags>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:818
+msgid "Calls :ref:`Object.notification()<class_Object_method_notification>` with the given ``notification`` to all nodes inside this tree added to the ``group``. Use ``call_flags`` to customize this method's behavior (see :ref:`GroupCallFlags<enum_SceneTree_GroupCallFlags>`)."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:828
+msgid "|void| **queue_delete**\\ (\\ obj\\: :ref:`Object<class_Object>`\\ ) :ref:`🔗<class_SceneTree_method_queue_delete>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:830
+msgid "Queues the given ``obj`` to be deleted, calling its :ref:`Object.free()<class_Object_method_free>` at the end of the current frame. This method is similar to :ref:`Node.queue_free()<class_Node_method_queue_free>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:840
+msgid "|void| **quit**\\ (\\ exit_code\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_SceneTree_method_quit>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:842
+msgid "Quits the application at the end of the current iteration, with the given ``exit_code``."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:844
+msgid "By convention, an exit code of ``0`` indicates success, whereas any other exit code indicates an error. For portability reasons, it should be between ``0`` and ``125`` (inclusive)."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:846
+msgid "\\ **Note:** On iOS this method doesn't work. Instead, as recommended by the `iOS Human Interface Guidelines <https://developer.apple.com/library/archive/qa/qa1561/_index.html>`__, the user is expected to close apps via the Home button."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:856
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **reload_current_scene**\\ (\\ ) :ref:`🔗<class_SceneTree_method_reload_current_scene>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:858
+msgid "Reloads the currently active scene, replacing :ref:`current_scene<class_SceneTree_property_current_scene>` with a new instance of its original :ref:`PackedScene<class_PackedScene>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:860
+msgid "Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` on success, :ref:`@GlobalScope.ERR_UNCONFIGURED<class_@GlobalScope_constant_ERR_UNCONFIGURED>` if no :ref:`current_scene<class_SceneTree_property_current_scene>` is defined, :ref:`@GlobalScope.ERR_CANT_OPEN<class_@GlobalScope_constant_ERR_CANT_OPEN>` if :ref:`current_scene<class_SceneTree_property_current_scene>` cannot be loaded into a :ref:`PackedScene<class_PackedScene>`, or :ref:`@GlobalScope.ERR_CANT_CREATE<class_@GlobalScope_constant_ERR_CANT_CREATE>` if the scene cannot be instantiated."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:870
+msgid "|void| **set_group**\\ (\\ group\\: :ref:`StringName<class_StringName>`, property\\: :ref:`String<class_String>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_SceneTree_method_set_group>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:872
+msgid "Sets the given ``property`` to ``value`` on all nodes inside this tree added to the given ``group``. Nodes that do not have the ``property`` are ignored. See also :ref:`call_group()<class_SceneTree_method_call_group>` and :ref:`notify_group()<class_SceneTree_method_notify_group>`."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:876
+#: ../../classes/class_scenetree.rst:890
+msgid "\\ **Note:** In C#, ``property`` must be in snake_case when referring to built-in Godot properties. Prefer using the names exposed in the ``PropertyName`` class to avoid allocating a new :ref:`StringName<class_StringName>` on each call."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:886
+msgid "|void| **set_group_flags**\\ (\\ call_flags\\: :ref:`int<class_int>`, group\\: :ref:`StringName<class_StringName>`, property\\: :ref:`String<class_String>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_SceneTree_method_set_group_flags>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:888
+msgid "Sets the given ``property`` to ``value`` on all nodes inside this tree added to the given ``group``. Nodes that do not have the ``property`` are ignored. Use ``call_flags`` to customize this method's behavior (see :ref:`GroupCallFlags<enum_SceneTree_GroupCallFlags>`)."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:900
+msgid "|void| **set_multiplayer**\\ (\\ multiplayer\\: :ref:`MultiplayerAPI<class_MultiplayerAPI>`, root_path\\: :ref:`NodePath<class_NodePath>` = NodePath(\"\")\\ ) :ref:`🔗<class_SceneTree_method_set_multiplayer>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:902
+msgid "Sets a custom :ref:`MultiplayerAPI<class_MultiplayerAPI>` with the given ``root_path`` (controlling also the relative subpaths), or override the default one if ``root_path`` is empty."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:904
+msgid "\\ **Note:** No :ref:`MultiplayerAPI<class_MultiplayerAPI>` must be configured for the subpath containing ``root_path``, nested custom multiplayers are not allowed. I.e. if one is configured for ``\"/root/Foo\"`` setting one for ``\"/root/Foo/Bar\"`` will cause an error."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:906
+msgid "\\ **Note:** :ref:`set_multiplayer()<class_SceneTree_method_set_multiplayer>` should be called *before* the child nodes are ready at the given ``root_path``. If multiplayer nodes like :ref:`MultiplayerSpawner<class_MultiplayerSpawner>` or :ref:`MultiplayerSynchronizer<class_MultiplayerSynchronizer>` are added to the tree before the custom multiplayer API is set, they will not work."
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:916
+msgid "|void| **unload_current_scene**\\ (\\ ) :ref:`🔗<class_SceneTree_method_unload_current_scene>`"
+msgstr ""
+
+#: ../../classes/class_scenetree.rst:918
+msgid "If a current scene is loaded, calling this method will unload it."
+msgstr ""

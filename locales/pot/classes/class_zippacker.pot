@@ -1,0 +1,250 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_zippacker.rst:11
+msgid "ZIPPacker"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:15
+msgid "Allows the creation of ZIP files."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:22
+msgid "This class implements a writer that allows storing the multiple blobs in a ZIP archive. See also :ref:`ZIPReader<class_ZIPReader>` and :ref:`PCKPacker<class_PCKPacker>`."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:42
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:48
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:48
+msgid ":ref:`compression_level<class_ZIPPacker_property_compression_level>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:48
+msgid "``-1``"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:54
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:60
+#: ../../classes/class_zippacker.rst:62
+#: ../../classes/class_zippacker.rst:64
+#: ../../classes/class_zippacker.rst:66
+#: ../../classes/class_zippacker.rst:68
+#: ../../classes/class_zippacker.rst:70
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:60
+msgid ":ref:`add_directory<class_ZIPPacker_method_add_directory>`\\ (\\ path\\: :ref:`String<class_String>`, permissions\\: |bitfield|\\[:ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>`\\] = 493, modified_time\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:62
+msgid ":ref:`close<class_ZIPPacker_method_close>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:64
+msgid ":ref:`close_file<class_ZIPPacker_method_close_file>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:66
+msgid ":ref:`open<class_ZIPPacker_method_open>`\\ (\\ path\\: :ref:`String<class_String>`, append\\: :ref:`ZipAppend<enum_ZIPPacker_ZipAppend>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:68
+msgid ":ref:`start_file<class_ZIPPacker_method_start_file>`\\ (\\ path\\: :ref:`String<class_String>`, permissions\\: |bitfield|\\[:ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>`\\] = 420, modified_time\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:70
+msgid ":ref:`write_file<class_ZIPPacker_method_write_file>`\\ (\\ data\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:80
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:86
+msgid "enum **ZipAppend**: :ref:`🔗<enum_ZIPPacker_ZipAppend>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:92
+msgid ":ref:`ZipAppend<enum_ZIPPacker_ZipAppend>` **APPEND_CREATE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:94
+msgid "Create a new zip archive at the given path."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:100
+msgid ":ref:`ZipAppend<enum_ZIPPacker_ZipAppend>` **APPEND_CREATEAFTER** = ``1``"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:102
+msgid "Append a new zip archive to the end of the already existing file at the given path."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:108
+msgid ":ref:`ZipAppend<enum_ZIPPacker_ZipAppend>` **APPEND_ADDINZIP** = ``2``"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:110
+msgid "Add new files to the existing zip archive at the given path."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:120
+msgid "enum **CompressionLevel**: :ref:`🔗<enum_ZIPPacker_CompressionLevel>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:126
+msgid ":ref:`CompressionLevel<enum_ZIPPacker_CompressionLevel>` **COMPRESSION_DEFAULT** = ``-1``"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:128
+msgid "Start a file with the default Deflate compression level (``6``). This is a good compromise between speed and file size."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:134
+msgid ":ref:`CompressionLevel<enum_ZIPPacker_CompressionLevel>` **COMPRESSION_NONE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:136
+msgid "Start a file with no compression. This is also known as the \"Store\" compression mode and is the fastest method of packing files inside a ZIP archive. Consider using this mode for files that are already compressed (such as JPEG, PNG, MP3, or Ogg Vorbis files)."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:142
+msgid ":ref:`CompressionLevel<enum_ZIPPacker_CompressionLevel>` **COMPRESSION_FAST** = ``1``"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:144
+msgid "Start a file with the fastest Deflate compression level (``1``). This is fast to compress, but results in larger file sizes than :ref:`COMPRESSION_DEFAULT<class_ZIPPacker_constant_COMPRESSION_DEFAULT>`. Decompression speed is generally unaffected by the chosen compression level."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:150
+msgid ":ref:`CompressionLevel<enum_ZIPPacker_CompressionLevel>` **COMPRESSION_BEST** = ``9``"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:152
+msgid "Start a file with the best Deflate compression level (``9``). This is slow to compress, but results in smaller file sizes than :ref:`COMPRESSION_DEFAULT<class_ZIPPacker_constant_COMPRESSION_DEFAULT>`. Decompression speed is generally unaffected by the chosen compression level."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:161
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:167
+msgid ":ref:`int<class_int>` **compression_level** = ``-1`` :ref:`🔗<class_ZIPPacker_property_compression_level>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:171
+msgid "|void| **set_compression_level**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:172
+msgid ":ref:`int<class_int>` **get_compression_level**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:174
+msgid "The compression level used when :ref:`start_file()<class_ZIPPacker_method_start_file>` is called. Use :ref:`CompressionLevel<enum_ZIPPacker_CompressionLevel>` as a reference."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:183
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:189
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **add_directory**\\ (\\ path\\: :ref:`String<class_String>`, permissions\\: |bitfield|\\[:ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>`\\] = 493, modified_time\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_ZIPPacker_method_add_directory>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:191
+msgid "Adds directory to the archive. If ``modified_time`` is set to ``0``, current system time is used."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:193
+msgid "\\ **Note:** Directories are automatically created when :ref:`start_file()<class_ZIPPacker_method_start_file>` is called, use this function before adding files to create directories with custom permissions and modification time."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:203
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **close**\\ (\\ ) :ref:`🔗<class_ZIPPacker_method_close>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:205
+msgid "Closes the underlying resources used by this instance."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:215
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **close_file**\\ (\\ ) :ref:`🔗<class_ZIPPacker_method_close_file>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:217
+msgid "Stops writing to a file within the archive."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:219
+msgid "It will fail if there is no open file."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:229
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **open**\\ (\\ path\\: :ref:`String<class_String>`, append\\: :ref:`ZipAppend<enum_ZIPPacker_ZipAppend>` = 0\\ ) :ref:`🔗<class_ZIPPacker_method_open>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:231
+msgid "Opens a zip file for writing at the given path using the specified write mode."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:233
+msgid "This must be called before everything else."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:243
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **start_file**\\ (\\ path\\: :ref:`String<class_String>`, permissions\\: |bitfield|\\[:ref:`UnixPermissionFlags<enum_FileAccess_UnixPermissionFlags>`\\] = 420, modified_time\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_ZIPPacker_method_start_file>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:245
+msgid "Starts writing to a file within the archive. Only one file can be written at the same time. If ``modified_time`` is set to ``0``, current system time is used."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:247
+msgid "Must be called after :ref:`open()<class_ZIPPacker_method_open>`."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:257
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **write_file**\\ (\\ data\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_ZIPPacker_method_write_file>`"
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:259
+msgid "Write the given ``data`` to the file."
+msgstr ""
+
+#: ../../classes/class_zippacker.rst:261
+msgid "Needs to be called after :ref:`start_file()<class_ZIPPacker_method_start_file>`."
+msgstr ""

@@ -1,0 +1,241 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_sky.rst:11
+msgid "Sky"
+msgstr ""
+
+#: ../../classes/class_sky.rst:13
+msgid "**Inherits:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:15
+msgid "Defines a 3D environment's background by using a :ref:`Material<class_Material>`."
+msgstr ""
+
+#: ../../classes/class_sky.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_sky.rst:22
+msgid "The **Sky** class uses a :ref:`Material<class_Material>` to render a 3D environment's background and the light it emits by updating the reflection/radiance cubemaps."
+msgstr ""
+
+#: ../../classes/class_sky.rst:27
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_sky.rst:33
+msgid ":ref:`ProcessMode<enum_Sky_ProcessMode>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:33
+msgid ":ref:`process_mode<class_Sky_property_process_mode>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:33
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:35
+msgid ":ref:`RadianceSize<enum_Sky_RadianceSize>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:35
+msgid ":ref:`radiance_size<class_Sky_property_radiance_size>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:35
+msgid "``3``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:37
+msgid ":ref:`Material<class_Material>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:37
+msgid ":ref:`sky_material<class_Sky_property_sky_material>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:47
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_sky.rst:53
+msgid "enum **RadianceSize**: :ref:`🔗<enum_Sky_RadianceSize>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:59
+msgid ":ref:`RadianceSize<enum_Sky_RadianceSize>` **RADIANCE_SIZE_32** = ``0``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:61
+msgid "Radiance texture size is 32×32 pixels."
+msgstr ""
+
+#: ../../classes/class_sky.rst:67
+msgid ":ref:`RadianceSize<enum_Sky_RadianceSize>` **RADIANCE_SIZE_64** = ``1``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:69
+msgid "Radiance texture size is 64×64 pixels."
+msgstr ""
+
+#: ../../classes/class_sky.rst:75
+msgid ":ref:`RadianceSize<enum_Sky_RadianceSize>` **RADIANCE_SIZE_128** = ``2``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:77
+msgid "Radiance texture size is 128×128 pixels."
+msgstr ""
+
+#: ../../classes/class_sky.rst:83
+msgid ":ref:`RadianceSize<enum_Sky_RadianceSize>` **RADIANCE_SIZE_256** = ``3``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:85
+msgid "Radiance texture size is 256×256 pixels."
+msgstr ""
+
+#: ../../classes/class_sky.rst:91
+msgid ":ref:`RadianceSize<enum_Sky_RadianceSize>` **RADIANCE_SIZE_512** = ``4``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:93
+msgid "Radiance texture size is 512×512 pixels."
+msgstr ""
+
+#: ../../classes/class_sky.rst:99
+msgid ":ref:`RadianceSize<enum_Sky_RadianceSize>` **RADIANCE_SIZE_1024** = ``5``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:101
+msgid "Radiance texture size is 1024×1024 pixels."
+msgstr ""
+
+#: ../../classes/class_sky.rst:107
+msgid ":ref:`RadianceSize<enum_Sky_RadianceSize>` **RADIANCE_SIZE_2048** = ``6``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:109
+msgid "Radiance texture size is 2048×2048 pixels."
+msgstr ""
+
+#: ../../classes/class_sky.rst:115
+msgid ":ref:`RadianceSize<enum_Sky_RadianceSize>` **RADIANCE_SIZE_MAX** = ``7``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:117
+msgid "Represents the size of the :ref:`RadianceSize<enum_Sky_RadianceSize>` enum."
+msgstr ""
+
+#: ../../classes/class_sky.rst:127
+msgid "enum **ProcessMode**: :ref:`🔗<enum_Sky_ProcessMode>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:133
+msgid ":ref:`ProcessMode<enum_Sky_ProcessMode>` **PROCESS_MODE_AUTOMATIC** = ``0``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:135
+msgid "Automatically selects the appropriate process mode based on your sky shader. If your shader uses ``TIME`` or ``POSITION``, this will use :ref:`PROCESS_MODE_REALTIME<class_Sky_constant_PROCESS_MODE_REALTIME>`. If your shader uses any of the ``LIGHT_*`` variables or any custom uniforms, this uses :ref:`PROCESS_MODE_INCREMENTAL<class_Sky_constant_PROCESS_MODE_INCREMENTAL>`. Otherwise, this defaults to :ref:`PROCESS_MODE_QUALITY<class_Sky_constant_PROCESS_MODE_QUALITY>`."
+msgstr ""
+
+#: ../../classes/class_sky.rst:141
+msgid ":ref:`ProcessMode<enum_Sky_ProcessMode>` **PROCESS_MODE_QUALITY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:143
+msgid "Uses high quality importance sampling to process the radiance map. In general, this results in much higher quality than :ref:`PROCESS_MODE_REALTIME<class_Sky_constant_PROCESS_MODE_REALTIME>` but takes much longer to generate. This should not be used if you plan on changing the sky at runtime. If you are finding that the reflection is not blurry enough and is showing sparkles or fireflies, try increasing :ref:`ProjectSettings.rendering/reflections/sky_reflections/ggx_samples<class_ProjectSettings_property_rendering/reflections/sky_reflections/ggx_samples>`."
+msgstr ""
+
+#: ../../classes/class_sky.rst:149
+msgid ":ref:`ProcessMode<enum_Sky_ProcessMode>` **PROCESS_MODE_INCREMENTAL** = ``2``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:151
+msgid "Uses the same high quality importance sampling to process the radiance map as :ref:`PROCESS_MODE_QUALITY<class_Sky_constant_PROCESS_MODE_QUALITY>`, but updates over several frames. The number of frames is determined by :ref:`ProjectSettings.rendering/reflections/sky_reflections/roughness_layers<class_ProjectSettings_property_rendering/reflections/sky_reflections/roughness_layers>`. Use this when you need highest quality radiance maps, but have a sky that updates slowly."
+msgstr ""
+
+#: ../../classes/class_sky.rst:157
+msgid ":ref:`ProcessMode<enum_Sky_ProcessMode>` **PROCESS_MODE_REALTIME** = ``3``"
+msgstr ""
+
+#: ../../classes/class_sky.rst:159
+msgid "Uses the fast filtering algorithm to process the radiance map. In general this results in lower quality, but substantially faster run times. If you need better quality, but still need to update the sky every frame, consider turning on :ref:`ProjectSettings.rendering/reflections/sky_reflections/fast_filter_high_quality<class_ProjectSettings_property_rendering/reflections/sky_reflections/fast_filter_high_quality>`."
+msgstr ""
+
+#: ../../classes/class_sky.rst:161
+msgid "\\ **Note:** The fast filtering algorithm is limited to 256×256 cubemaps, so :ref:`radiance_size<class_Sky_property_radiance_size>` must be set to :ref:`RADIANCE_SIZE_256<class_Sky_constant_RADIANCE_SIZE_256>`. Otherwise, a warning is printed and the overridden radiance size is ignored."
+msgstr ""
+
+#: ../../classes/class_sky.rst:170
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_sky.rst:176
+msgid ":ref:`ProcessMode<enum_Sky_ProcessMode>` **process_mode** = ``0`` :ref:`🔗<class_Sky_property_process_mode>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:180
+msgid "|void| **set_process_mode**\\ (\\ value\\: :ref:`ProcessMode<enum_Sky_ProcessMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_sky.rst:181
+msgid ":ref:`ProcessMode<enum_Sky_ProcessMode>` **get_process_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_sky.rst:183
+msgid "The method for generating the radiance map from the sky. The radiance map is a cubemap with increasingly blurry versions of the sky corresponding to different levels of roughness. Radiance maps can be expensive to calculate."
+msgstr ""
+
+#: ../../classes/class_sky.rst:193
+msgid ":ref:`RadianceSize<enum_Sky_RadianceSize>` **radiance_size** = ``3`` :ref:`🔗<class_Sky_property_radiance_size>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:197
+msgid "|void| **set_radiance_size**\\ (\\ value\\: :ref:`RadianceSize<enum_Sky_RadianceSize>`\\ )"
+msgstr ""
+
+#: ../../classes/class_sky.rst:198
+msgid ":ref:`RadianceSize<enum_Sky_RadianceSize>` **get_radiance_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_sky.rst:200
+msgid "The **Sky**'s radiance map size. The higher the radiance map size, the more detailed the lighting from the **Sky** will be."
+msgstr ""
+
+#: ../../classes/class_sky.rst:202
+msgid "\\ **Note:** Some hardware will have trouble with higher radiance sizes, especially :ref:`RADIANCE_SIZE_512<class_Sky_constant_RADIANCE_SIZE_512>` and above. Only use such high values on high-end hardware."
+msgstr ""
+
+#: ../../classes/class_sky.rst:212
+msgid ":ref:`Material<class_Material>` **sky_material** :ref:`🔗<class_Sky_property_sky_material>`"
+msgstr ""
+
+#: ../../classes/class_sky.rst:216
+msgid "|void| **set_material**\\ (\\ value\\: :ref:`Material<class_Material>`\\ )"
+msgstr ""
+
+#: ../../classes/class_sky.rst:217
+msgid ":ref:`Material<class_Material>` **get_material**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_sky.rst:219
+msgid ":ref:`Material<class_Material>` used to draw the background. Can be :ref:`PanoramaSkyMaterial<class_PanoramaSkyMaterial>`, :ref:`ProceduralSkyMaterial<class_ProceduralSkyMaterial>`, :ref:`PhysicalSkyMaterial<class_PhysicalSkyMaterial>`, or even a :ref:`ShaderMaterial<class_ShaderMaterial>` if you want to use your own custom shader."
+msgstr ""

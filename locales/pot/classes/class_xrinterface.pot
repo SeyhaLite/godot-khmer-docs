@@ -1,0 +1,800 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_xrinterface.rst:11
+msgid "XRInterface"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:15
+msgid "**Inherited By:** :ref:`MobileVRInterface<class_MobileVRInterface>`, :ref:`OpenXRInterface<class_OpenXRInterface>`, :ref:`WebXRInterface<class_WebXRInterface>`, :ref:`XRInterfaceExtension<class_XRInterfaceExtension>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:17
+msgid "Base class for an XR interface implementation."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:24
+msgid "This class needs to be implemented to make an AR or VR platform available to Godot and these should be implemented as C++ modules or GDExtension modules. Part of the interface is exposed to GDScript so you can detect, enable and configure an AR or VR platform."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:26
+msgid "Interfaces should be written in such a way that simply enabling them will give us a working setup. You can query the available interfaces through :ref:`XRServer<class_XRServer>`."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:33
+msgid ":doc:`XR documentation index <../tutorials/xr/index>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:38
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:44
+#: ../../classes/class_xrinterface.rst:48
+#: ../../classes/class_xrinterface.rst:84
+#: ../../classes/class_xrinterface.rst:86
+#: ../../classes/class_xrinterface.rst:88
+#: ../../classes/class_xrinterface.rst:90
+#: ../../classes/class_xrinterface.rst:92
+#: ../../classes/class_xrinterface.rst:94
+#: ../../classes/class_xrinterface.rst:96
+#: ../../classes/class_xrinterface.rst:100
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:44
+msgid ":ref:`ar_is_anchor_detection_enabled<class_XRInterface_property_ar_is_anchor_detection_enabled>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:44
+#: ../../classes/class_xrinterface.rst:48
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:46
+msgid ":ref:`EnvironmentBlendMode<enum_XRInterface_EnvironmentBlendMode>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:46
+msgid ":ref:`environment_blend_mode<class_XRInterface_property_environment_blend_mode>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:46
+#: ../../classes/class_xrinterface.rst:50
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:48
+msgid ":ref:`interface_is_primary<class_XRInterface_property_interface_is_primary>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:50
+msgid ":ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:50
+msgid ":ref:`xr_play_area_mode<class_XRInterface_property_xr_play_area_mode>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:56
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:62
+#: ../../classes/class_xrinterface.rst:64
+#: ../../classes/class_xrinterface.rst:82
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:62
+msgid ":ref:`get_camera_feed_id<class_XRInterface_method_get_camera_feed_id>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:64
+msgid ":ref:`get_capabilities<class_XRInterface_method_get_capabilities>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:66
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:66
+msgid ":ref:`get_name<class_XRInterface_method_get_name>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:68
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:68
+msgid ":ref:`get_play_area<class_XRInterface_method_get_play_area>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:70
+msgid ":ref:`Projection<class_Projection>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:70
+msgid ":ref:`get_projection_for_view<class_XRInterface_method_get_projection_for_view>`\\ (\\ view\\: :ref:`int<class_int>`, aspect\\: :ref:`float<class_float>`, near\\: :ref:`float<class_float>`, far\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:72
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:72
+msgid ":ref:`get_render_target_size<class_XRInterface_method_get_render_target_size>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:74
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:74
+msgid ":ref:`get_supported_environment_blend_modes<class_XRInterface_method_get_supported_environment_blend_modes>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:76
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:76
+msgid ":ref:`get_system_info<class_XRInterface_method_get_system_info>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:78
+msgid ":ref:`TrackingStatus<enum_XRInterface_TrackingStatus>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:78
+msgid ":ref:`get_tracking_status<class_XRInterface_method_get_tracking_status>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:80
+msgid ":ref:`Transform3D<class_Transform3D>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:80
+msgid ":ref:`get_transform_for_view<class_XRInterface_method_get_transform_for_view>`\\ (\\ view\\: :ref:`int<class_int>`, cam_transform\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:82
+msgid ":ref:`get_view_count<class_XRInterface_method_get_view_count>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:84
+msgid ":ref:`initialize<class_XRInterface_method_initialize>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:86
+msgid ":ref:`is_initialized<class_XRInterface_method_is_initialized>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:88
+msgid ":ref:`is_passthrough_enabled<class_XRInterface_method_is_passthrough_enabled>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:90
+msgid ":ref:`is_passthrough_supported<class_XRInterface_method_is_passthrough_supported>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:92
+msgid ":ref:`set_environment_blend_mode<class_XRInterface_method_set_environment_blend_mode>`\\ (\\ mode\\: :ref:`EnvironmentBlendMode<enum_XRInterface_EnvironmentBlendMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:94
+msgid ":ref:`set_play_area_mode<class_XRInterface_method_set_play_area_mode>`\\ (\\ mode\\: :ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:96
+msgid ":ref:`start_passthrough<class_XRInterface_method_start_passthrough>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:98
+#: ../../classes/class_xrinterface.rst:102
+#: ../../classes/class_xrinterface.rst:104
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:98
+msgid ":ref:`stop_passthrough<class_XRInterface_method_stop_passthrough>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:100
+msgid ":ref:`supports_play_area_mode<class_XRInterface_method_supports_play_area_mode>`\\ (\\ mode\\: :ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:102
+msgid ":ref:`trigger_haptic_pulse<class_XRInterface_method_trigger_haptic_pulse>`\\ (\\ action_name\\: :ref:`String<class_String>`, tracker_name\\: :ref:`StringName<class_StringName>`, frequency\\: :ref:`float<class_float>`, amplitude\\: :ref:`float<class_float>`, duration_sec\\: :ref:`float<class_float>`, delay_sec\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:104
+msgid ":ref:`uninitialize<class_XRInterface_method_uninitialize>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:114
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:120
+msgid "**play_area_changed**\\ (\\ mode\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_XRInterface_signal_play_area_changed>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:122
+msgid "Emitted when the play area is changed. This can be a result of the player resetting the boundary or entering a new play area, the player changing the play area mode, the world scale changing or the player resetting their headset orientation."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:131
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:137
+msgid "enum **Capabilities**: :ref:`🔗<enum_XRInterface_Capabilities>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:143
+msgid ":ref:`Capabilities<enum_XRInterface_Capabilities>` **XR_NONE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:145
+msgid "No XR capabilities."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:151
+msgid ":ref:`Capabilities<enum_XRInterface_Capabilities>` **XR_MONO** = ``1``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:153
+msgid "This interface can work with normal rendering output (non-HMD based AR)."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:159
+msgid ":ref:`Capabilities<enum_XRInterface_Capabilities>` **XR_STEREO** = ``2``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:161
+msgid "This interface supports stereoscopic rendering."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:167
+msgid ":ref:`Capabilities<enum_XRInterface_Capabilities>` **XR_QUAD** = ``4``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:169
+msgid "This interface supports quad rendering (not yet supported by Godot)."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:175
+msgid ":ref:`Capabilities<enum_XRInterface_Capabilities>` **XR_VR** = ``8``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:177
+msgid "This interface supports VR."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:183
+msgid ":ref:`Capabilities<enum_XRInterface_Capabilities>` **XR_AR** = ``16``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:185
+msgid "This interface supports AR (video background and real world tracking)."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:191
+msgid ":ref:`Capabilities<enum_XRInterface_Capabilities>` **XR_EXTERNAL** = ``32``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:193
+msgid "This interface outputs to an external device. If the main viewport is used, the on screen output is an unmodified buffer of either the left or right eye (stretched if the viewport size is not changed to the same aspect ratio of :ref:`get_render_target_size()<class_XRInterface_method_get_render_target_size>`). Using a separate viewport node frees up the main viewport for other purposes."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:203
+msgid "enum **TrackingStatus**: :ref:`🔗<enum_XRInterface_TrackingStatus>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:209
+msgid ":ref:`TrackingStatus<enum_XRInterface_TrackingStatus>` **XR_NORMAL_TRACKING** = ``0``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:211
+msgid "Tracking is behaving as expected."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:217
+msgid ":ref:`TrackingStatus<enum_XRInterface_TrackingStatus>` **XR_EXCESSIVE_MOTION** = ``1``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:219
+msgid "Tracking is hindered by excessive motion (the player is moving faster than tracking can keep up)."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:225
+msgid ":ref:`TrackingStatus<enum_XRInterface_TrackingStatus>` **XR_INSUFFICIENT_FEATURES** = ``2``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:227
+msgid "Tracking is hindered by insufficient features, it's too dark (for camera-based tracking), player is blocked, etc."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:233
+msgid ":ref:`TrackingStatus<enum_XRInterface_TrackingStatus>` **XR_UNKNOWN_TRACKING** = ``3``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:235
+msgid "We don't know the status of the tracking or this interface does not provide feedback."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:241
+msgid ":ref:`TrackingStatus<enum_XRInterface_TrackingStatus>` **XR_NOT_TRACKING** = ``4``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:243
+msgid "Tracking is not functional (camera not plugged in or obscured, lighthouses turned off, etc.)."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:253
+msgid "enum **PlayAreaMode**: :ref:`🔗<enum_XRInterface_PlayAreaMode>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:259
+msgid ":ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>` **XR_PLAY_AREA_UNKNOWN** = ``0``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:261
+msgid "Play area mode not set or not available."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:267
+msgid ":ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>` **XR_PLAY_AREA_3DOF** = ``1``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:269
+msgid "Play area only supports orientation tracking, no positional tracking, area will center around player."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:275
+msgid ":ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>` **XR_PLAY_AREA_SITTING** = ``2``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:277
+msgid "Player is in seated position, limited positional tracking, fixed guardian around player."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:283
+msgid ":ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>` **XR_PLAY_AREA_ROOMSCALE** = ``3``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:285
+msgid "Player is free to move around, full positional tracking."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:291
+msgid ":ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>` **XR_PLAY_AREA_STAGE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:293
+msgid "Same as :ref:`XR_PLAY_AREA_ROOMSCALE<class_XRInterface_constant_XR_PLAY_AREA_ROOMSCALE>` but origin point is fixed to the center of the physical space. In this mode, system-level recentering may be disabled, requiring the use of :ref:`XRServer.center_on_hmd()<class_XRServer_method_center_on_hmd>`."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:299
+msgid ":ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>` **XR_PLAY_AREA_CUSTOM** = ``2147483647``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:301
+msgid "Custom play area set by a GDExtension."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:311
+msgid "enum **EnvironmentBlendMode**: :ref:`🔗<enum_XRInterface_EnvironmentBlendMode>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:317
+msgid ":ref:`EnvironmentBlendMode<enum_XRInterface_EnvironmentBlendMode>` **XR_ENV_BLEND_MODE_OPAQUE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:319
+msgid "Opaque blend mode. This is typically used for VR devices."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:325
+msgid ":ref:`EnvironmentBlendMode<enum_XRInterface_EnvironmentBlendMode>` **XR_ENV_BLEND_MODE_ADDITIVE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:327
+msgid "Additive blend mode. This is typically used for AR devices or VR devices with passthrough."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:333
+msgid ":ref:`EnvironmentBlendMode<enum_XRInterface_EnvironmentBlendMode>` **XR_ENV_BLEND_MODE_ALPHA_BLEND** = ``2``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:335
+msgid "Alpha blend mode. This is typically used for AR or VR devices with passthrough capabilities. The alpha channel controls how much of the passthrough is visible. Alpha of 0.0 means the passthrough is visible and this pixel works in ADDITIVE mode. Alpha of 1.0 means that the passthrough is not visible and this pixel works in OPAQUE mode."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:345
+msgid "enum **VRSTextureFormat**: :ref:`🔗<enum_XRInterface_VRSTextureFormat>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:351
+msgid ":ref:`VRSTextureFormat<enum_XRInterface_VRSTextureFormat>` **XR_VRS_TEXTURE_FORMAT_UNIFIED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:353
+msgid "The texture format is the same as returned by :ref:`XRVRS.make_vrs_texture()<class_XRVRS_method_make_vrs_texture>`."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:359
+msgid ":ref:`VRSTextureFormat<enum_XRInterface_VRSTextureFormat>` **XR_VRS_TEXTURE_FORMAT_FRAGMENT_SHADING_RATE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:361
+msgid "The texture format is the same as expected by the Vulkan ``VK_KHR_fragment_shading_rate`` extension."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:367
+msgid ":ref:`VRSTextureFormat<enum_XRInterface_VRSTextureFormat>` **XR_VRS_TEXTURE_FORMAT_FRAGMENT_DENSITY_MAP** = ``2``"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:369
+msgid "The texture format is the same as expected by the Vulkan ``VK_EXT_fragment_density_map`` extension."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:378
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:384
+msgid ":ref:`bool<class_bool>` **ar_is_anchor_detection_enabled** = ``false`` :ref:`🔗<class_XRInterface_property_ar_is_anchor_detection_enabled>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:388
+msgid "|void| **set_anchor_detection_is_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:389
+msgid ":ref:`bool<class_bool>` **get_anchor_detection_is_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:391
+msgid "On an AR interface, ``true`` if anchor detection is enabled."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:401
+msgid ":ref:`EnvironmentBlendMode<enum_XRInterface_EnvironmentBlendMode>` **environment_blend_mode** = ``0`` :ref:`🔗<class_XRInterface_property_environment_blend_mode>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:405
+msgid ":ref:`bool<class_bool>` **set_environment_blend_mode**\\ (\\ mode\\: :ref:`EnvironmentBlendMode<enum_XRInterface_EnvironmentBlendMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:406
+msgid ":ref:`EnvironmentBlendMode<enum_XRInterface_EnvironmentBlendMode>` **get_environment_blend_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:408
+msgid "Specify how XR should blend in the environment. This is specific to certain AR and passthrough devices where camera images are blended in by the XR compositor."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:418
+msgid ":ref:`bool<class_bool>` **interface_is_primary** = ``false`` :ref:`🔗<class_XRInterface_property_interface_is_primary>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:422
+msgid "|void| **set_primary**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:423
+msgid ":ref:`bool<class_bool>` **is_primary**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:425
+msgid "``true`` if this is the primary interface."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:435
+msgid ":ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>` **xr_play_area_mode** = ``0`` :ref:`🔗<class_XRInterface_property_xr_play_area_mode>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:439
+msgid ":ref:`bool<class_bool>` **set_play_area_mode**\\ (\\ mode\\: :ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:440
+msgid ":ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>` **get_play_area_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:442
+msgid "The play area mode for this interface."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:451
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:457
+msgid ":ref:`int<class_int>` **get_camera_feed_id**\\ (\\ ) :ref:`🔗<class_XRInterface_method_get_camera_feed_id>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:459
+msgid "If this is an AR interface that requires displaying a camera feed as the background, this method returns the feed ID in the :ref:`CameraServer<class_CameraServer>` for this interface."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:469
+msgid ":ref:`int<class_int>` **get_capabilities**\\ (\\ ) |const| :ref:`🔗<class_XRInterface_method_get_capabilities>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:471
+msgid "Returns a combination of :ref:`Capabilities<enum_XRInterface_Capabilities>` flags providing information about the capabilities of this interface."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:481
+msgid ":ref:`StringName<class_StringName>` **get_name**\\ (\\ ) |const| :ref:`🔗<class_XRInterface_method_get_name>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:483
+msgid "Returns the name of this interface (``\"OpenXR\"``, ``\"OpenVR\"``, ``\"OpenHMD\"``, ``\"ARKit\"``, etc.)."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:493
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **get_play_area**\\ (\\ ) |const| :ref:`🔗<class_XRInterface_method_get_play_area>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:495
+msgid "Returns an array of vectors that represent the physical play area mapped to the virtual space around the :ref:`XROrigin3D<class_XROrigin3D>` point. The points form a convex polygon that can be used to react to or visualize the play area. This returns an empty array if this feature is not supported or if the information is not yet available."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:505
+msgid ":ref:`Projection<class_Projection>` **get_projection_for_view**\\ (\\ view\\: :ref:`int<class_int>`, aspect\\: :ref:`float<class_float>`, near\\: :ref:`float<class_float>`, far\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_XRInterface_method_get_projection_for_view>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:507
+msgid "Returns the projection matrix for a view/eye."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:517
+msgid ":ref:`Vector2<class_Vector2>` **get_render_target_size**\\ (\\ ) :ref:`🔗<class_XRInterface_method_get_render_target_size>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:519
+msgid "Returns the resolution at which we should render our intermediate results before things like lens distortion are applied by the VR platform."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:529
+msgid ":ref:`Array<class_Array>` **get_supported_environment_blend_modes**\\ (\\ ) :ref:`🔗<class_XRInterface_method_get_supported_environment_blend_modes>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:531
+msgid "Returns the an array of supported environment blend modes, see :ref:`EnvironmentBlendMode<enum_XRInterface_EnvironmentBlendMode>`."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:541
+msgid ":ref:`Dictionary<class_Dictionary>` **get_system_info**\\ (\\ ) :ref:`🔗<class_XRInterface_method_get_system_info>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:543
+msgid "Returns a :ref:`Dictionary<class_Dictionary>` with extra system info. Interfaces are expected to return ``XRRuntimeName`` and ``XRRuntimeVersion`` providing info about the used XR runtime. Additional entries may be provided specific to an interface."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:545
+msgid "\\ **Note:**\\ This information may only be available after :ref:`initialize()<class_XRInterface_method_initialize>` was successfully called."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:555
+msgid ":ref:`TrackingStatus<enum_XRInterface_TrackingStatus>` **get_tracking_status**\\ (\\ ) |const| :ref:`🔗<class_XRInterface_method_get_tracking_status>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:557
+msgid "If supported, returns the status of our tracking. This will allow you to provide feedback to the user whether there are issues with positional tracking."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:567
+msgid ":ref:`Transform3D<class_Transform3D>` **get_transform_for_view**\\ (\\ view\\: :ref:`int<class_int>`, cam_transform\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_XRInterface_method_get_transform_for_view>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:569
+msgid "Returns the transform for a view/eye."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:571
+msgid "\\ ``view`` is the view/eye index."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:573
+msgid "\\ ``cam_transform`` is the transform that maps device coordinates to scene coordinates, typically the :ref:`Node3D.global_transform<class_Node3D_property_global_transform>` of the current XROrigin3D."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:583
+msgid ":ref:`int<class_int>` **get_view_count**\\ (\\ ) :ref:`🔗<class_XRInterface_method_get_view_count>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:585
+msgid "Returns the number of views that need to be rendered for this device. 1 for Monoscopic, 2 for Stereoscopic."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:595
+msgid ":ref:`bool<class_bool>` **initialize**\\ (\\ ) :ref:`🔗<class_XRInterface_method_initialize>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:597
+msgid "Call this to initialize this interface. The first interface that is initialized is identified as the primary interface and it will be used for rendering output."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:599
+msgid "After initializing the interface you want to use you then need to enable the AR/VR mode of a viewport and rendering should commence."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:601
+msgid "\\ **Note:** You must enable the XR mode on the main viewport for any device that uses the main output of Godot, such as for mobile VR."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:603
+msgid "If you do this for a platform that handles its own output (such as OpenVR) Godot will show just one eye without distortion on screen. Alternatively, you can add a separate viewport node to your scene and enable AR/VR on that viewport. It will be used to output to the HMD, leaving you free to do anything you like in the main window, such as using a separate camera as a spectator camera or rendering something completely different."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:605
+msgid "While currently not used, you can activate additional interfaces. You may wish to do this if you want to track controllers from other platforms. However, at this point in time only one interface can render to an HMD."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:615
+msgid ":ref:`bool<class_bool>` **is_initialized**\\ (\\ ) |const| :ref:`🔗<class_XRInterface_method_is_initialized>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:617
+msgid "Returns ``true`` if this interface has been initialized."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:627
+msgid ":ref:`bool<class_bool>` **is_passthrough_enabled**\\ (\\ ) :ref:`🔗<class_XRInterface_method_is_passthrough_enabled>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:629
+msgid "**Deprecated:** Check if :ref:`environment_blend_mode<class_XRInterface_property_environment_blend_mode>` is :ref:`XR_ENV_BLEND_MODE_ALPHA_BLEND<class_XRInterface_constant_XR_ENV_BLEND_MODE_ALPHA_BLEND>`, instead."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:631
+msgid "Returns ``true`` if passthrough is enabled."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:641
+msgid ":ref:`bool<class_bool>` **is_passthrough_supported**\\ (\\ ) :ref:`🔗<class_XRInterface_method_is_passthrough_supported>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:643
+msgid "**Deprecated:** Check that :ref:`XR_ENV_BLEND_MODE_ALPHA_BLEND<class_XRInterface_constant_XR_ENV_BLEND_MODE_ALPHA_BLEND>` is supported using :ref:`get_supported_environment_blend_modes()<class_XRInterface_method_get_supported_environment_blend_modes>`, instead."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:645
+msgid "Returns ``true`` if this interface supports passthrough."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:655
+msgid ":ref:`bool<class_bool>` **set_environment_blend_mode**\\ (\\ mode\\: :ref:`EnvironmentBlendMode<enum_XRInterface_EnvironmentBlendMode>`\\ ) :ref:`🔗<class_XRInterface_method_set_environment_blend_mode>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:657
+msgid "Sets the active environment blend mode."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:659
+msgid "\\ ``mode`` is the environment blend mode starting with the next frame."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:661
+msgid "\\ **Note:** Not all runtimes support all environment blend modes, so it is important to check this at startup. For example:"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:685
+msgid ":ref:`bool<class_bool>` **set_play_area_mode**\\ (\\ mode\\: :ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>`\\ ) :ref:`🔗<class_XRInterface_method_set_play_area_mode>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:687
+msgid "Sets the active play area mode, will return ``false`` if the mode can't be used with this interface."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:689
+msgid "\\ **Note:** Changing this after the interface has already been initialized can be jarring for the player, so it's recommended to recenter on the HMD with :ref:`XRServer.center_on_hmd()<class_XRServer_method_center_on_hmd>` (if switching to :ref:`XR_PLAY_AREA_STAGE<class_XRInterface_constant_XR_PLAY_AREA_STAGE>`) or make the switch during a scene change."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:699
+msgid ":ref:`bool<class_bool>` **start_passthrough**\\ (\\ ) :ref:`🔗<class_XRInterface_method_start_passthrough>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:701
+msgid "**Deprecated:** Set the :ref:`environment_blend_mode<class_XRInterface_property_environment_blend_mode>` to :ref:`XR_ENV_BLEND_MODE_ALPHA_BLEND<class_XRInterface_constant_XR_ENV_BLEND_MODE_ALPHA_BLEND>`, instead."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:703
+msgid "Starts passthrough, will return ``false`` if passthrough couldn't be started."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:705
+msgid "\\ **Note:** The viewport used for XR must have a transparent background, otherwise passthrough may not properly render."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:715
+msgid "|void| **stop_passthrough**\\ (\\ ) :ref:`🔗<class_XRInterface_method_stop_passthrough>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:717
+msgid "**Deprecated:** Set the :ref:`environment_blend_mode<class_XRInterface_property_environment_blend_mode>` to :ref:`XR_ENV_BLEND_MODE_OPAQUE<class_XRInterface_constant_XR_ENV_BLEND_MODE_OPAQUE>`, instead."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:719
+msgid "Stops passthrough."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:729
+msgid ":ref:`bool<class_bool>` **supports_play_area_mode**\\ (\\ mode\\: :ref:`PlayAreaMode<enum_XRInterface_PlayAreaMode>`\\ ) :ref:`🔗<class_XRInterface_method_supports_play_area_mode>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:731
+msgid "Call this to find out if a given play area mode is supported by this interface."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:741
+msgid "|void| **trigger_haptic_pulse**\\ (\\ action_name\\: :ref:`String<class_String>`, tracker_name\\: :ref:`StringName<class_StringName>`, frequency\\: :ref:`float<class_float>`, amplitude\\: :ref:`float<class_float>`, duration_sec\\: :ref:`float<class_float>`, delay_sec\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_XRInterface_method_trigger_haptic_pulse>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:743
+msgid "Triggers a haptic pulse on a device associated with this interface."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:745
+msgid "\\ ``action_name`` is the name of the action for this pulse."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:747
+msgid "\\ ``tracker_name`` is optional and can be used to direct the pulse to a specific device provided that device is bound to this haptic."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:749
+msgid "\\ ``frequency`` is the frequency of the pulse, set to ``0.0`` to have the system use a default frequency."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:751
+msgid "\\ ``amplitude`` is the amplitude of the pulse between ``0.0`` and ``1.0``."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:753
+msgid "\\ ``duration_sec`` is the duration of the pulse in seconds."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:755
+msgid "\\ ``delay_sec`` is a delay in seconds before the pulse is given."
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:765
+msgid "|void| **uninitialize**\\ (\\ ) :ref:`🔗<class_XRInterface_method_uninitialize>`"
+msgstr ""
+
+#: ../../classes/class_xrinterface.rst:767
+msgid "Turns the interface off."
+msgstr ""

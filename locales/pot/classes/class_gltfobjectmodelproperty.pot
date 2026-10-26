@@ -1,0 +1,411 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:11
+msgid "GLTFObjectModelProperty"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:15
+msgid "Describes how to access a property as defined in the glTF object model."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:22
+msgid "GLTFObjectModelProperty defines a mapping between a property in the glTF object model and a NodePath in the Godot scene tree. This can be used to animate properties in a glTF file using the ``KHR_animation_pointer`` extension, or to access them through an engine-agnostic script such as a behavior graph as defined by the ``KHR_interactivity`` extension."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:24
+msgid "The glTF property is identified by JSON pointer(s) stored in :ref:`json_pointers<class_GLTFObjectModelProperty_property_json_pointers>`, while the Godot property it maps to is defined by :ref:`node_paths<class_GLTFObjectModelProperty_property_node_paths>`. In most cases :ref:`json_pointers<class_GLTFObjectModelProperty_property_json_pointers>` and :ref:`node_paths<class_GLTFObjectModelProperty_property_node_paths>` will each only have one item, but in some cases a single glTF JSON pointer will map to multiple Godot properties, or a single Godot property will be mapped to multiple glTF JSON pointers, or it might be a many-to-many relationship."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:26
+msgid "\\ :ref:`Expression<class_Expression>` objects can be used to define conversions between the data, such as when glTF defines an angle in radians and Godot uses degrees. The :ref:`object_model_type<class_GLTFObjectModelProperty_property_object_model_type>` property defines the type of data stored in the glTF file as defined by the object model, see :ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` for possible values."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:33
+msgid "`GLTF Object Model <https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/ObjectModel.adoc>`__"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:35
+msgid "`KHR_animation_pointer GLTF extension <https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_animation_pointer>`__"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:46
+#: ../../classes/class_gltfobjectmodelproperty.rst:48
+msgid ":ref:`Expression<class_Expression>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:46
+msgid ":ref:`gltf_to_godot_expression<class_GLTFObjectModelProperty_property_gltf_to_godot_expression>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:48
+msgid ":ref:`godot_to_gltf_expression<class_GLTFObjectModelProperty_property_godot_to_gltf_expression>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:50
+msgid ":ref:`Array<class_Array>`\\[:ref:`PackedStringArray<class_PackedStringArray>`\\]"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:50
+msgid ":ref:`json_pointers<class_GLTFObjectModelProperty_property_json_pointers>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:50
+#: ../../classes/class_gltfobjectmodelproperty.rst:52
+msgid "``[]``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:52
+msgid ":ref:`Array<class_Array>`\\[:ref:`NodePath<class_NodePath>`\\]"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:52
+msgid ":ref:`node_paths<class_GLTFObjectModelProperty_property_node_paths>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:54
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:54
+msgid ":ref:`object_model_type<class_GLTFObjectModelProperty_property_object_model_type>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:54
+#: ../../classes/class_gltfobjectmodelproperty.rst:56
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:56
+msgid ":ref:`Variant.Type<enum_@GlobalScope_Variant.Type>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:56
+msgid ":ref:`variant_type<class_GLTFObjectModelProperty_property_variant_type>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:62
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:68
+#: ../../classes/class_gltfobjectmodelproperty.rst:70
+#: ../../classes/class_gltfobjectmodelproperty.rst:78
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:68
+msgid ":ref:`append_node_path<class_GLTFObjectModelProperty_method_append_node_path>`\\ (\\ node_path\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:70
+msgid ":ref:`append_path_to_property<class_GLTFObjectModelProperty_method_append_path_to_property>`\\ (\\ node_path\\: :ref:`NodePath<class_NodePath>`, prop_name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:72
+msgid ":ref:`GLTFAccessorType<enum_GLTFAccessor_GLTFAccessorType>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:72
+msgid ":ref:`get_accessor_type<class_GLTFObjectModelProperty_method_get_accessor_type>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:74
+#: ../../classes/class_gltfobjectmodelproperty.rst:76
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:74
+msgid ":ref:`has_json_pointers<class_GLTFObjectModelProperty_method_has_json_pointers>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:76
+msgid ":ref:`has_node_paths<class_GLTFObjectModelProperty_method_has_node_paths>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:78
+msgid ":ref:`set_types<class_GLTFObjectModelProperty_method_set_types>`\\ (\\ variant_type\\: :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>`, obj_model_type\\: :ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:88
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:94
+msgid "enum **GLTFObjectModelType**: :ref:`🔗<enum_GLTFObjectModelProperty_GLTFObjectModelType>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:100
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **GLTF_OBJECT_MODEL_TYPE_UNKNOWN** = ``0``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:102
+msgid "Unknown or not set object model type. If the object model type is set to this value, the real type still needs to be determined."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:108
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **GLTF_OBJECT_MODEL_TYPE_BOOL** = ``1``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:110
+msgid "Object model type \"bool\". Represented in the glTF JSON as a boolean, and encoded in a :ref:`GLTFAccessor<class_GLTFAccessor>` as \"SCALAR\". When encoded in an accessor, a value of ``0`` is ``false``, and any other value is ``true``."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:116
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **GLTF_OBJECT_MODEL_TYPE_FLOAT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:118
+msgid "Object model type \"float\". Represented in the glTF JSON as a number, and encoded in a :ref:`GLTFAccessor<class_GLTFAccessor>` as \"SCALAR\"."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:124
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **GLTF_OBJECT_MODEL_TYPE_FLOAT_ARRAY** = ``3``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:126
+msgid "Object model type \"float\\[\\]\". Represented in the glTF JSON as an array of numbers, and encoded in a :ref:`GLTFAccessor<class_GLTFAccessor>` as \"SCALAR\"."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:132
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **GLTF_OBJECT_MODEL_TYPE_FLOAT2** = ``4``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:134
+msgid "Object model type \"float2\". Represented in the glTF JSON as an array of two numbers, and encoded in a :ref:`GLTFAccessor<class_GLTFAccessor>` as \"VEC2\"."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:140
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **GLTF_OBJECT_MODEL_TYPE_FLOAT3** = ``5``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:142
+msgid "Object model type \"float3\". Represented in the glTF JSON as an array of three numbers, and encoded in a :ref:`GLTFAccessor<class_GLTFAccessor>` as \"VEC3\"."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:148
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **GLTF_OBJECT_MODEL_TYPE_FLOAT4** = ``6``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:150
+msgid "Object model type \"float4\". Represented in the glTF JSON as an array of four numbers, and encoded in a :ref:`GLTFAccessor<class_GLTFAccessor>` as \"VEC4\"."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:156
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **GLTF_OBJECT_MODEL_TYPE_FLOAT2X2** = ``7``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:158
+msgid "Object model type \"float2x2\". Represented in the glTF JSON as an array of four numbers, and encoded in a :ref:`GLTFAccessor<class_GLTFAccessor>` as \"MAT2\"."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:164
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **GLTF_OBJECT_MODEL_TYPE_FLOAT3X3** = ``8``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:166
+msgid "Object model type \"float3x3\". Represented in the glTF JSON as an array of nine numbers, and encoded in a :ref:`GLTFAccessor<class_GLTFAccessor>` as \"MAT3\"."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:172
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **GLTF_OBJECT_MODEL_TYPE_FLOAT4X4** = ``9``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:174
+msgid "Object model type \"float4x4\". Represented in the glTF JSON as an array of sixteen numbers, and encoded in a :ref:`GLTFAccessor<class_GLTFAccessor>` as \"MAT4\"."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:180
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **GLTF_OBJECT_MODEL_TYPE_INT** = ``10``"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:182
+msgid "Object model type \"int\". Represented in the glTF JSON as a number, and encoded in a :ref:`GLTFAccessor<class_GLTFAccessor>` as \"SCALAR\". The range of values is limited to signed integers. For ``KHR_interactivity``, only 32-bit integers are supported."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:191
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:197
+msgid ":ref:`Expression<class_Expression>` **gltf_to_godot_expression** :ref:`🔗<class_GLTFObjectModelProperty_property_gltf_to_godot_expression>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:201
+msgid "|void| **set_gltf_to_godot_expression**\\ (\\ value\\: :ref:`Expression<class_Expression>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:202
+msgid ":ref:`Expression<class_Expression>` **get_gltf_to_godot_expression**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:204
+msgid "If set, this :ref:`Expression<class_Expression>` will be used to convert the property value from the glTF object model to the value expected by the Godot property. This is useful when the glTF object model uses a different unit system, or when the data needs to be transformed in some way. If ``null``, the value will be copied as-is."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:214
+msgid ":ref:`Expression<class_Expression>` **godot_to_gltf_expression** :ref:`🔗<class_GLTFObjectModelProperty_property_godot_to_gltf_expression>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:218
+msgid "|void| **set_godot_to_gltf_expression**\\ (\\ value\\: :ref:`Expression<class_Expression>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:219
+msgid ":ref:`Expression<class_Expression>` **get_godot_to_gltf_expression**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:221
+msgid "If set, this :ref:`Expression<class_Expression>` will be used to convert the property value from the Godot property to the value expected by the glTF object model. This is useful when the glTF object model uses a different unit system, or when the data needs to be transformed in some way. If ``null``, the value will be copied as-is."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:231
+msgid ":ref:`Array<class_Array>`\\[:ref:`PackedStringArray<class_PackedStringArray>`\\] **json_pointers** = ``[]`` :ref:`🔗<class_GLTFObjectModelProperty_property_json_pointers>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:235
+msgid "|void| **set_json_pointers**\\ (\\ value\\: :ref:`Array<class_Array>`\\[:ref:`PackedStringArray<class_PackedStringArray>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:236
+msgid ":ref:`Array<class_Array>`\\[:ref:`PackedStringArray<class_PackedStringArray>`\\] **get_json_pointers**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:238
+msgid "The glTF object model JSON pointers used to identify the property in the glTF object model. In most cases, there will be only one item in this array, but specific cases may require multiple pointers. The items are themselves arrays which represent the JSON pointer split into its components."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:248
+msgid ":ref:`Array<class_Array>`\\[:ref:`NodePath<class_NodePath>`\\] **node_paths** = ``[]`` :ref:`🔗<class_GLTFObjectModelProperty_property_node_paths>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:252
+msgid "|void| **set_node_paths**\\ (\\ value\\: :ref:`Array<class_Array>`\\[:ref:`NodePath<class_NodePath>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:253
+msgid ":ref:`Array<class_Array>`\\[:ref:`NodePath<class_NodePath>`\\] **get_node_paths**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:255
+msgid "An array of :ref:`NodePath<class_NodePath>`\\ s that point to a property, or multiple properties, in the Godot scene tree. On import, this will either be set by :ref:`GLTFDocument<class_GLTFDocument>`, or by a :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>` class. For simple cases, use :ref:`append_path_to_property()<class_GLTFObjectModelProperty_method_append_path_to_property>` to add properties to this array."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:257
+msgid "In most cases :ref:`node_paths<class_GLTFObjectModelProperty_property_node_paths>` will only have one item, but in some cases a single glTF JSON pointer will map to multiple Godot properties. For example, a :ref:`GLTFCamera<class_GLTFCamera>` or :ref:`GLTFLight<class_GLTFLight>` used on multiple glTF nodes will be represented by multiple Godot nodes."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:267
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **object_model_type** = ``0`` :ref:`🔗<class_GLTFObjectModelProperty_property_object_model_type>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:271
+msgid "|void| **set_object_model_type**\\ (\\ value\\: :ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:272
+msgid ":ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` **get_object_model_type**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:274
+msgid "The type of data stored in the glTF file as defined by the object model. This is a superset of the available accessor types, and determines the accessor type."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:284
+msgid ":ref:`Variant.Type<enum_@GlobalScope_Variant.Type>` **variant_type** = ``0`` :ref:`🔗<class_GLTFObjectModelProperty_property_variant_type>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:288
+msgid "|void| **set_variant_type**\\ (\\ value\\: :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:289
+msgid ":ref:`Variant.Type<enum_@GlobalScope_Variant.Type>` **get_variant_type**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:291
+msgid "The type of data stored in the Godot property. This is the type of the property that the :ref:`node_paths<class_GLTFObjectModelProperty_property_node_paths>` point to."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:300
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:306
+msgid "|void| **append_node_path**\\ (\\ node_path\\: :ref:`NodePath<class_NodePath>`\\ ) :ref:`🔗<class_GLTFObjectModelProperty_method_append_node_path>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:308
+msgid "Appends a :ref:`NodePath<class_NodePath>` to :ref:`node_paths<class_GLTFObjectModelProperty_property_node_paths>`. This can be used by :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>` classes to define how a glTF object model property maps to a Godot property, or multiple Godot properties. Prefer using :ref:`append_path_to_property()<class_GLTFObjectModelProperty_method_append_path_to_property>` for simple cases. Be sure to also call :ref:`set_types()<class_GLTFObjectModelProperty_method_set_types>` once (the order does not matter)."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:318
+msgid "|void| **append_path_to_property**\\ (\\ node_path\\: :ref:`NodePath<class_NodePath>`, prop_name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_GLTFObjectModelProperty_method_append_path_to_property>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:320
+msgid "High-level wrapper over :ref:`append_node_path()<class_GLTFObjectModelProperty_method_append_node_path>` that handles the most common cases. It constructs a new :ref:`NodePath<class_NodePath>` using ``node_path`` as a base and appends ``prop_name`` to the subpath. Be sure to also call :ref:`set_types()<class_GLTFObjectModelProperty_method_set_types>` once (the order does not matter)."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:330
+msgid ":ref:`GLTFAccessorType<enum_GLTFAccessor_GLTFAccessorType>` **get_accessor_type**\\ (\\ ) |const| :ref:`🔗<class_GLTFObjectModelProperty_method_get_accessor_type>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:332
+msgid "The GLTF accessor type associated with this property's :ref:`object_model_type<class_GLTFObjectModelProperty_property_object_model_type>`. See :ref:`GLTFAccessor.accessor_type<class_GLTFAccessor_property_accessor_type>` for possible values, and see :ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>` for how the object model type maps to accessor types."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:342
+msgid ":ref:`bool<class_bool>` **has_json_pointers**\\ (\\ ) |const| :ref:`🔗<class_GLTFObjectModelProperty_method_has_json_pointers>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:344
+msgid "Returns ``true`` if :ref:`json_pointers<class_GLTFObjectModelProperty_property_json_pointers>` is not empty. This is used during export to determine if a **GLTFObjectModelProperty** can handle converting a Godot property to a glTF object model property."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:354
+msgid ":ref:`bool<class_bool>` **has_node_paths**\\ (\\ ) |const| :ref:`🔗<class_GLTFObjectModelProperty_method_has_node_paths>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:356
+msgid "Returns ``true`` if :ref:`node_paths<class_GLTFObjectModelProperty_property_node_paths>` is not empty. This is used during import to determine if a **GLTFObjectModelProperty** can handle converting a glTF object model property to a Godot property."
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:366
+msgid "|void| **set_types**\\ (\\ variant_type\\: :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>`, obj_model_type\\: :ref:`GLTFObjectModelType<enum_GLTFObjectModelProperty_GLTFObjectModelType>`\\ ) :ref:`🔗<class_GLTFObjectModelProperty_method_set_types>`"
+msgstr ""
+
+#: ../../classes/class_gltfobjectmodelproperty.rst:368
+msgid "Sets the :ref:`variant_type<class_GLTFObjectModelProperty_property_variant_type>` and :ref:`object_model_type<class_GLTFObjectModelProperty_property_object_model_type>` properties. This is a convenience method to set both properties at once, since they are almost always known at the same time. This method should be called once. Calling it again with the same values will have no effect."
+msgstr ""
