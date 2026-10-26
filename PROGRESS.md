@@ -30,7 +30,7 @@
 - [x] 2026-10-26 — Repository initialized; upstream `stable` baseline imported @ `6d86d7c7`
 - [x] 2026-10-26 — Khmer (`km`) language support patched into `conf.py`; Khmer webfont CSS added
 - [x] 2026-10-26 — Message templates extracted (`locales/pot/`), inventory tooling in place
-- [x] 2026-10-26 — Local km/en HTML builds validated; PR opened (no auto-merge)
+- [x] 2026-10-26 — Local builds validated: gettext full corpus (0 warnings); scoped en+km HTML parity (identical warning sets). Full HTML OOM-limited in sandbox — deferred to Read the Docs. PR opened (no auto-merge)
 - [ ] Read the Docs project created & first platform build green (see `PROJECT_STATUS.md` §4)
 - [ ] `locales/km/LC_MESSAGES/getting_started/**` first human translations reviewed & committed
 - [ ] 10% / 25% / 50% coverage checkpoints (update table above at each)

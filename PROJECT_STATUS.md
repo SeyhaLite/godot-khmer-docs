@@ -31,18 +31,47 @@ sphinx_rtd_theme 3.1.0) — identical pins to what Read the Docs will use.
 
 | Build | Command | Result |
 | --- | --- | --- |
-| Message extraction | `sphinx-build -b gettext -j2 -d _build/gettext-doctrees . locales/pot` | see §3.1 |
-| Khmer HTML (i18n pipeline) | `sphinx-build -b html -j2 -D language=km . _build/html-km` | see §3.2 |
-| English HTML (baseline) | `sphinx-build -b html -j2 . _build/html-en` | see §3.3 |
+| Message extraction | `sphinx-build -b gettext -j2 -d _build/gettext-doctrees . locales/pot` | ✅ succeeded, 0 warnings (full corpus incl. classref) — §3.1 |
+| Khmer HTML (i18n pipeline) | `READTHEDOCS_LANGUAGE=km sphinx-build -b html -j1 -t i18n . _build/html-km` | ⚠️ full scope OOM-killed in sandbox; scoped run **succeeded** with exact en parity — §3.2 |
+| English HTML (baseline) | `sphinx-build -b html -j1 . _build/html-en` (same scope) | ✅ succeeded — §3.3 |
 
 ### 3.1 gettext extraction
 
-`sphinx-build -b gettext -j2 -d _build/gettext-doctrees . locales/pot` — **completed successfully**:
-1,597 `.pot` templates, **133,831 source strings**, 0 errors, 0 warnings
-(Sphinx 8.1.3, Python 3.11). Inventory + coverage: `locales/SYNC_INVENTORY.md`,
-`locales/sync_inventory.csv`.
-### 3.2 km HTML — _filled after build_
-### 3.3 en HTML — _filled after build_
+`sphinx-build -b gettext -j2 -d _build/gettext-doctrees . locales/pot` —
+**completed successfully** on the full corpus (all 1,596 documents incl. class
+reference): 1,597 `.pot` templates, **133,831 source strings**, 0 errors,
+0 warnings (Sphinx 8.1.3, Python 3.11). Inventory + coverage:
+`locales/SYNC_INVENTORY.md`, `locales/sync_inventory.csv`.
+
+### 3.2 km HTML build (i18n pipeline)
+
+- **Full-scope attempt failed — real error recorded:** the process was
+  OOM-killed at ~49% of the reading phase (while parsing `classes/*`):
+  `dmesg`: `Out of memory: Killed process … (python3) total-vm:987660kB,
+  anon-rss:946608kB` — this sandbox has ≈1 GB total RAM and no swap. A full
+  godot-docs HTML build needs several GB; this is an **environment limit, not a
+  source/config error** (the full-corpus gettext build passed cleanly).
+- **Remedy tried:** scoped validation build excluding the 1,079 auto-generated
+  class-reference files (temporary `exclude_patterns` patch to `conf.py`,
+  reverted afterwards; not committed):
+  `READTHEDOCS_LANGUAGE=km sphinx-build -b html -j1 -t i18n . _build/html-km`
+  → **build succeeded, 2,673 warnings** — all are `undefined label: class_*`
+  cross-references plus 1 excluded-toctree entry, i.e. direct consequences of
+  the scoping, none from the i18n layer.
+- Output checks: `<html lang="km">`, `<title>` = `ឯកសារ Godot Engine (4.7) ជាភាសាខ្មែរ`
+  (our `supported_languages` entry), `km_fonts.css` linked in pages, 0 image
+  warnings (localized-image fallback to English works).
+- Note: `loading translations [km]... not available for built-in messages` —
+  Sphinx's own UI strings have no Khmer catalog upstream; cosmetic only.
+
+### 3.3 en HTML build (same scope) + parity report
+
+- `sphinx-build -b html -j1 . _build/html-en` → **build succeeded, 2,673 warnings**.
+- **Parity:** sorted warning sets of km and en builds are **byte-identical**
+  (`diff` clean) → the Khmer/i18n layer introduces **zero** regressions.
+- Remaining validation (full HTML incl. classref) is deferred to Read the Docs,
+  whose build machines have sufficient RAM — and per checklist #15, no
+  deployment success is claimed until the platform shows a green build.
 
 ## 4. Read the Docs — ស្ថានភាពពិត
 
