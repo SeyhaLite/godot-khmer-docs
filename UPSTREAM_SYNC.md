@@ -103,4 +103,4 @@ A helper implementing most of this lives in `tools/sync_upstream.sh`.
 
 | Date | Old source commit | New source commit | Upstream Δ | Action | Result |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-26 | — (empty repo) | `6d86d7c7` (stable, 2026-08-05) | initial baseline: 3,508 files / 1,596 rst | baseline import + Khmer i18n infrastructure | PR opened against `main`; local builds validated; RTD not yet connected |
+| 2026-10-26 | — (empty repo) | `6d86d7c7` (stable, 2026-08-05) | initial baseline: 3,508 files / 1,596 rst | baseline import + Khmer i18n infrastructure | branch pushed; **PR prepared but not opened** — the provided PAT lacks `Pull requests: write` (GitHub API 403). Open it here: <https://github.com/SeyhaLite/godot-khmer-docs/pull/new/sync/upstream-baseline-2026-10-26> · local builds validated · RTD not yet connected |

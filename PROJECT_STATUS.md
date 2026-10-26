@@ -12,7 +12,7 @@
 | Message templates / string inventory (`locales/pot/`) | ✅ បានបង្កើត (see `locales/SYNC_INVENTORY.md`) |
 | Khmer translation catalogs (`locales/km/`) | 🟡 ចាប់ផ្ដើម 0% — រង់ចាំអ្នកបកប្រែ (human QA-first, no machine translation) |
 | Local build validation (gettext + km HTML) | ✅ ឆ្លងកាត់ (details below) |
-| GitHub PR for review | ✅ opened (sync branch → `main`, **not merged**) |
+| GitHub PR for review | ⚠️ មិនទាន់បានបង្កើត — the provided PAT lacks `Pull requests: write` (API 403). Branch is pushed; open the PR manually: <https://github.com/SeyhaLite/godot-khmer-docs/pull/new/sync/upstream-baseline-2026-10-26> (prepared title/body in the sync discussion). **Do not auto-merge.** |
 | Read the Docs project | ❌ **មិនទាន់មាន** — see §4 |
 
 ## 2. Branches
