@@ -1,0 +1,190 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_visualshadernodecubemap.rst:11
+msgid "VisualShaderNodeCubemap"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:13
+msgid "**Inherits:** :ref:`VisualShaderNode<class_VisualShaderNode>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:15
+msgid "A :ref:`Cubemap<class_Cubemap>` sampling node to be used within the visual shader graph."
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:22
+msgid "Translated to ``texture(cubemap, vec3)`` in the shader language. Returns a color vector and alpha channel as scalar."
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:27
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:33
+msgid ":ref:`TextureLayered<class_TextureLayered>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:33
+msgid ":ref:`cube_map<class_VisualShaderNodeCubemap_property_cube_map>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:35
+msgid ":ref:`Source<enum_VisualShaderNodeCubemap_Source>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:35
+msgid ":ref:`source<class_VisualShaderNodeCubemap_property_source>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:35
+#: ../../classes/class_visualshadernodecubemap.rst:37
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:37
+msgid ":ref:`TextureType<enum_VisualShaderNodeCubemap_TextureType>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:37
+msgid ":ref:`texture_type<class_VisualShaderNodeCubemap_property_texture_type>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:47
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:53
+msgid "enum **Source**: :ref:`🔗<enum_VisualShaderNodeCubemap_Source>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:59
+msgid ":ref:`Source<enum_VisualShaderNodeCubemap_Source>` **SOURCE_TEXTURE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:61
+msgid "Use the :ref:`Cubemap<class_Cubemap>` set via :ref:`cube_map<class_VisualShaderNodeCubemap_property_cube_map>`. If this is set to :ref:`source<class_VisualShaderNodeCubemap_property_source>`, the ``samplerCube`` port is ignored."
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:67
+msgid ":ref:`Source<enum_VisualShaderNodeCubemap_Source>` **SOURCE_PORT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:69
+msgid "Use the :ref:`Cubemap<class_Cubemap>` sampler reference passed via the ``samplerCube`` port. If this is set to :ref:`source<class_VisualShaderNodeCubemap_property_source>`, the :ref:`cube_map<class_VisualShaderNodeCubemap_property_cube_map>` texture is ignored."
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:75
+msgid ":ref:`Source<enum_VisualShaderNodeCubemap_Source>` **SOURCE_MAX** = ``2``"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:77
+msgid "Represents the size of the :ref:`Source<enum_VisualShaderNodeCubemap_Source>` enum."
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:87
+msgid "enum **TextureType**: :ref:`🔗<enum_VisualShaderNodeCubemap_TextureType>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:93
+msgid ":ref:`TextureType<enum_VisualShaderNodeCubemap_TextureType>` **TYPE_DATA** = ``0``"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:95
+msgid "No hints are added to the uniform declaration."
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:101
+msgid ":ref:`TextureType<enum_VisualShaderNodeCubemap_TextureType>` **TYPE_COLOR** = ``1``"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:103
+msgid "Adds ``source_color`` as hint to the uniform declaration for proper conversion from nonlinear sRGB encoding to linear encoding."
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:109
+msgid ":ref:`TextureType<enum_VisualShaderNodeCubemap_TextureType>` **TYPE_NORMAL_MAP** = ``2``"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:111
+msgid "Adds ``hint_normal`` as hint to the uniform declaration, which internally converts the texture for proper usage as normal map."
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:117
+msgid ":ref:`TextureType<enum_VisualShaderNodeCubemap_TextureType>` **TYPE_MAX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:119
+msgid "Represents the size of the :ref:`TextureType<enum_VisualShaderNodeCubemap_TextureType>` enum."
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:128
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:134
+msgid ":ref:`TextureLayered<class_TextureLayered>` **cube_map** :ref:`🔗<class_VisualShaderNodeCubemap_property_cube_map>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:138
+msgid "|void| **set_cube_map**\\ (\\ value\\: :ref:`TextureLayered<class_TextureLayered>`\\ )"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:139
+msgid ":ref:`TextureLayered<class_TextureLayered>` **get_cube_map**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:141
+msgid "The :ref:`Cubemap<class_Cubemap>` texture to sample when using :ref:`SOURCE_TEXTURE<class_VisualShaderNodeCubemap_constant_SOURCE_TEXTURE>` as :ref:`source<class_VisualShaderNodeCubemap_property_source>`."
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:151
+msgid ":ref:`Source<enum_VisualShaderNodeCubemap_Source>` **source** = ``0`` :ref:`🔗<class_VisualShaderNodeCubemap_property_source>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:155
+msgid "|void| **set_source**\\ (\\ value\\: :ref:`Source<enum_VisualShaderNodeCubemap_Source>`\\ )"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:156
+msgid ":ref:`Source<enum_VisualShaderNodeCubemap_Source>` **get_source**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:158
+msgid "Defines which source should be used for the sampling."
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:168
+msgid ":ref:`TextureType<enum_VisualShaderNodeCubemap_TextureType>` **texture_type** = ``0`` :ref:`🔗<class_VisualShaderNodeCubemap_property_texture_type>`"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:172
+msgid "|void| **set_texture_type**\\ (\\ value\\: :ref:`TextureType<enum_VisualShaderNodeCubemap_TextureType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:173
+msgid ":ref:`TextureType<enum_VisualShaderNodeCubemap_TextureType>` **get_texture_type**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_visualshadernodecubemap.rst:175
+msgid "Defines the type of data provided by the source texture."
+msgstr ""

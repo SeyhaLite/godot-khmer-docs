@@ -1,0 +1,853 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_camera3d.rst:11
+msgid "Camera3D"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:13
+msgid "**Inherits:** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:15
+msgid "**Inherited By:** :ref:`XRCamera3D<class_XRCamera3D>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:17
+msgid "Camera node, displays from a point of view."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:24
+msgid "**Camera3D** is a special node that displays what is visible from its current location. Cameras register themselves in the nearest :ref:`Viewport<class_Viewport>` node (when ascending the tree). Only one camera can be active per viewport. If no viewport is available ascending the tree, the camera will register in the global viewport. In other words, a camera just provides 3D display capabilities to a :ref:`Viewport<class_Viewport>`, and, without one, a scene registered in that :ref:`Viewport<class_Viewport>` (or higher viewports) can't be displayed."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:31
+msgid "`Third Person Shooter (TPS) Demo <https://godotengine.org/asset-library/asset/2710>`__"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:36
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:42
+msgid ":ref:`CameraAttributes<class_CameraAttributes>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:42
+msgid ":ref:`attributes<class_Camera3D_property_attributes>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:44
+msgid ":ref:`Compositor<class_Compositor>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:44
+msgid ":ref:`compositor<class_Camera3D_property_compositor>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:46
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:46
+msgid ":ref:`cull_mask<class_Camera3D_property_cull_mask>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:46
+msgid "``1048575``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:48
+#: ../../classes/class_camera3d.rst:90
+#: ../../classes/class_camera3d.rst:96
+#: ../../classes/class_camera3d.rst:98
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:48
+msgid ":ref:`current<class_Camera3D_property_current>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:48
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:50
+msgid ":ref:`DopplerTracking<enum_Camera3D_DopplerTracking>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:50
+msgid ":ref:`doppler_tracking<class_Camera3D_property_doppler_tracking>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:50
+#: ../../classes/class_camera3d.rst:66
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:52
+msgid ":ref:`Environment<class_Environment>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:52
+msgid ":ref:`environment<class_Camera3D_property_environment>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:54
+#: ../../classes/class_camera3d.rst:56
+#: ../../classes/class_camera3d.rst:60
+#: ../../classes/class_camera3d.rst:64
+#: ../../classes/class_camera3d.rst:68
+#: ../../classes/class_camera3d.rst:70
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:54
+msgid ":ref:`far<class_Camera3D_property_far>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:54
+msgid "``4000.0``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:56
+msgid ":ref:`fov<class_Camera3D_property_fov>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:56
+msgid "``75.0``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:58
+#: ../../classes/class_camera3d.rst:118
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:58
+msgid ":ref:`frustum_offset<class_Camera3D_property_frustum_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:58
+msgid "``Vector2(0, 0)``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:60
+msgid ":ref:`h_offset<class_Camera3D_property_h_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:60
+#: ../../classes/class_camera3d.rst:70
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:62
+msgid ":ref:`KeepAspect<enum_Camera3D_KeepAspect>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:62
+msgid ":ref:`keep_aspect<class_Camera3D_property_keep_aspect>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:62
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:64
+msgid ":ref:`near<class_Camera3D_property_near>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:64
+msgid "``0.05``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:66
+msgid ":ref:`ProjectionType<enum_Camera3D_ProjectionType>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:66
+msgid ":ref:`projection<class_Camera3D_property_projection>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:68
+msgid ":ref:`size<class_Camera3D_property_size>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:68
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:70
+msgid ":ref:`v_offset<class_Camera3D_property_v_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:76
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:82
+#: ../../classes/class_camera3d.rst:100
+#: ../../classes/class_camera3d.rst:110
+#: ../../classes/class_camera3d.rst:112
+#: ../../classes/class_camera3d.rst:114
+#: ../../classes/class_camera3d.rst:116
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:82
+msgid ":ref:`clear_current<class_Camera3D_method_clear_current>`\\ (\\ enable_next\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:84
+msgid ":ref:`Projection<class_Projection>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:84
+msgid ":ref:`get_camera_projection<class_Camera3D_method_get_camera_projection>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:86
+#: ../../classes/class_camera3d.rst:94
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:86
+msgid ":ref:`get_camera_rid<class_Camera3D_method_get_camera_rid>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:88
+msgid ":ref:`Transform3D<class_Transform3D>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:88
+msgid ":ref:`get_camera_transform<class_Camera3D_method_get_camera_transform>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:90
+msgid ":ref:`get_cull_mask_value<class_Camera3D_method_get_cull_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:92
+msgid ":ref:`Array<class_Array>`\\[:ref:`Plane<class_Plane>`\\]"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:92
+msgid ":ref:`get_frustum<class_Camera3D_method_get_frustum>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:94
+msgid ":ref:`get_pyramid_shape_rid<class_Camera3D_method_get_pyramid_shape_rid>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:96
+msgid ":ref:`is_position_behind<class_Camera3D_method_is_position_behind>`\\ (\\ world_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:98
+msgid ":ref:`is_position_in_frustum<class_Camera3D_method_is_position_in_frustum>`\\ (\\ world_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:100
+msgid ":ref:`make_current<class_Camera3D_method_make_current>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:102
+#: ../../classes/class_camera3d.rst:104
+#: ../../classes/class_camera3d.rst:106
+#: ../../classes/class_camera3d.rst:108
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:102
+msgid ":ref:`project_local_ray_normal<class_Camera3D_method_project_local_ray_normal>`\\ (\\ screen_point\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:104
+msgid ":ref:`project_position<class_Camera3D_method_project_position>`\\ (\\ screen_point\\: :ref:`Vector2<class_Vector2>`, z_depth\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:106
+msgid ":ref:`project_ray_normal<class_Camera3D_method_project_ray_normal>`\\ (\\ screen_point\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:108
+msgid ":ref:`project_ray_origin<class_Camera3D_method_project_ray_origin>`\\ (\\ screen_point\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:110
+msgid ":ref:`set_cull_mask_value<class_Camera3D_method_set_cull_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:112
+msgid ":ref:`set_frustum<class_Camera3D_method_set_frustum>`\\ (\\ size\\: :ref:`float<class_float>`, offset\\: :ref:`Vector2<class_Vector2>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:114
+msgid ":ref:`set_orthogonal<class_Camera3D_method_set_orthogonal>`\\ (\\ size\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:116
+msgid ":ref:`set_perspective<class_Camera3D_method_set_perspective>`\\ (\\ fov\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:118
+msgid ":ref:`unproject_position<class_Camera3D_method_unproject_position>`\\ (\\ world_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:128
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:134
+msgid "enum **ProjectionType**: :ref:`🔗<enum_Camera3D_ProjectionType>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:140
+msgid ":ref:`ProjectionType<enum_Camera3D_ProjectionType>` **PROJECTION_PERSPECTIVE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:142
+msgid "Perspective projection. Objects on the screen becomes smaller when they are far away."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:148
+msgid ":ref:`ProjectionType<enum_Camera3D_ProjectionType>` **PROJECTION_ORTHOGONAL** = ``1``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:150
+msgid "Orthogonal projection, also known as orthographic projection. Objects remain the same size on the screen no matter how far away they are."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:156
+msgid ":ref:`ProjectionType<enum_Camera3D_ProjectionType>` **PROJECTION_FRUSTUM** = ``2``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:158
+msgid "Frustum projection. This mode allows adjusting :ref:`frustum_offset<class_Camera3D_property_frustum_offset>` to create \"tilted frustum\" effects."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:168
+msgid "enum **KeepAspect**: :ref:`🔗<enum_Camera3D_KeepAspect>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:174
+msgid ":ref:`KeepAspect<enum_Camera3D_KeepAspect>` **KEEP_WIDTH** = ``0``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:176
+msgid "Preserves the horizontal aspect ratio; also known as Vert- scaling. This is usually the best option for projects running in portrait mode, as taller aspect ratios will benefit from a wider vertical FOV."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:182
+msgid ":ref:`KeepAspect<enum_Camera3D_KeepAspect>` **KEEP_HEIGHT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:184
+msgid "Preserves the vertical aspect ratio; also known as Hor+ scaling. This is usually the best option for projects running in landscape mode, as wider aspect ratios will automatically benefit from a wider horizontal FOV."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:194
+msgid "enum **DopplerTracking**: :ref:`🔗<enum_Camera3D_DopplerTracking>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:200
+msgid ":ref:`DopplerTracking<enum_Camera3D_DopplerTracking>` **DOPPLER_TRACKING_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:202
+msgid "Disables `Doppler effect <https://en.wikipedia.org/wiki/Doppler_effect>`__ simulation (default)."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:208
+msgid ":ref:`DopplerTracking<enum_Camera3D_DopplerTracking>` **DOPPLER_TRACKING_IDLE_STEP** = ``1``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:210
+msgid "Simulate `Doppler effect <https://en.wikipedia.org/wiki/Doppler_effect>`__ by tracking positions of objects that are changed in ``_process``. Changes in the relative velocity of this camera compared to those objects affect how audio is perceived (changing the audio's :ref:`AudioStreamPlayer3D.pitch_scale<class_AudioStreamPlayer3D_property_pitch_scale>`)."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:216
+msgid ":ref:`DopplerTracking<enum_Camera3D_DopplerTracking>` **DOPPLER_TRACKING_PHYSICS_STEP** = ``2``"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:218
+msgid "Simulate `Doppler effect <https://en.wikipedia.org/wiki/Doppler_effect>`__ by tracking positions of objects that are changed in ``_physics_process``. Changes in the relative velocity of this camera compared to those objects affect how audio is perceived (changing the audio's :ref:`AudioStreamPlayer3D.pitch_scale<class_AudioStreamPlayer3D_property_pitch_scale>`)."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:227
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:233
+msgid ":ref:`CameraAttributes<class_CameraAttributes>` **attributes** :ref:`🔗<class_Camera3D_property_attributes>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:237
+msgid "|void| **set_attributes**\\ (\\ value\\: :ref:`CameraAttributes<class_CameraAttributes>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:238
+msgid ":ref:`CameraAttributes<class_CameraAttributes>` **get_attributes**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:240
+msgid "The :ref:`CameraAttributes<class_CameraAttributes>` to use for this camera."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:250
+msgid ":ref:`Compositor<class_Compositor>` **compositor** :ref:`🔗<class_Camera3D_property_compositor>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:254
+msgid "|void| **set_compositor**\\ (\\ value\\: :ref:`Compositor<class_Compositor>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:255
+msgid ":ref:`Compositor<class_Compositor>` **get_compositor**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:257
+msgid "The :ref:`Compositor<class_Compositor>` to use for this camera."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:267
+msgid ":ref:`int<class_int>` **cull_mask** = ``1048575`` :ref:`🔗<class_Camera3D_property_cull_mask>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:271
+msgid "|void| **set_cull_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:272
+msgid ":ref:`int<class_int>` **get_cull_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:274
+msgid "The culling mask that describes which :ref:`VisualInstance3D.layers<class_VisualInstance3D_property_layers>` are rendered by this camera. By default, all 20 user-visible layers are rendered."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:276
+msgid "\\ **Note:** Since the :ref:`cull_mask<class_Camera3D_property_cull_mask>` allows for 32 layers to be stored in total, there are an additional 12 layers that are only used internally by the engine and aren't exposed in the editor. Setting :ref:`cull_mask<class_Camera3D_property_cull_mask>` using a script allows you to toggle those reserved layers, which can be useful for editor plugins."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:278
+msgid "To adjust :ref:`cull_mask<class_Camera3D_property_cull_mask>` more easily using a script, use :ref:`get_cull_mask_value()<class_Camera3D_method_get_cull_mask_value>` and :ref:`set_cull_mask_value()<class_Camera3D_method_set_cull_mask_value>`."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:280
+msgid "\\ **Note:** :ref:`VoxelGI<class_VoxelGI>`, SDFGI and :ref:`LightmapGI<class_LightmapGI>` will always take all layers into account to determine what contributes to global illumination. If this is an issue, set :ref:`GeometryInstance3D.gi_mode<class_GeometryInstance3D_property_gi_mode>` to :ref:`GeometryInstance3D.GI_MODE_DISABLED<class_GeometryInstance3D_constant_GI_MODE_DISABLED>` for meshes and :ref:`Light3D.light_bake_mode<class_Light3D_property_light_bake_mode>` to :ref:`Light3D.BAKE_DISABLED<class_Light3D_constant_BAKE_DISABLED>` for lights to exclude them from global illumination."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:290
+msgid ":ref:`bool<class_bool>` **current** = ``false`` :ref:`🔗<class_Camera3D_property_current>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:294
+msgid "|void| **set_current**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:295
+msgid ":ref:`bool<class_bool>` **is_current**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:297
+msgid "If ``true``, the ancestor :ref:`Viewport<class_Viewport>` is currently using this camera."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:299
+msgid "If multiple cameras are in the scene, one will always be made current. For example, if two **Camera3D** nodes are present in the scene and only one is current, setting one camera's :ref:`current<class_Camera3D_property_current>` to ``false`` will cause the other camera to be made current."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:309
+msgid ":ref:`DopplerTracking<enum_Camera3D_DopplerTracking>` **doppler_tracking** = ``0`` :ref:`🔗<class_Camera3D_property_doppler_tracking>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:313
+msgid "|void| **set_doppler_tracking**\\ (\\ value\\: :ref:`DopplerTracking<enum_Camera3D_DopplerTracking>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:314
+msgid ":ref:`DopplerTracking<enum_Camera3D_DopplerTracking>` **get_doppler_tracking**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:316
+msgid "If not :ref:`DOPPLER_TRACKING_DISABLED<class_Camera3D_constant_DOPPLER_TRACKING_DISABLED>`, this camera will simulate the `Doppler effect <https://en.wikipedia.org/wiki/Doppler_effect>`__ for objects changed in particular ``_process`` methods."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:318
+msgid "\\ **Note:** The Doppler effect will only be heard on :ref:`AudioStreamPlayer3D<class_AudioStreamPlayer3D>`\\ s if :ref:`AudioStreamPlayer3D.doppler_tracking<class_AudioStreamPlayer3D_property_doppler_tracking>` is not set to :ref:`AudioStreamPlayer3D.DOPPLER_TRACKING_DISABLED<class_AudioStreamPlayer3D_constant_DOPPLER_TRACKING_DISABLED>`."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:328
+msgid ":ref:`Environment<class_Environment>` **environment** :ref:`🔗<class_Camera3D_property_environment>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:332
+msgid "|void| **set_environment**\\ (\\ value\\: :ref:`Environment<class_Environment>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:333
+msgid ":ref:`Environment<class_Environment>` **get_environment**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:335
+msgid "The :ref:`Environment<class_Environment>` to use for this camera."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:345
+msgid ":ref:`float<class_float>` **far** = ``4000.0`` :ref:`🔗<class_Camera3D_property_far>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:349
+msgid "|void| **set_far**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:350
+msgid ":ref:`float<class_float>` **get_far**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:352
+msgid "The distance to the far culling boundary for this camera relative to its local Z axis. Higher values allow the camera to see further away, while decreasing :ref:`far<class_Camera3D_property_far>` can improve performance if it results in objects being partially or fully culled."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:362
+msgid ":ref:`float<class_float>` **fov** = ``75.0`` :ref:`🔗<class_Camera3D_property_fov>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:366
+msgid "|void| **set_fov**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:367
+msgid ":ref:`float<class_float>` **get_fov**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:369
+msgid "The camera's field of view angle (in degrees). Only applicable in perspective mode. Since :ref:`keep_aspect<class_Camera3D_property_keep_aspect>` locks one axis, :ref:`fov<class_Camera3D_property_fov>` sets the other axis' field of view angle."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:371
+msgid "For reference, the default vertical field of view value (``75.0``) is equivalent to a horizontal FOV of:"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:373
+msgid "~91.31 degrees in a 4:3 viewport"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:375
+msgid "~101.67 degrees in a 16:10 viewport"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:377
+msgid "~107.51 degrees in a 16:9 viewport"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:379
+msgid "~121.63 degrees in a 21:9 viewport"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:389
+msgid ":ref:`Vector2<class_Vector2>` **frustum_offset** = ``Vector2(0, 0)`` :ref:`🔗<class_Camera3D_property_frustum_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:393
+msgid "|void| **set_frustum_offset**\\ (\\ value\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:394
+msgid ":ref:`Vector2<class_Vector2>` **get_frustum_offset**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:396
+msgid "The camera's frustum offset. This can be changed from the default to create \"tilted frustum\" effects such as `Y-shearing <https://zdoom.org/wiki/Y-shearing>`__."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:398
+msgid "\\ **Note:** Only effective if :ref:`projection<class_Camera3D_property_projection>` is :ref:`PROJECTION_FRUSTUM<class_Camera3D_constant_PROJECTION_FRUSTUM>`."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:408
+msgid ":ref:`float<class_float>` **h_offset** = ``0.0`` :ref:`🔗<class_Camera3D_property_h_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:412
+msgid "|void| **set_h_offset**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:413
+msgid ":ref:`float<class_float>` **get_h_offset**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:415
+msgid "The horizontal (X) offset of the camera viewport."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:425
+msgid ":ref:`KeepAspect<enum_Camera3D_KeepAspect>` **keep_aspect** = ``1`` :ref:`🔗<class_Camera3D_property_keep_aspect>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:429
+msgid "|void| **set_keep_aspect_mode**\\ (\\ value\\: :ref:`KeepAspect<enum_Camera3D_KeepAspect>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:430
+msgid ":ref:`KeepAspect<enum_Camera3D_KeepAspect>` **get_keep_aspect_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:432
+msgid "The axis to lock during :ref:`fov<class_Camera3D_property_fov>`/:ref:`size<class_Camera3D_property_size>` adjustments. Can be either :ref:`KEEP_WIDTH<class_Camera3D_constant_KEEP_WIDTH>` or :ref:`KEEP_HEIGHT<class_Camera3D_constant_KEEP_HEIGHT>`."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:442
+msgid ":ref:`float<class_float>` **near** = ``0.05`` :ref:`🔗<class_Camera3D_property_near>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:446
+msgid "|void| **set_near**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:447
+msgid ":ref:`float<class_float>` **get_near**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:449
+msgid "The distance to the near culling boundary for this camera relative to its local Z axis. Lower values allow the camera to see objects more up close to its origin, at the cost of lower precision across the *entire* range. Values lower than the default can lead to increased Z-fighting."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:459
+msgid ":ref:`ProjectionType<enum_Camera3D_ProjectionType>` **projection** = ``0`` :ref:`🔗<class_Camera3D_property_projection>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:463
+msgid "|void| **set_projection**\\ (\\ value\\: :ref:`ProjectionType<enum_Camera3D_ProjectionType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:464
+msgid ":ref:`ProjectionType<enum_Camera3D_ProjectionType>` **get_projection**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:466
+msgid "The camera's projection mode. In :ref:`PROJECTION_PERSPECTIVE<class_Camera3D_constant_PROJECTION_PERSPECTIVE>` mode, objects' Z distance from the camera's local space scales their perceived size."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:476
+msgid ":ref:`float<class_float>` **size** = ``1.0`` :ref:`🔗<class_Camera3D_property_size>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:480
+msgid "|void| **set_size**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:481
+msgid ":ref:`float<class_float>` **get_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:483
+msgid "The camera's size in meters measured as the diameter of the width or height, depending on :ref:`keep_aspect<class_Camera3D_property_keep_aspect>`. Only applicable in orthogonal and frustum modes."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:493
+msgid ":ref:`float<class_float>` **v_offset** = ``0.0`` :ref:`🔗<class_Camera3D_property_v_offset>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:497
+msgid "|void| **set_v_offset**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:498
+msgid ":ref:`float<class_float>` **get_v_offset**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:500
+msgid "The vertical (Y) offset of the camera viewport."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:509
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:515
+msgid "|void| **clear_current**\\ (\\ enable_next\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_Camera3D_method_clear_current>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:517
+msgid "If this is the current camera, remove it from being current. If ``enable_next`` is ``true``, request to make the next camera current, if any."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:527
+msgid ":ref:`Projection<class_Projection>` **get_camera_projection**\\ (\\ ) |const| :ref:`🔗<class_Camera3D_method_get_camera_projection>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:529
+msgid "Returns the projection matrix that this camera uses to render to its associated viewport. The camera must be part of the scene tree to function."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:539
+msgid ":ref:`RID<class_RID>` **get_camera_rid**\\ (\\ ) |const| :ref:`🔗<class_Camera3D_method_get_camera_rid>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:541
+msgid "Returns the camera's RID from the :ref:`RenderingServer<class_RenderingServer>`."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:551
+msgid ":ref:`Transform3D<class_Transform3D>` **get_camera_transform**\\ (\\ ) |const| :ref:`🔗<class_Camera3D_method_get_camera_transform>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:553
+msgid "Returns the transform of the camera plus the vertical (:ref:`v_offset<class_Camera3D_property_v_offset>`) and horizontal (:ref:`h_offset<class_Camera3D_property_h_offset>`) offsets; and any other adjustments made to the position and orientation of the camera by subclassed cameras such as :ref:`XRCamera3D<class_XRCamera3D>`."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:563
+msgid ":ref:`bool<class_bool>` **get_cull_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Camera3D_method_get_cull_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:565
+msgid "Returns whether or not the specified layer of the :ref:`cull_mask<class_Camera3D_property_cull_mask>` is enabled, given a ``layer_number`` between 1 and 20."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:575
+msgid ":ref:`Array<class_Array>`\\[:ref:`Plane<class_Plane>`\\] **get_frustum**\\ (\\ ) |const| :ref:`🔗<class_Camera3D_method_get_frustum>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:577
+msgid "Returns the camera's frustum planes in world space units as an array of :ref:`Plane<class_Plane>`\\ s in the following order: near, far, left, top, right, bottom. Not to be confused with :ref:`frustum_offset<class_Camera3D_property_frustum_offset>`."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:587
+msgid ":ref:`RID<class_RID>` **get_pyramid_shape_rid**\\ (\\ ) :ref:`🔗<class_Camera3D_method_get_pyramid_shape_rid>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:589
+msgid "Returns the RID of a pyramid shape encompassing the camera's view frustum, ignoring the camera's near plane. The tip of the pyramid represents the position of the camera."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:599
+msgid ":ref:`bool<class_bool>` **is_position_behind**\\ (\\ world_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_Camera3D_method_is_position_behind>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:601
+msgid "Returns ``true`` if the given position is behind the camera (the blue part of the linked diagram). `See this diagram <https://raw.githubusercontent.com/godotengine/godot-docs/master/img/camera3d_position_frustum.png>`__ for an overview of position query methods."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:603
+msgid "\\ **Note:** A position which returns ``false`` may still be outside the camera's field of view."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:613
+msgid ":ref:`bool<class_bool>` **is_position_in_frustum**\\ (\\ world_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_Camera3D_method_is_position_in_frustum>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:615
+msgid "Returns ``true`` if the given position is inside the camera's frustum (the green part of the linked diagram). `See this diagram <https://raw.githubusercontent.com/godotengine/godot-docs/master/img/camera3d_position_frustum.png>`__ for an overview of position query methods."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:625
+msgid "|void| **make_current**\\ (\\ ) :ref:`🔗<class_Camera3D_method_make_current>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:627
+msgid "Makes this camera the current camera for the :ref:`Viewport<class_Viewport>` (see class description). If the camera node is outside the scene tree, it will attempt to become current once it's added."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:637
+msgid ":ref:`Vector3<class_Vector3>` **project_local_ray_normal**\\ (\\ screen_point\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_Camera3D_method_project_local_ray_normal>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:639
+msgid "Returns a normal vector from the screen point location directed along the camera. Orthogonal cameras are normalized. Perspective cameras account for perspective, screen width/height, etc."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:649
+msgid ":ref:`Vector3<class_Vector3>` **project_position**\\ (\\ screen_point\\: :ref:`Vector2<class_Vector2>`, z_depth\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Camera3D_method_project_position>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:651
+msgid "Returns the 3D point in world space that maps to the given 2D coordinate in the :ref:`Viewport<class_Viewport>` rectangle on a plane that is the given ``z_depth`` distance into the scene away from the camera."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:661
+msgid ":ref:`Vector3<class_Vector3>` **project_ray_normal**\\ (\\ screen_point\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_Camera3D_method_project_ray_normal>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:663
+msgid "Returns a normal vector in world space, that is the result of projecting a point on the :ref:`Viewport<class_Viewport>` rectangle by the inverse camera projection. This is useful for casting rays in the form of (origin, normal) for object intersection or picking."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:673
+msgid ":ref:`Vector3<class_Vector3>` **project_ray_origin**\\ (\\ screen_point\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_Camera3D_method_project_ray_origin>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:675
+msgid "Returns a 3D position in world space, that is the result of projecting a point on the :ref:`Viewport<class_Viewport>` rectangle by the inverse camera projection. This is useful for casting rays in the form of (origin, normal) for object intersection or picking."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:685
+msgid "|void| **set_cull_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Camera3D_method_set_cull_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:687
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`cull_mask<class_Camera3D_property_cull_mask>`, given a ``layer_number`` between 1 and 20."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:697
+msgid "|void| **set_frustum**\\ (\\ size\\: :ref:`float<class_float>`, offset\\: :ref:`Vector2<class_Vector2>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Camera3D_method_set_frustum>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:699
+msgid "Sets the camera projection to frustum mode (see :ref:`PROJECTION_FRUSTUM<class_Camera3D_constant_PROJECTION_FRUSTUM>`), by specifying a ``size``, an ``offset``, and the ``z_near`` and ``z_far`` clip planes in world space units. The ``size`` parameter represents the size of the near plane, either its width or height depending on the value of :ref:`keep_aspect<class_Camera3D_property_keep_aspect>`. See also :ref:`frustum_offset<class_Camera3D_property_frustum_offset>`."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:709
+msgid "|void| **set_orthogonal**\\ (\\ size\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Camera3D_method_set_orthogonal>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:711
+msgid "Sets the camera projection to orthogonal mode (see :ref:`PROJECTION_ORTHOGONAL<class_Camera3D_constant_PROJECTION_ORTHOGONAL>`), by specifying a ``size``, and the ``z_near`` and ``z_far`` clip planes in world space units."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:713
+msgid "As a hint, 3D games that look 2D often use this projection, with ``size`` specified in pixels."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:723
+msgid "|void| **set_perspective**\\ (\\ fov\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Camera3D_method_set_perspective>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:725
+msgid "Sets the camera projection to perspective mode (see :ref:`PROJECTION_PERSPECTIVE<class_Camera3D_constant_PROJECTION_PERSPECTIVE>`), by specifying a ``fov`` (field of view) angle in degrees, and the ``z_near`` and ``z_far`` clip planes in world space units."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:735
+msgid ":ref:`Vector2<class_Vector2>` **unproject_position**\\ (\\ world_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_Camera3D_method_unproject_position>`"
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:737
+msgid "Returns the 2D coordinate in the :ref:`Viewport<class_Viewport>` rectangle that maps to the given 3D point in world space."
+msgstr ""
+
+#: ../../classes/class_camera3d.rst:739
+msgid "\\ **Note:** When using this to position GUI elements over a 3D viewport, use :ref:`is_position_behind()<class_Camera3D_method_is_position_behind>` to prevent them from appearing if the 3D point is behind the camera:"
+msgstr ""

@@ -1,0 +1,109 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:4
+msgid "Navigation debug tools"
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:8
+msgid "The debug tools, properties and functions are only available in Godot debug builds. Do not use any of them in code that will be part of a release build."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:12
+msgid "Enabling navigation debug"
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:14
+msgid "The navigation debug visualizations are enabled by default inside the editor. To visualize navigation meshes and connections at runtime too, enable the option **Visible Navigation** in the editor **Debug** menu."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:19
+msgid "In Godot debug builds the navigation debug can also be toggled through the NavigationServer singletons from scripts."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:32
+msgid "Debug visualizations are currently based on Nodes in the SceneTree. If the :ref:`NavigationServer2D<class_NavigationServer2D>` or :ref:`NavigationServer3D<class_NavigationServer3D>` APIs are used exclusively then changes will not be reflected by the debug navigation tools."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:36
+msgid "Navigation debug settings"
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:38
+msgid "The appearance of navigation debug can be changed in the ProjectSettings under ``debug/shapes/navigation``. Certain debug features can also be enabled or disabled at will but may require a scene restart to take effect."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:44
+msgid "Debug navigation mesh polygons"
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:46
+msgid "If ``enable_edge_lines`` is enabled, the edges of navigation mesh polygons will be highlighted. If ``enable_edge_lines_xray`` is also enabled, the edges of navigation meshes will be visible through geometry."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:49
+msgid "If ``enable_geometry_face_random_color`` is enabled, the color of each navigation mesh face will be mixed with a random color that is itself mixed with the color specified in ``geometry_face_color``."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:54
+msgid "Debug edge connections"
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:56
+msgid "When two navigation meshes are connected within ``edge_connection_margin`` distance, the connection is overlaid. The color of the overlay is controlled by ``edge_connection_color``. The connections can be made visible through geometry with ``enable_edge_connections_xray``."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:66
+msgid "Edge connections are only visible when the NavigationServer is active."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:69
+msgid "Debug performance"
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:71
+msgid "To measure NavigationServer performance a dedicated monitor exists that can be found within the Editor Debugger under *Debugger->Monitors->Navigation Process*."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:75
+msgid "Navigation Process shows how long the NavigationServer spends updating its internals this update frame in milliseconds. Navigation Process works similar to Process for visual frame rendering and Physics Process for collision and fixed updates."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:78
+msgid "Navigation Process accounts for all updates to **navigation maps**, **navigation regions** and **navigation agents** as well as all the **avoidance calculations** for the update frame."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:82
+msgid "Navigation Process does NOT include pathfinding performance cause pathfinding operates on the navigation map data independently from the server process update."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:84
+msgid "Navigation Process should be in general kept as low and as stable as possible for runtime performance to avoid frame rate issues. Note that since the NavigationServer process update happens in the middle of the physics update an increase in Navigation Process will automatically increase Physics Process by the same amount."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:87
+msgid "Navigation also provides more detailed statistics about the current navigation related objects and navigation map composition on the NavigationServer."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:91
+msgid "Navigation statistics shown here can not be judged as good or bad for performance as it depends entirely on the project what can be considered as reasonable or horribly excessive."
+msgstr ""
+
+#: ../../tutorials/navigation/navigation_debug_tools.rst:93
+msgid "Navigation statistics help with identifying performance bottlenecks that are less obvious because the source might not always have a visible representation. E.g. pathfinding performance issues created by overly detailed navigation meshes with thousand of edges / polygons or problems caused by procedural navigation gone wrong."
+msgstr ""

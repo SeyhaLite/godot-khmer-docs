@@ -1,0 +1,367 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_multiplayersynchronizer.rst:-1
+msgid "network"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:14
+msgid "MultiplayerSynchronizer"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:16
+msgid "**Inherits:** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:18
+msgid "Synchronizes properties from the multiplayer authority to the remote peers."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:23
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:25
+msgid "By default, **MultiplayerSynchronizer** synchronizes configured properties to all peers."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:27
+msgid "Visibility can be handled directly with :ref:`set_visibility_for()<class_MultiplayerSynchronizer_method_set_visibility_for>` or as-needed with :ref:`add_visibility_filter()<class_MultiplayerSynchronizer_method_add_visibility_filter>` and :ref:`update_visibility()<class_MultiplayerSynchronizer_method_update_visibility>`."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:29
+msgid "\\ :ref:`MultiplayerSpawner<class_MultiplayerSpawner>`\\ s will handle nodes according to visibility of synchronizers as long as the node at :ref:`root_path<class_MultiplayerSynchronizer_property_root_path>` was spawned by one."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:31
+msgid "Internally, **MultiplayerSynchronizer** uses :ref:`MultiplayerAPI.object_configuration_add()<class_MultiplayerAPI_method_object_configuration_add>` to notify synchronization start passing the :ref:`Node<class_Node>` at :ref:`root_path<class_MultiplayerSynchronizer_property_root_path>` as the ``object`` and itself as the ``configuration``, and uses :ref:`MultiplayerAPI.object_configuration_remove()<class_MultiplayerAPI_method_object_configuration_remove>` to notify synchronization end in a similar way."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:33
+msgid "\\ **Note:** Synchronization is not supported for :ref:`Object<class_Object>` type properties, like :ref:`Resource<class_Resource>`. Properties that are unique to each peer, like the instance IDs of :ref:`Object<class_Object>`\\ s (see :ref:`Object.get_instance_id()<class_Object_method_get_instance_id>`) or :ref:`RID<class_RID>`\\ s, will also not work in synchronization."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:38
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:44
+#: ../../classes/class_multiplayersynchronizer.rst:50
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:44
+msgid ":ref:`delta_interval<class_MultiplayerSynchronizer_property_delta_interval>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:44
+#: ../../classes/class_multiplayersynchronizer.rst:50
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:46
+#: ../../classes/class_multiplayersynchronizer.rst:68
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:46
+msgid ":ref:`public_visibility<class_MultiplayerSynchronizer_property_public_visibility>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:46
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:48
+msgid ":ref:`SceneReplicationConfig<class_SceneReplicationConfig>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:48
+msgid ":ref:`replication_config<class_MultiplayerSynchronizer_property_replication_config>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:50
+msgid ":ref:`replication_interval<class_MultiplayerSynchronizer_property_replication_interval>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:52
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:52
+msgid ":ref:`root_path<class_MultiplayerSynchronizer_property_root_path>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:52
+msgid "``NodePath(\"..\")``"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:54
+msgid ":ref:`VisibilityUpdateMode<enum_MultiplayerSynchronizer_VisibilityUpdateMode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:54
+msgid ":ref:`visibility_update_mode<class_MultiplayerSynchronizer_property_visibility_update_mode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:54
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:60
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:66
+#: ../../classes/class_multiplayersynchronizer.rst:70
+#: ../../classes/class_multiplayersynchronizer.rst:72
+#: ../../classes/class_multiplayersynchronizer.rst:74
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:66
+msgid ":ref:`add_visibility_filter<class_MultiplayerSynchronizer_method_add_visibility_filter>`\\ (\\ filter\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:68
+msgid ":ref:`get_visibility_for<class_MultiplayerSynchronizer_method_get_visibility_for>`\\ (\\ peer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:70
+msgid ":ref:`remove_visibility_filter<class_MultiplayerSynchronizer_method_remove_visibility_filter>`\\ (\\ filter\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:72
+msgid ":ref:`set_visibility_for<class_MultiplayerSynchronizer_method_set_visibility_for>`\\ (\\ peer\\: :ref:`int<class_int>`, visible\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:74
+msgid ":ref:`update_visibility<class_MultiplayerSynchronizer_method_update_visibility>`\\ (\\ for_peer\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:84
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:90
+msgid "**delta_synchronized**\\ (\\ ) :ref:`🔗<class_MultiplayerSynchronizer_signal_delta_synchronized>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:92
+msgid "Emitted when a new delta synchronization state is received by this synchronizer after the properties have been updated."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:102
+msgid "**synchronized**\\ (\\ ) :ref:`🔗<class_MultiplayerSynchronizer_signal_synchronized>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:104
+msgid "Emitted when a new synchronization state is received by this synchronizer after the properties have been updated."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:114
+msgid "**visibility_changed**\\ (\\ for_peer\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_MultiplayerSynchronizer_signal_visibility_changed>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:116
+msgid "Emitted when visibility of ``for_peer`` is updated. See :ref:`update_visibility()<class_MultiplayerSynchronizer_method_update_visibility>`."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:125
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:131
+msgid "enum **VisibilityUpdateMode**: :ref:`🔗<enum_MultiplayerSynchronizer_VisibilityUpdateMode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:137
+msgid ":ref:`VisibilityUpdateMode<enum_MultiplayerSynchronizer_VisibilityUpdateMode>` **VISIBILITY_PROCESS_IDLE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:139
+msgid "Visibility filters are updated during process frames (see :ref:`Node.NOTIFICATION_INTERNAL_PROCESS<class_Node_constant_NOTIFICATION_INTERNAL_PROCESS>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:145
+msgid ":ref:`VisibilityUpdateMode<enum_MultiplayerSynchronizer_VisibilityUpdateMode>` **VISIBILITY_PROCESS_PHYSICS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:147
+msgid "Visibility filters are updated during physics frames (see :ref:`Node.NOTIFICATION_INTERNAL_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_INTERNAL_PHYSICS_PROCESS>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:153
+msgid ":ref:`VisibilityUpdateMode<enum_MultiplayerSynchronizer_VisibilityUpdateMode>` **VISIBILITY_PROCESS_NONE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:155
+msgid "Visibility filters are not updated automatically, and must be updated manually by calling :ref:`update_visibility()<class_MultiplayerSynchronizer_method_update_visibility>`."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:164
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:170
+msgid ":ref:`float<class_float>` **delta_interval** = ``0.0`` :ref:`🔗<class_MultiplayerSynchronizer_property_delta_interval>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:174
+msgid "|void| **set_delta_interval**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:175
+msgid ":ref:`float<class_float>` **get_delta_interval**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:177
+msgid "Time interval between delta synchronizations. Used when the replication is set to :ref:`SceneReplicationConfig.REPLICATION_MODE_ON_CHANGE<class_SceneReplicationConfig_constant_REPLICATION_MODE_ON_CHANGE>`. If set to ``0.0`` (the default), delta synchronizations happen every network process frame."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:187
+msgid ":ref:`bool<class_bool>` **public_visibility** = ``true`` :ref:`🔗<class_MultiplayerSynchronizer_property_public_visibility>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:191
+msgid "|void| **set_visibility_public**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:192
+msgid ":ref:`bool<class_bool>` **is_visibility_public**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:194
+msgid "Whether synchronization should be visible to all peers by default. See :ref:`set_visibility_for()<class_MultiplayerSynchronizer_method_set_visibility_for>` and :ref:`add_visibility_filter()<class_MultiplayerSynchronizer_method_add_visibility_filter>` for ways of configuring fine-grained visibility options."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:204
+msgid ":ref:`SceneReplicationConfig<class_SceneReplicationConfig>` **replication_config** :ref:`🔗<class_MultiplayerSynchronizer_property_replication_config>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:208
+msgid "|void| **set_replication_config**\\ (\\ value\\: :ref:`SceneReplicationConfig<class_SceneReplicationConfig>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:209
+msgid ":ref:`SceneReplicationConfig<class_SceneReplicationConfig>` **get_replication_config**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:211
+msgid "Resource containing which properties to synchronize."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:221
+msgid ":ref:`float<class_float>` **replication_interval** = ``0.0`` :ref:`🔗<class_MultiplayerSynchronizer_property_replication_interval>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:225
+msgid "|void| **set_replication_interval**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:226
+msgid ":ref:`float<class_float>` **get_replication_interval**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:228
+msgid "Time interval between synchronizations. Used when the replication is set to :ref:`SceneReplicationConfig.REPLICATION_MODE_ALWAYS<class_SceneReplicationConfig_constant_REPLICATION_MODE_ALWAYS>`. If set to ``0.0`` (the default), synchronizations happen every network process frame."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:238
+msgid ":ref:`NodePath<class_NodePath>` **root_path** = ``NodePath(\"..\")`` :ref:`🔗<class_MultiplayerSynchronizer_property_root_path>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:242
+msgid "|void| **set_root_path**\\ (\\ value\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:243
+msgid ":ref:`NodePath<class_NodePath>` **get_root_path**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:245
+msgid "Node path that replicated properties are relative to."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:247
+msgid "If :ref:`root_path<class_MultiplayerSynchronizer_property_root_path>` was spawned by a :ref:`MultiplayerSpawner<class_MultiplayerSpawner>`, the node will be also be spawned and despawned based on this synchronizer visibility options."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:257
+msgid ":ref:`VisibilityUpdateMode<enum_MultiplayerSynchronizer_VisibilityUpdateMode>` **visibility_update_mode** = ``0`` :ref:`🔗<class_MultiplayerSynchronizer_property_visibility_update_mode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:261
+msgid "|void| **set_visibility_update_mode**\\ (\\ value\\: :ref:`VisibilityUpdateMode<enum_MultiplayerSynchronizer_VisibilityUpdateMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:262
+msgid ":ref:`VisibilityUpdateMode<enum_MultiplayerSynchronizer_VisibilityUpdateMode>` **get_visibility_update_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:264
+msgid "Specifies when visibility filters are updated."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:273
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:279
+msgid "|void| **add_visibility_filter**\\ (\\ filter\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_MultiplayerSynchronizer_method_add_visibility_filter>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:281
+msgid "Adds a peer visibility filter for this synchronizer."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:283
+msgid "\\ ``filter`` should take a peer ID :ref:`int<class_int>` and return a :ref:`bool<class_bool>`."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:293
+msgid ":ref:`bool<class_bool>` **get_visibility_for**\\ (\\ peer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_MultiplayerSynchronizer_method_get_visibility_for>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:295
+msgid "Queries the current visibility for peer ``peer``."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:305
+msgid "|void| **remove_visibility_filter**\\ (\\ filter\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_MultiplayerSynchronizer_method_remove_visibility_filter>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:307
+msgid "Removes a peer visibility filter from this synchronizer."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:317
+msgid "|void| **set_visibility_for**\\ (\\ peer\\: :ref:`int<class_int>`, visible\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_MultiplayerSynchronizer_method_set_visibility_for>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:319
+msgid "Sets the visibility of ``peer`` to ``visible``. If ``peer`` is ``0``, the value of :ref:`public_visibility<class_MultiplayerSynchronizer_property_public_visibility>` will be updated instead."
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:329
+msgid "|void| **update_visibility**\\ (\\ for_peer\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_MultiplayerSynchronizer_method_update_visibility>`"
+msgstr ""
+
+#: ../../classes/class_multiplayersynchronizer.rst:331
+msgid "Updates the visibility of ``for_peer`` according to visibility filters. If ``for_peer`` is ``0`` (the default), all peers' visibilties are updated."
+msgstr ""

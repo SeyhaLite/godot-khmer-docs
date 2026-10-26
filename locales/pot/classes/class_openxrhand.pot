@@ -1,0 +1,305 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_openxrhand.rst:11
+msgid "OpenXRHand"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:13
+msgid "**Deprecated:** Use :ref:`XRHandModifier3D<class_XRHandModifier3D>` instead."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:15
+msgid "**Inherits:** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:17
+msgid "Node supporting hand and finger tracking in OpenXR."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:24
+msgid "This node enables OpenXR's hand tracking functionality. The node should be a child node of an :ref:`XROrigin3D<class_XROrigin3D>` node, tracking will update its position to the player's tracked hand Palm joint location (the center of the middle finger's metacarpal bone). This node also updates the skeleton of a properly skinned hand or avatar model."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:26
+msgid "If the skeleton is a hand (one of the hand bones is the root node of the skeleton), then the skeleton will be placed relative to the hand palm location and the hand mesh and skeleton should be children of the OpenXRHand node."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:28
+msgid "If the hand bones are part of a full skeleton, then the root of the hand will keep its location with the assumption that IK is used to position the hand and arm."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:30
+msgid "By default the skeleton hand bones are repositioned to match the size of the tracked hand. To preserve the modeled bone sizes change :ref:`bone_update<class_OpenXRHand_property_bone_update>` to apply rotation only."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:35
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:41
+msgid ":ref:`BoneUpdate<enum_OpenXRHand_BoneUpdate>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:41
+msgid ":ref:`bone_update<class_OpenXRHand_property_bone_update>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:41
+#: ../../classes/class_openxrhand.rst:43
+#: ../../classes/class_openxrhand.rst:47
+#: ../../classes/class_openxrhand.rst:49
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:43
+msgid ":ref:`Hands<enum_OpenXRHand_Hands>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:43
+msgid ":ref:`hand<class_OpenXRHand_property_hand>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:45
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:45
+msgid ":ref:`hand_skeleton<class_OpenXRHand_property_hand_skeleton>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:45
+msgid "``NodePath(\"\")``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:47
+msgid ":ref:`MotionRange<enum_OpenXRHand_MotionRange>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:47
+msgid ":ref:`motion_range<class_OpenXRHand_property_motion_range>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:49
+msgid ":ref:`SkeletonRig<enum_OpenXRHand_SkeletonRig>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:49
+msgid ":ref:`skeleton_rig<class_OpenXRHand_property_skeleton_rig>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:59
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:65
+msgid "enum **Hands**: :ref:`🔗<enum_OpenXRHand_Hands>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:71
+msgid ":ref:`Hands<enum_OpenXRHand_Hands>` **HAND_LEFT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:73
+msgid "Tracking the player's left hand."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:79
+msgid ":ref:`Hands<enum_OpenXRHand_Hands>` **HAND_RIGHT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:81
+msgid "Tracking the player's right hand."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:87
+msgid ":ref:`Hands<enum_OpenXRHand_Hands>` **HAND_MAX** = ``2``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:89
+#: ../../classes/class_openxrhand.rst:157
+msgid "Maximum supported hands."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:99
+msgid "enum **MotionRange**: :ref:`🔗<enum_OpenXRHand_MotionRange>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:105
+msgid ":ref:`MotionRange<enum_OpenXRHand_MotionRange>` **MOTION_RANGE_UNOBSTRUCTED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:107
+msgid "When player grips, hand skeleton will form a full fist."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:113
+msgid ":ref:`MotionRange<enum_OpenXRHand_MotionRange>` **MOTION_RANGE_CONFORM_TO_CONTROLLER** = ``1``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:115
+msgid "When player grips, hand skeleton conforms to the controller the player is holding."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:121
+msgid ":ref:`MotionRange<enum_OpenXRHand_MotionRange>` **MOTION_RANGE_MAX** = ``2``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:123
+msgid "Maximum supported motion ranges."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:133
+msgid "enum **SkeletonRig**: :ref:`🔗<enum_OpenXRHand_SkeletonRig>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:139
+msgid ":ref:`SkeletonRig<enum_OpenXRHand_SkeletonRig>` **SKELETON_RIG_OPENXR** = ``0``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:141
+msgid "An OpenXR compliant skeleton."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:147
+msgid ":ref:`SkeletonRig<enum_OpenXRHand_SkeletonRig>` **SKELETON_RIG_HUMANOID** = ``1``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:149
+msgid "A :ref:`SkeletonProfileHumanoid<class_SkeletonProfileHumanoid>` compliant skeleton."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:155
+msgid ":ref:`SkeletonRig<enum_OpenXRHand_SkeletonRig>` **SKELETON_RIG_MAX** = ``2``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:167
+msgid "enum **BoneUpdate**: :ref:`🔗<enum_OpenXRHand_BoneUpdate>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:173
+msgid ":ref:`BoneUpdate<enum_OpenXRHand_BoneUpdate>` **BONE_UPDATE_FULL** = ``0``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:175
+msgid "The skeletons bones are fully updated (both position and rotation) to match the tracked bones."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:181
+msgid ":ref:`BoneUpdate<enum_OpenXRHand_BoneUpdate>` **BONE_UPDATE_ROTATION_ONLY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:183
+msgid "The skeletons bones are only rotated to align with the tracked bones, preserving bone length."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:189
+msgid ":ref:`BoneUpdate<enum_OpenXRHand_BoneUpdate>` **BONE_UPDATE_MAX** = ``2``"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:191
+msgid "Maximum supported bone update mode."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:200
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:206
+msgid ":ref:`BoneUpdate<enum_OpenXRHand_BoneUpdate>` **bone_update** = ``0`` :ref:`🔗<class_OpenXRHand_property_bone_update>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:210
+msgid "|void| **set_bone_update**\\ (\\ value\\: :ref:`BoneUpdate<enum_OpenXRHand_BoneUpdate>`\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:211
+msgid ":ref:`BoneUpdate<enum_OpenXRHand_BoneUpdate>` **get_bone_update**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:213
+msgid "Specify the type of updates to perform on the bone."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:223
+msgid ":ref:`Hands<enum_OpenXRHand_Hands>` **hand** = ``0`` :ref:`🔗<class_OpenXRHand_property_hand>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:227
+msgid "|void| **set_hand**\\ (\\ value\\: :ref:`Hands<enum_OpenXRHand_Hands>`\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:228
+msgid ":ref:`Hands<enum_OpenXRHand_Hands>` **get_hand**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:230
+msgid "Specifies whether this node tracks the left or right hand of the player."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:240
+msgid ":ref:`NodePath<class_NodePath>` **hand_skeleton** = ``NodePath(\"\")`` :ref:`🔗<class_OpenXRHand_property_hand_skeleton>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:244
+msgid "|void| **set_hand_skeleton**\\ (\\ value\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:245
+msgid ":ref:`NodePath<class_NodePath>` **get_hand_skeleton**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:247
+msgid "Set a :ref:`Skeleton3D<class_Skeleton3D>` node for which the pose positions will be updated."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:257
+msgid ":ref:`MotionRange<enum_OpenXRHand_MotionRange>` **motion_range** = ``0`` :ref:`🔗<class_OpenXRHand_property_motion_range>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:261
+msgid "|void| **set_motion_range**\\ (\\ value\\: :ref:`MotionRange<enum_OpenXRHand_MotionRange>`\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:262
+msgid ":ref:`MotionRange<enum_OpenXRHand_MotionRange>` **get_motion_range**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:264
+msgid "Set the motion range (if supported) limiting the hand motion."
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:274
+msgid ":ref:`SkeletonRig<enum_OpenXRHand_SkeletonRig>` **skeleton_rig** = ``0`` :ref:`🔗<class_OpenXRHand_property_skeleton_rig>`"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:278
+msgid "|void| **set_skeleton_rig**\\ (\\ value\\: :ref:`SkeletonRig<enum_OpenXRHand_SkeletonRig>`\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:279
+msgid ":ref:`SkeletonRig<enum_OpenXRHand_SkeletonRig>` **get_skeleton_rig**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrhand.rst:281
+msgid "Set the type of skeleton rig the :ref:`hand_skeleton<class_OpenXRHand_property_hand_skeleton>` is compliant with."
+msgstr ""

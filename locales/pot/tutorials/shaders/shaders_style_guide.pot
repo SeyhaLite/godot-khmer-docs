@@ -1,0 +1,289 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:4
+msgid "Shaders style guide"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:6
+msgid "This style guide lists conventions to write elegant shaders. The goal is to encourage writing clean, readable code and promote consistency across projects, discussions, and tutorials. Hopefully, this will also support the development of auto-formatting tools."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:11
+msgid "Since the Godot shader language is close to C-style languages and GLSL, this guide is inspired by Godot's own GLSL formatting. You can view examples of GLSL files in Godot's source code `here <https://github.com/godotengine/godot/blob/master/drivers/gles3/shaders/>`__."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:16
+msgid "Style guides aren't meant as hard rulebooks. At times, you may not be able to apply some of the guidelines below. When that happens, use your best judgment, and ask fellow developers for insights."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:20
+msgid "In general, keeping your code consistent in your projects and within your team is more important than following this guide to a tee."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:23
+msgid "Godot's built-in shader editor uses a lot of these conventions by default. Let it help you."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:26
+msgid "Here is a complete shader example based on these guidelines:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:51
+msgid "Formatting"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:54
+msgid "Encoding and special characters"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:56
+msgid "Use line feed (**LF**) characters to break lines, not CRLF or CR. *(editor default)*"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:57
+msgid "Use one line feed character at the end of each file. *(editor default)*"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:58
+msgid "Use **UTF-8** encoding without a `byte order mark <https://en.wikipedia.org/wiki/Byte_order_mark>`_. *(editor default)*"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:59
+msgid "Use **Tabs** instead of spaces for indentation. *(editor default)*"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:62
+msgid "Indentation"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:64
+msgid "Each indent level should be one tab greater than the block containing it."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:66
+#: ../../tutorials/shaders/shaders_style_guide.rst:85
+#: ../../tutorials/shaders/shaders_style_guide.rst:112
+#: ../../tutorials/shaders/shaders_style_guide.rst:163
+#: ../../tutorials/shaders/shaders_style_guide.rst:195
+#: ../../tutorials/shaders/shaders_style_guide.rst:247
+#: ../../tutorials/shaders/shaders_style_guide.rst:277
+#: ../../tutorials/shaders/shaders_style_guide.rst:301
+#: ../../tutorials/shaders/shaders_style_guide.rst:352
+msgid "**Good**:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:74
+#: ../../tutorials/shaders/shaders_style_guide.rst:93
+#: ../../tutorials/shaders/shaders_style_guide.rst:122
+#: ../../tutorials/shaders/shaders_style_guide.rst:172
+#: ../../tutorials/shaders/shaders_style_guide.rst:202
+#: ../../tutorials/shaders/shaders_style_guide.rst:255
+#: ../../tutorials/shaders/shaders_style_guide.rst:285
+#: ../../tutorials/shaders/shaders_style_guide.rst:307
+#: ../../tutorials/shaders/shaders_style_guide.rst:366
+msgid "**Bad**:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:82
+msgid "Use 2 indent levels to distinguish continuation lines from regular code blocks."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:103
+msgid "Line breaks and blank lines"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:105
+msgid "For a general indentation rule, follow `the \"1TBS Style\" <https://en.wikipedia.org/wiki/Indentation_style#Variant:_1TBS_(OTBS)>`_ which recommends placing the brace associated with a control statement on the same line. Always use braces for statements, even if they only span one line. This makes them easier to refactor and avoids mistakes when adding more lines to an ``if`` statement or similar."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:133
+msgid "Blank lines"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:135
+msgid "Surround function definitions with one (and only one) blank line:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:147
+msgid "Use one (and only one) blank line inside functions to separate logical sections."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:150
+msgid "Line length"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:152
+msgid "Keep individual lines of code under 100 characters."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:154
+msgid "If you can, try to keep lines under 80 characters. This helps to read the code on small displays and with two shaders opened side-by-side in an external text editor. For example, when looking at a differential revision."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:159
+msgid "One statement per line"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:161
+msgid "Never combine multiple statements on a single line."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:180
+msgid "The only exception to that rule is the ternary operator:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:190
+msgid "Comment spacing"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:192
+msgid "Regular comments should start with a space, but not code that you comment out. This helps differentiate text comments from disabled code."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:209
+msgid "Don't use multiline comment syntax if your comment can fit on a single line:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:217
+msgid "In the shader editor, to make the selected code a comment (or uncomment it), press :kbd:`Ctrl + K`. This feature adds or removes ``//`` at the start of the selected lines."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:222
+msgid "Documentation comments"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:224
+msgid "Use the following format for documentation comments above uniforms, with **two** leading asterisks (``/**``) and follow-up asterisks on every line:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:237
+msgid "These comments will appear when hovering a property in the inspector. If you don't wish the comment to be visible in the inspector, use the standard comment syntax instead (``// ...`` or ``/* ... */`` with only one leading asterisk)."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:242
+msgid "Whitespace"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:244
+msgid "Always use one space around operators and after commas. Also, avoid extraneous spaces in function calls."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:263
+msgid "Don't use spaces to align expressions vertically:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:271
+msgid "Floating-point numbers"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:273
+msgid "Always specify at least one digit for both the integer and fractional part. This makes it easier to distinguish floating-point numbers from integers, as well as distinguishing numbers greater than 1 from those lower than 1."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:294
+msgid "Accessing vector members"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:296
+msgid "Use ``r``, ``g``, ``b``, and ``a`` when accessing a vector's members if it contains a color. If the vector contains anything else than a color, use ``x``, ``y``, ``z``, and ``w``. This allows those reading your code to better understand what the underlying data represents."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:314
+msgid "Naming conventions"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:316
+msgid "These naming conventions follow the Godot Engine style. Breaking these will make your code clash with the built-in naming conventions, leading to inconsistent code."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:321
+msgid "Functions and variables"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:323
+msgid "Use snake\\_case to name functions and variables:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:332
+msgid "Constants"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:334
+msgid "Write constants with CONSTANT\\_CASE, that is to say in all caps with an underscore (\\_) to separate words:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:342
+msgid "Preprocessor directives"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:344
+msgid ":ref:`doc_shader_preprocessor` directives should be written in CONSTANT_CASE. Directives should be written without any indentation before them, even if nested within a function."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:348
+msgid "To preserve the natural flow of indentation when shader errors are printed to the console, extra indentation should **not** be added within ``#if``, ``#ifdef`` or ``#ifndef`` blocks:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:381
+msgid "Applying formatting automatically"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:383
+msgid "To automatically format shader files, you can use `clang-format <https://clang.llvm.org/docs/ClangFormat.html>`__ on one or several ``.gdshader`` files, as the syntax is close enough to a C-style language."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:387
+msgid "However, the default style in clang-format doesn't follow this style guide, so you need to save this file as ``.clang-format`` in your project's root folder:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:414
+msgid "While in the project root, you can then call ``clang-format -i path/to/shader.gdshader`` in a terminal to format a single shader file, or ``clang-format -i path/to/folder/*.gdshader`` to format all shaders in a folder."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:419
+msgid "Code order"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:421
+msgid "We suggest to organize shader code this way:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:438
+msgid "We optimized the order to make it easy to read the code from top to bottom, to help developers reading the code for the first time understand how it works, and to avoid errors linked to the order of variable declarations."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:442
+msgid "This code order follows two rules of thumb:"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:444
+msgid "Metadata and properties first, followed by methods."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:445
+msgid "\"Public\" comes before \"private\". In a shader language's context, \"public\" refers to what's easily adjustable by the user (uniforms)."
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:449
+msgid "Local variables"
+msgstr ""
+
+#: ../../tutorials/shaders/shaders_style_guide.rst:451
+msgid "Declare local variables as close as possible to their first use. This makes it easier to follow the code, without having to scroll too much to find where the variable was declared."
+msgstr ""

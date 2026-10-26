@@ -1,0 +1,628 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_softbody3d.rst:11
+msgid "SoftBody3D"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:13
+msgid "**Inherits:** :ref:`MeshInstance3D<class_MeshInstance3D>` **<** :ref:`GeometryInstance3D<class_GeometryInstance3D>` **<** :ref:`VisualInstance3D<class_VisualInstance3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:15
+msgid "A deformable 3D physics mesh."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:22
+msgid "A deformable 3D physics mesh. Used to create elastic or deformable objects such as cloth, rubber, or other flexible materials."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:24
+msgid "Additionally, **SoftBody3D** is subject to wind forces defined in :ref:`Area3D<class_Area3D>` (see :ref:`Area3D.wind_source_path<class_Area3D_property_wind_source_path>`, :ref:`Area3D.wind_force_magnitude<class_Area3D_property_wind_force_magnitude>`, and :ref:`Area3D.wind_attenuation_factor<class_Area3D_property_wind_attenuation_factor>`)."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:26
+msgid "\\ **Note:** It's recommended to use Jolt Physics when using **SoftBody3D** instead of the default GodotPhysics3D, as Jolt Physics' soft body implementation is faster and more reliable. You can switch the physics engine using the :ref:`ProjectSettings.physics/3d/physics_engine<class_ProjectSettings_property_physics/3d/physics_engine>` project setting."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:33
+msgid ":doc:`SoftBody <../tutorials/physics/soft_body>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:38
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:44
+#: ../../classes/class_softbody3d.rst:46
+#: ../../classes/class_softbody3d.rst:64
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:44
+msgid ":ref:`collision_layer<class_SoftBody3D_property_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:44
+#: ../../classes/class_softbody3d.rst:46
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:46
+msgid ":ref:`collision_mask<class_SoftBody3D_property_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:48
+#: ../../classes/class_softbody3d.rst:52
+#: ../../classes/class_softbody3d.rst:54
+#: ../../classes/class_softbody3d.rst:58
+#: ../../classes/class_softbody3d.rst:62
+#: ../../classes/class_softbody3d.rst:66
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:48
+msgid ":ref:`damping_coefficient<class_SoftBody3D_property_damping_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:48
+msgid "``0.01``"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:50
+msgid ":ref:`DisableMode<enum_SoftBody3D_DisableMode>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:50
+msgid ":ref:`disable_mode<class_SoftBody3D_property_disable_mode>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:50
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:52
+msgid ":ref:`drag_coefficient<class_SoftBody3D_property_drag_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:52
+#: ../../classes/class_softbody3d.rst:58
+#: ../../classes/class_softbody3d.rst:62
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:54
+msgid ":ref:`linear_stiffness<class_SoftBody3D_property_linear_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:54
+msgid "``0.5``"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:56
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:56
+msgid ":ref:`parent_collision_ignore<class_SoftBody3D_property_parent_collision_ignore>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:56
+msgid "``NodePath(\"\")``"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:58
+msgid ":ref:`pressure_coefficient<class_SoftBody3D_property_pressure_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:60
+#: ../../classes/class_softbody3d.rst:90
+#: ../../classes/class_softbody3d.rst:92
+#: ../../classes/class_softbody3d.rst:98
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:60
+msgid ":ref:`ray_pickable<class_SoftBody3D_property_ray_pickable>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:60
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:62
+msgid ":ref:`shrinking_factor<class_SoftBody3D_property_shrinking_factor>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:64
+msgid ":ref:`simulation_precision<class_SoftBody3D_property_simulation_precision>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:64
+msgid "``5``"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:66
+msgid ":ref:`total_mass<class_SoftBody3D_property_total_mass>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:66
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:72
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:78
+#: ../../classes/class_softbody3d.rst:80
+#: ../../classes/class_softbody3d.rst:82
+#: ../../classes/class_softbody3d.rst:84
+#: ../../classes/class_softbody3d.rst:86
+#: ../../classes/class_softbody3d.rst:100
+#: ../../classes/class_softbody3d.rst:102
+#: ../../classes/class_softbody3d.rst:104
+#: ../../classes/class_softbody3d.rst:106
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:78
+msgid ":ref:`add_collision_exception_with<class_SoftBody3D_method_add_collision_exception_with>`\\ (\\ body\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:80
+msgid ":ref:`apply_central_force<class_SoftBody3D_method_apply_central_force>`\\ (\\ force\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:82
+msgid ":ref:`apply_central_impulse<class_SoftBody3D_method_apply_central_impulse>`\\ (\\ impulse\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:84
+msgid ":ref:`apply_force<class_SoftBody3D_method_apply_force>`\\ (\\ point_index\\: :ref:`int<class_int>`, force\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:86
+msgid ":ref:`apply_impulse<class_SoftBody3D_method_apply_impulse>`\\ (\\ point_index\\: :ref:`int<class_int>`, impulse\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:88
+msgid ":ref:`Array<class_Array>`\\[:ref:`PhysicsBody3D<class_PhysicsBody3D>`\\]"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:88
+msgid ":ref:`get_collision_exceptions<class_SoftBody3D_method_get_collision_exceptions>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:90
+msgid ":ref:`get_collision_layer_value<class_SoftBody3D_method_get_collision_layer_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:92
+msgid ":ref:`get_collision_mask_value<class_SoftBody3D_method_get_collision_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:94
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:94
+msgid ":ref:`get_physics_rid<class_SoftBody3D_method_get_physics_rid>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:96
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:96
+msgid ":ref:`get_point_transform<class_SoftBody3D_method_get_point_transform>`\\ (\\ point_index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:98
+msgid ":ref:`is_point_pinned<class_SoftBody3D_method_is_point_pinned>`\\ (\\ point_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:100
+msgid ":ref:`remove_collision_exception_with<class_SoftBody3D_method_remove_collision_exception_with>`\\ (\\ body\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:102
+msgid ":ref:`set_collision_layer_value<class_SoftBody3D_method_set_collision_layer_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:104
+msgid ":ref:`set_collision_mask_value<class_SoftBody3D_method_set_collision_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:106
+msgid ":ref:`set_point_pinned<class_SoftBody3D_method_set_point_pinned>`\\ (\\ point_index\\: :ref:`int<class_int>`, pinned\\: :ref:`bool<class_bool>`, attachment_path\\: :ref:`NodePath<class_NodePath>` = NodePath(\"\"), insert_at\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:116
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:122
+msgid "enum **DisableMode**: :ref:`🔗<enum_SoftBody3D_DisableMode>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:128
+msgid ":ref:`DisableMode<enum_SoftBody3D_DisableMode>` **DISABLE_MODE_REMOVE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:130
+msgid "When :ref:`Node.process_mode<class_Node_property_process_mode>` is set to :ref:`Node.PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`, remove from the physics simulation to stop all physics interactions with this **SoftBody3D**."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:132
+msgid "Automatically re-added to the physics simulation when the :ref:`Node<class_Node>` is processed again."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:138
+msgid ":ref:`DisableMode<enum_SoftBody3D_DisableMode>` **DISABLE_MODE_KEEP_ACTIVE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:140
+msgid "When :ref:`Node.process_mode<class_Node_property_process_mode>` is set to :ref:`Node.PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`, do not affect the physics simulation."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:149
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:155
+msgid ":ref:`int<class_int>` **collision_layer** = ``1`` :ref:`🔗<class_SoftBody3D_property_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:159
+msgid "|void| **set_collision_layer**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:160
+msgid ":ref:`int<class_int>` **get_collision_layer**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:162
+msgid "The physics layers this SoftBody3D **is in**. Collision objects can exist in one or more of 32 different layers. See also :ref:`collision_mask<class_SoftBody3D_property_collision_mask>`."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:164
+#: ../../classes/class_softbody3d.rst:183
+msgid "\\ **Note:** Object A can detect a contact with object B only if object B is in any of the layers that object A scans. See `Collision layers and masks <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ in the documentation for more information."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:174
+msgid ":ref:`int<class_int>` **collision_mask** = ``1`` :ref:`🔗<class_SoftBody3D_property_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:178
+msgid "|void| **set_collision_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:179
+msgid ":ref:`int<class_int>` **get_collision_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:181
+msgid "The physics layers this SoftBody3D **scans**. Collision objects can scan one or more of 32 different layers. See also :ref:`collision_layer<class_SoftBody3D_property_collision_layer>`."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:193
+msgid ":ref:`float<class_float>` **damping_coefficient** = ``0.01`` :ref:`🔗<class_SoftBody3D_property_damping_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:197
+msgid "|void| **set_damping_coefficient**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:198
+msgid ":ref:`float<class_float>` **get_damping_coefficient**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:200
+msgid "The body's damping coefficient. Higher values will slow down the body more noticeably when forces are applied."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:210
+msgid ":ref:`DisableMode<enum_SoftBody3D_DisableMode>` **disable_mode** = ``0`` :ref:`🔗<class_SoftBody3D_property_disable_mode>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:214
+msgid "|void| **set_disable_mode**\\ (\\ value\\: :ref:`DisableMode<enum_SoftBody3D_DisableMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:215
+msgid ":ref:`DisableMode<enum_SoftBody3D_DisableMode>` **get_disable_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:217
+msgid "Defines the behavior in physics when :ref:`Node.process_mode<class_Node_property_process_mode>` is set to :ref:`Node.PROCESS_MODE_DISABLED<class_Node_constant_PROCESS_MODE_DISABLED>`."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:227
+msgid ":ref:`float<class_float>` **drag_coefficient** = ``0.0`` :ref:`🔗<class_SoftBody3D_property_drag_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:231
+msgid "|void| **set_drag_coefficient**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:232
+msgid ":ref:`float<class_float>` **get_drag_coefficient**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:234
+msgid "The body's drag coefficient. Higher values increase this body's air resistance."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:236
+msgid "\\ **Note:** This value is currently unused by Godot's default physics implementation."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:246
+msgid ":ref:`float<class_float>` **linear_stiffness** = ``0.5`` :ref:`🔗<class_SoftBody3D_property_linear_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:250
+msgid "|void| **set_linear_stiffness**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:251
+msgid ":ref:`float<class_float>` **get_linear_stiffness**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:253
+msgid "Higher values will result in a stiffer body, while lower values will increase the body's ability to bend. The value can be between ``0.0`` and ``1.0`` (inclusive)."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:263
+msgid ":ref:`NodePath<class_NodePath>` **parent_collision_ignore** = ``NodePath(\"\")`` :ref:`🔗<class_SoftBody3D_property_parent_collision_ignore>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:267
+msgid "|void| **set_parent_collision_ignore**\\ (\\ value\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:268
+msgid ":ref:`NodePath<class_NodePath>` **get_parent_collision_ignore**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:270
+msgid ":ref:`NodePath<class_NodePath>` to a :ref:`CollisionObject3D<class_CollisionObject3D>` this SoftBody3D should avoid clipping."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:280
+msgid ":ref:`float<class_float>` **pressure_coefficient** = ``0.0`` :ref:`🔗<class_SoftBody3D_property_pressure_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:284
+msgid "|void| **set_pressure_coefficient**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:285
+msgid ":ref:`float<class_float>` **get_pressure_coefficient**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:287
+msgid "The pressure coefficient of this soft body. Simulate pressure build-up from inside this body. Higher values increase the strength of this effect."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:297
+msgid ":ref:`bool<class_bool>` **ray_pickable** = ``true`` :ref:`🔗<class_SoftBody3D_property_ray_pickable>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:301
+msgid "|void| **set_ray_pickable**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:302
+msgid ":ref:`bool<class_bool>` **is_ray_pickable**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:304
+msgid "If ``true``, the **SoftBody3D** will respond to :ref:`RayCast3D<class_RayCast3D>`\\ s."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:314
+msgid ":ref:`float<class_float>` **shrinking_factor** = ``0.0`` :ref:`🔗<class_SoftBody3D_property_shrinking_factor>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:318
+msgid "|void| **set_shrinking_factor**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:319
+msgid ":ref:`float<class_float>` **get_shrinking_factor**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:321
+msgid "Scales the rest lengths of **SoftBody3D**'s edge constraints. Positive values shrink the mesh, while negative values expand it. For example, a value of ``0.1`` shortens the edges of the mesh by 10%, while ``-0.1`` expands the edges by 10%."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:323
+msgid "\\ **Note:** :ref:`shrinking_factor<class_SoftBody3D_property_shrinking_factor>` is best used on surface meshes with pinned points."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:333
+msgid ":ref:`int<class_int>` **simulation_precision** = ``5`` :ref:`🔗<class_SoftBody3D_property_simulation_precision>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:337
+msgid "|void| **set_simulation_precision**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:338
+msgid ":ref:`int<class_int>` **get_simulation_precision**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:340
+msgid "Increasing this value will improve the resulting simulation, but can affect performance. Use with care."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:350
+msgid ":ref:`float<class_float>` **total_mass** = ``1.0`` :ref:`🔗<class_SoftBody3D_property_total_mass>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:354
+msgid "|void| **set_total_mass**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:355
+msgid ":ref:`float<class_float>` **get_total_mass**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:357
+msgid "The SoftBody3D's mass."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:366
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:372
+msgid "|void| **add_collision_exception_with**\\ (\\ body\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_SoftBody3D_method_add_collision_exception_with>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:374
+msgid "Adds a body to the list of bodies that this body can't collide with."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:384
+msgid "|void| **apply_central_force**\\ (\\ force\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_SoftBody3D_method_apply_central_force>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:386
+msgid "Distributes and applies a force to all points. A force is time dependent and meant to be applied every physics update."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:396
+msgid "|void| **apply_central_impulse**\\ (\\ impulse\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_SoftBody3D_method_apply_central_impulse>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:398
+msgid "Distributes and applies an impulse to all points."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:400
+#: ../../classes/class_softbody3d.rst:426
+msgid "An impulse is time-independent! Applying an impulse every frame would result in a framerate-dependent force. For this reason, it should only be used when simulating one-time impacts (use the \"_force\" functions otherwise)."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:410
+msgid "|void| **apply_force**\\ (\\ point_index\\: :ref:`int<class_int>`, force\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_SoftBody3D_method_apply_force>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:412
+msgid "Applies a force to a point. A force is time dependent and meant to be applied every physics update."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:422
+msgid "|void| **apply_impulse**\\ (\\ point_index\\: :ref:`int<class_int>`, impulse\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_SoftBody3D_method_apply_impulse>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:424
+msgid "Applies an impulse to a point."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:436
+msgid ":ref:`Array<class_Array>`\\[:ref:`PhysicsBody3D<class_PhysicsBody3D>`\\] **get_collision_exceptions**\\ (\\ ) :ref:`🔗<class_SoftBody3D_method_get_collision_exceptions>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:438
+msgid "Returns an array of nodes that were added as collision exceptions for this body."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:448
+msgid ":ref:`bool<class_bool>` **get_collision_layer_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SoftBody3D_method_get_collision_layer_value>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:450
+msgid "Returns whether or not the specified layer of the :ref:`collision_layer<class_SoftBody3D_property_collision_layer>` is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:460
+msgid ":ref:`bool<class_bool>` **get_collision_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SoftBody3D_method_get_collision_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:462
+msgid "Returns whether or not the specified layer of the :ref:`collision_mask<class_SoftBody3D_property_collision_mask>` is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:472
+msgid ":ref:`RID<class_RID>` **get_physics_rid**\\ (\\ ) |const| :ref:`🔗<class_SoftBody3D_method_get_physics_rid>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:474
+msgid "Returns the internal :ref:`RID<class_RID>` used by the :ref:`PhysicsServer3D<class_PhysicsServer3D>` for this body."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:484
+msgid ":ref:`Vector3<class_Vector3>` **get_point_transform**\\ (\\ point_index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SoftBody3D_method_get_point_transform>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:486
+msgid "Returns local translation of a vertex in the surface array."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:496
+msgid ":ref:`bool<class_bool>` **is_point_pinned**\\ (\\ point_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_SoftBody3D_method_is_point_pinned>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:498
+msgid "Returns ``true`` if vertex is set to pinned."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:508
+msgid "|void| **remove_collision_exception_with**\\ (\\ body\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_SoftBody3D_method_remove_collision_exception_with>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:510
+msgid "Removes a body from the list of bodies that this body can't collide with."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:520
+msgid "|void| **set_collision_layer_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_SoftBody3D_method_set_collision_layer_value>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:522
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`collision_layer<class_SoftBody3D_property_collision_layer>`, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:532
+msgid "|void| **set_collision_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_SoftBody3D_method_set_collision_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:534
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`collision_mask<class_SoftBody3D_property_collision_mask>`, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:544
+msgid "|void| **set_point_pinned**\\ (\\ point_index\\: :ref:`int<class_int>`, pinned\\: :ref:`bool<class_bool>`, attachment_path\\: :ref:`NodePath<class_NodePath>` = NodePath(\"\"), insert_at\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_SoftBody3D_method_set_point_pinned>`"
+msgstr ""
+
+#: ../../classes/class_softbody3d.rst:546
+msgid "Sets the pinned state of a surface vertex. When set to ``true``, the optional ``attachment_path`` can define a :ref:`Node3D<class_Node3D>` the pinned vertex will be attached to."
+msgstr ""

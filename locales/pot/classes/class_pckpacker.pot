@@ -1,0 +1,125 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_pckpacker.rst:11
+msgid "PCKPacker"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:15
+msgid "Creates packages that can be loaded into a running project."
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:22
+msgid "The **PCKPacker** is used to create packages that can be loaded into a running project using :ref:`ProjectSettings.load_resource_pack()<class_ProjectSettings_method_load_resource_pack>`."
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:43
+msgid "The above **PCKPacker** creates package ``test.pck``, then adds a file named ``text.txt`` at the root of the package."
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:45
+msgid "\\ **Note:** PCK is Godot's own pack file format. To create ZIP archives that can be read by any program, use :ref:`ZIPPacker<class_ZIPPacker>` instead."
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:50
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:56
+#: ../../classes/class_pckpacker.rst:58
+#: ../../classes/class_pckpacker.rst:60
+#: ../../classes/class_pckpacker.rst:62
+#: ../../classes/class_pckpacker.rst:64
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:56
+msgid ":ref:`add_file<class_PCKPacker_method_add_file>`\\ (\\ target_path\\: :ref:`String<class_String>`, source_path\\: :ref:`String<class_String>`, encrypt\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:58
+msgid ":ref:`add_file_from_buffer<class_PCKPacker_method_add_file_from_buffer>`\\ (\\ target_path\\: :ref:`String<class_String>`, data\\: :ref:`PackedByteArray<class_PackedByteArray>`, encrypt\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:60
+msgid ":ref:`add_file_removal<class_PCKPacker_method_add_file_removal>`\\ (\\ target_path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:62
+msgid ":ref:`flush<class_PCKPacker_method_flush>`\\ (\\ verbose\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:64
+msgid ":ref:`pck_start<class_PCKPacker_method_pck_start>`\\ (\\ pck_path\\: :ref:`String<class_String>`, alignment\\: :ref:`int<class_int>` = 32, key\\: :ref:`String<class_String>` = \"0000000000000000000000000000000000000000000000000000000000000000\", encrypt_directory\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:74
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:80
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **add_file**\\ (\\ target_path\\: :ref:`String<class_String>`, source_path\\: :ref:`String<class_String>`, encrypt\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PCKPacker_method_add_file>`"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:82
+msgid "Adds the ``source_path`` file to the current PCK package at the ``target_path`` internal path. The ``res://`` prefix for ``target_path`` is optional and stripped internally. File content is immediately written to the PCK."
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:92
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **add_file_from_buffer**\\ (\\ target_path\\: :ref:`String<class_String>`, data\\: :ref:`PackedByteArray<class_PackedByteArray>`, encrypt\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PCKPacker_method_add_file_from_buffer>`"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:94
+msgid "Adds the ``data`` to the current PCK package at the ``target_path`` internal path. The ``res://`` prefix for ``target_path`` is optional and stripped internally. File content is immediately written to the PCK."
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:104
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **add_file_removal**\\ (\\ target_path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_PCKPacker_method_add_file_removal>`"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:106
+msgid "Registers a file removal of the ``target_path`` internal path to the PCK. This is mainly used for patches. If the file at this path has been loaded from a previous PCK, it will be removed. The ``res://`` prefix for ``target_path`` is optional and stripped internally."
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:116
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **flush**\\ (\\ verbose\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PCKPacker_method_flush>`"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:118
+msgid "Writes the file directory and closes the PCK. If ``verbose`` is ``true``, a list of files added will be printed to the console for easier debugging."
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:120
+msgid "\\ **Note:** **PCKPacker** will automatically flush when it's freed, which happens when it goes out of scope or when it gets assigned with ``null``. In C# the reference must be disposed after use, either with the ``using`` statement or by calling the ``Dispose`` method directly."
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:130
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **pck_start**\\ (\\ pck_path\\: :ref:`String<class_String>`, alignment\\: :ref:`int<class_int>` = 32, key\\: :ref:`String<class_String>` = \"0000000000000000000000000000000000000000000000000000000000000000\", encrypt_directory\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PCKPacker_method_pck_start>`"
+msgstr ""
+
+#: ../../classes/class_pckpacker.rst:132
+msgid "Creates a new PCK file at the file path ``pck_path``. The ``.pck`` file extension isn't added automatically, so it should be part of ``pck_path`` (even though it's not required)."
+msgstr ""

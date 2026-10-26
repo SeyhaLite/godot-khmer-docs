@@ -1,0 +1,217 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_occluderinstance3d.rst:11
+msgid "OccluderInstance3D"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:13
+msgid "**Inherits:** :ref:`VisualInstance3D<class_VisualInstance3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:15
+msgid "Provides occlusion culling for 3D nodes, which improves performance in closed areas."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:22
+msgid "Occlusion culling can improve rendering performance in closed/semi-open areas by hiding geometry that is occluded by other objects."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:24
+msgid "The occlusion culling system is mostly static. **OccluderInstance3D**\\ s can be moved or hidden at run-time, but doing so will trigger a background recomputation that can take several frames. It is recommended to only move **OccluderInstance3D**\\ s sporadically (e.g. for procedural generation purposes), rather than doing so every frame."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:26
+msgid "The occlusion culling system works by rendering the occluders on the CPU in parallel using `Embree <https://www.embree.org/>`__, drawing the result to a low-resolution buffer then using this to cull 3D nodes individually. In the 3D editor, you can preview the occlusion culling buffer by choosing **Perspective > Display Advanced... > Occlusion Culling Buffer** in the top-left corner of the 3D viewport. The occlusion culling buffer quality can be adjusted in the Project Settings."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:28
+msgid "\\ **Baking:** Select an **OccluderInstance3D** node, then use the **Bake Occluders** button at the top of the 3D editor. Only opaque materials will be taken into account; transparent materials (alpha-blended or alpha-tested) will be ignored by the occluder generation."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:30
+msgid "\\ **Note:** Occlusion culling is only effective if :ref:`ProjectSettings.rendering/occlusion_culling/use_occlusion_culling<class_ProjectSettings_property_rendering/occlusion_culling/use_occlusion_culling>` is ``true``. Enabling occlusion culling has a cost on the CPU. Only enable occlusion culling if you actually plan to use it. Large open scenes with few or no objects blocking the view will generally not benefit much from occlusion culling. Large open scenes generally benefit more from mesh LOD and visibility ranges (:ref:`GeometryInstance3D.visibility_range_begin<class_GeometryInstance3D_property_visibility_range_begin>` and :ref:`GeometryInstance3D.visibility_range_end<class_GeometryInstance3D_property_visibility_range_end>`) compared to occlusion culling."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:32
+msgid "\\ **Note:** Due to memory constraints, occlusion culling is not supported by default in Web export templates. It can be enabled by compiling custom Web export templates with ``module_raycast_enabled=yes``."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:37
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:39
+msgid ":doc:`Occlusion culling <../tutorials/3d/occlusion_culling>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:44
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:50
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:50
+msgid ":ref:`bake_mask<class_OccluderInstance3D_property_bake_mask>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:50
+msgid "``4294967295``"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:52
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:52
+msgid ":ref:`bake_simplification_distance<class_OccluderInstance3D_property_bake_simplification_distance>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:52
+msgid "``0.1``"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:54
+msgid ":ref:`Occluder3D<class_Occluder3D>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:54
+msgid ":ref:`occluder<class_OccluderInstance3D_property_occluder>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:60
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:66
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:66
+msgid ":ref:`get_bake_mask_value<class_OccluderInstance3D_method_get_bake_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:68
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:68
+msgid ":ref:`set_bake_mask_value<class_OccluderInstance3D_method_set_bake_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:78
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:84
+msgid ":ref:`int<class_int>` **bake_mask** = ``4294967295`` :ref:`🔗<class_OccluderInstance3D_property_bake_mask>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:88
+msgid "|void| **set_bake_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:89
+msgid ":ref:`int<class_int>` **get_bake_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:91
+msgid "The visual layers to account for when baking for occluders. Only :ref:`MeshInstance3D<class_MeshInstance3D>`\\ s whose :ref:`VisualInstance3D.layers<class_VisualInstance3D_property_layers>` match with this :ref:`bake_mask<class_OccluderInstance3D_property_bake_mask>` will be included in the generated occluder mesh. By default, all objects with *opaque* materials are taken into account for the occluder baking."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:93
+msgid "To improve performance and avoid artifacts, it is recommended to exclude dynamic objects, small objects and fixtures from the baking process by moving them to a separate visual layer and excluding this layer in :ref:`bake_mask<class_OccluderInstance3D_property_bake_mask>`."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:103
+msgid ":ref:`float<class_float>` **bake_simplification_distance** = ``0.1`` :ref:`🔗<class_OccluderInstance3D_property_bake_simplification_distance>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:107
+msgid "|void| **set_bake_simplification_distance**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:108
+msgid ":ref:`float<class_float>` **get_bake_simplification_distance**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:110
+msgid "The simplification distance to use for simplifying the generated occluder polygon (in 3D units). Higher values result in a less detailed occluder mesh, which improves performance but reduces culling accuracy."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:112
+msgid "The occluder geometry is rendered on the CPU, so it is important to keep its geometry as simple as possible. Since the buffer is rendered at a low resolution, less detailed occluder meshes generally still work well. The default value is fairly aggressive, so you may have to decrease it if you run into false negatives (objects being occluded even though they are visible by the camera). A value of ``0.01`` will act conservatively, and will keep geometry *perceptually* unaffected in the occlusion culling buffer. Depending on the scene, a value of ``0.01`` may still simplify the mesh noticeably compared to disabling simplification entirely."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:114
+msgid "Setting this to ``0.0`` disables simplification entirely, but vertices in the exact same position will still be merged. The mesh will also be re-indexed to reduce both the number of vertices and indices."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:116
+msgid "\\ **Note:** This uses the `meshoptimizer <https://meshoptimizer.org/>`__ library under the hood, similar to LOD generation."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:126
+msgid ":ref:`Occluder3D<class_Occluder3D>` **occluder** :ref:`🔗<class_OccluderInstance3D_property_occluder>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:130
+msgid "|void| **set_occluder**\\ (\\ value\\: :ref:`Occluder3D<class_Occluder3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:131
+msgid ":ref:`Occluder3D<class_Occluder3D>` **get_occluder**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:133
+msgid "The occluder resource for this **OccluderInstance3D**. You can generate an occluder resource by selecting an **OccluderInstance3D** node then using the **Bake Occluders** button at the top of the editor."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:135
+msgid "You can also draw your own 2D occluder polygon by adding a new :ref:`PolygonOccluder3D<class_PolygonOccluder3D>` resource to the :ref:`occluder<class_OccluderInstance3D_property_occluder>` property in the Inspector."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:137
+msgid "Alternatively, you can select a primitive occluder to use: :ref:`QuadOccluder3D<class_QuadOccluder3D>`, :ref:`BoxOccluder3D<class_BoxOccluder3D>` or :ref:`SphereOccluder3D<class_SphereOccluder3D>`."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:146
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:152
+msgid ":ref:`bool<class_bool>` **get_bake_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_OccluderInstance3D_method_get_bake_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:154
+msgid "Returns whether or not the specified layer of the :ref:`bake_mask<class_OccluderInstance3D_property_bake_mask>` is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:164
+msgid "|void| **set_bake_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_OccluderInstance3D_method_set_bake_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_occluderinstance3d.rst:166
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`bake_mask<class_OccluderInstance3D_property_bake_mask>`, given a ``layer_number`` between 1 and 32."
+msgstr ""

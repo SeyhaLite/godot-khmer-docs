@@ -1,0 +1,418 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_multiplayerpeer.rst:-1
+msgid "network"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:14
+msgid "MultiplayerPeer"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:16
+msgid "**Inherits:** :ref:`PacketPeer<class_PacketPeer>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:18
+msgid "**Inherited By:** :ref:`ENetMultiplayerPeer<class_ENetMultiplayerPeer>`, :ref:`MultiplayerPeerExtension<class_MultiplayerPeerExtension>`, :ref:`OfflineMultiplayerPeer<class_OfflineMultiplayerPeer>`, :ref:`WebRTCMultiplayerPeer<class_WebRTCMultiplayerPeer>`, :ref:`WebSocketMultiplayerPeer<class_WebSocketMultiplayerPeer>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:20
+msgid "Abstract class for specialized :ref:`PacketPeer<class_PacketPeer>`\\ s used by the :ref:`MultiplayerAPI<class_MultiplayerAPI>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:25
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:27
+msgid "Manages the connection with one or more remote peers acting as server or client and assigning unique IDs to each of them. See also :ref:`MultiplayerAPI<class_MultiplayerAPI>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:29
+msgid "\\ **Note:** The :ref:`MultiplayerAPI<class_MultiplayerAPI>` protocol is an implementation detail and isn't meant to be used by non-Godot servers. It may change without notice."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:31
+msgid "\\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using one-click deploy. Otherwise, network communication of any kind will be blocked by Android."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:36
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:38
+msgid ":doc:`High-level multiplayer <../tutorials/networking/high_level_multiplayer>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:43
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:49
+#: ../../classes/class_multiplayerpeer.rst:81
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:49
+msgid ":ref:`refuse_new_connections<class_MultiplayerPeer_property_refuse_new_connections>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:49
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:51
+#: ../../classes/class_multiplayerpeer.rst:69
+#: ../../classes/class_multiplayerpeer.rst:73
+#: ../../classes/class_multiplayerpeer.rst:77
+#: ../../classes/class_multiplayerpeer.rst:79
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:51
+msgid ":ref:`transfer_channel<class_MultiplayerPeer_property_transfer_channel>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:51
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:53
+#: ../../classes/class_multiplayerpeer.rst:75
+msgid ":ref:`TransferMode<enum_MultiplayerPeer_TransferMode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:53
+msgid ":ref:`transfer_mode<class_MultiplayerPeer_property_transfer_mode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:53
+msgid "``2``"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:59
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:65
+#: ../../classes/class_multiplayerpeer.rst:67
+#: ../../classes/class_multiplayerpeer.rst:83
+#: ../../classes/class_multiplayerpeer.rst:85
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:65
+msgid ":ref:`close<class_MultiplayerPeer_method_close>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:67
+msgid ":ref:`disconnect_peer<class_MultiplayerPeer_method_disconnect_peer>`\\ (\\ peer\\: :ref:`int<class_int>`, force\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:69
+msgid ":ref:`generate_unique_id<class_MultiplayerPeer_method_generate_unique_id>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:71
+msgid ":ref:`ConnectionStatus<enum_MultiplayerPeer_ConnectionStatus>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:71
+msgid ":ref:`get_connection_status<class_MultiplayerPeer_method_get_connection_status>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:73
+msgid ":ref:`get_packet_channel<class_MultiplayerPeer_method_get_packet_channel>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:75
+msgid ":ref:`get_packet_mode<class_MultiplayerPeer_method_get_packet_mode>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:77
+msgid ":ref:`get_packet_peer<class_MultiplayerPeer_method_get_packet_peer>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:79
+msgid ":ref:`get_unique_id<class_MultiplayerPeer_method_get_unique_id>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:81
+msgid ":ref:`is_server_relay_supported<class_MultiplayerPeer_method_is_server_relay_supported>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:83
+msgid ":ref:`poll<class_MultiplayerPeer_method_poll>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:85
+msgid ":ref:`set_target_peer<class_MultiplayerPeer_method_set_target_peer>`\\ (\\ id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:95
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:101
+msgid "**peer_connected**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_MultiplayerPeer_signal_peer_connected>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:103
+msgid "Emitted when a remote peer connects."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:113
+msgid "**peer_disconnected**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_MultiplayerPeer_signal_peer_disconnected>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:115
+msgid "Emitted when a remote peer has disconnected."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:124
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:130
+msgid "enum **ConnectionStatus**: :ref:`🔗<enum_MultiplayerPeer_ConnectionStatus>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:136
+msgid ":ref:`ConnectionStatus<enum_MultiplayerPeer_ConnectionStatus>` **CONNECTION_DISCONNECTED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:138
+msgid "The MultiplayerPeer is disconnected."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:144
+msgid ":ref:`ConnectionStatus<enum_MultiplayerPeer_ConnectionStatus>` **CONNECTION_CONNECTING** = ``1``"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:146
+msgid "The MultiplayerPeer is currently connecting to a server."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:152
+msgid ":ref:`ConnectionStatus<enum_MultiplayerPeer_ConnectionStatus>` **CONNECTION_CONNECTED** = ``2``"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:154
+msgid "This MultiplayerPeer is connected."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:164
+msgid "enum **TransferMode**: :ref:`🔗<enum_MultiplayerPeer_TransferMode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:170
+msgid ":ref:`TransferMode<enum_MultiplayerPeer_TransferMode>` **TRANSFER_MODE_UNRELIABLE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:172
+msgid "Packets are not acknowledged, no resend attempts are made for lost packets. Packets may arrive in any order. Potentially faster than :ref:`TRANSFER_MODE_UNRELIABLE_ORDERED<class_MultiplayerPeer_constant_TRANSFER_MODE_UNRELIABLE_ORDERED>`. Use for non-critical data, and always consider whether the order matters."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:178
+msgid ":ref:`TransferMode<enum_MultiplayerPeer_TransferMode>` **TRANSFER_MODE_UNRELIABLE_ORDERED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:180
+msgid "Packets are not acknowledged, no resend attempts are made for lost packets. Packets are received in the order they were sent in. Potentially faster than :ref:`TRANSFER_MODE_RELIABLE<class_MultiplayerPeer_constant_TRANSFER_MODE_RELIABLE>`. Use for non-critical data or data that would be outdated if received late due to resend attempt(s) anyway, for example movement and positional data."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:186
+msgid ":ref:`TransferMode<enum_MultiplayerPeer_TransferMode>` **TRANSFER_MODE_RELIABLE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:188
+msgid "Packets must be received and resend attempts should be made until the packets are acknowledged. Packets must be received in the order they were sent in. Most reliable transfer mode, but potentially the slowest due to the overhead. Use for critical data that must be transmitted and arrive in order, for example an ability being triggered or a chat message. Consider carefully if the information really is critical, and use sparingly."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:197
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:203
+msgid "**TARGET_PEER_BROADCAST** = ``0`` :ref:`🔗<class_MultiplayerPeer_constant_TARGET_PEER_BROADCAST>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:205
+msgid "Packets are sent to all connected peers."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:211
+msgid "**TARGET_PEER_SERVER** = ``1`` :ref:`🔗<class_MultiplayerPeer_constant_TARGET_PEER_SERVER>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:213
+msgid "Packets are sent to the remote peer acting as server."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:222
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:228
+msgid ":ref:`bool<class_bool>` **refuse_new_connections** = ``false`` :ref:`🔗<class_MultiplayerPeer_property_refuse_new_connections>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:232
+msgid "|void| **set_refuse_new_connections**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:233
+msgid ":ref:`bool<class_bool>` **is_refusing_new_connections**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:235
+msgid "If ``true``, this **MultiplayerPeer** refuses new connections."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:245
+msgid ":ref:`int<class_int>` **transfer_channel** = ``0`` :ref:`🔗<class_MultiplayerPeer_property_transfer_channel>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:249
+msgid "|void| **set_transfer_channel**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:250
+msgid ":ref:`int<class_int>` **get_transfer_channel**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:252
+msgid "The channel to use to send packets. Many network APIs such as ENet and WebRTC allow the creation of multiple independent channels which behaves, in a way, like separate connections. This means that reliable data will only block delivery of other packets on that channel, and ordering will only be in respect to the channel the packet is being sent on. Using different channels to send **different and independent** state updates is a common way to optimize network usage and decrease latency in fast-paced games."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:254
+msgid "\\ **Note:** The default channel (``0``) actually works as 3 separate channels (one for each :ref:`TransferMode<enum_MultiplayerPeer_TransferMode>`) so that :ref:`TRANSFER_MODE_RELIABLE<class_MultiplayerPeer_constant_TRANSFER_MODE_RELIABLE>` and :ref:`TRANSFER_MODE_UNRELIABLE_ORDERED<class_MultiplayerPeer_constant_TRANSFER_MODE_UNRELIABLE_ORDERED>` does not interact with each other by default. Refer to the specific network API documentation (e.g. ENet or WebRTC) to learn how to set up channels correctly."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:264
+msgid ":ref:`TransferMode<enum_MultiplayerPeer_TransferMode>` **transfer_mode** = ``2`` :ref:`🔗<class_MultiplayerPeer_property_transfer_mode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:268
+msgid "|void| **set_transfer_mode**\\ (\\ value\\: :ref:`TransferMode<enum_MultiplayerPeer_TransferMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:269
+msgid ":ref:`TransferMode<enum_MultiplayerPeer_TransferMode>` **get_transfer_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:271
+msgid "The manner in which to send packets to the target peer. See the :ref:`set_target_peer()<class_MultiplayerPeer_method_set_target_peer>` method."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:280
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:286
+msgid "|void| **close**\\ (\\ ) :ref:`🔗<class_MultiplayerPeer_method_close>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:288
+msgid "Immediately close the multiplayer peer returning to the state :ref:`CONNECTION_DISCONNECTED<class_MultiplayerPeer_constant_CONNECTION_DISCONNECTED>`. Connected peers will be dropped without emitting :ref:`peer_disconnected<class_MultiplayerPeer_signal_peer_disconnected>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:298
+msgid "|void| **disconnect_peer**\\ (\\ peer\\: :ref:`int<class_int>`, force\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_MultiplayerPeer_method_disconnect_peer>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:300
+msgid "Disconnects the given ``peer`` from this host. If ``force`` is ``true`` the :ref:`peer_disconnected<class_MultiplayerPeer_signal_peer_disconnected>` signal will not be emitted for this peer."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:310
+msgid ":ref:`int<class_int>` **generate_unique_id**\\ (\\ ) |const| :ref:`🔗<class_MultiplayerPeer_method_generate_unique_id>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:312
+msgid "Returns a randomly generated integer that can be used as a network unique ID."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:322
+msgid ":ref:`ConnectionStatus<enum_MultiplayerPeer_ConnectionStatus>` **get_connection_status**\\ (\\ ) |const| :ref:`🔗<class_MultiplayerPeer_method_get_connection_status>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:324
+msgid "Returns the current state of the connection."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:334
+msgid ":ref:`int<class_int>` **get_packet_channel**\\ (\\ ) |const| :ref:`🔗<class_MultiplayerPeer_method_get_packet_channel>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:336
+msgid "Returns the channel over which the next available packet was received. See :ref:`PacketPeer.get_available_packet_count()<class_PacketPeer_method_get_available_packet_count>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:346
+msgid ":ref:`TransferMode<enum_MultiplayerPeer_TransferMode>` **get_packet_mode**\\ (\\ ) |const| :ref:`🔗<class_MultiplayerPeer_method_get_packet_mode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:348
+msgid "Returns the transfer mode the remote peer used to send the next available packet. See :ref:`PacketPeer.get_available_packet_count()<class_PacketPeer_method_get_available_packet_count>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:358
+msgid ":ref:`int<class_int>` **get_packet_peer**\\ (\\ ) |const| :ref:`🔗<class_MultiplayerPeer_method_get_packet_peer>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:360
+msgid "Returns the ID of the **MultiplayerPeer** who sent the next available packet. See :ref:`PacketPeer.get_available_packet_count()<class_PacketPeer_method_get_available_packet_count>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:370
+msgid ":ref:`int<class_int>` **get_unique_id**\\ (\\ ) |const| :ref:`🔗<class_MultiplayerPeer_method_get_unique_id>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:372
+msgid "Returns the ID of this **MultiplayerPeer**."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:382
+msgid ":ref:`bool<class_bool>` **is_server_relay_supported**\\ (\\ ) |const| :ref:`🔗<class_MultiplayerPeer_method_is_server_relay_supported>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:384
+msgid "Returns ``true`` if the server can act as a relay in the current configuration. That is, if the higher level :ref:`MultiplayerAPI<class_MultiplayerAPI>` should notify connected clients of other peers, and implement a relay protocol to allow communication between them."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:394
+msgid "|void| **poll**\\ (\\ ) :ref:`🔗<class_MultiplayerPeer_method_poll>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:396
+msgid "Waits up to 1 second to receive a new network event."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:406
+msgid "|void| **set_target_peer**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_MultiplayerPeer_method_set_target_peer>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:408
+msgid "Sets the peer to which packets will be sent."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeer.rst:410
+msgid "The ``id`` can be one of: :ref:`TARGET_PEER_BROADCAST<class_MultiplayerPeer_constant_TARGET_PEER_BROADCAST>` to send to all connected peers, :ref:`TARGET_PEER_SERVER<class_MultiplayerPeer_constant_TARGET_PEER_SERVER>` to send to the peer acting as server, a valid peer ID to send to that specific peer, a negative peer ID to send to all peers except that one. By default, the target peer is :ref:`TARGET_PEER_BROADCAST<class_MultiplayerPeer_constant_TARGET_PEER_BROADCAST>`."
+msgstr ""

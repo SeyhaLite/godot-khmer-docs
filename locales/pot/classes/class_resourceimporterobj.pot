@@ -1,0 +1,201 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_resourceimporterobj.rst:11
+msgid "ResourceImporterOBJ"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:13
+msgid "**Inherits:** :ref:`ResourceImporter<class_ResourceImporter>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:15
+msgid "Imports an OBJ 3D model as an independent :ref:`Mesh<class_Mesh>` or scene."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:22
+msgid "Unlike :ref:`ResourceImporterScene<class_ResourceImporterScene>`, **ResourceImporterOBJ** will import a single :ref:`Mesh<class_Mesh>` resource by default instead of importing a :ref:`PackedScene<class_PackedScene>`. This makes it easier to use the :ref:`Mesh<class_Mesh>` resource in nodes that expect direct :ref:`Mesh<class_Mesh>` resources, such as :ref:`GridMap<class_GridMap>`, :ref:`GPUParticles3D<class_GPUParticles3D>` or :ref:`CPUParticles3D<class_CPUParticles3D>`. Note that it is still possible to save mesh resources from 3D scenes using the **Advanced Import Settings** dialog, regardless of the source format."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:24
+msgid "See also :ref:`ResourceImporterScene<class_ResourceImporterScene>`, which is used for more advanced 3D formats such as glTF."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:31
+msgid ":doc:`Importing 3D scenes <../tutorials/assets_pipeline/importing_3d_scenes/index>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:36
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:42
+#: ../../classes/class_resourceimporterobj.rst:44
+#: ../../classes/class_resourceimporterobj.rst:48
+#: ../../classes/class_resourceimporterobj.rst:50
+#: ../../classes/class_resourceimporterobj.rst:52
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:42
+msgid ":ref:`force_disable_mesh_compression<class_ResourceImporterOBJ_property_force_disable_mesh_compression>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:42
+#: ../../classes/class_resourceimporterobj.rst:44
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:44
+msgid ":ref:`generate_lightmap_uv2<class_ResourceImporterOBJ_property_generate_lightmap_uv2>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:46
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:46
+msgid ":ref:`generate_lightmap_uv2_texel_size<class_ResourceImporterOBJ_property_generate_lightmap_uv2_texel_size>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:46
+msgid "``0.2``"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:48
+msgid ":ref:`generate_lods<class_ResourceImporterOBJ_property_generate_lods>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:48
+#: ../../classes/class_resourceimporterobj.rst:50
+#: ../../classes/class_resourceimporterobj.rst:52
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:50
+msgid ":ref:`generate_shadow_mesh<class_ResourceImporterOBJ_property_generate_shadow_mesh>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:52
+msgid ":ref:`generate_tangents<class_ResourceImporterOBJ_property_generate_tangents>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:54
+#: ../../classes/class_resourceimporterobj.rst:56
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:54
+msgid ":ref:`offset_mesh<class_ResourceImporterOBJ_property_offset_mesh>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:54
+msgid "``Vector3(0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:56
+msgid ":ref:`scale_mesh<class_ResourceImporterOBJ_property_scale_mesh>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:56
+msgid "``Vector3(1, 1, 1)``"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:66
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:72
+msgid ":ref:`bool<class_bool>` **force_disable_mesh_compression** = ``false`` :ref:`🔗<class_ResourceImporterOBJ_property_force_disable_mesh_compression>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:74
+msgid "If ``true``, mesh compression will not be used. Consider enabling if you notice blocky artifacts in your mesh normals or UVs, or if you have meshes that are larger than a few thousand meters in each direction."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:84
+msgid ":ref:`bool<class_bool>` **generate_lightmap_uv2** = ``false`` :ref:`🔗<class_ResourceImporterOBJ_property_generate_lightmap_uv2>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:86
+msgid "If ``true``, generates UV2 on import for :ref:`LightmapGI<class_LightmapGI>` baking."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:96
+msgid ":ref:`float<class_float>` **generate_lightmap_uv2_texel_size** = ``0.2`` :ref:`🔗<class_ResourceImporterOBJ_property_generate_lightmap_uv2_texel_size>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:98
+msgid "Controls the size of each texel on the baked lightmap. A smaller value results in more precise lightmaps, at the cost of larger lightmap sizes and longer bake times."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:100
+msgid "\\ **Note:** Only effective if :ref:`generate_lightmap_uv2<class_ResourceImporterOBJ_property_generate_lightmap_uv2>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:110
+msgid ":ref:`bool<class_bool>` **generate_lods** = ``true`` :ref:`🔗<class_ResourceImporterOBJ_property_generate_lods>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:112
+msgid "If ``true``, generates lower detail variants of the mesh which will be displayed in the distance to improve rendering performance. Not all meshes benefit from LOD, especially if they are never rendered from far away. Disabling this can reduce output file size and speed up importing. See `Mesh level of detail (LOD) <../tutorials/3d/mesh_lod.html#doc-mesh-lod>`__ for more information."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:122
+msgid ":ref:`bool<class_bool>` **generate_shadow_mesh** = ``true`` :ref:`🔗<class_ResourceImporterOBJ_property_generate_shadow_mesh>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:124
+msgid "If ``true``, enables the generation of shadow meshes on import. This optimizes shadow rendering without reducing quality by welding vertices together when possible. This in turn reduces the memory bandwidth required to render shadows. Shadow mesh generation currently doesn't support using a lower detail level than the source mesh (but shadow rendering will make use of LODs when relevant)."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:134
+msgid ":ref:`bool<class_bool>` **generate_tangents** = ``true`` :ref:`🔗<class_ResourceImporterOBJ_property_generate_tangents>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:136
+msgid "If ``true``, generate vertex tangents using `Mikktspace <http://www.mikktspace.com/>`__ if the source mesh doesn't have tangent data. When possible, it's recommended to let the 3D modeling software generate tangents on export instead of relying on this option. Tangents are required for correct display of normal and height maps, along with any material/shader features that require tangents."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:138
+msgid "If you don't need material features that require tangents, disabling this can reduce output file size and speed up importing if the source 3D file doesn't contain tangents."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:148
+msgid ":ref:`Vector3<class_Vector3>` **offset_mesh** = ``Vector3(0, 0, 0)`` :ref:`🔗<class_ResourceImporterOBJ_property_offset_mesh>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:150
+msgid "Offsets the mesh's data by the specified value. This can be used to work around misaligned meshes without having to modify the source file."
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:160
+msgid ":ref:`Vector3<class_Vector3>` **scale_mesh** = ``Vector3(1, 1, 1)`` :ref:`🔗<class_ResourceImporterOBJ_property_scale_mesh>`"
+msgstr ""
+
+#: ../../classes/class_resourceimporterobj.rst:162
+msgid "Scales the mesh's data by the specified value. This can be used to work around misscaled meshes without having to modify the source file."
+msgstr ""

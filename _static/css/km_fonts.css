@@ -1,0 +1,61 @@
+/*
+ * FORK(godot-khmer-docs): Khmer webfont support.
+ *
+ * The upstream sphinx_rtd_theme ships Lato/Roboto, which have no Khmer
+ * glyphs — Khmer text would render as tofu (□). This stylesheet loads
+ * Noto Sans Khmer / Noto Serif Khmer and puts them first in the font stack
+ * for body text, headings, navigation, admonitions and tables.
+ *
+ * Only loaded when the build language is `km` (see conf.py).
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;700&family=Noto+Serif+Khmer:wght@400;700&display=swap");
+
+:root {
+    --km-sans: "Noto Sans Khmer", "Khmer OS Battambang", "Leelawadee UI", Lato, "proxima-nova", "Helvetica Neue", Arial, sans-serif;
+}
+
+html,
+body,
+.wy-nav-content,
+.wy-nav-content-wrap,
+.rst-content,
+.rst-content p,
+.rst-content li,
+.rst-content td,
+.rst-content th,
+.rst-content .admonition,
+.rst-content .admonition-title,
+.rst-content blockquote,
+.wy-menu-vertical a,
+.wy-menu-vertical li,
+.wy-nav-top,
+.wy-side-nav-search,
+.wy-side-nav-search a,
+h1, h2, h3, h4, h5, h6,
+.rst-content .toctree-wrapper > p.caption,
+legend,
+label,
+.btn,
+.rst-versions {
+    font-family: var(--km-sans);
+}
+
+/*
+ * Keep code in a monospace font, but allow Khmer fallback so comments and
+ * strings containing Khmer text still render.
+ */
+code,
+kbd,
+pre,
+samp,
+.rst-content pre,
+.rst-content code,
+.highlight {
+    font-family: "Noto Sans Khmer", "Khmer OS", Consolas, "Andale Mono", Monaco, "Courier New", monospace;
+}
+
+/* Khmer script needs more line height to keep subscripts/vowel marks legible. */
+.rst-content {
+    line-height: 1.75;
+}

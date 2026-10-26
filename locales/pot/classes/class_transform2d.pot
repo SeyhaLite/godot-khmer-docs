@@ -1,0 +1,814 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_transform2d.rst:11
+msgid "Transform2D"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:13
+msgid "A 2×3 matrix representing a 2D transformation."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:18
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:20
+msgid "The **Transform2D** built-in :ref:`Variant<class_Variant>` type is a 2×3 `matrix <https://en.wikipedia.org/wiki/Matrix_(mathematics)>`__ representing a transformation in 2D space. It contains three :ref:`Vector2<class_Vector2>` values: :ref:`x<class_Transform2D_property_x>`, :ref:`y<class_Transform2D_property_y>`, and :ref:`origin<class_Transform2D_property_origin>`. Together, they can represent translation, rotation, scale, and skew."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:22
+msgid "The :ref:`x<class_Transform2D_property_x>` and :ref:`y<class_Transform2D_property_y>` axes form a 2×2 matrix, known as the transform's **basis**. The length of each axis (:ref:`Vector2.length()<class_Vector2_method_length>`) influences the transform's scale, while the direction of all axes influence the rotation. Usually, both axes are perpendicular to one another. However, when you rotate one axis individually, the transform becomes skewed. Applying a skewed transform to a 2D sprite will make the sprite appear distorted."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:24
+msgid "For a general introduction, see the :doc:`Matrices and transforms <../tutorials/math/matrices_and_transforms>` tutorial."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:26
+msgid "\\ **Note:** Unlike :ref:`Transform3D<class_Transform3D>`, there is no 2D equivalent to the :ref:`Basis<class_Basis>` type. All mentions of \"basis\" refer to the :ref:`x<class_Transform2D_property_x>` and :ref:`y<class_Transform2D_property_y>` components of **Transform2D**."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:28
+msgid "\\ **Note:** In a boolean context, a Transform2D will evaluate to ``false`` if it's equal to :ref:`IDENTITY<class_Transform2D_constant_IDENTITY>`. Otherwise, a Transform2D will always evaluate to ``true``."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:32
+msgid "There are notable differences when using this API with C#. See :ref:`doc_c_sharp_differences` for more information."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:37
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:39
+msgid ":doc:`Math documentation index <../tutorials/math/index>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:41
+msgid ":doc:`Matrices and transforms <../tutorials/math/matrices_and_transforms>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:43
+msgid "`Matrix Transform Demo <https://godotengine.org/asset-library/asset/2787>`__"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:45
+msgid "`2.5D Game Demo <https://godotengine.org/asset-library/asset/2783>`__"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:50
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:56
+#: ../../classes/class_transform2d.rst:58
+#: ../../classes/class_transform2d.rst:60
+#: ../../classes/class_transform2d.rst:94
+#: ../../classes/class_transform2d.rst:96
+#: ../../classes/class_transform2d.rst:100
+#: ../../classes/class_transform2d.rst:104
+#: ../../classes/class_transform2d.rst:152
+#: ../../classes/class_transform2d.rst:164
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:56
+msgid ":ref:`origin<class_Transform2D_property_origin>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:56
+msgid "``Vector2(0, 0)``"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:58
+msgid ":ref:`x<class_Transform2D_property_x>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:58
+msgid "``Vector2(1, 0)``"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:60
+msgid ":ref:`y<class_Transform2D_property_y>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:60
+msgid "``Vector2(0, 1)``"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:66
+msgid "Constructors"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:72
+#: ../../classes/class_transform2d.rst:74
+#: ../../classes/class_transform2d.rst:76
+#: ../../classes/class_transform2d.rst:78
+#: ../../classes/class_transform2d.rst:80
+#: ../../classes/class_transform2d.rst:92
+#: ../../classes/class_transform2d.rst:108
+#: ../../classes/class_transform2d.rst:110
+#: ../../classes/class_transform2d.rst:118
+#: ../../classes/class_transform2d.rst:120
+#: ../../classes/class_transform2d.rst:122
+#: ../../classes/class_transform2d.rst:124
+#: ../../classes/class_transform2d.rst:126
+#: ../../classes/class_transform2d.rst:128
+#: ../../classes/class_transform2d.rst:130
+#: ../../classes/class_transform2d.rst:132
+#: ../../classes/class_transform2d.rst:150
+#: ../../classes/class_transform2d.rst:154
+#: ../../classes/class_transform2d.rst:156
+#: ../../classes/class_transform2d.rst:158
+#: ../../classes/class_transform2d.rst:160
+msgid ":ref:`Transform2D<class_Transform2D>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:72
+msgid ":ref:`Transform2D<class_Transform2D_constructor_Transform2D>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:74
+msgid ":ref:`Transform2D<class_Transform2D_constructor_Transform2D>`\\ (\\ from\\: :ref:`Transform2D<class_Transform2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:76
+msgid ":ref:`Transform2D<class_Transform2D_constructor_Transform2D>`\\ (\\ rotation\\: :ref:`float<class_float>`, position\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:78
+msgid ":ref:`Transform2D<class_Transform2D_constructor_Transform2D>`\\ (\\ rotation\\: :ref:`float<class_float>`, scale\\: :ref:`Vector2<class_Vector2>`, skew\\: :ref:`float<class_float>`, position\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:80
+msgid ":ref:`Transform2D<class_Transform2D_constructor_Transform2D>`\\ (\\ x_axis\\: :ref:`Vector2<class_Vector2>`, y_axis\\: :ref:`Vector2<class_Vector2>`, origin\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:86
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:92
+msgid ":ref:`affine_inverse<class_Transform2D_method_affine_inverse>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:94
+msgid ":ref:`basis_xform<class_Transform2D_method_basis_xform>`\\ (\\ v\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:96
+msgid ":ref:`basis_xform_inv<class_Transform2D_method_basis_xform_inv>`\\ (\\ v\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:98
+#: ../../classes/class_transform2d.rst:102
+#: ../../classes/class_transform2d.rst:106
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:98
+msgid ":ref:`determinant<class_Transform2D_method_determinant>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:100
+msgid ":ref:`get_origin<class_Transform2D_method_get_origin>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:102
+msgid ":ref:`get_rotation<class_Transform2D_method_get_rotation>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:104
+msgid ":ref:`get_scale<class_Transform2D_method_get_scale>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:106
+msgid ":ref:`get_skew<class_Transform2D_method_get_skew>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:108
+msgid ":ref:`interpolate_with<class_Transform2D_method_interpolate_with>`\\ (\\ xform\\: :ref:`Transform2D<class_Transform2D>`, weight\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:110
+msgid ":ref:`inverse<class_Transform2D_method_inverse>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:112
+#: ../../classes/class_transform2d.rst:114
+#: ../../classes/class_transform2d.rst:116
+#: ../../classes/class_transform2d.rst:144
+#: ../../classes/class_transform2d.rst:162
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:112
+msgid ":ref:`is_conformal<class_Transform2D_method_is_conformal>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:114
+msgid ":ref:`is_equal_approx<class_Transform2D_method_is_equal_approx>`\\ (\\ xform\\: :ref:`Transform2D<class_Transform2D>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:116
+msgid ":ref:`is_finite<class_Transform2D_method_is_finite>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:118
+msgid ":ref:`looking_at<class_Transform2D_method_looking_at>`\\ (\\ target\\: :ref:`Vector2<class_Vector2>` = Vector2(0, 0)\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:120
+msgid ":ref:`orthonormalized<class_Transform2D_method_orthonormalized>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:122
+msgid ":ref:`rotated<class_Transform2D_method_rotated>`\\ (\\ angle\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:124
+msgid ":ref:`rotated_local<class_Transform2D_method_rotated_local>`\\ (\\ angle\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:126
+msgid ":ref:`scaled<class_Transform2D_method_scaled>`\\ (\\ scale\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:128
+msgid ":ref:`scaled_local<class_Transform2D_method_scaled_local>`\\ (\\ scale\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:130
+msgid ":ref:`translated<class_Transform2D_method_translated>`\\ (\\ offset\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:132
+msgid ":ref:`translated_local<class_Transform2D_method_translated_local>`\\ (\\ offset\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:138
+msgid "Operators"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:144
+msgid ":ref:`operator !=<class_Transform2D_operator_neq_Transform2D>`\\ (\\ right\\: :ref:`Transform2D<class_Transform2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:146
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:146
+msgid ":ref:`operator *<class_Transform2D_operator_mul_PackedVector2Array>`\\ (\\ right\\: :ref:`PackedVector2Array<class_PackedVector2Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:148
+msgid ":ref:`Rect2<class_Rect2>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:148
+msgid ":ref:`operator *<class_Transform2D_operator_mul_Rect2>`\\ (\\ right\\: :ref:`Rect2<class_Rect2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:150
+msgid ":ref:`operator *<class_Transform2D_operator_mul_Transform2D>`\\ (\\ right\\: :ref:`Transform2D<class_Transform2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:152
+msgid ":ref:`operator *<class_Transform2D_operator_mul_Vector2>`\\ (\\ right\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:154
+msgid ":ref:`operator *<class_Transform2D_operator_mul_float>`\\ (\\ right\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:156
+msgid ":ref:`operator *<class_Transform2D_operator_mul_int>`\\ (\\ right\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:158
+msgid ":ref:`operator /<class_Transform2D_operator_div_float>`\\ (\\ right\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:160
+msgid ":ref:`operator /<class_Transform2D_operator_div_int>`\\ (\\ right\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:162
+msgid ":ref:`operator ==<class_Transform2D_operator_eq_Transform2D>`\\ (\\ right\\: :ref:`Transform2D<class_Transform2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:164
+msgid ":ref:`operator []<class_Transform2D_operator_idx_int>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:174
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:180
+msgid "**IDENTITY** = ``Transform2D(1, 0, 0, 1, 0, 0)`` :ref:`🔗<class_Transform2D_constant_IDENTITY>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:182
+msgid "The identity **Transform2D**. This is a transform with no translation, no rotation, and a scale of :ref:`Vector2.ONE<class_Vector2_constant_ONE>`. This also means that:"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:184
+msgid "The :ref:`x<class_Transform2D_property_x>` points right (:ref:`Vector2.RIGHT<class_Vector2_constant_RIGHT>`);"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:186
+msgid "The :ref:`y<class_Transform2D_property_y>` points down (:ref:`Vector2.DOWN<class_Vector2_constant_DOWN>`)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:199
+msgid "If a :ref:`Vector2<class_Vector2>`, a :ref:`Rect2<class_Rect2>`, a :ref:`PackedVector2Array<class_PackedVector2Array>`, or another **Transform2D** is transformed (multiplied) by this constant, no transformation occurs."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:201
+msgid "\\ **Note:** In GDScript, this constant is equivalent to creating a :ref:`Transform2D<class_Transform2D_constructor_Transform2D>` without any arguments. It can be used to make your code clearer, and for consistency with C#."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:207
+msgid "**FLIP_X** = ``Transform2D(-1, 0, 0, 1, 0, 0)`` :ref:`🔗<class_Transform2D_constant_FLIP_X>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:209
+msgid "When any transform is multiplied by :ref:`FLIP_X<class_Transform2D_constant_FLIP_X>`, it negates all components of the :ref:`x<class_Transform2D_property_x>` axis (the X column)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:211
+msgid "When :ref:`FLIP_X<class_Transform2D_constant_FLIP_X>` is multiplied by any transform, it negates the :ref:`Vector2.x<class_Vector2_property_x>` component of all axes (the X row)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:217
+msgid "**FLIP_Y** = ``Transform2D(1, 0, 0, -1, 0, 0)`` :ref:`🔗<class_Transform2D_constant_FLIP_Y>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:219
+msgid "When any transform is multiplied by :ref:`FLIP_Y<class_Transform2D_constant_FLIP_Y>`, it negates all components of the :ref:`y<class_Transform2D_property_y>` axis (the Y column)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:221
+msgid "When :ref:`FLIP_Y<class_Transform2D_constant_FLIP_Y>` is multiplied by any transform, it negates the :ref:`Vector2.y<class_Vector2_property_y>` component of all axes (the Y row)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:230
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:236
+msgid ":ref:`Vector2<class_Vector2>` **origin** = ``Vector2(0, 0)`` :ref:`🔗<class_Transform2D_property_origin>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:238
+msgid "The translation offset of this transform, and the column ``2`` of the matrix. In 2D space, this can be seen as the position."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:248
+msgid ":ref:`Vector2<class_Vector2>` **x** = ``Vector2(1, 0)`` :ref:`🔗<class_Transform2D_property_x>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:250
+msgid "The transform basis's X axis, and the column ``0`` of the matrix. Combined with :ref:`y<class_Transform2D_property_y>`, this represents the transform's rotation, scale, and skew."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:252
+msgid "On the identity transform, this vector points right (:ref:`Vector2.RIGHT<class_Vector2_constant_RIGHT>`)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:262
+msgid ":ref:`Vector2<class_Vector2>` **y** = ``Vector2(0, 1)`` :ref:`🔗<class_Transform2D_property_y>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:264
+msgid "The transform basis's Y axis, and the column ``1`` of the matrix. Combined with :ref:`x<class_Transform2D_property_x>`, this represents the transform's rotation, scale, and skew."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:266
+msgid "On the identity transform, this vector points down (:ref:`Vector2.DOWN<class_Vector2_constant_DOWN>`)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:275
+msgid "Constructor Descriptions"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:281
+msgid ":ref:`Transform2D<class_Transform2D>` **Transform2D**\\ (\\ ) :ref:`🔗<class_Transform2D_constructor_Transform2D>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:283
+msgid "Constructs a **Transform2D** identical to :ref:`IDENTITY<class_Transform2D_constant_IDENTITY>`."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:285
+msgid "\\ **Note:** In C#, this constructs a **Transform2D** with all of its components set to :ref:`Vector2.ZERO<class_Vector2_constant_ZERO>`."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:293
+msgid ":ref:`Transform2D<class_Transform2D>` **Transform2D**\\ (\\ from\\: :ref:`Transform2D<class_Transform2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:295
+msgid "Constructs a **Transform2D** as a copy of the given **Transform2D**."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:303
+msgid ":ref:`Transform2D<class_Transform2D>` **Transform2D**\\ (\\ rotation\\: :ref:`float<class_float>`, position\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:305
+msgid "Constructs a **Transform2D** from a given angle (in radians) and position."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:313
+msgid ":ref:`Transform2D<class_Transform2D>` **Transform2D**\\ (\\ rotation\\: :ref:`float<class_float>`, scale\\: :ref:`Vector2<class_Vector2>`, skew\\: :ref:`float<class_float>`, position\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:315
+msgid "Constructs a **Transform2D** from a given angle (in radians), scale, skew (in radians), and position."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:323
+msgid ":ref:`Transform2D<class_Transform2D>` **Transform2D**\\ (\\ x_axis\\: :ref:`Vector2<class_Vector2>`, y_axis\\: :ref:`Vector2<class_Vector2>`, origin\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:325
+msgid "Constructs a **Transform2D** from 3 :ref:`Vector2<class_Vector2>` values representing :ref:`x<class_Transform2D_property_x>`, :ref:`y<class_Transform2D_property_y>`, and the :ref:`origin<class_Transform2D_property_origin>` (the three matrix columns)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:334
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:340
+msgid ":ref:`Transform2D<class_Transform2D>` **affine_inverse**\\ (\\ ) |const| :ref:`🔗<class_Transform2D_method_affine_inverse>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:342
+msgid "Returns the inverted version of this transform. Unlike :ref:`inverse()<class_Transform2D_method_inverse>`, this method works with almost any basis, including non-uniform ones, but is slower."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:344
+msgid "\\ **Note:** For this method to return correctly, the transform's basis needs to have a determinant that is not exactly ``0.0`` (see :ref:`determinant()<class_Transform2D_method_determinant>`)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:354
+msgid ":ref:`Vector2<class_Vector2>` **basis_xform**\\ (\\ v\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_Transform2D_method_basis_xform>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:356
+msgid "Returns a copy of the ``v`` vector, transformed (multiplied) by the transform basis's matrix. Unlike the multiplication operator (``*``), this method ignores the :ref:`origin<class_Transform2D_property_origin>`."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:366
+msgid ":ref:`Vector2<class_Vector2>` **basis_xform_inv**\\ (\\ v\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_Transform2D_method_basis_xform_inv>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:368
+msgid "Returns a copy of the ``v`` vector, transformed (multiplied) by the inverse transform basis's matrix (see :ref:`inverse()<class_Transform2D_method_inverse>`). This method ignores the :ref:`origin<class_Transform2D_property_origin>`."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:370
+msgid "\\ **Note:** This method assumes that this transform's basis is *orthonormal* (see :ref:`orthonormalized()<class_Transform2D_method_orthonormalized>`). If the basis is not orthonormal, ``transform.affine_inverse().basis_xform(vector)`` should be used instead (see :ref:`affine_inverse()<class_Transform2D_method_affine_inverse>`)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:380
+msgid ":ref:`float<class_float>` **determinant**\\ (\\ ) |const| :ref:`🔗<class_Transform2D_method_determinant>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:382
+msgid "Returns the `determinant <https://en.wikipedia.org/wiki/Determinant>`__ of this transform basis's matrix. For advanced math, this number can be used to determine a few attributes:"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:384
+msgid "If the determinant is exactly ``0.0``, the basis is not invertible (see :ref:`inverse()<class_Transform2D_method_inverse>`)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:386
+msgid "If the determinant is a negative number, the basis represents a negative scale."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:388
+msgid "\\ **Note:** If the basis's scale is the same for every axis, its determinant is always that scale by the power of 2."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:398
+msgid ":ref:`Vector2<class_Vector2>` **get_origin**\\ (\\ ) |const| :ref:`🔗<class_Transform2D_method_get_origin>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:400
+msgid "Returns this transform's translation. Equivalent to :ref:`origin<class_Transform2D_property_origin>`."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:410
+msgid ":ref:`float<class_float>` **get_rotation**\\ (\\ ) |const| :ref:`🔗<class_Transform2D_method_get_rotation>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:412
+msgid "Returns this transform's rotation (in radians). This is equivalent to :ref:`x<class_Transform2D_property_x>`'s angle (see :ref:`Vector2.angle()<class_Vector2_method_angle>`)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:422
+msgid ":ref:`Vector2<class_Vector2>` **get_scale**\\ (\\ ) |const| :ref:`🔗<class_Transform2D_method_get_scale>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:424
+msgid "Returns the length of both :ref:`x<class_Transform2D_property_x>` and :ref:`y<class_Transform2D_property_y>`, as a :ref:`Vector2<class_Vector2>`. If this transform's basis is not skewed, this value is the scaling factor. It is not affected by rotation."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:455
+msgid "\\ **Note:** If the value returned by :ref:`determinant()<class_Transform2D_method_determinant>` is negative, the scale is also negative."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:465
+msgid ":ref:`float<class_float>` **get_skew**\\ (\\ ) |const| :ref:`🔗<class_Transform2D_method_get_skew>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:467
+msgid "Returns this transform's skew (in radians)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:477
+msgid ":ref:`Transform2D<class_Transform2D>` **interpolate_with**\\ (\\ xform\\: :ref:`Transform2D<class_Transform2D>`, weight\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Transform2D_method_interpolate_with>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:479
+msgid "Returns the result of the linear interpolation between this transform and ``xform`` by the given ``weight``."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:481
+msgid "The ``weight`` should be between ``0.0`` and ``1.0`` (inclusive). Values outside this range are allowed and can be used to perform *extrapolation* instead."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:491
+msgid ":ref:`Transform2D<class_Transform2D>` **inverse**\\ (\\ ) |const| :ref:`🔗<class_Transform2D_method_inverse>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:493
+msgid "Returns the `inverted version of this transform <https://en.wikipedia.org/wiki/Invertible_matrix>`__."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:495
+msgid "\\ **Note:** For this method to return correctly, the transform's basis needs to be *orthonormal* (see :ref:`orthonormalized()<class_Transform2D_method_orthonormalized>`). That means the basis should only represent a rotation. If it does not, use :ref:`affine_inverse()<class_Transform2D_method_affine_inverse>` instead."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:505
+msgid ":ref:`bool<class_bool>` **is_conformal**\\ (\\ ) |const| :ref:`🔗<class_Transform2D_method_is_conformal>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:507
+msgid "Returns ``true`` if this transform's basis is conformal. A conformal basis is both *orthogonal* (the axes are perpendicular to each other) and *uniform* (the axes share the same length). This method can be especially useful during physics calculations."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:517
+msgid ":ref:`bool<class_bool>` **is_equal_approx**\\ (\\ xform\\: :ref:`Transform2D<class_Transform2D>`\\ ) |const| :ref:`🔗<class_Transform2D_method_is_equal_approx>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:519
+msgid "Returns ``true`` if this transform and ``xform`` are approximately equal, by running :ref:`@GlobalScope.is_equal_approx()<class_@GlobalScope_method_is_equal_approx>` on each component."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:529
+msgid ":ref:`bool<class_bool>` **is_finite**\\ (\\ ) |const| :ref:`🔗<class_Transform2D_method_is_finite>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:531
+msgid "Returns ``true`` if this transform is finite, by calling :ref:`@GlobalScope.is_finite()<class_@GlobalScope_method_is_finite>` on each component."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:541
+msgid ":ref:`Transform2D<class_Transform2D>` **looking_at**\\ (\\ target\\: :ref:`Vector2<class_Vector2>` = Vector2(0, 0)\\ ) |const| :ref:`🔗<class_Transform2D_method_looking_at>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:543
+msgid "Returns a copy of the transform rotated such that the rotated X-axis points towards the ``target`` position, in global space."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:553
+msgid ":ref:`Transform2D<class_Transform2D>` **orthonormalized**\\ (\\ ) |const| :ref:`🔗<class_Transform2D_method_orthonormalized>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:555
+msgid "Returns a copy of this transform with its basis orthonormalized. An orthonormal basis is both *orthogonal* (the axes are perpendicular to each other) and *normalized* (the axes have a length of ``1.0``), which also means it can only represent a rotation."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:565
+msgid ":ref:`Transform2D<class_Transform2D>` **rotated**\\ (\\ angle\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Transform2D_method_rotated>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:567
+msgid "Returns a copy of this transform rotated by the given ``angle`` (in radians)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:569
+msgid "If ``angle`` is positive, the transform is rotated clockwise."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:571
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding rotation transform ``R`` from the left, i.e., ``R * X``."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:573
+#: ../../classes/class_transform2d.rst:605
+#: ../../classes/class_transform2d.rst:637
+msgid "This can be seen as transforming with respect to the global/parent frame."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:583
+msgid ":ref:`Transform2D<class_Transform2D>` **rotated_local**\\ (\\ angle\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Transform2D_method_rotated_local>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:585
+msgid "Returns a copy of the transform rotated by the given ``angle`` (in radians)."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:587
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding rotation transform ``R`` from the right, i.e., ``X * R``."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:589
+#: ../../classes/class_transform2d.rst:621
+#: ../../classes/class_transform2d.rst:653
+msgid "This can be seen as transforming with respect to the local frame."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:599
+msgid ":ref:`Transform2D<class_Transform2D>` **scaled**\\ (\\ scale\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_Transform2D_method_scaled>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:601
+#: ../../classes/class_transform2d.rst:617
+msgid "Returns a copy of the transform scaled by the given ``scale`` factor."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:603
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding scaling transform ``S`` from the left, i.e., ``S * X``."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:615
+msgid ":ref:`Transform2D<class_Transform2D>` **scaled_local**\\ (\\ scale\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_Transform2D_method_scaled_local>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:619
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding scaling transform ``S`` from the right, i.e., ``X * S``."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:631
+msgid ":ref:`Transform2D<class_Transform2D>` **translated**\\ (\\ offset\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_Transform2D_method_translated>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:633
+#: ../../classes/class_transform2d.rst:649
+msgid "Returns a copy of the transform translated by the given ``offset``."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:635
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding translation transform ``T`` from the left, i.e., ``T * X``."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:647
+msgid ":ref:`Transform2D<class_Transform2D>` **translated_local**\\ (\\ offset\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_Transform2D_method_translated_local>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:651
+msgid "This method is an optimized version of multiplying the given transform ``X`` with a corresponding translation transform ``T`` from the right, i.e., ``X * T``."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:662
+msgid "Operator Descriptions"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:668
+msgid ":ref:`bool<class_bool>` **operator !=**\\ (\\ right\\: :ref:`Transform2D<class_Transform2D>`\\ ) :ref:`🔗<class_Transform2D_operator_neq_Transform2D>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:670
+msgid "Returns ``true`` if the components of both transforms are not equal."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:672
+#: ../../classes/class_transform2d.rst:794
+msgid "\\ **Note:** Due to floating-point precision errors, consider using :ref:`is_equal_approx()<class_Transform2D_method_is_equal_approx>` instead, which is more reliable."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:682
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>` **operator ***\\ (\\ right\\: :ref:`PackedVector2Array<class_PackedVector2Array>`\\ ) :ref:`🔗<class_Transform2D_operator_mul_PackedVector2Array>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:684
+msgid "Transforms (multiplies) every :ref:`Vector2<class_Vector2>` element of the given :ref:`PackedVector2Array<class_PackedVector2Array>` by this transformation matrix."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:686
+msgid "On larger arrays, this operation is much faster than transforming each :ref:`Vector2<class_Vector2>` individually."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:696
+msgid ":ref:`Rect2<class_Rect2>` **operator ***\\ (\\ right\\: :ref:`Rect2<class_Rect2>`\\ ) :ref:`🔗<class_Transform2D_operator_mul_Rect2>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:698
+msgid "Transforms (multiplies) the :ref:`Rect2<class_Rect2>` by this transformation matrix."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:708
+msgid ":ref:`Transform2D<class_Transform2D>` **operator ***\\ (\\ right\\: :ref:`Transform2D<class_Transform2D>`\\ ) :ref:`🔗<class_Transform2D_operator_mul_Transform2D>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:710
+msgid "Transforms (multiplies) this transform by the ``right`` transform."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:712
+msgid "This is the operation performed between parent and child :ref:`CanvasItem<class_CanvasItem>` nodes."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:714
+msgid "\\ **Note:** If you need to only modify one attribute of this transform, consider using one of the following methods, instead:"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:716
+msgid "For translation, see :ref:`translated()<class_Transform2D_method_translated>` or :ref:`translated_local()<class_Transform2D_method_translated_local>`."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:718
+msgid "For rotation, see :ref:`rotated()<class_Transform2D_method_rotated>` or :ref:`rotated_local()<class_Transform2D_method_rotated_local>`."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:720
+msgid "For scale, see :ref:`scaled()<class_Transform2D_method_scaled>` or :ref:`scaled_local()<class_Transform2D_method_scaled_local>`."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:730
+msgid ":ref:`Vector2<class_Vector2>` **operator ***\\ (\\ right\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_Transform2D_operator_mul_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:732
+msgid "Transforms (multiplies) the :ref:`Vector2<class_Vector2>` by this transformation matrix."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:742
+msgid ":ref:`Transform2D<class_Transform2D>` **operator ***\\ (\\ right\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Transform2D_operator_mul_float>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:744
+msgid "Multiplies all components of the **Transform2D** by the given :ref:`float<class_float>`, including the :ref:`origin<class_Transform2D_property_origin>`. This affects the transform's scale uniformly."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:754
+msgid ":ref:`Transform2D<class_Transform2D>` **operator ***\\ (\\ right\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Transform2D_operator_mul_int>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:756
+msgid "Multiplies all components of the **Transform2D** by the given :ref:`int<class_int>`, including the :ref:`origin<class_Transform2D_property_origin>`. This affects the transform's scale uniformly."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:766
+msgid ":ref:`Transform2D<class_Transform2D>` **operator /**\\ (\\ right\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Transform2D_operator_div_float>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:768
+msgid "Divides all components of the **Transform2D** by the given :ref:`float<class_float>`, including the :ref:`origin<class_Transform2D_property_origin>`. This affects the transform's scale uniformly."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:778
+msgid ":ref:`Transform2D<class_Transform2D>` **operator /**\\ (\\ right\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Transform2D_operator_div_int>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:780
+msgid "Divides all components of the **Transform2D** by the given :ref:`int<class_int>`, including the :ref:`origin<class_Transform2D_property_origin>`. This affects the transform's scale uniformly."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:790
+msgid ":ref:`bool<class_bool>` **operator ==**\\ (\\ right\\: :ref:`Transform2D<class_Transform2D>`\\ ) :ref:`🔗<class_Transform2D_operator_eq_Transform2D>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:792
+msgid "Returns ``true`` if the components of both transforms are exactly equal."
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:804
+msgid ":ref:`Vector2<class_Vector2>` **operator []**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Transform2D_operator_idx_int>`"
+msgstr ""
+
+#: ../../classes/class_transform2d.rst:806
+msgid "Accesses each axis (column) of this transform by their index. Index ``0`` is the same as :ref:`x<class_Transform2D_property_x>`, index ``1`` is the same as :ref:`y<class_Transform2D_property_y>`, and index ``2`` is the same as :ref:`origin<class_Transform2D_property_origin>`."
+msgstr ""

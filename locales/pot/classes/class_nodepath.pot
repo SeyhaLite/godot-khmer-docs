@@ -1,0 +1,357 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_nodepath.rst:11
+msgid "NodePath"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:13
+msgid "A pre-parsed scene tree path."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:18
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:20
+msgid "The **NodePath** built-in :ref:`Variant<class_Variant>` type represents a path to a node or property in a hierarchy of nodes. It is designed to be efficiently passed into many built-in methods (such as :ref:`Node.get_node()<class_Node_method_get_node>`, :ref:`Object.set_indexed()<class_Object_method_set_indexed>`, :ref:`Tween.tween_property()<class_Tween_method_tween_property>`, etc.) without a hard dependence on the node or property they point to."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:22
+msgid "A node path is represented as a :ref:`String<class_String>` composed of slash-separated (``/``) node names and colon-separated (``:``) property names (also called \"subnames\"). Similar to a filesystem path, ``\"..\"`` and ``\".\"`` are special node names. They refer to the parent node and the current node, respectively."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:24
+msgid "The following examples are paths relative to the current node:"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:35
+msgid "A leading slash means the path is absolute, and begins from the :ref:`SceneTree<class_SceneTree>`:"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:43
+msgid "Despite their name, node paths may also point to a property:"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:52
+msgid "In some situations, it's possible to omit the leading ``:`` when pointing to an object's property. As an example, this is the case with :ref:`Object.set_indexed()<class_Object_method_set_indexed>` and :ref:`Tween.tween_property()<class_Tween_method_tween_property>`, as those methods call :ref:`get_as_property_path()<class_NodePath_method_get_as_property_path>` under the hood. However, it's generally recommended to keep the ``:`` prefix."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:54
+msgid "Node paths cannot check whether they are valid and may point to nodes or properties that do not exist. Their meaning depends entirely on the context in which they're used."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:56
+msgid "You usually do not have to worry about the **NodePath** type, as strings are automatically converted to the type when necessary. There are still times when defining node paths is useful. For example, exported **NodePath** properties allow you to easily select any node within the currently edited scene. They are also automatically updated when moving, renaming or deleting nodes in the scene tree editor. See also :ref:`@GDScript.@export_node_path<class_@GDScript_annotation_@export_node_path>`."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:58
+msgid "See also :ref:`StringName<class_StringName>`, which is a similar type designed for optimized strings."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:60
+msgid "\\ **Note:** In a boolean context, a **NodePath** will evaluate to ``false`` if it is empty (``NodePath(\"\")``). Otherwise, a **NodePath** will always evaluate to ``true``."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:64
+msgid "There are notable differences when using this API with C#. See :ref:`doc_c_sharp_differences` for more information."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:69
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:71
+msgid "`2D Role Playing Game (RPG) Demo <https://godotengine.org/asset-library/asset/2729>`__"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:76
+msgid "Constructors"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:82
+#: ../../classes/class_nodepath.rst:84
+#: ../../classes/class_nodepath.rst:86
+#: ../../classes/class_nodepath.rst:98
+#: ../../classes/class_nodepath.rst:118
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:82
+msgid ":ref:`NodePath<class_NodePath_constructor_NodePath>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:84
+msgid ":ref:`NodePath<class_NodePath_constructor_NodePath>`\\ (\\ from\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:86
+msgid ":ref:`NodePath<class_NodePath_constructor_NodePath>`\\ (\\ from\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:92
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:98
+msgid ":ref:`get_as_property_path<class_NodePath_method_get_as_property_path>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:100
+#: ../../classes/class_nodepath.rst:102
+#: ../../classes/class_nodepath.rst:104
+#: ../../classes/class_nodepath.rst:108
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:100
+msgid ":ref:`get_concatenated_names<class_NodePath_method_get_concatenated_names>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:102
+msgid ":ref:`get_concatenated_subnames<class_NodePath_method_get_concatenated_subnames>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:104
+msgid ":ref:`get_name<class_NodePath_method_get_name>`\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:106
+#: ../../classes/class_nodepath.rst:110
+#: ../../classes/class_nodepath.rst:112
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:106
+msgid ":ref:`get_name_count<class_NodePath_method_get_name_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:108
+msgid ":ref:`get_subname<class_NodePath_method_get_subname>`\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:110
+msgid ":ref:`get_subname_count<class_NodePath_method_get_subname_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:112
+msgid ":ref:`hash<class_NodePath_method_hash>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:114
+#: ../../classes/class_nodepath.rst:116
+#: ../../classes/class_nodepath.rst:130
+#: ../../classes/class_nodepath.rst:132
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:114
+msgid ":ref:`is_absolute<class_NodePath_method_is_absolute>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:116
+msgid ":ref:`is_empty<class_NodePath_method_is_empty>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:118
+msgid ":ref:`slice<class_NodePath_method_slice>`\\ (\\ begin\\: :ref:`int<class_int>`, end\\: :ref:`int<class_int>` = 2147483647\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:124
+msgid "Operators"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:130
+msgid ":ref:`operator !=<class_NodePath_operator_neq_NodePath>`\\ (\\ right\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:132
+msgid ":ref:`operator ==<class_NodePath_operator_eq_NodePath>`\\ (\\ right\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:142
+msgid "Constructor Descriptions"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:148
+msgid ":ref:`NodePath<class_NodePath>` **NodePath**\\ (\\ ) :ref:`🔗<class_NodePath_constructor_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:150
+msgid "Constructs an empty **NodePath**."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:158
+msgid ":ref:`NodePath<class_NodePath>` **NodePath**\\ (\\ from\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:160
+msgid "Constructs a **NodePath** as a copy of the given **NodePath**."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:168
+msgid ":ref:`NodePath<class_NodePath>` **NodePath**\\ (\\ from\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:170
+msgid "Constructs a **NodePath** from a :ref:`String<class_String>`. The created path is absolute if prefixed with a slash (see :ref:`is_absolute()<class_NodePath_method_is_absolute>`)."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:172
+msgid "The \"subnames\" optionally included after the path to the target node can point to properties, and can also be nested."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:174
+msgid "The following strings can be valid node paths:"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:195
+msgid "\\ **Note:** In GDScript, it's also possible to convert a constant string into a node path by prefixing it with ``^``. ``^\"path/to/node\"`` is equivalent to ``NodePath(\"path/to/node\")``."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:204
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:210
+msgid ":ref:`NodePath<class_NodePath>` **get_as_property_path**\\ (\\ ) |const| :ref:`🔗<class_NodePath_method_get_as_property_path>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:212
+msgid "Returns a copy of this node path with a colon character (``:``) prefixed, transforming it to a pure property path with no node names (relative to the current node)."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:245
+msgid ":ref:`StringName<class_StringName>` **get_concatenated_names**\\ (\\ ) |const| :ref:`🔗<class_NodePath_method_get_concatenated_names>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:247
+msgid "Returns all node names concatenated with a slash character (``/``) as a single :ref:`StringName<class_StringName>`."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:257
+msgid ":ref:`StringName<class_StringName>` **get_concatenated_subnames**\\ (\\ ) |const| :ref:`🔗<class_NodePath_method_get_concatenated_subnames>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:259
+msgid "Returns all property subnames concatenated with a colon character (``:``) as a single :ref:`StringName<class_StringName>`."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:284
+msgid ":ref:`StringName<class_StringName>` **get_name**\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_NodePath_method_get_name>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:286
+msgid "Returns the node name indicated by ``idx``, starting from 0. If ``idx`` is out of bounds, an error is generated. See also :ref:`get_subname_count()<class_NodePath_method_get_subname_count>` and :ref:`get_name_count()<class_NodePath_method_get_name_count>`."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:315
+msgid ":ref:`int<class_int>` **get_name_count**\\ (\\ ) |const| :ref:`🔗<class_NodePath_method_get_name_count>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:317
+msgid "Returns the number of node names in the path. Property subnames are not included."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:319
+msgid "For example, ``\"../RigidBody2D/Sprite2D:texture\"`` contains 3 node names."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:329
+msgid ":ref:`StringName<class_StringName>` **get_subname**\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_NodePath_method_get_subname>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:331
+msgid "Returns the property name indicated by ``idx``, starting from 0. If ``idx`` is out of bounds, an error is generated. See also :ref:`get_subname_count()<class_NodePath_method_get_subname_count>`."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:358
+msgid ":ref:`int<class_int>` **get_subname_count**\\ (\\ ) |const| :ref:`🔗<class_NodePath_method_get_subname_count>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:360
+msgid "Returns the number of property names (\"subnames\") in the path. Each subname in the node path is listed after a colon character (``:``)."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:362
+msgid "For example, ``\"Level/RigidBody2D/Sprite2D:texture:resource_name\"`` contains 2 subnames."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:372
+msgid ":ref:`int<class_int>` **hash**\\ (\\ ) |const| :ref:`🔗<class_NodePath_method_hash>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:374
+msgid "Returns the 32-bit hash value representing the node path's contents."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:376
+msgid "\\ **Note:** Node paths with equal hash values are *not* guaranteed to be the same, as a result of hash collisions. Node paths with different hash values are guaranteed to be different."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:386
+msgid ":ref:`bool<class_bool>` **is_absolute**\\ (\\ ) |const| :ref:`🔗<class_NodePath_method_is_absolute>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:388
+msgid "Returns ``true`` if the node path is absolute. Unlike a relative path, an absolute path is represented by a leading slash character (``/``) and always begins from the :ref:`SceneTree<class_SceneTree>`. It can be used to reliably access nodes from the root node (e.g. ``\"/root/Global\"`` if an autoload named \"Global\" exists)."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:398
+msgid ":ref:`bool<class_bool>` **is_empty**\\ (\\ ) |const| :ref:`🔗<class_NodePath_method_is_empty>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:400
+msgid "Returns ``true`` if the node path has been constructed from an empty :ref:`String<class_String>` (``\"\"``)."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:410
+msgid ":ref:`NodePath<class_NodePath>` **slice**\\ (\\ begin\\: :ref:`int<class_int>`, end\\: :ref:`int<class_int>` = 2147483647\\ ) |const| :ref:`🔗<class_NodePath_method_slice>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:412
+msgid "Returns the slice of the **NodePath**, from ``begin`` (inclusive) to ``end`` (exclusive), as a new **NodePath**."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:414
+msgid "The absolute value of ``begin`` and ``end`` will be clamped to the sum of :ref:`get_name_count()<class_NodePath_method_get_name_count>` and :ref:`get_subname_count()<class_NodePath_method_get_subname_count>`, so the default value for ``end`` makes it slice to the end of the **NodePath** by default (i.e. ``path.slice(1)`` is a shorthand for ``path.slice(1, path.get_name_count() + path.get_subname_count())``)."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:416
+msgid "If either ``begin`` or ``end`` are negative, they will be relative to the end of the **NodePath** (i.e. ``path.slice(0, -2)`` is a shorthand for ``path.slice(0, path.get_name_count() + path.get_subname_count() - 2)``)."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:425
+msgid "Operator Descriptions"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:431
+msgid ":ref:`bool<class_bool>` **operator !=**\\ (\\ right\\: :ref:`NodePath<class_NodePath>`\\ ) :ref:`🔗<class_NodePath_operator_neq_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:433
+msgid "Returns ``true`` if two node paths are not equal."
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:443
+msgid ":ref:`bool<class_bool>` **operator ==**\\ (\\ right\\: :ref:`NodePath<class_NodePath>`\\ ) :ref:`🔗<class_NodePath_operator_eq_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_nodepath.rst:445
+msgid "Returns ``true`` if two node paths are equal, that is, they are composed of the same node names and subnames in the same order."
+msgstr ""

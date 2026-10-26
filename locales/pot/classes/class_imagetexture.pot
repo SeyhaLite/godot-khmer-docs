@@ -1,0 +1,163 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_imagetexture.rst:11
+msgid "ImageTexture"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:13
+msgid "**Inherits:** :ref:`Texture2D<class_Texture2D>` **<** :ref:`Texture<class_Texture>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:15
+msgid "A :ref:`Texture2D<class_Texture2D>` based on an :ref:`Image<class_Image>`."
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:22
+msgid "A :ref:`Texture2D<class_Texture2D>` based on an :ref:`Image<class_Image>`. For an image to be displayed, an **ImageTexture** has to be created from it using the :ref:`create_from_image()<class_ImageTexture_method_create_from_image>` method:"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:30
+msgid "This way, textures can be created at run-time by loading images both from within the editor and externally."
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:32
+msgid "\\ **Warning:** Prefer to load imported textures with :ref:`@GDScript.load()<class_@GDScript_method_load>` over loading them from within the filesystem dynamically with :ref:`Image.load()<class_Image_method_load>`, as it may not work in exported projects:"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:39
+msgid "This is because images have to be imported as a :ref:`CompressedTexture2D<class_CompressedTexture2D>` first to be loaded with :ref:`@GDScript.load()<class_@GDScript_method_load>`. If you'd still like to load an image file just like any other :ref:`Resource<class_Resource>`, import it as an :ref:`Image<class_Image>` resource instead, and then load it normally using the :ref:`@GDScript.load()<class_@GDScript_method_load>` method."
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:41
+msgid "\\ **Note:** The image can be retrieved from an imported texture using the :ref:`Texture2D.get_image()<class_Texture2D_method_get_image>` method, which returns a copy of the image:"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:48
+msgid "An **ImageTexture** is not meant to be operated from within the editor interface directly, and is mostly useful for rendering images on screen dynamically via code. If you need to generate images procedurally from within the editor, consider saving and importing images as custom texture resources implementing a new :ref:`EditorImportPlugin<class_EditorImportPlugin>`."
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:50
+msgid "\\ **Note:** The maximum texture size is 16384×16384 pixels due to graphics hardware limitations."
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:55
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:57
+msgid ":doc:`Importing images <../tutorials/assets_pipeline/importing_images>`"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:62
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:68
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:68
+msgid "resource_local_to_scene"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:68
+msgid "``false`` (overrides :ref:`Resource<class_Resource_property_resource_local_to_scene>`)"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:74
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:80
+msgid ":ref:`ImageTexture<class_ImageTexture>`"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:80
+msgid ":ref:`create_from_image<class_ImageTexture_method_create_from_image>`\\ (\\ image\\: :ref:`Image<class_Image>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:82
+#: ../../classes/class_imagetexture.rst:84
+#: ../../classes/class_imagetexture.rst:86
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:82
+msgid ":ref:`set_image<class_ImageTexture_method_set_image>`\\ (\\ image\\: :ref:`Image<class_Image>`\\ )"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:84
+msgid ":ref:`set_size_override<class_ImageTexture_method_set_size_override>`\\ (\\ size\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:86
+msgid ":ref:`update<class_ImageTexture_method_update>`\\ (\\ image\\: :ref:`Image<class_Image>`\\ )"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:96
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:102
+msgid ":ref:`ImageTexture<class_ImageTexture>` **create_from_image**\\ (\\ image\\: :ref:`Image<class_Image>`\\ ) |static| :ref:`🔗<class_ImageTexture_method_create_from_image>`"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:104
+msgid "Creates a new **ImageTexture** and initializes it by allocating and setting the data from an :ref:`Image<class_Image>`."
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:114
+msgid "|void| **set_image**\\ (\\ image\\: :ref:`Image<class_Image>`\\ ) :ref:`🔗<class_ImageTexture_method_set_image>`"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:116
+msgid "Replaces the texture's data with a new :ref:`Image<class_Image>`. This will re-allocate new memory for the texture."
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:118
+msgid "If you want to update the image, but don't need to change its parameters (format, size), use :ref:`update()<class_ImageTexture_method_update>` instead for better performance."
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:128
+msgid "|void| **set_size_override**\\ (\\ size\\: :ref:`Vector2i<class_Vector2i>`\\ ) :ref:`🔗<class_ImageTexture_method_set_size_override>`"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:130
+msgid "Resizes the texture to the specified dimensions."
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:140
+msgid "|void| **update**\\ (\\ image\\: :ref:`Image<class_Image>`\\ ) :ref:`🔗<class_ImageTexture_method_update>`"
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:142
+msgid "Replaces the texture's data with a new :ref:`Image<class_Image>`."
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:144
+msgid "\\ **Note:** The texture has to be created using :ref:`create_from_image()<class_ImageTexture_method_create_from_image>` or initialized first with the :ref:`set_image()<class_ImageTexture_method_set_image>` method before it can be updated. The new image dimensions, format, and mipmaps configuration should match the existing texture's image configuration."
+msgstr ""
+
+#: ../../classes/class_imagetexture.rst:146
+msgid "Use this method over :ref:`set_image()<class_ImageTexture_method_set_image>` if you need to update the texture frequently, which is faster than allocating additional memory for a new texture each time."
+msgstr ""

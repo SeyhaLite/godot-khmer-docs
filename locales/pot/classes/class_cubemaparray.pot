@@ -1,0 +1,101 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_cubemaparray.rst:11
+msgid "CubemapArray"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:13
+msgid "**Inherits:** :ref:`ImageTextureLayered<class_ImageTextureLayered>` **<** :ref:`TextureLayered<class_TextureLayered>` **<** :ref:`Texture<class_Texture>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:15
+msgid "An array of :ref:`Cubemap<class_Cubemap>`\\ s, stored together and with a single reference."
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:22
+msgid "**CubemapArray**\\ s are made of an array of :ref:`Cubemap<class_Cubemap>`\\ s. Like :ref:`Cubemap<class_Cubemap>`\\ s, they are made of multiple textures, the amount of which must be divisible by 6 (one for each face of the cube)."
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:24
+msgid "The primary benefit of **CubemapArray**\\ s is that they can be accessed in shader code using a single texture reference. In other words, you can pass multiple :ref:`Cubemap<class_Cubemap>`\\ s into a shader using a single **CubemapArray**. :ref:`Cubemap<class_Cubemap>`\\ s are allocated in adjacent cache regions on the GPU, which makes **CubemapArray**\\ s the most efficient way to store multiple :ref:`Cubemap<class_Cubemap>`\\ s."
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:26
+msgid "Godot uses **CubemapArray**\\ s internally for many effects, including the :ref:`Sky<class_Sky>` if you set :ref:`ProjectSettings.rendering/reflections/sky_reflections/texture_array_reflections<class_ProjectSettings_property_rendering/reflections/sky_reflections/texture_array_reflections>` to ``true``."
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:28
+msgid "To create such a texture file yourself, reimport your image files using the Godot Editor import presets. To create a CubemapArray from code, use :ref:`ImageTextureLayered.create_from_images()<class_ImageTextureLayered_method_create_from_images>` on an instance of the CubemapArray class."
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:30
+msgid "The expected image order is X+, X-, Y+, Y-, Z+, Z- (in Godot's coordinate system, so Y+ is \"up\" and Z- is \"forward\"). You can use one of the following templates as a base:"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:32
+msgid "`2×3 cubemap template (default layout option) <https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/assets_pipeline/img/cubemap_template_2x3.webp>`__\\"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:34
+msgid "`3×2 cubemap template <https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/assets_pipeline/img/cubemap_template_3x2.webp>`__\\"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:36
+msgid "`1×6 cubemap template <https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/assets_pipeline/img/cubemap_template_1x6.webp>`__\\"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:38
+msgid "`6×1 cubemap template <https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/assets_pipeline/img/cubemap_template_6x1.webp>`__\\"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:40
+msgid "Multiple layers are stacked on top of each other when using the default vertical import option (with the first layer at the top). Alternatively, you can choose a horizontal layout in the import options (with the first layer at the left)."
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:42
+msgid "\\ **Note:** **CubemapArray** is not supported in the Compatibility renderer due to graphics API limitations."
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:47
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:53
+msgid ":ref:`Resource<class_Resource>`"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:53
+msgid ":ref:`create_placeholder<class_CubemapArray_method_create_placeholder>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:63
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:69
+msgid ":ref:`Resource<class_Resource>` **create_placeholder**\\ (\\ ) |const| :ref:`🔗<class_CubemapArray_method_create_placeholder>`"
+msgstr ""
+
+#: ../../classes/class_cubemaparray.rst:71
+msgid "Creates a placeholder version of this resource (:ref:`PlaceholderCubemapArray<class_PlaceholderCubemapArray>`)."
+msgstr ""

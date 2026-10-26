@@ -1,3 +1,18 @@
+# godot-khmer-docs — ឯកសារ Godot Engine ជាភាសាខ្មែរ
+
+> **FORK NOTICE** — This repository is the Khmer (ខ្មែរ) translation project of the
+> official Godot Engine documentation. The documentation source below this notice is
+> imported verbatim from [`godotengine/godot-docs`](https://github.com/godotengine/godot-docs)
+> (branch `stable`, Godot 4.7) and is periodically synced. Khmer translation catalogs
+> live in `locales/km/`. See:
+>
+> - [`UPSTREAM_SYNC.md`](UPSTREAM_SYNC.md) — upstream sync log & tracked source commit
+> - [`PROJECT_STATUS.md`](PROJECT_STATUS.md) — project, build & Read the Docs status
+> - [`PROGRESS.md`](PROGRESS.md) — Khmer translation progress
+> - [`TRANSLATION_GUIDE.md`](TRANSLATION_GUIDE.md) — guide for translators
+
+---
+
 # Godot Engine documentation
 
 This repository contains the source files of [Godot Engine](https://godotengine.org)'s documentation, in reStructuredText markup language (reST).

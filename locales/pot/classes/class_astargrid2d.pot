@@ -1,0 +1,724 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_astargrid2d.rst:11
+msgid "AStarGrid2D"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:15
+msgid "An implementation of A\\* for finding the shortest path between two points on a partial 2D grid."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:22
+msgid "**AStarGrid2D** is a variant of :ref:`AStar2D<class_AStar2D>` that is specialized for partial 2D grids. It is simpler to use because it doesn't require you to manually create points and connect them together. This class also supports multiple types of heuristics, modes for diagonal movement, and a jumping mode to speed up calculations."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:24
+msgid "To use **AStarGrid2D**, you only need to set the :ref:`region<class_AStarGrid2D_property_region>` of the grid, optionally set the :ref:`cell_size<class_AStarGrid2D_property_cell_size>`, and then call the :ref:`update()<class_AStarGrid2D_method_update>` method:"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:49
+msgid "To remove a point from the pathfinding grid, it must be set as \"solid\" with :ref:`set_point_solid()<class_AStarGrid2D_method_set_point_solid>`."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:54
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:56
+msgid "`Grid-based Navigation with AStarGrid2D Demo <https://godotengine.org/asset-library/asset/2723>`__"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:61
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:67
+msgid ":ref:`CellShape<enum_AStarGrid2D_CellShape>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:67
+msgid ":ref:`cell_shape<class_AStarGrid2D_property_cell_shape>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:67
+#: ../../classes/class_astargrid2d.rst:71
+#: ../../classes/class_astargrid2d.rst:73
+#: ../../classes/class_astargrid2d.rst:75
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:69
+#: ../../classes/class_astargrid2d.rst:79
+#: ../../classes/class_astargrid2d.rst:111
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:69
+msgid ":ref:`cell_size<class_AStarGrid2D_property_cell_size>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:69
+msgid "``Vector2(1, 1)``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:71
+#: ../../classes/class_astargrid2d.rst:73
+msgid ":ref:`Heuristic<enum_AStarGrid2D_Heuristic>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:71
+msgid ":ref:`default_compute_heuristic<class_AStarGrid2D_property_default_compute_heuristic>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:73
+msgid ":ref:`default_estimate_heuristic<class_AStarGrid2D_property_default_estimate_heuristic>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:75
+msgid ":ref:`DiagonalMode<enum_AStarGrid2D_DiagonalMode>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:75
+msgid ":ref:`diagonal_mode<class_AStarGrid2D_property_diagonal_mode>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:77
+#: ../../classes/class_astargrid2d.rst:115
+#: ../../classes/class_astargrid2d.rst:117
+#: ../../classes/class_astargrid2d.rst:119
+#: ../../classes/class_astargrid2d.rst:121
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:77
+msgid ":ref:`jumping_enabled<class_AStarGrid2D_property_jumping_enabled>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:77
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:79
+msgid ":ref:`offset<class_AStarGrid2D_property_offset>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:79
+msgid "``Vector2(0, 0)``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:81
+msgid ":ref:`Rect2i<class_Rect2i>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:81
+msgid ":ref:`region<class_AStarGrid2D_property_region>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:81
+msgid "``Rect2i(0, 0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:83
+msgid ":ref:`Vector2i<class_Vector2i>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:83
+msgid ":ref:`size<class_AStarGrid2D_property_size>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:83
+msgid "``Vector2i(0, 0)``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:89
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:95
+#: ../../classes/class_astargrid2d.rst:97
+#: ../../classes/class_astargrid2d.rst:113
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:95
+msgid ":ref:`_compute_cost<class_AStarGrid2D_private_method__compute_cost>`\\ (\\ from_id\\: :ref:`Vector2i<class_Vector2i>`, to_id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:97
+msgid ":ref:`_estimate_cost<class_AStarGrid2D_private_method__estimate_cost>`\\ (\\ from_id\\: :ref:`Vector2i<class_Vector2i>`, end_id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:99
+#: ../../classes/class_astargrid2d.rst:101
+#: ../../classes/class_astargrid2d.rst:103
+#: ../../classes/class_astargrid2d.rst:123
+#: ../../classes/class_astargrid2d.rst:125
+#: ../../classes/class_astargrid2d.rst:127
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:99
+msgid ":ref:`clear<class_AStarGrid2D_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:101
+msgid ":ref:`fill_solid_region<class_AStarGrid2D_method_fill_solid_region>`\\ (\\ region\\: :ref:`Rect2i<class_Rect2i>`, solid\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:103
+msgid ":ref:`fill_weight_scale_region<class_AStarGrid2D_method_fill_weight_scale_region>`\\ (\\ region\\: :ref:`Rect2i<class_Rect2i>`, weight_scale\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:105
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\]"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:105
+msgid ":ref:`get_id_path<class_AStarGrid2D_method_get_id_path>`\\ (\\ from_id\\: :ref:`Vector2i<class_Vector2i>`, to_id\\: :ref:`Vector2i<class_Vector2i>`, allow_partial_path\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:107
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\]"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:107
+msgid ":ref:`get_point_data_in_region<class_AStarGrid2D_method_get_point_data_in_region>`\\ (\\ region\\: :ref:`Rect2i<class_Rect2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:109
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:109
+msgid ":ref:`get_point_path<class_AStarGrid2D_method_get_point_path>`\\ (\\ from_id\\: :ref:`Vector2i<class_Vector2i>`, to_id\\: :ref:`Vector2i<class_Vector2i>`, allow_partial_path\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:111
+msgid ":ref:`get_point_position<class_AStarGrid2D_method_get_point_position>`\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:113
+msgid ":ref:`get_point_weight_scale<class_AStarGrid2D_method_get_point_weight_scale>`\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:115
+msgid ":ref:`is_dirty<class_AStarGrid2D_method_is_dirty>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:117
+msgid ":ref:`is_in_bounds<class_AStarGrid2D_method_is_in_bounds>`\\ (\\ x\\: :ref:`int<class_int>`, y\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:119
+msgid ":ref:`is_in_boundsv<class_AStarGrid2D_method_is_in_boundsv>`\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:121
+msgid ":ref:`is_point_solid<class_AStarGrid2D_method_is_point_solid>`\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:123
+msgid ":ref:`set_point_solid<class_AStarGrid2D_method_set_point_solid>`\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`, solid\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:125
+msgid ":ref:`set_point_weight_scale<class_AStarGrid2D_method_set_point_weight_scale>`\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`, weight_scale\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:127
+msgid ":ref:`update<class_AStarGrid2D_method_update>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:137
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:143
+msgid "enum **Heuristic**: :ref:`🔗<enum_AStarGrid2D_Heuristic>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:149
+msgid ":ref:`Heuristic<enum_AStarGrid2D_Heuristic>` **HEURISTIC_EUCLIDEAN** = ``0``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:151
+msgid "The `Euclidean heuristic <https://en.wikipedia.org/wiki/Euclidean_distance>`__ to be used for the pathfinding using the following formula:"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:159
+msgid "\\ **Note:** This is also the internal heuristic used in :ref:`AStar3D<class_AStar3D>` and :ref:`AStar2D<class_AStar2D>` by default (with the inclusion of possible z-axis coordinate)."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:165
+msgid ":ref:`Heuristic<enum_AStarGrid2D_Heuristic>` **HEURISTIC_MANHATTAN** = ``1``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:167
+msgid "The `Manhattan heuristic <https://en.wikipedia.org/wiki/Taxicab_geometry>`__ to be used for the pathfinding using the following formula:"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:175
+msgid "\\ **Note:** This heuristic is intended to be used with 4-side orthogonal movements, provided by setting the :ref:`diagonal_mode<class_AStarGrid2D_property_diagonal_mode>` to :ref:`DIAGONAL_MODE_NEVER<class_AStarGrid2D_constant_DIAGONAL_MODE_NEVER>`."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:181
+msgid ":ref:`Heuristic<enum_AStarGrid2D_Heuristic>` **HEURISTIC_OCTILE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:183
+msgid "The Octile heuristic to be used for the pathfinding using the following formula:"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:196
+msgid ":ref:`Heuristic<enum_AStarGrid2D_Heuristic>` **HEURISTIC_CHEBYSHEV** = ``3``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:198
+msgid "The `Chebyshev heuristic <https://en.wikipedia.org/wiki/Chebyshev_distance>`__ to be used for the pathfinding using the following formula:"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:210
+msgid ":ref:`Heuristic<enum_AStarGrid2D_Heuristic>` **HEURISTIC_MAX** = ``4``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:212
+msgid "Represents the size of the :ref:`Heuristic<enum_AStarGrid2D_Heuristic>` enum."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:222
+msgid "enum **DiagonalMode**: :ref:`🔗<enum_AStarGrid2D_DiagonalMode>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:228
+msgid ":ref:`DiagonalMode<enum_AStarGrid2D_DiagonalMode>` **DIAGONAL_MODE_ALWAYS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:230
+msgid "The pathfinding algorithm will ignore solid neighbors around the target cell and allow passing using diagonals."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:236
+msgid ":ref:`DiagonalMode<enum_AStarGrid2D_DiagonalMode>` **DIAGONAL_MODE_NEVER** = ``1``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:238
+msgid "The pathfinding algorithm will ignore all diagonals and the way will be always orthogonal."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:244
+msgid ":ref:`DiagonalMode<enum_AStarGrid2D_DiagonalMode>` **DIAGONAL_MODE_AT_LEAST_ONE_WALKABLE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:246
+msgid "The pathfinding algorithm will avoid using diagonals if at least two obstacles have been placed around the neighboring cells of the specific path segment."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:252
+msgid ":ref:`DiagonalMode<enum_AStarGrid2D_DiagonalMode>` **DIAGONAL_MODE_ONLY_IF_NO_OBSTACLES** = ``3``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:254
+msgid "The pathfinding algorithm will avoid using diagonals if any obstacle has been placed around the neighboring cells of the specific path segment."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:260
+msgid ":ref:`DiagonalMode<enum_AStarGrid2D_DiagonalMode>` **DIAGONAL_MODE_MAX** = ``4``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:262
+msgid "Represents the size of the :ref:`DiagonalMode<enum_AStarGrid2D_DiagonalMode>` enum."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:272
+msgid "enum **CellShape**: :ref:`🔗<enum_AStarGrid2D_CellShape>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:278
+msgid ":ref:`CellShape<enum_AStarGrid2D_CellShape>` **CELL_SHAPE_SQUARE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:280
+msgid "Rectangular cell shape."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:286
+msgid ":ref:`CellShape<enum_AStarGrid2D_CellShape>` **CELL_SHAPE_ISOMETRIC_RIGHT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:288
+msgid "Diamond cell shape (for isometric look). Cell coordinates layout where the horizontal axis goes up-right, and the vertical one goes down-right."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:294
+msgid ":ref:`CellShape<enum_AStarGrid2D_CellShape>` **CELL_SHAPE_ISOMETRIC_DOWN** = ``2``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:296
+msgid "Diamond cell shape (for isometric look). Cell coordinates layout where the horizontal axis goes down-right, and the vertical one goes down-left."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:302
+msgid ":ref:`CellShape<enum_AStarGrid2D_CellShape>` **CELL_SHAPE_MAX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:304
+msgid "Represents the size of the :ref:`CellShape<enum_AStarGrid2D_CellShape>` enum."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:313
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:319
+msgid ":ref:`CellShape<enum_AStarGrid2D_CellShape>` **cell_shape** = ``0`` :ref:`🔗<class_AStarGrid2D_property_cell_shape>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:323
+msgid "|void| **set_cell_shape**\\ (\\ value\\: :ref:`CellShape<enum_AStarGrid2D_CellShape>`\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:324
+msgid ":ref:`CellShape<enum_AStarGrid2D_CellShape>` **get_cell_shape**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:326
+msgid "The cell shape. Affects how the positions are placed in the grid. If changed, :ref:`update()<class_AStarGrid2D_method_update>` needs to be called before finding the next path."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:336
+msgid ":ref:`Vector2<class_Vector2>` **cell_size** = ``Vector2(1, 1)`` :ref:`🔗<class_AStarGrid2D_property_cell_size>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:340
+msgid "|void| **set_cell_size**\\ (\\ value\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:341
+msgid ":ref:`Vector2<class_Vector2>` **get_cell_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:343
+msgid "The size of the point cell which will be applied to calculate the resulting point position returned by :ref:`get_point_path()<class_AStarGrid2D_method_get_point_path>`. If changed, :ref:`update()<class_AStarGrid2D_method_update>` needs to be called before finding the next path."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:353
+msgid ":ref:`Heuristic<enum_AStarGrid2D_Heuristic>` **default_compute_heuristic** = ``0`` :ref:`🔗<class_AStarGrid2D_property_default_compute_heuristic>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:357
+msgid "|void| **set_default_compute_heuristic**\\ (\\ value\\: :ref:`Heuristic<enum_AStarGrid2D_Heuristic>`\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:358
+msgid ":ref:`Heuristic<enum_AStarGrid2D_Heuristic>` **get_default_compute_heuristic**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:360
+msgid "The default :ref:`Heuristic<enum_AStarGrid2D_Heuristic>` which will be used to calculate the cost between two points if :ref:`_compute_cost()<class_AStarGrid2D_private_method__compute_cost>` was not overridden."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:370
+msgid ":ref:`Heuristic<enum_AStarGrid2D_Heuristic>` **default_estimate_heuristic** = ``0`` :ref:`🔗<class_AStarGrid2D_property_default_estimate_heuristic>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:374
+msgid "|void| **set_default_estimate_heuristic**\\ (\\ value\\: :ref:`Heuristic<enum_AStarGrid2D_Heuristic>`\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:375
+msgid ":ref:`Heuristic<enum_AStarGrid2D_Heuristic>` **get_default_estimate_heuristic**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:377
+msgid "The default :ref:`Heuristic<enum_AStarGrid2D_Heuristic>` which will be used to calculate the cost between the point and the end point if :ref:`_estimate_cost()<class_AStarGrid2D_private_method__estimate_cost>` was not overridden."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:387
+msgid ":ref:`DiagonalMode<enum_AStarGrid2D_DiagonalMode>` **diagonal_mode** = ``0`` :ref:`🔗<class_AStarGrid2D_property_diagonal_mode>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:391
+msgid "|void| **set_diagonal_mode**\\ (\\ value\\: :ref:`DiagonalMode<enum_AStarGrid2D_DiagonalMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:392
+msgid ":ref:`DiagonalMode<enum_AStarGrid2D_DiagonalMode>` **get_diagonal_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:394
+msgid "A specific :ref:`DiagonalMode<enum_AStarGrid2D_DiagonalMode>` mode which will force the path to avoid or accept the specified diagonals."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:404
+msgid ":ref:`bool<class_bool>` **jumping_enabled** = ``false`` :ref:`🔗<class_AStarGrid2D_property_jumping_enabled>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:408
+msgid "|void| **set_jumping_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:409
+msgid ":ref:`bool<class_bool>` **is_jumping_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:411
+msgid "Enables or disables jumping to skip up the intermediate points and speeds up the searching algorithm."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:413
+msgid "\\ **Note:** Currently, toggling it on disables the consideration of weight scaling in pathfinding."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:423
+msgid ":ref:`Vector2<class_Vector2>` **offset** = ``Vector2(0, 0)`` :ref:`🔗<class_AStarGrid2D_property_offset>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:427
+msgid "|void| **set_offset**\\ (\\ value\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:428
+msgid ":ref:`Vector2<class_Vector2>` **get_offset**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:430
+msgid "The offset of the grid which will be applied to calculate the resulting point position returned by :ref:`get_point_path()<class_AStarGrid2D_method_get_point_path>`. If changed, :ref:`update()<class_AStarGrid2D_method_update>` needs to be called before finding the next path."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:440
+msgid ":ref:`Rect2i<class_Rect2i>` **region** = ``Rect2i(0, 0, 0, 0)`` :ref:`🔗<class_AStarGrid2D_property_region>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:444
+msgid "|void| **set_region**\\ (\\ value\\: :ref:`Rect2i<class_Rect2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:445
+msgid ":ref:`Rect2i<class_Rect2i>` **get_region**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:447
+msgid "The region of grid cells available for pathfinding. If changed, :ref:`update()<class_AStarGrid2D_method_update>` needs to be called before finding the next path."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:457
+msgid ":ref:`Vector2i<class_Vector2i>` **size** = ``Vector2i(0, 0)`` :ref:`🔗<class_AStarGrid2D_property_size>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:461
+msgid "|void| **set_size**\\ (\\ value\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:462
+msgid ":ref:`Vector2i<class_Vector2i>` **get_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:464
+msgid "**Deprecated:** Use :ref:`region<class_AStarGrid2D_property_region>` instead."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:466
+msgid "The size of the grid (number of cells of size :ref:`cell_size<class_AStarGrid2D_property_cell_size>` on each axis). If changed, :ref:`update()<class_AStarGrid2D_method_update>` needs to be called before finding the next path."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:475
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:481
+msgid ":ref:`float<class_float>` **_compute_cost**\\ (\\ from_id\\: :ref:`Vector2i<class_Vector2i>`, to_id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |virtual| |const| :ref:`🔗<class_AStarGrid2D_private_method__compute_cost>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:483
+msgid "Called when computing the cost between two connected points."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:485
+#: ../../classes/class_astargrid2d.rst:499
+msgid "Note that this function is hidden in the default **AStarGrid2D** class."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:495
+msgid ":ref:`float<class_float>` **_estimate_cost**\\ (\\ from_id\\: :ref:`Vector2i<class_Vector2i>`, end_id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |virtual| |const| :ref:`🔗<class_AStarGrid2D_private_method__estimate_cost>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:497
+msgid "Called when estimating the cost between a point and the path's ending point."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:509
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_AStarGrid2D_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:511
+msgid "Clears the grid and sets the :ref:`region<class_AStarGrid2D_property_region>` to ``Rect2i(0, 0, 0, 0)``."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:521
+msgid "|void| **fill_solid_region**\\ (\\ region\\: :ref:`Rect2i<class_Rect2i>`, solid\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_AStarGrid2D_method_fill_solid_region>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:523
+msgid "Fills the given ``region`` on the grid with the specified value for the solid flag."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:525
+#: ../../classes/class_astargrid2d.rst:539
+#: ../../classes/class_astargrid2d.rst:675
+#: ../../classes/class_astargrid2d.rst:689
+msgid "\\ **Note:** Calling :ref:`update()<class_AStarGrid2D_method_update>` is not needed after the call of this function."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:535
+msgid "|void| **fill_weight_scale_region**\\ (\\ region\\: :ref:`Rect2i<class_Rect2i>`, weight_scale\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_AStarGrid2D_method_fill_weight_scale_region>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:537
+msgid "Fills the given ``region`` on the grid with the specified value for the weight scale."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:549
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\] **get_id_path**\\ (\\ from_id\\: :ref:`Vector2i<class_Vector2i>`, to_id\\: :ref:`Vector2i<class_Vector2i>`, allow_partial_path\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_AStarGrid2D_method_get_id_path>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:551
+msgid "Returns an array with the IDs of the points that form the path found by AStar2D between the given points. The array is ordered from the starting point to the ending point of the path."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:553
+#: ../../classes/class_astargrid2d.rst:583
+msgid "If ``from_id`` point is disabled, returns an empty array (even if ``from_id == to_id``)."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:555
+#: ../../classes/class_astargrid2d.rst:585
+msgid "If ``from_id`` point is not disabled, there is no valid path to the target, and ``allow_partial_path`` is ``true``, returns a path to the point closest to the target that can be reached."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:557
+msgid "\\ **Note:** When ``allow_partial_path`` is ``true`` and ``to_id`` is solid the search may take an unusually long time to finish."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:567
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\] **get_point_data_in_region**\\ (\\ region\\: :ref:`Rect2i<class_Rect2i>`\\ ) |const| :ref:`🔗<class_AStarGrid2D_method_get_point_data_in_region>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:569
+msgid "Returns an array of dictionaries with point data (``id``: :ref:`Vector2i<class_Vector2i>`, ``position``: :ref:`Vector2<class_Vector2>`, ``solid``: :ref:`bool<class_bool>`, ``weight_scale``: :ref:`float<class_float>`) within a ``region``."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:579
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>` **get_point_path**\\ (\\ from_id\\: :ref:`Vector2i<class_Vector2i>`, to_id\\: :ref:`Vector2i<class_Vector2i>`, allow_partial_path\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_AStarGrid2D_method_get_point_path>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:581
+msgid "Returns an array with the points that are in the path found by **AStarGrid2D** between the given points. The array is ordered from the starting point to the ending point of the path."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:587
+msgid "\\ **Note:** This method is not thread-safe; it can only be used from a single :ref:`Thread<class_Thread>` at a given time. Consider using :ref:`Mutex<class_Mutex>` to ensure exclusive access to one thread to avoid race conditions."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:589
+msgid "Additionally, when ``allow_partial_path`` is ``true`` and ``to_id`` is solid the search may take an unusually long time to finish."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:599
+msgid ":ref:`Vector2<class_Vector2>` **get_point_position**\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_AStarGrid2D_method_get_point_position>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:601
+msgid "Returns the position of the point associated with the given ``id``."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:611
+msgid ":ref:`float<class_float>` **get_point_weight_scale**\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_AStarGrid2D_method_get_point_weight_scale>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:613
+msgid "Returns the weight scale of the point associated with the given ``id``."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:623
+msgid ":ref:`bool<class_bool>` **is_dirty**\\ (\\ ) |const| :ref:`🔗<class_AStarGrid2D_method_is_dirty>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:625
+msgid "Indicates that the grid parameters were changed and :ref:`update()<class_AStarGrid2D_method_update>` needs to be called."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:635
+msgid ":ref:`bool<class_bool>` **is_in_bounds**\\ (\\ x\\: :ref:`int<class_int>`, y\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AStarGrid2D_method_is_in_bounds>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:637
+msgid "Returns ``true`` if the ``x`` and ``y`` is a valid grid coordinate (id), i.e. if it is inside :ref:`region<class_AStarGrid2D_property_region>`. Equivalent to ``region.has_point(Vector2i(x, y))``."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:647
+msgid ":ref:`bool<class_bool>` **is_in_boundsv**\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_AStarGrid2D_method_is_in_boundsv>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:649
+msgid "Returns ``true`` if the ``id`` vector is a valid grid coordinate, i.e. if it is inside :ref:`region<class_AStarGrid2D_property_region>`. Equivalent to ``region.has_point(id)``."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:659
+msgid ":ref:`bool<class_bool>` **is_point_solid**\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_AStarGrid2D_method_is_point_solid>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:661
+msgid "Returns ``true`` if a point is disabled for pathfinding. By default, all points are enabled."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:671
+msgid "|void| **set_point_solid**\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`, solid\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_AStarGrid2D_method_set_point_solid>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:673
+msgid "Disables or enables the specified point for pathfinding. Useful for making an obstacle. By default, all points are enabled."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:685
+msgid "|void| **set_point_weight_scale**\\ (\\ id\\: :ref:`Vector2i<class_Vector2i>`, weight_scale\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_AStarGrid2D_method_set_point_weight_scale>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:687
+msgid "Sets the ``weight_scale`` for the point with the given ``id``. The ``weight_scale`` is multiplied by the result of :ref:`_compute_cost()<class_AStarGrid2D_private_method__compute_cost>` when determining the overall cost of traveling across a segment from a neighboring point to this point."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:699
+msgid "|void| **update**\\ (\\ ) :ref:`🔗<class_AStarGrid2D_method_update>`"
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:701
+msgid "Updates the internal state of the grid according to the parameters to prepare it to search the path. Needs to be called if parameters like :ref:`region<class_AStarGrid2D_property_region>`, :ref:`cell_size<class_AStarGrid2D_property_cell_size>` or :ref:`offset<class_AStarGrid2D_property_offset>` are changed. :ref:`is_dirty()<class_AStarGrid2D_method_is_dirty>` will return ``true`` if this is the case and this needs to be called."
+msgstr ""
+
+#: ../../classes/class_astargrid2d.rst:703
+msgid "\\ **Note:** All point data (solidity and weight scale) will be cleared."
+msgstr ""

@@ -1,0 +1,453 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/animation/creating_movies.rst:4
+msgid "Creating movies"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:6
+msgid "Godot can record **non-real-time** video and audio from any 2D or 3D project. This kind of recording is also called *offline rendering*. There are many scenarios where this is useful:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:10
+msgid "Recording game trailers for promotional use."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:11
+msgid "Recording cutscenes that will be :ref:`displayed as pre-recorded videos <doc_playing_videos>` in the final game. This allows for using higher quality settings (at the cost of file size), regardless of the player's hardware."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:14
+msgid "Recording procedurally generated animations or motion design. User interaction remains possible during video recording, and audio can be included as well (although you won't be able to hear it while the video is recording)."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:17
+msgid "Comparing the visual output of graphics settings, shaders, or rendering techniques in an animated scene."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:20
+msgid "With Godot's animation features such as the AnimationPlayer node, Tweeners, particles and shaders, it can effectively be used to create any kind of 2D and 3D animations (and still images)."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:24
+msgid "If you are already used to Godot's workflow, you may find yourself more productive by using Godot for video rendering compared to Blender. That said, renderers designed for non-real-time usage such as Cycles and Eevee can result in better visuals (at the cost of longer rendering times)."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:29
+msgid "Compared to real-time video recording, some advantages of non-real-time recording include:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:31
+msgid "Use any graphics settings (including extremely demanding settings) regardless of your hardware's capabilities. The output video will *always* have perfect frame pacing; it will never exhibit dropped frames or stuttering. Faster hardware will allow you to render a given animation in less time, but the visual output remains identical."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:36
+msgid "Render at a higher resolution than the screen resolution, without having to rely on driver-specific tools such as NVIDIA's Dynamic Super Resolution or AMD's Virtual Super Resolution."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:39
+msgid "Render at a higher framerate than the video's target framerate, then :ref:`post-process to generate high-quality motion blur <doc_creating_movies_motion_blur>`. This also makes effects that converge over several frames (such as temporal antialiasing, SDFGI and volumetric fog) look better."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:46
+msgid "**This feature is not designed for capturing real-time footage during gameplay.**"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:48
+msgid "Players should use something like `OBS Studio <https://obsproject.com/>`__ or `SimpleScreenRecorder <https://www.maartenbaert.be/simplescreenrecorder/>`__ to record gameplay videos, as they do a much better job at intercepting the compositor than Godot can do using Vulkan or OpenGL natively."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:53
+msgid "That said, if your game runs at near-real-time speeds when capturing, you can still use this feature (but it will lack audible sound playback, as sound is saved directly to the video file)."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:58
+msgid "Enabling Movie Maker mode"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:60
+msgid "To enable Movie Maker mode, click the \"movie reel\" button in the top-right corner of the editor *before* running the project:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:63
+#: ../../tutorials/animation/creating_movies.rst:67
+msgid "Movie Maker mode is disabled, click the \"movie reel\" icon to enable"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:69
+msgid "A menu will be displayed with options to enable Movie Maker mode and to go to the settings. The icon gets a background matching the accent color when Movie Maker mode is enabled:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:73
+#: ../../tutorials/animation/creating_movies.rst:77
+msgid "Movie Maker mode is enabled, click the \"movie reel\" icon again to disable"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:79
+msgid "Movie Maker status is **not** persisted when the editor quits, so you must re-enable Movie Maker mode again after restarting the editor if needed."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:84
+msgid "Toggling Movie Maker mode while running the project will not have any effect until the project is restarted."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:87
+msgid "Before you can record video by running the project, you still need to configure the output file path. This path can be set for all scenes in the Project Settings:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:90
+#: ../../tutorials/animation/creating_movies.rst:94
+msgid "Movie Maker project settings (with Advanced toggle enabled)"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:96
+msgid "Alternatively, you can set the output file path on a per-scene basis by adding a String metadata with the name ``movie_file`` to the scene's **root node**. This is only used when the main scene is set to the scene in question, or when running the scene directly by pressing :kbd:`F6` (:kbd:`Cmd + R` on macOS)."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:101
+#: ../../tutorials/animation/creating_movies.rst:105
+msgid "Inspector view after creating a ``movie_file`` metadata of type String"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:107
+msgid "The path specified in the project settings or metadata can be either absolute, or relative to the project root."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:110
+msgid "Once you've configured and enabled Movie Maker mode, it will be automatically used when running the project from the editor."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:114
+msgid "Command line usage"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:116
+msgid "Movie Maker can also be enabled from the :ref:`command line <doc_command_line_tutorial>`:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:122
+msgid "If the output path is relative, then it is **relative to the project folder**, not the current working directory. In the above example, the file will be written to ``/path/to/your_project/output.avi``. This behavior is similar to the ``--export-release`` command line argument."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:127
+msgid "Since Movie Maker's output resolution is set by the viewport size, you can adjust the window size on startup to override it if the project uses the ``disabled`` or ``canvas_items`` :ref:`stretch mode <doc_multiple_resolutions>`:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:135
+msgid "Note that the window size is clamped by your display's resolution. See :ref:`doc_creating_movies_recording_at_higher_resolution` if you need to record a video at a higher resolution than the screen resolution."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:139
+msgid "The recording FPS can also be overridden on the command line, without having to edit the Project Settings:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:148
+msgid "The ``--write-movie`` and ``--fixed-fps`` command line arguments are both available in exported projects. Movie Maker mode cannot be toggled while the project is running, but you can use the :ref:`OS.execute() <class_OS_method_execute>` method to run a second instance of the exported project that will record a video file."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:154
+msgid "Choosing an output format"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:156
+msgid "Output formats are provided by the :ref:`MovieWriter <class_MovieWriter>` class. Godot has 3 built-in :ref:`MovieWriters <class_MovieWriter>`, and more can be implemented by extensions:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:161
+msgid "OGV (recommended)"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:163
+msgid "OGV container with Theora for video and Vorbis for audio. Features lossy video and audio compression with a good balance of file size and encoding speed, with a better image quality than MJPEG. It has 4 speed levels that can be adjusted by changing **Editor > Movie Writer > Encoding Speed** with the fastest one being around as fast as AVI with better compression. At slower speed levels, it can compress even better while keeping the same image quality. The lossy compression quality can be adjusted by changing **Editor > Movie Writer > Video Quality** for video and **Editor > Movie Writer > Audio Quality** for audio."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:172
+msgid "The Keyframe Interval can be adjusted by changing **Editor > Movie Writer > Keyframe Interval**. In some cases, increasing this setting can improve compression efficiency without downsides."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:176
+msgid "The resulting file can be viewed in Godot with :ref:`VideoStreamPlayer <class_VideoStreamPlayer>` and most video players but not web browsers. OGV does not support transparency."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:180
+msgid "To use OGV, specify a path to a ``.ogv`` file to be created in the **Editor > Movie Writer > Movie File** project setting."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:185
+msgid "OGV can only be recorded in editor builds. On the other hand, :ref:`OGV playback <doc_playing_videos>` is possible in both editor and export template builds."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:190
+msgid "AVI"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:192
+msgid "AVI container with MJPEG for video and uncompressed audio. Features lossy video compression, resulting in medium file sizes and fast encoding. The lossy compression quality can be adjusted by changing **Editor > Movie Writer > Video Quality**."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:197
+msgid "The resulting file can be viewed in most video players, but it must be converted to another format for viewing on the web or by Godot with the VideoStreamPlayer node. MJPEG does not support transparency. AVI output is currently limited to a file of 4 GB in size at most."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:202
+msgid "To use AVI, specify a path to a ``.avi`` file to be created in the **Editor > Movie Writer > Movie File** project setting."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:206
+msgid "PNG"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:208
+msgid "PNG image sequence for video and WAV for audio. Features lossless video compression, at the cost of large file sizes and slow encoding. This is designed to be :ref:`encoded to a video file with an external tool after recording <doc_creating_movies_converting_avi>`."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:213
+msgid "Transparency is supported, but the root viewport **must** have its ``transparent_bg`` property set to ``true`` for transparency to be visible on the output image. This can be achieved by enabling the **Rendering > Transparent Background** advanced project setting. **Display > Window > Size > Transparent** and **Display > Window > Per Pixel Transparency > Enabled** can optionally be enabled to allow transparency to be previewed while recording the video, but they do not have to be enabled for the output image to contain transparency."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:221
+msgid "To use PNG, specify a ``.png`` file to be created in the **Editor > Movie Writer > Movie File** project setting. The generated ``.wav`` file will have the same name as the ``.png`` file (minus the extension)."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:226
+msgid "Custom"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:228
+msgid "If you need to encode directly to a different format or pipe a stream through third-party software, you can extend the MovieWriter class to create your own movie writers. This should typically be done using GDExtension for performance reasons."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:234
+msgid "Configuration"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:236
+msgid "In the **Editor > Movie Writer** section of the Project Settings, there are several options you can configure. Some of them are only visible after enabling the **Advanced** toggle in the top-right corner of the Project Settings dialog."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:240
+msgid "**Mix Rate Hz:** The audio mix rate to use in the recorded audio when writing a movie. This can be different from the project's mix rate, but this value must be divisible by the recorded FPS to prevent audio from desynchronizing over time."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:244
+msgid "**Speaker Mode:** The speaker mode to use in the recorded audio when writing a movie (stereo, 5.1 surround or 7.1 surround)."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:246
+msgid "**Video Quality:** The image quality to use when writing a video to an OGV or AVI file, between ``0.01`` and ``1.0`` (inclusive). Higher quality values result in better-looking output at the cost of larger file sizes. Recommended quality values are between ``0.75`` and ``0.9``. Even at quality ``1.0``, compression remains lossy. This setting does not affect audio quality and is ignored when writing to a PNG image sequence."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:252
+msgid "**Movie File:** The output path for the movie. This can be absolute or relative to the project root."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:254
+msgid "**Disable V-Sync:** If enabled, requests V-Sync to be disabled when writing a movie. This can speed up video writing if the hardware is fast enough to render, encode and save the video at a framerate higher than the monitor's refresh rate. This setting has no effect if the operating system or graphics driver forces V-Sync with no way for applications to disable it."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:259
+msgid "**FPS:** The rendered frames per second in the output movie. Higher values result in smoother animation, at the cost of longer rendering times and larger output file sizes. Most video hosting platforms do not support FPS values higher than 60, but you can use a higher value and use that to generate motion blur."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:264
+msgid "**Audio Quality:** The audio quality to use when writing a video to an OGV file, between ``-0.1`` and ``1.0`` (inclusive). Higher quality values result in better audio quality at the cost of very slightly larger file sizes. Recommended quality values are between ``0.3`` and ``0.5``. Even at quality ``1.0``, compression remains lossy."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:269
+msgid "**Encoding Speed:** The speed level to use when writing a video to an OGV file. Faster speed levels have less compression efficiency. The image quality stays barely the same."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:272
+msgid "**Keyframe Interval:** Also known as GOP (Group Of Pictures), the maximum number of inter-frames to use when writing to an OGV file. Higher values can improve compression efficiency without quality loss but at the cost of slower video seeks."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:279
+msgid "When using the ``disabled`` or ``2d`` :ref:`stretch modes <doc_multiple_resolutions>`, the output file's resolution is set by the window size. Make sure to resize the window *before* the splash screen has ended. For this purpose, it's recommended to adjust the **Display > Window > Size > Window Width Override** and **Window Height Override** advanced project settings."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:286
+msgid "See also :ref:`doc_creating_movies_recording_at_higher_resolution`."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:289
+msgid "Quitting Movie Maker mode"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:291
+msgid "To safely quit a project that is using Movie Maker mode, use the X button at the top of the window, or call ``get_tree().quit()`` in a script. You can also use the ``--quit-after N`` command line argument where ``N`` is the number of frames to render before quitting."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:296
+msgid "Pressing :kbd:`F8` (:kbd:`Cmd + .` on macOS) or pressing :kbd:`Ctrl + C` on the terminal running Godot is **not recommended**, as it will result in an improperly formatted AVI file with no duration information. For PNG image sequences, PNG images will not be negatively altered, but the associated WAV file will still lack duration information. OGV files might end up with slightly different duration video and audio tracks but still valid."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:303
+msgid "Some video players may still be able to play the AVI or WAV file with working video and audio. However, software that makes use of the AVI or WAV file such as video editors may not be able to open the file. :ref:`Using a video converter program <doc_creating_movies_converting_avi>` can help in those cases."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:309
+msgid "If you're using an AnimationPlayer to control a \"main action\" in the scene (such as camera movement), you can enable the **Movie Quit On Finish** property on the AnimationPlayer node in question. When enabled, this property will make Godot quit on its own when an animation is done playing *and* the engine is running in Movie Maker mode. Note that *this property has no effect on looping animations*. Therefore, you need to make sure that the animation is set as non-looping."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:317
+msgid "Using high-quality graphics settings"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:319
+msgid "The ``movie`` :ref:`feature tag <doc_feature_tags>` can be used to override specific project settings. This is useful to enable high-quality graphics settings that wouldn't be fast enough to run in real-time speeds on your hardware. Remember that putting every setting to its maximum value can still slow down movie saving speed, especially when recording at higher resolutions. Therefore, it's still recommended to only increase graphics settings if they make a meaningful difference in the output image."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:327
+msgid "This feature tag can also be queried in a script to increase quality settings that are set in the Environment resource. For example, to further improve SDFGI detail and reduce light leaking:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:364
+msgid "Rendering at a higher resolution than the screen resolution"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:366
+msgid "The overall rendering quality can be improved significantly by rendering at high resolutions such as 4K or 8K."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:371
+msgid "For 3D rendering, Godot provides a **Rendering > Scaling 3D > Scale** advanced project setting, which can be set above ``1.0`` to obtain *supersample antialiasing*. The 3D rendering is then *downsampled* when it's drawn on the viewport. This provides an expensive but high-quality form of antialiasing, without increasing the final output resolution."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:377
+msgid "Consider using this project setting first, as it avoids slowing down movie writing speeds and increasing output file size compared to actually increasing the output resolution."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:381
+msgid "If you wish to render 2D at a higher resolution, or if you actually need the higher raw pixel output for 3D rendering, you can increase the resolution above what the screen allows."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:385
+msgid "By default, Godot uses the ``disabled`` :ref:`stretch modes <doc_multiple_resolutions>` in projects. If using ``disabled`` or ``canvas_items`` stretch mode, the window size dictates the output video resolution."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:389
+msgid "On the other hand, if the project is configured to use the ``viewport`` stretch mode, the viewport resolution dictates the output video resolution. The viewport resolution is set using the **Display > Window > Size > Viewport Width** and **Viewport Height** project settings. This can be used to render a video at a higher resolution than the screen resolution."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:395
+msgid "To make the window smaller during recording without affecting the output video resolution, you can set the **Display > Window > Size > Window Width Override** and **Window Height Override** advanced project settings to values greater than ``0``."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:400
+msgid "To apply a resolution override only when recording a movie, you can override those settings with the ``movie`` :ref:`feature tag <doc_feature_tags>`."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:404
+msgid "Post-processing steps"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:406
+msgid "Some common post-processing steps are listed below."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:410
+msgid "When using several post-processing steps, try to perform all of them in a single FFmpeg command. This will save encoding time and improve quality by avoiding multiple lossy encoding steps."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:417
+msgid "Converting OGV/AVI video to MP4"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:419
+msgid "While some platforms such as YouTube support uploading the AVI file directly, many others will require a conversion step beforehand. `HandBrake <https://handbrake.fr/>`__ (GUI) and `FFmpeg <https://ffmpeg.org/>`__ (CLI) are popular open source tools for this purpose. FFmpeg has a steeper learning curve, but it's more powerful."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:424
+msgid "The command below converts an OGV/AVI video to an MP4 (H.264) video with a Constant Rate Factor (CRF) of 15. This results in a relatively large file, but is well-suited for platforms that will re-encode your videos to reduce their size (such as most video sharing websites):"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:433
+msgid "To get a smaller file at the cost of quality, *increase* the CRF value in the above command."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:436
+msgid "To get a file with a better size/quality ratio (at the cost of slower encoding times), add ``-preset veryslow`` before ``-crf 15`` in the above command. On the contrary, ``-preset veryfast`` can be used to achieve faster encoding at the cost of a worse size/quality ratio."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:444
+msgid "Converting PNG image sequence + WAV audio to a video"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:446
+msgid "If you chose to record a PNG image sequence with a WAV file beside it, you need to convert it to a video before you can use it elsewhere."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:449
+msgid "The filename for the PNG image sequence generated by Godot always contains 8 digits, starting at 0 with zero-padded numbers. If you specify an output path ``folder/example.png``, Godot will write ``folder/example00000000.png``, ``folder/example00000001.png``, and so on in that folder. The audio will be saved at ``folder/example.wav``."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:455
+msgid "The FPS is specified using the ``-r`` argument. It should match the FPS specified during recording. Otherwise, the video will appear to be slowed down or sped up, and audio will be out of sync with the video."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:463
+msgid "If you recorded a PNG image sequence with transparency enabled, you need to use a video format that supports storing transparency. MP4/H.264 doesn't support storing transparency, so you can use WebM/VP9 as an alternative:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:474
+msgid "Cutting video"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:476
+msgid "You can trim parts of the video you don't want to keep after the video is recorded. For example, to discard everything before 12.1 seconds and keep only 5.2 seconds of video after that point:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:484
+msgid "Cutting videos can also be done with the GUI tool `LosslessCut <https://losslesscut.app/>`__."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:488
+msgid "Resizing video"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:490
+msgid "The following command resizes a video to be 1080 pixels tall (1080p), while preserving its existing aspect ratio:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:501
+msgid "Reducing framerate"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:503
+msgid "The following command changes a video's framerate to 30 FPS, dropping some of the original frames if there are more in the input video:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:511
+msgid "Generating accumulation motion blur with FFmpeg"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:513
+msgid "Godot does not have built-in support for motion blur, but it can still be created in recorded videos."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:516
+msgid "If you record the video at a multiple of the original framerate, you can blend the frames together then reduce the framerate to produce a video with *accumulation motion blur*. This motion blur can look very good, but it can take a long time to generate since you have to render many more frames per second (on top of the time spent on post-processing)."
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:522
+msgid "Example with a 240 FPS source video, generating 4× motion blur and decreasing its output framerate to 60 FPS:"
+msgstr ""
+
+#: ../../tutorials/animation/creating_movies.rst:529
+msgid "This also makes effects that converge over several frames (such as temporal antialiasing, SDFGI and volumetric fog) converge faster and therefore look better, since they'll be able to work with more data at a given time. See :ref:`doc_creating_movies_reducing_framerate` if you want to get this benefit without adding motion blur."
+msgstr ""

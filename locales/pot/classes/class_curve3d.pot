@@ -1,0 +1,607 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_curve3d.rst:11
+msgid "Curve3D"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:13
+msgid "**Inherits:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:15
+msgid "Describes a Bézier curve in 3D space."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:22
+msgid "This class describes a Bézier curve in 3D space. It is mainly used to give a shape to a :ref:`Path3D<class_Path3D>`, but can be manually sampled for other purposes."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:24
+msgid "It keeps a cache of precalculated points along the curve, to speed up further calculations."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:29
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:35
+#: ../../classes/class_curve3d.rst:47
+#: ../../classes/class_curve3d.rst:65
+#: ../../classes/class_curve3d.rst:73
+#: ../../classes/class_curve3d.rst:83
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:35
+msgid ":ref:`bake_interval<class_Curve3D_property_bake_interval>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:35
+msgid "``0.2``"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:37
+#: ../../classes/class_curve3d.rst:49
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:37
+msgid ":ref:`closed<class_Curve3D_property_closed>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:37
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:39
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:39
+msgid ":ref:`point_count<class_Curve3D_property_point_count>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:39
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:41
+#: ../../classes/class_curve3d.rst:43
+#: ../../classes/class_curve3d.rst:45
+#: ../../classes/class_curve3d.rst:75
+#: ../../classes/class_curve3d.rst:77
+#: ../../classes/class_curve3d.rst:79
+#: ../../classes/class_curve3d.rst:81
+#: ../../classes/class_curve3d.rst:87
+#: ../../classes/class_curve3d.rst:89
+#: ../../classes/class_curve3d.rst:91
+#: ../../classes/class_curve3d.rst:95
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:41
+msgid ":ref:`point_{index}/in<class_Curve3D_property_point_{index}/in>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:41
+#: ../../classes/class_curve3d.rst:43
+#: ../../classes/class_curve3d.rst:45
+msgid "``Vector3(0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:43
+msgid ":ref:`point_{index}/out<class_Curve3D_property_point_{index}/out>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:45
+msgid ":ref:`point_{index}/position<class_Curve3D_property_point_{index}/position>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:47
+msgid ":ref:`point_{index}/tilt<class_Curve3D_property_point_{index}/tilt>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:47
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:49
+msgid ":ref:`up_vector_enabled<class_Curve3D_property_up_vector_enabled>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:49
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:55
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:61
+#: ../../classes/class_curve3d.rst:63
+#: ../../classes/class_curve3d.rst:85
+#: ../../classes/class_curve3d.rst:97
+#: ../../classes/class_curve3d.rst:99
+#: ../../classes/class_curve3d.rst:101
+#: ../../classes/class_curve3d.rst:103
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:61
+msgid ":ref:`add_point<class_Curve3D_method_add_point>`\\ (\\ position\\: :ref:`Vector3<class_Vector3>`, in\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 0, 0), out\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 0, 0), index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:63
+msgid ":ref:`clear_points<class_Curve3D_method_clear_points>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:65
+msgid ":ref:`get_baked_length<class_Curve3D_method_get_baked_length>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:67
+#: ../../classes/class_curve3d.rst:71
+#: ../../classes/class_curve3d.rst:105
+#: ../../classes/class_curve3d.rst:107
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:67
+msgid ":ref:`get_baked_points<class_Curve3D_method_get_baked_points>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:69
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:69
+msgid ":ref:`get_baked_tilts<class_Curve3D_method_get_baked_tilts>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:71
+msgid ":ref:`get_baked_up_vectors<class_Curve3D_method_get_baked_up_vectors>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:73
+msgid ":ref:`get_closest_offset<class_Curve3D_method_get_closest_offset>`\\ (\\ to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:75
+msgid ":ref:`get_closest_point<class_Curve3D_method_get_closest_point>`\\ (\\ to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:77
+msgid ":ref:`get_point_in<class_Curve3D_method_get_point_in>`\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:79
+msgid ":ref:`get_point_out<class_Curve3D_method_get_point_out>`\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:81
+msgid ":ref:`get_point_position<class_Curve3D_method_get_point_position>`\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:83
+msgid ":ref:`get_point_tilt<class_Curve3D_method_get_point_tilt>`\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:85
+msgid ":ref:`remove_point<class_Curve3D_method_remove_point>`\\ (\\ idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:87
+msgid ":ref:`sample<class_Curve3D_method_sample>`\\ (\\ idx\\: :ref:`int<class_int>`, t\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:89
+msgid ":ref:`sample_baked<class_Curve3D_method_sample_baked>`\\ (\\ offset\\: :ref:`float<class_float>` = 0.0, cubic\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:91
+msgid ":ref:`sample_baked_up_vector<class_Curve3D_method_sample_baked_up_vector>`\\ (\\ offset\\: :ref:`float<class_float>`, apply_tilt\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:93
+msgid ":ref:`Transform3D<class_Transform3D>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:93
+msgid ":ref:`sample_baked_with_rotation<class_Curve3D_method_sample_baked_with_rotation>`\\ (\\ offset\\: :ref:`float<class_float>` = 0.0, cubic\\: :ref:`bool<class_bool>` = false, apply_tilt\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:95
+msgid ":ref:`samplef<class_Curve3D_method_samplef>`\\ (\\ fofs\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:97
+msgid ":ref:`set_point_in<class_Curve3D_method_set_point_in>`\\ (\\ idx\\: :ref:`int<class_int>`, position\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:99
+msgid ":ref:`set_point_out<class_Curve3D_method_set_point_out>`\\ (\\ idx\\: :ref:`int<class_int>`, position\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:101
+msgid ":ref:`set_point_position<class_Curve3D_method_set_point_position>`\\ (\\ idx\\: :ref:`int<class_int>`, position\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:103
+msgid ":ref:`set_point_tilt<class_Curve3D_method_set_point_tilt>`\\ (\\ idx\\: :ref:`int<class_int>`, tilt\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:105
+msgid ":ref:`tessellate<class_Curve3D_method_tessellate>`\\ (\\ max_stages\\: :ref:`int<class_int>` = 5, tolerance_degrees\\: :ref:`float<class_float>` = 4\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:107
+msgid ":ref:`tessellate_even_length<class_Curve3D_method_tessellate_even_length>`\\ (\\ max_stages\\: :ref:`int<class_int>` = 5, tolerance_length\\: :ref:`float<class_float>` = 0.2\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:117
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:123
+msgid ":ref:`float<class_float>` **bake_interval** = ``0.2`` :ref:`🔗<class_Curve3D_property_bake_interval>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:127
+msgid "|void| **set_bake_interval**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:128
+msgid ":ref:`float<class_float>` **get_bake_interval**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:130
+msgid "The distance in meters between two adjacent cached points. Changing it forces the cache to be recomputed the next time the :ref:`get_baked_points()<class_Curve3D_method_get_baked_points>` or :ref:`get_baked_length()<class_Curve3D_method_get_baked_length>` function is called. The smaller the distance, the more points in the cache and the more memory it will consume, so use with care."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:140
+msgid ":ref:`bool<class_bool>` **closed** = ``false`` :ref:`🔗<class_Curve3D_property_closed>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:144
+msgid "|void| **set_closed**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:145
+msgid ":ref:`bool<class_bool>` **is_closed**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:147
+msgid "If ``true``, and the curve has more than 2 control points, the last point and the first one will be connected in a loop."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:157
+msgid ":ref:`int<class_int>` **point_count** = ``0`` :ref:`🔗<class_Curve3D_property_point_count>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:161
+msgid "|void| **set_point_count**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:162
+msgid ":ref:`int<class_int>` **get_point_count**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:164
+msgid "The number of points describing the curve."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:174
+msgid ":ref:`Vector3<class_Vector3>` **point_{index}/in** = ``Vector3(0, 0, 0)`` :ref:`🔗<class_Curve3D_property_point_{index}/in>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:176
+msgid "The position of the control point leading to the vertex at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:178
+#: ../../classes/class_curve3d.rst:192
+#: ../../classes/class_curve3d.rst:206
+#: ../../classes/class_curve3d.rst:220
+msgid "\\ **Note:** ``index`` is a value in the ``0 .. point_count - 1`` range."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:188
+msgid ":ref:`Vector3<class_Vector3>` **point_{index}/out** = ``Vector3(0, 0, 0)`` :ref:`🔗<class_Curve3D_property_point_{index}/out>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:190
+msgid "The position of the control point leading out of the vertex at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:202
+msgid ":ref:`Vector3<class_Vector3>` **point_{index}/position** = ``Vector3(0, 0, 0)`` :ref:`🔗<class_Curve3D_property_point_{index}/position>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:204
+msgid "The position of for the vertex at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:216
+msgid ":ref:`float<class_float>` **point_{index}/tilt** = ``0.0`` :ref:`🔗<class_Curve3D_property_point_{index}/tilt>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:218
+msgid "The tilt angle in radians for the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:230
+msgid ":ref:`bool<class_bool>` **up_vector_enabled** = ``true`` :ref:`🔗<class_Curve3D_property_up_vector_enabled>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:234
+msgid "|void| **set_up_vector_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:235
+msgid ":ref:`bool<class_bool>` **is_up_vector_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:237
+msgid "If ``true``, the curve will bake up vectors used for orientation. This is used when :ref:`PathFollow3D.rotation_mode<class_PathFollow3D_property_rotation_mode>` is set to :ref:`PathFollow3D.ROTATION_ORIENTED<class_PathFollow3D_constant_ROTATION_ORIENTED>`. Changing it forces the cache to be recomputed."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:246
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:252
+msgid "|void| **add_point**\\ (\\ position\\: :ref:`Vector3<class_Vector3>`, in\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 0, 0), out\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 0, 0), index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_Curve3D_method_add_point>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:254
+msgid "Adds a point with the specified ``position`` relative to the curve's own position, with control points ``in`` and ``out``. Appends the new point at the end of the point list."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:256
+msgid "If ``index`` is given, the new point is inserted before the existing point identified by index ``index``. Every existing point starting from ``index`` is shifted further down the list of points. The index must be greater than or equal to ``0`` and must not exceed the number of existing points in the line. See :ref:`point_count<class_Curve3D_property_point_count>`."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:266
+msgid "|void| **clear_points**\\ (\\ ) :ref:`🔗<class_Curve3D_method_clear_points>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:268
+msgid "Removes all points from the curve."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:278
+msgid ":ref:`float<class_float>` **get_baked_length**\\ (\\ ) |const| :ref:`🔗<class_Curve3D_method_get_baked_length>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:280
+msgid "Returns the total length of the curve, based on the cached points. Given enough density (see :ref:`bake_interval<class_Curve3D_property_bake_interval>`), it should be approximate enough."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:290
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **get_baked_points**\\ (\\ ) |const| :ref:`🔗<class_Curve3D_method_get_baked_points>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:292
+msgid "Returns the cache of points as a :ref:`PackedVector3Array<class_PackedVector3Array>`."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:302
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>` **get_baked_tilts**\\ (\\ ) |const| :ref:`🔗<class_Curve3D_method_get_baked_tilts>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:304
+msgid "Returns the cache of tilts as a :ref:`PackedFloat32Array<class_PackedFloat32Array>`."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:314
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **get_baked_up_vectors**\\ (\\ ) |const| :ref:`🔗<class_Curve3D_method_get_baked_up_vectors>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:316
+msgid "Returns the cache of up vectors as a :ref:`PackedVector3Array<class_PackedVector3Array>`."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:318
+msgid "If :ref:`up_vector_enabled<class_Curve3D_property_up_vector_enabled>` is ``false``, the cache will be empty."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:328
+msgid ":ref:`float<class_float>` **get_closest_offset**\\ (\\ to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_Curve3D_method_get_closest_offset>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:330
+msgid "Returns the closest offset to ``to_point``. This offset is meant to be used in :ref:`sample_baked()<class_Curve3D_method_sample_baked>` or :ref:`sample_baked_up_vector()<class_Curve3D_method_sample_baked_up_vector>`."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:332
+#: ../../classes/class_curve3d.rst:346
+msgid "\\ ``to_point`` must be in this curve's local space."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:342
+msgid ":ref:`Vector3<class_Vector3>` **get_closest_point**\\ (\\ to_point\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_Curve3D_method_get_closest_point>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:344
+msgid "Returns the closest point on baked segments (in curve's local space) to ``to_point``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:356
+msgid ":ref:`Vector3<class_Vector3>` **get_point_in**\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Curve3D_method_get_point_in>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:358
+msgid "Returns the position of the control point leading to the vertex ``idx``. The returned position is relative to the vertex ``idx``. If the index is out of bounds, the function sends an error to the console, and returns ``(0, 0, 0)``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:368
+msgid ":ref:`Vector3<class_Vector3>` **get_point_out**\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Curve3D_method_get_point_out>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:370
+msgid "Returns the position of the control point leading out of the vertex ``idx``. The returned position is relative to the vertex ``idx``. If the index is out of bounds, the function sends an error to the console, and returns ``(0, 0, 0)``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:380
+msgid ":ref:`Vector3<class_Vector3>` **get_point_position**\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Curve3D_method_get_point_position>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:382
+msgid "Returns the position of the vertex ``idx``. If the index is out of bounds, the function sends an error to the console, and returns ``(0, 0, 0)``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:392
+msgid ":ref:`float<class_float>` **get_point_tilt**\\ (\\ idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Curve3D_method_get_point_tilt>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:394
+msgid "Returns the tilt angle in radians for the point ``idx``. If the index is out of bounds, the function sends an error to the console, and returns ``0``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:404
+msgid "|void| **remove_point**\\ (\\ idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Curve3D_method_remove_point>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:406
+msgid "Deletes the point ``idx`` from the curve. Sends an error to the console if ``idx`` is out of bounds."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:416
+msgid ":ref:`Vector3<class_Vector3>` **sample**\\ (\\ idx\\: :ref:`int<class_int>`, t\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Curve3D_method_sample>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:418
+msgid "Returns the position between the vertex ``idx`` and the vertex ``idx + 1``, where ``t`` controls if the point is the first vertex (``t = 0.0``), the last vertex (``t = 1.0``), or in between. Values of ``t`` outside the range (``0.0 >= t <=1``) give strange, but predictable results."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:420
+msgid "If ``idx`` is out of bounds it is truncated to the first or last vertex, and ``t`` is ignored. If the curve has no points, the function sends an error to the console, and returns ``(0, 0, 0)``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:430
+msgid ":ref:`Vector3<class_Vector3>` **sample_baked**\\ (\\ offset\\: :ref:`float<class_float>` = 0.0, cubic\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Curve3D_method_sample_baked>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:432
+msgid "Returns a point within the curve at position ``offset``, where ``offset`` is measured as a distance in 3D units along the curve. To do that, it finds the two cached points where the ``offset`` lies between, then interpolates the values. This interpolation is cubic if ``cubic`` is set to ``true``, or linear if set to ``false``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:434
+msgid "Cubic interpolation tends to follow the curves better, but linear is faster (and often, precise enough)."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:444
+msgid ":ref:`Vector3<class_Vector3>` **sample_baked_up_vector**\\ (\\ offset\\: :ref:`float<class_float>`, apply_tilt\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Curve3D_method_sample_baked_up_vector>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:446
+msgid "Returns an up vector within the curve at position ``offset``, where ``offset`` is measured as a distance in 3D units along the curve. To do that, it finds the two cached up vectors where the ``offset`` lies between, then interpolates the values. If ``apply_tilt`` is ``true``, an interpolated tilt is applied to the interpolated up vector."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:448
+msgid "If the curve has no up vectors, the function sends an error to the console, and returns ``(0, 1, 0)``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:458
+msgid ":ref:`Transform3D<class_Transform3D>` **sample_baked_with_rotation**\\ (\\ offset\\: :ref:`float<class_float>` = 0.0, cubic\\: :ref:`bool<class_bool>` = false, apply_tilt\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Curve3D_method_sample_baked_with_rotation>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:460
+msgid "Returns a :ref:`Transform3D<class_Transform3D>` with ``origin`` as point position, ``basis.x`` as sideway vector, ``basis.y`` as up vector, ``basis.z`` as forward vector. When the curve length is 0, there is no reasonable way to calculate the rotation, all vectors aligned with global space axes. See also :ref:`sample_baked()<class_Curve3D_method_sample_baked>`."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:470
+msgid ":ref:`Vector3<class_Vector3>` **samplef**\\ (\\ fofs\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Curve3D_method_samplef>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:472
+msgid "Returns the position at the vertex ``fofs``. It calls :ref:`sample()<class_Curve3D_method_sample>` using the integer part of ``fofs`` as ``idx``, and its fractional part as ``t``."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:482
+msgid "|void| **set_point_in**\\ (\\ idx\\: :ref:`int<class_int>`, position\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_Curve3D_method_set_point_in>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:484
+msgid "Sets the position of the control point leading to the vertex ``idx``. If the index is out of bounds, the function sends an error to the console. The position is relative to the vertex."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:494
+msgid "|void| **set_point_out**\\ (\\ idx\\: :ref:`int<class_int>`, position\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_Curve3D_method_set_point_out>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:496
+msgid "Sets the position of the control point leading out of the vertex ``idx``. If the index is out of bounds, the function sends an error to the console. The position is relative to the vertex."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:506
+msgid "|void| **set_point_position**\\ (\\ idx\\: :ref:`int<class_int>`, position\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_Curve3D_method_set_point_position>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:508
+msgid "Sets the position for the vertex ``idx``. If the index is out of bounds, the function sends an error to the console."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:518
+msgid "|void| **set_point_tilt**\\ (\\ idx\\: :ref:`int<class_int>`, tilt\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Curve3D_method_set_point_tilt>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:520
+msgid "Sets the tilt angle in radians for the point ``idx``. If the index is out of bounds, the function sends an error to the console."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:522
+msgid "The tilt controls the rotation along the look-at axis an object traveling the path would have. In the case of a curve controlling a :ref:`PathFollow3D<class_PathFollow3D>`, this tilt is an offset over the natural tilt the :ref:`PathFollow3D<class_PathFollow3D>` calculates."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:532
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **tessellate**\\ (\\ max_stages\\: :ref:`int<class_int>` = 5, tolerance_degrees\\: :ref:`float<class_float>` = 4\\ ) |const| :ref:`🔗<class_Curve3D_method_tessellate>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:534
+msgid "Returns a list of points along the curve, with a curvature controlled point density. That is, the curvier parts will have more points than the straighter parts."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:536
+msgid "This approximation makes straight segments between each point, then subdivides those segments until the resulting shape is similar enough."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:538
+msgid "\\ ``max_stages`` controls how many subdivisions a curve segment may face before it is considered approximate enough. Each subdivision splits the segment in half, so the default 5 stages may mean up to 32 subdivisions per curve segment. Increase with care!"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:540
+msgid "\\ ``tolerance_degrees`` controls how many degrees the midpoint of a segment may deviate from the real curve, before the segment has to be subdivided."
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:550
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **tessellate_even_length**\\ (\\ max_stages\\: :ref:`int<class_int>` = 5, tolerance_length\\: :ref:`float<class_float>` = 0.2\\ ) |const| :ref:`🔗<class_Curve3D_method_tessellate_even_length>`"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:552
+msgid "Returns a list of points along the curve, with almost uniform density. ``max_stages`` controls how many subdivisions a curve segment may face before it is considered approximate enough. Each subdivision splits the segment in half, so the default 5 stages may mean up to 32 subdivisions per curve segment. Increase with care!"
+msgstr ""
+
+#: ../../classes/class_curve3d.rst:554
+msgid "\\ ``tolerance_length`` controls the maximal distance between two neighboring points, before the segment has to be subdivided."
+msgstr ""

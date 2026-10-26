@@ -1,0 +1,2254 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_popupmenu.rst:11
+msgid "PopupMenu"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:13
+msgid "**Inherits:** :ref:`Popup<class_Popup>` **<** :ref:`Window<class_Window>` **<** :ref:`Viewport<class_Viewport>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:15
+msgid "A modal window used to display a list of options."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:22
+msgid "**PopupMenu** is a modal window used to display a list of options. Useful for toolbars and context menus."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:24
+msgid "The size of a **PopupMenu** can be limited by using :ref:`Window.max_size<class_Window_property_max_size>`. If the height of the list of items is larger than the maximum height of the **PopupMenu**, a :ref:`ScrollContainer<class_ScrollContainer>` within the popup will allow the user to scroll the contents. If no maximum size is set, or if it is set to ``0``, the **PopupMenu** height will be limited by its parent rect."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:26
+msgid "All ``set_*`` methods allow negative item indices, i.e. ``-1`` to access the last item, ``-2`` to select the second-to-last item, and so on."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:28
+msgid "\\ **Incremental search:** Like :ref:`ItemList<class_ItemList>` and :ref:`Tree<class_Tree>`, **PopupMenu** supports searching within the list while the control is focused. Press a key that matches the first letter of an item's name to select the first item starting with the given letter. After that point, there are two ways to perform incremental search: 1) Press the same key again before the timeout duration to select the next item starting with the same letter. 2) Press letter keys that match the rest of the word before the timeout duration to match to select the item in question directly. Both of these actions will be reset to the beginning of the list if the timeout duration has passed since the last keystroke was registered. You can adjust the timeout duration by changing :ref:`ProjectSettings.gui/timers/incremental_search_max_interval_msec<class_ProjectSettings_property_gui/timers/incremental_search_max_interval_msec>`."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:30
+msgid "\\ **Note:** **PopupMenu** is invisible by default. To make it visible, call one of the ``popup_*`` methods from :ref:`Window<class_Window>` on the node, such as :ref:`Window.popup_centered_clamped()<class_Window_method_popup_centered_clamped>`."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:32
+msgid "\\ **Note:** The ID values used for items are limited to 32 bits, not full 64 bits of :ref:`int<class_int>`. This has a range of ``-2^32`` to ``2^32 - 1``, i.e. ``-2147483648`` to ``2147483647``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:37
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:43
+#: ../../classes/class_popupmenu.rst:49
+#: ../../classes/class_popupmenu.rst:51
+#: ../../classes/class_popupmenu.rst:53
+#: ../../classes/class_popupmenu.rst:59
+#: ../../classes/class_popupmenu.rst:61
+#: ../../classes/class_popupmenu.rst:67
+#: ../../classes/class_popupmenu.rst:71
+#: ../../classes/class_popupmenu.rst:73
+#: ../../classes/class_popupmenu.rst:75
+#: ../../classes/class_popupmenu.rst:81
+#: ../../classes/class_popupmenu.rst:83
+#: ../../classes/class_popupmenu.rst:89
+#: ../../classes/class_popupmenu.rst:91
+#: ../../classes/class_popupmenu.rst:103
+#: ../../classes/class_popupmenu.rst:177
+#: ../../classes/class_popupmenu.rst:179
+#: ../../classes/class_popupmenu.rst:181
+#: ../../classes/class_popupmenu.rst:183
+#: ../../classes/class_popupmenu.rst:185
+#: ../../classes/class_popupmenu.rst:187
+#: ../../classes/class_popupmenu.rst:189
+#: ../../classes/class_popupmenu.rst:191
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:43
+msgid ":ref:`allow_search<class_PopupMenu_property_allow_search>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:43
+#: ../../classes/class_popupmenu.rst:49
+#: ../../classes/class_popupmenu.rst:51
+#: ../../classes/class_popupmenu.rst:75
+#: ../../classes/class_popupmenu.rst:81
+#: ../../classes/class_popupmenu.rst:83
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:45
+msgid ":ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:45
+msgid "canvas_item_default_texture_filter"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:45
+msgid "``4`` (overrides :ref:`Viewport<class_Viewport_property_canvas_item_default_texture_filter>`)"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:47
+msgid ":ref:`DefaultCanvasItemTextureRepeat<enum_Viewport_DefaultCanvasItemTextureRepeat>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:47
+msgid "canvas_item_default_texture_repeat"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:47
+msgid "``3`` (overrides :ref:`Viewport<class_Viewport_property_canvas_item_default_texture_repeat>`)"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:49
+msgid ":ref:`hide_on_checkable_item_selection<class_PopupMenu_property_hide_on_checkable_item_selection>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:51
+msgid ":ref:`hide_on_item_selection<class_PopupMenu_property_hide_on_item_selection>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:53
+msgid ":ref:`hide_on_state_item_selection<class_PopupMenu_property_hide_on_state_item_selection>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:53
+#: ../../classes/class_popupmenu.rst:59
+#: ../../classes/class_popupmenu.rst:61
+#: ../../classes/class_popupmenu.rst:67
+#: ../../classes/class_popupmenu.rst:71
+#: ../../classes/class_popupmenu.rst:73
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:55
+#: ../../classes/class_popupmenu.rst:57
+#: ../../classes/class_popupmenu.rst:65
+#: ../../classes/class_popupmenu.rst:77
+#: ../../classes/class_popupmenu.rst:79
+#: ../../classes/class_popupmenu.rst:139
+#: ../../classes/class_popupmenu.rst:147
+#: ../../classes/class_popupmenu.rst:151
+#: ../../classes/class_popupmenu.rst:153
+#: ../../classes/class_popupmenu.rst:155
+#: ../../classes/class_popupmenu.rst:161
+#: ../../classes/class_popupmenu.rst:163
+#: ../../classes/class_popupmenu.rst:275
+#: ../../classes/class_popupmenu.rst:277
+#: ../../classes/class_popupmenu.rst:279
+#: ../../classes/class_popupmenu.rst:281
+#: ../../classes/class_popupmenu.rst:283
+#: ../../classes/class_popupmenu.rst:285
+#: ../../classes/class_popupmenu.rst:287
+#: ../../classes/class_popupmenu.rst:289
+#: ../../classes/class_popupmenu.rst:291
+#: ../../classes/class_popupmenu.rst:293
+#: ../../classes/class_popupmenu.rst:299
+#: ../../classes/class_popupmenu.rst:301
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:55
+msgid ":ref:`item_count<class_PopupMenu_property_item_count>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:55
+#: ../../classes/class_popupmenu.rst:57
+#: ../../classes/class_popupmenu.rst:65
+#: ../../classes/class_popupmenu.rst:79
+#: ../../classes/class_popupmenu.rst:87
+#: ../../classes/class_popupmenu.rst:279
+#: ../../classes/class_popupmenu.rst:287
+#: ../../classes/class_popupmenu.rst:291
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:57
+msgid ":ref:`item_{index}/checkable<class_PopupMenu_property_item_{index}/checkable>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:59
+msgid ":ref:`item_{index}/checked<class_PopupMenu_property_item_{index}/checked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:61
+msgid ":ref:`item_{index}/disabled<class_PopupMenu_property_item_{index}/disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:63
+#: ../../classes/class_popupmenu.rst:145
+#: ../../classes/class_popupmenu.rst:303
+#: ../../classes/class_popupmenu.rst:305
+#: ../../classes/class_popupmenu.rst:307
+#: ../../classes/class_popupmenu.rst:309
+#: ../../classes/class_popupmenu.rst:311
+#: ../../classes/class_popupmenu.rst:313
+#: ../../classes/class_popupmenu.rst:315
+#: ../../classes/class_popupmenu.rst:317
+#: ../../classes/class_popupmenu.rst:319
+#: ../../classes/class_popupmenu.rst:321
+#: ../../classes/class_popupmenu.rst:323
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:63
+msgid ":ref:`item_{index}/icon<class_PopupMenu_property_item_{index}/icon>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:65
+msgid ":ref:`item_{index}/id<class_PopupMenu_property_item_{index}/id>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:67
+msgid ":ref:`item_{index}/separator<class_PopupMenu_property_item_{index}/separator>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:69
+#: ../../classes/class_popupmenu.rst:157
+#: ../../classes/class_popupmenu.rst:167
+#: ../../classes/class_popupmenu.rst:171
+#: ../../classes/class_popupmenu.rst:175
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:69
+msgid ":ref:`item_{index}/text<class_PopupMenu_property_item_{index}/text>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:69
+msgid "``\"\"``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:71
+msgid ":ref:`prefer_native_menu<class_PopupMenu_property_prefer_native_menu>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:73
+msgid ":ref:`search_bar_enabled<class_PopupMenu_property_search_bar_enabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:75
+msgid ":ref:`search_bar_fuzzy_search_enabled<class_PopupMenu_property_search_bar_fuzzy_search_enabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:77
+msgid ":ref:`search_bar_fuzzy_search_max_misses<class_PopupMenu_property_search_bar_fuzzy_search_max_misses>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:77
+#: ../../classes/class_popupmenu.rst:283
+#: ../../classes/class_popupmenu.rst:285
+msgid "``2``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:79
+msgid ":ref:`search_bar_min_item_count<class_PopupMenu_property_search_bar_min_item_count>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:81
+msgid ":ref:`shrink_height<class_PopupMenu_property_shrink_height>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:83
+msgid ":ref:`shrink_width<class_PopupMenu_property_shrink_width>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:85
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:85
+msgid ":ref:`submenu_popup_delay<class_PopupMenu_property_submenu_popup_delay>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:85
+msgid "``0.2``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:87
+msgid ":ref:`SystemMenus<enum_NativeMenu_SystemMenus>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:87
+msgid ":ref:`system_menu_id<class_PopupMenu_property_system_menu_id>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:89
+msgid "transparent"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:89
+msgid "``true`` (overrides :ref:`Window<class_Window_property_transparent>`)"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:91
+msgid "transparent_bg"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:91
+msgid "``true`` (overrides :ref:`Viewport<class_Viewport_property_transparent_bg>`)"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:97
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:103
+msgid ":ref:`activate_item_by_event<class_PopupMenu_method_activate_item_by_event>`\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`, for_global_only\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:105
+#: ../../classes/class_popupmenu.rst:107
+#: ../../classes/class_popupmenu.rst:109
+#: ../../classes/class_popupmenu.rst:111
+#: ../../classes/class_popupmenu.rst:113
+#: ../../classes/class_popupmenu.rst:115
+#: ../../classes/class_popupmenu.rst:117
+#: ../../classes/class_popupmenu.rst:119
+#: ../../classes/class_popupmenu.rst:121
+#: ../../classes/class_popupmenu.rst:123
+#: ../../classes/class_popupmenu.rst:125
+#: ../../classes/class_popupmenu.rst:127
+#: ../../classes/class_popupmenu.rst:129
+#: ../../classes/class_popupmenu.rst:131
+#: ../../classes/class_popupmenu.rst:133
+#: ../../classes/class_popupmenu.rst:135
+#: ../../classes/class_popupmenu.rst:137
+#: ../../classes/class_popupmenu.rst:193
+#: ../../classes/class_popupmenu.rst:195
+#: ../../classes/class_popupmenu.rst:197
+#: ../../classes/class_popupmenu.rst:199
+#: ../../classes/class_popupmenu.rst:201
+#: ../../classes/class_popupmenu.rst:203
+#: ../../classes/class_popupmenu.rst:205
+#: ../../classes/class_popupmenu.rst:207
+#: ../../classes/class_popupmenu.rst:209
+#: ../../classes/class_popupmenu.rst:211
+#: ../../classes/class_popupmenu.rst:213
+#: ../../classes/class_popupmenu.rst:215
+#: ../../classes/class_popupmenu.rst:217
+#: ../../classes/class_popupmenu.rst:219
+#: ../../classes/class_popupmenu.rst:221
+#: ../../classes/class_popupmenu.rst:223
+#: ../../classes/class_popupmenu.rst:225
+#: ../../classes/class_popupmenu.rst:227
+#: ../../classes/class_popupmenu.rst:229
+#: ../../classes/class_popupmenu.rst:231
+#: ../../classes/class_popupmenu.rst:233
+#: ../../classes/class_popupmenu.rst:235
+#: ../../classes/class_popupmenu.rst:237
+#: ../../classes/class_popupmenu.rst:239
+#: ../../classes/class_popupmenu.rst:241
+#: ../../classes/class_popupmenu.rst:243
+#: ../../classes/class_popupmenu.rst:245
+#: ../../classes/class_popupmenu.rst:247
+#: ../../classes/class_popupmenu.rst:249
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:105
+msgid ":ref:`add_check_item<class_PopupMenu_method_add_check_item>`\\ (\\ label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:107
+msgid ":ref:`add_check_shortcut<class_PopupMenu_method_add_check_shortcut>`\\ (\\ shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:109
+msgid ":ref:`add_icon_check_item<class_PopupMenu_method_add_icon_check_item>`\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:111
+msgid ":ref:`add_icon_check_shortcut<class_PopupMenu_method_add_icon_check_shortcut>`\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:113
+msgid ":ref:`add_icon_item<class_PopupMenu_method_add_icon_item>`\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:115
+msgid ":ref:`add_icon_radio_check_item<class_PopupMenu_method_add_icon_radio_check_item>`\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:117
+msgid ":ref:`add_icon_radio_check_shortcut<class_PopupMenu_method_add_icon_radio_check_shortcut>`\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:119
+msgid ":ref:`add_icon_shortcut<class_PopupMenu_method_add_icon_shortcut>`\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false, allow_echo\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:121
+msgid ":ref:`add_item<class_PopupMenu_method_add_item>`\\ (\\ label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:123
+msgid ":ref:`add_multistate_item<class_PopupMenu_method_add_multistate_item>`\\ (\\ label\\: :ref:`String<class_String>`, max_states\\: :ref:`int<class_int>`, default_state\\: :ref:`int<class_int>` = 0, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:125
+msgid ":ref:`add_radio_check_item<class_PopupMenu_method_add_radio_check_item>`\\ (\\ label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:127
+msgid ":ref:`add_radio_check_shortcut<class_PopupMenu_method_add_radio_check_shortcut>`\\ (\\ shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:129
+msgid ":ref:`add_separator<class_PopupMenu_method_add_separator>`\\ (\\ label\\: :ref:`String<class_String>` = \"\", id\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:131
+msgid ":ref:`add_shortcut<class_PopupMenu_method_add_shortcut>`\\ (\\ shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false, allow_echo\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:133
+msgid ":ref:`add_submenu_item<class_PopupMenu_method_add_submenu_item>`\\ (\\ label\\: :ref:`String<class_String>`, submenu\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:135
+msgid ":ref:`add_submenu_node_item<class_PopupMenu_method_add_submenu_node_item>`\\ (\\ label\\: :ref:`String<class_String>`, submenu\\: :ref:`PopupMenu<class_PopupMenu>`, id\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:137
+msgid ":ref:`clear<class_PopupMenu_method_clear>`\\ (\\ free_submenus\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:139
+msgid ":ref:`get_focused_item<class_PopupMenu_method_get_focused_item>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:141
+msgid ":ref:`Key<enum_@GlobalScope_Key>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:141
+msgid ":ref:`get_item_accelerator<class_PopupMenu_method_get_item_accelerator>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:143
+msgid ":ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:143
+msgid ":ref:`get_item_auto_translate_mode<class_PopupMenu_method_get_item_auto_translate_mode>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:145
+msgid ":ref:`get_item_icon<class_PopupMenu_method_get_item_icon>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:147
+msgid ":ref:`get_item_icon_max_width<class_PopupMenu_method_get_item_icon_max_width>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:149
+#: ../../classes/class_popupmenu.rst:261
+#: ../../classes/class_popupmenu.rst:263
+#: ../../classes/class_popupmenu.rst:265
+#: ../../classes/class_popupmenu.rst:267
+#: ../../classes/class_popupmenu.rst:269
+#: ../../classes/class_popupmenu.rst:271
+#: ../../classes/class_popupmenu.rst:273
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:149
+msgid ":ref:`get_item_icon_modulate<class_PopupMenu_method_get_item_icon_modulate>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:151
+msgid ":ref:`get_item_id<class_PopupMenu_method_get_item_id>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:153
+msgid ":ref:`get_item_indent<class_PopupMenu_method_get_item_indent>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:155
+msgid ":ref:`get_item_index<class_PopupMenu_method_get_item_index>`\\ (\\ id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:157
+msgid ":ref:`get_item_language<class_PopupMenu_method_get_item_language>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:159
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:159
+msgid ":ref:`get_item_metadata<class_PopupMenu_method_get_item_metadata>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:161
+msgid ":ref:`get_item_multistate<class_PopupMenu_method_get_item_multistate>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:163
+msgid ":ref:`get_item_multistate_max<class_PopupMenu_method_get_item_multistate_max>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:165
+msgid ":ref:`Shortcut<class_Shortcut>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:165
+msgid ":ref:`get_item_shortcut<class_PopupMenu_method_get_item_shortcut>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:167
+msgid ":ref:`get_item_submenu<class_PopupMenu_method_get_item_submenu>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:169
+msgid ":ref:`PopupMenu<class_PopupMenu>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:169
+msgid ":ref:`get_item_submenu_node<class_PopupMenu_method_get_item_submenu_node>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:171
+msgid ":ref:`get_item_text<class_PopupMenu_method_get_item_text>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:173
+msgid ":ref:`TextDirection<enum_Control_TextDirection>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:173
+msgid ":ref:`get_item_text_direction<class_PopupMenu_method_get_item_text_direction>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:175
+msgid ":ref:`get_item_tooltip<class_PopupMenu_method_get_item_tooltip>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:177
+msgid ":ref:`is_item_checkable<class_PopupMenu_method_is_item_checkable>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:179
+msgid ":ref:`is_item_checked<class_PopupMenu_method_is_item_checked>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:181
+msgid ":ref:`is_item_disabled<class_PopupMenu_method_is_item_disabled>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:183
+msgid ":ref:`is_item_radio_checkable<class_PopupMenu_method_is_item_radio_checkable>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:185
+msgid ":ref:`is_item_separator<class_PopupMenu_method_is_item_separator>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:187
+msgid ":ref:`is_item_shortcut_disabled<class_PopupMenu_method_is_item_shortcut_disabled>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:189
+msgid ":ref:`is_native_menu<class_PopupMenu_method_is_native_menu>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:191
+msgid ":ref:`is_system_menu<class_PopupMenu_method_is_system_menu>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:193
+msgid ":ref:`remove_item<class_PopupMenu_method_remove_item>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:195
+msgid ":ref:`scroll_to_item<class_PopupMenu_method_scroll_to_item>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:197
+msgid ":ref:`set_focused_item<class_PopupMenu_method_set_focused_item>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:199
+msgid ":ref:`set_item_accelerator<class_PopupMenu_method_set_item_accelerator>`\\ (\\ index\\: :ref:`int<class_int>`, accel\\: :ref:`Key<enum_@GlobalScope_Key>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:201
+msgid ":ref:`set_item_as_checkable<class_PopupMenu_method_set_item_as_checkable>`\\ (\\ index\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:203
+msgid ":ref:`set_item_as_radio_checkable<class_PopupMenu_method_set_item_as_radio_checkable>`\\ (\\ index\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:205
+msgid ":ref:`set_item_as_separator<class_PopupMenu_method_set_item_as_separator>`\\ (\\ index\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:207
+msgid ":ref:`set_item_auto_translate_mode<class_PopupMenu_method_set_item_auto_translate_mode>`\\ (\\ index\\: :ref:`int<class_int>`, mode\\: :ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:209
+msgid ":ref:`set_item_checked<class_PopupMenu_method_set_item_checked>`\\ (\\ index\\: :ref:`int<class_int>`, checked\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:211
+msgid ":ref:`set_item_disabled<class_PopupMenu_method_set_item_disabled>`\\ (\\ index\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:213
+msgid ":ref:`set_item_icon<class_PopupMenu_method_set_item_icon>`\\ (\\ index\\: :ref:`int<class_int>`, icon\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:215
+msgid ":ref:`set_item_icon_max_width<class_PopupMenu_method_set_item_icon_max_width>`\\ (\\ index\\: :ref:`int<class_int>`, width\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:217
+msgid ":ref:`set_item_icon_modulate<class_PopupMenu_method_set_item_icon_modulate>`\\ (\\ index\\: :ref:`int<class_int>`, modulate\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:219
+msgid ":ref:`set_item_id<class_PopupMenu_method_set_item_id>`\\ (\\ index\\: :ref:`int<class_int>`, id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:221
+msgid ":ref:`set_item_indent<class_PopupMenu_method_set_item_indent>`\\ (\\ index\\: :ref:`int<class_int>`, indent\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:223
+msgid ":ref:`set_item_index<class_PopupMenu_method_set_item_index>`\\ (\\ index\\: :ref:`int<class_int>`, target_index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:225
+msgid ":ref:`set_item_language<class_PopupMenu_method_set_item_language>`\\ (\\ index\\: :ref:`int<class_int>`, language\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:227
+msgid ":ref:`set_item_metadata<class_PopupMenu_method_set_item_metadata>`\\ (\\ index\\: :ref:`int<class_int>`, metadata\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:229
+msgid ":ref:`set_item_multistate<class_PopupMenu_method_set_item_multistate>`\\ (\\ index\\: :ref:`int<class_int>`, state\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:231
+msgid ":ref:`set_item_multistate_max<class_PopupMenu_method_set_item_multistate_max>`\\ (\\ index\\: :ref:`int<class_int>`, max_states\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:233
+msgid ":ref:`set_item_shortcut<class_PopupMenu_method_set_item_shortcut>`\\ (\\ index\\: :ref:`int<class_int>`, shortcut\\: :ref:`Shortcut<class_Shortcut>`, global\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:235
+msgid ":ref:`set_item_shortcut_disabled<class_PopupMenu_method_set_item_shortcut_disabled>`\\ (\\ index\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:237
+msgid ":ref:`set_item_submenu<class_PopupMenu_method_set_item_submenu>`\\ (\\ index\\: :ref:`int<class_int>`, submenu\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:239
+msgid ":ref:`set_item_submenu_node<class_PopupMenu_method_set_item_submenu_node>`\\ (\\ index\\: :ref:`int<class_int>`, submenu\\: :ref:`PopupMenu<class_PopupMenu>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:241
+msgid ":ref:`set_item_text<class_PopupMenu_method_set_item_text>`\\ (\\ index\\: :ref:`int<class_int>`, text\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:243
+msgid ":ref:`set_item_text_direction<class_PopupMenu_method_set_item_text_direction>`\\ (\\ index\\: :ref:`int<class_int>`, direction\\: :ref:`TextDirection<enum_Control_TextDirection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:245
+msgid ":ref:`set_item_tooltip<class_PopupMenu_method_set_item_tooltip>`\\ (\\ index\\: :ref:`int<class_int>`, tooltip\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:247
+msgid ":ref:`toggle_item_checked<class_PopupMenu_method_toggle_item_checked>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:249
+msgid ":ref:`toggle_item_multistate<class_PopupMenu_method_toggle_item_multistate>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:255
+msgid "Theme Properties"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:261
+msgid ":ref:`font_accelerator_color<class_PopupMenu_theme_color_font_accelerator_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:261
+msgid "``Color(0.7, 0.7, 0.7, 0.8)``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:263
+msgid ":ref:`font_color<class_PopupMenu_theme_color_font_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:263
+#: ../../classes/class_popupmenu.rst:267
+#: ../../classes/class_popupmenu.rst:271
+msgid "``Color(0.875, 0.875, 0.875, 1)``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:265
+msgid ":ref:`font_disabled_color<class_PopupMenu_theme_color_font_disabled_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:265
+msgid "``Color(0.4, 0.4, 0.4, 0.8)``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:267
+msgid ":ref:`font_hover_color<class_PopupMenu_theme_color_font_hover_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:269
+msgid ":ref:`font_outline_color<class_PopupMenu_theme_color_font_outline_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:269
+#: ../../classes/class_popupmenu.rst:273
+msgid "``Color(0, 0, 0, 1)``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:271
+msgid ":ref:`font_separator_color<class_PopupMenu_theme_color_font_separator_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:273
+msgid ":ref:`font_separator_outline_color<class_PopupMenu_theme_color_font_separator_outline_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:275
+msgid ":ref:`gutter_compact<class_PopupMenu_theme_constant_gutter_compact>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:275
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:277
+msgid ":ref:`h_separation<class_PopupMenu_theme_constant_h_separation>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:277
+#: ../../classes/class_popupmenu.rst:289
+#: ../../classes/class_popupmenu.rst:293
+msgid "``4``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:279
+msgid ":ref:`icon_max_width<class_PopupMenu_theme_constant_icon_max_width>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:281
+msgid ":ref:`indent<class_PopupMenu_theme_constant_indent>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:281
+msgid "``10``"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:283
+msgid ":ref:`item_end_padding<class_PopupMenu_theme_constant_item_end_padding>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:285
+msgid ":ref:`item_start_padding<class_PopupMenu_theme_constant_item_start_padding>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:287
+msgid ":ref:`outline_size<class_PopupMenu_theme_constant_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:289
+msgid ":ref:`search_bar_separation<class_PopupMenu_theme_constant_search_bar_separation>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:291
+msgid ":ref:`separator_outline_size<class_PopupMenu_theme_constant_separator_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:293
+msgid ":ref:`v_separation<class_PopupMenu_theme_constant_v_separation>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:295
+#: ../../classes/class_popupmenu.rst:297
+msgid ":ref:`Font<class_Font>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:295
+msgid ":ref:`font<class_PopupMenu_theme_font_font>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:297
+msgid ":ref:`font_separator<class_PopupMenu_theme_font_font_separator>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:299
+msgid ":ref:`font_separator_size<class_PopupMenu_theme_font_size_font_separator_size>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:301
+msgid ":ref:`font_size<class_PopupMenu_theme_font_size_font_size>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:303
+msgid ":ref:`checked<class_PopupMenu_theme_icon_checked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:305
+msgid ":ref:`checked_disabled<class_PopupMenu_theme_icon_checked_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:307
+msgid ":ref:`radio_checked<class_PopupMenu_theme_icon_radio_checked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:309
+msgid ":ref:`radio_checked_disabled<class_PopupMenu_theme_icon_radio_checked_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:311
+msgid ":ref:`radio_unchecked<class_PopupMenu_theme_icon_radio_unchecked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:313
+msgid ":ref:`radio_unchecked_disabled<class_PopupMenu_theme_icon_radio_unchecked_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:315
+msgid ":ref:`search<class_PopupMenu_theme_icon_search>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:317
+msgid ":ref:`submenu<class_PopupMenu_theme_icon_submenu>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:319
+msgid ":ref:`submenu_mirrored<class_PopupMenu_theme_icon_submenu_mirrored>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:321
+msgid ":ref:`unchecked<class_PopupMenu_theme_icon_unchecked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:323
+msgid ":ref:`unchecked_disabled<class_PopupMenu_theme_icon_unchecked_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:325
+#: ../../classes/class_popupmenu.rst:327
+#: ../../classes/class_popupmenu.rst:329
+#: ../../classes/class_popupmenu.rst:331
+#: ../../classes/class_popupmenu.rst:333
+msgid ":ref:`StyleBox<class_StyleBox>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:325
+msgid ":ref:`hover<class_PopupMenu_theme_style_hover>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:327
+msgid ":ref:`labeled_separator_left<class_PopupMenu_theme_style_labeled_separator_left>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:329
+msgid ":ref:`labeled_separator_right<class_PopupMenu_theme_style_labeled_separator_right>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:331
+msgid ":ref:`panel<class_PopupMenu_theme_style_panel>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:333
+msgid ":ref:`separator<class_PopupMenu_theme_style_separator>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:343
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:349
+msgid "**id_focused**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_signal_id_focused>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:351
+msgid "Emitted when the user navigated to an item of some ``id`` using the :ref:`ProjectSettings.input/ui_up<class_ProjectSettings_property_input/ui_up>` or :ref:`ProjectSettings.input/ui_down<class_ProjectSettings_property_input/ui_down>` input action."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:361
+msgid "**id_pressed**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_signal_id_pressed>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:363
+msgid "Emitted when an item of some ``id`` is pressed. Also emitted when its accelerator is activated on macOS."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:365
+msgid "\\ **Note:** If ``id`` is negative (either explicitly or due to overflow), this will return the corresponding index instead."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:375
+msgid "**index_pressed**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_signal_index_pressed>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:377
+msgid "Emitted when an item of some ``index`` is pressed. Also emitted when its accelerator is activated on macOS."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:387
+msgid "**menu_changed**\\ (\\ ) :ref:`🔗<class_PopupMenu_signal_menu_changed>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:389
+msgid "Emitted when any item is added, modified or removed."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:398
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:404
+msgid ":ref:`bool<class_bool>` **allow_search** = ``true`` :ref:`🔗<class_PopupMenu_property_allow_search>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:408
+msgid "|void| **set_allow_search**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:409
+msgid ":ref:`bool<class_bool>` **get_allow_search**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:411
+msgid "If ``true``, allows navigating **PopupMenu** with letter keys."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:421
+msgid ":ref:`bool<class_bool>` **hide_on_checkable_item_selection** = ``true`` :ref:`🔗<class_PopupMenu_property_hide_on_checkable_item_selection>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:425
+msgid "|void| **set_hide_on_checkable_item_selection**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:426
+msgid ":ref:`bool<class_bool>` **is_hide_on_checkable_item_selection**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:428
+msgid "If ``true``, hides the **PopupMenu** when a checkbox or radio button is selected."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:438
+msgid ":ref:`bool<class_bool>` **hide_on_item_selection** = ``true`` :ref:`🔗<class_PopupMenu_property_hide_on_item_selection>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:442
+msgid "|void| **set_hide_on_item_selection**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:443
+msgid ":ref:`bool<class_bool>` **is_hide_on_item_selection**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:445
+msgid "If ``true``, hides the **PopupMenu** when an item is selected."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:455
+msgid ":ref:`bool<class_bool>` **hide_on_state_item_selection** = ``false`` :ref:`🔗<class_PopupMenu_property_hide_on_state_item_selection>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:459
+msgid "|void| **set_hide_on_state_item_selection**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:460
+msgid ":ref:`bool<class_bool>` **is_hide_on_state_item_selection**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:462
+msgid "If ``true``, hides the **PopupMenu** when a state item is selected."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:472
+msgid ":ref:`int<class_int>` **item_count** = ``0`` :ref:`🔗<class_PopupMenu_property_item_count>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:476
+msgid "|void| **set_item_count**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:477
+msgid ":ref:`int<class_int>` **get_item_count**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:479
+msgid "The number of items currently in the list."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:489
+msgid ":ref:`int<class_int>` **item_{index}/checkable** = ``0`` :ref:`🔗<class_PopupMenu_property_item_{index}/checkable>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:491
+msgid "The checkable item type of the item at ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:493
+#: ../../classes/class_popupmenu.rst:507
+#: ../../classes/class_popupmenu.rst:521
+#: ../../classes/class_popupmenu.rst:535
+#: ../../classes/class_popupmenu.rst:549
+#: ../../classes/class_popupmenu.rst:563
+#: ../../classes/class_popupmenu.rst:577
+msgid "\\ **Note:** ``index`` is a value in the ``0 .. item_count - 1`` range."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:503
+msgid ":ref:`bool<class_bool>` **item_{index}/checked** = ``false`` :ref:`🔗<class_PopupMenu_property_item_{index}/checked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:505
+msgid "If ``true``, the item at ``index`` is checked."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:517
+msgid ":ref:`bool<class_bool>` **item_{index}/disabled** = ``false`` :ref:`🔗<class_PopupMenu_property_item_{index}/disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:519
+msgid "If ``true``, the item at ``index`` is disabled."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:531
+msgid ":ref:`Texture2D<class_Texture2D>` **item_{index}/icon** :ref:`🔗<class_PopupMenu_property_item_{index}/icon>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:533
+msgid "The icon of the item at ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:545
+msgid ":ref:`int<class_int>` **item_{index}/id** = ``0`` :ref:`🔗<class_PopupMenu_property_item_{index}/id>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:547
+msgid "The ID of the item at ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:559
+msgid ":ref:`bool<class_bool>` **item_{index}/separator** = ``false`` :ref:`🔗<class_PopupMenu_property_item_{index}/separator>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:561
+msgid "If ``true``, the item at ``index`` is a separator."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:573
+msgid ":ref:`String<class_String>` **item_{index}/text** = ``\"\"`` :ref:`🔗<class_PopupMenu_property_item_{index}/text>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:575
+msgid "The text of the item at ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:587
+msgid ":ref:`bool<class_bool>` **prefer_native_menu** = ``false`` :ref:`🔗<class_PopupMenu_property_prefer_native_menu>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:591
+msgid "|void| **set_prefer_native_menu**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:592
+msgid ":ref:`bool<class_bool>` **is_prefer_native_menu**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:594
+msgid "If ``true``, :ref:`MenuBar<class_MenuBar>` will use native menu when supported."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:596
+msgid "\\ **Note:** If **PopupMenu** is linked to :ref:`StatusIndicator<class_StatusIndicator>`, :ref:`MenuBar<class_MenuBar>`, or another **PopupMenu** item it can use native menu regardless of this property, use :ref:`is_native_menu()<class_PopupMenu_method_is_native_menu>` to check it."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:606
+msgid ":ref:`bool<class_bool>` **search_bar_enabled** = ``false`` :ref:`🔗<class_PopupMenu_property_search_bar_enabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:610
+msgid "|void| **set_search_bar_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:611
+msgid ":ref:`bool<class_bool>` **is_search_bar_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:613
+msgid "If ``true``, shows a search bar at the top of the **PopupMenu** for filtering items. See :ref:`search_bar_min_item_count<class_PopupMenu_property_search_bar_min_item_count>` for dynamically controlling its visibility based on the number of items."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:615
+msgid "\\ **Note:** When enabled, :ref:`allow_search<class_PopupMenu_property_allow_search>` is ignored."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:625
+msgid ":ref:`bool<class_bool>` **search_bar_fuzzy_search_enabled** = ``true`` :ref:`🔗<class_PopupMenu_property_search_bar_fuzzy_search_enabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:629
+msgid "|void| **set_search_bar_fuzzy_search_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:630
+msgid ":ref:`bool<class_bool>` **is_search_bar_fuzzy_search_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:632
+msgid "If ``true``, enables fuzzy searching in the **PopupMenu** search bar. This allows the search results to include items that almost match the search query, as well items that match the individual characters of the search query, but not in sequence."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:634
+msgid "Use :ref:`search_bar_fuzzy_search_max_misses<class_PopupMenu_property_search_bar_fuzzy_search_max_misses>` to set the maximum number of mismatches allowed in the search results."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:644
+msgid ":ref:`int<class_int>` **search_bar_fuzzy_search_max_misses** = ``2`` :ref:`🔗<class_PopupMenu_property_search_bar_fuzzy_search_max_misses>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:648
+msgid "|void| **set_search_bar_fuzzy_search_max_misses**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:649
+msgid ":ref:`int<class_int>` **get_search_bar_fuzzy_search_max_misses**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:651
+msgid "Sets the maximum number of mismatches allowed in each search result when fuzzy searching is enabled for the **PopupMenu** search bar. Any item with more mismatches will be hidden from the search results."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:661
+msgid ":ref:`int<class_int>` **search_bar_min_item_count** = ``0`` :ref:`🔗<class_PopupMenu_property_search_bar_min_item_count>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:665
+msgid "|void| **set_search_bar_min_item_count**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:666
+msgid ":ref:`int<class_int>` **get_search_bar_min_item_count**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:668
+msgid "Sets the minimum number of items required for the search bar to be visible. :ref:`search_bar_enabled<class_PopupMenu_property_search_bar_enabled>` must be ``true`` for this to have any effect. Separator items are not counted."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:678
+msgid ":ref:`bool<class_bool>` **shrink_height** = ``true`` :ref:`🔗<class_PopupMenu_property_shrink_height>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:682
+msgid "|void| **set_shrink_height**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:683
+msgid ":ref:`bool<class_bool>` **get_shrink_height**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:685
+msgid "If ``true``, shrinks **PopupMenu** to minimum height when it's shown."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:695
+msgid ":ref:`bool<class_bool>` **shrink_width** = ``true`` :ref:`🔗<class_PopupMenu_property_shrink_width>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:699
+msgid "|void| **set_shrink_width**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:700
+msgid ":ref:`bool<class_bool>` **get_shrink_width**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:702
+msgid "If ``true``, shrinks **PopupMenu** to minimum width when it's shown."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:712
+msgid ":ref:`float<class_float>` **submenu_popup_delay** = ``0.2`` :ref:`🔗<class_PopupMenu_property_submenu_popup_delay>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:716
+msgid "|void| **set_submenu_popup_delay**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:717
+msgid ":ref:`float<class_float>` **get_submenu_popup_delay**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:719
+msgid "Sets the delay time in seconds for the submenu item to popup on mouse hovering. If the popup menu is added as a child of another (acting as a submenu), it will inherit the delay time of the parent menu item."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:721
+msgid "\\ **Note:** If the mouse is exiting a submenu item with an open submenu and enters a different submenu item, the submenu popup delay time is affected by the direction of the mouse movement toward the open submenu. If the mouse is moving toward the submenu, the open submenu will wait approximately ``0.5`` seconds before closing, which then allows the hovered submenu item to open. This additional delay allows the mouse time to move to the open submenu across other menu items without prematurely closing. If the mouse is not moving toward the open submenu, for example in a downward direction, the open submenu will close immediately."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:731
+msgid ":ref:`SystemMenus<enum_NativeMenu_SystemMenus>` **system_menu_id** = ``0`` :ref:`🔗<class_PopupMenu_property_system_menu_id>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:735
+msgid "|void| **set_system_menu**\\ (\\ value\\: :ref:`SystemMenus<enum_NativeMenu_SystemMenus>`\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:736
+msgid ":ref:`SystemMenus<enum_NativeMenu_SystemMenus>` **get_system_menu**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:738
+msgid "If set to one of the values of :ref:`SystemMenus<enum_NativeMenu_SystemMenus>`, this **PopupMenu** is bound to the special system menu. Only one **PopupMenu** can be bound to each special menu at a time."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:747
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:753
+msgid ":ref:`bool<class_bool>` **activate_item_by_event**\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`, for_global_only\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PopupMenu_method_activate_item_by_event>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:755
+msgid "Checks the provided ``event`` against the **PopupMenu**'s shortcuts and accelerators, and activates the first item with matching events. If ``for_global_only`` is ``true``, only shortcuts and accelerators with ``global`` set to ``true`` will be called."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:757
+msgid "Returns ``true`` if an item was successfully activated."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:759
+msgid "\\ **Note:** Certain :ref:`Control<class_Control>`\\ s, such as :ref:`MenuButton<class_MenuButton>`, will call this method automatically."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:769
+msgid "|void| **add_check_item**\\ (\\ label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ ) :ref:`🔗<class_PopupMenu_method_add_check_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:771
+msgid "Adds a new checkable item with text ``label``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:773
+#: ../../classes/class_popupmenu.rst:805
+#: ../../classes/class_popupmenu.rst:837
+#: ../../classes/class_popupmenu.rst:891
+#: ../../classes/class_popupmenu.rst:909
+#: ../../classes/class_popupmenu.rst:941
+msgid "An ``id`` can optionally be provided, as well as an accelerator (``accel``). If no ``id`` is provided, one will be created from the index. If no ``accel`` is provided, then the default value of 0 (corresponding to :ref:`@GlobalScope.KEY_NONE<class_@GlobalScope_constant_KEY_NONE>`) will be assigned to the item (which means it won't have any accelerator). See :ref:`get_item_accelerator()<class_PopupMenu_method_get_item_accelerator>` for more info on accelerators."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:775
+#: ../../classes/class_popupmenu.rst:791
+#: ../../classes/class_popupmenu.rst:807
+#: ../../classes/class_popupmenu.rst:823
+#: ../../classes/class_popupmenu.rst:943
+#: ../../classes/class_popupmenu.rst:959
+msgid "\\ **Note:** Checkable items just display a checkmark, but don't have any built-in checking behavior and must be checked/unchecked manually. See :ref:`set_item_checked()<class_PopupMenu_method_set_item_checked>` for more info on how to control it."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:785
+msgid "|void| **add_check_shortcut**\\ (\\ shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PopupMenu_method_add_check_shortcut>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:787
+msgid "Adds a new checkable item and assigns the specified :ref:`Shortcut<class_Shortcut>` to it. Sets the label of the checkbox to the :ref:`Shortcut<class_Shortcut>`'s name."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:789
+#: ../../classes/class_popupmenu.rst:821
+#: ../../classes/class_popupmenu.rst:875
+#: ../../classes/class_popupmenu.rst:957
+#: ../../classes/class_popupmenu.rst:987
+#: ../../classes/class_popupmenu.rst:1005
+#: ../../classes/class_popupmenu.rst:1021
+msgid "An ``id`` can optionally be provided. If no ``id`` is provided, one will be created from the index."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:801
+msgid "|void| **add_icon_check_item**\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ ) :ref:`🔗<class_PopupMenu_method_add_icon_check_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:803
+msgid "Adds a new checkable item with text ``label`` and icon ``texture``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:817
+msgid "|void| **add_icon_check_shortcut**\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PopupMenu_method_add_icon_check_shortcut>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:819
+msgid "Adds a new checkable item and assigns the specified :ref:`Shortcut<class_Shortcut>` and icon ``texture`` to it. Sets the label of the checkbox to the :ref:`Shortcut<class_Shortcut>`'s name."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:833
+msgid "|void| **add_icon_item**\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ ) :ref:`🔗<class_PopupMenu_method_add_icon_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:835
+msgid "Adds a new item with text ``label`` and icon ``texture``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:847
+msgid "|void| **add_icon_radio_check_item**\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ ) :ref:`🔗<class_PopupMenu_method_add_icon_radio_check_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:849
+msgid "Same as :ref:`add_icon_check_item()<class_PopupMenu_method_add_icon_check_item>`, but uses a radio check button."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:859
+msgid "|void| **add_icon_radio_check_shortcut**\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PopupMenu_method_add_icon_radio_check_shortcut>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:861
+msgid "Same as :ref:`add_icon_check_shortcut()<class_PopupMenu_method_add_icon_check_shortcut>`, but uses a radio check button."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:871
+msgid "|void| **add_icon_shortcut**\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false, allow_echo\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PopupMenu_method_add_icon_shortcut>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:873
+msgid "Adds a new item and assigns the specified :ref:`Shortcut<class_Shortcut>` and icon ``texture`` to it. Sets the label of the checkbox to the :ref:`Shortcut<class_Shortcut>`'s name."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:877
+#: ../../classes/class_popupmenu.rst:989
+msgid "If ``allow_echo`` is ``true``, the shortcut can be activated with echo events."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:887
+msgid "|void| **add_item**\\ (\\ label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ ) :ref:`🔗<class_PopupMenu_method_add_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:889
+msgid "Adds a new item with text ``label``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:893
+msgid "\\ **Note:** The provided ``id`` is used only in :ref:`id_pressed<class_PopupMenu_signal_id_pressed>` and :ref:`id_focused<class_PopupMenu_signal_id_focused>` signals. It's not related to the ``index`` arguments in e.g. :ref:`set_item_checked()<class_PopupMenu_method_set_item_checked>`."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:903
+msgid "|void| **add_multistate_item**\\ (\\ label\\: :ref:`String<class_String>`, max_states\\: :ref:`int<class_int>`, default_state\\: :ref:`int<class_int>` = 0, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ ) :ref:`🔗<class_PopupMenu_method_add_multistate_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:905
+msgid "Adds a new multistate item with text ``label``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:907
+msgid "Contrarily to normal binary items, multistate items can have more than two states, as defined by ``max_states``. The default value is defined by ``default_state``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:927
+msgid "\\ **Note:** Multistate items don't update their state automatically and must be done manually. See :ref:`toggle_item_multistate()<class_PopupMenu_method_toggle_item_multistate>`, :ref:`set_item_multistate()<class_PopupMenu_method_set_item_multistate>` and :ref:`get_item_multistate()<class_PopupMenu_method_get_item_multistate>` for more info on how to control it."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:937
+msgid "|void| **add_radio_check_item**\\ (\\ label\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1, accel\\: :ref:`Key<enum_@GlobalScope_Key>` = 0\\ ) :ref:`🔗<class_PopupMenu_method_add_radio_check_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:939
+msgid "Adds a new radio check button with text ``label``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:953
+msgid "|void| **add_radio_check_shortcut**\\ (\\ shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PopupMenu_method_add_radio_check_shortcut>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:955
+msgid "Adds a new radio check button and assigns a :ref:`Shortcut<class_Shortcut>` to it. Sets the label of the checkbox to the :ref:`Shortcut<class_Shortcut>`'s name."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:969
+msgid "|void| **add_separator**\\ (\\ label\\: :ref:`String<class_String>` = \"\", id\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_PopupMenu_method_add_separator>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:971
+msgid "Adds a separator between items. Separators also occupy an index, which you can set by using the ``id`` parameter."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:973
+msgid "A ``label`` can optionally be provided, which will appear at the center of the separator."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:983
+msgid "|void| **add_shortcut**\\ (\\ shortcut\\: :ref:`Shortcut<class_Shortcut>`, id\\: :ref:`int<class_int>` = -1, global\\: :ref:`bool<class_bool>` = false, allow_echo\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PopupMenu_method_add_shortcut>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:985
+msgid "Adds a :ref:`Shortcut<class_Shortcut>`."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:999
+msgid "|void| **add_submenu_item**\\ (\\ label\\: :ref:`String<class_String>`, submenu\\: :ref:`String<class_String>`, id\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_PopupMenu_method_add_submenu_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1001
+msgid "**Deprecated:** Prefer using :ref:`add_submenu_node_item()<class_PopupMenu_method_add_submenu_node_item>` instead."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1003
+msgid "Adds an item that will act as a submenu of the parent **PopupMenu** node when clicked. The ``submenu`` argument must be the name of an existing **PopupMenu** that has been added as a child to this node. This submenu will be shown when the item is clicked, hovered for long enough, or activated using the ``ui_select`` or ``ui_right`` input actions."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1015
+msgid "|void| **add_submenu_node_item**\\ (\\ label\\: :ref:`String<class_String>`, submenu\\: :ref:`PopupMenu<class_PopupMenu>`, id\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_PopupMenu_method_add_submenu_node_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1017
+msgid "Adds an item that will act as a submenu of the parent **PopupMenu** node when clicked. This submenu will be shown when the item is clicked, hovered for long enough, or activated using the ``ui_select`` or ``ui_right`` input actions."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1019
+msgid "\\ ``submenu`` must be either child of this **PopupMenu** or has no parent node (in which case it will be automatically added as a child). If the ``submenu`` popup has another parent, this method will fail."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1031
+msgid "|void| **clear**\\ (\\ free_submenus\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PopupMenu_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1033
+msgid "Removes all items from the **PopupMenu**. If ``free_submenus`` is ``true``, the submenu nodes are automatically freed."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1043
+msgid ":ref:`int<class_int>` **get_focused_item**\\ (\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_focused_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1045
+msgid "Returns the index of the currently focused item. Returns ``-1`` if no item is focused."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1055
+msgid ":ref:`Key<enum_@GlobalScope_Key>` **get_item_accelerator**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_accelerator>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1057
+msgid "Returns the accelerator of the item at the given ``index``. An accelerator is a keyboard shortcut that can be pressed to trigger the menu button even if it's not currently open. The return value is an integer which is generally a combination of :ref:`KeyModifierMask<enum_@GlobalScope_KeyModifierMask>`\\ s and :ref:`Key<enum_@GlobalScope_Key>`\\ s using bitwise OR such as ``KEY_MASK_CTRL | KEY_A`` (:kbd:`Ctrl + A`). If no accelerator is defined for the specified ``index``, :ref:`get_item_accelerator()<class_PopupMenu_method_get_item_accelerator>` returns ``0`` (corresponding to :ref:`@GlobalScope.KEY_NONE<class_@GlobalScope_constant_KEY_NONE>`)."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1067
+msgid ":ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>` **get_item_auto_translate_mode**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_auto_translate_mode>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1069
+msgid "Returns the auto translate mode of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1079
+msgid ":ref:`Texture2D<class_Texture2D>` **get_item_icon**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_icon>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1081
+msgid "Returns the icon of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1091
+msgid ":ref:`int<class_int>` **get_item_icon_max_width**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_icon_max_width>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1093
+msgid "Returns the maximum allowed width of the icon for the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1103
+msgid ":ref:`Color<class_Color>` **get_item_icon_modulate**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1105
+msgid "Returns a :ref:`Color<class_Color>` modulating the item's icon at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1115
+msgid ":ref:`int<class_int>` **get_item_id**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_id>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1117
+msgid "Returns the ID of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1127
+msgid ":ref:`int<class_int>` **get_item_indent**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_indent>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1129
+msgid "Returns the horizontal offset of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1139
+msgid ":ref:`int<class_int>` **get_item_index**\\ (\\ id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_index>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1141
+msgid "Returns the index of the item containing the specified ``id``. The index is automatically assigned to each item by the engine when added and represents the order items will be displayed."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1151
+msgid ":ref:`String<class_String>` **get_item_language**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_language>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1153
+msgid "Returns item's text language code."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1163
+msgid ":ref:`Variant<class_Variant>` **get_item_metadata**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_metadata>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1165
+msgid "Returns the metadata of the specified item, which might be of any type. You can set it with :ref:`set_item_metadata()<class_PopupMenu_method_set_item_metadata>`, which provides a simple way of assigning context data to items."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1175
+msgid ":ref:`int<class_int>` **get_item_multistate**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_multistate>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1177
+msgid "Returns the state of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1187
+msgid ":ref:`int<class_int>` **get_item_multistate_max**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_multistate_max>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1189
+msgid "Returns the max states of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1199
+msgid ":ref:`Shortcut<class_Shortcut>` **get_item_shortcut**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_shortcut>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1201
+msgid "Returns the :ref:`Shortcut<class_Shortcut>` associated with the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1211
+msgid ":ref:`String<class_String>` **get_item_submenu**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_submenu>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1213
+msgid "**Deprecated:** Prefer using :ref:`get_item_submenu_node()<class_PopupMenu_method_get_item_submenu_node>` instead."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1215
+msgid "Returns the submenu name of the item at the given ``index``. See :ref:`add_submenu_item()<class_PopupMenu_method_add_submenu_item>` for more info on how to add a submenu."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1225
+msgid ":ref:`PopupMenu<class_PopupMenu>` **get_item_submenu_node**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_submenu_node>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1227
+msgid "Returns the submenu of the item at the given ``index``, or ``null`` if no submenu was added. See :ref:`add_submenu_node_item()<class_PopupMenu_method_add_submenu_node_item>` for more info on how to add a submenu."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1237
+msgid ":ref:`String<class_String>` **get_item_text**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_text>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1239
+msgid "Returns the text of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1249
+msgid ":ref:`TextDirection<enum_Control_TextDirection>` **get_item_text_direction**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_text_direction>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1251
+msgid "Returns item's text base writing direction."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1261
+msgid ":ref:`String<class_String>` **get_item_tooltip**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_get_item_tooltip>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1263
+msgid "Returns the tooltip associated with the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1273
+msgid ":ref:`bool<class_bool>` **is_item_checkable**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_is_item_checkable>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1275
+msgid "Returns ``true`` if the item at the given ``index`` is checkable in some way, i.e. if it has a checkbox or radio button."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1277
+msgid "\\ **Note:** Checkable items just display a checkmark or radio button, but don't have any built-in checking behavior and must be checked/unchecked manually."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1287
+msgid ":ref:`bool<class_bool>` **is_item_checked**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_is_item_checked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1289
+msgid "Returns ``true`` if the item at the given ``index`` is checked."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1299
+msgid ":ref:`bool<class_bool>` **is_item_disabled**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_is_item_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1301
+msgid "Returns ``true`` if the item at the given ``index`` is disabled. When it is disabled it can't be selected, or its action invoked."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1303
+msgid "See :ref:`set_item_disabled()<class_PopupMenu_method_set_item_disabled>` for more info on how to disable an item."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1313
+msgid ":ref:`bool<class_bool>` **is_item_radio_checkable**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_is_item_radio_checkable>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1315
+msgid "Returns ``true`` if the item at the given ``index`` has radio button-style checkability."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1317
+msgid "\\ **Note:** This is purely cosmetic; you must add the logic for checking/unchecking items in radio groups."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1327
+msgid ":ref:`bool<class_bool>` **is_item_separator**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_is_item_separator>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1329
+msgid "Returns ``true`` if the item is a separator. If it is, it will be displayed as a line. See :ref:`add_separator()<class_PopupMenu_method_add_separator>` for more info on how to add a separator."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1339
+msgid ":ref:`bool<class_bool>` **is_item_shortcut_disabled**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PopupMenu_method_is_item_shortcut_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1341
+msgid "Returns ``true`` if the specified item's shortcut is disabled."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1351
+msgid ":ref:`bool<class_bool>` **is_native_menu**\\ (\\ ) |const| :ref:`🔗<class_PopupMenu_method_is_native_menu>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1353
+msgid "Returns ``true`` if the system native menu is supported and currently used by this **PopupMenu**."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1363
+msgid ":ref:`bool<class_bool>` **is_system_menu**\\ (\\ ) |const| :ref:`🔗<class_PopupMenu_method_is_system_menu>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1365
+msgid "Returns ``true`` if the menu is bound to the special system menu."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1375
+msgid "|void| **remove_item**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_method_remove_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1377
+msgid "Removes the item at the given ``index`` from the menu."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1379
+msgid "\\ **Note:** The indices of items after the removed item will be shifted by one."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1389
+msgid "|void| **scroll_to_item**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_method_scroll_to_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1391
+msgid "Moves the scroll view to make the item at the given ``index`` visible."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1401
+msgid "|void| **set_focused_item**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_method_set_focused_item>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1403
+msgid "Sets the currently focused item as the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1405
+msgid "Passing ``-1`` as the index makes so that no item is focused."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1415
+msgid "|void| **set_item_accelerator**\\ (\\ index\\: :ref:`int<class_int>`, accel\\: :ref:`Key<enum_@GlobalScope_Key>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_accelerator>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1417
+msgid "Sets the accelerator of the item at the given ``index``. An accelerator is a keyboard shortcut that can be pressed to trigger the menu button even if it's not currently open. ``accel`` is generally a combination of :ref:`KeyModifierMask<enum_@GlobalScope_KeyModifierMask>`\\ s and :ref:`Key<enum_@GlobalScope_Key>`\\ s using bitwise OR such as ``KEY_MASK_CTRL | KEY_A`` (:kbd:`Ctrl + A`)."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1427
+msgid "|void| **set_item_as_checkable**\\ (\\ index\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_as_checkable>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1429
+msgid "Sets whether the item at the given ``index`` has a checkbox. If ``false``, sets the type of the item to plain text."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1431
+msgid "\\ **Note:** Checkable items just display a checkmark, but don't have any built-in checking behavior and must be checked/unchecked manually."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1441
+msgid "|void| **set_item_as_radio_checkable**\\ (\\ index\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_as_radio_checkable>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1443
+msgid "Sets the type of the item at the given ``index`` to radio button. If ``false``, sets the type of the item to plain text."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1453
+msgid "|void| **set_item_as_separator**\\ (\\ index\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_as_separator>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1455
+msgid "Mark the item at the given ``index`` as a separator, which means that it would be displayed as a line. If ``false``, sets the type of the item to plain text."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1465
+msgid "|void| **set_item_auto_translate_mode**\\ (\\ index\\: :ref:`int<class_int>`, mode\\: :ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_auto_translate_mode>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1467
+msgid "Sets the auto translate mode of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1469
+msgid "Items use :ref:`Node.AUTO_TRANSLATE_MODE_INHERIT<class_Node_constant_AUTO_TRANSLATE_MODE_INHERIT>` by default, which uses the same auto translate mode as the **PopupMenu** itself."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1479
+msgid "|void| **set_item_checked**\\ (\\ index\\: :ref:`int<class_int>`, checked\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_checked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1481
+msgid "Sets the checkstate status of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1491
+msgid "|void| **set_item_disabled**\\ (\\ index\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1493
+msgid "Enables/disables the item at the given ``index``. When it is disabled, it can't be selected and its action can't be invoked."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1503
+msgid "|void| **set_item_icon**\\ (\\ index\\: :ref:`int<class_int>`, icon\\: :ref:`Texture2D<class_Texture2D>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_icon>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1505
+msgid "Replaces the :ref:`Texture2D<class_Texture2D>` icon of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1515
+msgid "|void| **set_item_icon_max_width**\\ (\\ index\\: :ref:`int<class_int>`, width\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_icon_max_width>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1517
+msgid "Sets the maximum allowed width of the icon for the item at the given ``index``. This limit is applied on top of the default size of the icon and on top of :ref:`icon_max_width<class_PopupMenu_theme_constant_icon_max_width>`. The height is adjusted according to the icon's ratio."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1527
+msgid "|void| **set_item_icon_modulate**\\ (\\ index\\: :ref:`int<class_int>`, modulate\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_icon_modulate>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1529
+msgid "Sets a modulating :ref:`Color<class_Color>` of the item's icon at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1539
+msgid "|void| **set_item_id**\\ (\\ index\\: :ref:`int<class_int>`, id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_id>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1541
+msgid "Sets the ``id`` of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1543
+msgid "The ``id`` is used in :ref:`id_pressed<class_PopupMenu_signal_id_pressed>` and :ref:`id_focused<class_PopupMenu_signal_id_focused>` signals."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1553
+msgid "|void| **set_item_indent**\\ (\\ index\\: :ref:`int<class_int>`, indent\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_indent>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1555
+msgid "Sets the horizontal offset of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1565
+msgid "|void| **set_item_index**\\ (\\ index\\: :ref:`int<class_int>`, target_index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_index>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1567
+msgid "Changes the index of the item at index ``index`` to be at index ``target_index``. This can be used to move an item above other items. The moved item will keep the same ID, even if it was generated from the original index."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1569
+msgid "\\ **Note:** The indices of any items between index ``index`` and index ``target_index`` will be shifted by one."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1579
+msgid "|void| **set_item_language**\\ (\\ index\\: :ref:`int<class_int>`, language\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_language>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1581
+msgid "Sets the language code of the text for the item at the given index to ``language``. This is used for line-breaking and text shaping algorithms. If ``language`` is empty, the current locale is used."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1591
+msgid "|void| **set_item_metadata**\\ (\\ index\\: :ref:`int<class_int>`, metadata\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_metadata>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1593
+msgid "Sets the metadata of an item, which may be of any type. You can later get it with :ref:`get_item_metadata()<class_PopupMenu_method_get_item_metadata>`, which provides a simple way of assigning context data to items."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1603
+msgid "|void| **set_item_multistate**\\ (\\ index\\: :ref:`int<class_int>`, state\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_multistate>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1605
+msgid "Sets the state of a multistate item. See :ref:`add_multistate_item()<class_PopupMenu_method_add_multistate_item>` for details."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1615
+msgid "|void| **set_item_multistate_max**\\ (\\ index\\: :ref:`int<class_int>`, max_states\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_multistate_max>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1617
+msgid "Sets the max states of a multistate item. See :ref:`add_multistate_item()<class_PopupMenu_method_add_multistate_item>` for details."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1627
+msgid "|void| **set_item_shortcut**\\ (\\ index\\: :ref:`int<class_int>`, shortcut\\: :ref:`Shortcut<class_Shortcut>`, global\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PopupMenu_method_set_item_shortcut>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1629
+msgid "Sets a :ref:`Shortcut<class_Shortcut>` for the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1639
+msgid "|void| **set_item_shortcut_disabled**\\ (\\ index\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_shortcut_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1641
+msgid "Disables the :ref:`Shortcut<class_Shortcut>` of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1651
+msgid "|void| **set_item_submenu**\\ (\\ index\\: :ref:`int<class_int>`, submenu\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_submenu>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1653
+msgid "**Deprecated:** Prefer using :ref:`set_item_submenu_node()<class_PopupMenu_method_set_item_submenu_node>` instead."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1655
+msgid "Sets the submenu of the item at the given ``index``. The submenu is the name of a child **PopupMenu** node that would be shown when the item is clicked."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1665
+msgid "|void| **set_item_submenu_node**\\ (\\ index\\: :ref:`int<class_int>`, submenu\\: :ref:`PopupMenu<class_PopupMenu>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_submenu_node>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1667
+msgid "Sets the submenu of the item at the given ``index``. The submenu is a **PopupMenu** node that would be shown when the item is clicked. It must either be a child of this **PopupMenu** or has no parent (in which case it will be automatically added as a child). If the ``submenu`` popup has another parent, this method will fail."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1677
+msgid "|void| **set_item_text**\\ (\\ index\\: :ref:`int<class_int>`, text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_text>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1679
+msgid "Sets the text of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1689
+msgid "|void| **set_item_text_direction**\\ (\\ index\\: :ref:`int<class_int>`, direction\\: :ref:`TextDirection<enum_Control_TextDirection>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_text_direction>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1691
+msgid "Sets item's text base writing direction."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1701
+msgid "|void| **set_item_tooltip**\\ (\\ index\\: :ref:`int<class_int>`, tooltip\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_PopupMenu_method_set_item_tooltip>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1703
+msgid "Sets the :ref:`String<class_String>` tooltip of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1713
+msgid "|void| **toggle_item_checked**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_method_toggle_item_checked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1715
+msgid "Toggles the check state of the item at the given ``index``."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1725
+msgid "|void| **toggle_item_multistate**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PopupMenu_method_toggle_item_multistate>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1727
+msgid "Cycle to the next state of a multistate item. See :ref:`add_multistate_item()<class_PopupMenu_method_add_multistate_item>` for details."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1736
+msgid "Theme Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1742
+msgid ":ref:`Color<class_Color>` **font_accelerator_color** = ``Color(0.7, 0.7, 0.7, 0.8)`` :ref:`🔗<class_PopupMenu_theme_color_font_accelerator_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1744
+msgid "The text :ref:`Color<class_Color>` used for shortcuts and accelerators that show next to the menu item name when defined. See :ref:`get_item_accelerator()<class_PopupMenu_method_get_item_accelerator>` for more info on accelerators."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1754
+msgid ":ref:`Color<class_Color>` **font_color** = ``Color(0.875, 0.875, 0.875, 1)`` :ref:`🔗<class_PopupMenu_theme_color_font_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1756
+msgid "The default text :ref:`Color<class_Color>` for menu items' names."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1766
+msgid ":ref:`Color<class_Color>` **font_disabled_color** = ``Color(0.4, 0.4, 0.4, 0.8)`` :ref:`🔗<class_PopupMenu_theme_color_font_disabled_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1768
+msgid ":ref:`Color<class_Color>` used for disabled menu items' text."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1778
+msgid ":ref:`Color<class_Color>` **font_hover_color** = ``Color(0.875, 0.875, 0.875, 1)`` :ref:`🔗<class_PopupMenu_theme_color_font_hover_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1780
+msgid ":ref:`Color<class_Color>` used for the hovered text."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1790
+msgid ":ref:`Color<class_Color>` **font_outline_color** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_PopupMenu_theme_color_font_outline_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1792
+msgid "The tint of text outline of the menu item."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1802
+msgid ":ref:`Color<class_Color>` **font_separator_color** = ``Color(0.875, 0.875, 0.875, 1)`` :ref:`🔗<class_PopupMenu_theme_color_font_separator_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1804
+msgid ":ref:`Color<class_Color>` used for labeled separators' text. See :ref:`add_separator()<class_PopupMenu_method_add_separator>`."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1814
+msgid ":ref:`Color<class_Color>` **font_separator_outline_color** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_PopupMenu_theme_color_font_separator_outline_color>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1816
+msgid "The tint of text outline of the labeled separator."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1826
+msgid ":ref:`int<class_int>` **gutter_compact** = ``1`` :ref:`🔗<class_PopupMenu_theme_constant_gutter_compact>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1828
+msgid "If not ``0``, the icon gutter will be merged with the checkbox gutter when possible. This acts as a boolean."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1838
+msgid ":ref:`int<class_int>` **h_separation** = ``4`` :ref:`🔗<class_PopupMenu_theme_constant_h_separation>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1840
+msgid "The horizontal space between the item's elements."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1850
+msgid ":ref:`int<class_int>` **icon_max_width** = ``0`` :ref:`🔗<class_PopupMenu_theme_constant_icon_max_width>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1852
+msgid "The maximum allowed width of the item's icon. This limit is applied on top of the default size of the icon, but before the value set with :ref:`set_item_icon_max_width()<class_PopupMenu_method_set_item_icon_max_width>`. The height is adjusted according to the icon's ratio."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1862
+msgid ":ref:`int<class_int>` **indent** = ``10`` :ref:`🔗<class_PopupMenu_theme_constant_indent>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1864
+msgid "Width of the single indentation level."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1874
+msgid ":ref:`int<class_int>` **item_end_padding** = ``2`` :ref:`🔗<class_PopupMenu_theme_constant_item_end_padding>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1876
+msgid "Horizontal padding to the right of the items (or left, in RTL layout)."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1886
+msgid ":ref:`int<class_int>` **item_start_padding** = ``2`` :ref:`🔗<class_PopupMenu_theme_constant_item_start_padding>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1888
+msgid "Horizontal padding to the left of the items (or right, in RTL layout)."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1898
+msgid ":ref:`int<class_int>` **outline_size** = ``0`` :ref:`🔗<class_PopupMenu_theme_constant_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1900
+msgid "The size of the item text outline."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1902
+msgid "\\ **Note:** If using a font with :ref:`FontFile.multichannel_signed_distance_field<class_FontFile_property_multichannel_signed_distance_field>` enabled, its :ref:`FontFile.msdf_pixel_range<class_FontFile_property_msdf_pixel_range>` must be set to at least *twice* the value of :ref:`outline_size<class_PopupMenu_theme_constant_outline_size>` for outline rendering to look correct. Otherwise, the outline may appear to be cut off earlier than intended."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1912
+msgid ":ref:`int<class_int>` **search_bar_separation** = ``4`` :ref:`🔗<class_PopupMenu_theme_constant_search_bar_separation>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1914
+msgid "The vertical space between search bar and menu items."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1924
+msgid ":ref:`int<class_int>` **separator_outline_size** = ``0`` :ref:`🔗<class_PopupMenu_theme_constant_separator_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1926
+msgid "The size of the labeled separator text outline."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1936
+msgid ":ref:`int<class_int>` **v_separation** = ``4`` :ref:`🔗<class_PopupMenu_theme_constant_v_separation>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1938
+msgid "The vertical space between each menu item."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1948
+msgid ":ref:`Font<class_Font>` **font** :ref:`🔗<class_PopupMenu_theme_font_font>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1950
+msgid ":ref:`Font<class_Font>` used for the menu items."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1960
+msgid ":ref:`Font<class_Font>` **font_separator** :ref:`🔗<class_PopupMenu_theme_font_font_separator>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1962
+msgid ":ref:`Font<class_Font>` used for the labeled separator."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1972
+msgid ":ref:`int<class_int>` **font_separator_size** :ref:`🔗<class_PopupMenu_theme_font_size_font_separator_size>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1974
+msgid "Font size of the labeled separator."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1984
+msgid ":ref:`int<class_int>` **font_size** :ref:`🔗<class_PopupMenu_theme_font_size_font_size>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1986
+msgid "Font size of the menu items."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1996
+msgid ":ref:`Texture2D<class_Texture2D>` **checked** :ref:`🔗<class_PopupMenu_theme_icon_checked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:1998
+msgid ":ref:`Texture2D<class_Texture2D>` icon for the checked checkbox items."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2008
+msgid ":ref:`Texture2D<class_Texture2D>` **checked_disabled** :ref:`🔗<class_PopupMenu_theme_icon_checked_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2010
+msgid ":ref:`Texture2D<class_Texture2D>` icon for the checked checkbox items when they are disabled."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2020
+msgid ":ref:`Texture2D<class_Texture2D>` **radio_checked** :ref:`🔗<class_PopupMenu_theme_icon_radio_checked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2022
+msgid ":ref:`Texture2D<class_Texture2D>` icon for the checked radio button items."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2032
+msgid ":ref:`Texture2D<class_Texture2D>` **radio_checked_disabled** :ref:`🔗<class_PopupMenu_theme_icon_radio_checked_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2034
+msgid ":ref:`Texture2D<class_Texture2D>` icon for the checked radio button items when they are disabled."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2044
+msgid ":ref:`Texture2D<class_Texture2D>` **radio_unchecked** :ref:`🔗<class_PopupMenu_theme_icon_radio_unchecked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2046
+msgid ":ref:`Texture2D<class_Texture2D>` icon for the unchecked radio button items."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2056
+msgid ":ref:`Texture2D<class_Texture2D>` **radio_unchecked_disabled** :ref:`🔗<class_PopupMenu_theme_icon_radio_unchecked_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2058
+msgid ":ref:`Texture2D<class_Texture2D>` icon for the unchecked radio button items when they are disabled."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2068
+msgid ":ref:`Texture2D<class_Texture2D>` **search** :ref:`🔗<class_PopupMenu_theme_icon_search>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2070
+msgid ":ref:`Texture2D<class_Texture2D>` icon for the search bar's search icon."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2080
+msgid ":ref:`Texture2D<class_Texture2D>` **submenu** :ref:`🔗<class_PopupMenu_theme_icon_submenu>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2082
+msgid ":ref:`Texture2D<class_Texture2D>` icon for the submenu arrow (for left-to-right layouts)."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2092
+msgid ":ref:`Texture2D<class_Texture2D>` **submenu_mirrored** :ref:`🔗<class_PopupMenu_theme_icon_submenu_mirrored>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2094
+msgid ":ref:`Texture2D<class_Texture2D>` icon for the submenu arrow (for right-to-left layouts)."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2104
+msgid ":ref:`Texture2D<class_Texture2D>` **unchecked** :ref:`🔗<class_PopupMenu_theme_icon_unchecked>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2106
+msgid ":ref:`Texture2D<class_Texture2D>` icon for the unchecked checkbox items."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2116
+msgid ":ref:`Texture2D<class_Texture2D>` **unchecked_disabled** :ref:`🔗<class_PopupMenu_theme_icon_unchecked_disabled>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2118
+msgid ":ref:`Texture2D<class_Texture2D>` icon for the unchecked checkbox items when they are disabled."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2128
+msgid ":ref:`StyleBox<class_StyleBox>` **hover** :ref:`🔗<class_PopupMenu_theme_style_hover>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2130
+msgid ":ref:`StyleBox<class_StyleBox>` displayed when the **PopupMenu** item is hovered."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2140
+msgid ":ref:`StyleBox<class_StyleBox>` **labeled_separator_left** :ref:`🔗<class_PopupMenu_theme_style_labeled_separator_left>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2142
+msgid ":ref:`StyleBox<class_StyleBox>` for the left side of labeled separator. See :ref:`add_separator()<class_PopupMenu_method_add_separator>`."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2152
+msgid ":ref:`StyleBox<class_StyleBox>` **labeled_separator_right** :ref:`🔗<class_PopupMenu_theme_style_labeled_separator_right>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2154
+msgid ":ref:`StyleBox<class_StyleBox>` for the right side of labeled separator. See :ref:`add_separator()<class_PopupMenu_method_add_separator>`."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2164
+msgid ":ref:`StyleBox<class_StyleBox>` **panel** :ref:`🔗<class_PopupMenu_theme_style_panel>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2166
+msgid ":ref:`StyleBox<class_StyleBox>` for the background panel."
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2176
+msgid ":ref:`StyleBox<class_StyleBox>` **separator** :ref:`🔗<class_PopupMenu_theme_style_separator>`"
+msgstr ""
+
+#: ../../classes/class_popupmenu.rst:2178
+msgid ":ref:`StyleBox<class_StyleBox>` used for the separators. See :ref:`add_separator()<class_PopupMenu_method_add_separator>`."
+msgstr ""

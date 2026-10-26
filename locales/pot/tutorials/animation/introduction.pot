@@ -1,0 +1,513 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/animation/introduction.rst:4
+msgid "Introduction to the animation features"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:6
+msgid "The :ref:`class_AnimationPlayer` node allows you to create anything from simple to complex animations."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:9
+msgid "In this guide you learn to:"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:11
+msgid "Work with the Animation Panel"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:12
+msgid "Animate any property of any node"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:13
+msgid "Create a simple animation"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:15
+msgid "In Godot, you can animate anything available in the Inspector, such as Node transforms, sprites, UI elements, particles, visibility and color of materials, and so on. You can also modify values of script variables and even call functions."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:21
+msgid "Create an AnimationPlayer node"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:23
+msgid "To use the animation tools we first have to create an :ref:`class_AnimationPlayer` node."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:26
+msgid "The AnimationPlayer node type is the data container for your animations. One AnimationPlayer node can hold multiple animations, which can automatically transition to one another."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:30
+#: ../../tutorials/animation/introduction.rst:33
+msgid "The AnimationPlayer node"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:35
+msgid "After you create an AnimationPlayer node, click on it to open the Animation Panel at the bottom of the viewport."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:38
+#: ../../tutorials/animation/introduction.rst:41
+msgid "The animation panel position"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:43
+msgid "The animation panel consists of four parts:"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:45
+#: ../../tutorials/animation/introduction.rst:48
+msgid "The animation panel"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:50
+msgid "Animation controls (i.e. add, load, save, and delete animations)"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:51
+msgid "The tracks listing"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:52
+msgid "The timeline with keyframes"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:53
+msgid "The timeline and track controls, where you can zoom the timeline and edit tracks, for example."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:57
+msgid "Computer animation relies on keyframes"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:59
+msgid "A keyframe defines the value of a property at a point in time."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:61
+msgid "Diamond shapes represent keyframes in the timeline. A line between two keyframes indicates that the value doesn't change between them."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:64
+#: ../../tutorials/animation/introduction.rst:67
+msgid "Keyframes in Godot"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:69
+msgid "You set values of a node's properties and create animation keyframes for them. When the animation runs, the engine will interpolate the values between the keyframes, resulting in them gradually changing over time."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:73
+#: ../../tutorials/animation/introduction.rst:76
+msgid "Two keyframes are all it takes to obtain a smooth motion"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:78
+msgid "The timeline defines how long the animation will take. You can insert keyframes at various points, and change their timing."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:81
+#: ../../tutorials/animation/introduction.rst:84
+msgid "The timeline in the animation panel"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:86
+msgid "Each line in the Animation Panel is an animation track that references a Normal or Transform property of a node. Each track stores a path to a node and its affected property. For example, the position track in the illustration refers to the ``position`` property of the Sprite2D node."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:92
+#: ../../tutorials/animation/introduction.rst:95
+msgid "Example of Normal animation tracks"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:99
+msgid "If you animate the wrong property, you can edit a track's path at any time by double-clicking on it and typing the new path. Play the animation using the \"Play from beginning\" button |Play from beginning| (or pressing :kbd:`Shift + D` on keyboard) to see the changes instantly."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:351
+msgid "Play from beginning"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:105
+msgid "Tutorial: Creating a simple animation"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:108
+msgid "Scene setup"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:110
+msgid "For this tutorial, we'll create a Sprite node with an AnimationPlayer as its child. We will animate the sprite to move between two points on the screen."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:113
+#: ../../tutorials/animation/introduction.rst:116
+msgid "Our scene setup"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:120
+msgid "AnimationPlayer inherits from Node instead of Node2D or Node3D, which means that the child nodes will not inherit the transform from the parent nodes due to a bare Node being present in the hierarchy."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:124
+msgid "Therefore, it is not recommended to add nodes that have a 2D/3D transform as a child of an AnimationPlayer node."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:127
+msgid "The sprite holds an image texture. For this tutorial, select the Sprite2D node, click Texture in the Inspector, and then click Load. Select the default Godot icon for the sprite's texture."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:132
+msgid "Adding an animation"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:134
+msgid "Select the AnimationPlayer node and click the \"Animation\" button in the animation editor. From the list, select \"New\" (|Add Animation|) to add a new animation. Enter a name for the animation in the dialog box."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:352
+msgid "Add Animation"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:138
+#: ../../tutorials/animation/introduction.rst:141
+msgid "Add a new animation"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:144
+msgid "Managing animation libraries"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:146
+msgid "For reusability, the animation is registered in a list in the animation library resource. If you add an animation to AnimationPlayer without specifying any particular settings, the animation will be registered in the [Global] animation library that AnimationPlayer has by default."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:148
+#: ../../tutorials/animation/introduction.rst:151
+msgid "Manage animations"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:153
+msgid "If there are multiple animation libraries and you try to add an animation, a dialog box will appear with options."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:155
+#: ../../tutorials/animation/introduction.rst:158
+msgid "Add a new animation with library option"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:161
+msgid "Adding a track"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:163
+msgid "To add a new track for our sprite, select it and take a look at the toolbar:"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:166
+#: ../../tutorials/animation/introduction.rst:169
+msgid "Convenience buttons"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:171
+msgid "These switches and buttons allow you to add keyframes for the selected node's location, rotation, and scale. Since we are only animating the sprite's position, make sure that only the location switch is selected. The selected switches are blue."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:176
+msgid "Click on the key button to create the first keyframe. Since we don't have a track set up for the Position property yet, Godot will offer to create it for us. Click **Create**."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:180
+msgid "Godot will create a new track and insert our first keyframe at the beginning of the timeline:"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:183
+#: ../../tutorials/animation/introduction.rst:186
+msgid "The sprite track"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:189
+msgid "The second keyframe"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:191
+msgid "We need to set our sprite's end location and how long it will take for it to get there."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:193
+msgid "Let's say we want it to take two seconds to move between the points. By default, the animation is set to last only one second, so change the animation length to 2 in the controls on the right side of the animation panel's timeline header."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:198
+#: ../../tutorials/animation/introduction.rst:201
+msgid "Animation length"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:203
+msgid "Now, move the sprite right, to its final position. You can use the *Move tool* in the toolbar or set the *Position*'s X value in the *Inspector*."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:206
+msgid "Click on the timeline header near the two-second mark in the animation panel and then click the key button in the toolbar to create the second keyframe."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:210
+msgid "Run the animation"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:212
+msgid "Click on the \"Play from beginning\" (|Play from beginning|) button."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:214
+msgid "Yay! Our animation runs:"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:216
+#: ../../tutorials/animation/introduction.rst:219
+msgid "The animation"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:222
+msgid "Autoplay on load"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:224
+msgid "You can make it so an animation plays automatically when the AnimationPlayer nodes scene starts, or joins another scene. To do this click the \"Autoplay on load\" button in the animation editor, it's right next to the edit button."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:230
+msgid "The icon for it will also appear in front of the name of the animation, so you can easily identify which one is the autoplay animation."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:234
+msgid "Back and forth"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:236
+msgid "Godot has an interesting feature that we can use in animations. When Animation Looping is set but there's no keyframe specified at the end of the animation, the first keyframe is also the last."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:240
+msgid "This means we can extend the animation length to four seconds now, and Godot will also calculate the frames from the last keyframe to the first, moving our sprite back and forth."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:244
+#: ../../tutorials/animation/introduction.rst:247
+msgid "Animation loop"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:249
+msgid "You can change this behavior by changing the track's loop mode. This is covered in the next chapter."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:253
+#: ../../tutorials/animation/introduction.rst:258
+#: ../../tutorials/animation/introduction.rst:261
+msgid "Track settings"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:255
+msgid "Each property track has a settings panel at the end, where you can set its update mode, track interpolation, and loop mode."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:263
+msgid "The update mode of a track tells Godot when to update the property values. This can be:"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:266
+msgid "**Continuous:** Update the property on each frame"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:267
+msgid "**Discrete:** Only update the property on keyframes"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:268
+msgid "**Capture:** if the first keyframe's time is greater than ``0.0``, the current value of the property will be remembered and will be blended with the first animation key. For example, you could use the Capture mode to move a node that's located anywhere to a specific location."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:274
+#: ../../tutorials/animation/introduction.rst:277
+msgid "Track mode"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:279
+msgid "You will usually use \"Continuous\" mode. The other types are used to script complex animations."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:282
+msgid "Track interpolation tells Godot how to calculate the frame values between keyframes. These interpolation modes are supported:"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:285
+msgid "Nearest: Set the nearest keyframe value"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:286
+msgid "Linear: Set the value based on a linear function calculation between the two keyframes"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:288
+msgid "Cubic: Set the value based on a cubic function calculation between the two keyframes"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:290
+msgid "Linear Angle (Only appears in rotation property): Linear mode with shortest path rotation"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:291
+msgid "Cubic Angle (Only appears in rotation property): Cubic mode with shortest path rotation"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:293
+#: ../../tutorials/animation/introduction.rst:296
+msgid "Track interpolation"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:298
+msgid "With Cubic interpolation, animation is slower at keyframes and faster between them, which leads to more natural movement. Cubic interpolation is commonly used for character animation. Linear interpolation animates changes at a fixed pace, resulting in a more robotic effect."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:303
+msgid "Godot supports two loop modes, which affect the animation when it's set to loop:"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:306
+#: ../../tutorials/animation/introduction.rst:309
+msgid "Loop modes"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:311
+msgid "Clamp loop interpolation: When this is selected, the animation stops after the last keyframe for this track. When the first keyframe is reached again, the animation will reset to its values."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:314
+msgid "Wrap loop interpolation: When this is selected, Godot calculates the animation after the last keyframe to reach the values of the first keyframe again."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:319
+#: ../../tutorials/animation/introduction.rst:329
+#: ../../tutorials/animation/introduction.rst:332
+msgid "Keyframes for other properties"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:321
+msgid "Godot's animation system isn't restricted to position, rotation, and scale. You can animate any property."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:324
+msgid "If you select your sprite while the animation panel is visible, Godot will display a small keyframe button in the *Inspector* for each of the sprite's properties. Click on one of these buttons to add a track and keyframe to the current animation."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:335
+msgid "Edit keyframes"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:337
+msgid "You can click on a keyframe in the animation timeline to display and edit its value in the *Inspector*."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:340
+#: ../../tutorials/animation/introduction.rst:343
+msgid "Keyframe editor editing a key"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:345
+msgid "You can also edit the easing value for a keyframe here by clicking and dragging its easing curve. This tells Godot how to interpolate the animated property when it reaches this keyframe."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:349
+msgid "You can tweak your animations this way until the movement \"looks right.\""
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:355
+msgid "Using RESET tracks"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:357
+msgid "You can set up a special *RESET* animation to contain the \"default pose\". This is used to ensure that the default pose is restored when you save the scene and open it again in the editor."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:361
+msgid "For existing tracks, you can add an animation called \"RESET\" (case-sensitive), then add tracks for each property that you want to reset. The only keyframe should be at time 0, and give it the desired default value for each track."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:366
+msgid "If AnimationPlayer's **Reset On Save** property is set to ``true``, the scene will be saved with the effects of the reset animation applied (as if it had been seeked to time ``0.0``). This only affects the saved file – the property tracks in the editor stay where they were."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:372
+msgid "If you want to reset the tracks in the editor, select the AnimationPlayer node, open the **Animation** bottom panel then choose **Apply Reset** in the animation editor's **Edit** dropdown menu."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:376
+msgid "When using the keyframe icon next to a property in the inspector the editor will ask you to automatically create a RESET track."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:379
+msgid "RESET tracks are also used as reference values for blending. See also `For better blending <../animation/animation_tree.html#for-better-blending>`__."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:382
+msgid "Onion Skinning"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:384
+msgid "Godot's animation editor allows you use onion skinning while creating an animation. To turn this feature on click on the onion icon in the top right of the animation editor. Now there will be transparent red copies of what is being animated in its previous positions in the animation."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:391
+msgid "The three dots button next to the onion skinning button opens a dropdown menu that lets you adjust how it works, including the ability to use onion skinning for future frames."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:396
+msgid "Animation Markers"
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:398
+msgid "Animation markers can be used to play a specific part of an animation rather than the whole thing. Here is a use case example, there's an animation file that has a character doing two distinct actions, and the project requires the whole animation, as well as both actions individually. Instead of making two additional animations, markers can be placed on the timeline, and both actions can now be played individually."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:405
+msgid "To add a marker to an animation right click the space above the timeline and select **Insert Marker...**."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:410
+msgid "All markers require a unique name within the animation. You can also set the color of the markers for improved organization."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:413
+msgid "To play the part of the animation between two markers use the :ref:`play_section_with_markers()<class_AnimationPlayer_method_play_section_with_markers>` and :ref:`play_section_with_markers_backwards()<class_AnimationPlayer_method_play_section_with_markers_backwards>` methods. If no start marker is specified then the beginning of the animation is used, and if no end marker is specified, then the end of the animation is used."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:418
+msgid "If the end marker is after the end of the animation then the ``AnimationPlayer`` will clamp the end of the section so it does not go past the end of the animation."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:421
+msgid "To preview the animation between two markers use :kbd:`Shift + Click` to select the markers. When two are selected the space between them should be highlighted in red."
+msgstr ""
+
+#: ../../tutorials/animation/introduction.rst:427
+msgid "Now all of the play animation buttons will act as if the selected area is the whole animation. **Play Animation from Start** will treat the first marker as the start of the animation, **Play Animation Backwards from End** will treat the second marker as the end, and so on."
+msgstr ""

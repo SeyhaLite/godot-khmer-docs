@@ -1,0 +1,283 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_animatedtexture.rst:11
+msgid "AnimatedTexture"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:13
+msgid "**Deprecated:** This class does not work properly in current versions and may be removed in the future. There is currently no equivalent workaround."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:15
+msgid "**Inherits:** :ref:`Texture2D<class_Texture2D>` **<** :ref:`Texture<class_Texture>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:17
+msgid "Proxy texture for simple frame-based animations."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:24
+msgid "**AnimatedTexture** is a resource format for frame-based animations, where multiple textures can be chained automatically with a predefined delay for each frame. Unlike :ref:`AnimationPlayer<class_AnimationPlayer>` or :ref:`AnimatedSprite2D<class_AnimatedSprite2D>`, it isn't a :ref:`Node<class_Node>`, but has the advantage of being usable anywhere a :ref:`Texture2D<class_Texture2D>` resource can be used, e.g. in a :ref:`TileSet<class_TileSet>`."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:26
+msgid "The playback of the animation is controlled by the :ref:`speed_scale<class_AnimatedTexture_property_speed_scale>` property, as well as each frame's duration (see :ref:`set_frame_duration()<class_AnimatedTexture_method_set_frame_duration>`). The animation loops, i.e. it will restart at frame 0 automatically after playing the last frame."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:28
+msgid "\\ **AnimatedTexture** currently requires all frame textures to have the same size, otherwise the bigger ones will be cropped to match the smallest one."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:30
+msgid "\\ **Note:** AnimatedTexture doesn't support using :ref:`AtlasTexture<class_AtlasTexture>`\\ s. Each frame needs to be a separate :ref:`Texture2D<class_Texture2D>`."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:32
+msgid "\\ **Warning:** The current implementation is not efficient for the modern renderers."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:37
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:43
+#: ../../classes/class_animatedtexture.rst:45
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:43
+msgid ":ref:`current_frame<class_AnimatedTexture_property_current_frame>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:45
+msgid ":ref:`frames<class_AnimatedTexture_property_frames>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:45
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:47
+#: ../../classes/class_animatedtexture.rst:49
+#: ../../classes/class_animatedtexture.rst:51
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:47
+msgid ":ref:`one_shot<class_AnimatedTexture_property_one_shot>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:47
+#: ../../classes/class_animatedtexture.rst:49
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:49
+msgid ":ref:`pause<class_AnimatedTexture_property_pause>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:51
+msgid "resource_local_to_scene"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:51
+msgid "``false`` (overrides :ref:`Resource<class_Resource_property_resource_local_to_scene>`)"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:53
+#: ../../classes/class_animatedtexture.rst:65
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:53
+msgid ":ref:`speed_scale<class_AnimatedTexture_property_speed_scale>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:53
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:59
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:65
+msgid ":ref:`get_frame_duration<class_AnimatedTexture_method_get_frame_duration>`\\ (\\ frame\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:67
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:67
+msgid ":ref:`get_frame_texture<class_AnimatedTexture_method_get_frame_texture>`\\ (\\ frame\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:69
+#: ../../classes/class_animatedtexture.rst:71
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:69
+msgid ":ref:`set_frame_duration<class_AnimatedTexture_method_set_frame_duration>`\\ (\\ frame\\: :ref:`int<class_int>`, duration\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:71
+msgid ":ref:`set_frame_texture<class_AnimatedTexture_method_set_frame_texture>`\\ (\\ frame\\: :ref:`int<class_int>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:81
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:87
+msgid "**MAX_FRAMES** = ``256`` :ref:`🔗<class_AnimatedTexture_constant_MAX_FRAMES>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:89
+msgid "The maximum number of frames supported by **AnimatedTexture**. If you need more frames in your animation, use :ref:`AnimationPlayer<class_AnimationPlayer>` or :ref:`AnimatedSprite2D<class_AnimatedSprite2D>`."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:98
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:104
+msgid ":ref:`int<class_int>` **current_frame** :ref:`🔗<class_AnimatedTexture_property_current_frame>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:108
+msgid "|void| **set_current_frame**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:109
+msgid ":ref:`int<class_int>` **get_current_frame**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:111
+msgid "Sets the currently visible frame of the texture. Setting this frame while playing resets the current frame time, so the newly selected frame plays for its whole configured frame duration."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:121
+msgid ":ref:`int<class_int>` **frames** = ``1`` :ref:`🔗<class_AnimatedTexture_property_frames>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:125
+msgid "|void| **set_frames**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:126
+msgid ":ref:`int<class_int>` **get_frames**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:128
+msgid "Number of frames to use in the animation. While you can create the frames independently with :ref:`set_frame_texture()<class_AnimatedTexture_method_set_frame_texture>`, you need to set this value for the animation to take new frames into account. The maximum number of frames is :ref:`MAX_FRAMES<class_AnimatedTexture_constant_MAX_FRAMES>`."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:138
+msgid ":ref:`bool<class_bool>` **one_shot** = ``false`` :ref:`🔗<class_AnimatedTexture_property_one_shot>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:142
+msgid "|void| **set_one_shot**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:143
+msgid ":ref:`bool<class_bool>` **get_one_shot**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:145
+msgid "If ``true``, the animation will only play once and will not loop back to the first frame after reaching the end. Note that reaching the end will not set :ref:`pause<class_AnimatedTexture_property_pause>` to ``true``."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:155
+msgid ":ref:`bool<class_bool>` **pause** = ``false`` :ref:`🔗<class_AnimatedTexture_property_pause>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:159
+msgid "|void| **set_pause**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:160
+msgid ":ref:`bool<class_bool>` **get_pause**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:162
+msgid "If ``true``, the animation will pause where it currently is (i.e. at :ref:`current_frame<class_AnimatedTexture_property_current_frame>`). The animation will continue from where it was paused when changing this property to ``false``."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:172
+msgid ":ref:`float<class_float>` **speed_scale** = ``1.0`` :ref:`🔗<class_AnimatedTexture_property_speed_scale>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:176
+msgid "|void| **set_speed_scale**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:177
+msgid ":ref:`float<class_float>` **get_speed_scale**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:179
+msgid "The animation speed is multiplied by this value. If set to a negative value, the animation is played in reverse."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:188
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:194
+msgid ":ref:`float<class_float>` **get_frame_duration**\\ (\\ frame\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AnimatedTexture_method_get_frame_duration>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:196
+msgid "Returns the given ``frame``'s duration, in seconds."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:206
+msgid ":ref:`Texture2D<class_Texture2D>` **get_frame_texture**\\ (\\ frame\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AnimatedTexture_method_get_frame_texture>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:208
+msgid "Returns the given frame's :ref:`Texture2D<class_Texture2D>`."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:218
+msgid "|void| **set_frame_duration**\\ (\\ frame\\: :ref:`int<class_int>`, duration\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_AnimatedTexture_method_set_frame_duration>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:220
+msgid "Sets the duration of any given ``frame``. The final duration is affected by the :ref:`speed_scale<class_AnimatedTexture_property_speed_scale>`. If set to ``0``, the frame is skipped during playback."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:230
+msgid "|void| **set_frame_texture**\\ (\\ frame\\: :ref:`int<class_int>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ ) :ref:`🔗<class_AnimatedTexture_method_set_frame_texture>`"
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:232
+msgid "Assigns a :ref:`Texture2D<class_Texture2D>` to the given frame. Frame IDs start at 0, so the first frame has ID 0, and the last frame of the animation has ID :ref:`frames<class_AnimatedTexture_property_frames>` - 1."
+msgstr ""
+
+#: ../../classes/class_animatedtexture.rst:234
+msgid "You can define any number of textures up to :ref:`MAX_FRAMES<class_AnimatedTexture_constant_MAX_FRAMES>`, but keep in mind that only frames from 0 to :ref:`frames<class_AnimatedTexture_property_frames>` - 1 will be part of the animation."
+msgstr ""

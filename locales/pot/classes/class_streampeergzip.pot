@@ -1,0 +1,115 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_streampeergzip.rst:11
+msgid "StreamPeerGZIP"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:13
+msgid "**Experimental:** This class may be changed or removed in future versions."
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:15
+msgid "**Inherits:** :ref:`StreamPeer<class_StreamPeer>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:17
+msgid "A stream peer that handles GZIP and deflate compression/decompression."
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:24
+msgid "This class allows to compress or decompress data using GZIP/deflate in a streaming fashion. This is particularly useful when compressing or decompressing files that have to be sent through the network without needing to allocate them all in memory."
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:26
+msgid "After starting the stream via :ref:`start_compression()<class_StreamPeerGZIP_method_start_compression>` (or :ref:`start_decompression()<class_StreamPeerGZIP_method_start_decompression>`), calling :ref:`StreamPeer.put_partial_data()<class_StreamPeer_method_put_partial_data>` on this stream will compress (or decompress) the data, writing it to the internal buffer. Calling :ref:`StreamPeer.get_available_bytes()<class_StreamPeer_method_get_available_bytes>` will return the pending bytes in the internal buffer, and :ref:`StreamPeer.get_partial_data()<class_StreamPeer_method_get_partial_data>` will retrieve the compressed (or decompressed) bytes from it. When the stream is over, you must call :ref:`finish()<class_StreamPeerGZIP_method_finish>` to ensure the internal buffer is properly flushed (make sure to call :ref:`StreamPeer.get_available_bytes()<class_StreamPeer_method_get_available_bytes>` on last time to check if more data needs to be read after that)."
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:31
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:37
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:37
+msgid ":ref:`clear<class_StreamPeerGZIP_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:39
+#: ../../classes/class_streampeergzip.rst:41
+#: ../../classes/class_streampeergzip.rst:43
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:39
+msgid ":ref:`finish<class_StreamPeerGZIP_method_finish>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:41
+msgid ":ref:`start_compression<class_StreamPeerGZIP_method_start_compression>`\\ (\\ use_deflate\\: :ref:`bool<class_bool>` = false, buffer_size\\: :ref:`int<class_int>` = 65535\\ )"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:43
+msgid ":ref:`start_decompression<class_StreamPeerGZIP_method_start_decompression>`\\ (\\ use_deflate\\: :ref:`bool<class_bool>` = false, buffer_size\\: :ref:`int<class_int>` = 65535\\ )"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:53
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:59
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_StreamPeerGZIP_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:61
+msgid "Clears this stream, resetting the internal state."
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:71
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **finish**\\ (\\ ) :ref:`🔗<class_StreamPeerGZIP_method_finish>`"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:73
+msgid "Finalizes the stream, compressing any buffered chunk left."
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:75
+msgid "You must call it only when you are compressing."
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:85
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **start_compression**\\ (\\ use_deflate\\: :ref:`bool<class_bool>` = false, buffer_size\\: :ref:`int<class_int>` = 65535\\ ) :ref:`🔗<class_StreamPeerGZIP_method_start_compression>`"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:87
+msgid "Start the stream in compression mode with the given ``buffer_size``, if ``use_deflate`` is ``true`` uses deflate instead of GZIP."
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:97
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **start_decompression**\\ (\\ use_deflate\\: :ref:`bool<class_bool>` = false, buffer_size\\: :ref:`int<class_int>` = 65535\\ ) :ref:`🔗<class_StreamPeerGZIP_method_start_decompression>`"
+msgstr ""
+
+#: ../../classes/class_streampeergzip.rst:99
+msgid "Start the stream in decompression mode with the given ``buffer_size``, if ``use_deflate`` is ``true`` uses deflate instead of GZIP."
+msgstr ""

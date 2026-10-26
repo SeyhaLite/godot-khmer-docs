@@ -1,0 +1,165 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_curvetexture.rst:11
+msgid "CurveTexture"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:13
+msgid "**Inherits:** :ref:`Texture2D<class_Texture2D>` **<** :ref:`Texture<class_Texture>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:15
+msgid "A 1D texture where pixel brightness corresponds to points on a curve."
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:22
+msgid "A 1D texture where pixel brightness corresponds to points on a unit :ref:`Curve<class_Curve>` resource, either in grayscale or in red. This visual representation simplifies the task of saving curves as image files."
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:24
+msgid "If you need to store up to 3 curves within a single texture, use :ref:`CurveXYZTexture<class_CurveXYZTexture>` instead. See also :ref:`GradientTexture1D<class_GradientTexture1D>` and :ref:`GradientTexture2D<class_GradientTexture2D>`."
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:29
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:35
+msgid ":ref:`Curve<class_Curve>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:35
+msgid ":ref:`curve<class_CurveTexture_property_curve>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:37
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:37
+msgid "resource_local_to_scene"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:37
+msgid "``false`` (overrides :ref:`Resource<class_Resource_property_resource_local_to_scene>`)"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:39
+msgid ":ref:`TextureMode<enum_CurveTexture_TextureMode>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:39
+msgid ":ref:`texture_mode<class_CurveTexture_property_texture_mode>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:39
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:41
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:41
+msgid ":ref:`width<class_CurveTexture_property_width>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:41
+msgid "``256``"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:51
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:57
+msgid "enum **TextureMode**: :ref:`🔗<enum_CurveTexture_TextureMode>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:63
+msgid ":ref:`TextureMode<enum_CurveTexture_TextureMode>` **TEXTURE_MODE_RGB** = ``0``"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:65
+msgid "Store the curve equally across the red, green and blue channels. This uses more video memory, but is more compatible with shaders that only read the green and blue values."
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:71
+msgid ":ref:`TextureMode<enum_CurveTexture_TextureMode>` **TEXTURE_MODE_RED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:73
+msgid "Store the curve only in the red channel. This saves video memory, but some custom shaders may not be able to work with this."
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:82
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:88
+msgid ":ref:`Curve<class_Curve>` **curve** :ref:`🔗<class_CurveTexture_property_curve>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:92
+msgid "|void| **set_curve**\\ (\\ value\\: :ref:`Curve<class_Curve>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:93
+msgid ":ref:`Curve<class_Curve>` **get_curve**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:95
+msgid "The :ref:`Curve<class_Curve>` that is rendered onto the texture. Should be a unit :ref:`Curve<class_Curve>`."
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:105
+msgid ":ref:`TextureMode<enum_CurveTexture_TextureMode>` **texture_mode** = ``0`` :ref:`🔗<class_CurveTexture_property_texture_mode>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:109
+msgid "|void| **set_texture_mode**\\ (\\ value\\: :ref:`TextureMode<enum_CurveTexture_TextureMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:110
+msgid ":ref:`TextureMode<enum_CurveTexture_TextureMode>` **get_texture_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:112
+msgid "The format the texture should be generated with. When passing a CurveTexture as an input to a :ref:`Shader<class_Shader>`, this may need to be adjusted."
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:122
+msgid ":ref:`int<class_int>` **width** = ``256`` :ref:`🔗<class_CurveTexture_property_width>`"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:126
+msgid "|void| **set_width**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:127
+msgid ":ref:`int<class_int>` **get_width**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curvetexture.rst:129
+msgid "The width of the texture (in pixels). Higher values make it possible to represent high-frequency data better (such as sudden direction changes), at the cost of increased generation time and memory usage."
+msgstr ""

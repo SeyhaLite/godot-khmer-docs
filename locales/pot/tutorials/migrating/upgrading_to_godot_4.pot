@@ -1,0 +1,1687 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:4
+msgid "Upgrading from Godot 3 to Godot 4"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:7
+msgid "Should I upgrade to Godot 4?"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:9
+msgid "Before beginning the upgrade process, it's worth thinking about the advantages and disadvantages that upgrading would bring to your project."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:13
+msgid "Advantages of upgrading"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:15
+msgid "Along with the `new features present in 4.0 <https://godotengine.org/article/godot-4-0-sets-sail>`__, upgrading gives the following advantages:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:19
+msgid "Many bugs are fixed in 4.0, but cannot be resolved in 3.x for various reasons (such as graphics API differences or backwards compatibility)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:21
+msgid "4.x will enjoy a longer :ref:`support period <doc_release_policy>`. Godot 3.x will continue to be supported for some time after 4.0 is released, but it will eventually stop receiving support."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:25
+msgid "See :ref:`doc_docs_changelog` for a list of pages documenting new features in Godot 4.0, and :ref:`doc_list_of_features` for a list of all features in Godot."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:29
+msgid "Disadvantages of upgrading"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:31
+msgid "If you don't *need* any features present in Godot 4.x, you may want to stay on Godot 3.x for the following reasons:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:34
+msgid "Godot 4's baseline hardware requirements (such as memory usage) are slightly higher, both for the editor and exported projects. This was required for the implementation of some core optimizations."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:37
+msgid "Since Godot 4 includes more features than Godot 3, Godot 4's binary size for exported projects is larger. While this can be mitigated by :ref:`optimizing a build for size <doc_optimizing_for_size>`, a 4.0 build with a given set of enabled modules will remain larger compared to a 3.x build with the same modules. This can be an issue for :ref:`exporting to the Web <doc_exporting_for_web>`, as binary size directly influences how fast the engine can initialize (regardless of download speed)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:44
+msgid "Godot 4 does not and will not have support for GLES2 rendering. (There is still support for GLES3 rendering using the new Compatibility renderer, which means that devices without Vulkan support can still run Godot 4.)"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:48
+msgid "If you are targeting **very** old hardware such as Intel Sandy Bridge (2nd generation) integrated graphics, this will prevent the project from running on such hardware after upgrading. `Software OpenGL implementations <https://github.com/pal1000/mesa-dist-win>`__ can be used to bypass this limitation, but they're too slow for gaming."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:55
+msgid "Caveats of upgrading"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:61
+msgid "**Since Godot 4 is a complete rewrite in many aspects, some features have unfortunately been lost in the process.** Some of these features may be restored in future Godot releases:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:65
+msgid "Bullet physics was removed in favor of GodotPhysics. This only affects 3D projects that used the default physics engine (which was Bullet) and didn't manually change it to GodotPhysics. There are no plans to re-add Bullet physics in core, but a third-party add-on could be created for it thanks to GDExtension."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:70
+msgid "By default, rendering in 2D is no longer performed in HDR, which means \"overbright\" modulate values have no visible effect. Since Godot 4.2, you can enable the project setting :ref:`HDR 2D<class_ProjectSettings_property_rendering/viewport/hdr_2d>` to perform 2D rendering in HDR. See also :ref:`doc_environment_and_post_processing_using_glow_in_2d`."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:74
+msgid "While rendering still happens in HDR in 3D when using the Forward+ or Mobile renderers, Viewports cannot return HDR data anymore. This is planned to be restored at some point in the future."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:77
+msgid "Mono was replaced by .NET 6. This means exporting C# projects to Android, iOS and HTML5 is no longer supported for now. Exporting C# projects to desktop platforms is still supported, and as of 4.2 there's experimental support for exporting to mobile platforms. Support for exporting C# projects to more platforms will be restored in future 4.x releases as upstream support improves."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:84
+msgid "You can find a more complete list of functional regressions by searching for `issues labeled \"regression\" but not \"bug\" on GitHub <https://github.com/godotengine/godot/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+-label%3Abug>`__."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:88
+msgid "Preparing before the upgrade (optional)"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:90
+msgid "If you want to be ready to upgrade to Godot 4 in the future, consider using :ref:`class_Tweener` and the :ref:`class_Time` singleton in your project. These classes are both available in Godot 3.5 and later."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:94
+msgid "This way, you won't be relying on the deprecated Tween node and OS time functions, both of which are removed in Godot 4.0."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:97
+msgid "It's also a good idea to rename external shaders so that their extension is ``.gdshader`` instead of ``.shader``. Godot 3.x supports both extensions, but only ``.gdshader`` is supported in Godot 4.0."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:102
+msgid "Running the project upgrade tool"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:106
+msgid "**Make a full backup of your project** before upgrading! The project upgrade tool will *not* perform any backups of the project that is being upgraded."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:109
+msgid "You can backup a project by using version control, or by copying the project folder to another location."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:113
+msgid "Using the Project Manager"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:115
+msgid "To use the project upgrade tool:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:117
+msgid "Open the Godot 4 Project Manager."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:118
+msgid "Import the Godot 3.x project using the **Import** button, or use the **Scan** button to find the project within a folder."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:120
+msgid "Double-click the imported project (or select the project then choose **Edit**)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:121
+msgid "You will see a dialog appearing with two options: **Convert project.godot Only** and **Convert Full Project**. After ensuring your project is backed up (see the above warning), choose **Convert Full Project**. **Convert project.godot Only** is intended to be used for advanced use cases *only*, in case the conversion tool fails."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:126
+msgid "Wait until the project conversion process finishes. This can take up to a few minutes for large projects with lots of scenes."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:128
+msgid "When the Project Manager interface becomes available again, double-click the project (or select the project then choose **Edit**) to open it in the editor."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:132
+msgid "If you hit conversion issues due to some project files being too large or long, you can use the command line to upgrade the project (see below). This will allow you to override the converter's size limits."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:137
+msgid "Using the command line"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:139
+msgid "To use the project upgrade tool from the :ref:`command line <doc_command_line_tutorial>`, it's recommended to validate the project conversion by running the Godot editor binary with the following arguments:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:148
+msgid "If the list of planned upgrades looks good to you, run the following command on the Godot editor binary to upgrade project files:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:157
+msgid "``[<max_file_kb>]`` and ``[<max_line_size>]`` are *optional* arguments to specify the maximum size of files to be converted (in kilobytes and lines). The default limits are 4 MB and 100,000 lines respectively. If a file hits either of those limits, it will not be upgraded by the project converter. This is useful to prevent large resources from slowing down the upgrade to a crawl."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:163
+msgid "If you still want large files to be converted by the project upgrade tool, increase the size limits when running the project upgrade tool. For example, running the Godot editor binary with those arguments increases both limits by a 10× factor:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:174
+msgid "Only Godot 3.0 and later projects can be upgraded using the project conversion tool found in the Godot 4 editor."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:177
+msgid "It's recommended to ensure that your project is up-to-date with the latest 3.x stable release before running the project upgrade tool."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:181
+msgid "Fixing the project after running the project upgrade tool"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:183
+msgid "After upgrading the project, you may notice that certain things don't look as they should. Scripts will likely contain various errors as well (possibly hundreds in large projects). This is because the project upgrade tool cannot cater to all situations. Therefore, a large part of the upgrade process remains manual."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:190
+msgid "Automatically renamed nodes and resources"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:192
+msgid "The list below refers to nodes which were simply renamed for consistency or clarity in Godot 4.0. The project upgrade tool renames them automatically in your scripts."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:196
+msgid "One noteworthy set of renames is 3D nodes, which all got a ``3D`` suffix added for consistency with their 2D counterparts. For example, ``Area`` is now ``Area3D``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:199
+msgid "For ease of searching, this table lists all nodes and resources that were renamed and are automatically converted, excluding the ones which only involved adding a ``3D`` suffix to the old name:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:204
+msgid "Old name (Godot 3.x)"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:204
+msgid "New name (Godot 4)"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:206
+msgid "AnimatedSprite"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:206
+msgid "AnimatedSprite2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:208
+msgid "ARVRCamera"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:208
+msgid "XRCamera3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:210
+msgid "ARVRController"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:210
+msgid "XRController3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:212
+msgid "ARVRAnchor"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:212
+msgid "XRAnchor3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:214
+msgid "ARVRInterface"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:214
+msgid "XRInterface"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:216
+msgid "ARVROrigin"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:216
+msgid "XROrigin3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:218
+msgid "ARVRPositionalTracker"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:218
+msgid "XRPositionalTracker"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:220
+msgid "ARVRServer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:220
+msgid "XRServer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:222
+msgid "BoxShape"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:222
+msgid "BoxShape3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:224
+msgid "CapsuleShape"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:224
+msgid "CapsuleShape3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:226
+msgid "CubeMesh"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:226
+msgid "BoxMesh"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:228
+msgid "EditorSpatialGizmo"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:228
+msgid "EditorNode3DGizmo"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:230
+msgid "EditorSpatialGizmoPlugin"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:230
+msgid "EditorNode3DGizmoPlugin"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:232
+msgid "GIProbe"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:232
+msgid "VoxelGI"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:234
+msgid "GIProbeData"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:234
+msgid "VoxelGIData"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:236
+msgid "GradientTexture"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:236
+msgid "GradientTexture1D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:238
+msgid "KinematicBody"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:238
+msgid "CharacterBody3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:240
+msgid "KinematicBody2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:240
+msgid "CharacterBody2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:242
+msgid "Light2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:242
+msgid "PointLight2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:244
+msgid "LineShape2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:244
+msgid "WorldBoundaryShape2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:246
+msgid "Listener"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:246
+msgid "AudioListener3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:248
+msgid "NavigationMeshInstance"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:248
+msgid "NavigationRegion3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:250
+msgid "NavigationPolygonInstance"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:250
+msgid "NavigationRegion2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:252
+msgid "Navigation2DServer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:252
+msgid "NavigationServer2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:254
+msgid "PanoramaSky"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:254
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:278
+msgid "Sky"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:256
+msgid "Particles"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:256
+msgid "GPUParticles3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:258
+msgid "Particles2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:258
+msgid "GPUParticles2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:260
+msgid "ParticlesMaterial"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:260
+msgid "ParticleProcessMaterial"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:262
+msgid "Physics2DDirectBodyState"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:262
+msgid "PhysicsDirectBodyState2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:264
+msgid "Physics2DDirectSpaceState"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:264
+msgid "PhysicsDirectSpaceState2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:266
+msgid "Physics2DServer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:266
+msgid "PhysicsServer2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:268
+msgid "Physics2DShapeQueryParameters"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:268
+msgid "PhysicsShapeQueryParameters2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:270
+msgid "Physics2DTestMotionResult"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:270
+msgid "PhysicsTestMotionResult2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:272
+msgid "PlaneShape"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:272
+msgid "WorldBoundaryShape3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:274
+msgid "Position2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:274
+msgid "Marker2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:276
+msgid "Position3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:276
+msgid "Marker3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:278
+msgid "ProceduralSky"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:280
+msgid "RayShape"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:280
+msgid "SeparationRayShape3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:282
+msgid "RayShape2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:282
+msgid "SeparationRayShape2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:284
+msgid "ShortCut"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:284
+msgid "Shortcut"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:286
+msgid "Spatial"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:286
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:703
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:712
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:714
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:718
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:720
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:722
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:724
+msgid "Node3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:288
+msgid "SpatialGizmo"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:288
+msgid "Node3DGizmo"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:290
+msgid "SpatialMaterial"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:290
+msgid "StandardMaterial3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:292
+msgid "Sprite"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:292
+msgid "Sprite2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:294
+msgid "StreamTexture"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:294
+msgid "CompressedTexture2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:296
+msgid "TextureProgress"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:296
+msgid "TextureProgressBar"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:298
+msgid "VideoPlayer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:298
+msgid "VideoStreamPlayer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:300
+msgid "ViewportContainer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:300
+msgid "SubViewportContainer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:302
+msgid "Viewport"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:302
+msgid "SubViewport"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:304
+msgid "VisibilityEnabler"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:304
+msgid "VisibleOnScreenEnabler3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:306
+msgid "VisibilityNotifier"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:306
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:310
+msgid "VisibleOnScreenNotifier3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:308
+msgid "VisibilityNotifier2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:308
+msgid "VisibleOnScreenNotifier2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:310
+msgid "VisibilityNotifier3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:312
+msgid "VisualServer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:312
+msgid "RenderingServer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:314
+msgid "VisualShaderNodeScalarConstant"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:314
+msgid "VisualShaderNodeFloatConstant"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:316
+msgid "VisualShaderNodeScalarFunc"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:316
+msgid "VisualShaderNodeFloatFunc"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:318
+msgid "VisualShaderNodeScalarOp"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:318
+msgid "VisualShaderNodeFloatOp"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:320
+msgid "VisualShaderNodeScalarClamp"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:320
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:322
+msgid "VisualShaderNodeClamp"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:322
+msgid "VisualShaderNodeVectorClamp"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:324
+msgid "VisualShaderNodeScalarInterp"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:324
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:326
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:328
+msgid "VisualShaderNodeMix"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:326
+msgid "VisualShaderNodeVectorInterp"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:328
+msgid "VisualShaderNodeVectorScalarMix"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:330
+msgid "VisualShaderNodeScalarSmoothStep"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:330
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:332
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:334
+msgid "VisualShaderNodeSmoothStep"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:332
+msgid "VisualShaderNodeVectorSmoothStep"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:334
+msgid "VisualShaderNodeVectorScalarSmoothStep"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:336
+msgid "VisualShaderNodeVectorScalarStep"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:336
+msgid "VisualShaderNodeStep"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:338
+msgid "VisualShaderNodeScalarSwitch"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:338
+msgid "VisualShaderNodeSwitch"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:340
+msgid "VisualShaderNodeScalarTransformMult"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:340
+msgid "VisualShaderNodeTransformOp"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:342
+msgid "VisualShaderNodeScalarDerivativeFunc"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:342
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:344
+msgid "VisualShaderNodeDerivativeFunc"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:344
+msgid "VisualShaderNodeVectorDerivativeFunc"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:346
+msgid "VisualShaderNodeBooleanUniform"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:346
+msgid "VisualShaderNodeBooleanParameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:348
+msgid "VisualShaderNodeColorUniform"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:348
+msgid "VisualShaderNodeColorParameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:350
+msgid "VisualShaderNodeScalarUniform"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:350
+msgid "VisualShaderNodeFloatParameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:352
+msgid "VisualShaderNodeCubeMapUniform"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:352
+msgid "VisualShaderNodeCubeMapParameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:354
+msgid "VisualShaderNodeTextureUniform"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:354
+msgid "VisualShaderNodeTexture2DParameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:356
+msgid "VisualShaderNodeTextureUniformTriplanar"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:356
+msgid "VisualShaderNodeTextureParameterTriplanar"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:358
+msgid "VisualShaderNodeTransformUniform"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:358
+msgid "VisualShaderNodeTransformParameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:360
+msgid "VisualShaderNodeVec3Uniform"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:360
+msgid "VisualShaderNodeVec3Parameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:362
+msgid "VisualShaderNodeUniform"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:362
+msgid "VisualShaderNodeParameter"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:364
+msgid "VisualShaderNodeUniformRef"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:364
+msgid "VisualShaderNodeParameterRef"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:370
+msgid "Manually renaming methods, properties, signals and constants"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:372
+msgid "Due to how the project upgrade tool works, not all :abbr:`API (Application Programming Interface)` renames can be performed automatically. The list below contains all renames that must be performed manually using the script editor."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:376
+msgid "If you cannot find a node or resource in the list below, refer to the above table to find its new name."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:381
+msgid "You can use the **Replace in Files** dialog to speed up replacement by pressing :kbd:`Ctrl + Shift + R` while the script editor is open. However, be careful as the Replace in Files dialog doesn't offer any way to undo a replacement. Use version control to commit your upgrade work regularly. Command line tools such as `sd <https://github.com/chmln/sd>`__ can also be used if you need something more flexible than the editor's Replace in Files dialog."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:388
+msgid "If using C#, remember to search for outdated API usage with PascalCase notation in the project (and perform the replacement with PascalCase notation)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:392
+msgid "**Methods**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:394
+msgid "File and Directory classes were replaced by :ref:`class_FileAccess` and :ref:`class_DirAccess`, which have an entirely different API. Several methods are now static, which means you can call them directly on FileAccess or DirAccess without having to create an instance of that class."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:398
+msgid "Screen and window-related methods from the :ref:`class_OS` singleton (such as ``OS.get_screen_size()``) were moved to the :ref:`class_DisplayServer` singleton. Method naming was also changed to use the ``DisplayServer.<object>_<get/set>_property()`` form instead. For example, ``OS.get_screen_size()`` becomes ``DisplayServer.screen_get_size()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:403
+msgid "Time and date methods from the :ref:`class_OS` singleton were moved to the :ref:`class_Time` singleton. (The Time singleton is also available in Godot 3.5 and later.)"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:406
+msgid "You may have to replace some ``instance()`` calls with ``instantiate()``. The converter *should* handle this automatically, but this relies on custom code that may not work in 100% of situations."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:409
+msgid "AcceptDialog's ``set_autowrap()`` is now ``set_autowrap_mode()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:410
+msgid "AnimationNode's ``process()`` is now ``_process()`` (note the leading underscore, which denotes a virtual method)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:412
+msgid "AnimationPlayer's ``add_animation()`` is now ``add_animation_library()`` and now uses an :ref:`class_AnimationLibrary`."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:413
+msgid "AnimationTree's ``set_process_mode()`` is now ``set_process_callback()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:414
+msgid "Array's ``empty()`` is now ``is_empty()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:415
+msgid "Array's ``invert()`` is now ``reverse()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:416
+msgid "Array's ``remove()`` is now ``remove_at()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:417
+msgid "AStar2D and AStar3D's ``get_points()`` is now ``get_points_id()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:418
+msgid "BaseButton's ``set_event()`` is now ``set_shortcut()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:419
+msgid "Camera2D's ``get_h_offset()`` is now ``get_drag_horizontal_offset()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:420
+msgid "Camera2D's ``get_v_offset()`` is now ``get_drag_vertical_offset()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:421
+msgid "Camera2D's ``set_h_offset()`` is now ``set_drag_horizontal_offset()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:422
+msgid "Camera2D's ``set_v_offset()`` is now ``set_drag_vertical_offset()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:423
+msgid "CanvasItem's ``raise()`` is now ``move_to_front()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:424
+msgid "CanvasItem's ``update()`` is now ``queue_redraw()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:425
+msgid "Control's ``get_stylebox()`` is now ``get_theme_stylebox()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:426
+msgid "Control's ``set_tooltip()`` is now ``set_tooltip_text()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:427
+msgid "EditorNode3DGizmoPlugin's ``create_gizmo()`` is now ``_create_gizmo()`` (note the leading underscore, which denotes a virtual method)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:429
+msgid "ENetMultiplayerPeer's ``get_peer_port()`` is now ``get_peer()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:430
+msgid "FileDialog's ``get_mode()`` is now ``get_file_mode()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:431
+msgid "FileDialog's ``set_mode()`` is now ``set_file_mode()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:432
+msgid "GraphNode's ``get_offset()`` is now ``get_position_offset()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:433
+msgid "GridMap's ``map_to_world()`` is now ``map_to_local()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:434
+msgid "GridMap's ``world_to_map()`` is now ``local_to_map()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:435
+msgid "Image's ``get_rect()`` is now ``get_region()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:436
+msgid "ImmediateGeometry's ``set_normal()`` is now ``surface_set_normal()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:437
+msgid "ImmediateMesh's ``set_color()`` is now ``surface_set_color()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:438
+msgid "ImmediateMesh's ``set_uv()`` is now ``surface_set_uv()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:439
+msgid "ItemList's ``get_v_scroll()`` is now ``get_v_scroll_bar()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:440
+msgid "MultiPlayerAPI's ``get_network_connected_peers()`` is now ``get_peers()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:441
+msgid "MultiPlayerAPI's ``get_network_peer()`` is now ``get_peer()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:442
+msgid "MultiPlayerAPI's ``get_network_unique_id()`` is now ``get_unique_id()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:443
+msgid "MultiPlayerAPI's ``has_network_peer()`` is now ``has_multiplayer_peer()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:444
+msgid "MultiplayerAPI's ``is_refusing_new_network_connections()`` is now ``is_refusing_new_connections()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:445
+msgid "PacketPeerUDP's ``is_listening()`` is now ``is_bound()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:446
+msgid "PacketPeerUDP's ``listen()`` is now ``bind()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:447
+msgid "ParticleProcessMaterial's ``set_flag()`` is now ``set_particle_flag()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:448
+msgid "PhysicsTestMotionResult2D's ``get_motion()`` is now ``get_travel()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:449
+msgid "RenderingServer's ``get_render_info()`` is now ``get_rendering_info()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:450
+msgid "ResourceFormatLoader's ``get_dependencies()`` is now ``_get_dependencies()`` (note the leading underscore, which denotes a virtual method)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:452
+msgid "ResourceFormatLoader's ``load()`` is now ``_load()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:453
+msgid "SceneTree's ``change_scene()`` is now ``change_scene_to_file()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:454
+msgid "Shortcut's ``is_valid()`` is now ``has_valid_event()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:455
+msgid "TileMap's ``map_to_world()`` is now ``map_to_local()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:456
+msgid "TileMap's ``world_to_map()`` is now ``local_to_map()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:457
+msgid "Transform2D's ``xform()`` is ``mat * vec`` and ``xform_inv()`` is ``vec * mat``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:458
+msgid "XRPositionalTracker's ``get_name()`` is now ``get_tracker_name()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:459
+msgid "XRPositionalTracker's ``get_type()`` is now ``get_tracker_type()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:460
+msgid "XRPositionalTracker's ``_set_name()`` is now ``get_tracker_name()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:463
+msgid "**Properties**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:467
+msgid "If a property is listed here, its associated getter and setter methods must also be renamed manually if used in the project. For example, PathFollow2D and PathFollow3D's ``set_offset()`` and ``get_offset()`` must be renamed to ``set_progress()`` and ``get_progress()`` respectively."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:472
+msgid "AudioServer's ``device`` is now ``output_device``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:473
+msgid "BaseButton's ``group`` is now ``button_group``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:474
+msgid "Camera3D's ``zfar`` is now ``far``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:475
+msgid "Camera3D's ``znear`` is now ``near``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:476
+msgid "Control's ``margin`` is now ``offset``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:477
+msgid "InputEventMouseButton's ``doubleclick`` is now ``double_click``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:478
+msgid "InputEventWithModifiers's ``alt`` is now ``alt_pressed``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:479
+msgid "InputEventWithModifiers's ``command`` is now ``command_pressed``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:480
+msgid "InputEventWithModifiers's ``control`` is now ``ctrl_pressed``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:481
+msgid "InputEventWithModifiers's ``meta`` is now ``meta_pressed``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:482
+msgid "InputEventWithModifiers's ``shift`` is now ``shift_pressed``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:483
+msgid "Label's ``percent_visible`` is now ``visible_ratio``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:484
+msgid "MultiPlayerAPI's ``refuse_new_network_connections`` is now ``refuse_new_connections``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:485
+msgid "Node's ``filename`` is now ``scene_file_path``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:486
+msgid "PathFollow2D's ``rotate`` is now ``rotates``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:487
+msgid "PathFollow2D and PathFollow3D's ``offset`` is now ``progress``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:488
+msgid "RectangleShape2D's ``extents`` is now ``size``"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:489
+msgid "TextureProgressBar's ``percent_visible`` is now ``show_percentage``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:490
+msgid "Theme's ``off`` is now ``unchecked``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:491
+msgid "Theme's ``ofs`` is now ``offset``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:492
+msgid "Theme's ``on`` is now ``checked``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:493
+msgid "Window's ``window_title`` is now ``title``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:494
+msgid "WorldMarginShape2D's ``d`` is now ``distance``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:495
+msgid "The ``extents`` property on CSG nodes and VoxelGI will have to be replaced with ``size``, with the set value halved (as they're no longer half-extents). This also affects its setter/getter methods ``set_extents()`` and ``get_extents()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:499
+msgid "The ``Engine.editor_hint`` property was removed in favor of the ``Engine.is_editor_hint()`` *method*. This is because it's read-only, and properties in Godot are not used for read-only values."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:504
+msgid "**Enums**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:506
+msgid "CPUParticles2D's ``FLAG_MAX`` is now ``PARTICLE_FLAG_MAX``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:508
+msgid "**Signals**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:510
+msgid "FileSystemDock's ``instantiate`` is now ``instance``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:511
+msgid "CanvasItem's ``hide`` is now ``hidden``. This rename does **not** apply to the ``hide()`` method, only the signal."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:513
+msgid "Tween's ``tween_all_completed`` is now ``loop_finished``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:514
+msgid "EditorSettings' ``changed`` is now ``settings_changed``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:516
+msgid "**Constants**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:518
+msgid "Color names are now uppercase and use underscores between words. For example, ``Color.palegreen`` is now ``Color.PALE_GREEN``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:520
+msgid "MainLoop's ``NOTIFICATION_`` constants were duplicated to ``Node`` which means you can remove the ``MainLoop.`` prefix when referencing them."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:522
+msgid "MainLoop's ``NOTIFICATION_WM_QUIT_REQUEST`` is now ``NOTIFICATION_WM_CLOSE_REQUEST``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:525
+msgid "Checking project settings"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:527
+msgid "Several project settings were renamed, and some of them had their enums changed in incompatible ways (such as shadow filter quality). This means you may need to set some project settings' values again. Make sure the **Advanced** toggle is enabled in the project settings dialog so you can see all project settings."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:533
+msgid "Checking Environment settings"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:535
+msgid "Graphics quality settings were moved from Environment properties to project settings. This was done to make runtime quality adjustments easier, without having to access the currently active Environment resource then modify its properties."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:540
+msgid "As a result, you will have to configure Environment quality settings in the project settings as old Environment quality settings aren't converted automatically to project settings."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:544
+msgid "If you have a graphics settings menu that changed environment properties in Godot 3.x, you will have to change its code to call :ref:`class_RenderingServer` methods that affect environment effects' quality. Only the \"base\" toggle of each environment effect and its visual knobs remain within the Environment resource."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:550
+msgid "Updating shaders"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:552
+msgid "There have been some changes to shaders that aren't covered by the upgrade tool. You will need to make some manual changes, especially if your shader uses coordinate space transformations or a custom ``light()`` function."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:556
+msgid "The ``.shader`` file extension is no longer supported, which means you must rename ``.shader`` files to ``.gdshader`` and update references accordingly in scene/resource files using an external text editor."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:560
+msgid "Some notable changes you will need to perform in shaders are:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:562
+msgid "Texture filter and repeat modes are now set on individual uniforms, rather than the texture files themselves."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:564
+msgid "``hint_albedo`` is now ``source_color``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:565
+msgid "``hint_color`` is now ``source_color``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:566
+msgid ":ref:`Built in matrix variables were renamed. <doc_spatial_shader>`"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:567
+msgid "Particles shaders no longer use the ``vertex()`` processor function. Instead they use ``start()`` and ``process()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:569
+msgid "In the Forward+ and Mobile renderers, normalized device coordinates now have a Z-range of ``[0.0,1.0]`` instead of ``[-1.0,1.0]``. When reconstructing NDC from ``SCREEN_UV`` and depth, use ``vec3 ndc = vec3(SCREEN_UV * 2.0 - 1.0, depth);`` instead of ``vec3 ndc = vec3(SCREEN_UV, depth) * 2.0 - 1.0;``. The Compatibility renderer is unchanged, using the same NDC Z-range as 3.x."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:574
+msgid "The lighting model changed. If your shader has a custom ``light()`` function, you may need to make changes to get the same visual result."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:576
+msgid "In 4.3 and up, the reverse Z depth buffer technique is now implemented, which may break advanced shaders. See `Introducing Reverse Z (AKA I'm sorry for breaking your shader) <https://godotengine.org/article/introducing-reverse-z/>`__."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:580
+msgid "See :ref:`doc_shading_language` for more information."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:582
+msgid "This list is not exhaustive. If you made all the changes mentioned here and your shader still doesn't work, try asking for help in one of the `community channels <https://godotengine.org/community/>`__."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:586
+msgid "Updating scripts to take backwards-incompatible changes into account"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:588
+msgid "Some changes performed between Godot 3.x and 4 are not renames, but they still break backwards compatibility due to different default behavior."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:591
+msgid "The most notable examples of this are:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:593
+msgid "Lifecycle functions such as ``_ready()`` and ``_process()`` no longer implicitly call parent classes' functions that have the same name. Instead, you must use ``super()`` at the top of a lifecycle function in the child class so that the parent class function is called first."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:597
+msgid "Both :ref:`class_String` and :ref:`class_StringName` are now exposed to GDScript. This allows for greater optimization, as StringName is specifically designed to be used for \"constant\" strings that are created once and reused many times. These types are not strictly equivalent to each other, which means ``is_same(\"example\", &\"example\")`` returns ``false``. Although in most cases they are interchangeable (``\"example\" == &\"example\"`` returns ``true``), sometimes you may have to replace ``\"example\"`` with ``&\"example\"``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:604
+msgid ":ref:`GDScript setter and getter syntax <doc_gdscript_basics_setters_getters>` was changed, but it's only partially converted by the conversion tool. In most cases, manual changes are required to make setters and getters working again."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:607
+msgid ":ref:`GDScript signal connection syntax <doc_gdscript_signals>` was changed. The conversion tool will use the string-based syntax which is still present in Godot 4, but it's recommended to switch to the :ref:`class_Signal`-based syntax described on the linked page. This way, strings are no longer involved, which avoids issues with signal name errors that can only be discovered at runtime."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:612
+msgid "Built-in scripts that are :ref:`tool scripts <doc_running_code_in_the_editor>` do not get the ``tool`` keyword converted to the ``@tool`` annotation."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:614
+msgid "The Tween node was removed in favor of Tweeners, which are also available in Godot 3.5 and later. See the `original pull request <https://github.com/godotengine/godot/pull/41794>`__ for details."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:618
+msgid "``randomize()`` is now automatically called on project load, so deterministic randomness with the global RandomNumberGenerator instance requires manually setting a seed in a script's ``_ready()`` function."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:621
+msgid "``call_group()``, ``set_group()`` and ``notify_group()`` are now immediate by default. If calling an expensive function, this may result in stuttering when used on a group containing a large number of nodes. To use deferred calls like before, replace ``call_group(...)`` with ``call_group_flags(SceneTree.GROUP_CALL_DEFERRED, ...)`` (and do the same with ``set_group()`` and ``notify_group()`` respectively)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:627
+msgid "Instead of ``rotation_degrees``, the ``rotation`` property is exposed to the editor, which is automatically displayed as degrees in the Inspector dock. This may break animations, as the conversion is not handled automatically by the conversion tool."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:631
+msgid ":ref:`class_AABB`'s ``has_no_surface()`` was inverted and renamed to ``has_surface()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:632
+msgid ":ref:`class_AABB` and :ref:`class_Rect2`'s ``has_no_area()`` was inverted and renamed to ``has_area()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:634
+msgid ":ref:`class_AnimatedTexture`'s ``fps`` property was replaced by ``speed_scale``, which works the same as AnimationPlayer's ``playback_speed`` property."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:636
+msgid ":ref:`class_AnimatedSprite2D` and :ref:`class_AnimatedSprite3D` now allow negative ``speed_scale`` values. This may break animations if you relied on ``speed_scale`` being internally clamped to ``0.0``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:639
+msgid ":ref:`class_AnimatedSprite2D` and :ref:`class_AnimatedSprite3D`'s ``playing`` property was removed. Use ``play()``/``stop()`` method instead OR configure ``autoplay`` animation via the SpriteFrames bottom panel (but not both at once)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:642
+msgid ":ref:`class_Array`'s ``slice()`` second parameter (``end``) is now *exclusive*, instead of being inclusive. For example, this means that ``[1, 2, 3].slice(0, 1)`` now returns ``[1]`` instead of ``[1, 2]``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:645
+msgid ":ref:`class_BaseButton`'s signals are now ``button_up`` and ``button_down``. The ``pressed`` property is now ``button_pressed``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:647
+msgid ":ref:`class_Camera2D`'s ``rotating`` property was replaced by ``ignore_rotation``, which has inverted behavior."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:649
+msgid "Camera2D's ``zoom`` property was inverted: higher values are now more zoomed in, instead of less."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:651
+msgid ":ref:`class_Node`'s ``remove_and_skip()`` method was removed. If you need to reimplement it in a script, you can use the `old C++ implementation <https://github.com/godotengine/godot/blob/7936b3cc4c657e4b273b376068f095e1e0e4d82a/scene/main/node.cpp#L1910-L1945>`__ as a reference."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:655
+msgid "``OS.get_system_time_secs()`` should be converted to ``Time.get_time_dict_from_system()[\"second\"]``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:657
+msgid ":ref:`class_ResourceSaver`'s ``save()`` method now has its arguments swapped around (``resource: Resource, path: String``). This also applies to :ref:`class_ResourceFormatSaver`'s ``_save()`` method."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:660
+msgid "A :ref:`class_StreamPeerTCP` must have ``poll()`` called on it to update its state, instead of relying on ``get_status()`` automatically polling: `GH-59582 <https://github.com/godotengine/godot/pull/59582>`__"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:663
+msgid ":ref:`class_String`'s ``right()`` method `has changed behavior <https://github.com/godotengine/godot/pull/36180>`__: it now returns a number of characters from the right of the string, rather than the right side of the string from a given position. If you need the old behavior, you can use ``substr()`` instead."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:667
+msgid "``is_connected_to_host()`` was removed from StreamPeerTCP and PacketPeerUDP as per `GH-59582 <https://github.com/godotengine/godot/pull/59582>`__. ``get_status()`` can be used in StreamPeerTCP instead. ``is_socket_connected()`` can be used in :ref:`class_PacketPeerUDP` instead."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:671
+msgid "In ``_get_property_list()``, the ``or_lesser`` property hint string is now ``or_less``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:672
+msgid "In ``_get_property_list()``, the ``noslider`` property hint string is now ``no_slider``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:673
+msgid "VisualShaderNodeVec4Parameter now takes a :ref:`class_Vector4` as parameter instead of a :ref:`class_Quaternion`."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:676
+msgid "**Removed or replaced nodes/resources**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:678
+msgid "This lists all nodes that were replaced by another node requiring different configuration. The setup must be done from scratch again, as the project converter doesn't support updating existing setups:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:683
+msgid "Removed node"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:683
+msgid "Closest approximation"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:683
+msgid "Comment"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:685
+msgid "AnimationTreePlayer"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:685
+msgid "AnimationTree"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:685
+msgid "AnimationTreePlayer was deprecated since Godot 3.1."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:687
+msgid "BakedLightmap"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:687
+msgid "LightmapGI"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:687
+msgid "See :ref:`doc_using_lightmap_gi`."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:689
+msgid "BakedLightmapData"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:689
+msgid "LightmapGIData"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:691
+msgid "BitmapFont"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:691
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:693
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:695
+msgid "FontFile"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:691
+msgid "See :ref:`doc_gui_using_fonts`."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:693
+msgid "DynamicFont"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:695
+msgid "DynamicFontData"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:697
+msgid "ClippedCamera"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:697
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:699
+msgid "Camera2D or Camera3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:697
+msgid "Camera's pyramid shape was moved to :ref:`class_Camera3D`."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:699
+msgid "InterpolatedCamera"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:701
+msgid "Navigation2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:701
+msgid "Node2D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:701
+msgid "Replaced by :ref:`other 2D Navigation nodes <doc_navigation_overview_2d>`."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:703
+msgid "Navigation3D"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:703
+msgid "Replaced by :ref:`other 3D Navigation nodes <doc_navigation_overview_3d>`."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:705
+msgid "OpenSimplexNoise"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:705
+msgid "FastNoiseLite"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:705
+msgid "Has different parameters and more noise types such as cellular. No support for 4D noise as it's absent from the FastNoiseLite library."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:708
+msgid "ToolButton"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:708
+msgid "Button"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:708
+msgid "ToolButton was Button with the **Flat** property enabled by default."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:710
+msgid "YSort"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:710
+msgid "Node2D or Control"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:710
+msgid "CanvasItem has a new **Y Sort Enabled** property in 4.0."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:712
+msgid "ProximityGroup"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:712
+msgid ":ref:`class_VisibleOnScreenNotifier3D` can act as a replacement."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:714
+msgid "Portal"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:714
+msgid "Portal and room occlusion culling was replaced by raster :ref:`occlusion culling <doc_occlusion_culling>` (OccluderInstance3D node), which requires a different setup process."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:718
+msgid "Room"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:720
+msgid "RoomManager"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:722
+msgid "RoomGroup"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:724
+msgid "Occluder"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:724
+msgid "Geometry occlusion culling was replaced by raster :ref:`occlusion culling <doc_occlusion_culling>` (OccluderInstance3D node), which requires a different setup process."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:728
+msgid "OccluderShapeSphere"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:728
+msgid "Resource"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:731
+msgid "If loading an old project, the node will be replaced with its *Closest approximation* automatically (even if not using the project upgrade tool)."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:734
+msgid "**Threading changes**"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:736
+msgid ":ref:`Threading <doc_using_multiple_threads>` APIs have changed in 4.0. For example, the following code snippet in Godot 3.x must be modified to work in 4.0:"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:749
+msgid "``Thread.is_active()`` is no longer used and should be converted to ``Thread.is_alive()``."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:753
+msgid "See the `changelog <https://github.com/godotengine/godot/blob/master/CHANGELOG.md>`__ for a full list of changes between Godot 3.x and 4."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:757
+msgid "ArrayMesh resource compatibility breakage"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:759
+msgid "If you've saved an ArrayMesh resource to a ``.res`` or ``.tres`` file, the format used in 4.0 is not compatible with the one used in 3.x. You will need to go through the process of importing the source mesh file and saving it as an ArrayMesh resource again."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:765
+msgid "List of automatically renamed methods, properties, signals and constants"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:767
+msgid "The `editor/project_upgrade/renames_map_3_to_4.cpp <https://github.com/godotengine/godot/blob/master/editor/project_upgrade/renames_map_3_to_4.cpp>`__ source file lists all automatic renames performed by the project upgrade tool. Lines that are commented out refer to API renames that :ref:`cannot be performed automatically <doc_upgrading_to_godot_4_manual_rename>`."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:772
+msgid "Porting editor settings"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:774
+msgid "Godot 3.x and 4.0 use different editor settings files. This means their settings can be changed independently from each other."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:777
+msgid "If you wish to port over your Godot 3.x settings to Godot 4, open the :ref:`editor settings folder <doc_data_paths_editor_data_paths>` and copy ``editor_settings-3.tres`` to ``editor_settings-4.tres`` while the Godot 4 editor is closed."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:784
+msgid "Many settings' names and categories have changed since Godot 3.x. Editor settings whose name or category has changed won't carry over to Godot 4.0; you will have to set their values again."
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:790
+msgid "Updating version control settings"
+msgstr ""
+
+#: ../../tutorials/migrating/upgrading_to_godot_4.rst:792
+msgid "Godot 3.x and 4.x have entirely different lists of files and folders that should be ignored by your :ref:`version control system<doc_version_control_systems>`."
+msgstr ""

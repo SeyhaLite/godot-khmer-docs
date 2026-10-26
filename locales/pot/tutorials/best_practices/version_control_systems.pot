@@ -1,0 +1,153 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/best_practices/version_control_systems.rst:4
+msgid "Version control systems"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:7
+msgid "Introduction"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:9
+msgid "Godot aims to be VCS-friendly and generate mostly readable and mergeable files."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:12
+msgid "Version control plugins"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:14
+msgid "Godot also supports the use of version control systems in the editor itself. However, version control in the editor requires a plugin for the specific VCS you're using."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:18
+msgid "As of October 2025, there is only a Git plugin available, but the community may create additional VCS plugins."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:22
+msgid "Official Git plugin"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:24
+msgid "Using Git from inside the editor is supported with an official plugin. You can find the latest releases on `GitHub <https://github.com/godotengine/godot-git-plugin/releases>`__."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:28
+msgid "Documentation on how to use the Git plugin can be found on its `wiki <https://github.com/godotengine/godot-git-plugin/wiki>`__."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:32
+msgid "Files to exclude from VCS"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:36
+msgid "This lists files and folders that should be ignored from version control in Godot 4.1 and later."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:39
+msgid "The list of files of folders that should be ignored from version control in Godot 3.x and Godot 4.0 is **entirely** different. This is important, as Godot 3.x and 4.0 may store sensitive credentials in ``export_presets.cfg`` (unlike Godot 4.1 and later)."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:44
+msgid "If you are using Godot 3, check the ``3.6`` version of this documentation page instead."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:47
+msgid "There are some files and folders Godot automatically creates when opening a project in the editor for the first time. To avoid bloating your version control repository with generated data, you should add them to your VCS ignore:"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:51
+msgid "``.godot/``: This folder stores various project cache data."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:52
+msgid "``*.translation``: These files are binary imported :ref:`translations <doc_internationalizing_games>` generated from CSV files."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:55
+msgid "You can make the Godot project manager generate version control metadata for you automatically when creating a project. When choosing the **Git** option, this creates ``.gitignore`` and ``.gitattributes`` files in the project root:"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:59
+msgid "Creating version control metadata in the project manager's New Project dialog"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:63
+msgid "Creating version control metadata in the project manager's **New Project** dialog"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:65
+msgid "In existing projects, select the **Project** menu at the top of the editor, then choose **Version Control > Generate Version Control Metadata**. This creates the same files as if the operation was performed in the project manager."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:70
+msgid "Working with Git on Windows"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:72
+msgid "Most Git for Windows clients are configured with the ``core.autocrlf`` set to ``true``. This can lead to files unnecessarily being marked as modified by Git due to their line endings being converted from LF to CRLF automatically."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:76
+msgid "It is better to set this option as:"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:82
+msgid "Creating version control metadata using the project manager or editor will automatically enforce LF line endings using the ``.gitattributes`` file. In this case, you don't need to change your Git configuration."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:87
+msgid "Git LFS"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:89
+msgid "Git LFS (Large File Storage) is a Git extension that allows you to manage large files in your repository. It replaces large files with text pointers inside Git, while storing the file contents on a remote server. This is useful for managing large assets, such as textures, audio files, and 3D models, without bloating your Git repository."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:97
+msgid "When using Git LFS you will want to ensure it is setup before you commit any files to your repository. If you have already committed files to your repository, you will need to remove them from the repository and re-add them after setting up Git LFS."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:101
+msgid "It is possible to use ``git lfs migrate`` to convert existing files in your repository, but this is more in-depth and requires a good understanding of Git."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:104
+msgid "A common approach is setting up a new repository with Git LFS (and a proper ``.gitattributes``), then copying the files from the old repository to the new one. This way, you can ensure that all files are tracked by LFS from the start."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:108
+msgid "To use Git LFS with Godot, you need to install the Git LFS extension and configure it to track the file types you want to manage. You can do this by running the following command in your terminal: ::"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:115
+msgid "This will create a ``.gitattributes`` file in your repository that tells Git to use LFS for the specified file types. You can add more file types by modifying the ``.gitattributes`` file. For example, to track all GLB files, you can do this by running the following command in your terminal: ::"
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:123
+msgid "When you add or modify files that are tracked by LFS, Git will automatically store them in LFS instead of the regular Git history. You can push and pull LFS files just like regular Git files, but keep in mind that LFS files are stored separately from the rest of your Git history. This means that you may need to install Git LFS on any machine that you clone the repository to in order to access the LFS files."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:130
+msgid "Below is an example ``.gitattributes`` file that you can use as a starting point for Git LFS. These file types were chosen because they are commonly used, but you can modify the list to include any binary types you may have in your project."
+msgstr ""
+
+#: ../../tutorials/best_practices/version_control_systems.rst:177
+msgid "For more information on Git LFS, check the official documentation: https://git-lfs.github.com/ and https://docs.github.com/en/repositories/working-with-files/managing-large-files."
+msgstr ""

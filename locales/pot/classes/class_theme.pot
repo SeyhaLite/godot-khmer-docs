@@ -1,0 +1,1242 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_theme.rst:11
+msgid "Theme"
+msgstr ""
+
+#: ../../classes/class_theme.rst:13
+msgid "**Inherits:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:15
+msgid "A resource used for styling/skinning :ref:`Control<class_Control>`\\ s and :ref:`Window<class_Window>`\\ s."
+msgstr ""
+
+#: ../../classes/class_theme.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_theme.rst:22
+msgid "A resource used for styling/skinning :ref:`Control<class_Control>` and :ref:`Window<class_Window>` nodes. While individual controls can be styled using their local theme overrides (see :ref:`Control.add_theme_color_override()<class_Control_method_add_theme_color_override>`), theme resources allow you to store and apply the same settings across all controls sharing the same type (e.g. style all :ref:`Button<class_Button>`\\ s the same). One theme resource can be used for the entire project, but you can also set a separate theme resource to a branch of control nodes. A theme resource assigned to a control applies to the control itself, as well as all of its direct and indirect children (as long as a chain of controls is uninterrupted)."
+msgstr ""
+
+#: ../../classes/class_theme.rst:24
+msgid "Use :ref:`ProjectSettings.gui/theme/custom<class_ProjectSettings_property_gui/theme/custom>` to set up a project-scope theme that will be available to every control in your project."
+msgstr ""
+
+#: ../../classes/class_theme.rst:26
+msgid "Use :ref:`Control.theme<class_Control_property_theme>` of any control node to set up a theme that will be available to that control and all of its direct and indirect children."
+msgstr ""
+
+#: ../../classes/class_theme.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_theme.rst:33
+msgid ":doc:`GUI skinning <../tutorials/ui/gui_skinning>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:35
+msgid ":doc:`Using the theme editor <../tutorials/ui/gui_using_theme_editor>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_theme.rst:46
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:46
+msgid ":ref:`default_base_scale<class_Theme_property_default_base_scale>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:46
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_theme.rst:48
+#: ../../classes/class_theme.rst:94
+msgid ":ref:`Font<class_Font>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:48
+msgid ":ref:`default_font<class_Theme_property_default_font>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:50
+#: ../../classes/class_theme.rst:88
+#: ../../classes/class_theme.rst:98
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:50
+msgid ":ref:`default_font_size<class_Theme_property_default_font_size>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:50
+msgid "``-1``"
+msgstr ""
+
+#: ../../classes/class_theme.rst:56
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_theme.rst:62
+#: ../../classes/class_theme.rst:64
+#: ../../classes/class_theme.rst:66
+#: ../../classes/class_theme.rst:68
+#: ../../classes/class_theme.rst:70
+#: ../../classes/class_theme.rst:72
+#: ../../classes/class_theme.rst:74
+#: ../../classes/class_theme.rst:76
+#: ../../classes/class_theme.rst:78
+#: ../../classes/class_theme.rst:80
+#: ../../classes/class_theme.rst:152
+#: ../../classes/class_theme.rst:154
+#: ../../classes/class_theme.rst:156
+#: ../../classes/class_theme.rst:158
+#: ../../classes/class_theme.rst:160
+#: ../../classes/class_theme.rst:162
+#: ../../classes/class_theme.rst:164
+#: ../../classes/class_theme.rst:166
+#: ../../classes/class_theme.rst:168
+#: ../../classes/class_theme.rst:170
+#: ../../classes/class_theme.rst:172
+#: ../../classes/class_theme.rst:174
+#: ../../classes/class_theme.rst:176
+#: ../../classes/class_theme.rst:178
+#: ../../classes/class_theme.rst:180
+#: ../../classes/class_theme.rst:182
+#: ../../classes/class_theme.rst:184
+#: ../../classes/class_theme.rst:186
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:62
+msgid ":ref:`add_type<class_Theme_method_add_type>`\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:64
+msgid ":ref:`clear<class_Theme_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:66
+msgid ":ref:`clear_color<class_Theme_method_clear_color>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:68
+msgid ":ref:`clear_constant<class_Theme_method_clear_constant>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:70
+msgid ":ref:`clear_font<class_Theme_method_clear_font>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:72
+msgid ":ref:`clear_font_size<class_Theme_method_clear_font_size>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:74
+msgid ":ref:`clear_icon<class_Theme_method_clear_icon>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:76
+msgid ":ref:`clear_stylebox<class_Theme_method_clear_stylebox>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:78
+msgid ":ref:`clear_theme_item<class_Theme_method_clear_theme_item>`\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:80
+msgid ":ref:`clear_type_variation<class_Theme_method_clear_type_variation>`\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:82
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:82
+msgid ":ref:`get_color<class_Theme_method_get_color>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:84
+#: ../../classes/class_theme.rst:86
+#: ../../classes/class_theme.rst:90
+#: ../../classes/class_theme.rst:92
+#: ../../classes/class_theme.rst:96
+#: ../../classes/class_theme.rst:100
+#: ../../classes/class_theme.rst:102
+#: ../../classes/class_theme.rst:104
+#: ../../classes/class_theme.rst:108
+#: ../../classes/class_theme.rst:110
+#: ../../classes/class_theme.rst:114
+#: ../../classes/class_theme.rst:116
+#: ../../classes/class_theme.rst:120
+#: ../../classes/class_theme.rst:122
+#: ../../classes/class_theme.rst:124
+#: ../../classes/class_theme.rst:128
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:84
+msgid ":ref:`get_color_list<class_Theme_method_get_color_list>`\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:86
+msgid ":ref:`get_color_type_list<class_Theme_method_get_color_type_list>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:88
+msgid ":ref:`get_constant<class_Theme_method_get_constant>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:90
+msgid ":ref:`get_constant_list<class_Theme_method_get_constant_list>`\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:92
+msgid ":ref:`get_constant_type_list<class_Theme_method_get_constant_type_list>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:94
+msgid ":ref:`get_font<class_Theme_method_get_font>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:96
+msgid ":ref:`get_font_list<class_Theme_method_get_font_list>`\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:98
+msgid ":ref:`get_font_size<class_Theme_method_get_font_size>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:100
+msgid ":ref:`get_font_size_list<class_Theme_method_get_font_size_list>`\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:102
+msgid ":ref:`get_font_size_type_list<class_Theme_method_get_font_size_type_list>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:104
+msgid ":ref:`get_font_type_list<class_Theme_method_get_font_type_list>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:106
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:106
+msgid ":ref:`get_icon<class_Theme_method_get_icon>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:108
+msgid ":ref:`get_icon_list<class_Theme_method_get_icon_list>`\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:110
+msgid ":ref:`get_icon_type_list<class_Theme_method_get_icon_type_list>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:112
+msgid ":ref:`StyleBox<class_StyleBox>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:112
+msgid ":ref:`get_stylebox<class_Theme_method_get_stylebox>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:114
+msgid ":ref:`get_stylebox_list<class_Theme_method_get_stylebox_list>`\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:116
+msgid ":ref:`get_stylebox_type_list<class_Theme_method_get_stylebox_type_list>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:118
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:118
+msgid ":ref:`get_theme_item<class_Theme_method_get_theme_item>`\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:120
+msgid ":ref:`get_theme_item_list<class_Theme_method_get_theme_item_list>`\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, theme_type\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:122
+msgid ":ref:`get_theme_item_type_list<class_Theme_method_get_theme_item_type_list>`\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:124
+msgid ":ref:`get_type_list<class_Theme_method_get_type_list>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:126
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:126
+msgid ":ref:`get_type_variation_base<class_Theme_method_get_type_variation_base>`\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:128
+msgid ":ref:`get_type_variation_list<class_Theme_method_get_type_variation_list>`\\ (\\ base_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:130
+#: ../../classes/class_theme.rst:132
+#: ../../classes/class_theme.rst:134
+#: ../../classes/class_theme.rst:136
+#: ../../classes/class_theme.rst:138
+#: ../../classes/class_theme.rst:140
+#: ../../classes/class_theme.rst:142
+#: ../../classes/class_theme.rst:144
+#: ../../classes/class_theme.rst:146
+#: ../../classes/class_theme.rst:148
+#: ../../classes/class_theme.rst:150
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:130
+msgid ":ref:`has_color<class_Theme_method_has_color>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:132
+msgid ":ref:`has_constant<class_Theme_method_has_constant>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:134
+msgid ":ref:`has_default_base_scale<class_Theme_method_has_default_base_scale>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:136
+msgid ":ref:`has_default_font<class_Theme_method_has_default_font>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:138
+msgid ":ref:`has_default_font_size<class_Theme_method_has_default_font_size>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:140
+msgid ":ref:`has_font<class_Theme_method_has_font>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:142
+msgid ":ref:`has_font_size<class_Theme_method_has_font_size>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:144
+msgid ":ref:`has_icon<class_Theme_method_has_icon>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:146
+msgid ":ref:`has_stylebox<class_Theme_method_has_stylebox>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:148
+msgid ":ref:`has_theme_item<class_Theme_method_has_theme_item>`\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:150
+msgid ":ref:`is_type_variation<class_Theme_method_is_type_variation>`\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`, base_type\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_theme.rst:152
+msgid ":ref:`merge_with<class_Theme_method_merge_with>`\\ (\\ other\\: :ref:`Theme<class_Theme>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:154
+msgid ":ref:`remove_type<class_Theme_method_remove_type>`\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:156
+msgid ":ref:`rename_color<class_Theme_method_rename_color>`\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:158
+msgid ":ref:`rename_constant<class_Theme_method_rename_constant>`\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:160
+msgid ":ref:`rename_font<class_Theme_method_rename_font>`\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:162
+msgid ":ref:`rename_font_size<class_Theme_method_rename_font_size>`\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:164
+msgid ":ref:`rename_icon<class_Theme_method_rename_icon>`\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:166
+msgid ":ref:`rename_stylebox<class_Theme_method_rename_stylebox>`\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:168
+msgid ":ref:`rename_theme_item<class_Theme_method_rename_theme_item>`\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:170
+msgid ":ref:`rename_type<class_Theme_method_rename_type>`\\ (\\ old_theme_type\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:172
+msgid ":ref:`set_color<class_Theme_method_set_color>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:174
+msgid ":ref:`set_constant<class_Theme_method_set_constant>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, constant\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:176
+msgid ":ref:`set_font<class_Theme_method_set_font>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, font\\: :ref:`Font<class_Font>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:178
+msgid ":ref:`set_font_size<class_Theme_method_set_font_size>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, font_size\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:180
+msgid ":ref:`set_icon<class_Theme_method_set_icon>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:182
+msgid ":ref:`set_stylebox<class_Theme_method_set_stylebox>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, texture\\: :ref:`StyleBox<class_StyleBox>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:184
+msgid ":ref:`set_theme_item<class_Theme_method_set_theme_item>`\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:186
+msgid ":ref:`set_type_variation<class_Theme_method_set_type_variation>`\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`, base_type\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:196
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_theme.rst:202
+msgid "enum **DataType**: :ref:`🔗<enum_Theme_DataType>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:208
+msgid ":ref:`DataType<enum_Theme_DataType>` **DATA_TYPE_COLOR** = ``0``"
+msgstr ""
+
+#: ../../classes/class_theme.rst:210
+msgid "Theme's :ref:`Color<class_Color>` item type."
+msgstr ""
+
+#: ../../classes/class_theme.rst:216
+msgid ":ref:`DataType<enum_Theme_DataType>` **DATA_TYPE_CONSTANT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_theme.rst:218
+msgid "Theme's constant item type."
+msgstr ""
+
+#: ../../classes/class_theme.rst:224
+msgid ":ref:`DataType<enum_Theme_DataType>` **DATA_TYPE_FONT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_theme.rst:226
+msgid "Theme's :ref:`Font<class_Font>` item type."
+msgstr ""
+
+#: ../../classes/class_theme.rst:232
+msgid ":ref:`DataType<enum_Theme_DataType>` **DATA_TYPE_FONT_SIZE** = ``3``"
+msgstr ""
+
+#: ../../classes/class_theme.rst:234
+msgid "Theme's font size item type."
+msgstr ""
+
+#: ../../classes/class_theme.rst:240
+msgid ":ref:`DataType<enum_Theme_DataType>` **DATA_TYPE_ICON** = ``4``"
+msgstr ""
+
+#: ../../classes/class_theme.rst:242
+msgid "Theme's icon :ref:`Texture2D<class_Texture2D>` item type."
+msgstr ""
+
+#: ../../classes/class_theme.rst:248
+msgid ":ref:`DataType<enum_Theme_DataType>` **DATA_TYPE_STYLEBOX** = ``5``"
+msgstr ""
+
+#: ../../classes/class_theme.rst:250
+msgid "Theme's :ref:`StyleBox<class_StyleBox>` item type."
+msgstr ""
+
+#: ../../classes/class_theme.rst:256
+msgid ":ref:`DataType<enum_Theme_DataType>` **DATA_TYPE_MAX** = ``6``"
+msgstr ""
+
+#: ../../classes/class_theme.rst:258
+msgid "Maximum value for the DataType enum."
+msgstr ""
+
+#: ../../classes/class_theme.rst:267
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_theme.rst:273
+msgid ":ref:`float<class_float>` **default_base_scale** = ``0.0`` :ref:`🔗<class_Theme_property_default_base_scale>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:277
+msgid "|void| **set_default_base_scale**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:278
+msgid ":ref:`float<class_float>` **get_default_base_scale**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:280
+msgid "The default base scale factor of this theme resource. Used by some controls to scale their visual properties based on the global scale factor. If this value is set to ``0.0``, the global scale factor is used (see :ref:`ThemeDB.fallback_base_scale<class_ThemeDB_property_fallback_base_scale>`)."
+msgstr ""
+
+#: ../../classes/class_theme.rst:282
+msgid "Use :ref:`has_default_base_scale()<class_Theme_method_has_default_base_scale>` to check if this value is valid."
+msgstr ""
+
+#: ../../classes/class_theme.rst:292
+msgid ":ref:`Font<class_Font>` **default_font** :ref:`🔗<class_Theme_property_default_font>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:296
+msgid "|void| **set_default_font**\\ (\\ value\\: :ref:`Font<class_Font>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:297
+msgid ":ref:`Font<class_Font>` **get_default_font**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:299
+msgid "The default font of this theme resource. Used as the default value when trying to fetch a font resource that doesn't exist in this theme or is in invalid state. If the default font is also missing or invalid, the engine fallback value is used (see :ref:`ThemeDB.fallback_font<class_ThemeDB_property_fallback_font>`)."
+msgstr ""
+
+#: ../../classes/class_theme.rst:301
+msgid "Use :ref:`has_default_font()<class_Theme_method_has_default_font>` to check if this value is valid."
+msgstr ""
+
+#: ../../classes/class_theme.rst:311
+msgid ":ref:`int<class_int>` **default_font_size** = ``-1`` :ref:`🔗<class_Theme_property_default_font_size>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:315
+msgid "|void| **set_default_font_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:316
+msgid ":ref:`int<class_int>` **get_default_font_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_theme.rst:318
+msgid "The default font size of this theme resource. Used as the default value when trying to fetch a font size value that doesn't exist in this theme or is in invalid state. If the default font size is also missing or invalid, the engine fallback value is used (see :ref:`ThemeDB.fallback_font_size<class_ThemeDB_property_fallback_font_size>`)."
+msgstr ""
+
+#: ../../classes/class_theme.rst:320
+msgid "Values below ``1`` are invalid and can be used to unset the property. Use :ref:`has_default_font_size()<class_Theme_method_has_default_font_size>` to check if this value is valid."
+msgstr ""
+
+#: ../../classes/class_theme.rst:329
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_theme.rst:335
+msgid "|void| **add_type**\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_add_type>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:337
+msgid "Adds an empty theme type for every valid data type."
+msgstr ""
+
+#: ../../classes/class_theme.rst:339
+msgid "\\ **Note:** Empty types are not saved with the theme. This method only exists to perform in-memory changes to the resource. Use available ``set_*`` methods to add theme items."
+msgstr ""
+
+#: ../../classes/class_theme.rst:349
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_Theme_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:351
+msgid "Removes all the theme properties defined on the theme resource."
+msgstr ""
+
+#: ../../classes/class_theme.rst:361
+msgid "|void| **clear_color**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_clear_color>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:363
+msgid "Removes the :ref:`Color<class_Color>` property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:365
+msgid "Fails if it doesn't exist. Use :ref:`has_color()<class_Theme_method_has_color>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:375
+msgid "|void| **clear_constant**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_clear_constant>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:377
+msgid "Removes the constant property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:379
+msgid "Fails if it doesn't exist. Use :ref:`has_constant()<class_Theme_method_has_constant>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:389
+msgid "|void| **clear_font**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_clear_font>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:391
+msgid "Removes the :ref:`Font<class_Font>` property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:393
+msgid "Fails if it doesn't exist. Use :ref:`has_font()<class_Theme_method_has_font>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:403
+msgid "|void| **clear_font_size**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_clear_font_size>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:405
+msgid "Removes the font size property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:407
+msgid "Fails if it doesn't exist. Use :ref:`has_font_size()<class_Theme_method_has_font_size>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:417
+msgid "|void| **clear_icon**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_clear_icon>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:419
+msgid "Removes the icon property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:421
+msgid "Fails if it doesn't exist. Use :ref:`has_icon()<class_Theme_method_has_icon>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:431
+msgid "|void| **clear_stylebox**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_clear_stylebox>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:433
+msgid "Removes the :ref:`StyleBox<class_StyleBox>` property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:435
+msgid "Fails if it doesn't exist. Use :ref:`has_stylebox()<class_Theme_method_has_stylebox>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:445
+msgid "|void| **clear_theme_item**\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_clear_theme_item>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:447
+msgid "Removes the theme property of ``data_type`` defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:449
+msgid "Fails if it doesn't exist. Use :ref:`has_theme_item()<class_Theme_method_has_theme_item>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:451
+#: ../../classes/class_theme.rst:711
+#: ../../classes/class_theme.rst:725
+#: ../../classes/class_theme.rst:739
+#: ../../classes/class_theme.rst:917
+#: ../../classes/class_theme.rst:1055
+#: ../../classes/class_theme.rst:1157
+msgid "\\ **Note:** This method is analogous to calling the corresponding data type specific method, but can be used for more generalized logic."
+msgstr ""
+
+#: ../../classes/class_theme.rst:461
+msgid "|void| **clear_type_variation**\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_clear_type_variation>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:463
+msgid "Unmarks ``theme_type`` as being a variation of another theme type. See :ref:`set_type_variation()<class_Theme_method_set_type_variation>`."
+msgstr ""
+
+#: ../../classes/class_theme.rst:473
+msgid ":ref:`Color<class_Color>` **get_color**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_get_color>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:475
+msgid "Returns the :ref:`Color<class_Color>` property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:477
+msgid "Returns the default color value if the property doesn't exist. Use :ref:`has_color()<class_Theme_method_has_color>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:487
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_color_list**\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_Theme_method_get_color_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:489
+msgid "Returns a list of names for :ref:`Color<class_Color>` properties defined with ``theme_type``. Use :ref:`get_color_type_list()<class_Theme_method_get_color_type_list>` to get a list of possible theme type names."
+msgstr ""
+
+#: ../../classes/class_theme.rst:499
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_color_type_list**\\ (\\ ) |const| :ref:`🔗<class_Theme_method_get_color_type_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:501
+msgid "Returns a list of all unique theme type names for :ref:`Color<class_Color>` properties. Use :ref:`get_type_list()<class_Theme_method_get_type_list>` to get a list of all unique theme types."
+msgstr ""
+
+#: ../../classes/class_theme.rst:511
+msgid ":ref:`int<class_int>` **get_constant**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_get_constant>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:513
+msgid "Returns the constant property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:515
+msgid "Returns ``0`` if the property doesn't exist. Use :ref:`has_constant()<class_Theme_method_has_constant>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:525
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_constant_list**\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_Theme_method_get_constant_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:527
+msgid "Returns a list of names for constant properties defined with ``theme_type``. Use :ref:`get_constant_type_list()<class_Theme_method_get_constant_type_list>` to get a list of possible theme type names."
+msgstr ""
+
+#: ../../classes/class_theme.rst:537
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_constant_type_list**\\ (\\ ) |const| :ref:`🔗<class_Theme_method_get_constant_type_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:539
+msgid "Returns a list of all unique theme type names for constant properties. Use :ref:`get_type_list()<class_Theme_method_get_type_list>` to get a list of all unique theme types."
+msgstr ""
+
+#: ../../classes/class_theme.rst:549
+msgid ":ref:`Font<class_Font>` **get_font**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_get_font>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:551
+msgid "Returns the :ref:`Font<class_Font>` property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:553
+msgid "Returns the default theme font if the property doesn't exist and the default theme font is set up (see :ref:`default_font<class_Theme_property_default_font>`). Use :ref:`has_font()<class_Theme_method_has_font>` to check for existence of the property and :ref:`has_default_font()<class_Theme_method_has_default_font>` to check for existence of the default theme font."
+msgstr ""
+
+#: ../../classes/class_theme.rst:555
+msgid "Returns the engine fallback font value, if neither exist (see :ref:`ThemeDB.fallback_font<class_ThemeDB_property_fallback_font>`)."
+msgstr ""
+
+#: ../../classes/class_theme.rst:565
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_font_list**\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_Theme_method_get_font_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:567
+msgid "Returns a list of names for :ref:`Font<class_Font>` properties defined with ``theme_type``. Use :ref:`get_font_type_list()<class_Theme_method_get_font_type_list>` to get a list of possible theme type names."
+msgstr ""
+
+#: ../../classes/class_theme.rst:577
+msgid ":ref:`int<class_int>` **get_font_size**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_get_font_size>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:579
+msgid "Returns the font size property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:581
+msgid "Returns the default theme font size if the property doesn't exist and the default theme font size is set up (see :ref:`default_font_size<class_Theme_property_default_font_size>`). Use :ref:`has_font_size()<class_Theme_method_has_font_size>` to check for existence of the property and :ref:`has_default_font_size()<class_Theme_method_has_default_font_size>` to check for existence of the default theme font."
+msgstr ""
+
+#: ../../classes/class_theme.rst:583
+msgid "Returns the engine fallback font size value, if neither exist (see :ref:`ThemeDB.fallback_font_size<class_ThemeDB_property_fallback_font_size>`)."
+msgstr ""
+
+#: ../../classes/class_theme.rst:593
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_font_size_list**\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_Theme_method_get_font_size_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:595
+msgid "Returns a list of names for font size properties defined with ``theme_type``. Use :ref:`get_font_size_type_list()<class_Theme_method_get_font_size_type_list>` to get a list of possible theme type names."
+msgstr ""
+
+#: ../../classes/class_theme.rst:605
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_font_size_type_list**\\ (\\ ) |const| :ref:`🔗<class_Theme_method_get_font_size_type_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:607
+msgid "Returns a list of all unique theme type names for font size properties. Use :ref:`get_type_list()<class_Theme_method_get_type_list>` to get a list of all unique theme types."
+msgstr ""
+
+#: ../../classes/class_theme.rst:617
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_font_type_list**\\ (\\ ) |const| :ref:`🔗<class_Theme_method_get_font_type_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:619
+msgid "Returns a list of all unique theme type names for :ref:`Font<class_Font>` properties. Use :ref:`get_type_list()<class_Theme_method_get_type_list>` to get a list of all unique theme types."
+msgstr ""
+
+#: ../../classes/class_theme.rst:629
+msgid ":ref:`Texture2D<class_Texture2D>` **get_icon**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_get_icon>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:631
+msgid "Returns the icon property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:633
+msgid "Returns the engine fallback icon value if the property doesn't exist (see :ref:`ThemeDB.fallback_icon<class_ThemeDB_property_fallback_icon>`). Use :ref:`has_icon()<class_Theme_method_has_icon>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:643
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_icon_list**\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_Theme_method_get_icon_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:645
+msgid "Returns a list of names for icon properties defined with ``theme_type``. Use :ref:`get_icon_type_list()<class_Theme_method_get_icon_type_list>` to get a list of possible theme type names."
+msgstr ""
+
+#: ../../classes/class_theme.rst:655
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_icon_type_list**\\ (\\ ) |const| :ref:`🔗<class_Theme_method_get_icon_type_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:657
+msgid "Returns a list of all unique theme type names for icon properties. Use :ref:`get_type_list()<class_Theme_method_get_type_list>` to get a list of all unique theme types."
+msgstr ""
+
+#: ../../classes/class_theme.rst:667
+msgid ":ref:`StyleBox<class_StyleBox>` **get_stylebox**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_get_stylebox>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:669
+msgid "Returns the :ref:`StyleBox<class_StyleBox>` property defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:671
+msgid "Returns the engine fallback stylebox value if the property doesn't exist (see :ref:`ThemeDB.fallback_stylebox<class_ThemeDB_property_fallback_stylebox>`). Use :ref:`has_stylebox()<class_Theme_method_has_stylebox>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:681
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_stylebox_list**\\ (\\ theme_type\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_Theme_method_get_stylebox_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:683
+msgid "Returns a list of names for :ref:`StyleBox<class_StyleBox>` properties defined with ``theme_type``. Use :ref:`get_stylebox_type_list()<class_Theme_method_get_stylebox_type_list>` to get a list of possible theme type names."
+msgstr ""
+
+#: ../../classes/class_theme.rst:693
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_stylebox_type_list**\\ (\\ ) |const| :ref:`🔗<class_Theme_method_get_stylebox_type_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:695
+msgid "Returns a list of all unique theme type names for :ref:`StyleBox<class_StyleBox>` properties. Use :ref:`get_type_list()<class_Theme_method_get_type_list>` to get a list of all unique theme types."
+msgstr ""
+
+#: ../../classes/class_theme.rst:705
+msgid ":ref:`Variant<class_Variant>` **get_theme_item**\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_get_theme_item>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:707
+msgid "Returns the theme property of ``data_type`` defined by ``name`` and ``theme_type``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:709
+msgid "Returns the engine fallback value if the property doesn't exist (see :ref:`ThemeDB<class_ThemeDB>`). Use :ref:`has_theme_item()<class_Theme_method_has_theme_item>` to check for existence."
+msgstr ""
+
+#: ../../classes/class_theme.rst:721
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_theme_item_list**\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, theme_type\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_Theme_method_get_theme_item_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:723
+msgid "Returns a list of names for properties of ``data_type`` defined with ``theme_type``. Use :ref:`get_theme_item_type_list()<class_Theme_method_get_theme_item_type_list>` to get a list of possible theme type names."
+msgstr ""
+
+#: ../../classes/class_theme.rst:735
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_theme_item_type_list**\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`\\ ) |const| :ref:`🔗<class_Theme_method_get_theme_item_type_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:737
+msgid "Returns a list of all unique theme type names for ``data_type`` properties. Use :ref:`get_type_list()<class_Theme_method_get_type_list>` to get a list of all unique theme types."
+msgstr ""
+
+#: ../../classes/class_theme.rst:749
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_type_list**\\ (\\ ) |const| :ref:`🔗<class_Theme_method_get_type_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:751
+msgid "Returns a list of all unique theme type names. Use the appropriate ``get_*_type_list`` method to get a list of unique theme types for a single data type."
+msgstr ""
+
+#: ../../classes/class_theme.rst:761
+msgid ":ref:`StringName<class_StringName>` **get_type_variation_base**\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_get_type_variation_base>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:763
+msgid "Returns the name of the base theme type if ``theme_type`` is a valid variation type. Returns an empty string otherwise."
+msgstr ""
+
+#: ../../classes/class_theme.rst:773
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_type_variation_list**\\ (\\ base_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_get_type_variation_list>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:775
+msgid "Returns a list of all type variations for the given ``base_type``."
+msgstr ""
+
+#: ../../classes/class_theme.rst:785
+msgid ":ref:`bool<class_bool>` **has_color**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_has_color>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:787
+msgid "Returns ``true`` if the :ref:`Color<class_Color>` property defined by ``name`` and ``theme_type`` exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:789
+msgid "Returns ``false`` if it doesn't exist. Use :ref:`set_color()<class_Theme_method_set_color>` to define it."
+msgstr ""
+
+#: ../../classes/class_theme.rst:799
+msgid ":ref:`bool<class_bool>` **has_constant**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_has_constant>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:801
+msgid "Returns ``true`` if the constant property defined by ``name`` and ``theme_type`` exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:803
+msgid "Returns ``false`` if it doesn't exist. Use :ref:`set_constant()<class_Theme_method_set_constant>` to define it."
+msgstr ""
+
+#: ../../classes/class_theme.rst:813
+msgid ":ref:`bool<class_bool>` **has_default_base_scale**\\ (\\ ) |const| :ref:`🔗<class_Theme_method_has_default_base_scale>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:815
+msgid "Returns ``true`` if :ref:`default_base_scale<class_Theme_property_default_base_scale>` has a valid value."
+msgstr ""
+
+#: ../../classes/class_theme.rst:817
+msgid "Returns ``false`` if it doesn't. The value must be greater than ``0.0`` to be considered valid."
+msgstr ""
+
+#: ../../classes/class_theme.rst:827
+msgid ":ref:`bool<class_bool>` **has_default_font**\\ (\\ ) |const| :ref:`🔗<class_Theme_method_has_default_font>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:829
+msgid "Returns ``true`` if :ref:`default_font<class_Theme_property_default_font>` has a valid value."
+msgstr ""
+
+#: ../../classes/class_theme.rst:831
+msgid "Returns ``false`` if it doesn't."
+msgstr ""
+
+#: ../../classes/class_theme.rst:841
+msgid ":ref:`bool<class_bool>` **has_default_font_size**\\ (\\ ) |const| :ref:`🔗<class_Theme_method_has_default_font_size>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:843
+msgid "Returns ``true`` if :ref:`default_font_size<class_Theme_property_default_font_size>` has a valid value."
+msgstr ""
+
+#: ../../classes/class_theme.rst:845
+msgid "Returns ``false`` if it doesn't. The value must be greater than ``0`` to be considered valid."
+msgstr ""
+
+#: ../../classes/class_theme.rst:855
+msgid ":ref:`bool<class_bool>` **has_font**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_has_font>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:857
+msgid "Returns ``true`` if the :ref:`Font<class_Font>` property defined by ``name`` and ``theme_type`` exists, or if the default theme font is set up (see :ref:`has_default_font()<class_Theme_method_has_default_font>`)."
+msgstr ""
+
+#: ../../classes/class_theme.rst:859
+msgid "Returns ``false`` if neither exist. Use :ref:`set_font()<class_Theme_method_set_font>` to define the property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:869
+msgid ":ref:`bool<class_bool>` **has_font_size**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_has_font_size>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:871
+msgid "Returns ``true`` if the font size property defined by ``name`` and ``theme_type`` exists, or if the default theme font size is set up (see :ref:`has_default_font_size()<class_Theme_method_has_default_font_size>`)."
+msgstr ""
+
+#: ../../classes/class_theme.rst:873
+msgid "Returns ``false`` if neither exist. Use :ref:`set_font_size()<class_Theme_method_set_font_size>` to define the property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:883
+msgid ":ref:`bool<class_bool>` **has_icon**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_has_icon>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:885
+msgid "Returns ``true`` if the icon property defined by ``name`` and ``theme_type`` exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:887
+msgid "Returns ``false`` if it doesn't exist. Use :ref:`set_icon()<class_Theme_method_set_icon>` to define it."
+msgstr ""
+
+#: ../../classes/class_theme.rst:897
+msgid ":ref:`bool<class_bool>` **has_stylebox**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_has_stylebox>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:899
+msgid "Returns ``true`` if the :ref:`StyleBox<class_StyleBox>` property defined by ``name`` and ``theme_type`` exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:901
+msgid "Returns ``false`` if it doesn't exist. Use :ref:`set_stylebox()<class_Theme_method_set_stylebox>` to define it."
+msgstr ""
+
+#: ../../classes/class_theme.rst:911
+msgid ":ref:`bool<class_bool>` **has_theme_item**\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_has_theme_item>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:913
+msgid "Returns ``true`` if the theme property of ``data_type`` defined by ``name`` and ``theme_type`` exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:915
+msgid "Returns ``false`` if it doesn't exist. Use :ref:`set_theme_item()<class_Theme_method_set_theme_item>` to define it."
+msgstr ""
+
+#: ../../classes/class_theme.rst:927
+msgid ":ref:`bool<class_bool>` **is_type_variation**\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`, base_type\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Theme_method_is_type_variation>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:929
+msgid "Returns ``true`` if ``theme_type`` is marked as a variation of ``base_type``."
+msgstr ""
+
+#: ../../classes/class_theme.rst:939
+msgid "|void| **merge_with**\\ (\\ other\\: :ref:`Theme<class_Theme>`\\ ) :ref:`🔗<class_Theme_method_merge_with>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:941
+msgid "Adds missing and overrides existing definitions with values from the ``other`` theme resource."
+msgstr ""
+
+#: ../../classes/class_theme.rst:943
+msgid "\\ **Note:** This modifies the current theme. If you want to merge two themes together without modifying either one, create a new empty theme and merge the other two into it one after another."
+msgstr ""
+
+#: ../../classes/class_theme.rst:953
+msgid "|void| **remove_type**\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_remove_type>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:955
+msgid "Removes the theme type, gracefully discarding defined theme items. If the type is a variation, this information is also erased. If the type is a base for type variations, those variations lose their base."
+msgstr ""
+
+#: ../../classes/class_theme.rst:965
+msgid "|void| **rename_color**\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_rename_color>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:967
+msgid "Renames the :ref:`Color<class_Color>` property defined by ``old_name`` and ``theme_type`` to ``name``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:969
+msgid "Fails if it doesn't exist, or if a similar property with the new name already exists. Use :ref:`has_color()<class_Theme_method_has_color>` to check for existence, and :ref:`clear_color()<class_Theme_method_clear_color>` to remove the existing property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:979
+msgid "|void| **rename_constant**\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_rename_constant>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:981
+msgid "Renames the constant property defined by ``old_name`` and ``theme_type`` to ``name``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:983
+msgid "Fails if it doesn't exist, or if a similar property with the new name already exists. Use :ref:`has_constant()<class_Theme_method_has_constant>` to check for existence, and :ref:`clear_constant()<class_Theme_method_clear_constant>` to remove the existing property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:993
+msgid "|void| **rename_font**\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_rename_font>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:995
+msgid "Renames the :ref:`Font<class_Font>` property defined by ``old_name`` and ``theme_type`` to ``name``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:997
+msgid "Fails if it doesn't exist, or if a similar property with the new name already exists. Use :ref:`has_font()<class_Theme_method_has_font>` to check for existence, and :ref:`clear_font()<class_Theme_method_clear_font>` to remove the existing property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1007
+msgid "|void| **rename_font_size**\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_rename_font_size>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1009
+msgid "Renames the font size property defined by ``old_name`` and ``theme_type`` to ``name``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1011
+msgid "Fails if it doesn't exist, or if a similar property with the new name already exists. Use :ref:`has_font_size()<class_Theme_method_has_font_size>` to check for existence, and :ref:`clear_font_size()<class_Theme_method_clear_font_size>` to remove the existing property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1021
+msgid "|void| **rename_icon**\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_rename_icon>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1023
+msgid "Renames the icon property defined by ``old_name`` and ``theme_type`` to ``name``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1025
+msgid "Fails if it doesn't exist, or if a similar property with the new name already exists. Use :ref:`has_icon()<class_Theme_method_has_icon>` to check for existence, and :ref:`clear_icon()<class_Theme_method_clear_icon>` to remove the existing property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1035
+msgid "|void| **rename_stylebox**\\ (\\ old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_rename_stylebox>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1037
+msgid "Renames the :ref:`StyleBox<class_StyleBox>` property defined by ``old_name`` and ``theme_type`` to ``name``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1039
+msgid "Fails if it doesn't exist, or if a similar property with the new name already exists. Use :ref:`has_stylebox()<class_Theme_method_has_stylebox>` to check for existence, and :ref:`clear_stylebox()<class_Theme_method_clear_stylebox>` to remove the existing property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1049
+msgid "|void| **rename_theme_item**\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, old_name\\: :ref:`StringName<class_StringName>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_rename_theme_item>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1051
+msgid "Renames the theme property of ``data_type`` defined by ``old_name`` and ``theme_type`` to ``name``, if it exists."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1053
+msgid "Fails if it doesn't exist, or if a similar property with the new name already exists. Use :ref:`has_theme_item()<class_Theme_method_has_theme_item>` to check for existence, and :ref:`clear_theme_item()<class_Theme_method_clear_theme_item>` to remove the existing property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1065
+msgid "|void| **rename_type**\\ (\\ old_theme_type\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_rename_type>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1067
+msgid "Renames the theme type ``old_theme_type`` to ``theme_type``, if the old type exists and the new one doesn't exist."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1069
+msgid "\\ **Note:** Renaming a theme type to an empty name or a variation to a type associated with a built-in class removes type variation connections in a way that cannot be undone by reversing the rename alone."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1079
+msgid "|void| **set_color**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_Theme_method_set_color>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1081
+msgid "Creates or changes the value of the :ref:`Color<class_Color>` property defined by ``name`` and ``theme_type``. Use :ref:`clear_color()<class_Theme_method_clear_color>` to remove the property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1091
+msgid "|void| **set_constant**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, constant\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Theme_method_set_constant>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1093
+msgid "Creates or changes the value of the constant property defined by ``name`` and ``theme_type``. Use :ref:`clear_constant()<class_Theme_method_clear_constant>` to remove the property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1103
+msgid "|void| **set_font**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, font\\: :ref:`Font<class_Font>`\\ ) :ref:`🔗<class_Theme_method_set_font>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1105
+msgid "Creates or changes the value of the :ref:`Font<class_Font>` property defined by ``name`` and ``theme_type``. Use :ref:`clear_font()<class_Theme_method_clear_font>` to remove the property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1115
+msgid "|void| **set_font_size**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, font_size\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Theme_method_set_font_size>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1117
+msgid "Creates or changes the value of the font size property defined by ``name`` and ``theme_type``. Use :ref:`clear_font_size()<class_Theme_method_clear_font_size>` to remove the property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1127
+msgid "|void| **set_icon**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ ) :ref:`🔗<class_Theme_method_set_icon>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1129
+msgid "Creates or changes the value of the icon property defined by ``name`` and ``theme_type``. Use :ref:`clear_icon()<class_Theme_method_clear_icon>` to remove the property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1139
+msgid "|void| **set_stylebox**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, texture\\: :ref:`StyleBox<class_StyleBox>`\\ ) :ref:`🔗<class_Theme_method_set_stylebox>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1141
+msgid "Creates or changes the value of the :ref:`StyleBox<class_StyleBox>` property defined by ``name`` and ``theme_type``. Use :ref:`clear_stylebox()<class_Theme_method_clear_stylebox>` to remove the property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1151
+msgid "|void| **set_theme_item**\\ (\\ data_type\\: :ref:`DataType<enum_Theme_DataType>`, name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Theme_method_set_theme_item>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1153
+msgid "Creates or changes the value of the theme property of ``data_type`` defined by ``name`` and ``theme_type``. Use :ref:`clear_theme_item()<class_Theme_method_clear_theme_item>` to remove the property."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1155
+msgid "Fails if the ``value`` type is not accepted by ``data_type``."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1167
+msgid "|void| **set_type_variation**\\ (\\ theme_type\\: :ref:`StringName<class_StringName>`, base_type\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Theme_method_set_type_variation>`"
+msgstr ""
+
+#: ../../classes/class_theme.rst:1169
+msgid "Marks ``theme_type`` as a variation of ``base_type``."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1171
+msgid "This adds ``theme_type`` as a suggested option for :ref:`Control.theme_type_variation<class_Control_property_theme_type_variation>` on a :ref:`Control<class_Control>` that is of the ``base_type`` class."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1173
+msgid "Variations can also be nested, i.e. ``base_type`` can be another variation. If a chain of variations ends with a ``base_type`` matching the class of the :ref:`Control<class_Control>`, the whole chain is going to be suggested as options."
+msgstr ""
+
+#: ../../classes/class_theme.rst:1175
+msgid "\\ **Note:** Suggestions only show up if this theme resource is set as the project default theme. See :ref:`ProjectSettings.gui/theme/custom<class_ProjectSettings_property_gui/theme/custom>`."
+msgstr ""

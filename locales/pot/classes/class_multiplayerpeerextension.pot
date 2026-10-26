@@ -1,0 +1,369 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_multiplayerpeerextension.rst:-1
+msgid "network"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:14
+msgid "MultiplayerPeerExtension"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:16
+msgid "**Inherits:** :ref:`MultiplayerPeer<class_MultiplayerPeer>` **<** :ref:`PacketPeer<class_PacketPeer>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:18
+msgid "Class that can be inherited to implement custom multiplayer API networking layers via GDExtension."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:23
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:25
+msgid "This class is designed to be inherited from a GDExtension plugin to implement custom networking layers for the multiplayer API (such as WebRTC). All the methods below **must** be implemented to have a working custom multiplayer implementation. See also :ref:`MultiplayerAPI<class_MultiplayerAPI>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:30
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:36
+#: ../../classes/class_multiplayerpeerextension.rst:38
+#: ../../classes/class_multiplayerpeerextension.rst:68
+#: ../../classes/class_multiplayerpeerextension.rst:74
+#: ../../classes/class_multiplayerpeerextension.rst:76
+#: ../../classes/class_multiplayerpeerextension.rst:78
+#: ../../classes/class_multiplayerpeerextension.rst:80
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:36
+msgid ":ref:`_close<class_MultiplayerPeerExtension_private_method__close>`\\ (\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:38
+msgid ":ref:`_disconnect_peer<class_MultiplayerPeerExtension_private_method__disconnect_peer>`\\ (\\ peer\\: :ref:`int<class_int>`, force\\: :ref:`bool<class_bool>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:40
+#: ../../classes/class_multiplayerpeerextension.rst:44
+#: ../../classes/class_multiplayerpeerextension.rst:48
+#: ../../classes/class_multiplayerpeerextension.rst:52
+#: ../../classes/class_multiplayerpeerextension.rst:56
+#: ../../classes/class_multiplayerpeerextension.rst:60
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:40
+msgid ":ref:`_get_available_packet_count<class_MultiplayerPeerExtension_private_method__get_available_packet_count>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:42
+msgid ":ref:`ConnectionStatus<enum_MultiplayerPeer_ConnectionStatus>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:42
+msgid ":ref:`_get_connection_status<class_MultiplayerPeerExtension_private_method__get_connection_status>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:44
+msgid ":ref:`_get_max_packet_size<class_MultiplayerPeerExtension_private_method__get_max_packet_size>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:46
+#: ../../classes/class_multiplayerpeerextension.rst:70
+#: ../../classes/class_multiplayerpeerextension.rst:72
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:46
+msgid ":ref:`_get_packet<class_MultiplayerPeerExtension_private_method__get_packet>`\\ (\\ r_buffer\\: ``const uint8_t **``, r_buffer_size\\: ``int32_t*``\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:48
+msgid ":ref:`_get_packet_channel<class_MultiplayerPeerExtension_private_method__get_packet_channel>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:50
+#: ../../classes/class_multiplayerpeerextension.rst:58
+msgid ":ref:`TransferMode<enum_MultiplayerPeer_TransferMode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:50
+msgid ":ref:`_get_packet_mode<class_MultiplayerPeerExtension_private_method__get_packet_mode>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:52
+msgid ":ref:`_get_packet_peer<class_MultiplayerPeerExtension_private_method__get_packet_peer>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:54
+msgid ":ref:`PackedByteArray<class_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:54
+msgid ":ref:`_get_packet_script<class_MultiplayerPeerExtension_private_method__get_packet_script>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:56
+msgid ":ref:`_get_transfer_channel<class_MultiplayerPeerExtension_private_method__get_transfer_channel>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:58
+msgid ":ref:`_get_transfer_mode<class_MultiplayerPeerExtension_private_method__get_transfer_mode>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:60
+msgid ":ref:`_get_unique_id<class_MultiplayerPeerExtension_private_method__get_unique_id>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:62
+#: ../../classes/class_multiplayerpeerextension.rst:64
+#: ../../classes/class_multiplayerpeerextension.rst:66
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:62
+msgid ":ref:`_is_refusing_new_connections<class_MultiplayerPeerExtension_private_method__is_refusing_new_connections>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:64
+msgid ":ref:`_is_server<class_MultiplayerPeerExtension_private_method__is_server>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:66
+msgid ":ref:`_is_server_relay_supported<class_MultiplayerPeerExtension_private_method__is_server_relay_supported>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:68
+msgid ":ref:`_poll<class_MultiplayerPeerExtension_private_method__poll>`\\ (\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:70
+msgid ":ref:`_put_packet<class_MultiplayerPeerExtension_private_method__put_packet>`\\ (\\ buffer\\: ``const uint8_t*``, buffer_size\\: :ref:`int<class_int>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:72
+msgid ":ref:`_put_packet_script<class_MultiplayerPeerExtension_private_method__put_packet_script>`\\ (\\ buffer\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:74
+msgid ":ref:`_set_refuse_new_connections<class_MultiplayerPeerExtension_private_method__set_refuse_new_connections>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:76
+msgid ":ref:`_set_target_peer<class_MultiplayerPeerExtension_private_method__set_target_peer>`\\ (\\ peer\\: :ref:`int<class_int>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:78
+msgid ":ref:`_set_transfer_channel<class_MultiplayerPeerExtension_private_method__set_transfer_channel>`\\ (\\ channel\\: :ref:`int<class_int>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:80
+msgid ":ref:`_set_transfer_mode<class_MultiplayerPeerExtension_private_method__set_transfer_mode>`\\ (\\ mode\\: :ref:`TransferMode<enum_MultiplayerPeer_TransferMode>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:90
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:96
+msgid "|void| **_close**\\ (\\ ) |virtual| |required| :ref:`🔗<class_MultiplayerPeerExtension_private_method__close>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:98
+msgid "Called when the multiplayer peer should be immediately closed (see :ref:`MultiplayerPeer.close()<class_MultiplayerPeer_method_close>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:108
+msgid "|void| **_disconnect_peer**\\ (\\ peer\\: :ref:`int<class_int>`, force\\: :ref:`bool<class_bool>`\\ ) |virtual| |required| :ref:`🔗<class_MultiplayerPeerExtension_private_method__disconnect_peer>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:110
+msgid "Called when the connected ``peer`` should be forcibly disconnected (see :ref:`MultiplayerPeer.disconnect_peer()<class_MultiplayerPeer_method_disconnect_peer>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:120
+msgid ":ref:`int<class_int>` **_get_available_packet_count**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__get_available_packet_count>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:122
+msgid "Called when the available packet count is internally requested by the :ref:`MultiplayerAPI<class_MultiplayerAPI>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:132
+msgid ":ref:`ConnectionStatus<enum_MultiplayerPeer_ConnectionStatus>` **_get_connection_status**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__get_connection_status>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:134
+msgid "Called when the connection status is requested on the :ref:`MultiplayerPeer<class_MultiplayerPeer>` (see :ref:`MultiplayerPeer.get_connection_status()<class_MultiplayerPeer_method_get_connection_status>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:144
+msgid ":ref:`int<class_int>` **_get_max_packet_size**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__get_max_packet_size>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:146
+msgid "Called when the maximum allowed packet size (in bytes) is requested by the :ref:`MultiplayerAPI<class_MultiplayerAPI>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:156
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **_get_packet**\\ (\\ r_buffer\\: ``const uint8_t **``, r_buffer_size\\: ``int32_t*``\\ ) |virtual| :ref:`🔗<class_MultiplayerPeerExtension_private_method__get_packet>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:158
+msgid "Called when a packet needs to be received by the :ref:`MultiplayerAPI<class_MultiplayerAPI>`, with ``r_buffer_size`` being the size of the binary ``r_buffer`` in bytes."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:168
+msgid ":ref:`int<class_int>` **_get_packet_channel**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__get_packet_channel>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:170
+msgid "Called to get the channel over which the next available packet was received. See :ref:`MultiplayerPeer.get_packet_channel()<class_MultiplayerPeer_method_get_packet_channel>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:180
+msgid ":ref:`TransferMode<enum_MultiplayerPeer_TransferMode>` **_get_packet_mode**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__get_packet_mode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:182
+msgid "Called to get the transfer mode the remote peer used to send the next available packet. See :ref:`MultiplayerPeer.get_packet_mode()<class_MultiplayerPeer_method_get_packet_mode>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:192
+msgid ":ref:`int<class_int>` **_get_packet_peer**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__get_packet_peer>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:194
+msgid "Called when the ID of the :ref:`MultiplayerPeer<class_MultiplayerPeer>` who sent the most recent packet is requested (see :ref:`MultiplayerPeer.get_packet_peer()<class_MultiplayerPeer_method_get_packet_peer>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:204
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **_get_packet_script**\\ (\\ ) |virtual| :ref:`🔗<class_MultiplayerPeerExtension_private_method__get_packet_script>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:206
+msgid "Called when a packet needs to be received by the :ref:`MultiplayerAPI<class_MultiplayerAPI>`, if :ref:`_get_packet()<class_MultiplayerPeerExtension_private_method__get_packet>` isn't implemented. Use this when extending this class via GDScript."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:216
+msgid ":ref:`int<class_int>` **_get_transfer_channel**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__get_transfer_channel>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:218
+msgid "Called when the transfer channel to use is read on this :ref:`MultiplayerPeer<class_MultiplayerPeer>` (see :ref:`MultiplayerPeer.transfer_channel<class_MultiplayerPeer_property_transfer_channel>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:228
+msgid ":ref:`TransferMode<enum_MultiplayerPeer_TransferMode>` **_get_transfer_mode**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__get_transfer_mode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:230
+msgid "Called when the transfer mode to use is read on this :ref:`MultiplayerPeer<class_MultiplayerPeer>` (see :ref:`MultiplayerPeer.transfer_mode<class_MultiplayerPeer_property_transfer_mode>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:240
+msgid ":ref:`int<class_int>` **_get_unique_id**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__get_unique_id>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:242
+msgid "Called when the unique ID of this :ref:`MultiplayerPeer<class_MultiplayerPeer>` is requested (see :ref:`MultiplayerPeer.get_unique_id()<class_MultiplayerPeer_method_get_unique_id>`). The value must be between ``1`` and ``2147483647``."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:252
+msgid ":ref:`bool<class_bool>` **_is_refusing_new_connections**\\ (\\ ) |virtual| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__is_refusing_new_connections>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:254
+msgid "Called when the \"refuse new connections\" status is requested on this :ref:`MultiplayerPeer<class_MultiplayerPeer>` (see :ref:`MultiplayerPeer.refuse_new_connections<class_MultiplayerPeer_property_refuse_new_connections>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:264
+msgid ":ref:`bool<class_bool>` **_is_server**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__is_server>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:266
+msgid "Called when the \"is server\" status is requested on the :ref:`MultiplayerAPI<class_MultiplayerAPI>`. See :ref:`MultiplayerAPI.is_server()<class_MultiplayerAPI_method_is_server>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:276
+msgid ":ref:`bool<class_bool>` **_is_server_relay_supported**\\ (\\ ) |virtual| |const| :ref:`🔗<class_MultiplayerPeerExtension_private_method__is_server_relay_supported>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:278
+msgid "Called to check if the server can act as a relay in the current configuration. See :ref:`MultiplayerPeer.is_server_relay_supported()<class_MultiplayerPeer_method_is_server_relay_supported>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:288
+msgid "|void| **_poll**\\ (\\ ) |virtual| |required| :ref:`🔗<class_MultiplayerPeerExtension_private_method__poll>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:290
+msgid "Called when the :ref:`MultiplayerAPI<class_MultiplayerAPI>` is polled. See :ref:`MultiplayerAPI.poll()<class_MultiplayerAPI_method_poll>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:300
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **_put_packet**\\ (\\ buffer\\: ``const uint8_t*``, buffer_size\\: :ref:`int<class_int>`\\ ) |virtual| :ref:`🔗<class_MultiplayerPeerExtension_private_method__put_packet>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:302
+msgid "Called when a packet needs to be sent by the :ref:`MultiplayerAPI<class_MultiplayerAPI>`, with ``buffer_size`` being the size of the binary ``buffer`` in bytes."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:312
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **_put_packet_script**\\ (\\ buffer\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) |virtual| :ref:`🔗<class_MultiplayerPeerExtension_private_method__put_packet_script>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:314
+msgid "Called when a packet needs to be sent by the :ref:`MultiplayerAPI<class_MultiplayerAPI>`, if :ref:`_put_packet()<class_MultiplayerPeerExtension_private_method__put_packet>` isn't implemented. Use this when extending this class via GDScript."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:324
+msgid "|void| **_set_refuse_new_connections**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) |virtual| :ref:`🔗<class_MultiplayerPeerExtension_private_method__set_refuse_new_connections>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:326
+msgid "Called when the \"refuse new connections\" status is set on this :ref:`MultiplayerPeer<class_MultiplayerPeer>` (see :ref:`MultiplayerPeer.refuse_new_connections<class_MultiplayerPeer_property_refuse_new_connections>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:336
+msgid "|void| **_set_target_peer**\\ (\\ peer\\: :ref:`int<class_int>`\\ ) |virtual| |required| :ref:`🔗<class_MultiplayerPeerExtension_private_method__set_target_peer>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:338
+msgid "Called when the target peer to use is set for this :ref:`MultiplayerPeer<class_MultiplayerPeer>` (see :ref:`MultiplayerPeer.set_target_peer()<class_MultiplayerPeer_method_set_target_peer>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:348
+msgid "|void| **_set_transfer_channel**\\ (\\ channel\\: :ref:`int<class_int>`\\ ) |virtual| |required| :ref:`🔗<class_MultiplayerPeerExtension_private_method__set_transfer_channel>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:350
+msgid "Called when the channel to use is set for this :ref:`MultiplayerPeer<class_MultiplayerPeer>` (see :ref:`MultiplayerPeer.transfer_channel<class_MultiplayerPeer_property_transfer_channel>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:360
+msgid "|void| **_set_transfer_mode**\\ (\\ mode\\: :ref:`TransferMode<enum_MultiplayerPeer_TransferMode>`\\ ) |virtual| |required| :ref:`🔗<class_MultiplayerPeerExtension_private_method__set_transfer_mode>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerpeerextension.rst:362
+msgid "Called when the transfer mode is set on this :ref:`MultiplayerPeer<class_MultiplayerPeer>` (see :ref:`MultiplayerPeer.transfer_mode<class_MultiplayerPeer_property_transfer_mode>`)."
+msgstr ""

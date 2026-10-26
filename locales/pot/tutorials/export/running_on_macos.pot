@@ -1,0 +1,175 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/export/running_on_macos.rst:4
+msgid "Running Godot apps on macOS"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:8
+msgid "This page covers running Godot projects on macOS. If you haven't exported your project yet, read :ref:`doc_exporting_for_macos` first."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:11
+msgid "By default, macOS will run only applications that are signed and notarized."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:15
+msgid "When running an app from the Downloads folder or when still in quarantine, Gatekeeper will perform *path randomization* as a security measure. This breaks access to relative paths from the app, which the app relies upon to work. To resolve this issue, move the app to the ``/Applications`` folder."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:20
+msgid "In general, macOS apps should avoid relying on relative paths from the application folder."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:23
+msgid "Depending on the way a macOS app is signed and distributed, the following scenarios are possible:"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:26
+msgid "App is signed, notarized and distributed via App Store"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:30
+msgid "App developers need to join the Apple Developer Program, and configure signing and notarization options during export, then upload the app to the App Store."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:32
+msgid "The app should run out of the box, without extra user interaction required."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:35
+msgid "App is signed, notarized and distributed outside App Store"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:39
+msgid "App developers need to join the Apple Developer Program, and configure signing and notarization options during export, then distribute the app as \".DMG\" or \".ZIP\" archive."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:41
+#: ../../tutorials/export/running_on_macos.rst:62
+#: ../../tutorials/export/running_on_macos.rst:98
+#: ../../tutorials/export/running_on_macos.rst:119
+msgid "When you run the app for the first time, the following dialog is displayed:"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:45
+msgid "Click ``Open`` to start the app."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:47
+msgid "If you see the following warning dialog, your Mac is set up to allow apps only from the App Store."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:51
+msgid "To allow third-party apps, open ``System Preferences``, click ``Security & Privacy``, then click ``General``, unlock settings, and select ``App Store and identified developers``."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:56
+msgid "App is signed (including ad-hoc signatures) but not notarized"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:60
+msgid "App developer used self-signed certificate or ad-hoc signing (default Godot behavior for exported project)."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:66
+msgid "To run this app, you can temporarily override Gatekeeper:"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:68
+msgid "Either open ``System Preferences``, click ``Security & Privacy``, then click ``General``, and click ``Open Anyway``."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:72
+msgid "Or, right-click (Control-click) on the app icon in the Finder window and select ``Open`` from the menu."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:76
+msgid "Then click ``Open`` in the confirmation dialog."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:80
+msgid "Enter your password if you're prompted."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:82
+msgid "Another option is to disable Gatekeeper entirely. Note that this does decrease the security of your computer by allowing you to run any software you want. To do this, run ``sudo spctl --master-disable`` in the Terminal, enter your password, and then the **Anywhere** option will be available:"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:89
+msgid "Note that Gatekeeper will re-enable itself when macOS updates."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:92
+msgid "App is not signed, executable is linker-signed"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:96
+msgid "App is built using official export templates, but it is not signed."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:102
+msgid "To run this app, you should remove the quarantine extended file attribute manually:"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:104
+#: ../../tutorials/export/running_on_macos.rst:127
+msgid "Open ``Terminal.app`` (press :kbd:`Cmd + Space` and enter ``Terminal``)."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:106
+#: ../../tutorials/export/running_on_macos.rst:129
+msgid "Navigate to the folder containing the target application."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:108
+#: ../../tutorials/export/running_on_macos.rst:131
+msgid "Use the ``cd path_to_the_app_folder`` command, e.g. ``cd ~/Downloads/`` if it's in the ``Downloads`` folder."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:110
+msgid "Run the command ``xattr -dr com.apple.quarantine \"Unsigned Game.app\"`` (including quotation marks and ``.app`` extension)."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:113
+msgid "Neither app nor executable is signed (relevant for Apple Silicon Macs only)"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:117
+msgid "App is built using custom export templates, compiled using OSXCross, and it is not signed at all."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:123
+msgid "To run this app, you can ad-hoc sign it yourself:"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:125
+msgid "Install ``Xcode`` for the App Store, start it and confirm command line tools installation."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:133
+msgid "Run the following commands:"
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:135
+msgid "``xattr -dr com.apple.quarantine \"Unsigned Game.app\"`` (including quotation marks and \".app\" extension)."
+msgstr ""
+
+#: ../../tutorials/export/running_on_macos.rst:137
+msgid "``codesign -s - --force --deep \"Unsigned Game.app\"`` (including quotation marks and \".app\" extension)."
+msgstr ""

@@ -1,0 +1,2781 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_richtextlabel.rst:11
+msgid "RichTextLabel"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:13
+msgid "**Inherits:** :ref:`Control<class_Control>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:15
+msgid "A control for displaying text that can contain different font styles, images, and basic formatting."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:22
+msgid "A control for displaying text that can contain custom fonts, images, and basic formatting. **RichTextLabel** manages these as an internal tag stack. It also adapts itself to given width/heights."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:24
+msgid "\\ **Note:** :ref:`newline()<class_RichTextLabel_method_newline>`, :ref:`push_paragraph()<class_RichTextLabel_method_push_paragraph>`, ``\"\\n\"``, ``\"\\r\\n\"``, ``p`` tag, and alignment tags start a new paragraph. Each paragraph is processed independently, in its own BiDi context. If you want to force line wrapping within paragraph, any other line breaking character can be used, for example, Form Feed (U+000C), Next Line (U+0085), Line Separator (U+2028)."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:26
+msgid "\\ **Note:** Assignments to :ref:`text<class_RichTextLabel_property_text>` clear the tag stack and reconstruct it from the property's contents. Any edits made to :ref:`text<class_RichTextLabel_property_text>` will erase previous edits made from other manual sources such as :ref:`append_text()<class_RichTextLabel_method_append_text>` and the ``push_*`` / :ref:`pop()<class_RichTextLabel_method_pop>` methods."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:28
+msgid "\\ **Note:** RichTextLabel doesn't support entangled BBCode tags. For example, instead of using ``[b]bold[i]bold italic[/b]italic[/i]``, use ``[b]bold[i]bold italic[/i][/b][i]italic[/i]``."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:30
+msgid "\\ **Note:** ``push_*/pop_*`` functions won't affect BBCode."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:32
+msgid "\\ **Note:** While :ref:`bbcode_enabled<class_RichTextLabel_property_bbcode_enabled>` is enabled, alignment tags such as ``[center]`` will take priority over the :ref:`horizontal_alignment<class_RichTextLabel_property_horizontal_alignment>` setting which determines the default text alignment."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:37
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:39
+msgid ":doc:`BBCode in RichTextLabel <../tutorials/ui/bbcode_in_richtextlabel>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:41
+msgid "`Rich Text Label with BBCode Demo <https://godotengine.org/asset-library/asset/2774>`__"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:43
+msgid "`Operating System Testing Demo <https://godotengine.org/asset-library/asset/2789>`__"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:48
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:54
+msgid ":ref:`AutowrapMode<enum_TextServer_AutowrapMode>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:54
+msgid ":ref:`autowrap_mode<class_RichTextLabel_property_autowrap_mode>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:54
+#: ../../classes/class_richtextlabel.rst:324
+#: ../../classes/class_richtextlabel.rst:326
+#: ../../classes/class_richtextlabel.rst:328
+#: ../../classes/class_richtextlabel.rst:330
+msgid "``3``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:56
+msgid "|bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\]"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:56
+msgid ":ref:`autowrap_trim_flags<class_RichTextLabel_property_autowrap_trim_flags>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:56
+msgid "``192``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:58
+#: ../../classes/class_richtextlabel.rst:60
+#: ../../classes/class_richtextlabel.rst:62
+#: ../../classes/class_richtextlabel.rst:66
+#: ../../classes/class_richtextlabel.rst:68
+#: ../../classes/class_richtextlabel.rst:70
+#: ../../classes/class_richtextlabel.rst:74
+#: ../../classes/class_richtextlabel.rst:82
+#: ../../classes/class_richtextlabel.rst:86
+#: ../../classes/class_richtextlabel.rst:88
+#: ../../classes/class_richtextlabel.rst:90
+#: ../../classes/class_richtextlabel.rst:92
+#: ../../classes/class_richtextlabel.rst:94
+#: ../../classes/class_richtextlabel.rst:108
+#: ../../classes/class_richtextlabel.rst:186
+#: ../../classes/class_richtextlabel.rst:188
+#: ../../classes/class_richtextlabel.rst:190
+#: ../../classes/class_richtextlabel.rst:192
+#: ../../classes/class_richtextlabel.rst:260
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:58
+msgid ":ref:`bbcode_enabled<class_RichTextLabel_property_bbcode_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:58
+#: ../../classes/class_richtextlabel.rst:62
+#: ../../classes/class_richtextlabel.rst:70
+#: ../../classes/class_richtextlabel.rst:88
+#: ../../classes/class_richtextlabel.rst:90
+#: ../../classes/class_richtextlabel.rst:92
+#: ../../classes/class_richtextlabel.rst:108
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:60
+msgid "clip_contents"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:60
+msgid "``true`` (overrides :ref:`Control<class_Control_property_clip_contents>`)"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:62
+msgid ":ref:`context_menu_enabled<class_RichTextLabel_property_context_menu_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:64
+#: ../../classes/class_richtextlabel.rst:98
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:64
+msgid ":ref:`custom_effects<class_RichTextLabel_property_custom_effects>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:64
+#: ../../classes/class_richtextlabel.rst:98
+msgid "``[]``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:66
+msgid ":ref:`deselect_on_focus_loss_enabled<class_RichTextLabel_property_deselect_on_focus_loss_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:66
+#: ../../classes/class_richtextlabel.rst:68
+#: ../../classes/class_richtextlabel.rst:74
+#: ../../classes/class_richtextlabel.rst:82
+#: ../../classes/class_richtextlabel.rst:86
+#: ../../classes/class_richtextlabel.rst:94
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:68
+msgid ":ref:`drag_and_drop_selection_enabled<class_RichTextLabel_property_drag_and_drop_selection_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:70
+msgid ":ref:`fit_content<class_RichTextLabel_property_fit_content>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:72
+msgid ":ref:`FocusMode<enum_Control_FocusMode>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:72
+msgid "focus_mode"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:72
+msgid "``3`` (overrides :ref:`Control<class_Control_property_focus_mode>`)"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:74
+msgid ":ref:`hint_underlined<class_RichTextLabel_property_hint_underlined>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:76
+msgid ":ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:76
+msgid ":ref:`horizontal_alignment<class_RichTextLabel_property_horizontal_alignment>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:76
+#: ../../classes/class_richtextlabel.rst:96
+#: ../../classes/class_richtextlabel.rst:106
+#: ../../classes/class_richtextlabel.rst:110
+#: ../../classes/class_richtextlabel.rst:114
+#: ../../classes/class_richtextlabel.rst:310
+#: ../../classes/class_richtextlabel.rst:312
+#: ../../classes/class_richtextlabel.rst:314
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:78
+msgid "|bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\]"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:78
+msgid ":ref:`justification_flags<class_RichTextLabel_property_justification_flags>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:78
+msgid "``163``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:80
+#: ../../classes/class_richtextlabel.rst:104
+#: ../../classes/class_richtextlabel.rst:164
+#: ../../classes/class_richtextlabel.rst:166
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:80
+msgid ":ref:`language<class_RichTextLabel_property_language>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:80
+#: ../../classes/class_richtextlabel.rst:104
+msgid "``\"\"``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:82
+msgid ":ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:84
+#: ../../classes/class_richtextlabel.rst:100
+#: ../../classes/class_richtextlabel.rst:112
+#: ../../classes/class_richtextlabel.rst:140
+#: ../../classes/class_richtextlabel.rst:142
+#: ../../classes/class_richtextlabel.rst:144
+#: ../../classes/class_richtextlabel.rst:146
+#: ../../classes/class_richtextlabel.rst:148
+#: ../../classes/class_richtextlabel.rst:150
+#: ../../classes/class_richtextlabel.rst:156
+#: ../../classes/class_richtextlabel.rst:160
+#: ../../classes/class_richtextlabel.rst:168
+#: ../../classes/class_richtextlabel.rst:172
+#: ../../classes/class_richtextlabel.rst:174
+#: ../../classes/class_richtextlabel.rst:180
+#: ../../classes/class_richtextlabel.rst:182
+#: ../../classes/class_richtextlabel.rst:310
+#: ../../classes/class_richtextlabel.rst:312
+#: ../../classes/class_richtextlabel.rst:314
+#: ../../classes/class_richtextlabel.rst:316
+#: ../../classes/class_richtextlabel.rst:318
+#: ../../classes/class_richtextlabel.rst:320
+#: ../../classes/class_richtextlabel.rst:322
+#: ../../classes/class_richtextlabel.rst:324
+#: ../../classes/class_richtextlabel.rst:326
+#: ../../classes/class_richtextlabel.rst:328
+#: ../../classes/class_richtextlabel.rst:330
+#: ../../classes/class_richtextlabel.rst:332
+#: ../../classes/class_richtextlabel.rst:344
+#: ../../classes/class_richtextlabel.rst:346
+#: ../../classes/class_richtextlabel.rst:348
+#: ../../classes/class_richtextlabel.rst:350
+#: ../../classes/class_richtextlabel.rst:352
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:84
+msgid ":ref:`progress_bar_delay<class_RichTextLabel_property_progress_bar_delay>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:84
+msgid "``1000``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:86
+msgid ":ref:`scroll_active<class_RichTextLabel_property_scroll_active>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:88
+msgid ":ref:`scroll_following<class_RichTextLabel_property_scroll_following>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:90
+msgid ":ref:`scroll_following_visible_characters<class_RichTextLabel_property_scroll_following_visible_characters>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:92
+msgid ":ref:`selection_enabled<class_RichTextLabel_property_selection_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:94
+msgid ":ref:`shortcut_keys_enabled<class_RichTextLabel_property_shortcut_keys_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:96
+msgid ":ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:96
+msgid ":ref:`structured_text_bidi_override<class_RichTextLabel_property_structured_text_bidi_override>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:98
+msgid ":ref:`structured_text_bidi_override_options<class_RichTextLabel_property_structured_text_bidi_override_options>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:100
+msgid ":ref:`tab_size<class_RichTextLabel_property_tab_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:100
+msgid "``4``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:102
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:102
+msgid ":ref:`tab_stops<class_RichTextLabel_property_tab_stops>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:102
+msgid "``PackedFloat32Array()``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:104
+msgid ":ref:`text<class_RichTextLabel_property_text>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:106
+msgid ":ref:`TextDirection<enum_Control_TextDirection>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:106
+msgid ":ref:`text_direction<class_RichTextLabel_property_text_direction>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:108
+msgid ":ref:`threaded<class_RichTextLabel_property_threaded>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:110
+msgid ":ref:`VerticalAlignment<enum_@GlobalScope_VerticalAlignment>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:110
+msgid ":ref:`vertical_alignment<class_RichTextLabel_property_vertical_alignment>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:112
+msgid ":ref:`visible_characters<class_RichTextLabel_property_visible_characters>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:112
+msgid "``-1``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:114
+msgid ":ref:`VisibleCharactersBehavior<enum_TextServer_VisibleCharactersBehavior>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:114
+msgid ":ref:`visible_characters_behavior<class_RichTextLabel_property_visible_characters_behavior>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:116
+#: ../../classes/class_richtextlabel.rst:152
+#: ../../classes/class_richtextlabel.rst:162
+#: ../../classes/class_richtextlabel.rst:170
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:116
+msgid ":ref:`visible_ratio<class_RichTextLabel_property_visible_ratio>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:116
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:122
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:128
+#: ../../classes/class_richtextlabel.rst:130
+#: ../../classes/class_richtextlabel.rst:132
+#: ../../classes/class_richtextlabel.rst:134
+#: ../../classes/class_richtextlabel.rst:136
+#: ../../classes/class_richtextlabel.rst:138
+#: ../../classes/class_richtextlabel.rst:184
+#: ../../classes/class_richtextlabel.rst:194
+#: ../../classes/class_richtextlabel.rst:196
+#: ../../classes/class_richtextlabel.rst:198
+#: ../../classes/class_richtextlabel.rst:202
+#: ../../classes/class_richtextlabel.rst:204
+#: ../../classes/class_richtextlabel.rst:206
+#: ../../classes/class_richtextlabel.rst:208
+#: ../../classes/class_richtextlabel.rst:210
+#: ../../classes/class_richtextlabel.rst:212
+#: ../../classes/class_richtextlabel.rst:214
+#: ../../classes/class_richtextlabel.rst:216
+#: ../../classes/class_richtextlabel.rst:218
+#: ../../classes/class_richtextlabel.rst:220
+#: ../../classes/class_richtextlabel.rst:222
+#: ../../classes/class_richtextlabel.rst:224
+#: ../../classes/class_richtextlabel.rst:226
+#: ../../classes/class_richtextlabel.rst:228
+#: ../../classes/class_richtextlabel.rst:230
+#: ../../classes/class_richtextlabel.rst:232
+#: ../../classes/class_richtextlabel.rst:234
+#: ../../classes/class_richtextlabel.rst:236
+#: ../../classes/class_richtextlabel.rst:238
+#: ../../classes/class_richtextlabel.rst:240
+#: ../../classes/class_richtextlabel.rst:242
+#: ../../classes/class_richtextlabel.rst:244
+#: ../../classes/class_richtextlabel.rst:246
+#: ../../classes/class_richtextlabel.rst:248
+#: ../../classes/class_richtextlabel.rst:250
+#: ../../classes/class_richtextlabel.rst:252
+#: ../../classes/class_richtextlabel.rst:254
+#: ../../classes/class_richtextlabel.rst:256
+#: ../../classes/class_richtextlabel.rst:258
+#: ../../classes/class_richtextlabel.rst:262
+#: ../../classes/class_richtextlabel.rst:264
+#: ../../classes/class_richtextlabel.rst:266
+#: ../../classes/class_richtextlabel.rst:268
+#: ../../classes/class_richtextlabel.rst:270
+#: ../../classes/class_richtextlabel.rst:272
+#: ../../classes/class_richtextlabel.rst:274
+#: ../../classes/class_richtextlabel.rst:276
+#: ../../classes/class_richtextlabel.rst:278
+#: ../../classes/class_richtextlabel.rst:280
+#: ../../classes/class_richtextlabel.rst:282
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:128
+msgid ":ref:`add_hr<class_RichTextLabel_method_add_hr>`\\ (\\ width\\: :ref:`int<class_int>` = 90, height\\: :ref:`int<class_int>` = 2, color\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 1, width_in_percent\\: :ref:`bool<class_bool>` = true, height_in_percent\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:130
+msgid ":ref:`add_image<class_RichTextLabel_method_add_image>`\\ (\\ image\\: :ref:`Texture2D<class_Texture2D>`, width\\: :ref:`float<class_float>` = 0, height\\: :ref:`float<class_float>` = 0, color\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), inline_align\\: :ref:`InlineAlignment<enum_@GlobalScope_InlineAlignment>` = 5, region\\: :ref:`Rect2<class_Rect2>` = Rect2(0, 0, 0, 0), key\\: :ref:`Variant<class_Variant>` = null, pad\\: :ref:`bool<class_bool>` = false, tooltip\\: :ref:`String<class_String>` = \"\", width_unit\\: :ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` = 0, height_unit\\: :ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` = 0, alt_text\\: :ref:`String<class_String>` = \"\"\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:132
+msgid ":ref:`add_text<class_RichTextLabel_method_add_text>`\\ (\\ text\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:134
+msgid ":ref:`append_text<class_RichTextLabel_method_append_text>`\\ (\\ bbcode\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:136
+msgid ":ref:`clear<class_RichTextLabel_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:138
+msgid ":ref:`deselect<class_RichTextLabel_method_deselect>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:140
+msgid ":ref:`get_character_line<class_RichTextLabel_method_get_character_line>`\\ (\\ character\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:142
+msgid ":ref:`get_character_paragraph<class_RichTextLabel_method_get_character_paragraph>`\\ (\\ character\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:144
+msgid ":ref:`get_content_height<class_RichTextLabel_method_get_content_height>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:146
+msgid ":ref:`get_content_width<class_RichTextLabel_method_get_content_width>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:148
+msgid ":ref:`get_line_count<class_RichTextLabel_method_get_line_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:150
+msgid ":ref:`get_line_height<class_RichTextLabel_method_get_line_height>`\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:152
+msgid ":ref:`get_line_offset<class_RichTextLabel_method_get_line_offset>`\\ (\\ line\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:154
+msgid ":ref:`Vector2i<class_Vector2i>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:154
+msgid ":ref:`get_line_range<class_RichTextLabel_method_get_line_range>`\\ (\\ line\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:156
+msgid ":ref:`get_line_width<class_RichTextLabel_method_get_line_width>`\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:158
+msgid ":ref:`PopupMenu<class_PopupMenu>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:158
+msgid ":ref:`get_menu<class_RichTextLabel_method_get_menu>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:160
+msgid ":ref:`get_paragraph_count<class_RichTextLabel_method_get_paragraph_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:162
+msgid ":ref:`get_paragraph_offset<class_RichTextLabel_method_get_paragraph_offset>`\\ (\\ paragraph\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:164
+msgid ":ref:`get_parsed_text<class_RichTextLabel_method_get_parsed_text>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:166
+msgid ":ref:`get_selected_text<class_RichTextLabel_method_get_selected_text>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:168
+msgid ":ref:`get_selection_from<class_RichTextLabel_method_get_selection_from>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:170
+msgid ":ref:`get_selection_line_offset<class_RichTextLabel_method_get_selection_line_offset>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:172
+msgid ":ref:`get_selection_to<class_RichTextLabel_method_get_selection_to>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:174
+msgid ":ref:`get_total_character_count<class_RichTextLabel_method_get_total_character_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:176
+msgid ":ref:`VScrollBar<class_VScrollBar>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:176
+msgid ":ref:`get_v_scroll_bar<class_RichTextLabel_method_get_v_scroll_bar>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:178
+msgid ":ref:`Rect2i<class_Rect2i>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:178
+msgid ":ref:`get_visible_content_rect<class_RichTextLabel_method_get_visible_content_rect>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:180
+msgid ":ref:`get_visible_line_count<class_RichTextLabel_method_get_visible_line_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:182
+msgid ":ref:`get_visible_paragraph_count<class_RichTextLabel_method_get_visible_paragraph_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:184
+msgid ":ref:`install_effect<class_RichTextLabel_method_install_effect>`\\ (\\ effect\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:186
+msgid ":ref:`invalidate_paragraph<class_RichTextLabel_method_invalidate_paragraph>`\\ (\\ paragraph\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:188
+msgid ":ref:`is_finished<class_RichTextLabel_method_is_finished>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:190
+msgid ":ref:`is_menu_visible<class_RichTextLabel_method_is_menu_visible>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:192
+msgid ":ref:`is_ready<class_RichTextLabel_method_is_ready>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:194
+msgid ":ref:`menu_option<class_RichTextLabel_method_menu_option>`\\ (\\ option\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:196
+msgid ":ref:`newline<class_RichTextLabel_method_newline>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:198
+msgid ":ref:`parse_bbcode<class_RichTextLabel_method_parse_bbcode>`\\ (\\ bbcode\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:200
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:200
+msgid ":ref:`parse_expressions_for_values<class_RichTextLabel_method_parse_expressions_for_values>`\\ (\\ expressions\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:202
+msgid ":ref:`pop<class_RichTextLabel_method_pop>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:204
+msgid ":ref:`pop_all<class_RichTextLabel_method_pop_all>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:206
+msgid ":ref:`pop_context<class_RichTextLabel_method_pop_context>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:208
+msgid ":ref:`push_bgcolor<class_RichTextLabel_method_push_bgcolor>`\\ (\\ bgcolor\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:210
+msgid ":ref:`push_bold<class_RichTextLabel_method_push_bold>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:212
+msgid ":ref:`push_bold_italics<class_RichTextLabel_method_push_bold_italics>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:214
+msgid ":ref:`push_cell<class_RichTextLabel_method_push_cell>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:216
+msgid ":ref:`push_color<class_RichTextLabel_method_push_color>`\\ (\\ color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:218
+msgid ":ref:`push_context<class_RichTextLabel_method_push_context>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:220
+msgid ":ref:`push_customfx<class_RichTextLabel_method_push_customfx>`\\ (\\ effect\\: :ref:`RichTextEffect<class_RichTextEffect>`, env\\: :ref:`Dictionary<class_Dictionary>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:222
+msgid ":ref:`push_dropcap<class_RichTextLabel_method_push_dropcap>`\\ (\\ string\\: :ref:`String<class_String>`, font\\: :ref:`Font<class_Font>`, size\\: :ref:`int<class_int>`, dropcap_margins\\: :ref:`Rect2<class_Rect2>` = Rect2(0, 0, 0, 0), color\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), outline_size\\: :ref:`int<class_int>` = 0, outline_color\\: :ref:`Color<class_Color>` = Color(0, 0, 0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:224
+msgid ":ref:`push_fgcolor<class_RichTextLabel_method_push_fgcolor>`\\ (\\ fgcolor\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:226
+msgid ":ref:`push_font<class_RichTextLabel_method_push_font>`\\ (\\ font\\: :ref:`Font<class_Font>`, font_size\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:228
+msgid ":ref:`push_font_size<class_RichTextLabel_method_push_font_size>`\\ (\\ font_size\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:230
+msgid ":ref:`push_hint<class_RichTextLabel_method_push_hint>`\\ (\\ description\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:232
+msgid ":ref:`push_indent<class_RichTextLabel_method_push_indent>`\\ (\\ level\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:234
+msgid ":ref:`push_italics<class_RichTextLabel_method_push_italics>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:236
+msgid ":ref:`push_language<class_RichTextLabel_method_push_language>`\\ (\\ language\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:238
+msgid ":ref:`push_list<class_RichTextLabel_method_push_list>`\\ (\\ level\\: :ref:`int<class_int>`, type\\: :ref:`ListType<enum_RichTextLabel_ListType>`, capitalize\\: :ref:`bool<class_bool>`, bullet\\: :ref:`String<class_String>` = \"•\"\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:240
+msgid ":ref:`push_meta<class_RichTextLabel_method_push_meta>`\\ (\\ data\\: :ref:`Variant<class_Variant>`, underline_mode\\: :ref:`MetaUnderline<enum_RichTextLabel_MetaUnderline>` = 1, tooltip\\: :ref:`String<class_String>` = \"\"\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:242
+msgid ":ref:`push_mono<class_RichTextLabel_method_push_mono>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:244
+msgid ":ref:`push_normal<class_RichTextLabel_method_push_normal>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:246
+msgid ":ref:`push_outline_color<class_RichTextLabel_method_push_outline_color>`\\ (\\ color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:248
+msgid ":ref:`push_outline_size<class_RichTextLabel_method_push_outline_size>`\\ (\\ outline_size\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:250
+msgid ":ref:`push_paragraph<class_RichTextLabel_method_push_paragraph>`\\ (\\ alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>`, base_direction\\: :ref:`TextDirection<enum_Control_TextDirection>` = 0, language\\: :ref:`String<class_String>` = \"\", st_parser\\: :ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>` = 0, justification_flags\\: |bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] = 163, tab_stops\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>` = PackedFloat32Array()\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:252
+msgid ":ref:`push_strikethrough<class_RichTextLabel_method_push_strikethrough>`\\ (\\ color\\: :ref:`Color<class_Color>` = Color(0, 0, 0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:254
+msgid ":ref:`push_table<class_RichTextLabel_method_push_table>`\\ (\\ columns\\: :ref:`int<class_int>`, inline_align\\: :ref:`InlineAlignment<enum_@GlobalScope_InlineAlignment>` = 0, align_to_row\\: :ref:`int<class_int>` = -1, name\\: :ref:`String<class_String>` = \"\"\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:256
+msgid ":ref:`push_underline<class_RichTextLabel_method_push_underline>`\\ (\\ color\\: :ref:`Color<class_Color>` = Color(0, 0, 0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:258
+msgid ":ref:`reload_effects<class_RichTextLabel_method_reload_effects>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:260
+msgid ":ref:`remove_paragraph<class_RichTextLabel_method_remove_paragraph>`\\ (\\ paragraph\\: :ref:`int<class_int>`, no_invalidate\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:262
+msgid ":ref:`scroll_to_line<class_RichTextLabel_method_scroll_to_line>`\\ (\\ line\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:264
+msgid ":ref:`scroll_to_paragraph<class_RichTextLabel_method_scroll_to_paragraph>`\\ (\\ paragraph\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:266
+msgid ":ref:`scroll_to_selection<class_RichTextLabel_method_scroll_to_selection>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:268
+msgid ":ref:`select_all<class_RichTextLabel_method_select_all>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:270
+msgid ":ref:`set_cell_border_color<class_RichTextLabel_method_set_cell_border_color>`\\ (\\ color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:272
+msgid ":ref:`set_cell_padding<class_RichTextLabel_method_set_cell_padding>`\\ (\\ padding\\: :ref:`Rect2<class_Rect2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:274
+msgid ":ref:`set_cell_row_background_color<class_RichTextLabel_method_set_cell_row_background_color>`\\ (\\ odd_row_bg\\: :ref:`Color<class_Color>`, even_row_bg\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:276
+msgid ":ref:`set_cell_size_override<class_RichTextLabel_method_set_cell_size_override>`\\ (\\ min_size\\: :ref:`Vector2<class_Vector2>`, max_size\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:278
+msgid ":ref:`set_table_column_expand<class_RichTextLabel_method_set_table_column_expand>`\\ (\\ column\\: :ref:`int<class_int>`, expand\\: :ref:`bool<class_bool>`, ratio\\: :ref:`int<class_int>` = 1, shrink\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:280
+msgid ":ref:`set_table_column_name<class_RichTextLabel_method_set_table_column_name>`\\ (\\ column\\: :ref:`int<class_int>`, name\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:282
+msgid ":ref:`update_image<class_RichTextLabel_method_update_image>`\\ (\\ key\\: :ref:`Variant<class_Variant>`, mask\\: |bitfield|\\[:ref:`ImageUpdateMask<enum_RichTextLabel_ImageUpdateMask>`\\], image\\: :ref:`Texture2D<class_Texture2D>`, width\\: :ref:`float<class_float>` = 0, height\\: :ref:`float<class_float>` = 0, color\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), inline_align\\: :ref:`InlineAlignment<enum_@GlobalScope_InlineAlignment>` = 5, region\\: :ref:`Rect2<class_Rect2>` = Rect2(0, 0, 0, 0), pad\\: :ref:`bool<class_bool>` = false, tooltip\\: :ref:`String<class_String>` = \"\", width_unit\\: :ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` = 0, height_unit\\: :ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:288
+msgid "Theme Properties"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:294
+#: ../../classes/class_richtextlabel.rst:296
+#: ../../classes/class_richtextlabel.rst:298
+#: ../../classes/class_richtextlabel.rst:300
+#: ../../classes/class_richtextlabel.rst:302
+#: ../../classes/class_richtextlabel.rst:304
+#: ../../classes/class_richtextlabel.rst:306
+#: ../../classes/class_richtextlabel.rst:308
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:294
+msgid ":ref:`default_color<class_RichTextLabel_theme_color_default_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:294
+msgid "``Color(1, 1, 1, 1)``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:296
+msgid ":ref:`font_outline_color<class_RichTextLabel_theme_color_font_outline_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:296
+msgid "``Color(0, 0, 0, 1)``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:298
+msgid ":ref:`font_selected_color<class_RichTextLabel_theme_color_font_selected_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:298
+#: ../../classes/class_richtextlabel.rst:300
+#: ../../classes/class_richtextlabel.rst:304
+#: ../../classes/class_richtextlabel.rst:306
+#: ../../classes/class_richtextlabel.rst:308
+msgid "``Color(0, 0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:300
+msgid ":ref:`font_shadow_color<class_RichTextLabel_theme_color_font_shadow_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:302
+msgid ":ref:`selection_color<class_RichTextLabel_theme_color_selection_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:302
+msgid "``Color(0.1, 0.1, 1, 0.8)``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:304
+msgid ":ref:`table_border<class_RichTextLabel_theme_color_table_border>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:306
+msgid ":ref:`table_even_row_bg<class_RichTextLabel_theme_color_table_even_row_bg>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:308
+msgid ":ref:`table_odd_row_bg<class_RichTextLabel_theme_color_table_odd_row_bg>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:310
+msgid ":ref:`line_separation<class_RichTextLabel_theme_constant_line_separation>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:312
+msgid ":ref:`outline_size<class_RichTextLabel_theme_constant_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:314
+msgid ":ref:`paragraph_separation<class_RichTextLabel_theme_constant_paragraph_separation>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:316
+msgid ":ref:`shadow_offset_x<class_RichTextLabel_theme_constant_shadow_offset_x>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:316
+#: ../../classes/class_richtextlabel.rst:318
+#: ../../classes/class_richtextlabel.rst:320
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:318
+msgid ":ref:`shadow_offset_y<class_RichTextLabel_theme_constant_shadow_offset_y>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:320
+msgid ":ref:`shadow_outline_size<class_RichTextLabel_theme_constant_shadow_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:322
+msgid ":ref:`strikethrough_alpha<class_RichTextLabel_theme_constant_strikethrough_alpha>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:322
+#: ../../classes/class_richtextlabel.rst:332
+msgid "``50``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:324
+msgid ":ref:`table_h_separation<class_RichTextLabel_theme_constant_table_h_separation>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:326
+msgid ":ref:`table_v_separation<class_RichTextLabel_theme_constant_table_v_separation>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:328
+msgid ":ref:`text_highlight_h_padding<class_RichTextLabel_theme_constant_text_highlight_h_padding>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:330
+msgid ":ref:`text_highlight_v_padding<class_RichTextLabel_theme_constant_text_highlight_v_padding>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:332
+msgid ":ref:`underline_alpha<class_RichTextLabel_theme_constant_underline_alpha>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:334
+#: ../../classes/class_richtextlabel.rst:336
+#: ../../classes/class_richtextlabel.rst:338
+#: ../../classes/class_richtextlabel.rst:340
+#: ../../classes/class_richtextlabel.rst:342
+msgid ":ref:`Font<class_Font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:334
+msgid ":ref:`bold_font<class_RichTextLabel_theme_font_bold_font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:336
+msgid ":ref:`bold_italics_font<class_RichTextLabel_theme_font_bold_italics_font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:338
+msgid ":ref:`italics_font<class_RichTextLabel_theme_font_italics_font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:340
+msgid ":ref:`mono_font<class_RichTextLabel_theme_font_mono_font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:342
+msgid ":ref:`normal_font<class_RichTextLabel_theme_font_normal_font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:344
+msgid ":ref:`bold_font_size<class_RichTextLabel_theme_font_size_bold_font_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:346
+msgid ":ref:`bold_italics_font_size<class_RichTextLabel_theme_font_size_bold_italics_font_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:348
+msgid ":ref:`italics_font_size<class_RichTextLabel_theme_font_size_italics_font_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:350
+msgid ":ref:`mono_font_size<class_RichTextLabel_theme_font_size_mono_font_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:352
+msgid ":ref:`normal_font_size<class_RichTextLabel_theme_font_size_normal_font_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:354
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:354
+msgid ":ref:`horizontal_rule<class_RichTextLabel_theme_icon_horizontal_rule>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:356
+#: ../../classes/class_richtextlabel.rst:358
+msgid ":ref:`StyleBox<class_StyleBox>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:356
+msgid ":ref:`focus<class_RichTextLabel_theme_style_focus>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:358
+msgid ":ref:`normal<class_RichTextLabel_theme_style_normal>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:368
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:374
+msgid "**finished**\\ (\\ ) :ref:`🔗<class_RichTextLabel_signal_finished>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:376
+msgid "Triggered when the document is fully loaded."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:378
+msgid "\\ **Note:** This can happen before the text is processed for drawing. Scrolling values may not be valid until the document is drawn for the first time after this signal."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:388
+msgid "**meta_clicked**\\ (\\ meta\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_RichTextLabel_signal_meta_clicked>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:390
+msgid "Triggered when the user clicks on content between meta (URL) tags. If the meta is defined in BBCode, e.g. ``[url={\"key\": \"value\"}]Text[/url]``, then the parameter for this signal will always be a :ref:`String<class_String>` type. If a particular type or an object is desired, the :ref:`push_meta()<class_RichTextLabel_method_push_meta>` method must be used to manually insert the data into the tag stack. Alternatively, you can convert the :ref:`String<class_String>` input to the desired type based on its contents (such as calling :ref:`JSON.parse()<class_JSON_method_parse>` on it)."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:392
+msgid "For example, the following method can be connected to :ref:`meta_clicked<class_RichTextLabel_signal_meta_clicked>` to open clicked URLs using the user's default web browser:"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:415
+msgid "**meta_hover_ended**\\ (\\ meta\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_RichTextLabel_signal_meta_hover_ended>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:417
+msgid "Triggers when the mouse exits a meta tag."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:427
+msgid "**meta_hover_started**\\ (\\ meta\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_RichTextLabel_signal_meta_hover_started>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:429
+msgid "Triggers when the mouse enters a meta tag."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:438
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:444
+msgid "enum **ListType**: :ref:`🔗<enum_RichTextLabel_ListType>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:450
+msgid ":ref:`ListType<enum_RichTextLabel_ListType>` **LIST_NUMBERS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:452
+msgid "Each list item has a number marker."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:458
+msgid ":ref:`ListType<enum_RichTextLabel_ListType>` **LIST_LETTERS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:460
+msgid "Each list item has a letter marker."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:466
+msgid ":ref:`ListType<enum_RichTextLabel_ListType>` **LIST_ROMAN** = ``2``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:468
+msgid "Each list item has a roman number marker."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:474
+msgid ":ref:`ListType<enum_RichTextLabel_ListType>` **LIST_DOTS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:476
+msgid "Each list item has a filled circle marker."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:486
+msgid "enum **MenuItems**: :ref:`🔗<enum_RichTextLabel_MenuItems>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:492
+msgid ":ref:`MenuItems<enum_RichTextLabel_MenuItems>` **MENU_COPY** = ``0``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:494
+msgid "Copies the selected text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:500
+msgid ":ref:`MenuItems<enum_RichTextLabel_MenuItems>` **MENU_SELECT_ALL** = ``1``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:502
+msgid "Selects the whole **RichTextLabel** text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:508
+msgid ":ref:`MenuItems<enum_RichTextLabel_MenuItems>` **MENU_MAX** = ``2``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:510
+msgid "Represents the size of the :ref:`MenuItems<enum_RichTextLabel_MenuItems>` enum."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:520
+msgid "enum **MetaUnderline**: :ref:`🔗<enum_RichTextLabel_MetaUnderline>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:526
+msgid ":ref:`MetaUnderline<enum_RichTextLabel_MetaUnderline>` **META_UNDERLINE_NEVER** = ``0``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:528
+msgid "Meta tag does not display an underline, even if :ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:534
+msgid ":ref:`MetaUnderline<enum_RichTextLabel_MetaUnderline>` **META_UNDERLINE_ALWAYS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:536
+msgid "If :ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>` is ``true``, meta tag always display an underline."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:542
+msgid ":ref:`MetaUnderline<enum_RichTextLabel_MetaUnderline>` **META_UNDERLINE_ON_HOVER** = ``2``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:544
+msgid "If :ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>` is ``true``, meta tag display an underline when the mouse cursor is over it."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:554
+msgid "flags **ImageUpdateMask**: :ref:`🔗<enum_RichTextLabel_ImageUpdateMask>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:560
+msgid ":ref:`ImageUpdateMask<enum_RichTextLabel_ImageUpdateMask>` **UPDATE_TEXTURE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:562
+msgid "If this bit is set, :ref:`update_image()<class_RichTextLabel_method_update_image>` changes image texture."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:568
+msgid ":ref:`ImageUpdateMask<enum_RichTextLabel_ImageUpdateMask>` **UPDATE_SIZE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:570
+msgid "If this bit is set, :ref:`update_image()<class_RichTextLabel_method_update_image>` changes image size."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:576
+msgid ":ref:`ImageUpdateMask<enum_RichTextLabel_ImageUpdateMask>` **UPDATE_COLOR** = ``4``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:578
+msgid "If this bit is set, :ref:`update_image()<class_RichTextLabel_method_update_image>` changes image color."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:584
+msgid ":ref:`ImageUpdateMask<enum_RichTextLabel_ImageUpdateMask>` **UPDATE_ALIGNMENT** = ``8``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:586
+msgid "If this bit is set, :ref:`update_image()<class_RichTextLabel_method_update_image>` changes image inline alignment."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:592
+msgid ":ref:`ImageUpdateMask<enum_RichTextLabel_ImageUpdateMask>` **UPDATE_REGION** = ``16``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:594
+msgid "If this bit is set, :ref:`update_image()<class_RichTextLabel_method_update_image>` changes image texture region."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:600
+msgid ":ref:`ImageUpdateMask<enum_RichTextLabel_ImageUpdateMask>` **UPDATE_PAD** = ``32``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:602
+msgid "If this bit is set, :ref:`update_image()<class_RichTextLabel_method_update_image>` changes image padding."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:608
+msgid ":ref:`ImageUpdateMask<enum_RichTextLabel_ImageUpdateMask>` **UPDATE_TOOLTIP** = ``64``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:610
+msgid "If this bit is set, :ref:`update_image()<class_RichTextLabel_method_update_image>` changes image tooltip."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:616
+msgid ":ref:`ImageUpdateMask<enum_RichTextLabel_ImageUpdateMask>` **UPDATE_WIDTH_UNIT** = ``128``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:618
+msgid "If this bit is set, :ref:`update_image()<class_RichTextLabel_method_update_image>` changes the units used to calculate image size."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:628
+msgid "enum **ImageUnit**: :ref:`🔗<enum_RichTextLabel_ImageUnit>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:634
+msgid ":ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` **IMAGE_UNIT_PIXEL** = ``0``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:636
+msgid "Images drawn with this unit will be in pixels."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:642
+msgid ":ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` **IMAGE_UNIT_PERCENT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:644
+msgid "Images drawn with this unit will be in percentages of the control width."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:650
+msgid ":ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` **IMAGE_UNIT_EM** = ``2``"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:652
+msgid "Images drawn with this unit will be in percentages of the surrounding font size."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:661
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:667
+msgid ":ref:`AutowrapMode<enum_TextServer_AutowrapMode>` **autowrap_mode** = ``3`` :ref:`🔗<class_RichTextLabel_property_autowrap_mode>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:671
+msgid "|void| **set_autowrap_mode**\\ (\\ value\\: :ref:`AutowrapMode<enum_TextServer_AutowrapMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:672
+msgid ":ref:`AutowrapMode<enum_TextServer_AutowrapMode>` **get_autowrap_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:674
+msgid "If set to something other than :ref:`TextServer.AUTOWRAP_OFF<class_TextServer_constant_AUTOWRAP_OFF>`, the text gets wrapped inside the node's bounding rectangle."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:676
+#: ../../classes/class_richtextlabel.rst:801
+msgid "\\ **Note:** RichTextLabels with autowrapping and :ref:`fit_content<class_RichTextLabel_property_fit_content>` enabled must have a custom maximum width configured to work correctly, either through the RichTextLabel's own :ref:`Control.custom_maximum_size<class_Control_property_custom_maximum_size>` or as a result of a propagated maximum size from a parent Control with :ref:`Control.propagate_maximum_size<class_Control_property_propagate_maximum_size>` enabled."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:686
+msgid "|bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\] **autowrap_trim_flags** = ``192`` :ref:`🔗<class_RichTextLabel_property_autowrap_trim_flags>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:690
+msgid "|void| **set_autowrap_trim_flags**\\ (\\ value\\: |bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:691
+msgid "|bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\] **get_autowrap_trim_flags**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:693
+msgid "Autowrap space trimming flags. See :ref:`TextServer.BREAK_TRIM_START_EDGE_SPACES<class_TextServer_constant_BREAK_TRIM_START_EDGE_SPACES>` and :ref:`TextServer.BREAK_TRIM_END_EDGE_SPACES<class_TextServer_constant_BREAK_TRIM_END_EDGE_SPACES>` for more info."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:703
+msgid ":ref:`bool<class_bool>` **bbcode_enabled** = ``false`` :ref:`🔗<class_RichTextLabel_property_bbcode_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:707
+msgid "|void| **set_use_bbcode**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:708
+msgid ":ref:`bool<class_bool>` **is_using_bbcode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:710
+msgid "If ``true``, the label uses BBCode formatting."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:712
+msgid "\\ **Note:** This only affects the contents of :ref:`text<class_RichTextLabel_property_text>`, not the tag stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:722
+msgid ":ref:`bool<class_bool>` **context_menu_enabled** = ``false`` :ref:`🔗<class_RichTextLabel_property_context_menu_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:726
+msgid "|void| **set_context_menu_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:727
+msgid ":ref:`bool<class_bool>` **is_context_menu_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:729
+msgid "If ``true``, a right-click displays the context menu."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:739
+msgid ":ref:`Array<class_Array>` **custom_effects** = ``[]`` :ref:`🔗<class_RichTextLabel_property_custom_effects>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:743
+msgid "|void| **set_effects**\\ (\\ value\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:744
+msgid ":ref:`Array<class_Array>` **get_effects**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:746
+msgid "The currently installed custom effects. This is an array of :ref:`RichTextEffect<class_RichTextEffect>`\\ s."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:748
+msgid "To add a custom effect, it's more convenient to use :ref:`install_effect()<class_RichTextLabel_method_install_effect>`."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:758
+msgid ":ref:`bool<class_bool>` **deselect_on_focus_loss_enabled** = ``true`` :ref:`🔗<class_RichTextLabel_property_deselect_on_focus_loss_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:762
+msgid "|void| **set_deselect_on_focus_loss_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:763
+msgid ":ref:`bool<class_bool>` **is_deselect_on_focus_loss_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:765
+msgid "If ``true``, the selected text will be deselected when focus is lost."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:775
+msgid ":ref:`bool<class_bool>` **drag_and_drop_selection_enabled** = ``true`` :ref:`🔗<class_RichTextLabel_property_drag_and_drop_selection_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:779
+msgid "|void| **set_drag_and_drop_selection_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:780
+msgid ":ref:`bool<class_bool>` **is_drag_and_drop_selection_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:782
+msgid "If ``true``, allow drag and drop of selected text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:792
+msgid ":ref:`bool<class_bool>` **fit_content** = ``false`` :ref:`🔗<class_RichTextLabel_property_fit_content>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:796
+msgid "|void| **set_fit_content**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:797
+msgid ":ref:`bool<class_bool>` **is_fit_content_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:799
+msgid "If ``true``, the label's minimum size will be automatically updated to fit its content, matching the behavior of :ref:`Label<class_Label>`."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:811
+msgid ":ref:`bool<class_bool>` **hint_underlined** = ``true`` :ref:`🔗<class_RichTextLabel_property_hint_underlined>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:815
+msgid "|void| **set_hint_underline**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:816
+msgid ":ref:`bool<class_bool>` **is_hint_underlined**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:818
+msgid "If ``true``, the label underlines hint tags such as ``[hint=description]{text}[/hint]``."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:828
+msgid ":ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` **horizontal_alignment** = ``0`` :ref:`🔗<class_RichTextLabel_property_horizontal_alignment>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:832
+msgid "|void| **set_horizontal_alignment**\\ (\\ value\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:833
+msgid ":ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` **get_horizontal_alignment**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:835
+msgid "Controls the text's horizontal alignment. Supports left, center, right, and fill (also known as justify)."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:845
+msgid "|bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] **justification_flags** = ``163`` :ref:`🔗<class_RichTextLabel_property_justification_flags>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:849
+msgid "|void| **set_justification_flags**\\ (\\ value\\: |bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:850
+msgid "|bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] **get_justification_flags**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:852
+msgid "Line fill alignment rules."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:862
+msgid ":ref:`String<class_String>` **language** = ``\"\"`` :ref:`🔗<class_RichTextLabel_property_language>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:866
+msgid "|void| **set_language**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:867
+msgid ":ref:`String<class_String>` **get_language**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:869
+msgid "Language code used for line-breaking and text shaping algorithms. If left empty, the current locale is used instead."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:879
+msgid ":ref:`bool<class_bool>` **meta_underlined** = ``true`` :ref:`🔗<class_RichTextLabel_property_meta_underlined>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:883
+msgid "|void| **set_meta_underline**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:884
+msgid ":ref:`bool<class_bool>` **is_meta_underlined**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:886
+msgid "If ``true``, the label underlines meta tags such as ``[url]{text}[/url]``. These tags can call a function when clicked if :ref:`meta_clicked<class_RichTextLabel_signal_meta_clicked>` is connected to a function."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:896
+msgid ":ref:`int<class_int>` **progress_bar_delay** = ``1000`` :ref:`🔗<class_RichTextLabel_property_progress_bar_delay>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:900
+msgid "|void| **set_progress_bar_delay**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:901
+msgid ":ref:`int<class_int>` **get_progress_bar_delay**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:903
+msgid "The delay after which the loading progress bar is displayed, in milliseconds. Set to ``-1`` to disable progress bar entirely."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:905
+msgid "\\ **Note:** Progress bar is displayed only if :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:915
+msgid ":ref:`bool<class_bool>` **scroll_active** = ``true`` :ref:`🔗<class_RichTextLabel_property_scroll_active>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:919
+msgid "|void| **set_scroll_active**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:920
+msgid ":ref:`bool<class_bool>` **is_scroll_active**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:922
+msgid "If ``true``, the scrollbar is visible. Setting this to ``false`` does not block scrolling completely. See :ref:`scroll_to_line()<class_RichTextLabel_method_scroll_to_line>`."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:932
+msgid ":ref:`bool<class_bool>` **scroll_following** = ``false`` :ref:`🔗<class_RichTextLabel_property_scroll_following>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:936
+msgid "|void| **set_scroll_follow**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:937
+msgid ":ref:`bool<class_bool>` **is_scroll_following**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:939
+msgid "If ``true``, the window scrolls down to display new content automatically."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:949
+msgid ":ref:`bool<class_bool>` **scroll_following_visible_characters** = ``false`` :ref:`🔗<class_RichTextLabel_property_scroll_following_visible_characters>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:953
+msgid "|void| **set_scroll_follow_visible_characters**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:954
+msgid ":ref:`bool<class_bool>` **is_scroll_following_visible_characters**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:956
+msgid "If ``true``, the window scrolls to display the last visible line when :ref:`visible_characters<class_RichTextLabel_property_visible_characters>` or :ref:`visible_ratio<class_RichTextLabel_property_visible_ratio>` is changed."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:966
+msgid ":ref:`bool<class_bool>` **selection_enabled** = ``false`` :ref:`🔗<class_RichTextLabel_property_selection_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:970
+msgid "|void| **set_selection_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:971
+msgid ":ref:`bool<class_bool>` **is_selection_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:973
+msgid "If ``true``, the label allows text selection."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:983
+msgid ":ref:`bool<class_bool>` **shortcut_keys_enabled** = ``true`` :ref:`🔗<class_RichTextLabel_property_shortcut_keys_enabled>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:987
+msgid "|void| **set_shortcut_keys_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:988
+msgid ":ref:`bool<class_bool>` **is_shortcut_keys_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:990
+msgid "If ``true``, shortcut keys for context menu items are enabled, even if the context menu is disabled."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1000
+msgid ":ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>` **structured_text_bidi_override** = ``0`` :ref:`🔗<class_RichTextLabel_property_structured_text_bidi_override>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1004
+msgid "|void| **set_structured_text_bidi_override**\\ (\\ value\\: :ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1005
+msgid ":ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>` **get_structured_text_bidi_override**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1007
+msgid "Set BiDi algorithm override for the structured text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1017
+msgid ":ref:`Array<class_Array>` **structured_text_bidi_override_options** = ``[]`` :ref:`🔗<class_RichTextLabel_property_structured_text_bidi_override_options>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1021
+msgid "|void| **set_structured_text_bidi_override_options**\\ (\\ value\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1022
+msgid ":ref:`Array<class_Array>` **get_structured_text_bidi_override_options**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1024
+msgid "Set additional options for BiDi override."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1034
+msgid ":ref:`int<class_int>` **tab_size** = ``4`` :ref:`🔗<class_RichTextLabel_property_tab_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1038
+msgid "|void| **set_tab_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1039
+msgid ":ref:`int<class_int>` **get_tab_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1041
+msgid "The number of spaces associated with a single tab length. Does not affect ``\\t`` in text tags, only indent tags."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1051
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>` **tab_stops** = ``PackedFloat32Array()`` :ref:`🔗<class_RichTextLabel_property_tab_stops>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1055
+msgid "|void| **set_tab_stops**\\ (\\ value\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1056
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>` **get_tab_stops**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1058
+msgid "Aligns text to the given tab-stops."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1060
+msgid "**Note:** The returned array is *copied* and any changes to it will not update the original property value. See :ref:`PackedFloat32Array<class_PackedFloat32Array>` for more details."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1070
+msgid ":ref:`String<class_String>` **text** = ``\"\"`` :ref:`🔗<class_RichTextLabel_property_text>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1074
+msgid "|void| **set_text**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1075
+msgid ":ref:`String<class_String>` **get_text**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1077
+msgid "The label's text in BBCode format. Is not representative of manual modifications to the internal tag stack. Erases changes made by other methods when edited."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1079
+msgid "\\ **Note:** If :ref:`bbcode_enabled<class_RichTextLabel_property_bbcode_enabled>` is ``true``, it is unadvised to use the ``+=`` operator with :ref:`text<class_RichTextLabel_property_text>` (e.g. ``text += \"some string\"``) as it replaces the whole text and can cause slowdowns. It will also erase all BBCode that was added to stack using ``push_*`` methods. Use :ref:`append_text()<class_RichTextLabel_method_append_text>` for adding text instead, unless you absolutely need to close a tag that was opened in an earlier method call."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1089
+msgid ":ref:`TextDirection<enum_Control_TextDirection>` **text_direction** = ``0`` :ref:`🔗<class_RichTextLabel_property_text_direction>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1093
+msgid "|void| **set_text_direction**\\ (\\ value\\: :ref:`TextDirection<enum_Control_TextDirection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1094
+msgid ":ref:`TextDirection<enum_Control_TextDirection>` **get_text_direction**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1096
+msgid "Base text writing direction."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1106
+msgid ":ref:`bool<class_bool>` **threaded** = ``false`` :ref:`🔗<class_RichTextLabel_property_threaded>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1110
+msgid "|void| **set_threaded**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1111
+msgid ":ref:`bool<class_bool>` **is_threaded**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1113
+msgid "If ``true``, text processing is done in a background thread."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1123
+msgid ":ref:`VerticalAlignment<enum_@GlobalScope_VerticalAlignment>` **vertical_alignment** = ``0`` :ref:`🔗<class_RichTextLabel_property_vertical_alignment>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1127
+msgid "|void| **set_vertical_alignment**\\ (\\ value\\: :ref:`VerticalAlignment<enum_@GlobalScope_VerticalAlignment>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1128
+msgid ":ref:`VerticalAlignment<enum_@GlobalScope_VerticalAlignment>` **get_vertical_alignment**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1130
+msgid "Controls the text's vertical alignment. Supports top, center, bottom, and fill."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1140
+msgid ":ref:`int<class_int>` **visible_characters** = ``-1`` :ref:`🔗<class_RichTextLabel_property_visible_characters>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1144
+msgid "|void| **set_visible_characters**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1145
+msgid ":ref:`int<class_int>` **get_visible_characters**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1147
+msgid "The number of characters to display. If set to ``-1``, all characters are displayed. This can be useful when animating the text appearing in a dialog box."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1149
+msgid "\\ **Note:** Setting this property updates :ref:`visible_ratio<class_RichTextLabel_property_visible_ratio>` accordingly."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1151
+msgid "\\ **Note:** Characters are counted as Unicode codepoints. A single visible grapheme may contain multiple codepoints (e.g. certain emoji use three codepoints). A single codepoint may contain two UTF-16 characters, which are used in C# strings."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1161
+msgid ":ref:`VisibleCharactersBehavior<enum_TextServer_VisibleCharactersBehavior>` **visible_characters_behavior** = ``0`` :ref:`🔗<class_RichTextLabel_property_visible_characters_behavior>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1165
+msgid "|void| **set_visible_characters_behavior**\\ (\\ value\\: :ref:`VisibleCharactersBehavior<enum_TextServer_VisibleCharactersBehavior>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1166
+msgid ":ref:`VisibleCharactersBehavior<enum_TextServer_VisibleCharactersBehavior>` **get_visible_characters_behavior**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1168
+msgid "The clipping behavior when :ref:`visible_characters<class_RichTextLabel_property_visible_characters>` or :ref:`visible_ratio<class_RichTextLabel_property_visible_ratio>` is set."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1178
+msgid ":ref:`float<class_float>` **visible_ratio** = ``1.0`` :ref:`🔗<class_RichTextLabel_property_visible_ratio>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1182
+msgid "|void| **set_visible_ratio**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1183
+msgid ":ref:`float<class_float>` **get_visible_ratio**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1185
+msgid "The fraction of characters to display, relative to the total number of characters (see :ref:`get_total_character_count()<class_RichTextLabel_method_get_total_character_count>`). If set to ``1.0``, all characters are displayed. If set to ``0.5``, only half of the characters will be displayed. This can be useful when animating the text appearing in a dialog box."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1187
+msgid "\\ **Note:** Setting this property updates :ref:`visible_characters<class_RichTextLabel_property_visible_characters>` accordingly."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1196
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1202
+msgid "|void| **add_hr**\\ (\\ width\\: :ref:`int<class_int>` = 90, height\\: :ref:`int<class_int>` = 2, color\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 1, width_in_percent\\: :ref:`bool<class_bool>` = true, height_in_percent\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_RichTextLabel_method_add_hr>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1204
+msgid "Adds a horizontal rule that can be used to separate content."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1206
+msgid "If ``width_in_percent`` is set, ``width`` values are percentages of the control width instead of pixels."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1208
+msgid "If ``height_in_percent`` is set, ``height`` values are percentages of the control width instead of pixels."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1218
+msgid "|void| **add_image**\\ (\\ image\\: :ref:`Texture2D<class_Texture2D>`, width\\: :ref:`float<class_float>` = 0, height\\: :ref:`float<class_float>` = 0, color\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), inline_align\\: :ref:`InlineAlignment<enum_@GlobalScope_InlineAlignment>` = 5, region\\: :ref:`Rect2<class_Rect2>` = Rect2(0, 0, 0, 0), key\\: :ref:`Variant<class_Variant>` = null, pad\\: :ref:`bool<class_bool>` = false, tooltip\\: :ref:`String<class_String>` = \"\", width_unit\\: :ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` = 0, height_unit\\: :ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` = 0, alt_text\\: :ref:`String<class_String>` = \"\"\\ ) :ref:`🔗<class_RichTextLabel_method_add_image>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1220
+msgid "Adds an image's opening and closing tags to the tag stack, optionally providing a ``width`` and ``height`` to resize the image, a ``color`` to tint the image and a ``region`` to only use parts of the image."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1222
+msgid "If ``width`` or ``height`` is set to 0, the image size will be adjusted in order to keep the original aspect ratio."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1224
+msgid "If ``width`` and ``height`` are not set, but ``region`` is, the region's rect will be used."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1226
+msgid "\\ ``key`` is an optional identifier, that can be used to modify the image via :ref:`update_image()<class_RichTextLabel_method_update_image>`."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1228
+msgid "If ``pad`` is set, and the image is smaller than the size specified by ``width`` and ``height``, the image padding is added to match the size instead of upscaling."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1230
+msgid "Parameters ``width_unit`` and ``height_unit`` determine the units used to calculate the image width and height, respectively."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1232
+msgid "\\ ``alt_text`` is used as the image description for assistive apps."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1242
+msgid "|void| **add_text**\\ (\\ text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_RichTextLabel_method_add_text>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1244
+msgid "Adds raw non-BBCode-parsed text to the tag stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1254
+msgid "|void| **append_text**\\ (\\ bbcode\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_RichTextLabel_method_append_text>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1256
+msgid "Parses ``bbcode`` and adds tags to the tag stack as needed."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1258
+msgid "\\ **Note:** Using this method, you can't close a tag that was opened in a previous :ref:`append_text()<class_RichTextLabel_method_append_text>` call. This is done to improve performance, especially when updating large RichTextLabels since rebuilding the whole BBCode every time would be slower. If you absolutely need to close a tag in a future method call, append the :ref:`text<class_RichTextLabel_property_text>` instead of using :ref:`append_text()<class_RichTextLabel_method_append_text>`."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1268
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1270
+msgid "Clears the tag stack, causing the label to display nothing."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1272
+msgid "\\ **Note:** This method does not affect :ref:`text<class_RichTextLabel_property_text>`, and its contents will show again if the label is redrawn. However, setting :ref:`text<class_RichTextLabel_property_text>` to an empty :ref:`String<class_String>` also clears the stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1282
+msgid "|void| **deselect**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_deselect>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1284
+msgid "Clears the current selection."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1294
+msgid ":ref:`int<class_int>` **get_character_line**\\ (\\ character\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_get_character_line>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1296
+msgid "Returns the line number of the character position provided. Line and character numbers are both zero-indexed."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1298
+#: ../../classes/class_richtextlabel.rst:1312
+#: ../../classes/class_richtextlabel.rst:1328
+#: ../../classes/class_richtextlabel.rst:1344
+#: ../../classes/class_richtextlabel.rst:1358
+#: ../../classes/class_richtextlabel.rst:1386
+#: ../../classes/class_richtextlabel.rst:1402
+#: ../../classes/class_richtextlabel.rst:1501
+#: ../../classes/class_richtextlabel.rst:1648
+#: ../../classes/class_richtextlabel.rst:1664
+msgid "\\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether document is fully loaded."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1308
+msgid ":ref:`int<class_int>` **get_character_paragraph**\\ (\\ character\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_get_character_paragraph>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1310
+msgid "Returns the paragraph number of the character position provided. Paragraph and character numbers are both zero-indexed."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1322
+msgid ":ref:`int<class_int>` **get_content_height**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_content_height>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1324
+msgid "Returns the height of the content."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1326
+#: ../../classes/class_richtextlabel.rst:1342
+msgid "\\ **Note:** This method always returns the full content size, and is not affected by :ref:`visible_ratio<class_RichTextLabel_property_visible_ratio>` and :ref:`visible_characters<class_RichTextLabel_property_visible_characters>`. To get the visible content size, use :ref:`get_visible_content_rect()<class_RichTextLabel_method_get_visible_content_rect>`."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1338
+msgid ":ref:`int<class_int>` **get_content_width**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_content_width>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1340
+msgid "Returns the width of the content."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1354
+msgid ":ref:`int<class_int>` **get_line_count**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_line_count>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1356
+msgid "Returns the total number of lines in the text. Wrapped text is counted as multiple lines."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1368
+msgid ":ref:`int<class_int>` **get_line_height**\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_line_height>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1370
+msgid "Returns the height of the line found at the provided index."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1372
+#: ../../classes/class_richtextlabel.rst:1416
+msgid "\\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether the document is fully loaded."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1382
+msgid ":ref:`float<class_float>` **get_line_offset**\\ (\\ line\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_get_line_offset>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1384
+msgid "Returns the vertical offset of the line found at the provided index."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1396
+msgid ":ref:`Vector2i<class_Vector2i>` **get_line_range**\\ (\\ line\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_get_line_range>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1398
+msgid "Returns the indexes of the first and last visible characters for the given ``line``, as a :ref:`Vector2i<class_Vector2i>`."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1400
+msgid "\\ **Note:** If :ref:`visible_characters_behavior<class_RichTextLabel_property_visible_characters_behavior>` is set to :ref:`TextServer.VC_CHARS_BEFORE_SHAPING<class_TextServer_constant_VC_CHARS_BEFORE_SHAPING>` only visible wrapped lines are counted."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1412
+msgid ":ref:`int<class_int>` **get_line_width**\\ (\\ line\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_line_width>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1414
+msgid "Returns the width of the line found at the provided index."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1426
+msgid ":ref:`PopupMenu<class_PopupMenu>` **get_menu**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_menu>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1428
+msgid "Returns the :ref:`PopupMenu<class_PopupMenu>` of this **RichTextLabel**. By default, this menu is displayed when right-clicking on the **RichTextLabel**."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1430
+msgid "You can add custom menu items or remove standard ones. Make sure your IDs don't conflict with the standard ones (see :ref:`MenuItems<enum_RichTextLabel_MenuItems>`). For example:"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1475
+msgid "\\ **Warning:** This is a required internal node, removing and freeing it may cause a crash. If you wish to hide it or any of its children, use their :ref:`Window.visible<class_Window_property_visible>` property."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1485
+msgid ":ref:`int<class_int>` **get_paragraph_count**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_paragraph_count>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1487
+msgid "Returns the total number of paragraphs (newlines or ``p`` tags in the tag stack's text tags). Considers wrapped text as one paragraph."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1497
+msgid ":ref:`float<class_float>` **get_paragraph_offset**\\ (\\ paragraph\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_get_paragraph_offset>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1499
+msgid "Returns the vertical offset of the paragraph found at the provided index."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1511
+msgid ":ref:`String<class_String>` **get_parsed_text**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_parsed_text>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1513
+msgid "Returns the text without BBCode mark-up."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1523
+msgid ":ref:`String<class_String>` **get_selected_text**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_selected_text>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1525
+msgid "Returns the current selection text. Does not include BBCodes."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1535
+msgid ":ref:`int<class_int>` **get_selection_from**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_selection_from>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1537
+msgid "Returns the current selection first character index if a selection is active, ``-1`` otherwise. Does not include BBCodes."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1547
+msgid ":ref:`float<class_float>` **get_selection_line_offset**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_selection_line_offset>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1549
+msgid "Returns the current selection vertical line offset if a selection is active, ``-1.0`` otherwise."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1559
+msgid ":ref:`int<class_int>` **get_selection_to**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_selection_to>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1561
+msgid "Returns the current selection last character index if a selection is active, ``-1`` otherwise. Does not include BBCodes."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1571
+msgid ":ref:`int<class_int>` **get_total_character_count**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_total_character_count>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1573
+msgid "Returns the total number of characters from text tags. Does not include BBCodes."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1583
+msgid ":ref:`VScrollBar<class_VScrollBar>` **get_v_scroll_bar**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_get_v_scroll_bar>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1585
+msgid "Returns the vertical scrollbar."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1587
+msgid "\\ **Warning:** This is a required internal node, removing and freeing it may cause a crash. If you wish to hide it or any of its children, use their :ref:`CanvasItem.visible<class_CanvasItem_property_visible>` property."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1597
+msgid ":ref:`Rect2i<class_Rect2i>` **get_visible_content_rect**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_visible_content_rect>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1599
+msgid "Returns the bounding rectangle of the visible content."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1601
+#: ../../classes/class_richtextlabel.rst:1646
+#: ../../classes/class_richtextlabel.rst:1662
+msgid "\\ **Note:** This method returns a correct value only after the label has been drawn."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1642
+msgid ":ref:`int<class_int>` **get_visible_line_count**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_visible_line_count>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1644
+msgid "Returns the number of visible lines."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1658
+msgid ":ref:`int<class_int>` **get_visible_paragraph_count**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_visible_paragraph_count>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1660
+msgid "Returns the number of visible paragraphs. A paragraph is considered visible if at least one of its lines is visible."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1674
+msgid "|void| **install_effect**\\ (\\ effect\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_RichTextLabel_method_install_effect>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1676
+msgid "Installs a custom effect. This can also be done in the Inspector through the :ref:`custom_effects<class_RichTextLabel_property_custom_effects>` property. ``effect`` should be a valid :ref:`RichTextEffect<class_RichTextEffect>`."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1678
+msgid "\\ **Example:** With the following script extending from :ref:`RichTextEffect<class_RichTextEffect>`:"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1690
+msgid "The above effect can be installed in **RichTextLabel** from a script:"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1711
+msgid ":ref:`bool<class_bool>` **invalidate_paragraph**\\ (\\ paragraph\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_invalidate_paragraph>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1713
+msgid "Invalidates ``paragraph`` and all subsequent paragraphs cache."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1723
+msgid ":ref:`bool<class_bool>` **is_finished**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_is_finished>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1725
+#: ../../classes/class_richtextlabel.rst:1751
+msgid "If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, returns ``true`` if the background thread has finished text processing, otherwise always return ``true``."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1735
+msgid ":ref:`bool<class_bool>` **is_menu_visible**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_is_menu_visible>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1737
+msgid "Returns whether the menu is visible. Use this instead of ``get_menu().visible`` to improve performance (so the creation of the menu is avoided)."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1747
+msgid ":ref:`bool<class_bool>` **is_ready**\\ (\\ ) |const| :ref:`🔗<class_RichTextLabel_method_is_ready>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1749
+msgid "**Deprecated:** Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` instead."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1761
+msgid "|void| **menu_option**\\ (\\ option\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_menu_option>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1763
+msgid "Executes a given action as defined in the :ref:`MenuItems<enum_RichTextLabel_MenuItems>` enum."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1773
+msgid "|void| **newline**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_newline>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1775
+msgid "Adds a newline tag to the tag stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1785
+msgid "|void| **parse_bbcode**\\ (\\ bbcode\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_RichTextLabel_method_parse_bbcode>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1787
+msgid "The assignment version of :ref:`append_text()<class_RichTextLabel_method_append_text>`. Clears the tag stack and inserts the new content."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1797
+msgid ":ref:`Dictionary<class_Dictionary>` **parse_expressions_for_values**\\ (\\ expressions\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ ) :ref:`🔗<class_RichTextLabel_method_parse_expressions_for_values>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1799
+msgid "Parses BBCode parameter ``expressions`` into a dictionary."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1809
+msgid "|void| **pop**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_pop>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1811
+msgid "Terminates the current tag. Use after ``push_*`` methods to close BBCodes manually. Does not need to follow ``add_*`` methods."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1821
+msgid "|void| **pop_all**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_pop_all>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1823
+msgid "Terminates all tags opened by ``push_*`` methods."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1833
+msgid "|void| **pop_context**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_pop_context>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1835
+msgid "Terminates tags opened after the last :ref:`push_context()<class_RichTextLabel_method_push_context>` call (including context marker), or all tags if there's no context marker on the stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1845
+msgid "|void| **push_bgcolor**\\ (\\ bgcolor\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_RichTextLabel_method_push_bgcolor>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1847
+msgid "Adds a ``[bgcolor]`` tag to the tag stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1849
+msgid "\\ **Note:** The background color has padding applied by default, which is controlled using :ref:`text_highlight_h_padding<class_RichTextLabel_theme_constant_text_highlight_h_padding>` and :ref:`text_highlight_v_padding<class_RichTextLabel_theme_constant_text_highlight_v_padding>`. This can lead to overlapping highlights if background colors are placed on neighboring lines/columns, so consider setting those theme items to ``0`` if you want to avoid this."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1859
+msgid "|void| **push_bold**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_push_bold>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1861
+msgid "Adds a ``[font]`` tag with a bold font to the tag stack. This is the same as adding a ``[b]`` tag if not currently in a ``[i]`` tag."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1871
+msgid "|void| **push_bold_italics**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_push_bold_italics>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1873
+msgid "Adds a ``[font]`` tag with a bold italics font to the tag stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1883
+msgid "|void| **push_cell**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_push_cell>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1885
+msgid "Adds a ``[cell]`` tag to the tag stack. Must be inside a ``[table]`` tag. See :ref:`push_table()<class_RichTextLabel_method_push_table>` for details. Use :ref:`set_table_column_expand()<class_RichTextLabel_method_set_table_column_expand>` to set column expansion ratio, :ref:`set_cell_border_color()<class_RichTextLabel_method_set_cell_border_color>` to set cell border, :ref:`set_cell_row_background_color()<class_RichTextLabel_method_set_cell_row_background_color>` to set cell background, :ref:`set_cell_size_override()<class_RichTextLabel_method_set_cell_size_override>` to override cell size, and :ref:`set_cell_padding()<class_RichTextLabel_method_set_cell_padding>` to set padding."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1895
+msgid "|void| **push_color**\\ (\\ color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_RichTextLabel_method_push_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1897
+msgid "Adds a ``[color]`` tag to the tag stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1907
+msgid "|void| **push_context**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_push_context>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1909
+msgid "Adds a context marker to the tag stack. See :ref:`pop_context()<class_RichTextLabel_method_pop_context>`."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1919
+msgid "|void| **push_customfx**\\ (\\ effect\\: :ref:`RichTextEffect<class_RichTextEffect>`, env\\: :ref:`Dictionary<class_Dictionary>`\\ ) :ref:`🔗<class_RichTextLabel_method_push_customfx>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1921
+msgid "Adds a custom effect tag to the tag stack. The effect does not need to be in :ref:`custom_effects<class_RichTextLabel_property_custom_effects>`. The environment is directly passed to the effect."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1931
+msgid "|void| **push_dropcap**\\ (\\ string\\: :ref:`String<class_String>`, font\\: :ref:`Font<class_Font>`, size\\: :ref:`int<class_int>`, dropcap_margins\\: :ref:`Rect2<class_Rect2>` = Rect2(0, 0, 0, 0), color\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), outline_size\\: :ref:`int<class_int>` = 0, outline_color\\: :ref:`Color<class_Color>` = Color(0, 0, 0, 0)\\ ) :ref:`🔗<class_RichTextLabel_method_push_dropcap>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1933
+msgid "Adds a ``[dropcap]`` tag to the tag stack. Drop cap (dropped capital) is a decorative element at the beginning of a paragraph that is larger than the rest of the text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1943
+msgid "|void| **push_fgcolor**\\ (\\ fgcolor\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_RichTextLabel_method_push_fgcolor>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1945
+msgid "Adds a ``[fgcolor]`` tag to the tag stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1947
+msgid "\\ **Note:** The foreground color has padding applied by default, which is controlled using :ref:`text_highlight_h_padding<class_RichTextLabel_theme_constant_text_highlight_h_padding>` and :ref:`text_highlight_v_padding<class_RichTextLabel_theme_constant_text_highlight_v_padding>`. This can lead to overlapping highlights if foreground colors are placed on neighboring lines/columns, so consider setting those theme items to ``0`` if you want to avoid this."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1957
+msgid "|void| **push_font**\\ (\\ font\\: :ref:`Font<class_Font>`, font_size\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_RichTextLabel_method_push_font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1959
+msgid "Adds a ``[font]`` tag to the tag stack. Overrides default fonts for its duration."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1961
+msgid "Passing ``0`` to ``font_size`` will use the existing default font size."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1971
+msgid "|void| **push_font_size**\\ (\\ font_size\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_push_font_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1973
+msgid "Adds a ``[font_size]`` tag to the tag stack. Overrides default font size for its duration."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1983
+msgid "|void| **push_hint**\\ (\\ description\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_RichTextLabel_method_push_hint>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1985
+msgid "Adds a ``[hint]`` tag to the tag stack. Same as BBCode ``[hint=something]{text}[/hint]``."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1995
+msgid "|void| **push_indent**\\ (\\ level\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_push_indent>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:1997
+msgid "Adds an ``[indent]`` tag to the tag stack. Multiplies ``level`` by current :ref:`tab_size<class_RichTextLabel_property_tab_size>` to determine new margin length."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2007
+msgid "|void| **push_italics**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_push_italics>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2009
+msgid "Adds a ``[font]`` tag with an italics font to the tag stack. This is the same as adding an ``[i]`` tag if not currently in a ``[b]`` tag."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2019
+msgid "|void| **push_language**\\ (\\ language\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_RichTextLabel_method_push_language>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2021
+msgid "Adds language code used for text shaping algorithm and Open-Type font features."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2031
+msgid "|void| **push_list**\\ (\\ level\\: :ref:`int<class_int>`, type\\: :ref:`ListType<enum_RichTextLabel_ListType>`, capitalize\\: :ref:`bool<class_bool>`, bullet\\: :ref:`String<class_String>` = \"•\"\\ ) :ref:`🔗<class_RichTextLabel_method_push_list>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2033
+msgid "Adds ``[ol]`` or ``[ul]`` tag to the tag stack. Multiplies ``level`` by current :ref:`tab_size<class_RichTextLabel_property_tab_size>` to determine new margin length."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2043
+msgid "|void| **push_meta**\\ (\\ data\\: :ref:`Variant<class_Variant>`, underline_mode\\: :ref:`MetaUnderline<enum_RichTextLabel_MetaUnderline>` = 1, tooltip\\: :ref:`String<class_String>` = \"\"\\ ) :ref:`🔗<class_RichTextLabel_method_push_meta>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2045
+msgid "Adds a meta tag to the tag stack. Similar to the BBCode ``[url=something]{text}[/url]``, but supports non-:ref:`String<class_String>` metadata types."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2047
+msgid "If :ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>` is ``true``, meta tags display an underline. This behavior can be customized with ``underline_mode``."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2049
+msgid "\\ **Note:** Meta tags do nothing by default when clicked. To assign behavior when clicked, connect :ref:`meta_clicked<class_RichTextLabel_signal_meta_clicked>` to a function that is called when the meta tag is clicked."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2059
+msgid "|void| **push_mono**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_push_mono>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2061
+msgid "Adds a ``[font]`` tag with a monospace font to the tag stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2071
+msgid "|void| **push_normal**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_push_normal>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2073
+msgid "Adds a ``[font]`` tag with a normal font to the tag stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2083
+msgid "|void| **push_outline_color**\\ (\\ color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_RichTextLabel_method_push_outline_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2085
+msgid "Adds a ``[outline_color]`` tag to the tag stack. Adds text outline for its duration."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2095
+msgid "|void| **push_outline_size**\\ (\\ outline_size\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_push_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2097
+msgid "Adds a ``[outline_size]`` tag to the tag stack. Overrides default text outline size for its duration."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2107
+msgid "|void| **push_paragraph**\\ (\\ alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>`, base_direction\\: :ref:`TextDirection<enum_Control_TextDirection>` = 0, language\\: :ref:`String<class_String>` = \"\", st_parser\\: :ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>` = 0, justification_flags\\: |bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] = 163, tab_stops\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>` = PackedFloat32Array()\\ ) :ref:`🔗<class_RichTextLabel_method_push_paragraph>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2109
+msgid "Adds a ``[p]`` tag to the tag stack."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2119
+msgid "|void| **push_strikethrough**\\ (\\ color\\: :ref:`Color<class_Color>` = Color(0, 0, 0, 0)\\ ) :ref:`🔗<class_RichTextLabel_method_push_strikethrough>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2121
+msgid "Adds a ``[s]`` tag to the tag stack. If ``color``'s alpha value is ``0.0``, the current font's color with its alpha multiplied by :ref:`strikethrough_alpha<class_RichTextLabel_theme_constant_strikethrough_alpha>` is used."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2131
+msgid "|void| **push_table**\\ (\\ columns\\: :ref:`int<class_int>`, inline_align\\: :ref:`InlineAlignment<enum_@GlobalScope_InlineAlignment>` = 0, align_to_row\\: :ref:`int<class_int>` = -1, name\\: :ref:`String<class_String>` = \"\"\\ ) :ref:`🔗<class_RichTextLabel_method_push_table>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2133
+msgid "Adds a ``[table=columns,inline_align]`` tag to the tag stack. Use :ref:`set_table_column_expand()<class_RichTextLabel_method_set_table_column_expand>` to set column expansion ratio. Use :ref:`push_cell()<class_RichTextLabel_method_push_cell>` to add cells. ``name`` is used as the table name for assistive apps."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2143
+msgid "|void| **push_underline**\\ (\\ color\\: :ref:`Color<class_Color>` = Color(0, 0, 0, 0)\\ ) :ref:`🔗<class_RichTextLabel_method_push_underline>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2145
+msgid "Adds a ``[u]`` tag to the tag stack. If ``color``'s alpha value is ``0.0``, the current font's color with its alpha multiplied by :ref:`underline_alpha<class_RichTextLabel_theme_constant_underline_alpha>` is used."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2155
+msgid "|void| **reload_effects**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_reload_effects>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2157
+msgid "Reloads custom effects. Useful when :ref:`custom_effects<class_RichTextLabel_property_custom_effects>` is modified manually."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2167
+msgid ":ref:`bool<class_bool>` **remove_paragraph**\\ (\\ paragraph\\: :ref:`int<class_int>`, no_invalidate\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_RichTextLabel_method_remove_paragraph>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2169
+msgid "Removes a paragraph of content from the label. Returns ``true`` if the paragraph exists."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2171
+msgid "The ``paragraph`` argument is the index of the paragraph to remove, it can take values in the interval ``[0, get_paragraph_count() - 1]``."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2173
+msgid "If ``no_invalidate`` is set to ``true``, cache for the subsequent paragraphs is not invalidated. Use it for faster updates if deleted paragraph is fully self-contained (have no unclosed tags), or this call is part of the complex edit operation and :ref:`invalidate_paragraph()<class_RichTextLabel_method_invalidate_paragraph>` will be called at the end of operation."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2183
+msgid "|void| **scroll_to_line**\\ (\\ line\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_scroll_to_line>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2185
+msgid "Scrolls the window's top line to match ``line``."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2195
+msgid "|void| **scroll_to_paragraph**\\ (\\ paragraph\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RichTextLabel_method_scroll_to_paragraph>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2197
+msgid "Scrolls the window's top line to match first line of the ``paragraph``."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2207
+msgid "|void| **scroll_to_selection**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_scroll_to_selection>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2209
+msgid "Scrolls to the beginning of the current selection."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2219
+msgid "|void| **select_all**\\ (\\ ) :ref:`🔗<class_RichTextLabel_method_select_all>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2221
+msgid "Select all the text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2223
+msgid "If :ref:`selection_enabled<class_RichTextLabel_property_selection_enabled>` is ``false``, no selection will occur."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2233
+msgid "|void| **set_cell_border_color**\\ (\\ color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_RichTextLabel_method_set_cell_border_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2235
+msgid "Sets color of a table cell border."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2245
+msgid "|void| **set_cell_padding**\\ (\\ padding\\: :ref:`Rect2<class_Rect2>`\\ ) :ref:`🔗<class_RichTextLabel_method_set_cell_padding>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2247
+msgid "Sets inner padding of a table cell."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2257
+msgid "|void| **set_cell_row_background_color**\\ (\\ odd_row_bg\\: :ref:`Color<class_Color>`, even_row_bg\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_RichTextLabel_method_set_cell_row_background_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2259
+msgid "Sets color of a table cell. Separate colors for alternating rows can be specified."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2269
+msgid "|void| **set_cell_size_override**\\ (\\ min_size\\: :ref:`Vector2<class_Vector2>`, max_size\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_RichTextLabel_method_set_cell_size_override>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2271
+msgid "Sets minimum and maximum size overrides for a table cell."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2281
+msgid "|void| **set_table_column_expand**\\ (\\ column\\: :ref:`int<class_int>`, expand\\: :ref:`bool<class_bool>`, ratio\\: :ref:`int<class_int>` = 1, shrink\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_RichTextLabel_method_set_table_column_expand>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2283
+msgid "Edits the selected column's expansion options. If ``expand`` is ``true``, the column expands in proportion to its expansion ratio versus the other columns' ratios."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2285
+msgid "For example, 2 columns with ratios 3 and 4 plus 70 pixels in available width would expand 30 and 40 pixels, respectively."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2287
+msgid "If ``expand`` is ``false``, the column will not contribute to the total ratio."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2297
+msgid "|void| **set_table_column_name**\\ (\\ column\\: :ref:`int<class_int>`, name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_RichTextLabel_method_set_table_column_name>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2299
+msgid "Sets table column name for assistive apps."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2309
+msgid "|void| **update_image**\\ (\\ key\\: :ref:`Variant<class_Variant>`, mask\\: |bitfield|\\[:ref:`ImageUpdateMask<enum_RichTextLabel_ImageUpdateMask>`\\], image\\: :ref:`Texture2D<class_Texture2D>`, width\\: :ref:`float<class_float>` = 0, height\\: :ref:`float<class_float>` = 0, color\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), inline_align\\: :ref:`InlineAlignment<enum_@GlobalScope_InlineAlignment>` = 5, region\\: :ref:`Rect2<class_Rect2>` = Rect2(0, 0, 0, 0), pad\\: :ref:`bool<class_bool>` = false, tooltip\\: :ref:`String<class_String>` = \"\", width_unit\\: :ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` = 0, height_unit\\: :ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` = 0\\ ) :ref:`🔗<class_RichTextLabel_method_update_image>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2311
+msgid "Updates the existing images with the key ``key``. Only properties specified by ``mask`` bits are updated. See :ref:`add_image()<class_RichTextLabel_method_add_image>`."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2320
+msgid "Theme Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2326
+msgid ":ref:`Color<class_Color>` **default_color** = ``Color(1, 1, 1, 1)`` :ref:`🔗<class_RichTextLabel_theme_color_default_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2328
+msgid "The default text color."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2338
+msgid ":ref:`Color<class_Color>` **font_outline_color** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_RichTextLabel_theme_color_font_outline_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2340
+msgid "The default tint of text outline."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2350
+msgid ":ref:`Color<class_Color>` **font_selected_color** = ``Color(0, 0, 0, 0)`` :ref:`🔗<class_RichTextLabel_theme_color_font_selected_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2352
+msgid "The color of selected text, used when :ref:`selection_enabled<class_RichTextLabel_property_selection_enabled>` is ``true``. If equal to ``Color(0, 0, 0, 0)``, it will be ignored."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2362
+msgid ":ref:`Color<class_Color>` **font_shadow_color** = ``Color(0, 0, 0, 0)`` :ref:`🔗<class_RichTextLabel_theme_color_font_shadow_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2364
+msgid "The color of the font's shadow."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2374
+msgid ":ref:`Color<class_Color>` **selection_color** = ``Color(0.1, 0.1, 1, 0.8)`` :ref:`🔗<class_RichTextLabel_theme_color_selection_color>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2376
+msgid "The color of the selection box."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2386
+msgid ":ref:`Color<class_Color>` **table_border** = ``Color(0, 0, 0, 0)`` :ref:`🔗<class_RichTextLabel_theme_color_table_border>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2388
+msgid "The default cell border color."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2398
+msgid ":ref:`Color<class_Color>` **table_even_row_bg** = ``Color(0, 0, 0, 0)`` :ref:`🔗<class_RichTextLabel_theme_color_table_even_row_bg>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2400
+msgid "The default background color for even rows."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2410
+msgid ":ref:`Color<class_Color>` **table_odd_row_bg** = ``Color(0, 0, 0, 0)`` :ref:`🔗<class_RichTextLabel_theme_color_table_odd_row_bg>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2412
+msgid "The default background color for odd rows."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2422
+msgid ":ref:`int<class_int>` **line_separation** = ``0`` :ref:`🔗<class_RichTextLabel_theme_constant_line_separation>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2424
+msgid "Additional vertical spacing between lines (in pixels), spacing is added to line descent. This value can be negative."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2434
+msgid ":ref:`int<class_int>` **outline_size** = ``0`` :ref:`🔗<class_RichTextLabel_theme_constant_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2436
+msgid "The size of the text outline."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2438
+msgid "\\ **Note:** If using a font with :ref:`FontFile.multichannel_signed_distance_field<class_FontFile_property_multichannel_signed_distance_field>` enabled, its :ref:`FontFile.msdf_pixel_range<class_FontFile_property_msdf_pixel_range>` must be set to at least *twice* the value of :ref:`outline_size<class_RichTextLabel_theme_constant_outline_size>` for outline rendering to look correct. Otherwise, the outline may appear to be cut off earlier than intended."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2448
+msgid ":ref:`int<class_int>` **paragraph_separation** = ``0`` :ref:`🔗<class_RichTextLabel_theme_constant_paragraph_separation>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2450
+msgid "Additional vertical spacing between paragraphs (in pixels). Spacing is added after the last line. This value can be negative."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2460
+msgid ":ref:`int<class_int>` **shadow_offset_x** = ``1`` :ref:`🔗<class_RichTextLabel_theme_constant_shadow_offset_x>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2462
+msgid "The horizontal offset of the font's shadow."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2472
+msgid ":ref:`int<class_int>` **shadow_offset_y** = ``1`` :ref:`🔗<class_RichTextLabel_theme_constant_shadow_offset_y>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2474
+msgid "The vertical offset of the font's shadow."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2484
+msgid ":ref:`int<class_int>` **shadow_outline_size** = ``1`` :ref:`🔗<class_RichTextLabel_theme_constant_shadow_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2486
+msgid "The size of the shadow outline."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2496
+msgid ":ref:`int<class_int>` **strikethrough_alpha** = ``50`` :ref:`🔗<class_RichTextLabel_theme_constant_strikethrough_alpha>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2498
+msgid "The default strikethrough color transparency (percent). For strikethroughs with a custom color, this theme item is only used if the custom color's alpha is ``0.0`` (fully transparent)."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2508
+msgid ":ref:`int<class_int>` **table_h_separation** = ``3`` :ref:`🔗<class_RichTextLabel_theme_constant_table_h_separation>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2510
+msgid "The horizontal separation of elements in a table."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2520
+msgid ":ref:`int<class_int>` **table_v_separation** = ``3`` :ref:`🔗<class_RichTextLabel_theme_constant_table_v_separation>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2522
+msgid "The vertical separation of elements in a table."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2532
+msgid ":ref:`int<class_int>` **text_highlight_h_padding** = ``3`` :ref:`🔗<class_RichTextLabel_theme_constant_text_highlight_h_padding>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2534
+msgid "The horizontal padding around boxes drawn by the ``[fgcolor]`` and ``[bgcolor]`` tags. This does not affect the appearance of text selection. To avoid any risk of neighboring highlights overlapping each other, set this to ``0`` to disable padding."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2544
+msgid ":ref:`int<class_int>` **text_highlight_v_padding** = ``3`` :ref:`🔗<class_RichTextLabel_theme_constant_text_highlight_v_padding>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2546
+msgid "The vertical padding around boxes drawn by the ``[fgcolor]`` and ``[bgcolor]`` tags. This does not affect the appearance of text selection. To avoid any risk of neighboring highlights overlapping each other, set this to ``0`` to disable padding."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2556
+msgid ":ref:`int<class_int>` **underline_alpha** = ``50`` :ref:`🔗<class_RichTextLabel_theme_constant_underline_alpha>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2558
+msgid "The default underline color transparency (percent). For underlines with a custom color, this theme item is only used if the custom color's alpha is ``0.0`` (fully transparent)."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2568
+msgid ":ref:`Font<class_Font>` **bold_font** :ref:`🔗<class_RichTextLabel_theme_font_bold_font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2570
+msgid "The font used for bold text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2580
+msgid ":ref:`Font<class_Font>` **bold_italics_font** :ref:`🔗<class_RichTextLabel_theme_font_bold_italics_font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2582
+msgid "The font used for bold italics text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2592
+msgid ":ref:`Font<class_Font>` **italics_font** :ref:`🔗<class_RichTextLabel_theme_font_italics_font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2594
+msgid "The font used for italics text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2604
+msgid ":ref:`Font<class_Font>` **mono_font** :ref:`🔗<class_RichTextLabel_theme_font_mono_font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2606
+msgid "The font used for monospace text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2616
+msgid ":ref:`Font<class_Font>` **normal_font** :ref:`🔗<class_RichTextLabel_theme_font_normal_font>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2618
+msgid "The default text font."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2628
+msgid ":ref:`int<class_int>` **bold_font_size** :ref:`🔗<class_RichTextLabel_theme_font_size_bold_font_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2630
+msgid "The font size used for bold text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2640
+msgid ":ref:`int<class_int>` **bold_italics_font_size** :ref:`🔗<class_RichTextLabel_theme_font_size_bold_italics_font_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2642
+msgid "The font size used for bold italics text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2652
+msgid ":ref:`int<class_int>` **italics_font_size** :ref:`🔗<class_RichTextLabel_theme_font_size_italics_font_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2654
+msgid "The font size used for italics text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2664
+msgid ":ref:`int<class_int>` **mono_font_size** :ref:`🔗<class_RichTextLabel_theme_font_size_mono_font_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2666
+msgid "The font size used for monospace text."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2676
+msgid ":ref:`int<class_int>` **normal_font_size** :ref:`🔗<class_RichTextLabel_theme_font_size_normal_font_size>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2678
+msgid "The default text font size."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2688
+msgid ":ref:`Texture2D<class_Texture2D>` **horizontal_rule** :ref:`🔗<class_RichTextLabel_theme_icon_horizontal_rule>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2690
+msgid "The horizontal rule texture."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2700
+msgid ":ref:`StyleBox<class_StyleBox>` **focus** :ref:`🔗<class_RichTextLabel_theme_style_focus>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2702
+msgid "The background used when the **RichTextLabel** is focused. The :ref:`focus<class_RichTextLabel_theme_style_focus>` :ref:`StyleBox<class_StyleBox>` is displayed *over* the base :ref:`StyleBox<class_StyleBox>`, so a partially transparent :ref:`StyleBox<class_StyleBox>` should be used to ensure the base :ref:`StyleBox<class_StyleBox>` remains visible. A :ref:`StyleBox<class_StyleBox>` that represents an outline or an underline works well for this purpose. To disable the focus visual effect, assign a :ref:`StyleBoxEmpty<class_StyleBoxEmpty>` resource. Note that disabling the focus visual effect will harm keyboard/controller navigation usability, so this is not recommended for accessibility reasons."
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2712
+msgid ":ref:`StyleBox<class_StyleBox>` **normal** :ref:`🔗<class_RichTextLabel_theme_style_normal>`"
+msgstr ""
+
+#: ../../classes/class_richtextlabel.rst:2714
+msgid "The normal background for the **RichTextLabel**."
+msgstr ""

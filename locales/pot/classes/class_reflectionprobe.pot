@@ -1,0 +1,523 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_reflectionprobe.rst:-1
+msgid "environment, envmap"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:14
+msgid "ReflectionProbe"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:16
+msgid "**Inherits:** :ref:`VisualInstance3D<class_VisualInstance3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:18
+msgid "Captures its surroundings to create fast, accurate reflections from a given point."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:23
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:25
+msgid "Captures its surroundings as a cubemap, and stores versions of it with increasing levels of blur to simulate different material roughnesses."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:27
+msgid "The **ReflectionProbe** is used to create high-quality reflections at a low performance cost (when :ref:`update_mode<class_ReflectionProbe_property_update_mode>` is :ref:`UPDATE_ONCE<class_ReflectionProbe_constant_UPDATE_ONCE>`). **ReflectionProbe**\\ s can be blended together and with the rest of the scene smoothly. **ReflectionProbe**\\ s can also be combined with :ref:`VoxelGI<class_VoxelGI>`, SDFGI (:ref:`Environment.sdfgi_enabled<class_Environment_property_sdfgi_enabled>`) and screen-space reflections (:ref:`Environment.ssr_enabled<class_Environment_property_ssr_enabled>`) to get more accurate reflections in specific areas. **ReflectionProbe**\\ s render all objects within their :ref:`cull_mask<class_ReflectionProbe_property_cull_mask>`, so updating them can be quite expensive. It is best to update them once with the important static objects and then leave them as-is."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:29
+msgid "\\ **Note:** Unlike :ref:`VoxelGI<class_VoxelGI>` and SDFGI, **ReflectionProbe**\\ s only source their environment from a :ref:`WorldEnvironment<class_WorldEnvironment>` node. If you specify an :ref:`Environment<class_Environment>` resource within a :ref:`Camera3D<class_Camera3D>` node, it will be ignored by the **ReflectionProbe**. This can lead to incorrect lighting within the **ReflectionProbe**."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:31
+msgid "\\ **Note:** When using the Mobile rendering method, only ``8`` reflection probes can be displayed on each mesh resource, while the Compatibility rendering method only supports up to ``2`` reflection probes on each mesh. Attempting to display more than ``8`` reflection probes on a single mesh resource using the Mobile renderer will result in reflection probes flickering in and out as the camera moves, while the Compatibility renderer will not render any additional probes if more than ``2`` reflection probes are being used."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:33
+msgid "\\ **Note:** When using the Mobile rendering method, reflection probes will only correctly affect meshes whose visibility AABB intersects with the reflection probe's AABB. If using a shader to deform the mesh in a way that makes it go outside its AABB, :ref:`GeometryInstance3D.extra_cull_margin<class_GeometryInstance3D_property_extra_cull_margin>` must be increased on the mesh. Otherwise, the reflection probe may not be visible on the mesh."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:38
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:40
+msgid ":doc:`Reflection probes <../tutorials/3d/global_illumination/reflection_probes>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:45
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:51
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:51
+msgid ":ref:`ambient_color<class_ReflectionProbe_property_ambient_color>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:51
+msgid "``Color(0, 0, 0, 1)``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:53
+#: ../../classes/class_reflectionprobe.rst:57
+#: ../../classes/class_reflectionprobe.rst:65
+#: ../../classes/class_reflectionprobe.rst:69
+#: ../../classes/class_reflectionprobe.rst:71
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:53
+msgid ":ref:`ambient_color_energy<class_ReflectionProbe_property_ambient_color_energy>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:53
+#: ../../classes/class_reflectionprobe.rst:57
+#: ../../classes/class_reflectionprobe.rst:65
+#: ../../classes/class_reflectionprobe.rst:71
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:55
+msgid ":ref:`AmbientMode<enum_ReflectionProbe_AmbientMode>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:55
+msgid ":ref:`ambient_mode<class_ReflectionProbe_property_ambient_mode>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:55
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:57
+msgid ":ref:`blend_distance<class_ReflectionProbe_property_blend_distance>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:59
+#: ../../classes/class_reflectionprobe.rst:63
+#: ../../classes/class_reflectionprobe.rst:67
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:59
+msgid ":ref:`box_projection<class_ReflectionProbe_property_box_projection>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:59
+#: ../../classes/class_reflectionprobe.rst:63
+#: ../../classes/class_reflectionprobe.rst:67
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:61
+#: ../../classes/class_reflectionprobe.rst:75
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:61
+msgid ":ref:`cull_mask<class_ReflectionProbe_property_cull_mask>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:61
+#: ../../classes/class_reflectionprobe.rst:75
+msgid "``1048575``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:63
+msgid ":ref:`enable_shadows<class_ReflectionProbe_property_enable_shadows>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:65
+msgid ":ref:`intensity<class_ReflectionProbe_property_intensity>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:67
+msgid ":ref:`interior<class_ReflectionProbe_property_interior>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:69
+msgid ":ref:`max_distance<class_ReflectionProbe_property_max_distance>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:69
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:71
+msgid ":ref:`mesh_lod_threshold<class_ReflectionProbe_property_mesh_lod_threshold>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:73
+#: ../../classes/class_reflectionprobe.rst:77
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:73
+msgid ":ref:`origin_offset<class_ReflectionProbe_property_origin_offset>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:73
+msgid "``Vector3(0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:75
+msgid ":ref:`reflection_mask<class_ReflectionProbe_property_reflection_mask>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:77
+msgid ":ref:`size<class_ReflectionProbe_property_size>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:77
+msgid "``Vector3(20, 20, 20)``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:79
+msgid ":ref:`UpdateMode<enum_ReflectionProbe_UpdateMode>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:79
+msgid ":ref:`update_mode<class_ReflectionProbe_property_update_mode>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:79
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:89
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:95
+msgid "enum **UpdateMode**: :ref:`🔗<enum_ReflectionProbe_UpdateMode>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:101
+msgid ":ref:`UpdateMode<enum_ReflectionProbe_UpdateMode>` **UPDATE_ONCE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:103
+msgid "Update the probe once on the next frame (recommended for most objects). The corresponding radiance map will be generated over the following six frames. This takes more time to update than :ref:`UPDATE_ALWAYS<class_ReflectionProbe_constant_UPDATE_ALWAYS>`, but it has a lower performance cost and can result in higher-quality reflections. The ReflectionProbe is updated when its transform changes, but not when nearby geometry changes. You can force a **ReflectionProbe** update by moving the **ReflectionProbe** slightly in any direction."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:109
+msgid ":ref:`UpdateMode<enum_ReflectionProbe_UpdateMode>` **UPDATE_ALWAYS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:111
+msgid "Update the probe every frame. This provides better results for fast-moving dynamic objects (such as cars). However, it has a significant performance cost. Due to the cost, it's recommended to only use one ReflectionProbe with :ref:`UPDATE_ALWAYS<class_ReflectionProbe_constant_UPDATE_ALWAYS>` at most per scene. For all other use cases, use :ref:`UPDATE_ONCE<class_ReflectionProbe_constant_UPDATE_ONCE>`."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:121
+msgid "enum **AmbientMode**: :ref:`🔗<enum_ReflectionProbe_AmbientMode>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:127
+msgid ":ref:`AmbientMode<enum_ReflectionProbe_AmbientMode>` **AMBIENT_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:129
+msgid "Do not apply any ambient lighting inside the **ReflectionProbe**'s box defined by its :ref:`size<class_ReflectionProbe_property_size>`."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:135
+msgid ":ref:`AmbientMode<enum_ReflectionProbe_AmbientMode>` **AMBIENT_ENVIRONMENT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:137
+msgid "Apply automatically-sourced environment lighting inside the **ReflectionProbe**'s box defined by its :ref:`size<class_ReflectionProbe_property_size>`."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:143
+msgid ":ref:`AmbientMode<enum_ReflectionProbe_AmbientMode>` **AMBIENT_COLOR** = ``2``"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:145
+msgid "Apply custom ambient lighting inside the **ReflectionProbe**'s box defined by its :ref:`size<class_ReflectionProbe_property_size>`. See :ref:`ambient_color<class_ReflectionProbe_property_ambient_color>` and :ref:`ambient_color_energy<class_ReflectionProbe_property_ambient_color_energy>`."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:154
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:160
+msgid ":ref:`Color<class_Color>` **ambient_color** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_ReflectionProbe_property_ambient_color>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:164
+msgid "|void| **set_ambient_color**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:165
+msgid ":ref:`Color<class_Color>` **get_ambient_color**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:167
+msgid "The custom ambient color to use within the **ReflectionProbe**'s box defined by its :ref:`size<class_ReflectionProbe_property_size>`. Only effective if :ref:`ambient_mode<class_ReflectionProbe_property_ambient_mode>` is :ref:`AMBIENT_COLOR<class_ReflectionProbe_constant_AMBIENT_COLOR>`."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:177
+msgid ":ref:`float<class_float>` **ambient_color_energy** = ``1.0`` :ref:`🔗<class_ReflectionProbe_property_ambient_color_energy>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:181
+msgid "|void| **set_ambient_color_energy**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:182
+msgid ":ref:`float<class_float>` **get_ambient_color_energy**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:184
+msgid "The custom ambient color energy to use within the **ReflectionProbe**'s box defined by its :ref:`size<class_ReflectionProbe_property_size>`. Only effective if :ref:`ambient_mode<class_ReflectionProbe_property_ambient_mode>` is :ref:`AMBIENT_COLOR<class_ReflectionProbe_constant_AMBIENT_COLOR>`."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:194
+msgid ":ref:`AmbientMode<enum_ReflectionProbe_AmbientMode>` **ambient_mode** = ``1`` :ref:`🔗<class_ReflectionProbe_property_ambient_mode>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:198
+msgid "|void| **set_ambient_mode**\\ (\\ value\\: :ref:`AmbientMode<enum_ReflectionProbe_AmbientMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:199
+msgid ":ref:`AmbientMode<enum_ReflectionProbe_AmbientMode>` **get_ambient_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:201
+msgid "The ambient color to use within the **ReflectionProbe**'s box defined by its :ref:`size<class_ReflectionProbe_property_size>`. The ambient color will smoothly blend with other **ReflectionProbe**\\ s and the rest of the scene (outside the **ReflectionProbe**'s box defined by its :ref:`size<class_ReflectionProbe_property_size>`)."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:211
+msgid ":ref:`float<class_float>` **blend_distance** = ``1.0`` :ref:`🔗<class_ReflectionProbe_property_blend_distance>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:215
+msgid "|void| **set_blend_distance**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:216
+msgid ":ref:`float<class_float>` **get_blend_distance**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:218
+msgid "Defines the distance in meters over which a probe blends into the scene."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:228
+msgid ":ref:`bool<class_bool>` **box_projection** = ``false`` :ref:`🔗<class_ReflectionProbe_property_box_projection>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:232
+msgid "|void| **set_enable_box_projection**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:233
+msgid ":ref:`bool<class_bool>` **is_box_projection_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:235
+msgid "If ``true``, enables box projection. This makes reflections look more correct in rectangle-shaped rooms by offsetting the reflection center depending on the camera's location."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:237
+msgid "\\ **Note:** To better fit rectangle-shaped rooms that are not aligned to the grid, you can rotate the **ReflectionProbe** node."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:247
+msgid ":ref:`int<class_int>` **cull_mask** = ``1048575`` :ref:`🔗<class_ReflectionProbe_property_cull_mask>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:251
+msgid "|void| **set_cull_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:252
+msgid ":ref:`int<class_int>` **get_cull_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:254
+msgid "Sets the cull mask which determines what objects are drawn by this probe. Every :ref:`VisualInstance3D<class_VisualInstance3D>` with a layer included in this cull mask will be rendered by the probe. It is best to only include large objects which are likely to take up a lot of space in the reflection in order to save on rendering cost."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:256
+msgid "This can also be used to prevent an object from reflecting upon itself (for instance, a **ReflectionProbe** centered on a vehicle)."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:266
+msgid ":ref:`bool<class_bool>` **enable_shadows** = ``false`` :ref:`🔗<class_ReflectionProbe_property_enable_shadows>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:270
+msgid "|void| **set_enable_shadows**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:271
+msgid ":ref:`bool<class_bool>` **are_shadows_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:273
+msgid "If ``true``, computes shadows in the reflection probe. This makes the reflection probe slower to render; you may want to disable this if using the :ref:`UPDATE_ALWAYS<class_ReflectionProbe_constant_UPDATE_ALWAYS>` :ref:`update_mode<class_ReflectionProbe_property_update_mode>`."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:283
+msgid ":ref:`float<class_float>` **intensity** = ``1.0`` :ref:`🔗<class_ReflectionProbe_property_intensity>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:287
+msgid "|void| **set_intensity**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:288
+msgid ":ref:`float<class_float>` **get_intensity**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:290
+msgid "Defines the reflection intensity. Intensity modulates the strength of the reflection."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:300
+msgid ":ref:`bool<class_bool>` **interior** = ``false`` :ref:`🔗<class_ReflectionProbe_property_interior>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:304
+msgid "|void| **set_as_interior**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:305
+msgid ":ref:`bool<class_bool>` **is_set_as_interior**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:307
+msgid "If ``true``, reflections will ignore sky contribution."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:317
+msgid ":ref:`float<class_float>` **max_distance** = ``0.0`` :ref:`🔗<class_ReflectionProbe_property_max_distance>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:321
+msgid "|void| **set_max_distance**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:322
+msgid ":ref:`float<class_float>` **get_max_distance**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:324
+msgid "The maximum distance away from the **ReflectionProbe** an object can be before it is culled. Decrease this to improve performance, especially when using the :ref:`UPDATE_ALWAYS<class_ReflectionProbe_constant_UPDATE_ALWAYS>` :ref:`update_mode<class_ReflectionProbe_property_update_mode>`."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:326
+msgid "\\ **Note:** The maximum reflection distance is always at least equal to the probe's extents. This means that decreasing :ref:`max_distance<class_ReflectionProbe_property_max_distance>` will not always cull objects from reflections, especially if the reflection probe's box defined by its :ref:`size<class_ReflectionProbe_property_size>` is already large."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:336
+msgid ":ref:`float<class_float>` **mesh_lod_threshold** = ``1.0`` :ref:`🔗<class_ReflectionProbe_property_mesh_lod_threshold>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:340
+msgid "|void| **set_mesh_lod_threshold**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:341
+msgid ":ref:`float<class_float>` **get_mesh_lod_threshold**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:343
+msgid "The automatic LOD bias to use for meshes rendered within the **ReflectionProbe** (this is analog to :ref:`Viewport.mesh_lod_threshold<class_Viewport_property_mesh_lod_threshold>`). Higher values will use less detailed versions of meshes that have LOD variations generated. If set to ``0.0``, automatic LOD is disabled. Increase :ref:`mesh_lod_threshold<class_ReflectionProbe_property_mesh_lod_threshold>` to improve performance at the cost of geometry detail, especially when using the :ref:`UPDATE_ALWAYS<class_ReflectionProbe_constant_UPDATE_ALWAYS>` :ref:`update_mode<class_ReflectionProbe_property_update_mode>`."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:345
+msgid "\\ **Note:** :ref:`mesh_lod_threshold<class_ReflectionProbe_property_mesh_lod_threshold>` does not affect :ref:`GeometryInstance3D<class_GeometryInstance3D>` visibility ranges (also known as \"manual\" LOD or hierarchical LOD)."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:355
+msgid ":ref:`Vector3<class_Vector3>` **origin_offset** = ``Vector3(0, 0, 0)`` :ref:`🔗<class_ReflectionProbe_property_origin_offset>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:359
+msgid "|void| **set_origin_offset**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:360
+msgid ":ref:`Vector3<class_Vector3>` **get_origin_offset**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:362
+msgid "Sets the origin offset to be used when this **ReflectionProbe** is in :ref:`box_projection<class_ReflectionProbe_property_box_projection>` mode. This can be set to a non-zero value to ensure a reflection fits a rectangle-shaped room, while reducing the number of objects that \"get in the way\" of the reflection."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:372
+msgid ":ref:`int<class_int>` **reflection_mask** = ``1048575`` :ref:`🔗<class_ReflectionProbe_property_reflection_mask>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:376
+msgid "|void| **set_reflection_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:377
+msgid ":ref:`int<class_int>` **get_reflection_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:379
+msgid "Sets the reflection mask which determines what objects have reflections applied from this probe. Every :ref:`VisualInstance3D<class_VisualInstance3D>` with a layer included in this reflection mask will have reflections applied from this probe. See also :ref:`cull_mask<class_ReflectionProbe_property_cull_mask>`, which can be used to exclude objects from appearing in the reflection while still making them affected by the **ReflectionProbe**."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:389
+msgid ":ref:`Vector3<class_Vector3>` **size** = ``Vector3(20, 20, 20)`` :ref:`🔗<class_ReflectionProbe_property_size>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:393
+msgid "|void| **set_size**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:394
+msgid ":ref:`Vector3<class_Vector3>` **get_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:396
+msgid "The size of the reflection probe. The larger the size, the more space covered by the probe, which will lower the perceived resolution. It is best to keep the size only as large as you need it."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:398
+msgid "\\ **Note:** To better fit areas that are not aligned to the grid, you can rotate the **ReflectionProbe** node."
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:408
+msgid ":ref:`UpdateMode<enum_ReflectionProbe_UpdateMode>` **update_mode** = ``0`` :ref:`🔗<class_ReflectionProbe_property_update_mode>`"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:412
+msgid "|void| **set_update_mode**\\ (\\ value\\: :ref:`UpdateMode<enum_ReflectionProbe_UpdateMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:413
+msgid ":ref:`UpdateMode<enum_ReflectionProbe_UpdateMode>` **get_update_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_reflectionprobe.rst:415
+msgid "Sets how frequently the **ReflectionProbe** is updated. Can be :ref:`UPDATE_ONCE<class_ReflectionProbe_constant_UPDATE_ONCE>` or :ref:`UPDATE_ALWAYS<class_ReflectionProbe_constant_UPDATE_ALWAYS>`."
+msgstr ""

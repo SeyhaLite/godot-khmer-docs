@@ -1,0 +1,134 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_mutex.rst:11
+msgid "Mutex"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:15
+msgid "A binary :ref:`Semaphore<class_Semaphore>` for synchronization of multiple :ref:`Thread<class_Thread>`\\ s."
+msgstr ""
+
+#: ../../classes/class_mutex.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:22
+msgid "A synchronization mutex (mutual exclusion). This is used to synchronize multiple :ref:`Thread<class_Thread>`\\ s, and is equivalent to a binary :ref:`Semaphore<class_Semaphore>`. It guarantees that only one thread can access a critical section at a time."
+msgstr ""
+
+#: ../../classes/class_mutex.rst:24
+msgid "This is a reentrant mutex, meaning that it can be locked multiple times by one thread, provided it also unlocks it as many times."
+msgstr ""
+
+#: ../../classes/class_mutex.rst:26
+msgid "\\ **Warning:** To ensure proper cleanup without crashes or deadlocks, the following conditions must be met:"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:28
+msgid "When a **Mutex**'s reference count reaches zero and it is therefore destroyed, no threads (including the one on which the destruction will happen) must have it locked."
+msgstr ""
+
+#: ../../classes/class_mutex.rst:30
+msgid "When a :ref:`Thread<class_Thread>`'s reference count reaches zero and it is therefore destroyed, it must not have any mutex locked."
+msgstr ""
+
+#: ../../classes/class_mutex.rst:35
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:37
+msgid ":doc:`Using multiple threads <../tutorials/performance/using_multiple_threads>`"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:39
+msgid ":doc:`Thread-safe APIs <../tutorials/performance/thread_safe_apis>`"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:44
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:50
+#: ../../classes/class_mutex.rst:54
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:50
+msgid ":ref:`lock<class_Mutex_method_lock>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:52
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:52
+msgid ":ref:`try_lock<class_Mutex_method_try_lock>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:54
+msgid ":ref:`unlock<class_Mutex_method_unlock>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:64
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:70
+msgid "|void| **lock**\\ (\\ ) :ref:`🔗<class_Mutex_method_lock>`"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:72
+msgid "Locks this **Mutex**, blocks until it is unlocked by the current owner."
+msgstr ""
+
+#: ../../classes/class_mutex.rst:74
+msgid "\\ **Note:** This function returns without blocking if the thread already has ownership of the mutex."
+msgstr ""
+
+#: ../../classes/class_mutex.rst:84
+msgid ":ref:`bool<class_bool>` **try_lock**\\ (\\ ) :ref:`🔗<class_Mutex_method_try_lock>`"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:86
+msgid "Tries locking this **Mutex**, but does not block. Returns ``true`` on success, ``false`` otherwise."
+msgstr ""
+
+#: ../../classes/class_mutex.rst:88
+msgid "\\ **Note:** This function returns ``true`` if the thread already has ownership of the mutex."
+msgstr ""
+
+#: ../../classes/class_mutex.rst:98
+msgid "|void| **unlock**\\ (\\ ) :ref:`🔗<class_Mutex_method_unlock>`"
+msgstr ""
+
+#: ../../classes/class_mutex.rst:100
+msgid "Unlocks this **Mutex**, leaving it to other threads."
+msgstr ""
+
+#: ../../classes/class_mutex.rst:102
+msgid "\\ **Note:** If a thread called :ref:`lock()<class_Mutex_method_lock>` or :ref:`try_lock()<class_Mutex_method_try_lock>` multiple times while already having ownership of the mutex, it must also call :ref:`unlock()<class_Mutex_method_unlock>` the same number of times in order to unlock it correctly."
+msgstr ""
+
+#: ../../classes/class_mutex.rst:104
+msgid "\\ **Warning:** Calling :ref:`unlock()<class_Mutex_method_unlock>` more times than :ref:`lock()<class_Mutex_method_lock>` on a given thread, thus ending up trying to unlock a non-locked mutex, is wrong and may causes crashes or deadlocks."
+msgstr ""

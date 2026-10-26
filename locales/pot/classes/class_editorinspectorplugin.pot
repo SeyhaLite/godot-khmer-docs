@@ -1,0 +1,208 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editorinspectorplugin.rst:11
+msgid "EditorInspectorPlugin"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:15
+msgid "Plugin for adding custom property editors on the inspector."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:22
+msgid "**EditorInspectorPlugin** allows adding custom property editors to :ref:`EditorInspector<class_EditorInspector>`."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:24
+msgid "When an object is edited, the :ref:`_can_handle()<class_EditorInspectorPlugin_private_method__can_handle>` function is called and must return ``true`` if the object type is supported."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:26
+msgid "If supported, the function :ref:`_parse_begin()<class_EditorInspectorPlugin_private_method__parse_begin>` will be called, allowing to place custom controls at the beginning of the class."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:28
+msgid "Subsequently, the :ref:`_parse_category()<class_EditorInspectorPlugin_private_method__parse_category>` and :ref:`_parse_property()<class_EditorInspectorPlugin_private_method__parse_property>` are called for every category and property. They offer the ability to add custom controls to the inspector too."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:30
+msgid "Finally, :ref:`_parse_end()<class_EditorInspectorPlugin_private_method__parse_end>` will be called."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:32
+msgid "On each of these calls, the \"add\" functions can be called."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:34
+msgid "To use **EditorInspectorPlugin**, register it using the :ref:`EditorPlugin.add_inspector_plugin()<class_EditorPlugin_method_add_inspector_plugin>` method first."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:39
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:41
+msgid ":doc:`Inspector plugins <../tutorials/plugins/editor/inspector_plugins>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:46
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:52
+#: ../../classes/class_editorinspectorplugin.rst:62
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:52
+msgid ":ref:`_can_handle<class_EditorInspectorPlugin_private_method__can_handle>`\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:54
+#: ../../classes/class_editorinspectorplugin.rst:56
+#: ../../classes/class_editorinspectorplugin.rst:58
+#: ../../classes/class_editorinspectorplugin.rst:60
+#: ../../classes/class_editorinspectorplugin.rst:64
+#: ../../classes/class_editorinspectorplugin.rst:66
+#: ../../classes/class_editorinspectorplugin.rst:68
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:54
+msgid ":ref:`_parse_begin<class_EditorInspectorPlugin_private_method__parse_begin>`\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:56
+msgid ":ref:`_parse_category<class_EditorInspectorPlugin_private_method__parse_category>`\\ (\\ object\\: :ref:`Object<class_Object>`, category\\: :ref:`String<class_String>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:58
+msgid ":ref:`_parse_end<class_EditorInspectorPlugin_private_method__parse_end>`\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:60
+msgid ":ref:`_parse_group<class_EditorInspectorPlugin_private_method__parse_group>`\\ (\\ object\\: :ref:`Object<class_Object>`, group\\: :ref:`String<class_String>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:62
+msgid ":ref:`_parse_property<class_EditorInspectorPlugin_private_method__parse_property>`\\ (\\ object\\: :ref:`Object<class_Object>`, type\\: :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>`, name\\: :ref:`String<class_String>`, hint_type\\: :ref:`PropertyHint<enum_@GlobalScope_PropertyHint>`, hint_string\\: :ref:`String<class_String>`, usage_flags\\: |bitfield|\\[:ref:`PropertyUsageFlags<enum_@GlobalScope_PropertyUsageFlags>`\\], wide\\: :ref:`bool<class_bool>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:64
+msgid ":ref:`add_custom_control<class_EditorInspectorPlugin_method_add_custom_control>`\\ (\\ control\\: :ref:`Control<class_Control>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:66
+msgid ":ref:`add_property_editor<class_EditorInspectorPlugin_method_add_property_editor>`\\ (\\ property\\: :ref:`String<class_String>`, editor\\: :ref:`Control<class_Control>`, add_to_end\\: :ref:`bool<class_bool>` = false, label\\: :ref:`String<class_String>` = \"\"\\ )"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:68
+msgid ":ref:`add_property_editor_for_multiple_properties<class_EditorInspectorPlugin_method_add_property_editor_for_multiple_properties>`\\ (\\ label\\: :ref:`String<class_String>`, properties\\: :ref:`PackedStringArray<class_PackedStringArray>`, editor\\: :ref:`Control<class_Control>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:78
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:84
+msgid ":ref:`bool<class_bool>` **_can_handle**\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) |virtual| |const| :ref:`🔗<class_EditorInspectorPlugin_private_method__can_handle>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:86
+msgid "Returns ``true`` if this object can be handled by this plugin."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:96
+msgid "|void| **_parse_begin**\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) |virtual| :ref:`🔗<class_EditorInspectorPlugin_private_method__parse_begin>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:98
+msgid "Called to allow adding controls at the beginning of the property list for ``object``."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:108
+msgid "|void| **_parse_category**\\ (\\ object\\: :ref:`Object<class_Object>`, category\\: :ref:`String<class_String>`\\ ) |virtual| :ref:`🔗<class_EditorInspectorPlugin_private_method__parse_category>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:110
+msgid "Called to allow adding controls at the beginning of a category in the property list for ``object``."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:120
+msgid "|void| **_parse_end**\\ (\\ object\\: :ref:`Object<class_Object>`\\ ) |virtual| :ref:`🔗<class_EditorInspectorPlugin_private_method__parse_end>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:122
+msgid "Called to allow adding controls at the end of the property list for ``object``."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:132
+msgid "|void| **_parse_group**\\ (\\ object\\: :ref:`Object<class_Object>`, group\\: :ref:`String<class_String>`\\ ) |virtual| :ref:`🔗<class_EditorInspectorPlugin_private_method__parse_group>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:134
+msgid "Called to allow adding controls at the beginning of a group or a sub-group in the property list for ``object``."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:144
+msgid ":ref:`bool<class_bool>` **_parse_property**\\ (\\ object\\: :ref:`Object<class_Object>`, type\\: :ref:`Variant.Type<enum_@GlobalScope_Variant.Type>`, name\\: :ref:`String<class_String>`, hint_type\\: :ref:`PropertyHint<enum_@GlobalScope_PropertyHint>`, hint_string\\: :ref:`String<class_String>`, usage_flags\\: |bitfield|\\[:ref:`PropertyUsageFlags<enum_@GlobalScope_PropertyUsageFlags>`\\], wide\\: :ref:`bool<class_bool>`\\ ) |virtual| :ref:`🔗<class_EditorInspectorPlugin_private_method__parse_property>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:146
+msgid "Called to allow adding property-specific editors to the property list for ``object``. The added editor control must extend :ref:`EditorProperty<class_EditorProperty>`. Returning ``true`` removes the built-in editor for this property, otherwise allows to insert a custom editor before the built-in one."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:156
+msgid "|void| **add_custom_control**\\ (\\ control\\: :ref:`Control<class_Control>`\\ ) :ref:`🔗<class_EditorInspectorPlugin_method_add_custom_control>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:158
+msgid "Adds a custom control, which is not necessarily a property editor."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:168
+msgid "|void| **add_property_editor**\\ (\\ property\\: :ref:`String<class_String>`, editor\\: :ref:`Control<class_Control>`, add_to_end\\: :ref:`bool<class_bool>` = false, label\\: :ref:`String<class_String>` = \"\"\\ ) :ref:`🔗<class_EditorInspectorPlugin_method_add_property_editor>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:170
+msgid "Adds a property editor for an individual property. The ``editor`` control must extend :ref:`EditorProperty<class_EditorProperty>`."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:172
+msgid "There can be multiple property editors for a property. If ``add_to_end`` is ``true``, this newly added editor will be displayed after all the other editors of the property whose ``add_to_end`` is ``false``. For example, the editor uses this parameter to add an \"Edit Region\" button for :ref:`Sprite2D.region_rect<class_Sprite2D_property_region_rect>` below the regular :ref:`Rect2<class_Rect2>` editor."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:174
+msgid "\\ ``label`` can be used to choose a custom label for the property editor in the inspector. If left empty, the label is computed from the name of the property instead."
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:184
+msgid "|void| **add_property_editor_for_multiple_properties**\\ (\\ label\\: :ref:`String<class_String>`, properties\\: :ref:`PackedStringArray<class_PackedStringArray>`, editor\\: :ref:`Control<class_Control>`\\ ) :ref:`🔗<class_EditorInspectorPlugin_method_add_property_editor_for_multiple_properties>`"
+msgstr ""
+
+#: ../../classes/class_editorinspectorplugin.rst:186
+msgid "Adds an editor that allows modifying multiple properties. The ``editor`` control must extend :ref:`EditorProperty<class_EditorProperty>`."
+msgstr ""

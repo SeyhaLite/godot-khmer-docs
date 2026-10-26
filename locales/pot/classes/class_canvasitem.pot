@@ -1,0 +1,1833 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_canvasitem.rst:11
+msgid "CanvasItem"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:13
+msgid "**Inherits:** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:15
+msgid "**Inherited By:** :ref:`Control<class_Control>`, :ref:`Node2D<class_Node2D>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:17
+msgid "Abstract base class for everything in 2D space."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:24
+msgid "Abstract base class for everything in 2D space. Canvas items are laid out in a tree; children inherit and extend their parent's transform. **CanvasItem** is extended by :ref:`Control<class_Control>` for GUI-related nodes, and by :ref:`Node2D<class_Node2D>` for 2D game objects."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:26
+msgid "Any **CanvasItem** can draw. For this, :ref:`queue_redraw()<class_CanvasItem_method_queue_redraw>` is called by the engine, then :ref:`NOTIFICATION_DRAW<class_CanvasItem_constant_NOTIFICATION_DRAW>` will be received on idle time to request a redraw. Because of this, canvas items don't need to be redrawn on every frame, improving the performance significantly. Several functions for drawing on the **CanvasItem** are provided (see ``draw_*`` functions). However, they can only be used inside :ref:`_draw()<class_CanvasItem_private_method__draw>`, its corresponding :ref:`Object._notification()<class_Object_private_method__notification>` or methods connected to the :ref:`draw<class_CanvasItem_signal_draw>` signal."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:28
+msgid "Canvas items are drawn in tree order on their canvas layer. By default, children are on top of their parents, so a root **CanvasItem** will be drawn behind everything. This behavior can be changed on a per-item basis."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:30
+msgid "A **CanvasItem** can be hidden, which will also hide its children. By adjusting various other properties of a **CanvasItem**, you can also modulate its color (via :ref:`modulate<class_CanvasItem_property_modulate>` or :ref:`self_modulate<class_CanvasItem_property_self_modulate>`), change its Z-index, blend mode, and more."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:32
+msgid "Note that properties like transform, modulation, and visibility are only propagated to *direct* **CanvasItem** child nodes. If there is a non-**CanvasItem** node in between, like :ref:`Node<class_Node>` or :ref:`AnimationPlayer<class_AnimationPlayer>`, the **CanvasItem** nodes below will have an independent position and :ref:`modulate<class_CanvasItem_property_modulate>` chain. See also :ref:`top_level<class_CanvasItem_property_top_level>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:37
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:39
+msgid ":doc:`Viewport and canvas transforms <../tutorials/2d/2d_transforms>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:41
+msgid ":doc:`Custom drawing in 2D <../tutorials/2d/custom_drawing_in_2d>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:43
+msgid "`Audio Spectrum Visualizer Demo <https://godotengine.org/asset-library/asset/2762>`__"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:48
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:54
+msgid ":ref:`ClipChildrenMode<enum_CanvasItem_ClipChildrenMode>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:54
+msgid ":ref:`clip_children<class_CanvasItem_property_clip_children>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:54
+#: ../../classes/class_canvasitem.rst:62
+#: ../../classes/class_canvasitem.rst:68
+#: ../../classes/class_canvasitem.rst:70
+#: ../../classes/class_canvasitem.rst:84
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:56
+#: ../../classes/class_canvasitem.rst:76
+#: ../../classes/class_canvasitem.rst:84
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:56
+msgid ":ref:`light_mask<class_CanvasItem_property_light_mask>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:56
+#: ../../classes/class_canvasitem.rst:76
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:58
+msgid ":ref:`Material<class_Material>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:58
+msgid ":ref:`material<class_CanvasItem_property_material>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:60
+#: ../../classes/class_canvasitem.rst:64
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:60
+msgid ":ref:`modulate<class_CanvasItem_property_modulate>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:60
+#: ../../classes/class_canvasitem.rst:64
+msgid "``Color(1, 1, 1, 1)``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:62
+msgid ":ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:62
+msgid ":ref:`oversampling_with_scale<class_CanvasItem_property_oversampling_with_scale>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:64
+msgid ":ref:`self_modulate<class_CanvasItem_property_self_modulate>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:66
+#: ../../classes/class_canvasitem.rst:72
+#: ../../classes/class_canvasitem.rst:74
+#: ../../classes/class_canvasitem.rst:78
+#: ../../classes/class_canvasitem.rst:80
+#: ../../classes/class_canvasitem.rst:82
+#: ../../classes/class_canvasitem.rst:190
+#: ../../classes/class_canvasitem.rst:196
+#: ../../classes/class_canvasitem.rst:198
+#: ../../classes/class_canvasitem.rst:200
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:66
+msgid ":ref:`show_behind_parent<class_CanvasItem_property_show_behind_parent>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:66
+#: ../../classes/class_canvasitem.rst:72
+#: ../../classes/class_canvasitem.rst:74
+#: ../../classes/class_canvasitem.rst:80
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:68
+msgid ":ref:`TextureFilter<enum_CanvasItem_TextureFilter>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:68
+msgid ":ref:`texture_filter<class_CanvasItem_property_texture_filter>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:70
+msgid ":ref:`TextureRepeat<enum_CanvasItem_TextureRepeat>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:70
+msgid ":ref:`texture_repeat<class_CanvasItem_property_texture_repeat>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:72
+msgid ":ref:`top_level<class_CanvasItem_property_top_level>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:74
+msgid ":ref:`use_parent_material<class_CanvasItem_property_use_parent_material>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:76
+msgid ":ref:`visibility_layer<class_CanvasItem_property_visibility_layer>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:78
+msgid ":ref:`visible<class_CanvasItem_property_visible>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:78
+#: ../../classes/class_canvasitem.rst:82
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:80
+msgid ":ref:`y_sort_enabled<class_CanvasItem_property_y_sort_enabled>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:82
+msgid ":ref:`z_as_relative<class_CanvasItem_property_z_as_relative>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:84
+msgid ":ref:`z_index<class_CanvasItem_property_z_index>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:90
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:96
+#: ../../classes/class_canvasitem.rst:98
+#: ../../classes/class_canvasitem.rst:100
+#: ../../classes/class_canvasitem.rst:102
+#: ../../classes/class_canvasitem.rst:104
+#: ../../classes/class_canvasitem.rst:106
+#: ../../classes/class_canvasitem.rst:108
+#: ../../classes/class_canvasitem.rst:110
+#: ../../classes/class_canvasitem.rst:112
+#: ../../classes/class_canvasitem.rst:114
+#: ../../classes/class_canvasitem.rst:116
+#: ../../classes/class_canvasitem.rst:118
+#: ../../classes/class_canvasitem.rst:120
+#: ../../classes/class_canvasitem.rst:122
+#: ../../classes/class_canvasitem.rst:124
+#: ../../classes/class_canvasitem.rst:126
+#: ../../classes/class_canvasitem.rst:128
+#: ../../classes/class_canvasitem.rst:130
+#: ../../classes/class_canvasitem.rst:132
+#: ../../classes/class_canvasitem.rst:134
+#: ../../classes/class_canvasitem.rst:136
+#: ../../classes/class_canvasitem.rst:138
+#: ../../classes/class_canvasitem.rst:140
+#: ../../classes/class_canvasitem.rst:142
+#: ../../classes/class_canvasitem.rst:144
+#: ../../classes/class_canvasitem.rst:146
+#: ../../classes/class_canvasitem.rst:148
+#: ../../classes/class_canvasitem.rst:150
+#: ../../classes/class_canvasitem.rst:152
+#: ../../classes/class_canvasitem.rst:154
+#: ../../classes/class_canvasitem.rst:156
+#: ../../classes/class_canvasitem.rst:158
+#: ../../classes/class_canvasitem.rst:160
+#: ../../classes/class_canvasitem.rst:162
+#: ../../classes/class_canvasitem.rst:194
+#: ../../classes/class_canvasitem.rst:206
+#: ../../classes/class_canvasitem.rst:208
+#: ../../classes/class_canvasitem.rst:210
+#: ../../classes/class_canvasitem.rst:212
+#: ../../classes/class_canvasitem.rst:214
+#: ../../classes/class_canvasitem.rst:216
+#: ../../classes/class_canvasitem.rst:218
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:96
+msgid ":ref:`_draw<class_CanvasItem_private_method__draw>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:98
+msgid ":ref:`draw_animation_slice<class_CanvasItem_method_draw_animation_slice>`\\ (\\ animation_length\\: :ref:`float<class_float>`, slice_begin\\: :ref:`float<class_float>`, slice_end\\: :ref:`float<class_float>`, offset\\: :ref:`float<class_float>` = 0.0\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:100
+msgid ":ref:`draw_arc<class_CanvasItem_method_draw_arc>`\\ (\\ center\\: :ref:`Vector2<class_Vector2>`, radius\\: :ref:`float<class_float>`, start_angle\\: :ref:`float<class_float>`, end_angle\\: :ref:`float<class_float>`, point_count\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:102
+msgid ":ref:`draw_char<class_CanvasItem_method_draw_char>`\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, char\\: :ref:`String<class_String>`, font_size\\: :ref:`int<class_int>` = 16, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:104
+msgid ":ref:`draw_char_outline<class_CanvasItem_method_draw_char_outline>`\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, char\\: :ref:`String<class_String>`, font_size\\: :ref:`int<class_int>` = 16, size\\: :ref:`int<class_int>` = -1, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:106
+msgid ":ref:`draw_circle<class_CanvasItem_method_draw_circle>`\\ (\\ position\\: :ref:`Vector2<class_Vector2>`, radius\\: :ref:`float<class_float>`, color\\: :ref:`Color<class_Color>`, filled\\: :ref:`bool<class_bool>` = true, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:108
+msgid ":ref:`draw_colored_polygon<class_CanvasItem_method_draw_colored_polygon>`\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, color\\: :ref:`Color<class_Color>`, uvs\\: :ref:`PackedVector2Array<class_PackedVector2Array>` = PackedVector2Array(), texture\\: :ref:`Texture2D<class_Texture2D>` = null\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:110
+msgid ":ref:`draw_dashed_line<class_CanvasItem_method_draw_dashed_line>`\\ (\\ from\\: :ref:`Vector2<class_Vector2>`, to\\: :ref:`Vector2<class_Vector2>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, dash\\: :ref:`float<class_float>` = 2.0, aligned\\: :ref:`bool<class_bool>` = true, antialiased\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:112
+msgid ":ref:`draw_ellipse<class_CanvasItem_method_draw_ellipse>`\\ (\\ position\\: :ref:`Vector2<class_Vector2>`, major\\: :ref:`float<class_float>`, minor\\: :ref:`float<class_float>`, color\\: :ref:`Color<class_Color>`, filled\\: :ref:`bool<class_bool>` = true, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:114
+msgid ":ref:`draw_ellipse_arc<class_CanvasItem_method_draw_ellipse_arc>`\\ (\\ center\\: :ref:`Vector2<class_Vector2>`, major\\: :ref:`float<class_float>`, minor\\: :ref:`float<class_float>`, start_angle\\: :ref:`float<class_float>`, end_angle\\: :ref:`float<class_float>`, point_count\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:116
+msgid ":ref:`draw_end_animation<class_CanvasItem_method_draw_end_animation>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:118
+msgid ":ref:`draw_lcd_texture_rect_region<class_CanvasItem_method_draw_lcd_texture_rect_region>`\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, rect\\: :ref:`Rect2<class_Rect2>`, src_rect\\: :ref:`Rect2<class_Rect2>`, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1)\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:120
+msgid ":ref:`draw_line<class_CanvasItem_method_draw_line>`\\ (\\ from\\: :ref:`Vector2<class_Vector2>`, to\\: :ref:`Vector2<class_Vector2>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:122
+msgid ":ref:`draw_mesh<class_CanvasItem_method_draw_mesh>`\\ (\\ mesh\\: :ref:`Mesh<class_Mesh>`, texture\\: :ref:`Texture2D<class_Texture2D>`, transform\\: :ref:`Transform2D<class_Transform2D>` = Transform2D(1, 0, 0, 1, 0, 0), modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1)\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:124
+msgid ":ref:`draw_msdf_texture_rect_region<class_CanvasItem_method_draw_msdf_texture_rect_region>`\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, rect\\: :ref:`Rect2<class_Rect2>`, src_rect\\: :ref:`Rect2<class_Rect2>`, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), outline\\: :ref:`float<class_float>` = 0.0, pixel_range\\: :ref:`float<class_float>` = 4.0, scale\\: :ref:`float<class_float>` = 1.0\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:126
+msgid ":ref:`draw_multiline<class_CanvasItem_method_draw_multiline>`\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:128
+msgid ":ref:`draw_multiline_colors<class_CanvasItem_method_draw_multiline_colors>`\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, colors\\: :ref:`PackedColorArray<class_PackedColorArray>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:130
+msgid ":ref:`draw_multiline_string<class_CanvasItem_method_draw_multiline_string>`\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, text\\: :ref:`String<class_String>`, alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\\: :ref:`float<class_float>` = -1, font_size\\: :ref:`int<class_int>` = 16, max_lines\\: :ref:`int<class_int>` = -1, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), brk_flags\\: |bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\] = 3, justification_flags\\: |bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] = 3, direction\\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:132
+msgid ":ref:`draw_multiline_string_outline<class_CanvasItem_method_draw_multiline_string_outline>`\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, text\\: :ref:`String<class_String>`, alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\\: :ref:`float<class_float>` = -1, font_size\\: :ref:`int<class_int>` = 16, max_lines\\: :ref:`int<class_int>` = -1, size\\: :ref:`int<class_int>` = 1, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), brk_flags\\: |bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\] = 3, justification_flags\\: |bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] = 3, direction\\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:134
+msgid ":ref:`draw_multimesh<class_CanvasItem_method_draw_multimesh>`\\ (\\ multimesh\\: :ref:`MultiMesh<class_MultiMesh>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:136
+msgid ":ref:`draw_polygon<class_CanvasItem_method_draw_polygon>`\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, colors\\: :ref:`PackedColorArray<class_PackedColorArray>`, uvs\\: :ref:`PackedVector2Array<class_PackedVector2Array>` = PackedVector2Array(), texture\\: :ref:`Texture2D<class_Texture2D>` = null\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:138
+msgid ":ref:`draw_polyline<class_CanvasItem_method_draw_polyline>`\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:140
+msgid ":ref:`draw_polyline_colors<class_CanvasItem_method_draw_polyline_colors>`\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, colors\\: :ref:`PackedColorArray<class_PackedColorArray>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:142
+msgid ":ref:`draw_primitive<class_CanvasItem_method_draw_primitive>`\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, colors\\: :ref:`PackedColorArray<class_PackedColorArray>`, uvs\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, texture\\: :ref:`Texture2D<class_Texture2D>` = null\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:144
+msgid ":ref:`draw_rect<class_CanvasItem_method_draw_rect>`\\ (\\ rect\\: :ref:`Rect2<class_Rect2>`, color\\: :ref:`Color<class_Color>`, filled\\: :ref:`bool<class_bool>` = true, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:146
+msgid ":ref:`draw_set_transform<class_CanvasItem_method_draw_set_transform>`\\ (\\ position\\: :ref:`Vector2<class_Vector2>`, rotation\\: :ref:`float<class_float>` = 0.0, scale\\: :ref:`Vector2<class_Vector2>` = Vector2(1, 1)\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:148
+msgid ":ref:`draw_set_transform_matrix<class_CanvasItem_method_draw_set_transform_matrix>`\\ (\\ xform\\: :ref:`Transform2D<class_Transform2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:150
+msgid ":ref:`draw_string<class_CanvasItem_method_draw_string>`\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, text\\: :ref:`String<class_String>`, alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\\: :ref:`float<class_float>` = -1, font_size\\: :ref:`int<class_int>` = 16, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), justification_flags\\: |bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] = 3, direction\\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:152
+msgid ":ref:`draw_string_outline<class_CanvasItem_method_draw_string_outline>`\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, text\\: :ref:`String<class_String>`, alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\\: :ref:`float<class_float>` = -1, font_size\\: :ref:`int<class_int>` = 16, size\\: :ref:`int<class_int>` = 1, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), justification_flags\\: |bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] = 3, direction\\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:154
+msgid ":ref:`draw_style_box<class_CanvasItem_method_draw_style_box>`\\ (\\ style_box\\: :ref:`StyleBox<class_StyleBox>`, rect\\: :ref:`Rect2<class_Rect2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:156
+msgid ":ref:`draw_texture<class_CanvasItem_method_draw_texture>`\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, position\\: :ref:`Vector2<class_Vector2>`, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1)\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:158
+msgid ":ref:`draw_texture_rect<class_CanvasItem_method_draw_texture_rect>`\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, rect\\: :ref:`Rect2<class_Rect2>`, tile\\: :ref:`bool<class_bool>`, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), transpose\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:160
+msgid ":ref:`draw_texture_rect_region<class_CanvasItem_method_draw_texture_rect_region>`\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, rect\\: :ref:`Rect2<class_Rect2>`, src_rect\\: :ref:`Rect2<class_Rect2>`, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), transpose\\: :ref:`bool<class_bool>` = false, clip_uv\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:162
+msgid ":ref:`force_update_transform<class_CanvasItem_method_force_update_transform>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:164
+#: ../../classes/class_canvasitem.rst:166
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:164
+msgid ":ref:`get_canvas<class_CanvasItem_method_get_canvas>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:166
+msgid ":ref:`get_canvas_item<class_CanvasItem_method_get_canvas_item>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:168
+msgid ":ref:`CanvasLayer<class_CanvasLayer>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:168
+msgid ":ref:`get_canvas_layer_node<class_CanvasItem_method_get_canvas_layer_node>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:170
+#: ../../classes/class_canvasitem.rst:174
+#: ../../classes/class_canvasitem.rst:176
+#: ../../classes/class_canvasitem.rst:182
+#: ../../classes/class_canvasitem.rst:184
+#: ../../classes/class_canvasitem.rst:188
+msgid ":ref:`Transform2D<class_Transform2D>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:170
+msgid ":ref:`get_canvas_transform<class_CanvasItem_method_get_canvas_transform>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:172
+#: ../../classes/class_canvasitem.rst:180
+#: ../../classes/class_canvasitem.rst:202
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:172
+msgid ":ref:`get_global_mouse_position<class_CanvasItem_method_get_global_mouse_position>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:174
+msgid ":ref:`get_global_transform<class_CanvasItem_method_get_global_transform>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:176
+msgid ":ref:`get_global_transform_with_canvas<class_CanvasItem_method_get_global_transform_with_canvas>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:178
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:178
+msgid ":ref:`get_instance_shader_parameter<class_CanvasItem_method_get_instance_shader_parameter>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:180
+msgid ":ref:`get_local_mouse_position<class_CanvasItem_method_get_local_mouse_position>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:182
+msgid ":ref:`get_screen_transform<class_CanvasItem_method_get_screen_transform>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:184
+msgid ":ref:`get_transform<class_CanvasItem_method_get_transform>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:186
+msgid ":ref:`Rect2<class_Rect2>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:186
+msgid ":ref:`get_viewport_rect<class_CanvasItem_method_get_viewport_rect>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:188
+msgid ":ref:`get_viewport_transform<class_CanvasItem_method_get_viewport_transform>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:190
+msgid ":ref:`get_visibility_layer_bit<class_CanvasItem_method_get_visibility_layer_bit>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:192
+msgid ":ref:`World2D<class_World2D>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:192
+msgid ":ref:`get_world_2d<class_CanvasItem_method_get_world_2d>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:194
+msgid ":ref:`hide<class_CanvasItem_method_hide>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:196
+msgid ":ref:`is_local_transform_notification_enabled<class_CanvasItem_method_is_local_transform_notification_enabled>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:198
+msgid ":ref:`is_transform_notification_enabled<class_CanvasItem_method_is_transform_notification_enabled>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:200
+msgid ":ref:`is_visible_in_tree<class_CanvasItem_method_is_visible_in_tree>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:202
+msgid ":ref:`make_canvas_position_local<class_CanvasItem_method_make_canvas_position_local>`\\ (\\ viewport_point\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:204
+msgid ":ref:`InputEvent<class_InputEvent>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:204
+msgid ":ref:`make_input_local<class_CanvasItem_method_make_input_local>`\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:206
+msgid ":ref:`move_to_front<class_CanvasItem_method_move_to_front>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:208
+msgid ":ref:`queue_redraw<class_CanvasItem_method_queue_redraw>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:210
+msgid ":ref:`set_instance_shader_parameter<class_CanvasItem_method_set_instance_shader_parameter>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:212
+msgid ":ref:`set_notify_local_transform<class_CanvasItem_method_set_notify_local_transform>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:214
+msgid ":ref:`set_notify_transform<class_CanvasItem_method_set_notify_transform>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:216
+msgid ":ref:`set_visibility_layer_bit<class_CanvasItem_method_set_visibility_layer_bit>`\\ (\\ layer\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:218
+msgid ":ref:`show<class_CanvasItem_method_show>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:228
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:234
+msgid "**draw**\\ (\\ ) :ref:`🔗<class_CanvasItem_signal_draw>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:236
+msgid "Emitted when the **CanvasItem** must redraw, *after* the related :ref:`NOTIFICATION_DRAW<class_CanvasItem_constant_NOTIFICATION_DRAW>` notification, and *before* :ref:`_draw()<class_CanvasItem_private_method__draw>` is called."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:238
+msgid "\\ **Note:** Deferred connections do not allow drawing through the ``draw_*`` methods."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:248
+msgid "**hidden**\\ (\\ ) :ref:`🔗<class_CanvasItem_signal_hidden>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:250
+msgid "Emitted when this node becomes hidden, i.e. it's no longer visible in the tree (see :ref:`is_visible_in_tree()<class_CanvasItem_method_is_visible_in_tree>`)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:260
+msgid "**item_rect_changed**\\ (\\ ) :ref:`🔗<class_CanvasItem_signal_item_rect_changed>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:262
+msgid "Emitted when the **CanvasItem**'s boundaries (position or size) change, or when an action took place that may have affected these boundaries (e.g. changing :ref:`Sprite2D.texture<class_Sprite2D_property_texture>`)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:272
+msgid "**visibility_changed**\\ (\\ ) :ref:`🔗<class_CanvasItem_signal_visibility_changed>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:274
+msgid "Emitted when the **CanvasItem**'s visibility changes, either because its own :ref:`visible<class_CanvasItem_property_visible>` property changed or because its visibility in the tree changed (see :ref:`is_visible_in_tree()<class_CanvasItem_method_is_visible_in_tree>`)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:276
+msgid "This signal is emitted *after* the related :ref:`NOTIFICATION_VISIBILITY_CHANGED<class_CanvasItem_constant_NOTIFICATION_VISIBILITY_CHANGED>` notification."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:285
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:291
+msgid "enum **TextureFilter**: :ref:`🔗<enum_CanvasItem_TextureFilter>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:297
+msgid ":ref:`TextureFilter<enum_CanvasItem_TextureFilter>` **TEXTURE_FILTER_PARENT_NODE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:299
+msgid "The **CanvasItem** will inherit the filter from its parent."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:305
+msgid ":ref:`TextureFilter<enum_CanvasItem_TextureFilter>` **TEXTURE_FILTER_NEAREST** = ``1``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:307
+msgid "The texture filter reads from the nearest pixel only. This makes the texture look pixelated from up close, and grainy from a distance (due to mipmaps not being sampled)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:313
+msgid ":ref:`TextureFilter<enum_CanvasItem_TextureFilter>` **TEXTURE_FILTER_LINEAR** = ``2``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:315
+msgid "The texture filter blends between the nearest 4 pixels. This makes the texture look smooth from up close, and grainy from a distance (due to mipmaps not being sampled)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:321
+msgid ":ref:`TextureFilter<enum_CanvasItem_TextureFilter>` **TEXTURE_FILTER_NEAREST_WITH_MIPMAPS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:323
+msgid "The texture filter reads from the nearest pixel and blends between the nearest 2 mipmaps (or uses the nearest mipmap if :ref:`ProjectSettings.rendering/textures/default_filters/use_nearest_mipmap_filter<class_ProjectSettings_property_rendering/textures/default_filters/use_nearest_mipmap_filter>` is ``true``). This makes the texture look pixelated from up close, and smooth from a distance."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:325
+#: ../../classes/class_canvasitem.rst:335
+msgid "Use this for non-pixel art textures that may be viewed at a low scale (e.g. due to :ref:`Camera2D<class_Camera2D>` zoom or sprite scaling), as mipmaps are important to smooth out pixels that are smaller than on-screen pixels."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:331
+msgid ":ref:`TextureFilter<enum_CanvasItem_TextureFilter>` **TEXTURE_FILTER_LINEAR_WITH_MIPMAPS** = ``4``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:333
+msgid "The texture filter blends between the nearest 4 pixels and between the nearest 2 mipmaps (or uses the nearest mipmap if :ref:`ProjectSettings.rendering/textures/default_filters/use_nearest_mipmap_filter<class_ProjectSettings_property_rendering/textures/default_filters/use_nearest_mipmap_filter>` is ``true``). This makes the texture look smooth from up close, and smooth from a distance."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:341
+msgid ":ref:`TextureFilter<enum_CanvasItem_TextureFilter>` **TEXTURE_FILTER_NEAREST_WITH_MIPMAPS_ANISOTROPIC** = ``5``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:343
+msgid "The texture filter reads from the nearest pixel and blends between 2 mipmaps (or uses the nearest mipmap if :ref:`ProjectSettings.rendering/textures/default_filters/use_nearest_mipmap_filter<class_ProjectSettings_property_rendering/textures/default_filters/use_nearest_mipmap_filter>` is ``true``) based on the angle between the surface and the camera view. This makes the texture look pixelated from up close, and smooth from a distance. Anisotropic filtering improves texture quality on surfaces that are almost in line with the camera, but is slightly slower. The anisotropic filtering level can be changed by adjusting :ref:`ProjectSettings.rendering/textures/default_filters/anisotropic_filtering_level<class_ProjectSettings_property_rendering/textures/default_filters/anisotropic_filtering_level>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:345
+msgid "\\ **Note:** This texture filter is rarely useful in 2D projects. :ref:`TEXTURE_FILTER_NEAREST_WITH_MIPMAPS<class_CanvasItem_constant_TEXTURE_FILTER_NEAREST_WITH_MIPMAPS>` is usually more appropriate in this case."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:351
+msgid ":ref:`TextureFilter<enum_CanvasItem_TextureFilter>` **TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC** = ``6``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:353
+msgid "The texture filter blends between the nearest 4 pixels and blends between 2 mipmaps (or uses the nearest mipmap if :ref:`ProjectSettings.rendering/textures/default_filters/use_nearest_mipmap_filter<class_ProjectSettings_property_rendering/textures/default_filters/use_nearest_mipmap_filter>` is ``true``) based on the angle between the surface and the camera view. This makes the texture look smooth from up close, and smooth from a distance. Anisotropic filtering improves texture quality on surfaces that are almost in line with the camera, but is slightly slower. The anisotropic filtering level can be changed by adjusting :ref:`ProjectSettings.rendering/textures/default_filters/anisotropic_filtering_level<class_ProjectSettings_property_rendering/textures/default_filters/anisotropic_filtering_level>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:355
+msgid "\\ **Note:** This texture filter is rarely useful in 2D projects. :ref:`TEXTURE_FILTER_LINEAR_WITH_MIPMAPS<class_CanvasItem_constant_TEXTURE_FILTER_LINEAR_WITH_MIPMAPS>` is usually more appropriate in this case."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:361
+msgid ":ref:`TextureFilter<enum_CanvasItem_TextureFilter>` **TEXTURE_FILTER_MAX** = ``7``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:363
+msgid "Represents the size of the :ref:`TextureFilter<enum_CanvasItem_TextureFilter>` enum."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:373
+msgid "enum **TextureRepeat**: :ref:`🔗<enum_CanvasItem_TextureRepeat>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:379
+msgid ":ref:`TextureRepeat<enum_CanvasItem_TextureRepeat>` **TEXTURE_REPEAT_PARENT_NODE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:381
+msgid "The **CanvasItem** will inherit the repeat mode from its parent."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:387
+msgid ":ref:`TextureRepeat<enum_CanvasItem_TextureRepeat>` **TEXTURE_REPEAT_DISABLED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:389
+msgid "The texture does not repeat. Sampling the texture outside its extents will result in \"stretching\" of the edge pixels. You can avoid this by ensuring a 1-pixel fully transparent border on each side of the texture."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:395
+msgid ":ref:`TextureRepeat<enum_CanvasItem_TextureRepeat>` **TEXTURE_REPEAT_ENABLED** = ``2``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:397
+msgid "The texture repeats when exceeding the texture's size."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:403
+msgid ":ref:`TextureRepeat<enum_CanvasItem_TextureRepeat>` **TEXTURE_REPEAT_MIRROR** = ``3``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:405
+msgid "The texture repeats when the exceeding the texture's size in a \"2×2 tiled mode\". Repeated textures at even positions are mirrored."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:411
+msgid ":ref:`TextureRepeat<enum_CanvasItem_TextureRepeat>` **TEXTURE_REPEAT_MAX** = ``4``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:413
+msgid "Represents the size of the :ref:`TextureRepeat<enum_CanvasItem_TextureRepeat>` enum."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:423
+msgid "enum **ClipChildrenMode**: :ref:`🔗<enum_CanvasItem_ClipChildrenMode>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:429
+msgid ":ref:`ClipChildrenMode<enum_CanvasItem_ClipChildrenMode>` **CLIP_CHILDREN_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:431
+msgid "Children are drawn over this node and are not clipped."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:437
+msgid ":ref:`ClipChildrenMode<enum_CanvasItem_ClipChildrenMode>` **CLIP_CHILDREN_ONLY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:439
+msgid "This node is used as a mask and is **not** drawn. The mask is based on this node's alpha channel: Opaque pixels are kept, transparent pixels are discarded, and semi-transparent pixels are blended in according to their opacity. Children are clipped to this node's drawn area."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:445
+msgid ":ref:`ClipChildrenMode<enum_CanvasItem_ClipChildrenMode>` **CLIP_CHILDREN_AND_DRAW** = ``2``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:447
+msgid "This node is used as a mask and is also drawn. The mask is based on this node's alpha channel: Opaque pixels are kept, transparent pixels are discarded, and semi-transparent pixels are blended in according to their opacity. Children are clipped to the parent's drawn area."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:453
+msgid ":ref:`ClipChildrenMode<enum_CanvasItem_ClipChildrenMode>` **CLIP_CHILDREN_MAX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:455
+msgid "Represents the size of the :ref:`ClipChildrenMode<enum_CanvasItem_ClipChildrenMode>` enum."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:465
+msgid "enum **OversamplingWithScale**: :ref:`🔗<enum_CanvasItem_OversamplingWithScale>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:471
+msgid ":ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **OVERSAMPLING_WITH_SCALE_PARENT_NODE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:473
+msgid "The **CanvasItem** will inherit the oversampling mode from its parent."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:479
+msgid ":ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **OVERSAMPLING_WITH_SCALE_DISABLED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:481
+msgid "The oversampling is not affected by **CanvasItem** scale, and is equal to the :ref:`Viewport<class_Viewport>` oversampling."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:487
+msgid ":ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **OVERSAMPLING_WITH_SCALE_ENABLED** = ``2``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:489
+msgid "The oversampling is a product of **CanvasItem** scale and :ref:`Viewport<class_Viewport>` oversampling."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:495
+msgid ":ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **OVERSAMPLING_WITH_SCALE_MAX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:497
+msgid "Represents the size of the :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` enum."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:506
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:512
+msgid "**NOTIFICATION_TRANSFORM_CHANGED** = ``2000`` :ref:`🔗<class_CanvasItem_constant_NOTIFICATION_TRANSFORM_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:514
+msgid "Notification received when this node's global transform changes, if :ref:`is_transform_notification_enabled()<class_CanvasItem_method_is_transform_notification_enabled>` is ``true``. See also :ref:`set_notify_transform()<class_CanvasItem_method_set_notify_transform>` and :ref:`get_transform()<class_CanvasItem_method_get_transform>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:516
+msgid "\\ **Note:** Many canvas items such as :ref:`Camera2D<class_Camera2D>` or :ref:`CollisionObject2D<class_CollisionObject2D>` automatically enable this in order to function correctly."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:522
+msgid "**NOTIFICATION_LOCAL_TRANSFORM_CHANGED** = ``35`` :ref:`🔗<class_CanvasItem_constant_NOTIFICATION_LOCAL_TRANSFORM_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:524
+msgid "Notification received when this node's transform changes, if :ref:`is_local_transform_notification_enabled()<class_CanvasItem_method_is_local_transform_notification_enabled>` is ``true``. This is not received when a parent :ref:`Node2D<class_Node2D>`'s transform changes. See also :ref:`set_notify_local_transform()<class_CanvasItem_method_set_notify_local_transform>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:526
+msgid "\\ **Note:** Many canvas items such as :ref:`Camera2D<class_Camera2D>` or :ref:`CollisionShape2D<class_CollisionShape2D>` automatically enable this in order to function correctly."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:532
+msgid "**NOTIFICATION_DRAW** = ``30`` :ref:`🔗<class_CanvasItem_constant_NOTIFICATION_DRAW>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:534
+msgid "The **CanvasItem** is requested to draw (see :ref:`_draw()<class_CanvasItem_private_method__draw>`)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:540
+msgid "**NOTIFICATION_VISIBILITY_CHANGED** = ``31`` :ref:`🔗<class_CanvasItem_constant_NOTIFICATION_VISIBILITY_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:542
+msgid "Notification received when this node's visibility changes (see :ref:`visible<class_CanvasItem_property_visible>` and :ref:`is_visible_in_tree()<class_CanvasItem_method_is_visible_in_tree>`)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:544
+msgid "This notification is received *before* the related :ref:`visibility_changed<class_CanvasItem_signal_visibility_changed>` signal."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:550
+msgid "**NOTIFICATION_ENTER_CANVAS** = ``32`` :ref:`🔗<class_CanvasItem_constant_NOTIFICATION_ENTER_CANVAS>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:552
+msgid "The **CanvasItem** has entered the canvas."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:558
+msgid "**NOTIFICATION_EXIT_CANVAS** = ``33`` :ref:`🔗<class_CanvasItem_constant_NOTIFICATION_EXIT_CANVAS>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:560
+msgid "The **CanvasItem** has exited the canvas."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:562
+msgid "This notification is sent in reversed order."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:568
+msgid "**NOTIFICATION_WORLD_2D_CHANGED** = ``36`` :ref:`🔗<class_CanvasItem_constant_NOTIFICATION_WORLD_2D_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:570
+msgid "Notification received when this **CanvasItem** is registered to a new :ref:`World2D<class_World2D>` (see :ref:`get_world_2d()<class_CanvasItem_method_get_world_2d>`)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:579
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:585
+msgid ":ref:`ClipChildrenMode<enum_CanvasItem_ClipChildrenMode>` **clip_children** = ``0`` :ref:`🔗<class_CanvasItem_property_clip_children>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:589
+msgid "|void| **set_clip_children_mode**\\ (\\ value\\: :ref:`ClipChildrenMode<enum_CanvasItem_ClipChildrenMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:590
+msgid ":ref:`ClipChildrenMode<enum_CanvasItem_ClipChildrenMode>` **get_clip_children_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:592
+msgid "The mode in which this node clips its children, acting as a mask."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:594
+msgid "\\ **Note:** Clipping nodes cannot be nested or placed within a :ref:`CanvasGroup<class_CanvasGroup>`. If an ancestor of this node clips its children or is a :ref:`CanvasGroup<class_CanvasGroup>`, then this node's clip mode should be set to :ref:`CLIP_CHILDREN_DISABLED<class_CanvasItem_constant_CLIP_CHILDREN_DISABLED>` to avoid unexpected behavior."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:604
+msgid ":ref:`int<class_int>` **light_mask** = ``1`` :ref:`🔗<class_CanvasItem_property_light_mask>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:608
+msgid "|void| **set_light_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:609
+msgid ":ref:`int<class_int>` **get_light_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:611
+msgid "The rendering layers in which this **CanvasItem** responds to :ref:`Light2D<class_Light2D>` nodes."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:621
+msgid ":ref:`Material<class_Material>` **material** :ref:`🔗<class_CanvasItem_property_material>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:625
+msgid "|void| **set_material**\\ (\\ value\\: :ref:`Material<class_Material>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:626
+msgid ":ref:`Material<class_Material>` **get_material**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:628
+msgid "The material applied to this **CanvasItem**."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:638
+msgid ":ref:`Color<class_Color>` **modulate** = ``Color(1, 1, 1, 1)`` :ref:`🔗<class_CanvasItem_property_modulate>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:642
+msgid "|void| **set_modulate**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:643
+msgid ":ref:`Color<class_Color>` **get_modulate**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:645
+msgid "The color applied to this **CanvasItem**. This property does affect child **CanvasItem**\\ s, unlike :ref:`self_modulate<class_CanvasItem_property_self_modulate>` which only affects the node itself."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:655
+msgid ":ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **oversampling_with_scale** = ``0`` :ref:`🔗<class_CanvasItem_property_oversampling_with_scale>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:659
+msgid "|void| **set_oversampling_with_scale**\\ (\\ value\\: :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:660
+msgid ":ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **get_oversampling_with_scale**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:662
+msgid "If enabled, oversampling for this **CanvasItem** is automatically adjusted with scale."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:672
+msgid ":ref:`Color<class_Color>` **self_modulate** = ``Color(1, 1, 1, 1)`` :ref:`🔗<class_CanvasItem_property_self_modulate>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:676
+msgid "|void| **set_self_modulate**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:677
+msgid ":ref:`Color<class_Color>` **get_self_modulate**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:679
+msgid "The color applied to this **CanvasItem**. This property does **not** affect child **CanvasItem**\\ s, unlike :ref:`modulate<class_CanvasItem_property_modulate>` which affects both the node itself and its children."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:681
+msgid "\\ **Note:** Internal children are also not affected by this property (see the ``include_internal`` parameter in :ref:`Node.add_child()<class_Node_method_add_child>`). For built-in nodes this includes sliders in :ref:`ColorPicker<class_ColorPicker>`, and the tab bar in :ref:`TabContainer<class_TabContainer>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:691
+msgid ":ref:`bool<class_bool>` **show_behind_parent** = ``false`` :ref:`🔗<class_CanvasItem_property_show_behind_parent>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:695
+msgid "|void| **set_draw_behind_parent**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:696
+msgid ":ref:`bool<class_bool>` **is_draw_behind_parent_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:698
+msgid "If ``true``, this node draws behind its parent."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:708
+msgid ":ref:`TextureFilter<enum_CanvasItem_TextureFilter>` **texture_filter** = ``0`` :ref:`🔗<class_CanvasItem_property_texture_filter>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:712
+msgid "|void| **set_texture_filter**\\ (\\ value\\: :ref:`TextureFilter<enum_CanvasItem_TextureFilter>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:713
+msgid ":ref:`TextureFilter<enum_CanvasItem_TextureFilter>` **get_texture_filter**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:715
+msgid "The filtering mode used to render this **CanvasItem**'s texture(s)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:725
+msgid ":ref:`TextureRepeat<enum_CanvasItem_TextureRepeat>` **texture_repeat** = ``0`` :ref:`🔗<class_CanvasItem_property_texture_repeat>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:729
+msgid "|void| **set_texture_repeat**\\ (\\ value\\: :ref:`TextureRepeat<enum_CanvasItem_TextureRepeat>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:730
+msgid ":ref:`TextureRepeat<enum_CanvasItem_TextureRepeat>` **get_texture_repeat**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:732
+msgid "The repeating mode used to render this **CanvasItem**'s texture(s). It affects what happens when the texture is sampled outside its extents, for example by setting a :ref:`Sprite2D.region_rect<class_Sprite2D_property_region_rect>` that is larger than the texture or assigning :ref:`Polygon2D<class_Polygon2D>` UV points outside the texture."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:734
+msgid "\\ **Note:** :ref:`TextureRect<class_TextureRect>` is not affected by :ref:`texture_repeat<class_CanvasItem_property_texture_repeat>`, as it uses its own texture repeating implementation."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:744
+msgid ":ref:`bool<class_bool>` **top_level** = ``false`` :ref:`🔗<class_CanvasItem_property_top_level>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:748
+msgid "|void| **set_as_top_level**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:749
+msgid ":ref:`bool<class_bool>` **is_set_as_top_level**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:751
+msgid "If ``true``, this **CanvasItem** will *not* inherit its transform from parent **CanvasItem**\\ s. Its draw order will also be changed to make it draw on top of other **CanvasItem**\\ s that do not have :ref:`top_level<class_CanvasItem_property_top_level>` set to ``true``. The **CanvasItem** will effectively act as if it was placed as a child of a bare :ref:`Node<class_Node>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:761
+msgid ":ref:`bool<class_bool>` **use_parent_material** = ``false`` :ref:`🔗<class_CanvasItem_property_use_parent_material>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:765
+msgid "|void| **set_use_parent_material**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:766
+msgid ":ref:`bool<class_bool>` **get_use_parent_material**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:768
+msgid "If ``true``, the parent **CanvasItem**'s :ref:`material<class_CanvasItem_property_material>` is used as this node's material."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:778
+msgid ":ref:`int<class_int>` **visibility_layer** = ``1`` :ref:`🔗<class_CanvasItem_property_visibility_layer>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:782
+msgid "|void| **set_visibility_layer**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:783
+msgid ":ref:`int<class_int>` **get_visibility_layer**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:785
+msgid "The rendering layer in which this **CanvasItem** is rendered by :ref:`Viewport<class_Viewport>` nodes. A :ref:`Viewport<class_Viewport>` will render a **CanvasItem** if it and all its parents share a layer with the :ref:`Viewport<class_Viewport>`'s canvas cull mask."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:787
+msgid "\\ **Note:** A **CanvasItem** does not inherit its parents' visibility layers. This means that if a parent **CanvasItem** does not have all the same layers as its child, the child may not be visible even if both the parent and child have :ref:`visible<class_CanvasItem_property_visible>` set to ``true``. For example, if a parent has layer 1 and a child has layer 2, the child will not be visible in a :ref:`Viewport<class_Viewport>` with the canvas cull mask set to layer 1 or 2 (see :ref:`Viewport.canvas_cull_mask<class_Viewport_property_canvas_cull_mask>`). To ensure that both the parent and child are visible, the parent must have both layers 1 and 2, or the child must have :ref:`top_level<class_CanvasItem_property_top_level>` set to ``true``."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:797
+msgid ":ref:`bool<class_bool>` **visible** = ``true`` :ref:`🔗<class_CanvasItem_property_visible>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:801
+msgid "|void| **set_visible**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:802
+msgid ":ref:`bool<class_bool>` **is_visible**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:804
+msgid "If ``true``, this **CanvasItem** may be drawn. Whether this **CanvasItem** is actually drawn depends on the visibility of all of its **CanvasItem** ancestors. In other words: this **CanvasItem** will be drawn when :ref:`is_visible_in_tree()<class_CanvasItem_method_is_visible_in_tree>` returns ``true`` and all **CanvasItem** ancestors share at least one :ref:`visibility_layer<class_CanvasItem_property_visibility_layer>` with this **CanvasItem**."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:806
+#: ../../classes/class_canvasitem.rst:1756
+msgid "\\ **Note:** For controls that inherit :ref:`Popup<class_Popup>`, the correct way to make them visible is to call one of the multiple ``popup*()`` functions instead."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:816
+msgid ":ref:`bool<class_bool>` **y_sort_enabled** = ``false`` :ref:`🔗<class_CanvasItem_property_y_sort_enabled>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:820
+msgid "|void| **set_y_sort_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:821
+msgid ":ref:`bool<class_bool>` **is_y_sort_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:823
+msgid "If ``true``, this and child **CanvasItem** nodes with a higher Y position are rendered in front of nodes with a lower Y position. If ``false``, this and child **CanvasItem** nodes are rendered normally in scene tree order."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:825
+msgid "With Y-sorting enabled on a parent node ('A') but disabled on a child node ('B'), the child node ('B') is sorted but its children ('C1', 'C2', etc.) render together on the same Y position as the child node ('B'). This allows you to organize the render order of a scene without changing the scene tree."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:827
+msgid "Nodes sort relative to each other only if they are on the same :ref:`z_index<class_CanvasItem_property_z_index>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:837
+msgid ":ref:`bool<class_bool>` **z_as_relative** = ``true`` :ref:`🔗<class_CanvasItem_property_z_as_relative>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:841
+msgid "|void| **set_z_as_relative**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:842
+msgid ":ref:`bool<class_bool>` **is_z_relative**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:844
+msgid "If ``true``, this node's final Z index is relative to its parent's Z index."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:846
+msgid "For example, if :ref:`z_index<class_CanvasItem_property_z_index>` is ``2`` and its parent's final Z index is ``3``, then this node's final Z index will be ``5`` (``2 + 3``)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:856
+msgid ":ref:`int<class_int>` **z_index** = ``0`` :ref:`🔗<class_CanvasItem_property_z_index>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:860
+msgid "|void| **set_z_index**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:861
+msgid ":ref:`int<class_int>` **get_z_index**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:863
+msgid "The order in which this node is drawn. A node with a higher Z index will display in front of others. Must be between :ref:`RenderingServer.CANVAS_ITEM_Z_MIN<class_RenderingServer_constant_CANVAS_ITEM_Z_MIN>` and :ref:`RenderingServer.CANVAS_ITEM_Z_MAX<class_RenderingServer_constant_CANVAS_ITEM_Z_MAX>` (inclusive)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:865
+msgid "\\ **Note:** The Z index does **not** affect the order in which **CanvasItem** nodes are processed or the way input events are handled. This is especially important to keep in mind for :ref:`Control<class_Control>` nodes."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:874
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:880
+msgid "|void| **_draw**\\ (\\ ) |virtual| :ref:`🔗<class_CanvasItem_private_method__draw>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:882
+msgid "Called when **CanvasItem** has been requested to redraw (after :ref:`queue_redraw()<class_CanvasItem_method_queue_redraw>` is called, either manually or by the engine)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:884
+msgid "Corresponds to the :ref:`NOTIFICATION_DRAW<class_CanvasItem_constant_NOTIFICATION_DRAW>` notification in :ref:`Object._notification()<class_Object_private_method__notification>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:894
+msgid "|void| **draw_animation_slice**\\ (\\ animation_length\\: :ref:`float<class_float>`, slice_begin\\: :ref:`float<class_float>`, slice_end\\: :ref:`float<class_float>`, offset\\: :ref:`float<class_float>` = 0.0\\ ) :ref:`🔗<class_CanvasItem_method_draw_animation_slice>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:896
+msgid "Subsequent drawing commands will be ignored unless they fall within the specified animation slice. This is a faster way to implement animations that loop on background rather than redrawing constantly."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:906
+msgid "|void| **draw_arc**\\ (\\ center\\: :ref:`Vector2<class_Vector2>`, radius\\: :ref:`float<class_float>`, start_angle\\: :ref:`float<class_float>`, end_angle\\: :ref:`float<class_float>`, point_count\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_arc>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:908
+msgid "Draws an unfilled arc between the given angles with a uniform ``color`` and ``width`` and optional antialiasing (supported only for positive ``width``). The larger the value of ``point_count``, the smoother the curve. ``center`` is defined in local space. For elliptical arcs, see :ref:`draw_ellipse_arc()<class_CanvasItem_method_draw_ellipse_arc>`. See also :ref:`draw_circle()<class_CanvasItem_method_draw_circle>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:910
+#: ../../classes/class_canvasitem.rst:1026
+msgid "If ``width`` is negative, it will be ignored and the arc will be drawn using :ref:`RenderingServer.PRIMITIVE_LINE_STRIP<class_RenderingServer_constant_PRIMITIVE_LINE_STRIP>`. This means that when the CanvasItem is scaled, the arc will remain thin. If this behavior is not desired, then pass a positive ``width`` like ``1.0``."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:912
+msgid "The arc is drawn from ``start_angle`` towards the value of ``end_angle`` so in clockwise direction if ``start_angle < end_angle`` and counter-clockwise otherwise. Passing the same angles but in reversed order will produce the same arc. If absolute difference of ``start_angle`` and ``end_angle`` is greater than :ref:`@GDScript.TAU<class_@GDScript_constant_TAU>` radians, then a full circle arc is drawn (i.e. arc will not overlap itself)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:922
+msgid "|void| **draw_char**\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, char\\: :ref:`String<class_String>`, font_size\\: :ref:`int<class_int>` = 16, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_char>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:924
+msgid "Draws a string first character using a custom font. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used. ``pos`` is defined in local space."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:934
+msgid "|void| **draw_char_outline**\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, char\\: :ref:`String<class_String>`, font_size\\: :ref:`int<class_int>` = 16, size\\: :ref:`int<class_int>` = -1, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_char_outline>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:936
+msgid "Draws a string first character outline using a custom font. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used. ``pos`` is defined in local space."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:946
+msgid "|void| **draw_circle**\\ (\\ position\\: :ref:`Vector2<class_Vector2>`, radius\\: :ref:`float<class_float>`, color\\: :ref:`Color<class_Color>`, filled\\: :ref:`bool<class_bool>` = true, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_circle>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:948
+msgid "Draws a circle, with ``position`` defined in local space. See also :ref:`draw_ellipse()<class_CanvasItem_method_draw_ellipse>`, :ref:`draw_arc()<class_CanvasItem_method_draw_arc>`, :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>`, and :ref:`draw_polygon()<class_CanvasItem_method_draw_polygon>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:950
+msgid "If ``filled`` is ``true``, the circle will be filled with the ``color`` specified. If ``filled`` is ``false``, the circle will be drawn as a stroke with the ``color`` and ``width`` specified."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:952
+#: ../../classes/class_canvasitem.rst:1123
+#: ../../classes/class_canvasitem.rst:1139
+#: ../../classes/class_canvasitem.rst:1251
+msgid "If ``width`` is negative, then two-point primitives will be drawn instead of a four-point ones. This means that when the CanvasItem is scaled, the lines will remain thin. If this behavior is not desired, then pass a positive ``width`` like ``1.0``."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:954
+#: ../../classes/class_canvasitem.rst:990
+#: ../../classes/class_canvasitem.rst:1010
+#: ../../classes/class_canvasitem.rst:1253
+msgid "If ``antialiased`` is ``true``, half transparent \"feathers\" will be attached to the boundary, making outlines smooth."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:956
+#: ../../classes/class_canvasitem.rst:1012
+#: ../../classes/class_canvasitem.rst:1255
+msgid "\\ **Note:** ``width`` is only effective if ``filled`` is ``false``."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:966
+msgid "|void| **draw_colored_polygon**\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, color\\: :ref:`Color<class_Color>`, uvs\\: :ref:`PackedVector2Array<class_PackedVector2Array>` = PackedVector2Array(), texture\\: :ref:`Texture2D<class_Texture2D>` = null\\ ) :ref:`🔗<class_CanvasItem_method_draw_colored_polygon>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:968
+msgid "Draws a colored polygon of any number of points, convex or concave. The points in the ``points`` array are defined in local space. Unlike :ref:`draw_polygon()<class_CanvasItem_method_draw_polygon>`, a single color must be specified for the whole polygon."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:970
+#: ../../classes/class_canvasitem.rst:1193
+msgid "\\ **Note:** If you frequently redraw the same polygon with a large number of vertices, consider pre-calculating the triangulation with :ref:`Geometry2D.triangulate_polygon()<class_Geometry2D_method_triangulate_polygon>` and using :ref:`draw_mesh()<class_CanvasItem_method_draw_mesh>`, :ref:`draw_multimesh()<class_CanvasItem_method_draw_multimesh>`, or :ref:`RenderingServer.canvas_item_add_triangle_array()<class_RenderingServer_method_canvas_item_add_triangle_array>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:972
+#: ../../classes/class_canvasitem.rst:1063
+#: ../../classes/class_canvasitem.rst:1091
+#: ../../classes/class_canvasitem.rst:1109
+#: ../../classes/class_canvasitem.rst:1179
+#: ../../classes/class_canvasitem.rst:1195
+#: ../../classes/class_canvasitem.rst:1237
+#: ../../classes/class_canvasitem.rst:1338
+#: ../../classes/class_canvasitem.rst:1352
+#: ../../classes/class_canvasitem.rst:1366
+#: ../../classes/class_canvasitem.rst:1380
+msgid "\\ **Note:** Styleboxes, textures, and meshes stored only inside local variables should **not** be used with this method in GDScript, because the drawing operation doesn't begin immediately once this method is called. In GDScript, when the function with the local variables ends, the local variables get destroyed before the rendering takes place."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:982
+msgid "|void| **draw_dashed_line**\\ (\\ from\\: :ref:`Vector2<class_Vector2>`, to\\: :ref:`Vector2<class_Vector2>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, dash\\: :ref:`float<class_float>` = 2.0, aligned\\: :ref:`bool<class_bool>` = true, antialiased\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_dashed_line>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:984
+msgid "Draws a dashed line from a 2D point to another, with a given color and width. The ``from`` and ``to`` positions are defined in local space. See also :ref:`draw_line()<class_CanvasItem_method_draw_line>`, :ref:`draw_multiline()<class_CanvasItem_method_draw_multiline>`, and :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:986
+msgid "If ``width`` is negative, then a two-point primitives will be drawn instead of a four-point ones. This means that when the CanvasItem is scaled, the line parts will remain thin. If this behavior is not desired, then pass a positive ``width`` like ``1.0``."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:988
+msgid "\\ ``dash`` is the length of each dash in pixels, with the gap between each dash being the same length. If ``aligned`` is ``true``, the length of the first and last dashes may be shortened or lengthened to allow the line to begin and end at the precise points defined by ``from`` and ``to``. Both ends are always symmetrical when ``aligned`` is ``true``. If ``aligned`` is ``false``, all dashes will have the same length, but the line may appear incomplete at the end due to the dash length not dividing evenly into the line length. Only full dashes are drawn when ``aligned`` is ``false``."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:992
+#: ../../classes/class_canvasitem.rst:1125
+#: ../../classes/class_canvasitem.rst:1141
+msgid "\\ **Note:** ``antialiased`` is only effective if ``width`` is greater than ``0.0``."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1002
+msgid "|void| **draw_ellipse**\\ (\\ position\\: :ref:`Vector2<class_Vector2>`, major\\: :ref:`float<class_float>`, minor\\: :ref:`float<class_float>`, color\\: :ref:`Color<class_Color>`, filled\\: :ref:`bool<class_bool>` = true, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_ellipse>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1004
+msgid "Draws an ellipse with semi-major axis ``major`` and semi-minor axis ``minor``. See also :ref:`draw_circle()<class_CanvasItem_method_draw_circle>`, :ref:`draw_ellipse_arc()<class_CanvasItem_method_draw_ellipse_arc>`, :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>`, and :ref:`draw_polygon()<class_CanvasItem_method_draw_polygon>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1006
+msgid "If ``filled`` is ``true``, the ellipse will be filled with the ``color`` specified. If ``filled`` is ``false``, the ellipse will be drawn as a stroke with the ``color`` and ``width`` specified."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1008
+msgid "If ``width`` is negative, then two-point primitives will be drawn instead of four-point ones. This means that when the CanvasItem is scaled, the lines will remain thin. If this behavior is not desired, then pass a positive ``width`` like ``1.0``."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1022
+msgid "|void| **draw_ellipse_arc**\\ (\\ center\\: :ref:`Vector2<class_Vector2>`, major\\: :ref:`float<class_float>`, minor\\: :ref:`float<class_float>`, start_angle\\: :ref:`float<class_float>`, end_angle\\: :ref:`float<class_float>`, point_count\\: :ref:`int<class_int>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_ellipse_arc>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1024
+msgid "Draws an unfilled elliptical arc between the given angles with a uniform ``color`` and ``width`` and optional antialiasing (supported only for positive ``width``). The larger the value of ``point_count``, the smoother the curve. For circular arcs, see :ref:`draw_arc()<class_CanvasItem_method_draw_arc>`. See also :ref:`draw_ellipse()<class_CanvasItem_method_draw_ellipse>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1028
+msgid "The arc is drawn from ``start_angle`` towards the value of ``end_angle`` so in clockwise direction if ``start_angle < end_angle`` and counter-clockwise otherwise. Passing the same angles but in reversed order will produce the same arc. If absolute difference of ``start_angle`` and ``end_angle`` is greater than :ref:`@GDScript.TAU<class_@GDScript_constant_TAU>` radians, then a full ellipse is drawn (i.e. arc will not overlap itself)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1038
+msgid "|void| **draw_end_animation**\\ (\\ ) :ref:`🔗<class_CanvasItem_method_draw_end_animation>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1040
+msgid "After submitting all animations slices via :ref:`draw_animation_slice()<class_CanvasItem_method_draw_animation_slice>`, this function can be used to revert drawing to its default state (all subsequent drawing commands will be visible). If you don't care about this particular use case, usage of this function after submitting the slices is not required."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1050
+msgid "|void| **draw_lcd_texture_rect_region**\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, rect\\: :ref:`Rect2<class_Rect2>`, src_rect\\: :ref:`Rect2<class_Rect2>`, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1)\\ ) :ref:`🔗<class_CanvasItem_method_draw_lcd_texture_rect_region>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1052
+msgid "Draws a textured rectangle region of the font texture with LCD subpixel anti-aliasing at a given position, optionally modulated by a color. The ``rect`` is defined in local space."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1054
+msgid "Texture is drawn using the following blend operation, blend mode of the :ref:`CanvasItemMaterial<class_CanvasItemMaterial>` is ignored:"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1073
+msgid "|void| **draw_line**\\ (\\ from\\: :ref:`Vector2<class_Vector2>`, to\\: :ref:`Vector2<class_Vector2>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_line>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1075
+msgid "Draws a line from a 2D point to another, with a given color and width. It can be optionally antialiased. The ``from`` and ``to`` positions are defined in local space. See also :ref:`draw_dashed_line()<class_CanvasItem_method_draw_dashed_line>`, :ref:`draw_multiline()<class_CanvasItem_method_draw_multiline>`, and :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1077
+msgid "If ``width`` is negative, then a two-point primitive will be drawn instead of a four-point one. This means that when the CanvasItem is scaled, the line will remain thin. If this behavior is not desired, then pass a positive ``width`` like ``1.0``."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1087
+msgid "|void| **draw_mesh**\\ (\\ mesh\\: :ref:`Mesh<class_Mesh>`, texture\\: :ref:`Texture2D<class_Texture2D>`, transform\\: :ref:`Transform2D<class_Transform2D>` = Transform2D(1, 0, 0, 1, 0, 0), modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1)\\ ) :ref:`🔗<class_CanvasItem_method_draw_mesh>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1089
+msgid "Draws a :ref:`Mesh<class_Mesh>` in 2D, using the provided texture. See :ref:`MeshInstance2D<class_MeshInstance2D>` for related documentation. The ``transform`` is defined in local space."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1101
+msgid "|void| **draw_msdf_texture_rect_region**\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, rect\\: :ref:`Rect2<class_Rect2>`, src_rect\\: :ref:`Rect2<class_Rect2>`, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), outline\\: :ref:`float<class_float>` = 0.0, pixel_range\\: :ref:`float<class_float>` = 4.0, scale\\: :ref:`float<class_float>` = 1.0\\ ) :ref:`🔗<class_CanvasItem_method_draw_msdf_texture_rect_region>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1103
+msgid "Draws a textured rectangle region of the multichannel signed distance field texture at a given position, optionally modulated by a color. The ``rect`` is defined in local space. See :ref:`FontFile.multichannel_signed_distance_field<class_FontFile_property_multichannel_signed_distance_field>` for more information and caveats about MSDF font rendering."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1105
+msgid "If ``outline`` is positive, each alpha channel value of pixel in region is set to maximum value of true distance in the ``outline`` radius."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1107
+msgid "Value of the ``pixel_range`` should the same that was used during distance field texture generation."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1119
+msgid "|void| **draw_multiline**\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_multiline>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1121
+msgid "Draws multiple disconnected lines with a uniform ``width`` and ``color``. Each line is defined by two consecutive points from ``points`` array in local space, i.e. i-th segment consists of ``points[2 * i]``, ``points[2 * i + 1]`` endpoints. When drawing large amounts of lines, this is faster than using individual :ref:`draw_line()<class_CanvasItem_method_draw_line>` calls. To draw interconnected lines, use :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>` instead."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1135
+msgid "|void| **draw_multiline_colors**\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, colors\\: :ref:`PackedColorArray<class_PackedColorArray>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_multiline_colors>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1137
+msgid "Draws multiple disconnected lines with a uniform ``width`` and segment-by-segment coloring. Each segment is defined by two consecutive points from ``points`` array in local space and a corresponding color from ``colors`` array, i.e. i-th segment consists of ``points[2 * i]``, ``points[2 * i + 1]`` endpoints and has ``colors[i]`` color. When drawing large amounts of lines, this is faster than using individual :ref:`draw_line()<class_CanvasItem_method_draw_line>` calls. To draw interconnected lines, use :ref:`draw_polyline_colors()<class_CanvasItem_method_draw_polyline_colors>` instead."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1151
+msgid "|void| **draw_multiline_string**\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, text\\: :ref:`String<class_String>`, alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\\: :ref:`float<class_float>` = -1, font_size\\: :ref:`int<class_int>` = 16, max_lines\\: :ref:`int<class_int>` = -1, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), brk_flags\\: |bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\] = 3, justification_flags\\: |bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] = 3, direction\\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_multiline_string>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1153
+msgid "Breaks ``text`` into lines and draws it using the specified ``font`` at the ``pos`` in local space (top-left corner). The text will have its color multiplied by ``modulate``. If ``width`` is greater than or equal to 0, the text will be clipped if it exceeds the specified width. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1163
+msgid "|void| **draw_multiline_string_outline**\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, text\\: :ref:`String<class_String>`, alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\\: :ref:`float<class_float>` = -1, font_size\\: :ref:`int<class_int>` = 16, max_lines\\: :ref:`int<class_int>` = -1, size\\: :ref:`int<class_int>` = 1, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), brk_flags\\: |bitfield|\\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\\] = 3, justification_flags\\: |bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] = 3, direction\\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_multiline_string_outline>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1165
+msgid "Breaks ``text`` to the lines and draws text outline using the specified ``font`` at the ``pos`` in local space (top-left corner). The text will have its color multiplied by ``modulate``. If ``width`` is greater than or equal to 0, the text will be clipped if it exceeds the specified width. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1175
+msgid "|void| **draw_multimesh**\\ (\\ multimesh\\: :ref:`MultiMesh<class_MultiMesh>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ ) :ref:`🔗<class_CanvasItem_method_draw_multimesh>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1177
+msgid "Draws a :ref:`MultiMesh<class_MultiMesh>` in 2D with the provided texture. See :ref:`MultiMeshInstance2D<class_MultiMeshInstance2D>` for related documentation."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1189
+msgid "|void| **draw_polygon**\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, colors\\: :ref:`PackedColorArray<class_PackedColorArray>`, uvs\\: :ref:`PackedVector2Array<class_PackedVector2Array>` = PackedVector2Array(), texture\\: :ref:`Texture2D<class_Texture2D>` = null\\ ) :ref:`🔗<class_CanvasItem_method_draw_polygon>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1191
+msgid "Draws a solid polygon of any number of points, convex or concave. Unlike :ref:`draw_colored_polygon()<class_CanvasItem_method_draw_colored_polygon>`, each point's color can be changed individually. The ``points`` array is defined in local space. See also :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>` and :ref:`draw_polyline_colors()<class_CanvasItem_method_draw_polyline_colors>`. If you need more flexibility (such as being able to use bones), use :ref:`RenderingServer.canvas_item_add_triangle_array()<class_RenderingServer_method_canvas_item_add_triangle_array>` instead."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1205
+msgid "|void| **draw_polyline**\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, color\\: :ref:`Color<class_Color>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_polyline>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1207
+msgid "Draws interconnected line segments with a uniform ``color`` and ``width`` and optional antialiasing (supported only for positive ``width``). The ``points`` array is defined in local space. When drawing large amounts of lines, this is faster than using individual :ref:`draw_line()<class_CanvasItem_method_draw_line>` calls. To draw disconnected lines, use :ref:`draw_multiline()<class_CanvasItem_method_draw_multiline>` instead. See also :ref:`draw_polygon()<class_CanvasItem_method_draw_polygon>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1209
+#: ../../classes/class_canvasitem.rst:1223
+msgid "If ``width`` is negative, it will be ignored and the polyline will be drawn using :ref:`RenderingServer.PRIMITIVE_LINE_STRIP<class_RenderingServer_constant_PRIMITIVE_LINE_STRIP>`. This means that when the CanvasItem is scaled, the polyline will remain thin. If this behavior is not desired, then pass a positive ``width`` like ``1.0``."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1219
+msgid "|void| **draw_polyline_colors**\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, colors\\: :ref:`PackedColorArray<class_PackedColorArray>`, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_polyline_colors>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1221
+msgid "Draws interconnected line segments with a uniform ``width``, point-by-point coloring, and optional antialiasing (supported only for positive ``width``). Colors assigned to line points match by index between ``points`` and ``colors``, i.e. each line segment is filled with a gradient between the colors of the endpoints. The ``points`` array is defined in local space. When drawing large amounts of lines, this is faster than using individual :ref:`draw_line()<class_CanvasItem_method_draw_line>` calls. To draw disconnected lines, use :ref:`draw_multiline_colors()<class_CanvasItem_method_draw_multiline_colors>` instead. See also :ref:`draw_polygon()<class_CanvasItem_method_draw_polygon>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1233
+msgid "|void| **draw_primitive**\\ (\\ points\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, colors\\: :ref:`PackedColorArray<class_PackedColorArray>`, uvs\\: :ref:`PackedVector2Array<class_PackedVector2Array>`, texture\\: :ref:`Texture2D<class_Texture2D>` = null\\ ) :ref:`🔗<class_CanvasItem_method_draw_primitive>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1235
+msgid "Draws a custom primitive. 1 point for a point, 2 points for a line, 3 points for a triangle, and 4 points for a quad. If 0 points or more than 4 points are specified, nothing will be drawn and an error message will be printed. The ``points`` array is defined in local space. See also :ref:`draw_line()<class_CanvasItem_method_draw_line>`, :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>`, :ref:`draw_polygon()<class_CanvasItem_method_draw_polygon>`, and :ref:`draw_rect()<class_CanvasItem_method_draw_rect>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1247
+msgid "|void| **draw_rect**\\ (\\ rect\\: :ref:`Rect2<class_Rect2>`, color\\: :ref:`Color<class_Color>`, filled\\: :ref:`bool<class_bool>` = true, width\\: :ref:`float<class_float>` = -1.0, antialiased\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_rect>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1249
+msgid "Draws a rectangle. If ``filled`` is ``true``, the rectangle will be filled with the ``color`` specified. If ``filled`` is ``false``, the rectangle will be drawn as a stroke with the ``color`` and ``width`` specified. The ``rect`` is specified in local space. See also :ref:`draw_texture_rect()<class_CanvasItem_method_draw_texture_rect>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1257
+msgid "\\ **Note:** Unfilled rectangles drawn with a negative ``width`` may not display perfectly. For example, corners may be missing or brighter due to overlapping lines (for a translucent ``color``)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1267
+msgid "|void| **draw_set_transform**\\ (\\ position\\: :ref:`Vector2<class_Vector2>`, rotation\\: :ref:`float<class_float>` = 0.0, scale\\: :ref:`Vector2<class_Vector2>` = Vector2(1, 1)\\ ) :ref:`🔗<class_CanvasItem_method_draw_set_transform>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1269
+msgid "Sets a custom local transform for drawing via components. Anything drawn afterwards will be transformed by this."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1271
+msgid "\\ **Note:** :ref:`FontFile.oversampling<class_FontFile_property_oversampling>` does *not* take ``scale`` into account. This means that scaling up/down will cause bitmap fonts and rasterized (non-MSDF) dynamic fonts to appear blurry or pixelated. To ensure text remains crisp regardless of scale, you can enable MSDF font rendering by enabling :ref:`ProjectSettings.gui/theme/default_font_multichannel_signed_distance_field<class_ProjectSettings_property_gui/theme/default_font_multichannel_signed_distance_field>` (applies to the default project font only), or enabling **Multichannel Signed Distance Field** in the import options of a DynamicFont for custom fonts. On system fonts, :ref:`SystemFont.multichannel_signed_distance_field<class_SystemFont_property_multichannel_signed_distance_field>` can be enabled in the inspector."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1281
+msgid "|void| **draw_set_transform_matrix**\\ (\\ xform\\: :ref:`Transform2D<class_Transform2D>`\\ ) :ref:`🔗<class_CanvasItem_method_draw_set_transform_matrix>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1283
+msgid "Sets a custom local transform for drawing via matrix. Anything drawn afterwards will be transformed by this."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1293
+msgid "|void| **draw_string**\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, text\\: :ref:`String<class_String>`, alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\\: :ref:`float<class_float>` = -1, font_size\\: :ref:`int<class_int>` = 16, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), justification_flags\\: |bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] = 3, direction\\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_string>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1295
+msgid "Draws ``text`` using the specified ``font`` at the ``pos`` in local space (bottom-left corner using the baseline of the font). The text will have its color multiplied by ``modulate``. If ``width`` is greater than or equal to 0, the text will be clipped if it exceeds the specified width. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1297
+msgid "\\ **Example:** Draw \"Hello world\", using the project's default font:"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1312
+msgid "See also :ref:`Font.draw_string()<class_Font_method_draw_string>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1322
+msgid "|void| **draw_string_outline**\\ (\\ font\\: :ref:`Font<class_Font>`, pos\\: :ref:`Vector2<class_Vector2>`, text\\: :ref:`String<class_String>`, alignment\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\\: :ref:`float<class_float>` = -1, font_size\\: :ref:`int<class_int>` = 16, size\\: :ref:`int<class_int>` = 1, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), justification_flags\\: |bitfield|\\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\\] = 3, direction\\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\\: :ref:`float<class_float>` = 0.0\\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_string_outline>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1324
+msgid "Draws ``text`` outline using the specified ``font`` at the ``pos`` in local space (bottom-left corner using the baseline of the font). The text will have its color multiplied by ``modulate``. If ``width`` is greater than or equal to 0, the text will be clipped if it exceeds the specified width. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1334
+msgid "|void| **draw_style_box**\\ (\\ style_box\\: :ref:`StyleBox<class_StyleBox>`, rect\\: :ref:`Rect2<class_Rect2>`\\ ) :ref:`🔗<class_CanvasItem_method_draw_style_box>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1336
+msgid "Draws a styled rectangle. The ``rect`` is defined in local space."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1348
+msgid "|void| **draw_texture**\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, position\\: :ref:`Vector2<class_Vector2>`, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1)\\ ) :ref:`🔗<class_CanvasItem_method_draw_texture>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1350
+msgid "Draws a texture at a given position. The ``position`` is defined in local space."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1362
+msgid "|void| **draw_texture_rect**\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, rect\\: :ref:`Rect2<class_Rect2>`, tile\\: :ref:`bool<class_bool>`, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), transpose\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_CanvasItem_method_draw_texture_rect>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1364
+msgid "Draws a textured rectangle at a given position, optionally modulated by a color. The ``rect`` is defined in local space. If ``transpose`` is ``true``, the texture will have its X and Y coordinates swapped. See also :ref:`draw_rect()<class_CanvasItem_method_draw_rect>` and :ref:`draw_texture_rect_region()<class_CanvasItem_method_draw_texture_rect_region>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1376
+msgid "|void| **draw_texture_rect_region**\\ (\\ texture\\: :ref:`Texture2D<class_Texture2D>`, rect\\: :ref:`Rect2<class_Rect2>`, src_rect\\: :ref:`Rect2<class_Rect2>`, modulate\\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), transpose\\: :ref:`bool<class_bool>` = false, clip_uv\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_CanvasItem_method_draw_texture_rect_region>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1378
+msgid "Draws a textured rectangle from a texture's region (specified by ``src_rect``) at a given position in local space, optionally modulated by a color. If ``transpose`` is ``true``, the texture will have its X and Y coordinates swapped. See also :ref:`draw_texture_rect()<class_CanvasItem_method_draw_texture_rect>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1390
+msgid "|void| **force_update_transform**\\ (\\ ) :ref:`🔗<class_CanvasItem_method_force_update_transform>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1392
+msgid "Forces the node's transform to update. Fails if the node is not inside the tree. See also :ref:`get_transform()<class_CanvasItem_method_get_transform>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1394
+msgid "\\ **Note:** For performance reasons, transform changes are usually accumulated and applied *once* at the end of the frame. The update propagates through **CanvasItem** children, as well. Therefore, use this method only when you need an up-to-date transform (such as during physics operations)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1404
+msgid ":ref:`RID<class_RID>` **get_canvas**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_canvas>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1406
+msgid "Returns the :ref:`RID<class_RID>` of the :ref:`World2D<class_World2D>` canvas where this node is registered to, used by the :ref:`RenderingServer<class_RenderingServer>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1416
+msgid ":ref:`RID<class_RID>` **get_canvas_item**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_canvas_item>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1418
+msgid "Returns the internal canvas item :ref:`RID<class_RID>` used by the :ref:`RenderingServer<class_RenderingServer>` for this node."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1428
+msgid ":ref:`CanvasLayer<class_CanvasLayer>` **get_canvas_layer_node**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_canvas_layer_node>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1430
+msgid "Returns the :ref:`CanvasLayer<class_CanvasLayer>` that contains this node, or ``null`` if the node is not in any :ref:`CanvasLayer<class_CanvasLayer>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1440
+msgid ":ref:`Transform2D<class_Transform2D>` **get_canvas_transform**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_canvas_transform>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1442
+msgid "Returns the transform of this node, converted from its registered canvas's coordinate system to its viewport's coordinate system. See also :ref:`Node.get_viewport()<class_Node_method_get_viewport>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1452
+msgid ":ref:`Vector2<class_Vector2>` **get_global_mouse_position**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_global_mouse_position>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1454
+msgid "Returns mouse cursor's global position relative to the :ref:`CanvasLayer<class_CanvasLayer>` that contains this node."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1456
+msgid "\\ **Note:** For screen-space coordinates (e.g. when using a non-embedded :ref:`Popup<class_Popup>`), you can use :ref:`DisplayServer.mouse_get_position()<class_DisplayServer_method_mouse_get_position>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1466
+msgid ":ref:`Transform2D<class_Transform2D>` **get_global_transform**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_global_transform>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1468
+msgid "Returns the global transform matrix of this item, i.e. the combined transform up to the topmost **CanvasItem** node. The topmost item is a **CanvasItem** that either has no parent, has non-**CanvasItem** parent or it has :ref:`top_level<class_CanvasItem_property_top_level>` enabled."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1478
+msgid ":ref:`Transform2D<class_Transform2D>` **get_global_transform_with_canvas**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_global_transform_with_canvas>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1480
+msgid "Returns the transform from the local coordinate system of this **CanvasItem** to the :ref:`Viewport<class_Viewport>`\\ s coordinate system."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1490
+msgid ":ref:`Variant<class_Variant>` **get_instance_shader_parameter**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_instance_shader_parameter>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1492
+msgid "Get the value of a shader parameter as set on this instance."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1502
+msgid ":ref:`Vector2<class_Vector2>` **get_local_mouse_position**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_local_mouse_position>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1504
+msgid "Returns the mouse's position in this **CanvasItem** using the local coordinate system of this **CanvasItem**."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1514
+msgid ":ref:`Transform2D<class_Transform2D>` **get_screen_transform**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_screen_transform>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1516
+msgid "Returns the transform of this **CanvasItem** in global screen coordinates (i.e. taking window position into account). Mostly useful for editor plugins."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1518
+msgid "Equivalent to :ref:`get_global_transform_with_canvas()<class_CanvasItem_method_get_global_transform_with_canvas>` if the window is embedded (see :ref:`Viewport.gui_embed_subwindows<class_Viewport_property_gui_embed_subwindows>`)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1528
+msgid ":ref:`Transform2D<class_Transform2D>` **get_transform**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_transform>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1530
+msgid "Returns the transform matrix of this **CanvasItem**."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1540
+msgid ":ref:`Rect2<class_Rect2>` **get_viewport_rect**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_viewport_rect>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1542
+msgid "Returns this node's viewport boundaries as a :ref:`Rect2<class_Rect2>`. See also :ref:`Node.get_viewport()<class_Node_method_get_viewport>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1552
+msgid ":ref:`Transform2D<class_Transform2D>` **get_viewport_transform**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_viewport_transform>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1554
+msgid "Returns the transform of this node, converted from its registered canvas's coordinate system to its viewport embedder's coordinate system. See also :ref:`Viewport.get_final_transform()<class_Viewport_method_get_final_transform>` and :ref:`Node.get_viewport()<class_Node_method_get_viewport>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1564
+msgid ":ref:`bool<class_bool>` **get_visibility_layer_bit**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_visibility_layer_bit>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1566
+msgid "Returns ``true`` if the layer at the given index is set in :ref:`visibility_layer<class_CanvasItem_property_visibility_layer>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1576
+msgid ":ref:`World2D<class_World2D>` **get_world_2d**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_get_world_2d>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1578
+msgid "Returns the :ref:`World2D<class_World2D>` this node is registered to."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1580
+msgid "Usually, this is the same as this node's viewport (see :ref:`Node.get_viewport()<class_Node_method_get_viewport>` and :ref:`Viewport.find_world_2d()<class_Viewport_method_find_world_2d>`)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1590
+msgid "|void| **hide**\\ (\\ ) :ref:`🔗<class_CanvasItem_method_hide>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1592
+msgid "Hide the **CanvasItem** if it's currently visible. This is equivalent to setting :ref:`visible<class_CanvasItem_property_visible>` to ``false``."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1602
+msgid ":ref:`bool<class_bool>` **is_local_transform_notification_enabled**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_is_local_transform_notification_enabled>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1604
+msgid "Returns ``true`` if the node receives :ref:`NOTIFICATION_LOCAL_TRANSFORM_CHANGED<class_CanvasItem_constant_NOTIFICATION_LOCAL_TRANSFORM_CHANGED>` whenever its local transform changes. This is enabled with :ref:`set_notify_local_transform()<class_CanvasItem_method_set_notify_local_transform>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1614
+msgid ":ref:`bool<class_bool>` **is_transform_notification_enabled**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_is_transform_notification_enabled>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1616
+msgid "Returns ``true`` if the node receives :ref:`NOTIFICATION_TRANSFORM_CHANGED<class_CanvasItem_constant_NOTIFICATION_TRANSFORM_CHANGED>` whenever its global transform changes. This is enabled with :ref:`set_notify_transform()<class_CanvasItem_method_set_notify_transform>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1626
+msgid ":ref:`bool<class_bool>` **is_visible_in_tree**\\ (\\ ) |const| :ref:`🔗<class_CanvasItem_method_is_visible_in_tree>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1628
+msgid "Returns ``true`` if the node is present in the :ref:`SceneTree<class_SceneTree>`, its :ref:`visible<class_CanvasItem_property_visible>` property is ``true`` and all its ancestors are also visible. If any ancestor is hidden, this node will not be visible in the scene tree, and is therefore not drawn (see :ref:`_draw()<class_CanvasItem_private_method__draw>`)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1630
+msgid "Visibility is checked only in parent nodes that inherit from **CanvasItem**, :ref:`CanvasLayer<class_CanvasLayer>`, and :ref:`Window<class_Window>`. If the parent is of any other type (such as :ref:`Node<class_Node>`, :ref:`AnimationPlayer<class_AnimationPlayer>`, or :ref:`Node3D<class_Node3D>`), it is assumed to be visible."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1632
+msgid "\\ **Note:** This method does not take :ref:`visibility_layer<class_CanvasItem_property_visibility_layer>` into account, so even if this method returns ``true``, the node might end up not being rendered."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1642
+msgid ":ref:`Vector2<class_Vector2>` **make_canvas_position_local**\\ (\\ viewport_point\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_CanvasItem_method_make_canvas_position_local>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1644
+msgid "Transforms ``viewport_point`` from the viewport's coordinates to this node's local coordinates."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1646
+msgid "For the opposite operation, use :ref:`get_global_transform_with_canvas()<class_CanvasItem_method_get_global_transform_with_canvas>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1660
+msgid ":ref:`InputEvent<class_InputEvent>` **make_input_local**\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) |const| :ref:`🔗<class_CanvasItem_method_make_input_local>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1662
+msgid "Returns a copy of the given ``event`` with its coordinates converted from global space to this **CanvasItem**'s local space. If not possible, returns the same :ref:`InputEvent<class_InputEvent>` unchanged."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1672
+msgid "|void| **move_to_front**\\ (\\ ) :ref:`🔗<class_CanvasItem_method_move_to_front>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1674
+msgid "Moves this node below its siblings, usually causing the node to draw on top of its siblings. Does nothing if this node does not have a parent. See also :ref:`Node.move_child()<class_Node_method_move_child>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1684
+msgid "|void| **queue_redraw**\\ (\\ ) :ref:`🔗<class_CanvasItem_method_queue_redraw>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1686
+msgid "Queues the **CanvasItem** to redraw. During idle time, if **CanvasItem** is visible, :ref:`NOTIFICATION_DRAW<class_CanvasItem_constant_NOTIFICATION_DRAW>` is sent and :ref:`_draw()<class_CanvasItem_private_method__draw>` is called. This only occurs **once** per frame, even if this method has been called multiple times."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1696
+msgid "|void| **set_instance_shader_parameter**\\ (\\ name\\: :ref:`StringName<class_StringName>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_CanvasItem_method_set_instance_shader_parameter>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1698
+msgid "Set the value of a shader uniform for this instance only (`per-instance uniform <../tutorials/shaders/shader_reference/shading_language.html#per-instance-uniforms>`__). See also :ref:`ShaderMaterial.set_shader_parameter()<class_ShaderMaterial_method_set_shader_parameter>` to assign a uniform on all instances using the same :ref:`ShaderMaterial<class_ShaderMaterial>`."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1700
+msgid "\\ **Note:** For a shader uniform to be assignable on a per-instance basis, it *must* be defined with ``instance uniform ...`` rather than ``uniform ...`` in the shader code."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1702
+msgid "\\ **Note:** ``name`` is case-sensitive and must match the name of the uniform in the code exactly (not the capitalized name in the inspector)."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1712
+msgid "|void| **set_notify_local_transform**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CanvasItem_method_set_notify_local_transform>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1714
+msgid "If ``true``, the node will receive :ref:`NOTIFICATION_LOCAL_TRANSFORM_CHANGED<class_CanvasItem_constant_NOTIFICATION_LOCAL_TRANSFORM_CHANGED>` whenever its local transform changes."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1716
+msgid "\\ **Note:** Many canvas items such as :ref:`Bone2D<class_Bone2D>` or :ref:`CollisionShape2D<class_CollisionShape2D>` automatically enable this in order to function correctly."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1726
+msgid "|void| **set_notify_transform**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CanvasItem_method_set_notify_transform>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1728
+msgid "If ``true``, the node will receive :ref:`NOTIFICATION_TRANSFORM_CHANGED<class_CanvasItem_constant_NOTIFICATION_TRANSFORM_CHANGED>` whenever its global transform changes."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1730
+msgid "\\ **Note:** Many canvas items such as :ref:`Camera2D<class_Camera2D>` or :ref:`Light2D<class_Light2D>` automatically enable this in order to function correctly."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1740
+msgid "|void| **set_visibility_layer_bit**\\ (\\ layer\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CanvasItem_method_set_visibility_layer_bit>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1742
+msgid "Set/clear individual bits on the rendering visibility layer. This simplifies editing this **CanvasItem**'s visibility layer."
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1752
+msgid "|void| **show**\\ (\\ ) :ref:`🔗<class_CanvasItem_method_show>`"
+msgstr ""
+
+#: ../../classes/class_canvasitem.rst:1754
+msgid "Show the **CanvasItem** if it's currently hidden. This is equivalent to setting :ref:`visible<class_CanvasItem_property_visible>` to ``true``."
+msgstr ""

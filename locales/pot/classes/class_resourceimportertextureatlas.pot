@@ -1,0 +1,135 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_resourceimportertextureatlas.rst:11
+msgid "ResourceImporterTextureAtlas"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:13
+msgid "**Inherits:** :ref:`ResourceImporter<class_ResourceImporter>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:15
+msgid "Imports a collection of textures from a PNG image into an optimized :ref:`AtlasTexture<class_AtlasTexture>` for 2D rendering."
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:22
+msgid "This imports a collection of textures from a PNG image into an :ref:`AtlasTexture<class_AtlasTexture>` or 2D :ref:`ArrayMesh<class_ArrayMesh>`. This can be used to save memory when importing 2D animations from spritesheets. Texture atlases are only supported in 2D rendering, not 3D. See also :ref:`ResourceImporterTexture<class_ResourceImporterTexture>` and :ref:`ResourceImporterLayeredTexture<class_ResourceImporterLayeredTexture>`."
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:24
+msgid "\\ **Note:** **ResourceImporterTextureAtlas** does not handle importing :ref:`TileSetAtlasSource<class_TileSetAtlasSource>`, which is created using the :ref:`TileSet<class_TileSet>` editor instead."
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:29
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:35
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:35
+msgid ":ref:`atlas_file<class_ResourceImporterTextureAtlas_property_atlas_file>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:35
+msgid "``\"\"``"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:37
+#: ../../classes/class_resourceimportertextureatlas.rst:41
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:37
+msgid ":ref:`crop_to_region<class_ResourceImporterTextureAtlas_property_crop_to_region>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:37
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:39
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:39
+msgid ":ref:`import_mode<class_ResourceImporterTextureAtlas_property_import_mode>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:39
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:41
+msgid ":ref:`trim_alpha_border_from_region<class_ResourceImporterTextureAtlas_property_trim_alpha_border_from_region>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:41
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:51
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:57
+msgid ":ref:`String<class_String>` **atlas_file** = ``\"\"`` :ref:`🔗<class_ResourceImporterTextureAtlas_property_atlas_file>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:59
+msgid "Path to the atlas spritesheet. This *must* be set to valid path to a PNG image. Otherwise, the atlas will fail to import."
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:69
+msgid ":ref:`bool<class_bool>` **crop_to_region** = ``false`` :ref:`🔗<class_ResourceImporterTextureAtlas_property_crop_to_region>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:71
+msgid "If ``true``, discards empty areas from the atlas. This only affects final sprite positioning, not storage. See also :ref:`trim_alpha_border_from_region<class_ResourceImporterTextureAtlas_property_trim_alpha_border_from_region>`."
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:73
+#: ../../classes/class_resourceimportertextureatlas.rst:101
+msgid "\\ **Note:** Only effective if :ref:`import_mode<class_ResourceImporterTextureAtlas_property_import_mode>` is **Region**."
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:83
+msgid ":ref:`int<class_int>` **import_mode** = ``0`` :ref:`🔗<class_ResourceImporterTextureAtlas_property_import_mode>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:85
+msgid "**Region:** Imports the atlas in an :ref:`AtlasTexture<class_AtlasTexture>` resource, which is rendered as a rectangle. This is fast to render, but transparent areas still have to be rendered if they can't be trimmed effectively by :ref:`trim_alpha_border_from_region<class_ResourceImporterTextureAtlas_property_trim_alpha_border_from_region>`. This can reduce performance when rendering large sprites on screen."
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:87
+msgid "\\ **Mesh:** Imports the atlas as an :ref:`ArrayMesh<class_ArrayMesh>` resource, keeping the original bitmap visible (but rendered as a polygon). This can be used to reduce fill rate when rendering large transparent sprites, at the cost of slower rendering if there are little to no transparent areas in the sprite."
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:97
+msgid ":ref:`bool<class_bool>` **trim_alpha_border_from_region** = ``true`` :ref:`🔗<class_ResourceImporterTextureAtlas_property_trim_alpha_border_from_region>`"
+msgstr ""
+
+#: ../../classes/class_resourceimportertextureatlas.rst:99
+msgid "If ``true``, trims the region to exclude fully transparent pixels using a clipping rectangle (which is never rotated). This can be used to save memory. See also :ref:`crop_to_region<class_ResourceImporterTextureAtlas_property_crop_to_region>`."
+msgstr ""

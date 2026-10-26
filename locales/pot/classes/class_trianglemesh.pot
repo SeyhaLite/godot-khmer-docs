@@ -1,0 +1,158 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_trianglemesh.rst:11
+msgid "TriangleMesh"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:15
+msgid "Triangle geometry for efficient, physicsless intersection queries."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:22
+msgid "Creates a bounding volume hierarchy (BVH) tree structure around triangle geometry."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:24
+msgid "The triangle BVH tree can be used for efficient intersection queries without involving a physics engine."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:26
+msgid "For example, this can be used in editor tools to select objects with complex shapes based on the mouse cursor position."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:28
+msgid "\\ **Performance:** Creating the BVH tree for complex geometry is a slow process and best done in a background thread."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:33
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:39
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:39
+msgid ":ref:`create_from_faces<class_TriangleMesh_method_create_from_faces>`\\ (\\ faces\\: :ref:`PackedVector3Array<class_PackedVector3Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:41
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>`"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:41
+msgid ":ref:`get_faces<class_TriangleMesh_method_get_faces>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:43
+#: ../../classes/class_trianglemesh.rst:45
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:43
+msgid ":ref:`intersect_ray<class_TriangleMesh_method_intersect_ray>`\\ (\\ begin\\: :ref:`Vector3<class_Vector3>`, dir\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:45
+msgid ":ref:`intersect_segment<class_TriangleMesh_method_intersect_segment>`\\ (\\ begin\\: :ref:`Vector3<class_Vector3>`, end\\: :ref:`Vector3<class_Vector3>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:55
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:61
+msgid ":ref:`bool<class_bool>` **create_from_faces**\\ (\\ faces\\: :ref:`PackedVector3Array<class_PackedVector3Array>`\\ ) :ref:`🔗<class_TriangleMesh_method_create_from_faces>`"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:63
+msgid "Creates the BVH tree from an array of faces. Each 3 vertices of the input ``faces`` array represent one triangle (face)."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:65
+msgid "Returns ``true`` if the tree is successfully built, ``false`` otherwise."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:75
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **get_faces**\\ (\\ ) |const| :ref:`🔗<class_TriangleMesh_method_get_faces>`"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:77
+msgid "Returns a copy of the geometry faces. Each 3 vertices of the array represent one triangle (face)."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:87
+msgid ":ref:`Dictionary<class_Dictionary>` **intersect_ray**\\ (\\ begin\\: :ref:`Vector3<class_Vector3>`, dir\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_TriangleMesh_method_intersect_ray>`"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:89
+msgid "Tests for intersection with a ray starting at ``begin`` and facing ``dir`` and extending toward infinity."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:91
+msgid "If an intersection with a triangle happens, returns a :ref:`Dictionary<class_Dictionary>` with the following fields:"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:93
+#: ../../classes/class_trianglemesh.rst:117
+msgid "\\ ``position``: The position on the intersected triangle."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:95
+#: ../../classes/class_trianglemesh.rst:119
+msgid "\\ ``normal``: The normal of the intersected triangle."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:97
+#: ../../classes/class_trianglemesh.rst:121
+msgid "\\ ``face_index``: The index of the intersected triangle."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:99
+#: ../../classes/class_trianglemesh.rst:123
+msgid "Returns an empty :ref:`Dictionary<class_Dictionary>` if no intersection happens."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:101
+msgid "See also :ref:`intersect_segment()<class_TriangleMesh_method_intersect_segment>`, which is similar but uses a finite-length segment."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:111
+msgid ":ref:`Dictionary<class_Dictionary>` **intersect_segment**\\ (\\ begin\\: :ref:`Vector3<class_Vector3>`, end\\: :ref:`Vector3<class_Vector3>`\\ ) |const| :ref:`🔗<class_TriangleMesh_method_intersect_segment>`"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:113
+msgid "Tests for intersection with a segment going from ``begin`` to ``end``."
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:115
+msgid "If an intersection with a triangle happens returns a :ref:`Dictionary<class_Dictionary>` with the following fields:"
+msgstr ""
+
+#: ../../classes/class_trianglemesh.rst:125
+msgid "See also :ref:`intersect_ray()<class_TriangleMesh_method_intersect_ray>`, which is similar but uses an infinite-length ray."
+msgstr ""

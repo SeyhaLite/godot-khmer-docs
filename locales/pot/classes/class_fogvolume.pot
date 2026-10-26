@@ -1,0 +1,149 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_fogvolume.rst:11
+msgid "FogVolume"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:13
+msgid "**Inherits:** :ref:`VisualInstance3D<class_VisualInstance3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:15
+msgid "A region that contributes to the default volumetric fog from the world environment."
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:22
+msgid "**FogVolume**\\ s are used to add localized fog into the global volumetric fog effect. **FogVolume**\\ s can also remove volumetric fog from specific areas if using a :ref:`FogMaterial<class_FogMaterial>` with a negative :ref:`FogMaterial.density<class_FogMaterial_property_density>`."
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:24
+msgid "Performance of **FogVolume**\\ s is directly related to their relative size on the screen and the complexity of their attached :ref:`FogMaterial<class_FogMaterial>`. It is best to keep **FogVolume**\\ s relatively small and simple where possible."
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:26
+msgid "\\ **Note:** **FogVolume**\\ s only have a visible effect if :ref:`Environment.volumetric_fog_enabled<class_Environment_property_volumetric_fog_enabled>` is ``true``. If you don't want fog to be globally visible (but only within **FogVolume** nodes), set :ref:`Environment.volumetric_fog_density<class_Environment_property_volumetric_fog_density>` to ``0.0``."
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:33
+msgid ":doc:`Volumetric fog and fog volumes <../tutorials/3d/volumetric_fog>`"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:38
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:44
+msgid ":ref:`Material<class_Material>`"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:44
+msgid ":ref:`material<class_FogVolume_property_material>`"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:46
+msgid ":ref:`FogVolumeShape<enum_RenderingServer_FogVolumeShape>`"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:46
+msgid ":ref:`shape<class_FogVolume_property_shape>`"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:46
+msgid "``3``"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:48
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:48
+msgid ":ref:`size<class_FogVolume_property_size>`"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:48
+msgid "``Vector3(2, 2, 2)``"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:58
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:64
+msgid ":ref:`Material<class_Material>` **material** :ref:`🔗<class_FogVolume_property_material>`"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:68
+msgid "|void| **set_material**\\ (\\ value\\: :ref:`Material<class_Material>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:69
+msgid ":ref:`Material<class_Material>` **get_material**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:71
+msgid "The :ref:`Material<class_Material>` used by the **FogVolume**. Can be either a built-in :ref:`FogMaterial<class_FogMaterial>` or a custom :ref:`ShaderMaterial<class_ShaderMaterial>`."
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:81
+msgid ":ref:`FogVolumeShape<enum_RenderingServer_FogVolumeShape>` **shape** = ``3`` :ref:`🔗<class_FogVolume_property_shape>`"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:85
+msgid "|void| **set_shape**\\ (\\ value\\: :ref:`FogVolumeShape<enum_RenderingServer_FogVolumeShape>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:86
+msgid ":ref:`FogVolumeShape<enum_RenderingServer_FogVolumeShape>` **get_shape**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:88
+msgid "The shape of the **FogVolume**. This can be set to either :ref:`RenderingServer.FOG_VOLUME_SHAPE_ELLIPSOID<class_RenderingServer_constant_FOG_VOLUME_SHAPE_ELLIPSOID>`, :ref:`RenderingServer.FOG_VOLUME_SHAPE_CONE<class_RenderingServer_constant_FOG_VOLUME_SHAPE_CONE>`, :ref:`RenderingServer.FOG_VOLUME_SHAPE_CYLINDER<class_RenderingServer_constant_FOG_VOLUME_SHAPE_CYLINDER>`, :ref:`RenderingServer.FOG_VOLUME_SHAPE_BOX<class_RenderingServer_constant_FOG_VOLUME_SHAPE_BOX>` or :ref:`RenderingServer.FOG_VOLUME_SHAPE_WORLD<class_RenderingServer_constant_FOG_VOLUME_SHAPE_WORLD>`."
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:98
+msgid ":ref:`Vector3<class_Vector3>` **size** = ``Vector3(2, 2, 2)`` :ref:`🔗<class_FogVolume_property_size>`"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:102
+msgid "|void| **set_size**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:103
+msgid ":ref:`Vector3<class_Vector3>` **get_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:105
+msgid "The size of the **FogVolume** when :ref:`shape<class_FogVolume_property_shape>` is :ref:`RenderingServer.FOG_VOLUME_SHAPE_ELLIPSOID<class_RenderingServer_constant_FOG_VOLUME_SHAPE_ELLIPSOID>`, :ref:`RenderingServer.FOG_VOLUME_SHAPE_CONE<class_RenderingServer_constant_FOG_VOLUME_SHAPE_CONE>`, :ref:`RenderingServer.FOG_VOLUME_SHAPE_CYLINDER<class_RenderingServer_constant_FOG_VOLUME_SHAPE_CYLINDER>` or :ref:`RenderingServer.FOG_VOLUME_SHAPE_BOX<class_RenderingServer_constant_FOG_VOLUME_SHAPE_BOX>`."
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:107
+msgid "\\ **Note:** Thin fog volumes may appear to flicker when the camera moves or rotates. This can be alleviated by increasing :ref:`ProjectSettings.rendering/environment/volumetric_fog/volume_depth<class_ProjectSettings_property_rendering/environment/volumetric_fog/volume_depth>` (at a performance cost) or by decreasing :ref:`Environment.volumetric_fog_length<class_Environment_property_volumetric_fog_length>` (at no performance cost, but at the cost of lower fog range). Alternatively, the **FogVolume** can be made thicker and use a lower density in the :ref:`material<class_FogVolume_property_material>`."
+msgstr ""
+
+#: ../../classes/class_fogvolume.rst:109
+msgid "\\ **Note:** If :ref:`shape<class_FogVolume_property_shape>` is :ref:`RenderingServer.FOG_VOLUME_SHAPE_CONE<class_RenderingServer_constant_FOG_VOLUME_SHAPE_CONE>` or :ref:`RenderingServer.FOG_VOLUME_SHAPE_CYLINDER<class_RenderingServer_constant_FOG_VOLUME_SHAPE_CYLINDER>`, the cone/cylinder will be adjusted to fit within the size. Non-uniform scaling of cone/cylinder shapes via the :ref:`size<class_FogVolume_property_size>` property is not supported, but you can scale the **FogVolume** node instead."
+msgstr ""

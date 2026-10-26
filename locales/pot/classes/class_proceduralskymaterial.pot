@@ -1,0 +1,399 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_proceduralskymaterial.rst:11
+msgid "ProceduralSkyMaterial"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:13
+msgid "**Inherits:** :ref:`Material<class_Material>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:15
+msgid "A material that defines a simple sky for a :ref:`Sky<class_Sky>` resource."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:22
+msgid "**ProceduralSkyMaterial** provides a way to create an effective background quickly by defining procedural parameters for the sun, the sky and the ground. The sky and ground are defined by a main color, a color at the horizon, and an easing curve to interpolate between them. Suns are described by a position in the sky, a color, and a max angle from the sun at which the easing curve ends. The max angle therefore defines the size of the sun in the sky."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:24
+msgid "\\ **ProceduralSkyMaterial** supports up to 4 suns, using the color, and energy, direction, and angular distance of the first four :ref:`DirectionalLight3D<class_DirectionalLight3D>` nodes in the scene. This means that the suns are defined individually by the properties of their corresponding :ref:`DirectionalLight3D<class_DirectionalLight3D>`\\ s and globally by :ref:`sun_angle_max<class_ProceduralSkyMaterial_property_sun_angle_max>` and :ref:`sun_curve<class_ProceduralSkyMaterial_property_sun_curve>`."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:26
+msgid "\\ **ProceduralSkyMaterial** uses a lightweight shader to draw the sky and is therefore suited for real-time updates. This makes it a great option for a sky that is simple and computationally cheap, but unrealistic. If you need a more realistic procedural option, use :ref:`PhysicalSkyMaterial<class_PhysicalSkyMaterial>`."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:31
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:37
+#: ../../classes/class_proceduralskymaterial.rst:41
+#: ../../classes/class_proceduralskymaterial.rst:43
+#: ../../classes/class_proceduralskymaterial.rst:51
+#: ../../classes/class_proceduralskymaterial.rst:53
+#: ../../classes/class_proceduralskymaterial.rst:59
+#: ../../classes/class_proceduralskymaterial.rst:61
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:37
+msgid ":ref:`energy_multiplier<class_ProceduralSkyMaterial_property_energy_multiplier>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:37
+#: ../../classes/class_proceduralskymaterial.rst:43
+#: ../../classes/class_proceduralskymaterial.rst:53
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:39
+#: ../../classes/class_proceduralskymaterial.rst:45
+#: ../../classes/class_proceduralskymaterial.rst:49
+#: ../../classes/class_proceduralskymaterial.rst:55
+#: ../../classes/class_proceduralskymaterial.rst:57
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:39
+msgid ":ref:`ground_bottom_color<class_ProceduralSkyMaterial_property_ground_bottom_color>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:39
+msgid "``Color(0.2, 0.169, 0.133, 1)``"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:41
+msgid ":ref:`ground_curve<class_ProceduralSkyMaterial_property_ground_curve>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:41
+msgid "``0.02``"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:43
+msgid ":ref:`ground_energy_multiplier<class_ProceduralSkyMaterial_property_ground_energy_multiplier>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:45
+msgid ":ref:`ground_horizon_color<class_ProceduralSkyMaterial_property_ground_horizon_color>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:45
+#: ../../classes/class_proceduralskymaterial.rst:55
+msgid "``Color(0.6463, 0.6558, 0.6708, 1)``"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:47
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:47
+msgid ":ref:`sky_cover<class_ProceduralSkyMaterial_property_sky_cover>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:49
+msgid ":ref:`sky_cover_modulate<class_ProceduralSkyMaterial_property_sky_cover_modulate>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:49
+msgid "``Color(1, 1, 1, 1)``"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:51
+msgid ":ref:`sky_curve<class_ProceduralSkyMaterial_property_sky_curve>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:51
+#: ../../classes/class_proceduralskymaterial.rst:61
+msgid "``0.15``"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:53
+msgid ":ref:`sky_energy_multiplier<class_ProceduralSkyMaterial_property_sky_energy_multiplier>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:55
+msgid ":ref:`sky_horizon_color<class_ProceduralSkyMaterial_property_sky_horizon_color>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:57
+msgid ":ref:`sky_top_color<class_ProceduralSkyMaterial_property_sky_top_color>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:57
+msgid "``Color(0.385, 0.454, 0.55, 1)``"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:59
+msgid ":ref:`sun_angle_max<class_ProceduralSkyMaterial_property_sun_angle_max>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:59
+msgid "``30.0``"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:61
+msgid ":ref:`sun_curve<class_ProceduralSkyMaterial_property_sun_curve>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:63
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:63
+msgid ":ref:`use_debanding<class_ProceduralSkyMaterial_property_use_debanding>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:63
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:73
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:79
+msgid ":ref:`float<class_float>` **energy_multiplier** = ``1.0`` :ref:`🔗<class_ProceduralSkyMaterial_property_energy_multiplier>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:83
+msgid "|void| **set_energy_multiplier**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:84
+msgid ":ref:`float<class_float>` **get_energy_multiplier**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:86
+msgid "The sky's overall brightness multiplier. Higher values result in a brighter sky."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:96
+msgid ":ref:`Color<class_Color>` **ground_bottom_color** = ``Color(0.2, 0.169, 0.133, 1)`` :ref:`🔗<class_ProceduralSkyMaterial_property_ground_bottom_color>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:100
+msgid "|void| **set_ground_bottom_color**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:101
+msgid ":ref:`Color<class_Color>` **get_ground_bottom_color**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:103
+msgid "Color of the ground at the bottom. Blends with :ref:`ground_horizon_color<class_ProceduralSkyMaterial_property_ground_horizon_color>`."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:113
+msgid ":ref:`float<class_float>` **ground_curve** = ``0.02`` :ref:`🔗<class_ProceduralSkyMaterial_property_ground_curve>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:117
+msgid "|void| **set_ground_curve**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:118
+msgid ":ref:`float<class_float>` **get_ground_curve**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:120
+msgid "How quickly the :ref:`ground_horizon_color<class_ProceduralSkyMaterial_property_ground_horizon_color>` fades into the :ref:`ground_bottom_color<class_ProceduralSkyMaterial_property_ground_bottom_color>`."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:130
+msgid ":ref:`float<class_float>` **ground_energy_multiplier** = ``1.0`` :ref:`🔗<class_ProceduralSkyMaterial_property_ground_energy_multiplier>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:134
+msgid "|void| **set_ground_energy_multiplier**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:135
+msgid ":ref:`float<class_float>` **get_ground_energy_multiplier**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:137
+msgid "Multiplier for ground color. A higher value will make the ground brighter."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:147
+msgid ":ref:`Color<class_Color>` **ground_horizon_color** = ``Color(0.6463, 0.6558, 0.6708, 1)`` :ref:`🔗<class_ProceduralSkyMaterial_property_ground_horizon_color>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:151
+msgid "|void| **set_ground_horizon_color**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:152
+msgid ":ref:`Color<class_Color>` **get_ground_horizon_color**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:154
+msgid "Color of the ground at the horizon. Blends with :ref:`ground_bottom_color<class_ProceduralSkyMaterial_property_ground_bottom_color>`."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:164
+msgid ":ref:`Texture2D<class_Texture2D>` **sky_cover** :ref:`🔗<class_ProceduralSkyMaterial_property_sky_cover>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:168
+msgid "|void| **set_sky_cover**\\ (\\ value\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:169
+msgid ":ref:`Texture2D<class_Texture2D>` **get_sky_cover**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:171
+msgid "The sky cover texture to use. This texture must use an equirectangular projection (similar to :ref:`PanoramaSkyMaterial<class_PanoramaSkyMaterial>`). The texture's colors will be *added* to the existing sky color, and will be multiplied by :ref:`sky_energy_multiplier<class_ProceduralSkyMaterial_property_sky_energy_multiplier>` and :ref:`sky_cover_modulate<class_ProceduralSkyMaterial_property_sky_cover_modulate>`. This is mainly suited to displaying stars at night, but it can also be used to display clouds at day or night (with a non-physically-accurate look)."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:181
+msgid ":ref:`Color<class_Color>` **sky_cover_modulate** = ``Color(1, 1, 1, 1)`` :ref:`🔗<class_ProceduralSkyMaterial_property_sky_cover_modulate>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:185
+msgid "|void| **set_sky_cover_modulate**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:186
+msgid ":ref:`Color<class_Color>` **get_sky_cover_modulate**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:188
+msgid "The tint to apply to the :ref:`sky_cover<class_ProceduralSkyMaterial_property_sky_cover>` texture. This can be used to change the sky cover's colors or opacity independently of the sky energy, which is useful for day/night or weather transitions. Only effective if a texture is defined in :ref:`sky_cover<class_ProceduralSkyMaterial_property_sky_cover>`."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:198
+msgid ":ref:`float<class_float>` **sky_curve** = ``0.15`` :ref:`🔗<class_ProceduralSkyMaterial_property_sky_curve>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:202
+msgid "|void| **set_sky_curve**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:203
+msgid ":ref:`float<class_float>` **get_sky_curve**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:205
+msgid "How quickly the :ref:`sky_horizon_color<class_ProceduralSkyMaterial_property_sky_horizon_color>` fades into the :ref:`sky_top_color<class_ProceduralSkyMaterial_property_sky_top_color>`."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:215
+msgid ":ref:`float<class_float>` **sky_energy_multiplier** = ``1.0`` :ref:`🔗<class_ProceduralSkyMaterial_property_sky_energy_multiplier>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:219
+msgid "|void| **set_sky_energy_multiplier**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:220
+msgid ":ref:`float<class_float>` **get_sky_energy_multiplier**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:222
+msgid "Multiplier for sky color. A higher value will make the sky brighter."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:232
+msgid ":ref:`Color<class_Color>` **sky_horizon_color** = ``Color(0.6463, 0.6558, 0.6708, 1)`` :ref:`🔗<class_ProceduralSkyMaterial_property_sky_horizon_color>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:236
+msgid "|void| **set_sky_horizon_color**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:237
+msgid ":ref:`Color<class_Color>` **get_sky_horizon_color**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:239
+msgid "Color of the sky at the horizon. Blends with :ref:`sky_top_color<class_ProceduralSkyMaterial_property_sky_top_color>`."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:249
+msgid ":ref:`Color<class_Color>` **sky_top_color** = ``Color(0.385, 0.454, 0.55, 1)`` :ref:`🔗<class_ProceduralSkyMaterial_property_sky_top_color>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:253
+msgid "|void| **set_sky_top_color**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:254
+msgid ":ref:`Color<class_Color>` **get_sky_top_color**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:256
+msgid "Color of the sky at the top. Blends with :ref:`sky_horizon_color<class_ProceduralSkyMaterial_property_sky_horizon_color>`."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:266
+msgid ":ref:`float<class_float>` **sun_angle_max** = ``30.0`` :ref:`🔗<class_ProceduralSkyMaterial_property_sun_angle_max>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:270
+msgid "|void| **set_sun_angle_max**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:271
+msgid ":ref:`float<class_float>` **get_sun_angle_max**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:273
+msgid "Distance from center of sun where it fades out completely."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:283
+msgid ":ref:`float<class_float>` **sun_curve** = ``0.15`` :ref:`🔗<class_ProceduralSkyMaterial_property_sun_curve>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:287
+msgid "|void| **set_sun_curve**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:288
+msgid ":ref:`float<class_float>` **get_sun_curve**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:290
+msgid "How quickly the sun fades away between the edge of the sun disk and :ref:`sun_angle_max<class_ProceduralSkyMaterial_property_sun_angle_max>`."
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:300
+msgid ":ref:`bool<class_bool>` **use_debanding** = ``true`` :ref:`🔗<class_ProceduralSkyMaterial_property_use_debanding>`"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:304
+msgid "|void| **set_use_debanding**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:305
+msgid ":ref:`bool<class_bool>` **get_use_debanding**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_proceduralskymaterial.rst:307
+msgid "If ``true``, enables debanding. Debanding adds a small amount of noise which helps reduce banding that appears from the smooth changes in color in the sky."
+msgstr ""

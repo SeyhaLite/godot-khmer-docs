@@ -1,0 +1,634 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_animationnodeblendspace2d.rst:11
+msgid "AnimationNodeBlendSpace2D"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:13
+msgid "**Inherits:** :ref:`AnimationRootNode<class_AnimationRootNode>` **<** :ref:`AnimationNode<class_AnimationNode>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:15
+msgid "A set of :ref:`AnimationRootNode<class_AnimationRootNode>`\\ s placed on 2D coordinates, crossfading between the three adjacent ones. Used by :ref:`AnimationTree<class_AnimationTree>`."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:22
+msgid "A resource used by :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:24
+msgid "\\ **AnimationNodeBlendSpace2D** represents a virtual 2D space on which :ref:`AnimationRootNode<class_AnimationRootNode>`\\ s are placed. Outputs the linear blend of the three adjacent animations using a :ref:`Vector2<class_Vector2>` weight. Adjacent in this context means the three :ref:`AnimationRootNode<class_AnimationRootNode>`\\ s making up the triangle that contains the current value."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:26
+msgid "You can add vertices to the blend space with :ref:`add_blend_point()<class_AnimationNodeBlendSpace2D_method_add_blend_point>` and automatically triangulate it by setting :ref:`auto_triangles<class_AnimationNodeBlendSpace2D_property_auto_triangles>` to ``true``. Otherwise, use :ref:`add_triangle()<class_AnimationNodeBlendSpace2D_method_add_triangle>` and :ref:`remove_triangle()<class_AnimationNodeBlendSpace2D_method_remove_triangle>` to triangulate the blend space by hand."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:33
+msgid ":doc:`Using AnimationTree <../tutorials/animation/animation_tree>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:35
+msgid "`Third Person Shooter (TPS) Demo <https://godotengine.org/asset-library/asset/2710>`__"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:46
+#: ../../classes/class_animationnodeblendspace2d.rst:58
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:46
+msgid ":ref:`auto_triangles<class_AnimationNodeBlendSpace2D_property_auto_triangles>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:46
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:48
+msgid ":ref:`BlendMode<enum_AnimationNodeBlendSpace2D_BlendMode>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:48
+msgid ":ref:`blend_mode<class_AnimationNodeBlendSpace2D_property_blend_mode>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:48
+#: ../../classes/class_animationnodeblendspace2d.rst:60
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:50
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:50
+msgid ":ref:`cyclic_length<class_AnimationNodeBlendSpace2D_property_cyclic_length>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:50
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:52
+#: ../../classes/class_animationnodeblendspace2d.rst:54
+#: ../../classes/class_animationnodeblendspace2d.rst:56
+#: ../../classes/class_animationnodeblendspace2d.rst:88
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:52
+msgid ":ref:`max_space<class_AnimationNodeBlendSpace2D_property_max_space>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:52
+msgid "``Vector2(1, 1)``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:54
+msgid ":ref:`min_space<class_AnimationNodeBlendSpace2D_property_min_space>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:54
+msgid "``Vector2(-1, -1)``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:56
+msgid ":ref:`snap<class_AnimationNodeBlendSpace2D_property_snap>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:56
+msgid "``Vector2(0.1, 0.1)``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:58
+msgid ":ref:`sync<class_AnimationNodeBlendSpace2D_property_sync>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:60
+msgid ":ref:`SyncMode<enum_AnimationNodeBlendSpace2D_SyncMode>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:60
+msgid ":ref:`sync_mode<class_AnimationNodeBlendSpace2D_property_sync_mode>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:62
+#: ../../classes/class_animationnodeblendspace2d.rst:64
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:62
+msgid ":ref:`x_label<class_AnimationNodeBlendSpace2D_property_x_label>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:62
+msgid "``\"x\"``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:64
+msgid ":ref:`y_label<class_AnimationNodeBlendSpace2D_property_y_label>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:64
+msgid "``\"y\"``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:70
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:76
+#: ../../classes/class_animationnodeblendspace2d.rst:78
+#: ../../classes/class_animationnodeblendspace2d.rst:94
+#: ../../classes/class_animationnodeblendspace2d.rst:96
+#: ../../classes/class_animationnodeblendspace2d.rst:98
+#: ../../classes/class_animationnodeblendspace2d.rst:100
+#: ../../classes/class_animationnodeblendspace2d.rst:102
+#: ../../classes/class_animationnodeblendspace2d.rst:104
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:76
+msgid ":ref:`add_blend_point<class_AnimationNodeBlendSpace2D_method_add_blend_point>`\\ (\\ node\\: :ref:`AnimationRootNode<class_AnimationRootNode>`, pos\\: :ref:`Vector2<class_Vector2>`, at_index\\: :ref:`int<class_int>` = -1, name\\: :ref:`StringName<class_StringName>` = &\"\"\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:78
+msgid ":ref:`add_triangle<class_AnimationNodeBlendSpace2D_method_add_triangle>`\\ (\\ x\\: :ref:`int<class_int>`, y\\: :ref:`int<class_int>`, z\\: :ref:`int<class_int>`, at_index\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:80
+#: ../../classes/class_animationnodeblendspace2d.rst:82
+#: ../../classes/class_animationnodeblendspace2d.rst:90
+#: ../../classes/class_animationnodeblendspace2d.rst:92
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:80
+msgid ":ref:`find_blend_point_by_name<class_AnimationNodeBlendSpace2D_method_find_blend_point_by_name>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:82
+msgid ":ref:`get_blend_point_count<class_AnimationNodeBlendSpace2D_method_get_blend_point_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:84
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:84
+msgid ":ref:`get_blend_point_name<class_AnimationNodeBlendSpace2D_method_get_blend_point_name>`\\ (\\ point\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:86
+msgid ":ref:`AnimationRootNode<class_AnimationRootNode>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:86
+msgid ":ref:`get_blend_point_node<class_AnimationNodeBlendSpace2D_method_get_blend_point_node>`\\ (\\ point\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:88
+msgid ":ref:`get_blend_point_position<class_AnimationNodeBlendSpace2D_method_get_blend_point_position>`\\ (\\ point\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:90
+msgid ":ref:`get_triangle_count<class_AnimationNodeBlendSpace2D_method_get_triangle_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:92
+msgid ":ref:`get_triangle_point<class_AnimationNodeBlendSpace2D_method_get_triangle_point>`\\ (\\ triangle\\: :ref:`int<class_int>`, point\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:94
+msgid ":ref:`remove_blend_point<class_AnimationNodeBlendSpace2D_method_remove_blend_point>`\\ (\\ point\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:96
+msgid ":ref:`remove_triangle<class_AnimationNodeBlendSpace2D_method_remove_triangle>`\\ (\\ triangle\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:98
+msgid ":ref:`reorder_blend_point<class_AnimationNodeBlendSpace2D_method_reorder_blend_point>`\\ (\\ from_index\\: :ref:`int<class_int>`, to_index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:100
+msgid ":ref:`set_blend_point_name<class_AnimationNodeBlendSpace2D_method_set_blend_point_name>`\\ (\\ point\\: :ref:`int<class_int>`, name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:102
+msgid ":ref:`set_blend_point_node<class_AnimationNodeBlendSpace2D_method_set_blend_point_node>`\\ (\\ point\\: :ref:`int<class_int>`, node\\: :ref:`AnimationRootNode<class_AnimationRootNode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:104
+msgid ":ref:`set_blend_point_position<class_AnimationNodeBlendSpace2D_method_set_blend_point_position>`\\ (\\ point\\: :ref:`int<class_int>`, pos\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:114
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:120
+msgid "**triangles_updated**\\ (\\ ) :ref:`🔗<class_AnimationNodeBlendSpace2D_signal_triangles_updated>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:122
+msgid "Emitted every time the blend space's triangles are created, removed, or when one of their vertices changes position."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:131
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:137
+msgid "enum **BlendMode**: :ref:`🔗<enum_AnimationNodeBlendSpace2D_BlendMode>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:143
+msgid ":ref:`BlendMode<enum_AnimationNodeBlendSpace2D_BlendMode>` **BLEND_MODE_INTERPOLATED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:145
+msgid "The interpolation between animations is linear."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:151
+msgid ":ref:`BlendMode<enum_AnimationNodeBlendSpace2D_BlendMode>` **BLEND_MODE_DISCRETE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:153
+msgid "The blend space plays the animation of the animation node which blending position is closest to. Useful for frame-by-frame 2D animations."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:159
+msgid ":ref:`BlendMode<enum_AnimationNodeBlendSpace2D_BlendMode>` **BLEND_MODE_DISCRETE_CARRY** = ``2``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:161
+msgid "Similar to :ref:`BLEND_MODE_DISCRETE<class_AnimationNodeBlendSpace2D_constant_BLEND_MODE_DISCRETE>`, but starts the new animation at the last animation's playback position."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:171
+msgid "enum **SyncMode**: :ref:`🔗<enum_AnimationNodeBlendSpace2D_SyncMode>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:177
+msgid ":ref:`SyncMode<enum_AnimationNodeBlendSpace2D_SyncMode>` **SYNC_MODE_NONE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:179
+msgid "Inactive animations are frozen and do not advance."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:185
+msgid ":ref:`SyncMode<enum_AnimationNodeBlendSpace2D_SyncMode>` **SYNC_MODE_INDEPENDENT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:187
+msgid "Inactive animations advance with a weight of ``0``. This is equivalent to the previous ``sync = true`` behavior."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:193
+msgid ":ref:`SyncMode<enum_AnimationNodeBlendSpace2D_SyncMode>` **SYNC_MODE_CYCLIC_MUTABLE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:195
+msgid "All animations are time-scaled so they stay in sync, with the cycle length dynamically computed from active blend weights. This is self-normalizing: a solo animation plays at normal speed."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:197
+#: ../../classes/class_animationnodeblendspace2d.rst:207
+msgid "\\ **Note:** If you apply :ref:`AnimationNodeTimeSeek<class_AnimationNodeTimeSeek>` to the result when handling animations of different lengths, synchronization will be broken. In such cases, it is recommended to use :ref:`AnimationNodeAnimation.use_custom_timeline<class_AnimationNodeAnimation_property_use_custom_timeline>` to align the animation lengths."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:203
+msgid ":ref:`SyncMode<enum_AnimationNodeBlendSpace2D_SyncMode>` **SYNC_MODE_CYCLIC_CONSTANT** = ``3``"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:205
+msgid "All animations are time-scaled so they complete one cycle in :ref:`cyclic_length<class_AnimationNodeBlendSpace2D_property_cyclic_length>` seconds, keeping them in sync regardless of their individual lengths."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:216
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:222
+msgid ":ref:`bool<class_bool>` **auto_triangles** = ``true`` :ref:`🔗<class_AnimationNodeBlendSpace2D_property_auto_triangles>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:226
+msgid "|void| **set_auto_triangles**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:227
+msgid ":ref:`bool<class_bool>` **get_auto_triangles**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:229
+msgid "If ``true``, the blend space is triangulated automatically. The mesh updates every time you add or remove points with :ref:`add_blend_point()<class_AnimationNodeBlendSpace2D_method_add_blend_point>` and :ref:`remove_blend_point()<class_AnimationNodeBlendSpace2D_method_remove_blend_point>`."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:239
+msgid ":ref:`BlendMode<enum_AnimationNodeBlendSpace2D_BlendMode>` **blend_mode** = ``0`` :ref:`🔗<class_AnimationNodeBlendSpace2D_property_blend_mode>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:243
+msgid "|void| **set_blend_mode**\\ (\\ value\\: :ref:`BlendMode<enum_AnimationNodeBlendSpace2D_BlendMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:244
+msgid ":ref:`BlendMode<enum_AnimationNodeBlendSpace2D_BlendMode>` **get_blend_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:246
+msgid "Controls the interpolation between animations."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:256
+msgid ":ref:`float<class_float>` **cyclic_length** = ``0.0`` :ref:`🔗<class_AnimationNodeBlendSpace2D_property_cyclic_length>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:260
+msgid "|void| **set_cyclic_length**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:261
+msgid ":ref:`float<class_float>` **get_cyclic_length**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:263
+msgid "The cycle length in seconds used by :ref:`SYNC_MODE_CYCLIC_CONSTANT<class_AnimationNodeBlendSpace2D_constant_SYNC_MODE_CYCLIC_CONSTANT>`. All animations are time-scaled so they complete one full cycle in this duration. Must be greater than ``0`` for cyclic sync to take effect."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:273
+msgid ":ref:`Vector2<class_Vector2>` **max_space** = ``Vector2(1, 1)`` :ref:`🔗<class_AnimationNodeBlendSpace2D_property_max_space>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:277
+msgid "|void| **set_max_space**\\ (\\ value\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:278
+msgid ":ref:`Vector2<class_Vector2>` **get_max_space**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:280
+msgid "The blend space's X and Y axes' upper limit for the points' position. See :ref:`add_blend_point()<class_AnimationNodeBlendSpace2D_method_add_blend_point>`."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:290
+msgid ":ref:`Vector2<class_Vector2>` **min_space** = ``Vector2(-1, -1)`` :ref:`🔗<class_AnimationNodeBlendSpace2D_property_min_space>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:294
+msgid "|void| **set_min_space**\\ (\\ value\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:295
+msgid ":ref:`Vector2<class_Vector2>` **get_min_space**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:297
+msgid "The blend space's X and Y axes' lower limit for the points' position. See :ref:`add_blend_point()<class_AnimationNodeBlendSpace2D_method_add_blend_point>`."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:307
+msgid ":ref:`Vector2<class_Vector2>` **snap** = ``Vector2(0.1, 0.1)`` :ref:`🔗<class_AnimationNodeBlendSpace2D_property_snap>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:311
+msgid "|void| **set_snap**\\ (\\ value\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:312
+msgid ":ref:`Vector2<class_Vector2>` **get_snap**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:314
+msgid "Position increment to snap to when moving a point."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:324
+msgid ":ref:`bool<class_bool>` **sync** :ref:`🔗<class_AnimationNodeBlendSpace2D_property_sync>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:328
+msgid "|void| **set_use_sync**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:329
+msgid ":ref:`bool<class_bool>` **is_using_sync**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:331
+msgid "**Deprecated:** Use :ref:`sync_mode<class_AnimationNodeBlendSpace2D_property_sync_mode>` instead."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:333
+msgid "If ``true``, sync mode is enabled (equivalent to :ref:`SYNC_MODE_INDEPENDENT<class_AnimationNodeBlendSpace2D_constant_SYNC_MODE_INDEPENDENT>`). This property is kept for backward compatibility."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:343
+msgid ":ref:`SyncMode<enum_AnimationNodeBlendSpace2D_SyncMode>` **sync_mode** = ``0`` :ref:`🔗<class_AnimationNodeBlendSpace2D_property_sync_mode>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:347
+msgid "|void| **set_sync_mode**\\ (\\ value\\: :ref:`SyncMode<enum_AnimationNodeBlendSpace2D_SyncMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:348
+msgid ":ref:`SyncMode<enum_AnimationNodeBlendSpace2D_SyncMode>` **get_sync_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:350
+msgid "Controls how animations are synced when blended. See :ref:`SyncMode<enum_AnimationNodeBlendSpace2D_SyncMode>` for available options."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:360
+msgid ":ref:`String<class_String>` **x_label** = ``\"x\"`` :ref:`🔗<class_AnimationNodeBlendSpace2D_property_x_label>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:364
+msgid "|void| **set_x_label**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:365
+msgid ":ref:`String<class_String>` **get_x_label**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:367
+msgid "Name of the blend space's X axis."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:377
+msgid ":ref:`String<class_String>` **y_label** = ``\"y\"`` :ref:`🔗<class_AnimationNodeBlendSpace2D_property_y_label>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:381
+msgid "|void| **set_y_label**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:382
+msgid ":ref:`String<class_String>` **get_y_label**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:384
+msgid "Name of the blend space's Y axis."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:393
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:399
+msgid "|void| **add_blend_point**\\ (\\ node\\: :ref:`AnimationRootNode<class_AnimationRootNode>`, pos\\: :ref:`Vector2<class_Vector2>`, at_index\\: :ref:`int<class_int>` = -1, name\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) :ref:`🔗<class_AnimationNodeBlendSpace2D_method_add_blend_point>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:401
+msgid "Adds a new point with ``name`` that represents a ``node`` at the position set by ``pos``. You can insert it at a specific index using the ``at_index`` argument. If you use the default value for ``at_index``, the point is inserted at the end of the blend points array."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:403
+msgid "\\ **Note:** If no name is provided, safe index is used as reference. In the future, empty names will be deprecated, so explicitly passing a name is recommended."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:413
+msgid "|void| **add_triangle**\\ (\\ x\\: :ref:`int<class_int>`, y\\: :ref:`int<class_int>`, z\\: :ref:`int<class_int>`, at_index\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_AnimationNodeBlendSpace2D_method_add_triangle>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:415
+msgid "Creates a new triangle using three points ``x``, ``y``, and ``z``. Triangles can overlap. You can insert the triangle at a specific index using the ``at_index`` argument. If you use the default value for ``at_index``, the point is inserted at the end of the blend points array."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:425
+msgid ":ref:`int<class_int>` **find_blend_point_by_name**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_AnimationNodeBlendSpace2D_method_find_blend_point_by_name>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:427
+msgid "Returns the index of the blend point with the given ``name``. Returns ``-1`` if no blend point with that name is found."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:437
+msgid ":ref:`int<class_int>` **get_blend_point_count**\\ (\\ ) |const| :ref:`🔗<class_AnimationNodeBlendSpace2D_method_get_blend_point_count>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:439
+msgid "Returns the number of points in the blend space."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:449
+msgid ":ref:`StringName<class_StringName>` **get_blend_point_name**\\ (\\ point\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AnimationNodeBlendSpace2D_method_get_blend_point_name>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:451
+msgid "Returns the name of the blend point at index ``point``."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:461
+msgid ":ref:`AnimationRootNode<class_AnimationRootNode>` **get_blend_point_node**\\ (\\ point\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AnimationNodeBlendSpace2D_method_get_blend_point_node>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:463
+msgid "Returns the :ref:`AnimationRootNode<class_AnimationRootNode>` referenced by the point at index ``point``."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:473
+msgid ":ref:`Vector2<class_Vector2>` **get_blend_point_position**\\ (\\ point\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AnimationNodeBlendSpace2D_method_get_blend_point_position>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:475
+msgid "Returns the position of the point at index ``point``."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:485
+msgid ":ref:`int<class_int>` **get_triangle_count**\\ (\\ ) |const| :ref:`🔗<class_AnimationNodeBlendSpace2D_method_get_triangle_count>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:487
+msgid "Returns the number of triangles in the blend space."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:497
+msgid ":ref:`int<class_int>` **get_triangle_point**\\ (\\ triangle\\: :ref:`int<class_int>`, point\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_AnimationNodeBlendSpace2D_method_get_triangle_point>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:499
+msgid "Returns the position of the point at index ``point`` in the triangle of index ``triangle``."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:509
+msgid "|void| **remove_blend_point**\\ (\\ point\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_AnimationNodeBlendSpace2D_method_remove_blend_point>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:511
+msgid "Removes the point at index ``point`` from the blend space."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:521
+msgid "|void| **remove_triangle**\\ (\\ triangle\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_AnimationNodeBlendSpace2D_method_remove_triangle>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:523
+msgid "Removes the triangle at index ``triangle`` from the blend space."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:533
+msgid "|void| **reorder_blend_point**\\ (\\ from_index\\: :ref:`int<class_int>`, to_index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_AnimationNodeBlendSpace2D_method_reorder_blend_point>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:535
+msgid "Swaps the blend points at indices ``from_index`` and ``to_index``, exchanging their positions and properties."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:545
+msgid "|void| **set_blend_point_name**\\ (\\ point\\: :ref:`int<class_int>`, name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_AnimationNodeBlendSpace2D_method_set_blend_point_name>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:547
+msgid "Sets the name of the blend point at index ``point``. If the name conflicts with an existing point, a unique name will be generated automatically."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:557
+msgid "|void| **set_blend_point_node**\\ (\\ point\\: :ref:`int<class_int>`, node\\: :ref:`AnimationRootNode<class_AnimationRootNode>`\\ ) :ref:`🔗<class_AnimationNodeBlendSpace2D_method_set_blend_point_node>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:559
+msgid "Changes the :ref:`AnimationNode<class_AnimationNode>` referenced by the point at index ``point``."
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:569
+msgid "|void| **set_blend_point_position**\\ (\\ point\\: :ref:`int<class_int>`, pos\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_AnimationNodeBlendSpace2D_method_set_blend_point_position>`"
+msgstr ""
+
+#: ../../classes/class_animationnodeblendspace2d.rst:571
+msgid "Updates the position of the point at index ``point`` in the blend space."
+msgstr ""

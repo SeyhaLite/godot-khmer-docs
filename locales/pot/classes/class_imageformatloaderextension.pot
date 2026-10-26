@@ -1,0 +1,110 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_imageformatloaderextension.rst:11
+msgid "ImageFormatLoaderExtension"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:13
+msgid "**Inherits:** :ref:`ImageFormatLoader<class_ImageFormatLoader>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:15
+msgid "Base class for creating :ref:`ImageFormatLoader<class_ImageFormatLoader>` extensions (adding support for extra image formats)."
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:22
+msgid "The engine supports multiple image formats out of the box (PNG, SVG, JPEG, WebP to name a few), but you can choose to implement support for additional image formats by extending this class."
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:24
+msgid "Be sure to respect the documented return types and values. You should create an instance of it, and call :ref:`add_format_loader()<class_ImageFormatLoaderExtension_method_add_format_loader>` to register that loader during the initialization phase."
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:29
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:35
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:35
+msgid ":ref:`_get_recognized_extensions<class_ImageFormatLoaderExtension_private_method__get_recognized_extensions>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:37
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:37
+msgid ":ref:`_load_image<class_ImageFormatLoaderExtension_private_method__load_image>`\\ (\\ image\\: :ref:`Image<class_Image>`, fileaccess\\: :ref:`FileAccess<class_FileAccess>`, flags\\: |bitfield|\\[:ref:`LoaderFlags<enum_ImageFormatLoader_LoaderFlags>`\\], scale\\: :ref:`float<class_float>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:39
+#: ../../classes/class_imageformatloaderextension.rst:41
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:39
+msgid ":ref:`add_format_loader<class_ImageFormatLoaderExtension_method_add_format_loader>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:41
+msgid ":ref:`remove_format_loader<class_ImageFormatLoaderExtension_method_remove_format_loader>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:51
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:57
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **_get_recognized_extensions**\\ (\\ ) |virtual| |const| :ref:`🔗<class_ImageFormatLoaderExtension_private_method__get_recognized_extensions>`"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:59
+msgid "Returns the list of file extensions for this image format. Files with the given extensions will be treated as image file and loaded using this class."
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:69
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **_load_image**\\ (\\ image\\: :ref:`Image<class_Image>`, fileaccess\\: :ref:`FileAccess<class_FileAccess>`, flags\\: |bitfield|\\[:ref:`LoaderFlags<enum_ImageFormatLoader_LoaderFlags>`\\], scale\\: :ref:`float<class_float>`\\ ) |virtual| :ref:`🔗<class_ImageFormatLoaderExtension_private_method__load_image>`"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:71
+msgid "Loads the content of ``fileaccess`` into the provided ``image``."
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:81
+msgid "|void| **add_format_loader**\\ (\\ ) :ref:`🔗<class_ImageFormatLoaderExtension_method_add_format_loader>`"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:83
+msgid "Add this format loader to the engine, allowing it to recognize the file extensions returned by :ref:`_get_recognized_extensions()<class_ImageFormatLoaderExtension_private_method__get_recognized_extensions>`."
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:93
+msgid "|void| **remove_format_loader**\\ (\\ ) :ref:`🔗<class_ImageFormatLoaderExtension_method_remove_format_loader>`"
+msgstr ""
+
+#: ../../classes/class_imageformatloaderextension.rst:95
+msgid "Remove this format loader from the engine."
+msgstr ""

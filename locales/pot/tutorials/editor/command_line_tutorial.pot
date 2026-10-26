@@ -1,0 +1,1045 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/editor/command_line_tutorial.rst:4
+msgid "Command line tutorial"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:8
+msgid "Some developers like using the command line extensively. Godot is designed to be friendly to them, so here are the steps for working entirely from the command line. Given the engine relies on almost no external libraries, initialization times are pretty fast, making it suitable for this workflow."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:16
+msgid "On Windows and Linux, you can run a Godot binary in a terminal by specifying its relative or absolute path."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:19
+msgid "On macOS, the process is different due to Godot being contained within a ``.app`` bundle (which is a *folder*, not a file). To run a Godot binary from a terminal on macOS, you have to ``cd`` to the folder where the Godot application bundle is located, then run ``Godot.app/Contents/MacOS/Godot`` followed by any command line arguments. If you've renamed the application bundle from ``Godot`` to another name, make sure to edit this command line accordingly."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:28
+msgid "Command line reference"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:35
+msgid "**Legend**"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:37
+msgid "|release| Available in editor builds, debug export templates and release export templates."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:30
+msgid "release"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:38
+msgid "|debug| Available in editor builds and debug export templates only."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:31
+msgid "debug"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:39
+msgid "|extended| Only available in editor builds, and export templates compiled with ``disable_path_overrides=false``."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:32
+msgid "extended"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:40
+msgid "|editor| Only available in editor builds."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:33
+msgid "editor"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:42
+msgid "Note that unknown command line arguments have no effect whatsoever. The engine will **not** warn you when using a command line argument that doesn't exist with a given build type."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:46
+msgid "**General options**"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:49
+#: ../../tutorials/editor/command_line_tutorial.rst:65
+#: ../../tutorials/editor/command_line_tutorial.rst:133
+#: ../../tutorials/editor/command_line_tutorial.rst:162
+#: ../../tutorials/editor/command_line_tutorial.rst:232
+msgid "Command"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:49
+#: ../../tutorials/editor/command_line_tutorial.rst:65
+#: ../../tutorials/editor/command_line_tutorial.rst:133
+#: ../../tutorials/editor/command_line_tutorial.rst:162
+#: ../../tutorials/editor/command_line_tutorial.rst:232
+msgid "Description"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:51
+msgid "``-h``, ``--help``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:51
+msgid "|release| Display the list of command line options."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:53
+msgid "``--version``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:53
+msgid "|release| Display the version string."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:55
+msgid "``-v``, ``--verbose``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:55
+msgid "|release| Use verbose stdout mode."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:57
+msgid "``-q``, ``--quiet``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:57
+msgid "|release| Quiet mode, silences stdout messages. Errors are still displayed."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:59
+msgid "``--no-header``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:59
+msgid "|release| Do not print engine version and rendering method header on startup."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:62
+msgid "**Run options**"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:67
+msgid "``--``, ``++``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:67
+msgid "|release| Separator for user-provided arguments. Following arguments are not used by the engine, but can be read from ``OS.get_cmdline_user_args()``."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:69
+msgid "``-e``, ``--editor``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:69
+msgid "|editor| Start the editor instead of running the scene."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:71
+msgid "``-p``, ``--project-manager``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:71
+msgid "|editor| Start the Project Manager, even if a project is auto-detected."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:73
+msgid "``--recovery-mode``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:73
+msgid "|editor| Start the editor in recovery mode, which disables features that can typically cause startup crashes, such as tool scripts, editor plugins, and GDExtension addons."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:76
+msgid "``--debug-server <uri>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:76
+msgid "|editor| Start the editor debug server (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://127.0.0.1:6007``)"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:78
+msgid "``--dap-port <port>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:78
+msgid "|editor| Use the specified port for the GDScript Debug Adapter Protocol. Recommended port range ``[1024, 49151]``."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:80
+msgid "``--lsp-port <port>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:80
+msgid "|editor| Use the specified port for the GDScript Language Server Protocol. Recommended port range ``[1024, 49151]``."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:82
+msgid "``--quit``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:82
+msgid "|release| Quit after the first iteration."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:84
+msgid "``--quit-after``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:84
+msgid "|release| Quit after the given number of iterations. Set to 0 to disable."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:86
+msgid "``-l``, ``--language <locale>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:86
+msgid "|release| Use a specific locale. ``<locale>`` follows the format ``language_Script_COUNTRY_VARIANT`` where language is a 2 or 3-letter language code in lowercase and the rest is optional. See :ref:`doc_locales` for more details."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:89
+msgid "``--path <directory>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:89
+msgid "|extended| Path to a project (``<directory>`` must contain a \"project.godot\" file)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:91
+msgid "``--scene <path>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:91
+msgid "|extended| Path or UID of a scene in the project that should be started."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:93
+msgid "``--main-pack <file>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:93
+msgid "|extended| Path to a pack (.pck) file to load."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:95
+msgid "``--render-thread <mode>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:95
+msgid "|release| Render thread mode (\"unsafe\", \"safe\", \"separate\"). See :ref:`Thread Model <class_ProjectSettings_property_rendering/driver/threads/thread_model>` for more details."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:98
+msgid "``--remote-fs <address>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:98
+msgid "|release| Remote filesystem (``<host/IP>[:<port>]`` address)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:100
+msgid "``--remote-fs-password <password>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:100
+msgid "|release| Password for remote filesystem."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:102
+msgid "``--audio-driver <driver>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:102
+msgid "|release| Audio driver. Use ``--help`` first to display the list of available drivers."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:104
+msgid "``--display-driver <driver>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:104
+msgid "|release| Display driver (and rendering driver). Use ``--help`` first to display the list of available drivers."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:106
+msgid "``--audio-output-latency <ms>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:106
+msgid "|release| Override audio output latency in milliseconds (default is 15 ms). Lower values make sound playback more reactive but increase CPU usage, and may result in audio cracking if the CPU can't keep up."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:109
+msgid "``--rendering-method <renderer>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:109
+msgid "|release| Renderer name. Valid values are ``forward_plus``, ``mobile``, and ``gl_compatibility``. Requires driver support."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:111
+msgid "``--rendering-driver <driver>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:111
+msgid "|release| Rendering driver (depends on display driver). Use ``--help`` first to display the list of available drivers."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:113
+msgid "``--gpu-index <device_index>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:113
+msgid "|release| Use a specific GPU (only available on the Forward+/Mobile renderers; run with ``--verbose`` to get available device list)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:115
+msgid "``--text-driver <driver>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:115
+msgid "|release| Text driver (Fonts, BiDi, shaping)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:117
+msgid "``--tablet-driver <driver>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:117
+msgid "|release| Pen tablet input driver."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:119
+msgid "``--headless``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:119
+msgid "|release| Enable headless mode (``--display-driver headless --audio-driver Dummy``). Useful for servers and with ``--script``."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:121
+msgid "``--log-file``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:121
+msgid "|release| Write output/error log to the specified path instead of the default location defined by the project. ``<file>`` path should be absolute or relative to the project directory."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:124
+msgid "``--write-movie <file>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:124
+msgid "|release| Run the engine in a way that a movie is written (usually with .avi or .png extension). ``--fixed-fps`` is forced when enabled, but can be used to change movie FPS. ``--disable-vsync`` can speed up movie writing but makes interaction more difficult. ``--quit-after`` can be used to specify the number of frames to write."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:130
+msgid "**Display options**"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:135
+msgid "``-f``, ``--fullscreen``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:135
+msgid "|release| Request fullscreen mode."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:137
+msgid "``-m``, ``--maximized``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:137
+msgid "|release| Request a maximized window."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:139
+msgid "``-w``, ``--windowed``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:139
+msgid "|release| Request windowed mode."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:141
+msgid "``-t``, ``--always-on-top``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:141
+msgid "|release| Request an always-on-top window."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:143
+msgid "``--resolution <W>x<H>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:143
+msgid "|release| Request window resolution."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:145
+msgid "``--position <X>,<Y>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:145
+msgid "|release| Request window position."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:147
+msgid "``--screen <N>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:147
+msgid "|release| Request window screen."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:149
+msgid "``--single-window``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:149
+msgid "|release| Use a single window (no separate subwindows)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:151
+msgid "``--xr-mode <mode>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:151
+msgid "|release| Select XR mode (\"default\", \"off\", \"on\")."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:153
+msgid "``--wid <window_id>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:153
+msgid "|release| Request parented to window."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:155
+msgid "``--accessibility <mode>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:155
+msgid "|release| Select accessibility mode [\"auto\" (when screen reader is running, default), \"always\", \"disabled\"]."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:159
+msgid "**Debug options**"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:164
+msgid "``-d``, ``--debug``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:164
+msgid "|release| Debug (local stdout debugger)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:166
+msgid "``-b``, ``--breakpoints``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:166
+msgid "|release| Breakpoint list as source::line comma-separated pairs, no spaces (use ``%20`` instead)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:168
+msgid "``--ignore-error-breaks``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:168
+msgid "|release| If debugger is connected, prevents sending error breakpoints."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:170
+msgid "``--profiling``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:170
+msgid "|release| Enable profiling in the script debugger."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:172
+msgid "``--gpu-profile``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:172
+msgid "|release| Show a GPU profile of the tasks that took the most time during frame rendering."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:174
+msgid "``--gpu-validation``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:174
+msgid "|release| Enable graphics API :ref:`validation layers <doc_vulkan_validation_layers>` for debugging."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:176
+msgid "``--gpu-abort``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:176
+msgid "|debug| Abort on GPU errors (usually validation layer errors), may help see the problem if your system freezes."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:178
+msgid "``--generate-spirv-debug-info``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:178
+msgid "|debug| Generate SPIR-V debug information. This allows source-level shader debugging with RenderDoc."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:180
+msgid "``--extra-gpu-memory-tracking``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:180
+msgid "|debug| Enables additional memory tracking (see class reference for `RenderingDevice.get_driver_and_device_memory_report()` and linked methods). Currently only implemented for Vulkan. Enabling this feature may cause crashes on some systems due to buggy drivers or bugs in the Vulkan Loader. See https://github.com/godotengine/godot/issues/95967"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:185
+msgid "``--accurate-breadcrumbs``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:185
+msgid "|debug| Force barriers between breadcrumbs. Useful for narrowing down a command causing GPU resets. Currently only implemented for Vulkan."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:188
+msgid "``--remote-debug <uri>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:188
+msgid "|release| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://127.0.0.1:6007``)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:190
+msgid "``--single-threaded-scene``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:190
+msgid "|release| Scene tree runs in single-threaded mode. Sub-thread groups are disabled and run on the main thread."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:192
+msgid "``--debug-collisions``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:192
+msgid "|debug| Show collision shapes when running the scene."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:194
+msgid "``--debug-paths``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:194
+msgid "|debug| Show path lines when running the scene."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:196
+msgid "``--debug-navigation``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:196
+msgid "|debug| Show navigation polygons when running the scene."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:198
+msgid "``--debug-avoidance``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:198
+msgid "|debug| Show navigation avoidance debug visuals when running the scene."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:200
+msgid "``--debug-stringnames``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:200
+msgid "|debug| Print all StringName allocations to stdout when the engine quits."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:202
+msgid "``--debug-canvas-item-redraw``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:202
+msgid "|debug| Display a rectangle each time a canvas item requests a redraw (useful to troubleshoot low processor mode)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:205
+msgid "``--max-fps <fps>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:205
+msgid "|release| Set a maximum number of frames per second rendered (can be used to limit power usage). A value of 0 results in unlimited framerate."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:208
+msgid "``--frame-delay <ms>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:208
+msgid "|release| Simulate high CPU load (delay each frame by <ms> milliseconds). Do not use as a FPS limiter; use ``--max-fps`` instead."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:211
+msgid "``--time-scale <scale>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:211
+msgid "|release| Force time scale (higher values are faster, 1.0 is normal speed)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:213
+msgid "``--disable-vsync``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:213
+msgid "|release| Forces disabling of vertical synchronization, even if enabled in the project settings. Does not override driver-level V-Sync enforcement."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:216
+msgid "``--disable-render-loop``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:216
+msgid "|release| Disable render loop so rendering only occurs when called explicitly from script."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:218
+msgid "``--disable-crash-handler``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:218
+msgid "|release| Disable crash handler when supported by the platform code."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:220
+msgid "``--fixed-fps <fps>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:220
+msgid "|release| Force a fixed number of frames per second. This setting disables real-time synchronization."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:222
+msgid "``--delta-smoothing <enable>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:222
+msgid "|release| Enable or disable frame delta smoothing (\"enable\", \"disable\")."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:224
+msgid "``--print-fps``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:224
+msgid "|release| Print the frames per second to the stdout."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:226
+msgid "``--editor-pseudolocalization``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:226
+msgid "|editor| Enable pseudolocalization for the editor and the project manager."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:229
+msgid "**Standalone tools**"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:234
+msgid "``-s``, ``--script <script>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:234
+msgid "|extended| Run a script. ``<script>`` must be a resource path relative to the project (``myscript.gd`` will be interpreted as ``res://my_script.gd``) or an absolute filesystem path (for example, on Windows: ``C:/tmp/my_script.gd``)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:237
+msgid "``--main-loop <main_loop_name>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:237
+msgid "|extended| Run a MainLoop specified by its global class name."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:239
+msgid "``--check-only``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:239
+msgid "|extended| Only parse for errors and quit (use with ``--script``)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:241
+msgid "``--import``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:241
+msgid "|editor| Starts the editor, waits for any resources to be imported, and then quits. Implies ``--editor`` and ``--quit``."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:243
+msgid "``--export-release <preset> <path>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:243
+msgid "|editor| Export the project in release mode using the given preset and output path. The preset name should match one defined in \"export_presets.cfg\". ``<path>`` should be absolute or relative to the project directory, and include the filename for the binary (e.g. \"builds/game.exe\"). The target directory must exist."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:247
+msgid "``--export-debug <preset> <path>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:247
+msgid "|editor| Like ``--export-release``, but use debug template. Implies ``--import``."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:249
+msgid "``--export-pack <preset> <path>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:249
+msgid "|editor| Like ``--export-release``, but only export the game pack for the given preset. The ``<path>`` extension determines whether it will be in PCK or ZIP format. Implies ``--import``."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:252
+msgid "``--export-patch <preset> <path>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:252
+msgid "|editor| Export pack with changed files only. See ``--export-pack`` description for other considerations."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:254
+msgid "``--patches <paths>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:254
+msgid "|editor| List of patches to use with ``--export-patch``. The list is comma-separated."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:256
+msgid "``--install-android-build-template``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:256
+msgid "|editor| Install the Android build template. Used in conjunction with ``--export-release`` or ``--export-debug``."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:258
+msgid "``--convert-3to4 [<max_file_kb>] [<max_line_size>]``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:258
+msgid "|editor| Convert project from Godot 3.x to Godot 4.x."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:260
+msgid "``--validate-conversion-3to4 [<max_file_kb>] [<max_line_size>]``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:260
+msgid "|editor| Show what elements will be renamed when converting project from Godot 3.x to Godot 4.x."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:262
+msgid "``--doctool [<path>]``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:262
+msgid "|editor| Dump the engine API reference to the given ``<path>`` in XML format, merging if existing files are found."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:264
+msgid "``--no-docbase``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:264
+msgid "|editor| Disallow dumping the base types (used with ``--doctool``)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:266
+msgid "``--gdextension-docs``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:266
+msgid "|editor| Rather than dumping the engine API, generate API reference from all the GDExtensions loaded in the current project (used with ``--doctool``)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:269
+msgid "``--gdscript-docs <path>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:269
+msgid "|editor| Rather than dumping the engine API, generate API reference from the inline documentation in the GDScript files found in ``<path>`` (used with ``--doctool``)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:272
+msgid "``--build-solutions``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:272
+msgid "|editor| Build the scripting solutions (e.g. for C# projects). Implies ``--editor`` and requires a valid project to edit."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:274
+msgid "``--dump-gdextension-interface``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:274
+msgid "|editor| Generate GDExtension header file \"gdextension_interface.h\" in the current folder. This file is the base file required to implement a GDExtension."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:277
+msgid "``--dump-gdextension-interface-json``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:277
+msgid "|editor| Generate a JSON dump of the GDExtension interface named \"gdextension_interface.json\" in the current folder."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:279
+msgid "``--dump-extension-api``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:279
+msgid "|editor| Generate JSON dump of the Godot API for GDExtension bindings named \"extension_api.json\" in the current folder."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:281
+msgid "``--dump-extension-api-with-docs``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:281
+msgid "|editor| Generate JSON dump of the Godot API like the previous option, but including documentation."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:283
+msgid "``--validate-extension-api <path>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:283
+msgid "|editor| Validate an extension API file dumped (with the option above) from a previous version of the engine to ensure API compatibility. If incompatibilities or errors are detected, the return code will be non-zero."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:286
+msgid "``--benchmark``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:286
+msgid "|editor| Benchmark the run time and print it to console."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:288
+msgid "``--benchmark-file <path>``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:288
+msgid "|editor| Benchmark the run time and save it to a given file in JSON format. The path should be absolute."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:290
+msgid "``--test [--help]``"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:290
+msgid "|editor| Run :ref:`unit tests <doc_unit_testing>` (requires compiling the engine with ``tests=yes``). Use ``--test --help`` for more information."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:295
+msgid "Path"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:297
+msgid "It is recommended to place your Godot editor binary in your ``PATH`` environment variable, so it can be executed easily from any place by typing ``godot``. You can do so on Linux by placing the Godot binary in ``/usr/local/bin`` and making sure it is called ``godot`` (case-sensitive)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:302
+msgid "To achieve this on Windows or macOS easily, you can install Godot using `Scoop <https://scoop.sh>`__ (on Windows) or `Homebrew <https://brew.sh>`__ (on macOS). This will automatically make the copy of Godot installed available in the ``PATH``:"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:329
+msgid "Setting the project path"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:331
+msgid "Depending on where your Godot binary is located and what your current working directory is, you may need to set the path to your project for any of the following commands to work correctly."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:335
+msgid "When running the editor, this can be done by giving the path to the ``project.godot`` file of your project as either the first argument, like this:"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:342
+msgid "For all commands, this can be done by using the ``--path`` argument:"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:348
+msgid "For example, the full command for exporting your game (as explained below) might look like this:"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:354
+msgid "When starting from a subdirectory of your project, use the ``--upwards`` argument for Godot to automatically find the ``project.godot`` file by recursively searching the parent directories."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:357
+msgid "For example, running a scene (as explained below) nested in a subdirectory might look like this when your working directory is in the same path:"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:368
+msgid "Creating a project"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:371
+msgid "Creating a project from the command line can be done by navigating the shell to the desired place and making a ``project.godot`` file."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:382
+msgid "The project can now be opened with Godot."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:386
+msgid "Running the editor"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:388
+msgid "Running the editor is done by executing Godot with the ``-e`` flag. This must be done from within the project directory or by setting the project path as explained above, otherwise the command is ignored and the Project Manager appears."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:396
+msgid "When passing in the full path to the ``project.godot`` file, the ``-e`` flag may be omitted."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:398
+msgid "If a scene has been created and saved, it can be edited later by running the same code with that scene as argument."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:406
+msgid "Erasing a scene"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:408
+msgid "Godot is friends with your filesystem and will not create extra metadata files. Use ``rm`` to erase a scene file. Make sure nothing references that scene. Otherwise, an error will be thrown upon opening the project."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:417
+msgid "Running the game"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:419
+msgid "To run the game, execute Godot within the project directory or with the project path as explained above."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:425
+msgid "Note that passing in the ``project.godot`` file will always run the editor instead of running the game."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:427
+msgid "When a specific scene needs to be tested, pass that scene to the command line."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:434
+msgid "Debugging"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:436
+msgid "Catching errors in the command line can be a difficult task because they scroll quickly. For this, a command line debugger is provided by adding ``-d``. It works for running either the game or a single scene."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:451
+msgid "Exporting"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:453
+msgid "Exporting the project from the command line is also supported. This is especially useful for continuous integration setups."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:458
+msgid "Using the ``--headless`` command line argument is **required** on platforms that do not have GPU access (such as continuous integration). On platforms with GPU access, ``--headless`` prevents a window from spawning while the project is exporting."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:471
+msgid "The preset name must match the name of an export preset defined in the project's ``export_presets.cfg`` file. If the preset name contains spaces or special characters (such as \"Windows Desktop\"), it must be surrounded with quotes."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:475
+msgid "To export a debug version of the game, use the ``--export-debug`` switch instead of ``--export-release``. Their parameters and usage are the same."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:478
+msgid "To export only a PCK file, use the ``--export-pack`` option followed by the preset name and output path, with the file extension, instead of ``--export-release`` or ``--export-debug``. The output path extension determines the package's format, either PCK or ZIP."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:485
+msgid "When specifying a relative path as the path for ``--export-release``, ``--export-debug`` or ``--export-pack``, the path will be relative to the directory containing the ``project.godot`` file, **not** relative to the current working directory."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:490
+msgid "Running a script"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:492
+msgid "It is possible to run a ``.gd`` script from the command line. This feature is especially useful in large projects, e.g. for batch conversion of assets or custom import/export."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:496
+msgid "The script must inherit from ``SceneTree`` or ``MainLoop``."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:498
+msgid "Here is an example ``sayhello.gd``, showing how it works:"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:509
+msgid "And how to run it:"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:516
+msgid "If no ``project.godot`` exists at the path, current path is assumed to be the current working directory (unless ``--path`` is specified)."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:519
+msgid "The script path will be interpreted as a resource path relative to the project, here ``res://sayhello.gd``. You can also use an absolute filesystem path instead, which is useful if the script is located outside of the project directory."
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:524
+msgid "The first line of ``sayhello.gd`` above is commonly referred to as a *shebang*. If the Godot binary is in your ``PATH`` as ``godot``, it allows you to run the script as follows in modern Linux distributions, as well as macOS:"
+msgstr ""
+
+#: ../../tutorials/editor/command_line_tutorial.rst:536
+msgid "If the above doesn't work in your current version of Linux or macOS, you can always have the shebang run Godot straight from where it is located as follows:"
+msgstr ""

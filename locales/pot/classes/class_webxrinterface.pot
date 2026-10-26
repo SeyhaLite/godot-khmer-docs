@@ -1,0 +1,603 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_webxrinterface.rst:11
+msgid "WebXRInterface"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:13
+msgid "**Inherits:** :ref:`XRInterface<class_XRInterface>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:15
+msgid "XR interface using WebXR."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:22
+msgid "WebXR is an open standard that allows creating VR and AR applications that run in the web browser."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:24
+msgid "As such, this interface is only available when running in Web exports."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:26
+msgid "WebXR supports a wide range of devices, from the very capable (like Valve Index, HTC Vive, Oculus Rift and Quest) down to the much less capable (like Google Cardboard, Oculus Go, GearVR, or plain smartphones)."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:28
+msgid "Since WebXR is based on JavaScript, it makes extensive use of callbacks, which means that **WebXRInterface** is forced to use signals, where other XR interfaces would instead use functions that return a result immediately. This makes **WebXRInterface** quite a bit more complicated to initialize than other XR interfaces."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:30
+msgid "Here's the minimum code required to start an immersive VR session:"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:112
+msgid "There are a couple ways to handle \"controller\" input:"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:114
+msgid "Using :ref:`XRController3D<class_XRController3D>` nodes and their :ref:`XRController3D.button_pressed<class_XRController3D_signal_button_pressed>` and :ref:`XRController3D.button_released<class_XRController3D_signal_button_released>` signals. This is how controllers are typically handled in XR apps in Godot, however, this will only work with advanced VR controllers like the Oculus Touch or Index controllers, for example."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:116
+msgid "Using the :ref:`select<class_WebXRInterface_signal_select>`, :ref:`squeeze<class_WebXRInterface_signal_squeeze>` and related signals. This method will work for both advanced VR controllers, and non-traditional input sources like a tap on the screen, a spoken voice command or a button press on the device itself."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:118
+msgid "You can use both methods to allow your game or app to support a wider or narrower set of devices and input methods, or to allow more advanced interactions with more advanced devices."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:123
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:125
+msgid "`How to make a VR game for WebXR with Godot 4 <https://www.snopekgames.com/tutorial/2023/how-make-vr-game-webxr-godot-4>`__"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:130
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:136
+#: ../../classes/class_webxrinterface.rst:138
+#: ../../classes/class_webxrinterface.rst:140
+#: ../../classes/class_webxrinterface.rst:142
+#: ../../classes/class_webxrinterface.rst:144
+#: ../../classes/class_webxrinterface.rst:146
+#: ../../classes/class_webxrinterface.rst:148
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:136
+msgid ":ref:`enabled_features<class_WebXRInterface_property_enabled_features>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:138
+msgid ":ref:`optional_features<class_WebXRInterface_property_optional_features>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:140
+msgid ":ref:`reference_space_type<class_WebXRInterface_property_reference_space_type>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:142
+msgid ":ref:`requested_reference_space_types<class_WebXRInterface_property_requested_reference_space_types>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:144
+msgid ":ref:`required_features<class_WebXRInterface_property_required_features>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:146
+msgid ":ref:`session_mode<class_WebXRInterface_property_session_mode>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:148
+msgid ":ref:`visibility_state<class_WebXRInterface_property_visibility_state>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:154
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:160
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:160
+msgid ":ref:`get_available_display_refresh_rates<class_WebXRInterface_method_get_available_display_refresh_rates>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:162
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:162
+msgid ":ref:`get_display_refresh_rate<class_WebXRInterface_method_get_display_refresh_rate>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:164
+msgid ":ref:`TargetRayMode<enum_WebXRInterface_TargetRayMode>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:164
+msgid ":ref:`get_input_source_target_ray_mode<class_WebXRInterface_method_get_input_source_target_ray_mode>`\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:166
+msgid ":ref:`XRControllerTracker<class_XRControllerTracker>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:166
+msgid ":ref:`get_input_source_tracker<class_WebXRInterface_method_get_input_source_tracker>`\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:168
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:168
+msgid ":ref:`is_input_source_active<class_WebXRInterface_method_is_input_source_active>`\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:170
+#: ../../classes/class_webxrinterface.rst:172
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:170
+msgid ":ref:`is_session_supported<class_WebXRInterface_method_is_session_supported>`\\ (\\ session_mode\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:172
+msgid ":ref:`set_display_refresh_rate<class_WebXRInterface_method_set_display_refresh_rate>`\\ (\\ refresh_rate\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:182
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:188
+msgid "**display_refresh_rate_changed**\\ (\\ ) :ref:`🔗<class_WebXRInterface_signal_display_refresh_rate_changed>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:190
+msgid "Emitted after the display's refresh rate has changed."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:200
+msgid "**reference_space_reset**\\ (\\ ) :ref:`🔗<class_WebXRInterface_signal_reference_space_reset>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:202
+msgid "Emitted to indicate that the reference space has been reset or reconfigured."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:204
+msgid "When (or whether) this is emitted depends on the user's browser or device, but may include when the user has changed the dimensions of their play space (which you may be able to access via :ref:`XRInterface.get_play_area()<class_XRInterface_method_get_play_area>`) or pressed/held a button to recenter their position."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:206
+msgid "See `WebXR's XRReferenceSpace reset event <https://developer.mozilla.org/en-US/docs/Web/API/XRReferenceSpace/reset_event>`__ for more information."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:216
+msgid "**select**\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_WebXRInterface_signal_select>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:218
+msgid "Emitted after one of the input sources has finished its \"primary action\"."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:220
+#: ../../classes/class_webxrinterface.rst:234
+#: ../../classes/class_webxrinterface.rst:248
+#: ../../classes/class_webxrinterface.rst:316
+#: ../../classes/class_webxrinterface.rst:330
+#: ../../classes/class_webxrinterface.rst:344
+msgid "Use :ref:`get_input_source_tracker()<class_WebXRInterface_method_get_input_source_tracker>` and :ref:`get_input_source_target_ray_mode()<class_WebXRInterface_method_get_input_source_target_ray_mode>` to get more information about the input source."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:230
+msgid "**selectend**\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_WebXRInterface_signal_selectend>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:232
+msgid "Emitted when one of the input sources has finished its \"primary action\"."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:244
+msgid "**selectstart**\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_WebXRInterface_signal_selectstart>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:246
+msgid "Emitted when one of the input source has started its \"primary action\"."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:258
+msgid "**session_ended**\\ (\\ ) :ref:`🔗<class_WebXRInterface_signal_session_ended>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:260
+msgid "Emitted when the user ends the WebXR session (which can be done using UI from the browser or device)."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:262
+msgid "At this point, you should do ``get_viewport().use_xr = false`` to instruct Godot to resume rendering to the screen."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:272
+msgid "**session_failed**\\ (\\ message\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_WebXRInterface_signal_session_failed>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:274
+msgid "Emitted by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` if the session fails to start."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:276
+msgid "\\ ``message`` may optionally contain an error message from WebXR, or an empty string if no message is available."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:286
+msgid "**session_started**\\ (\\ ) :ref:`🔗<class_WebXRInterface_signal_session_started>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:288
+msgid "Emitted by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` if the session is successfully started."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:290
+msgid "At this point, it's safe to do ``get_viewport().use_xr = true`` to instruct Godot to start rendering to the XR device."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:300
+msgid "**session_supported**\\ (\\ session_mode\\: :ref:`String<class_String>`, supported\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_WebXRInterface_signal_session_supported>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:302
+msgid "Emitted by :ref:`is_session_supported()<class_WebXRInterface_method_is_session_supported>` to indicate if the given ``session_mode`` is supported or not."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:312
+msgid "**squeeze**\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_WebXRInterface_signal_squeeze>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:314
+msgid "Emitted after one of the input sources has finished its \"primary squeeze action\"."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:326
+msgid "**squeezeend**\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_WebXRInterface_signal_squeezeend>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:328
+msgid "Emitted when one of the input sources has finished its \"primary squeeze action\"."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:340
+msgid "**squeezestart**\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_WebXRInterface_signal_squeezestart>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:342
+msgid "Emitted when one of the input sources has started its \"primary squeeze action\"."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:354
+msgid "**visibility_state_changed**\\ (\\ ) :ref:`🔗<class_WebXRInterface_signal_visibility_state_changed>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:356
+msgid "Emitted when :ref:`visibility_state<class_WebXRInterface_property_visibility_state>` has changed."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:365
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:371
+msgid "enum **TargetRayMode**: :ref:`🔗<enum_WebXRInterface_TargetRayMode>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:377
+msgid ":ref:`TargetRayMode<enum_WebXRInterface_TargetRayMode>` **TARGET_RAY_MODE_UNKNOWN** = ``0``"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:379
+msgid "We don't know the target ray mode."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:385
+msgid ":ref:`TargetRayMode<enum_WebXRInterface_TargetRayMode>` **TARGET_RAY_MODE_GAZE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:387
+msgid "Target ray originates at the viewer's eyes and points in the direction they are looking."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:393
+msgid ":ref:`TargetRayMode<enum_WebXRInterface_TargetRayMode>` **TARGET_RAY_MODE_TRACKED_POINTER** = ``2``"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:395
+msgid "Target ray from a handheld pointer, most likely a VR touch controller."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:401
+msgid ":ref:`TargetRayMode<enum_WebXRInterface_TargetRayMode>` **TARGET_RAY_MODE_SCREEN** = ``3``"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:403
+msgid "Target ray from touch screen, mouse or other tactile input device."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:412
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:418
+msgid ":ref:`String<class_String>` **enabled_features** :ref:`🔗<class_WebXRInterface_property_enabled_features>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:422
+msgid ":ref:`String<class_String>` **get_enabled_features**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:424
+msgid "A comma-separated list of features that were successfully enabled by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` when setting up the WebXR session."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:426
+msgid "This may include features requested by setting :ref:`required_features<class_WebXRInterface_property_required_features>` and :ref:`optional_features<class_WebXRInterface_property_optional_features>`, and will only be available after :ref:`session_started<class_WebXRInterface_signal_session_started>` has been emitted."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:428
+msgid "\\ **Note:** This may not be support by all web browsers, in which case it will be an empty string."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:438
+msgid ":ref:`String<class_String>` **optional_features** :ref:`🔗<class_WebXRInterface_property_optional_features>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:442
+msgid "|void| **set_optional_features**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:443
+msgid ":ref:`String<class_String>` **get_optional_features**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:445
+msgid "A comma-seperated list of optional features used by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` when setting up the WebXR session."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:447
+msgid "If a user's browser or device doesn't support one of the given features, initialization will continue, but you won't be able to use the requested feature."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:449
+#: ../../classes/class_webxrinterface.rst:490
+#: ../../classes/class_webxrinterface.rst:513
+#: ../../classes/class_webxrinterface.rst:534
+msgid "This doesn't have any effect on the interface when already initialized."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:451
+#: ../../classes/class_webxrinterface.rst:515
+msgid "See the MDN documentation on `WebXR's session features <https://developer.mozilla.org/en-US/docs/Web/API/XRSystem/requestSession#session_features>`__ for a list of possible values."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:461
+msgid ":ref:`String<class_String>` **reference_space_type** :ref:`🔗<class_WebXRInterface_property_reference_space_type>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:465
+msgid ":ref:`String<class_String>` **get_reference_space_type**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:467
+msgid "The reference space type (from the list of requested types set in the :ref:`requested_reference_space_types<class_WebXRInterface_property_requested_reference_space_types>` property), that was ultimately used by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` when setting up the WebXR session."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:469
+#: ../../classes/class_webxrinterface.rst:492
+msgid "Possible values come from `WebXR's XRReferenceSpaceType <https://developer.mozilla.org/en-US/docs/Web/API/XRReferenceSpaceType>`__. If you want to use a particular reference space type, it must be listed in either :ref:`required_features<class_WebXRInterface_property_required_features>` or :ref:`optional_features<class_WebXRInterface_property_optional_features>`."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:479
+msgid ":ref:`String<class_String>` **requested_reference_space_types** :ref:`🔗<class_WebXRInterface_property_requested_reference_space_types>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:483
+msgid "|void| **set_requested_reference_space_types**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:484
+msgid ":ref:`String<class_String>` **get_requested_reference_space_types**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:486
+msgid "A comma-seperated list of reference space types used by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` when setting up the WebXR session."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:488
+msgid "The reference space types are requested in order, and the first one supported by the user's device or browser will be used. The :ref:`reference_space_type<class_WebXRInterface_property_reference_space_type>` property contains the reference space type that was ultimately selected."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:502
+msgid ":ref:`String<class_String>` **required_features** :ref:`🔗<class_WebXRInterface_property_required_features>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:506
+msgid "|void| **set_required_features**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:507
+msgid ":ref:`String<class_String>` **get_required_features**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:509
+msgid "A comma-seperated list of required features used by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` when setting up the WebXR session."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:511
+msgid "If a user's browser or device doesn't support one of the given features, initialization will fail and :ref:`session_failed<class_WebXRInterface_signal_session_failed>` will be emitted."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:525
+msgid ":ref:`String<class_String>` **session_mode** :ref:`🔗<class_WebXRInterface_property_session_mode>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:529
+msgid "|void| **set_session_mode**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:530
+msgid ":ref:`String<class_String>` **get_session_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:532
+msgid "The session mode used by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` when setting up the WebXR session."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:536
+#: ../../classes/class_webxrinterface.rst:651
+msgid "Possible values come from `WebXR's XRSessionMode <https://developer.mozilla.org/en-US/docs/Web/API/XRSessionMode>`__, including: ``\"immersive-vr\"``, ``\"immersive-ar\"``, and ``\"inline\"``."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:546
+msgid ":ref:`String<class_String>` **visibility_state** :ref:`🔗<class_WebXRInterface_property_visibility_state>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:550
+msgid ":ref:`String<class_String>` **get_visibility_state**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:552
+msgid "Indicates if the WebXR session's imagery is visible to the user."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:554
+msgid "Possible values come from `WebXR's XRVisibilityState <https://developer.mozilla.org/en-US/docs/Web/API/XRVisibilityState>`__, including ``\"hidden\"``, ``\"visible\"``, and ``\"visible-blurred\"``."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:563
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:569
+msgid ":ref:`Array<class_Array>` **get_available_display_refresh_rates**\\ (\\ ) |const| :ref:`🔗<class_WebXRInterface_method_get_available_display_refresh_rates>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:571
+msgid "Returns display refresh rates supported by the current HMD. Only returned if this feature is supported by the web browser and after the interface has been initialized."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:581
+msgid ":ref:`float<class_float>` **get_display_refresh_rate**\\ (\\ ) |const| :ref:`🔗<class_WebXRInterface_method_get_display_refresh_rate>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:583
+msgid "Returns the display refresh rate for the current HMD. Not supported on all HMDs and browsers. It may not report an accurate value until after using :ref:`set_display_refresh_rate()<class_WebXRInterface_method_set_display_refresh_rate>`."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:593
+msgid ":ref:`TargetRayMode<enum_WebXRInterface_TargetRayMode>` **get_input_source_target_ray_mode**\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_WebXRInterface_method_get_input_source_target_ray_mode>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:595
+msgid "Returns the target ray mode for the given ``input_source_id``."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:597
+msgid "This can help interpret the input coming from that input source. See `XRInputSource.targetRayMode <https://developer.mozilla.org/en-US/docs/Web/API/XRInputSource/targetRayMode>`__ for more information."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:607
+msgid ":ref:`XRControllerTracker<class_XRControllerTracker>` **get_input_source_tracker**\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_WebXRInterface_method_get_input_source_tracker>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:609
+msgid "Gets an :ref:`XRControllerTracker<class_XRControllerTracker>` for the given ``input_source_id``."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:611
+msgid "In the context of WebXR, an input source can be an advanced VR controller like the Oculus Touch or Index controllers, or even a tap on the screen, a spoken voice command or a button press on the device itself. When a non-traditional input source is used, interpret the position and orientation of the :ref:`XRPositionalTracker<class_XRPositionalTracker>` as a ray pointing at the object the user wishes to interact with."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:613
+msgid "Use this method to get information about the input source that triggered one of these signals:"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:615
+msgid ":ref:`selectstart<class_WebXRInterface_signal_selectstart>`\\"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:617
+msgid ":ref:`select<class_WebXRInterface_signal_select>`\\"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:619
+msgid ":ref:`selectend<class_WebXRInterface_signal_selectend>`\\"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:621
+msgid ":ref:`squeezestart<class_WebXRInterface_signal_squeezestart>`\\"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:623
+msgid ":ref:`squeeze<class_WebXRInterface_signal_squeeze>`\\"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:625
+msgid ":ref:`squeezestart<class_WebXRInterface_signal_squeezestart>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:635
+msgid ":ref:`bool<class_bool>` **is_input_source_active**\\ (\\ input_source_id\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_WebXRInterface_method_is_input_source_active>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:637
+msgid "Returns ``true`` if there is an active input source with the given ``input_source_id``."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:647
+msgid "|void| **is_session_supported**\\ (\\ session_mode\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_WebXRInterface_method_is_session_supported>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:649
+msgid "Checks if the given ``session_mode`` is supported by the user's browser."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:653
+msgid "This method returns nothing, instead it emits the :ref:`session_supported<class_WebXRInterface_signal_session_supported>` signal with the result."
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:663
+msgid "|void| **set_display_refresh_rate**\\ (\\ refresh_rate\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_WebXRInterface_method_set_display_refresh_rate>`"
+msgstr ""
+
+#: ../../classes/class_webxrinterface.rst:665
+msgid "Sets the display refresh rate for the current HMD. Not supported on all HMDs and browsers. It won't take effect right away until after :ref:`display_refresh_rate_changed<class_WebXRInterface_signal_display_refresh_rate_changed>` is emitted."
+msgstr ""

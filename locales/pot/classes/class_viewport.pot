@@ -1,0 +1,3008 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_viewport.rst:11
+msgid "Viewport"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:13
+msgid "**Inherits:** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:15
+msgid "**Inherited By:** :ref:`SubViewport<class_SubViewport>`, :ref:`Window<class_Window>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:17
+msgid "Abstract base class for viewports. Encapsulates drawing and interaction with a game world."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:24
+msgid "A **Viewport** creates a different view into the screen, or a sub-view inside another viewport. Child 2D nodes will display on it, and child Camera3D 3D nodes will render on it too."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:26
+msgid "Optionally, a viewport can have its own 2D or 3D world, so it doesn't share what it draws with other viewports."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:28
+msgid "Viewports can also choose to be audio listeners, so they generate positional audio depending on a 2D or 3D camera child of it."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:30
+msgid "Also, viewports can be assigned to different screens in case the devices have multiple screens."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:32
+msgid "Finally, viewports can also behave as render targets, in which case they will not be visible unless the associated texture is used to draw."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:37
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:39
+msgid ":doc:`Using Viewports <../tutorials/rendering/viewports>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:41
+msgid ":doc:`Viewport and canvas transforms <../tutorials/2d/2d_transforms>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:43
+msgid "`GUI in 3D Viewport Demo <https://godotengine.org/asset-library/asset/2807>`__"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:45
+msgid "`3D in 2D Viewport Demo <https://godotengine.org/asset-library/asset/2804>`__"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:47
+msgid "`2D in 3D Viewport Demo <https://godotengine.org/asset-library/asset/2803>`__"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:49
+msgid "`Screen Capture Demo <https://godotengine.org/asset-library/asset/2808>`__"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:51
+msgid "`Dynamic Split Screen Demo <https://godotengine.org/asset-library/asset/2806>`__"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:53
+msgid "`3D Resolution Scaling Demo <https://godotengine.org/asset-library/asset/2805>`__"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:58
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:64
+msgid ":ref:`AnisotropicFiltering<enum_Viewport_AnisotropicFiltering>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:64
+msgid ":ref:`anisotropic_filtering_level<class_Viewport_property_anisotropic_filtering_level>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:64
+#: ../../classes/class_viewport.rst:118
+#: ../../classes/class_viewport.rst:120
+msgid "``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:66
+#: ../../classes/class_viewport.rst:68
+#: ../../classes/class_viewport.rst:80
+#: ../../classes/class_viewport.rst:86
+#: ../../classes/class_viewport.rst:90
+#: ../../classes/class_viewport.rst:92
+#: ../../classes/class_viewport.rst:94
+#: ../../classes/class_viewport.rst:102
+#: ../../classes/class_viewport.rst:106
+#: ../../classes/class_viewport.rst:110
+#: ../../classes/class_viewport.rst:112
+#: ../../classes/class_viewport.rst:114
+#: ../../classes/class_viewport.rst:116
+#: ../../classes/class_viewport.rst:138
+#: ../../classes/class_viewport.rst:140
+#: ../../classes/class_viewport.rst:144
+#: ../../classes/class_viewport.rst:146
+#: ../../classes/class_viewport.rst:148
+#: ../../classes/class_viewport.rst:150
+#: ../../classes/class_viewport.rst:152
+#: ../../classes/class_viewport.rst:154
+#: ../../classes/class_viewport.rst:188
+#: ../../classes/class_viewport.rst:222
+#: ../../classes/class_viewport.rst:224
+#: ../../classes/class_viewport.rst:230
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:66
+msgid ":ref:`audio_listener_enable_2d<class_Viewport_property_audio_listener_enable_2d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:66
+#: ../../classes/class_viewport.rst:68
+#: ../../classes/class_viewport.rst:80
+#: ../../classes/class_viewport.rst:86
+#: ../../classes/class_viewport.rst:90
+#: ../../classes/class_viewport.rst:106
+#: ../../classes/class_viewport.rst:110
+#: ../../classes/class_viewport.rst:112
+#: ../../classes/class_viewport.rst:114
+#: ../../classes/class_viewport.rst:138
+#: ../../classes/class_viewport.rst:140
+#: ../../classes/class_viewport.rst:144
+#: ../../classes/class_viewport.rst:146
+#: ../../classes/class_viewport.rst:148
+#: ../../classes/class_viewport.rst:150
+#: ../../classes/class_viewport.rst:152
+#: ../../classes/class_viewport.rst:154
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:68
+msgid ":ref:`audio_listener_enable_3d<class_Viewport_property_audio_listener_enable_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:70
+#: ../../classes/class_viewport.rst:88
+#: ../../classes/class_viewport.rst:126
+#: ../../classes/class_viewport.rst:200
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:70
+msgid ":ref:`canvas_cull_mask<class_Viewport_property_canvas_cull_mask>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:70
+msgid "``4294967295``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:72
+msgid ":ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:72
+msgid ":ref:`canvas_item_default_texture_filter<class_Viewport_property_canvas_item_default_texture_filter>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:72
+#: ../../classes/class_viewport.rst:134
+#: ../../classes/class_viewport.rst:136
+#: ../../classes/class_viewport.rst:160
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:74
+msgid ":ref:`DefaultCanvasItemTextureRepeat<enum_Viewport_DefaultCanvasItemTextureRepeat>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:74
+msgid ":ref:`canvas_item_default_texture_repeat<class_Viewport_property_canvas_item_default_texture_repeat>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:74
+#: ../../classes/class_viewport.rst:78
+#: ../../classes/class_viewport.rst:98
+#: ../../classes/class_viewport.rst:100
+#: ../../classes/class_viewport.rst:128
+#: ../../classes/class_viewport.rst:132
+#: ../../classes/class_viewport.rst:156
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:76
+#: ../../classes/class_viewport.rst:84
+#: ../../classes/class_viewport.rst:192
+#: ../../classes/class_viewport.rst:202
+#: ../../classes/class_viewport.rst:204
+msgid ":ref:`Transform2D<class_Transform2D>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:76
+msgid ":ref:`canvas_transform<class_Viewport_property_canvas_transform>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:78
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:78
+msgid ":ref:`debug_draw<class_Viewport_property_debug_draw>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:80
+msgid ":ref:`disable_3d<class_Viewport_property_disable_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:82
+#: ../../classes/class_viewport.rst:96
+#: ../../classes/class_viewport.rst:104
+#: ../../classes/class_viewport.rst:130
+#: ../../classes/class_viewport.rst:142
+#: ../../classes/class_viewport.rst:196
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:82
+msgid ":ref:`fsr_sharpness<class_Viewport_property_fsr_sharpness>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:82
+msgid "``0.2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:84
+msgid ":ref:`global_canvas_transform<class_Viewport_property_global_canvas_transform>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:86
+msgid ":ref:`gui_disable_input<class_Viewport_property_gui_disable_input>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:88
+msgid ":ref:`gui_drag_threshold<class_Viewport_property_gui_drag_threshold>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:88
+msgid "``10``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:90
+msgid ":ref:`gui_embed_subwindows<class_Viewport_property_gui_embed_subwindows>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:92
+msgid ":ref:`gui_snap_controls_to_pixels<class_Viewport_property_gui_snap_controls_to_pixels>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:92
+#: ../../classes/class_viewport.rst:94
+#: ../../classes/class_viewport.rst:102
+#: ../../classes/class_viewport.rst:116
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:94
+msgid ":ref:`handle_input_locally<class_Viewport_property_handle_input_locally>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:96
+msgid ":ref:`mesh_lod_threshold<class_Viewport_property_mesh_lod_threshold>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:96
+#: ../../classes/class_viewport.rst:130
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:98
+#: ../../classes/class_viewport.rst:100
+msgid ":ref:`MSAA<enum_Viewport_MSAA>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:98
+msgid ":ref:`msaa_2d<class_Viewport_property_msaa_2d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:100
+msgid ":ref:`msaa_3d<class_Viewport_property_msaa_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:102
+msgid ":ref:`oversampling<class_Viewport_property_oversampling>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:104
+msgid ":ref:`oversampling_override<class_Viewport_property_oversampling_override>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:104
+#: ../../classes/class_viewport.rst:142
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:106
+msgid ":ref:`own_world_3d<class_Viewport_property_own_world_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:108
+msgid ":ref:`PhysicsInterpolationMode<enum_Node_PhysicsInterpolationMode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:108
+msgid "physics_interpolation_mode"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:108
+msgid "``1`` (overrides :ref:`Node<class_Node_property_physics_interpolation_mode>`)"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:110
+msgid ":ref:`physics_object_picking<class_Viewport_property_physics_object_picking>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:112
+msgid ":ref:`physics_object_picking_first_only<class_Viewport_property_physics_object_picking_first_only>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:114
+msgid ":ref:`physics_object_picking_sort<class_Viewport_property_physics_object_picking_sort>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:116
+msgid ":ref:`positional_shadow_atlas_16_bits<class_Viewport_property_positional_shadow_atlas_16_bits>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:118
+#: ../../classes/class_viewport.rst:120
+#: ../../classes/class_viewport.rst:122
+#: ../../classes/class_viewport.rst:124
+#: ../../classes/class_viewport.rst:198
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:118
+msgid ":ref:`positional_shadow_atlas_quad_0<class_Viewport_property_positional_shadow_atlas_quad_0>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:120
+msgid ":ref:`positional_shadow_atlas_quad_1<class_Viewport_property_positional_shadow_atlas_quad_1>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:122
+msgid ":ref:`positional_shadow_atlas_quad_2<class_Viewport_property_positional_shadow_atlas_quad_2>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:122
+msgid "``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:124
+msgid ":ref:`positional_shadow_atlas_quad_3<class_Viewport_property_positional_shadow_atlas_quad_3>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:124
+msgid "``4``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:126
+msgid ":ref:`positional_shadow_atlas_size<class_Viewport_property_positional_shadow_atlas_size>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:126
+msgid "``2048``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:128
+msgid ":ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:128
+msgid ":ref:`scaling_3d_mode<class_Viewport_property_scaling_3d_mode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:130
+msgid ":ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:132
+msgid ":ref:`ScreenSpaceAA<enum_Viewport_ScreenSpaceAA>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:132
+msgid ":ref:`screen_space_aa<class_Viewport_property_screen_space_aa>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:134
+msgid ":ref:`SDFOversize<enum_Viewport_SDFOversize>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:134
+msgid ":ref:`sdf_oversize<class_Viewport_property_sdf_oversize>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:136
+msgid ":ref:`SDFScale<enum_Viewport_SDFScale>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:136
+msgid ":ref:`sdf_scale<class_Viewport_property_sdf_scale>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:138
+msgid ":ref:`snap_2d_transforms_to_pixel<class_Viewport_property_snap_2d_transforms_to_pixel>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:140
+msgid ":ref:`snap_2d_vertices_to_pixel<class_Viewport_property_snap_2d_vertices_to_pixel>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:142
+msgid ":ref:`texture_mipmap_bias<class_Viewport_property_texture_mipmap_bias>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:144
+msgid ":ref:`transparent_bg<class_Viewport_property_transparent_bg>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:146
+msgid ":ref:`use_debanding<class_Viewport_property_use_debanding>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:148
+msgid ":ref:`use_hdr_2d<class_Viewport_property_use_hdr_2d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:150
+msgid ":ref:`use_occlusion_culling<class_Viewport_property_use_occlusion_culling>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:152
+msgid ":ref:`use_taa<class_Viewport_property_use_taa>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:154
+msgid ":ref:`use_xr<class_Viewport_property_use_xr>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:156
+msgid ":ref:`VRSMode<enum_Viewport_VRSMode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:156
+msgid ":ref:`vrs_mode<class_Viewport_property_vrs_mode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:158
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:158
+msgid ":ref:`vrs_texture<class_Viewport_property_vrs_texture>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:160
+msgid ":ref:`VRSUpdateMode<enum_Viewport_VRSUpdateMode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:160
+msgid ":ref:`vrs_update_mode<class_Viewport_property_vrs_update_mode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:162
+#: ../../classes/class_viewport.rst:176
+msgid ":ref:`World2D<class_World2D>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:162
+msgid ":ref:`world_2d<class_Viewport_property_world_2d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:164
+#: ../../classes/class_viewport.rst:178
+msgid ":ref:`World3D<class_World3D>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:164
+msgid ":ref:`world_3d<class_Viewport_property_world_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:170
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:176
+msgid ":ref:`find_world_2d<class_Viewport_method_find_world_2d>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:178
+msgid ":ref:`find_world_3d<class_Viewport_method_find_world_3d>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:180
+msgid ":ref:`AudioListener2D<class_AudioListener2D>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:180
+msgid ":ref:`get_audio_listener_2d<class_Viewport_method_get_audio_listener_2d>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:182
+msgid ":ref:`AudioListener3D<class_AudioListener3D>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:182
+msgid ":ref:`get_audio_listener_3d<class_Viewport_method_get_audio_listener_3d>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:184
+msgid ":ref:`Camera2D<class_Camera2D>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:184
+msgid ":ref:`get_camera_2d<class_Viewport_method_get_camera_2d>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:186
+msgid ":ref:`Camera3D<class_Camera3D>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:186
+msgid ":ref:`get_camera_3d<class_Viewport_method_get_camera_3d>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:188
+msgid ":ref:`get_canvas_cull_mask_bit<class_Viewport_method_get_canvas_cull_mask_bit>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:190
+msgid ":ref:`Array<class_Array>`\\[:ref:`Window<class_Window>`\\]"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:190
+msgid ":ref:`get_embedded_subwindows<class_Viewport_method_get_embedded_subwindows>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:192
+msgid ":ref:`get_final_transform<class_Viewport_method_get_final_transform>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:194
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:194
+msgid ":ref:`get_mouse_position<class_Viewport_method_get_mouse_position>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:196
+msgid ":ref:`get_oversampling<class_Viewport_method_get_oversampling>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:198
+msgid ":ref:`get_positional_shadow_atlas_quadrant_subdiv<class_Viewport_method_get_positional_shadow_atlas_quadrant_subdiv>`\\ (\\ quadrant\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:200
+msgid ":ref:`get_render_info<class_Viewport_method_get_render_info>`\\ (\\ type\\: :ref:`RenderInfoType<enum_Viewport_RenderInfoType>`, info\\: :ref:`RenderInfo<enum_Viewport_RenderInfo>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:202
+msgid ":ref:`get_screen_transform<class_Viewport_method_get_screen_transform>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:204
+msgid ":ref:`get_stretch_transform<class_Viewport_method_get_stretch_transform>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:206
+msgid ":ref:`ViewportTexture<class_ViewportTexture>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:206
+msgid ":ref:`get_texture<class_Viewport_method_get_texture>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:208
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:208
+msgid ":ref:`get_viewport_rid<class_Viewport_method_get_viewport_rid>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:210
+msgid ":ref:`Rect2<class_Rect2>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:210
+msgid ":ref:`get_visible_rect<class_Viewport_method_get_visible_rect>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:212
+#: ../../classes/class_viewport.rst:226
+#: ../../classes/class_viewport.rst:228
+#: ../../classes/class_viewport.rst:232
+#: ../../classes/class_viewport.rst:234
+#: ../../classes/class_viewport.rst:236
+#: ../../classes/class_viewport.rst:238
+#: ../../classes/class_viewport.rst:240
+#: ../../classes/class_viewport.rst:242
+#: ../../classes/class_viewport.rst:244
+#: ../../classes/class_viewport.rst:246
+#: ../../classes/class_viewport.rst:248
+#: ../../classes/class_viewport.rst:250
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:212
+msgid ":ref:`gui_cancel_drag<class_Viewport_method_gui_cancel_drag>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:214
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:214
+msgid ":ref:`gui_get_drag_data<class_Viewport_method_gui_get_drag_data>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:216
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:216
+msgid ":ref:`gui_get_drag_description<class_Viewport_method_gui_get_drag_description>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:218
+#: ../../classes/class_viewport.rst:220
+msgid ":ref:`Control<class_Control>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:218
+msgid ":ref:`gui_get_focus_owner<class_Viewport_method_gui_get_focus_owner>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:220
+msgid ":ref:`gui_get_hovered_control<class_Viewport_method_gui_get_hovered_control>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:222
+msgid ":ref:`gui_is_drag_successful<class_Viewport_method_gui_is_drag_successful>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:224
+msgid ":ref:`gui_is_dragging<class_Viewport_method_gui_is_dragging>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:226
+msgid ":ref:`gui_release_focus<class_Viewport_method_gui_release_focus>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:228
+msgid ":ref:`gui_set_drag_description<class_Viewport_method_gui_set_drag_description>`\\ (\\ description\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:230
+msgid ":ref:`is_input_handled<class_Viewport_method_is_input_handled>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:232
+msgid ":ref:`notify_mouse_entered<class_Viewport_method_notify_mouse_entered>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:234
+msgid ":ref:`notify_mouse_exited<class_Viewport_method_notify_mouse_exited>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:236
+msgid ":ref:`push_input<class_Viewport_method_push_input>`\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`, in_local_coords\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:238
+msgid ":ref:`push_text_input<class_Viewport_method_push_text_input>`\\ (\\ text\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:240
+msgid ":ref:`push_unhandled_input<class_Viewport_method_push_unhandled_input>`\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`, in_local_coords\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:242
+msgid ":ref:`set_canvas_cull_mask_bit<class_Viewport_method_set_canvas_cull_mask_bit>`\\ (\\ layer\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:244
+msgid ":ref:`set_input_as_handled<class_Viewport_method_set_input_as_handled>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:246
+msgid ":ref:`set_positional_shadow_atlas_quadrant_subdiv<class_Viewport_method_set_positional_shadow_atlas_quadrant_subdiv>`\\ (\\ quadrant\\: :ref:`int<class_int>`, subdiv\\: :ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:248
+msgid ":ref:`update_mouse_cursor_state<class_Viewport_method_update_mouse_cursor_state>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:250
+msgid ":ref:`warp_mouse<class_Viewport_method_warp_mouse>`\\ (\\ position\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:260
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:266
+msgid "**gui_focus_changed**\\ (\\ node\\: :ref:`Control<class_Control>`\\ ) :ref:`🔗<class_Viewport_signal_gui_focus_changed>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:268
+msgid "Emitted when a Control node grabs keyboard focus."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:270
+msgid "\\ **Note:** A Control node losing focus doesn't cause this signal to be emitted."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:280
+msgid "**size_changed**\\ (\\ ) :ref:`🔗<class_Viewport_signal_size_changed>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:282
+msgid "Emitted when the size of the viewport is changed, whether by resizing of window, or some other means."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:291
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:297
+msgid "enum **PositionalShadowAtlasQuadrantSubdiv**: :ref:`🔗<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:303
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **SHADOW_ATLAS_QUADRANT_SUBDIV_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:305
+msgid "This quadrant will not be used."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:311
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **SHADOW_ATLAS_QUADRANT_SUBDIV_1** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:313
+msgid "This quadrant will only be used by one shadow map."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:319
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **SHADOW_ATLAS_QUADRANT_SUBDIV_4** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:321
+msgid "This quadrant will be split in 4 and used by up to 4 shadow maps."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:327
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **SHADOW_ATLAS_QUADRANT_SUBDIV_16** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:329
+msgid "This quadrant will be split 16 ways and used by up to 16 shadow maps."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:335
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **SHADOW_ATLAS_QUADRANT_SUBDIV_64** = ``4``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:337
+msgid "This quadrant will be split 64 ways and used by up to 64 shadow maps."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:343
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **SHADOW_ATLAS_QUADRANT_SUBDIV_256** = ``5``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:345
+msgid "This quadrant will be split 256 ways and used by up to 256 shadow maps. Unless the :ref:`positional_shadow_atlas_size<class_Viewport_property_positional_shadow_atlas_size>` is very high, the shadows in this quadrant will be very low resolution."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:351
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **SHADOW_ATLAS_QUADRANT_SUBDIV_1024** = ``6``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:353
+msgid "This quadrant will be split 1024 ways and used by up to 1024 shadow maps. Unless the :ref:`positional_shadow_atlas_size<class_Viewport_property_positional_shadow_atlas_size>` is very high, the shadows in this quadrant will be very low resolution."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:359
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **SHADOW_ATLAS_QUADRANT_SUBDIV_MAX** = ``7``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:361
+msgid "Represents the size of the :ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:371
+msgid "enum **Scaling3DMode**: :ref:`🔗<enum_Viewport_Scaling3DMode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:377
+msgid ":ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **SCALING_3D_MODE_BILINEAR** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:379
+msgid "Use bilinear scaling for the viewport's 3D buffer. The amount of scaling can be set using :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Values less than ``1.0`` will result in undersampling while values greater than ``1.0`` will result in supersampling. A value of ``1.0`` disables scaling."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:385
+msgid ":ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **SCALING_3D_MODE_FSR** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:387
+msgid "Use AMD FidelityFX Super Resolution 1.0 upscaling for the viewport's 3D buffer. The amount of scaling can be set using :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Values less than ``1.0`` will result in the viewport being upscaled using FSR. Values greater than ``1.0`` are not supported and bilinear downsampling will be used instead. A value of ``1.0`` disables scaling."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:393
+msgid ":ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **SCALING_3D_MODE_FSR2** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:395
+msgid "Use AMD FidelityFX Super Resolution 2.2 upscaling for the viewport's 3D buffer. The amount of scaling can be set using :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Values less than ``1.0`` will result in the viewport being upscaled using FSR2. Values greater than ``1.0`` are not supported and bilinear downsampling will be used instead. A value of ``1.0`` will use FSR2 at native resolution as a TAA solution."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:401
+msgid ":ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **SCALING_3D_MODE_METALFX_SPATIAL** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:403
+msgid "Use the `MetalFX spatial upscaler <https://developer.apple.com/documentation/metalfx/mtlfxspatialscaler#overview>`__ for the viewport's 3D buffer."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:405
+msgid "The amount of scaling can be set using :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:407
+msgid "Values less than ``1.0`` will result in the viewport being upscaled using MetalFX. Values greater than ``1.0`` are not supported and bilinear downsampling will be used instead. A value of ``1.0`` disables scaling."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:409
+#: ../../classes/class_viewport.rst:425
+msgid "More information: `MetalFX <https://developer.apple.com/documentation/metalfx>`__."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:411
+#: ../../classes/class_viewport.rst:427
+msgid "\\ **Note:** Only supported when the Metal rendering driver is in use, which limits this scaling mode to macOS and iOS."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:417
+msgid ":ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **SCALING_3D_MODE_METALFX_TEMPORAL** = ``4``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:419
+msgid "Use the `MetalFX temporal upscaler <https://developer.apple.com/documentation/metalfx/mtlfxtemporalscaler#overview>`__ for the viewport's 3D buffer."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:421
+msgid "The amount of scaling can be set using :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. To determine the minimum input scale, use the :ref:`RenderingDevice.limit_get()<class_RenderingDevice_method_limit_get>` method with :ref:`RenderingDevice.LIMIT_METALFX_TEMPORAL_SCALER_MIN_SCALE<class_RenderingDevice_constant_LIMIT_METALFX_TEMPORAL_SCALER_MIN_SCALE>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:423
+msgid "Values less than ``1.0`` will result in the viewport being upscaled using MetalFX. Values greater than ``1.0`` are not supported and bilinear downsampling will be used instead. A value of ``1.0`` will use MetalFX at native resolution as a TAA solution."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:433
+msgid ":ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **SCALING_3D_MODE_NEAREST** = ``5``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:435
+msgid "Use nearest-neighbor filtering for the viewport's 3D buffer. This looks crisper than :ref:`SCALING_3D_MODE_BILINEAR<class_Viewport_constant_SCALING_3D_MODE_BILINEAR>` and has no additional rendering cost. The amount of scaling can be set using :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Values greater than ``1.0`` are not supported and bilinear downsampling will be used instead. A value of ``1.0`` disables scaling."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:437
+msgid "\\ **Note:** When using the **Nearest** scaling mode, to avoid uneven pixel scaling, it's highly recommended to use a value equal to an integer divisor with a dividend of ``1``. For example, it's best to use a scale of ``0.5`` (1/2), ``0.3333`` (1/3), ``0.25`` (1/4), ``0.2`` (1/5), and so on."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:443
+msgid ":ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **SCALING_3D_MODE_MAX** = ``6``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:445
+msgid "Represents the size of the :ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:455
+msgid "enum **MSAA**: :ref:`🔗<enum_Viewport_MSAA>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:461
+msgid ":ref:`MSAA<enum_Viewport_MSAA>` **MSAA_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:463
+msgid "Multisample antialiasing mode disabled. This is the default value, and is also the fastest setting."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:469
+msgid ":ref:`MSAA<enum_Viewport_MSAA>` **MSAA_2X** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:471
+msgid "Use 2× Multisample Antialiasing. This has a moderate performance cost. It helps reduce aliasing noticeably, but 4× MSAA still looks substantially better."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:477
+msgid ":ref:`MSAA<enum_Viewport_MSAA>` **MSAA_4X** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:479
+msgid "Use 4× Multisample Antialiasing. This has a significant performance cost, and is generally a good compromise between performance and quality."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:485
+msgid ":ref:`MSAA<enum_Viewport_MSAA>` **MSAA_8X** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:487
+msgid "Use 8× Multisample Antialiasing. This has a very high performance cost. The difference between 4× and 8× MSAA may not always be visible in real gameplay conditions. Likely unsupported on low-end and older hardware."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:493
+msgid ":ref:`MSAA<enum_Viewport_MSAA>` **MSAA_MAX** = ``4``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:495
+msgid "Represents the size of the :ref:`MSAA<enum_Viewport_MSAA>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:505
+msgid "enum **AnisotropicFiltering**: :ref:`🔗<enum_Viewport_AnisotropicFiltering>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:511
+msgid ":ref:`AnisotropicFiltering<enum_Viewport_AnisotropicFiltering>` **ANISOTROPY_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:513
+msgid "Anisotropic filtering is disabled."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:519
+msgid ":ref:`AnisotropicFiltering<enum_Viewport_AnisotropicFiltering>` **ANISOTROPY_2X** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:521
+msgid "Use 2× anisotropic filtering."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:527
+msgid ":ref:`AnisotropicFiltering<enum_Viewport_AnisotropicFiltering>` **ANISOTROPY_4X** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:529
+msgid "Use 4× anisotropic filtering. This is the default value."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:535
+msgid ":ref:`AnisotropicFiltering<enum_Viewport_AnisotropicFiltering>` **ANISOTROPY_8X** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:537
+msgid "Use 8× anisotropic filtering."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:543
+msgid ":ref:`AnisotropicFiltering<enum_Viewport_AnisotropicFiltering>` **ANISOTROPY_16X** = ``4``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:545
+msgid "Use 16× anisotropic filtering."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:551
+msgid ":ref:`AnisotropicFiltering<enum_Viewport_AnisotropicFiltering>` **ANISOTROPY_MAX** = ``5``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:553
+msgid "Represents the size of the :ref:`AnisotropicFiltering<enum_Viewport_AnisotropicFiltering>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:563
+msgid "enum **ScreenSpaceAA**: :ref:`🔗<enum_Viewport_ScreenSpaceAA>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:569
+msgid ":ref:`ScreenSpaceAA<enum_Viewport_ScreenSpaceAA>` **SCREEN_SPACE_AA_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:571
+msgid "Do not perform any antialiasing in the full screen post-process."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:577
+msgid ":ref:`ScreenSpaceAA<enum_Viewport_ScreenSpaceAA>` **SCREEN_SPACE_AA_FXAA** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:579
+msgid "Use fast approximate antialiasing. FXAA is a popular screen-space antialiasing method, which is fast but will make the image look blurry, especially at lower resolutions. It can still work relatively well at large resolutions such as 1440p and 4K."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:585
+msgid ":ref:`ScreenSpaceAA<enum_Viewport_ScreenSpaceAA>` **SCREEN_SPACE_AA_SMAA** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:587
+msgid "Use subpixel morphological antialiasing. SMAA may produce clearer results than FXAA, but at a slightly higher performance cost."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:593
+msgid ":ref:`ScreenSpaceAA<enum_Viewport_ScreenSpaceAA>` **SCREEN_SPACE_AA_MAX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:595
+msgid "Represents the size of the :ref:`ScreenSpaceAA<enum_Viewport_ScreenSpaceAA>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:605
+msgid "enum **RenderInfo**: :ref:`🔗<enum_Viewport_RenderInfo>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:611
+msgid ":ref:`RenderInfo<enum_Viewport_RenderInfo>` **RENDER_INFO_OBJECTS_IN_FRAME** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:613
+msgid "Amount of objects in frame."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:619
+msgid ":ref:`RenderInfo<enum_Viewport_RenderInfo>` **RENDER_INFO_PRIMITIVES_IN_FRAME** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:621
+msgid "Amount of vertices in frame."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:627
+msgid ":ref:`RenderInfo<enum_Viewport_RenderInfo>` **RENDER_INFO_DRAW_CALLS_IN_FRAME** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:629
+msgid "Amount of draw calls in frame."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:635
+msgid ":ref:`RenderInfo<enum_Viewport_RenderInfo>` **RENDER_INFO_MAX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:637
+msgid "Represents the size of the :ref:`RenderInfo<enum_Viewport_RenderInfo>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:647
+msgid "enum **RenderInfoType**: :ref:`🔗<enum_Viewport_RenderInfoType>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:653
+msgid ":ref:`RenderInfoType<enum_Viewport_RenderInfoType>` **RENDER_INFO_TYPE_VISIBLE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:655
+msgid "Visible render pass (excluding shadows)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:661
+msgid ":ref:`RenderInfoType<enum_Viewport_RenderInfoType>` **RENDER_INFO_TYPE_SHADOW** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:663
+msgid "Shadow render pass. Objects will be rendered several times depending on the number of amounts of lights with shadows and the number of directional shadow splits."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:669
+msgid ":ref:`RenderInfoType<enum_Viewport_RenderInfoType>` **RENDER_INFO_TYPE_CANVAS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:671
+msgid "Canvas item rendering. This includes all 2D rendering."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:677
+msgid ":ref:`RenderInfoType<enum_Viewport_RenderInfoType>` **RENDER_INFO_TYPE_MAX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:679
+msgid "Represents the size of the :ref:`RenderInfoType<enum_Viewport_RenderInfoType>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:689
+msgid "enum **DebugDraw**: :ref:`🔗<enum_Viewport_DebugDraw>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:695
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:697
+msgid "Objects are displayed normally."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:703
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_UNSHADED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:705
+msgid "Objects are displayed without light information."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:711
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_LIGHTING** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:713
+msgid "Objects are displayed without textures and only with lighting information."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:715
+#: ../../classes/class_viewport.rst:725
+#: ../../classes/class_viewport.rst:833
+msgid "\\ **Note:** When using this debug draw mode, custom shaders are ignored since all materials in the scene temporarily use a debug material. This means the result from custom shader functions (such as vertex displacement) won't be visible anymore when using this debug draw mode."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:721
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_OVERDRAW** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:723
+msgid "Objects are displayed semi-transparent with additive blending so you can see where they are drawing over top of one another. A higher overdraw means you are wasting performance on drawing pixels that are being hidden behind others."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:731
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_WIREFRAME** = ``4``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:733
+msgid "Objects are displayed as wireframe models."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:735
+msgid "\\ **Note:** :ref:`RenderingServer.set_debug_generate_wireframes()<class_RenderingServer_method_set_debug_generate_wireframes>` must be called before loading any meshes for wireframes to be visible when using the Compatibility renderer."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:737
+msgid "\\ **Note:** In the Compatibility renderer, backfaces are always visible when using wireframe rendering. In the Forward+ and Mobile renderers, wireframes follow the material's backface culling properties instead."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:743
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_NORMAL_BUFFER** = ``5``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:745
+msgid "Objects are displayed without lighting information and their textures replaced by normal mapping."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:747
+#: ../../classes/class_viewport.rst:757
+#: ../../classes/class_viewport.rst:767
+#: ../../classes/class_viewport.rst:777
+#: ../../classes/class_viewport.rst:813
+#: ../../classes/class_viewport.rst:823
+#: ../../classes/class_viewport.rst:857
+#: ../../classes/class_viewport.rst:871
+#: ../../classes/class_viewport.rst:881
+#: ../../classes/class_viewport.rst:899
+#: ../../classes/class_viewport.rst:909
+#: ../../classes/class_viewport.rst:919
+#: ../../classes/class_viewport.rst:929
+#: ../../classes/class_viewport.rst:949
+#: ../../classes/class_viewport.rst:969
+msgid "\\ **Note:** Only supported when using the Forward+ rendering method."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:753
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_VOXEL_GI_ALBEDO** = ``6``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:755
+msgid "Objects are displayed with only the albedo value from :ref:`VoxelGI<class_VoxelGI>`\\ s. Requires at least one visible :ref:`VoxelGI<class_VoxelGI>` node that has been baked to have a visible effect."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:763
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_VOXEL_GI_LIGHTING** = ``7``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:765
+msgid "Objects are displayed with only the lighting value from :ref:`VoxelGI<class_VoxelGI>`\\ s. Requires at least one visible :ref:`VoxelGI<class_VoxelGI>` node that has been baked to have a visible effect."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:773
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_VOXEL_GI_EMISSION** = ``8``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:775
+msgid "Objects are displayed with only the emission color from :ref:`VoxelGI<class_VoxelGI>`\\ s. Requires at least one visible :ref:`VoxelGI<class_VoxelGI>` node that has been baked to have a visible effect."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:783
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_SHADOW_ATLAS** = ``9``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:785
+msgid "Draws the shadow atlas that stores shadows from :ref:`OmniLight3D<class_OmniLight3D>`\\ s and :ref:`SpotLight3D<class_SpotLight3D>`\\ s in the upper left quadrant of the **Viewport**."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:791
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_DIRECTIONAL_SHADOW_ATLAS** = ``10``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:793
+msgid "Draws the shadow atlas that stores shadows from :ref:`DirectionalLight3D<class_DirectionalLight3D>`\\ s in the upper left quadrant of the **Viewport**."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:799
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_SCENE_LUMINANCE** = ``11``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:801
+msgid "Draws the scene luminance buffer (if available) in the upper left quadrant of the **Viewport**."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:803
+#: ../../classes/class_viewport.rst:835
+#: ../../classes/class_viewport.rst:845
+#: ../../classes/class_viewport.rst:939
+#: ../../classes/class_viewport.rst:959
+msgid "\\ **Note:** Only supported when using the Forward+ or Mobile rendering methods."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:809
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_SSAO** = ``12``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:811
+msgid "Draws the screen-space ambient occlusion texture instead of the scene so that you can clearly see how it is affecting objects. In order for this display mode to work, you must have :ref:`Environment.ssao_enabled<class_Environment_property_ssao_enabled>` set in your :ref:`WorldEnvironment<class_WorldEnvironment>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:819
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_SSIL** = ``13``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:821
+msgid "Draws the screen-space indirect lighting texture instead of the scene so that you can clearly see how it is affecting objects. In order for this display mode to work, you must have :ref:`Environment.ssil_enabled<class_Environment_property_ssil_enabled>` set in your :ref:`WorldEnvironment<class_WorldEnvironment>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:829
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_PSSM_SPLITS** = ``14``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:831
+msgid "Colors each PSSM split for the :ref:`DirectionalLight3D<class_DirectionalLight3D>`\\ s in the scene a different color so you can see where the splits are. In order (from closest to furthest from the camera), they are colored red, green, blue, and yellow."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:841
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_DECAL_ATLAS** = ``15``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:843
+msgid "Draws the decal atlas used by :ref:`Decal<class_Decal>`\\ s and light projector textures in the upper left quadrant of the **Viewport**."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:851
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_SDFGI** = ``16``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:853
+msgid "Draws the cascades used to render signed distance field global illumination (SDFGI)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:855
+#: ../../classes/class_viewport.rst:869
+msgid "Does nothing if the current environment's :ref:`Environment.sdfgi_enabled<class_Environment_property_sdfgi_enabled>` is ``false``."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:863
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_SDFGI_PROBES** = ``17``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:865
+msgid "Draws the probes used for signed distance field global illumination (SDFGI)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:867
+msgid "When in the editor, left-clicking a probe will display additional bright dots that show its occlusion information. A white dot means the light is not occluded at all at the dot's position, while a red dot means the light is fully occluded. Intermediate values are possible."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:877
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_GI_BUFFER** = ``18``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:879
+msgid "Draws the buffer used for global illumination from :ref:`VoxelGI<class_VoxelGI>` or SDFGI. Requires :ref:`VoxelGI<class_VoxelGI>` (at least one visible baked VoxelGI node) or SDFGI (:ref:`Environment.sdfgi_enabled<class_Environment_property_sdfgi_enabled>`) to be enabled to have a visible effect."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:887
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_DISABLE_LOD** = ``19``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:889
+msgid "Draws all of the objects at their highest polycount regardless of their distance from the camera. No low level of detail (LOD) is applied."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:895
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_CLUSTER_OMNI_LIGHTS** = ``20``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:897
+msgid "Draws the cluster used by :ref:`OmniLight3D<class_OmniLight3D>` nodes to optimize light rendering."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:905
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_CLUSTER_SPOT_LIGHTS** = ``21``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:907
+msgid "Draws the cluster used by :ref:`SpotLight3D<class_SpotLight3D>` nodes to optimize light rendering."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:915
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_CLUSTER_DECALS** = ``22``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:917
+msgid "Draws the cluster used by :ref:`Decal<class_Decal>` nodes to optimize decal rendering."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:925
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_CLUSTER_REFLECTION_PROBES** = ``23``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:927
+msgid "Draws the cluster used by :ref:`ReflectionProbe<class_ReflectionProbe>` nodes to optimize reflection probes."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:935
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_OCCLUDERS** = ``24``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:937
+msgid "Draws the buffer used for occlusion culling."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:945
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_MOTION_VECTORS** = ``25``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:947
+msgid "Draws vector lines over the viewport to indicate the movement of pixels between frames."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:955
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_INTERNAL_BUFFER** = ``26``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:957
+msgid "Draws the internal resolution buffer of the scene in linear colorspace before tonemapping or post-processing is applied."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:965
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_CLUSTER_AREA_LIGHTS** = ``27``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:967
+msgid "Draws the cluster used by :ref:`AreaLight3D<class_AreaLight3D>` nodes to optimize light rendering."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:975
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **DEBUG_DRAW_AREA_LIGHT_ATLAS** = ``28``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:977
+msgid "Draws the atlas used by :ref:`AreaLight3D<class_AreaLight3D>` nodes in the upper left quadrant of the **Viewport**."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:979
+msgid "\\ **Note:** Only supported when using the Forward+ or Mobile rendering method."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:989
+msgid "enum **DefaultCanvasItemTextureFilter**: :ref:`🔗<enum_Viewport_DefaultCanvasItemTextureFilter>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:995
+msgid ":ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>` **DEFAULT_CANVAS_ITEM_TEXTURE_FILTER_NEAREST** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:997
+msgid "The texture filter reads from the nearest pixel only. This makes the texture look pixelated from up close, and grainy from a distance (due to mipmaps not being sampled)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1003
+msgid ":ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>` **DEFAULT_CANVAS_ITEM_TEXTURE_FILTER_LINEAR** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1005
+msgid "The texture filter blends between the nearest 4 pixels. This makes the texture look smooth from up close, and grainy from a distance (due to mipmaps not being sampled)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1011
+msgid ":ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>` **DEFAULT_CANVAS_ITEM_TEXTURE_FILTER_LINEAR_WITH_MIPMAPS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1013
+msgid "The texture filter blends between the nearest 4 pixels and between the nearest 2 mipmaps (or uses the nearest mipmap if :ref:`ProjectSettings.rendering/textures/default_filters/use_nearest_mipmap_filter<class_ProjectSettings_property_rendering/textures/default_filters/use_nearest_mipmap_filter>` is ``true``). This makes the texture look smooth from up close, and smooth from a distance."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1015
+#: ../../classes/class_viewport.rst:1025
+msgid "Use this for non-pixel art textures that may be viewed at a low scale (e.g. due to :ref:`Camera2D<class_Camera2D>` zoom or sprite scaling), as mipmaps are important to smooth out pixels that are smaller than on-screen pixels."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1021
+msgid ":ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>` **DEFAULT_CANVAS_ITEM_TEXTURE_FILTER_NEAREST_WITH_MIPMAPS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1023
+msgid "The texture filter reads from the nearest pixel and blends between the nearest 2 mipmaps (or uses the nearest mipmap if :ref:`ProjectSettings.rendering/textures/default_filters/use_nearest_mipmap_filter<class_ProjectSettings_property_rendering/textures/default_filters/use_nearest_mipmap_filter>` is ``true``). This makes the texture look pixelated from up close, and smooth from a distance."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1031
+msgid ":ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>` **DEFAULT_CANVAS_ITEM_TEXTURE_FILTER_PARENT_NODE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1033
+msgid "The **Viewport** will inherit the filter from its parent :ref:`CanvasItem<class_CanvasItem>` or **Viewport**."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1039
+msgid ":ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>` **DEFAULT_CANVAS_ITEM_TEXTURE_FILTER_MAX** = ``5``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1041
+msgid "Represents the size of the :ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1051
+msgid "enum **DefaultCanvasItemTextureRepeat**: :ref:`🔗<enum_Viewport_DefaultCanvasItemTextureRepeat>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1057
+msgid ":ref:`DefaultCanvasItemTextureRepeat<enum_Viewport_DefaultCanvasItemTextureRepeat>` **DEFAULT_CANVAS_ITEM_TEXTURE_REPEAT_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1059
+msgid "Disables textures repeating. Instead, when reading UVs outside the 0-1 range, the value will be clamped to the edge of the texture, resulting in a stretched out look at the borders of the texture."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1065
+msgid ":ref:`DefaultCanvasItemTextureRepeat<enum_Viewport_DefaultCanvasItemTextureRepeat>` **DEFAULT_CANVAS_ITEM_TEXTURE_REPEAT_ENABLED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1067
+msgid "Enables the texture to repeat when UV coordinates are outside the 0-1 range. If using one of the linear filtering modes, this can result in artifacts at the edges of a texture when the sampler filters across the edges of the texture."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1073
+msgid ":ref:`DefaultCanvasItemTextureRepeat<enum_Viewport_DefaultCanvasItemTextureRepeat>` **DEFAULT_CANVAS_ITEM_TEXTURE_REPEAT_MIRROR** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1075
+msgid "Flip the texture when repeating so that the edge lines up instead of abruptly changing."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1081
+msgid ":ref:`DefaultCanvasItemTextureRepeat<enum_Viewport_DefaultCanvasItemTextureRepeat>` **DEFAULT_CANVAS_ITEM_TEXTURE_REPEAT_PARENT_NODE** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1083
+msgid "The **Viewport** will inherit the repeat mode from its parent :ref:`CanvasItem<class_CanvasItem>` or **Viewport**."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1089
+msgid ":ref:`DefaultCanvasItemTextureRepeat<enum_Viewport_DefaultCanvasItemTextureRepeat>` **DEFAULT_CANVAS_ITEM_TEXTURE_REPEAT_MAX** = ``4``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1091
+msgid "Represents the size of the :ref:`DefaultCanvasItemTextureRepeat<enum_Viewport_DefaultCanvasItemTextureRepeat>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1101
+msgid "enum **SDFOversize**: :ref:`🔗<enum_Viewport_SDFOversize>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1107
+msgid ":ref:`SDFOversize<enum_Viewport_SDFOversize>` **SDF_OVERSIZE_100_PERCENT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1109
+msgid "The signed distance field only covers the viewport's own rectangle."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1115
+msgid ":ref:`SDFOversize<enum_Viewport_SDFOversize>` **SDF_OVERSIZE_120_PERCENT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1117
+msgid "The signed distance field is expanded to cover 20% of the viewport's size around the borders."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1123
+msgid ":ref:`SDFOversize<enum_Viewport_SDFOversize>` **SDF_OVERSIZE_150_PERCENT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1125
+msgid "The signed distance field is expanded to cover 50% of the viewport's size around the borders."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1131
+msgid ":ref:`SDFOversize<enum_Viewport_SDFOversize>` **SDF_OVERSIZE_200_PERCENT** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1133
+msgid "The signed distance field is expanded to cover 100% (double) of the viewport's size around the borders."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1139
+msgid ":ref:`SDFOversize<enum_Viewport_SDFOversize>` **SDF_OVERSIZE_MAX** = ``4``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1141
+msgid "Represents the size of the :ref:`SDFOversize<enum_Viewport_SDFOversize>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1151
+msgid "enum **SDFScale**: :ref:`🔗<enum_Viewport_SDFScale>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1157
+msgid ":ref:`SDFScale<enum_Viewport_SDFScale>` **SDF_SCALE_100_PERCENT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1159
+msgid "The signed distance field is rendered at full resolution."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1165
+msgid ":ref:`SDFScale<enum_Viewport_SDFScale>` **SDF_SCALE_50_PERCENT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1167
+msgid "The signed distance field is rendered at half the resolution of this viewport."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1173
+msgid ":ref:`SDFScale<enum_Viewport_SDFScale>` **SDF_SCALE_25_PERCENT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1175
+msgid "The signed distance field is rendered at a quarter the resolution of this viewport."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1181
+msgid ":ref:`SDFScale<enum_Viewport_SDFScale>` **SDF_SCALE_MAX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1183
+msgid "Represents the size of the :ref:`SDFScale<enum_Viewport_SDFScale>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1193
+msgid "enum **VRSMode**: :ref:`🔗<enum_Viewport_VRSMode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1199
+msgid ":ref:`VRSMode<enum_Viewport_VRSMode>` **VRS_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1201
+msgid "Variable Rate Shading is disabled."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1207
+msgid ":ref:`VRSMode<enum_Viewport_VRSMode>` **VRS_TEXTURE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1209
+msgid "Variable Rate Shading uses a texture. Note, for stereoscopic use a texture atlas with a texture for each view."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1215
+msgid ":ref:`VRSMode<enum_Viewport_VRSMode>` **VRS_XR** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1217
+msgid "Variable Rate Shading's texture is supplied by the primary :ref:`XRInterface<class_XRInterface>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1223
+msgid ":ref:`VRSMode<enum_Viewport_VRSMode>` **VRS_MAX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1225
+msgid "Represents the size of the :ref:`VRSMode<enum_Viewport_VRSMode>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1235
+msgid "enum **VRSUpdateMode**: :ref:`🔗<enum_Viewport_VRSUpdateMode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1241
+msgid ":ref:`VRSUpdateMode<enum_Viewport_VRSUpdateMode>` **VRS_UPDATE_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1243
+msgid "The input texture for variable rate shading will not be processed."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1249
+msgid ":ref:`VRSUpdateMode<enum_Viewport_VRSUpdateMode>` **VRS_UPDATE_ONCE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1251
+msgid "The input texture for variable rate shading will be processed once."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1257
+msgid ":ref:`VRSUpdateMode<enum_Viewport_VRSUpdateMode>` **VRS_UPDATE_ALWAYS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1259
+msgid "The input texture for variable rate shading will be processed each frame."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1265
+msgid ":ref:`VRSUpdateMode<enum_Viewport_VRSUpdateMode>` **VRS_UPDATE_MAX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1267
+msgid "Represents the size of the :ref:`VRSUpdateMode<enum_Viewport_VRSUpdateMode>` enum."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1276
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1282
+msgid ":ref:`AnisotropicFiltering<enum_Viewport_AnisotropicFiltering>` **anisotropic_filtering_level** = ``2`` :ref:`🔗<class_Viewport_property_anisotropic_filtering_level>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1286
+msgid "|void| **set_anisotropic_filtering_level**\\ (\\ value\\: :ref:`AnisotropicFiltering<enum_Viewport_AnisotropicFiltering>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1287
+msgid ":ref:`AnisotropicFiltering<enum_Viewport_AnisotropicFiltering>` **get_anisotropic_filtering_level**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1289
+msgid "Sets the maximum number of samples to take when using anisotropic filtering on textures (as a power of two). A higher sample count will result in sharper textures at oblique angles, but is more expensive to compute. A value of ``0`` forcibly disables anisotropic filtering, even on materials where it is enabled."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1291
+msgid "The anisotropic filtering level also affects decals and light projectors if they are configured to use anisotropic filtering. See :ref:`ProjectSettings.rendering/textures/decals/filter<class_ProjectSettings_property_rendering/textures/decals/filter>` and :ref:`ProjectSettings.rendering/textures/light_projectors/filter<class_ProjectSettings_property_rendering/textures/light_projectors/filter>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1293
+msgid "\\ **Note:** In 3D, for this setting to have an effect, set :ref:`BaseMaterial3D.texture_filter<class_BaseMaterial3D_property_texture_filter>` to :ref:`BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC<class_BaseMaterial3D_constant_TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC>` or :ref:`BaseMaterial3D.TEXTURE_FILTER_NEAREST_WITH_MIPMAPS_ANISOTROPIC<class_BaseMaterial3D_constant_TEXTURE_FILTER_NEAREST_WITH_MIPMAPS_ANISOTROPIC>` on materials."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1295
+msgid "\\ **Note:** In 2D, for this setting to have an effect, set :ref:`CanvasItem.texture_filter<class_CanvasItem_property_texture_filter>` to :ref:`CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC<class_CanvasItem_constant_TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC>` or :ref:`CanvasItem.TEXTURE_FILTER_NEAREST_WITH_MIPMAPS_ANISOTROPIC<class_CanvasItem_constant_TEXTURE_FILTER_NEAREST_WITH_MIPMAPS_ANISOTROPIC>` on the :ref:`CanvasItem<class_CanvasItem>` node displaying the texture (or in :ref:`CanvasTexture<class_CanvasTexture>`). However, anisotropic filtering is rarely useful in 2D, so only enable it for textures in 2D if it makes a meaningful visual difference."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1305
+msgid ":ref:`bool<class_bool>` **audio_listener_enable_2d** = ``false`` :ref:`🔗<class_Viewport_property_audio_listener_enable_2d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1309
+msgid "|void| **set_as_audio_listener_2d**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1310
+msgid ":ref:`bool<class_bool>` **is_audio_listener_2d**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1312
+msgid "If ``true``, the viewport will process 2D audio streams."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1322
+msgid ":ref:`bool<class_bool>` **audio_listener_enable_3d** = ``false`` :ref:`🔗<class_Viewport_property_audio_listener_enable_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1326
+msgid "|void| **set_as_audio_listener_3d**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1327
+msgid ":ref:`bool<class_bool>` **is_audio_listener_3d**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1329
+msgid "If ``true``, the viewport will process 3D audio streams."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1339
+msgid ":ref:`int<class_int>` **canvas_cull_mask** = ``4294967295`` :ref:`🔗<class_Viewport_property_canvas_cull_mask>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1343
+msgid "|void| **set_canvas_cull_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1344
+msgid ":ref:`int<class_int>` **get_canvas_cull_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1346
+msgid "The rendering layers in which this **Viewport** renders :ref:`CanvasItem<class_CanvasItem>` nodes."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1348
+msgid "\\ **Note:** A :ref:`CanvasItem<class_CanvasItem>` does not inherit its parents' visibility layers. See :ref:`CanvasItem.visibility_layer<class_CanvasItem_property_visibility_layer>`'s description for details."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1358
+msgid ":ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>` **canvas_item_default_texture_filter** = ``1`` :ref:`🔗<class_Viewport_property_canvas_item_default_texture_filter>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1362
+msgid "|void| **set_default_canvas_item_texture_filter**\\ (\\ value\\: :ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1363
+msgid ":ref:`DefaultCanvasItemTextureFilter<enum_Viewport_DefaultCanvasItemTextureFilter>` **get_default_canvas_item_texture_filter**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1365
+msgid "The default filter mode used by :ref:`CanvasItem<class_CanvasItem>` nodes in this viewport."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1375
+msgid ":ref:`DefaultCanvasItemTextureRepeat<enum_Viewport_DefaultCanvasItemTextureRepeat>` **canvas_item_default_texture_repeat** = ``0`` :ref:`🔗<class_Viewport_property_canvas_item_default_texture_repeat>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1379
+msgid "|void| **set_default_canvas_item_texture_repeat**\\ (\\ value\\: :ref:`DefaultCanvasItemTextureRepeat<enum_Viewport_DefaultCanvasItemTextureRepeat>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1380
+msgid ":ref:`DefaultCanvasItemTextureRepeat<enum_Viewport_DefaultCanvasItemTextureRepeat>` **get_default_canvas_item_texture_repeat**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1382
+msgid "The default repeat mode used by :ref:`CanvasItem<class_CanvasItem>` nodes in this viewport."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1392
+msgid ":ref:`Transform2D<class_Transform2D>` **canvas_transform** :ref:`🔗<class_Viewport_property_canvas_transform>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1396
+msgid "|void| **set_canvas_transform**\\ (\\ value\\: :ref:`Transform2D<class_Transform2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1397
+msgid ":ref:`Transform2D<class_Transform2D>` **get_canvas_transform**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1399
+msgid "The canvas transform of the viewport, useful for changing the on-screen positions of all child :ref:`CanvasItem<class_CanvasItem>`\\ s. This is relative to the global canvas transform of the viewport."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1409
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **debug_draw** = ``0`` :ref:`🔗<class_Viewport_property_debug_draw>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1413
+msgid "|void| **set_debug_draw**\\ (\\ value\\: :ref:`DebugDraw<enum_Viewport_DebugDraw>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1414
+msgid ":ref:`DebugDraw<enum_Viewport_DebugDraw>` **get_debug_draw**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1416
+msgid "The overlay mode for test rendered geometry in debug purposes."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1426
+msgid ":ref:`bool<class_bool>` **disable_3d** = ``false`` :ref:`🔗<class_Viewport_property_disable_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1430
+msgid "|void| **set_disable_3d**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1431
+msgid ":ref:`bool<class_bool>` **is_3d_disabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1433
+msgid "Disable 3D rendering (but keep 2D rendering)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1443
+msgid ":ref:`float<class_float>` **fsr_sharpness** = ``0.2`` :ref:`🔗<class_Viewport_property_fsr_sharpness>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1447
+msgid "|void| **set_fsr_sharpness**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1448
+msgid ":ref:`float<class_float>` **get_fsr_sharpness**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1450
+msgid "Determines how sharp the upscaled image will be when using the FSR upscaling mode. Sharpness halves with every whole number. Values go from 0.0 (sharpest) to 2.0. Values above 2.0 won't make a visible difference."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1452
+msgid "To control this property on the root viewport, set the :ref:`ProjectSettings.rendering/scaling_3d/fsr_sharpness<class_ProjectSettings_property_rendering/scaling_3d/fsr_sharpness>` project setting."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1462
+msgid ":ref:`Transform2D<class_Transform2D>` **global_canvas_transform** :ref:`🔗<class_Viewport_property_global_canvas_transform>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1466
+msgid "|void| **set_global_canvas_transform**\\ (\\ value\\: :ref:`Transform2D<class_Transform2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1467
+msgid ":ref:`Transform2D<class_Transform2D>` **get_global_canvas_transform**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1469
+msgid "The global canvas transform of the viewport. The canvas transform is relative to this."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1479
+msgid ":ref:`bool<class_bool>` **gui_disable_input** = ``false`` :ref:`🔗<class_Viewport_property_gui_disable_input>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1483
+msgid "|void| **set_disable_input**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1484
+msgid ":ref:`bool<class_bool>` **is_input_disabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1486
+msgid "If ``true``, the viewport will not receive input events."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1496
+msgid ":ref:`int<class_int>` **gui_drag_threshold** = ``10`` :ref:`🔗<class_Viewport_property_gui_drag_threshold>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1500
+msgid "|void| **set_drag_threshold**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1501
+msgid ":ref:`int<class_int>` **get_drag_threshold**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1503
+msgid "The minimum distance the mouse cursor must move while pressed before a drag operation begins."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1513
+msgid ":ref:`bool<class_bool>` **gui_embed_subwindows** = ``false`` :ref:`🔗<class_Viewport_property_gui_embed_subwindows>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1517
+msgid "|void| **set_embedding_subwindows**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1518
+msgid ":ref:`bool<class_bool>` **is_embedding_subwindows**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1520
+msgid "If ``true``, sub-windows (popups and dialogs) will be embedded inside application window as control-like nodes. If ``false``, they will appear as separate windows handled by the operating system."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1530
+msgid ":ref:`bool<class_bool>` **gui_snap_controls_to_pixels** = ``true`` :ref:`🔗<class_Viewport_property_gui_snap_controls_to_pixels>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1534
+msgid "|void| **set_snap_controls_to_pixels**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1535
+msgid ":ref:`bool<class_bool>` **is_snap_controls_to_pixels_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1537
+msgid "If ``true``, the GUI controls on the viewport will lay pixel perfectly."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1547
+msgid ":ref:`bool<class_bool>` **handle_input_locally** = ``true`` :ref:`🔗<class_Viewport_property_handle_input_locally>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1551
+msgid "|void| **set_handle_input_locally**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1552
+msgid ":ref:`bool<class_bool>` **is_handling_input_locally**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1554
+msgid "If ``true``, this viewport will mark incoming input events as handled by itself. If ``false``, this is instead done by the first parent viewport that is set to handle input locally."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1556
+msgid "A :ref:`SubViewportContainer<class_SubViewportContainer>` will automatically set this property to ``false`` for the **Viewport** contained inside of it."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1558
+msgid "See also :ref:`set_input_as_handled()<class_Viewport_method_set_input_as_handled>` and :ref:`is_input_handled()<class_Viewport_method_is_input_handled>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1568
+msgid ":ref:`float<class_float>` **mesh_lod_threshold** = ``1.0`` :ref:`🔗<class_Viewport_property_mesh_lod_threshold>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1572
+msgid "|void| **set_mesh_lod_threshold**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1573
+msgid ":ref:`float<class_float>` **get_mesh_lod_threshold**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1575
+msgid "The automatic LOD bias to use for meshes rendered within the **Viewport** (this is analogous to :ref:`ReflectionProbe.mesh_lod_threshold<class_ReflectionProbe_property_mesh_lod_threshold>`). Higher values will use less detailed versions of meshes that have LOD variations generated. If set to ``0.0``, automatic LOD is disabled. Increase :ref:`mesh_lod_threshold<class_Viewport_property_mesh_lod_threshold>` to improve performance at the cost of geometry detail."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1577
+msgid "To control this property on the root viewport, set the :ref:`ProjectSettings.rendering/mesh_lod/lod_change/threshold_pixels<class_ProjectSettings_property_rendering/mesh_lod/lod_change/threshold_pixels>` project setting."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1579
+msgid "\\ **Note:** Depending on the mesh's attributes (vertex colors, blend shapes, ...), a mesh may have fewer levels of LOD generated to avoid visible distortion of the mesh once it is affected by vertex colors or blend shapes. Meshes with a very low vertex count will also not have any LODs generated, which means this setting will not affect them at all. In general, this setting makes the largest impact on static meshes with a high vertex count."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1581
+msgid "\\ **Note:** :ref:`mesh_lod_threshold<class_Viewport_property_mesh_lod_threshold>` does not affect :ref:`GeometryInstance3D<class_GeometryInstance3D>` visibility ranges (also known as \"manual\" LOD or hierarchical LOD)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1591
+msgid ":ref:`MSAA<enum_Viewport_MSAA>` **msaa_2d** = ``0`` :ref:`🔗<class_Viewport_property_msaa_2d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1595
+msgid "|void| **set_msaa_2d**\\ (\\ value\\: :ref:`MSAA<enum_Viewport_MSAA>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1596
+msgid ":ref:`MSAA<enum_Viewport_MSAA>` **get_msaa_2d**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1598
+msgid "The multisample antialiasing mode for 2D/Canvas rendering. A higher number results in smoother edges at the cost of significantly worse performance. A value of :ref:`MSAA_2X<class_Viewport_constant_MSAA_2X>` or :ref:`MSAA_4X<class_Viewport_constant_MSAA_4X>` is best unless targeting very high-end systems. This has no effect on shader-induced aliasing or texture aliasing."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1600
+msgid "See also :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_2d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_2d>` and :ref:`RenderingServer.viewport_set_msaa_2d()<class_RenderingServer_method_viewport_set_msaa_2d>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1610
+msgid ":ref:`MSAA<enum_Viewport_MSAA>` **msaa_3d** = ``0`` :ref:`🔗<class_Viewport_property_msaa_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1614
+msgid "|void| **set_msaa_3d**\\ (\\ value\\: :ref:`MSAA<enum_Viewport_MSAA>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1615
+msgid ":ref:`MSAA<enum_Viewport_MSAA>` **get_msaa_3d**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1617
+msgid "The multisample antialiasing mode for 3D rendering. A higher number results in smoother edges at the cost of significantly worse performance. A value of :ref:`MSAA_2X<class_Viewport_constant_MSAA_2X>` or :ref:`MSAA_4X<class_Viewport_constant_MSAA_4X>` is best unless targeting very high-end systems. See also bilinear scaling 3D :ref:`scaling_3d_mode<class_Viewport_property_scaling_3d_mode>` for supersampling, which provides higher quality but is much more expensive. This has no effect on shader-induced aliasing or texture aliasing."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1619
+msgid "See also :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_3d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_3d>` and :ref:`RenderingServer.viewport_set_msaa_3d()<class_RenderingServer_method_viewport_set_msaa_3d>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1629
+msgid ":ref:`bool<class_bool>` **oversampling** = ``true`` :ref:`🔗<class_Viewport_property_oversampling>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1633
+msgid "|void| **set_use_oversampling**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1634
+msgid ":ref:`bool<class_bool>` **is_using_oversampling**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1636
+msgid "If ``true`` and one of the following conditions are true: :ref:`SubViewport.size_2d_override_stretch<class_SubViewport_property_size_2d_override_stretch>` and :ref:`SubViewport.size_2d_override<class_SubViewport_property_size_2d_override>` are set, :ref:`Window.content_scale_factor<class_Window_property_content_scale_factor>` is set and scaling is enabled, :ref:`oversampling_override<class_Viewport_property_oversampling_override>` is set, font and :ref:`DPITexture<class_DPITexture>` oversampling are enabled."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1646
+msgid ":ref:`float<class_float>` **oversampling_override** = ``0.0`` :ref:`🔗<class_Viewport_property_oversampling_override>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1650
+msgid "|void| **set_oversampling_override**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1651
+msgid ":ref:`float<class_float>` **get_oversampling_override**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1653
+msgid "If greater than zero, this value is used as the font oversampling factor, otherwise oversampling is equal to viewport scale."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1663
+msgid ":ref:`bool<class_bool>` **own_world_3d** = ``false`` :ref:`🔗<class_Viewport_property_own_world_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1667
+msgid "|void| **set_use_own_world_3d**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1668
+msgid ":ref:`bool<class_bool>` **is_using_own_world_3d**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1670
+msgid "If ``true``, the viewport will use a unique copy of the :ref:`World3D<class_World3D>` defined in :ref:`world_3d<class_Viewport_property_world_3d>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1680
+msgid ":ref:`bool<class_bool>` **physics_object_picking** = ``false`` :ref:`🔗<class_Viewport_property_physics_object_picking>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1684
+msgid "|void| **set_physics_object_picking**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1685
+msgid ":ref:`bool<class_bool>` **get_physics_object_picking**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1687
+msgid "If ``true``, the objects rendered by viewport become subjects of mouse picking process."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1689
+msgid "\\ **Note:** The number of simultaneously pickable objects is limited to 64 and they are selected in a non-deterministic order, which can be different in each picking process."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1699
+msgid ":ref:`bool<class_bool>` **physics_object_picking_first_only** = ``false`` :ref:`🔗<class_Viewport_property_physics_object_picking_first_only>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1703
+msgid "|void| **set_physics_object_picking_first_only**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1704
+msgid ":ref:`bool<class_bool>` **get_physics_object_picking_first_only**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1706
+msgid "If ``true``, the input_event signal will only be sent to one physics object in the mouse picking process. If you want to get the top object only, you must also enable :ref:`physics_object_picking_sort<class_Viewport_property_physics_object_picking_sort>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1708
+msgid "If ``false``, an input_event signal will be sent to all physics objects in the mouse picking process."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1710
+msgid "This applies to 2D CanvasItem object picking only."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1720
+msgid ":ref:`bool<class_bool>` **physics_object_picking_sort** = ``false`` :ref:`🔗<class_Viewport_property_physics_object_picking_sort>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1724
+msgid "|void| **set_physics_object_picking_sort**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1725
+msgid ":ref:`bool<class_bool>` **get_physics_object_picking_sort**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1727
+msgid "If ``true``, objects receive mouse picking events sorted primarily by their :ref:`CanvasItem.z_index<class_CanvasItem_property_z_index>` and secondarily by their position in the scene tree. If ``false``, the order is undetermined."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1729
+msgid "\\ **Note:** This setting is disabled by default because of its potential expensive computational cost."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1731
+msgid "\\ **Note:** Sorting happens after selecting the pickable objects. Because of the limitation of 64 simultaneously pickable objects, it is not guaranteed that the object with the highest :ref:`CanvasItem.z_index<class_CanvasItem_property_z_index>` receives the picking event."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1741
+msgid ":ref:`bool<class_bool>` **positional_shadow_atlas_16_bits** = ``true`` :ref:`🔗<class_Viewport_property_positional_shadow_atlas_16_bits>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1745
+msgid "|void| **set_positional_shadow_atlas_16_bits**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1746
+msgid ":ref:`bool<class_bool>` **get_positional_shadow_atlas_16_bits**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1748
+msgid "Use 16 bits for the omni/spot shadow depth map. Enabling this results in shadows having less precision and may result in shadow acne, but can lead to performance improvements on some devices."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1758
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **positional_shadow_atlas_quad_0** = ``2`` :ref:`🔗<class_Viewport_property_positional_shadow_atlas_quad_0>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1762
+#: ../../classes/class_viewport.rst:1779
+#: ../../classes/class_viewport.rst:1796
+#: ../../classes/class_viewport.rst:1813
+msgid "|void| **set_positional_shadow_atlas_quadrant_subdiv**\\ (\\ quadrant\\: :ref:`int<class_int>`, subdiv\\: :ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1763
+#: ../../classes/class_viewport.rst:1780
+#: ../../classes/class_viewport.rst:1797
+#: ../../classes/class_viewport.rst:1814
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **get_positional_shadow_atlas_quadrant_subdiv**\\ (\\ quadrant\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1765
+msgid "The subdivision amount of the first quadrant on the shadow atlas."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1775
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **positional_shadow_atlas_quad_1** = ``2`` :ref:`🔗<class_Viewport_property_positional_shadow_atlas_quad_1>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1782
+msgid "The subdivision amount of the second quadrant on the shadow atlas."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1792
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **positional_shadow_atlas_quad_2** = ``3`` :ref:`🔗<class_Viewport_property_positional_shadow_atlas_quad_2>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1799
+msgid "The subdivision amount of the third quadrant on the shadow atlas."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1809
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **positional_shadow_atlas_quad_3** = ``4`` :ref:`🔗<class_Viewport_property_positional_shadow_atlas_quad_3>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1816
+msgid "The subdivision amount of the fourth quadrant on the shadow atlas."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1826
+msgid ":ref:`int<class_int>` **positional_shadow_atlas_size** = ``2048`` :ref:`🔗<class_Viewport_property_positional_shadow_atlas_size>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1830
+msgid "|void| **set_positional_shadow_atlas_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1831
+msgid ":ref:`int<class_int>` **get_positional_shadow_atlas_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1833
+msgid "The shadow atlas' resolution (used for omni and spot lights). The value is rounded up to the nearest power of 2."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1835
+msgid "\\ **Note:** If this is set to ``0``, no positional shadows will be visible at all. This can improve performance significantly on low-end systems by reducing both the CPU and GPU load (as fewer draw calls are needed to draw the scene without shadows)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1845
+msgid ":ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **scaling_3d_mode** = ``0`` :ref:`🔗<class_Viewport_property_scaling_3d_mode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1849
+msgid "|void| **set_scaling_3d_mode**\\ (\\ value\\: :ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1850
+msgid ":ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **get_scaling_3d_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1852
+msgid "Sets scaling 3D mode. Bilinear scaling renders at different resolution to either undersample or supersample the viewport. FidelityFX Super Resolution 1.0, abbreviated to FSR, is an upscaling technology that produces high quality images at fast framerates by using a spatially aware upscaling algorithm. FSR is slightly more expensive than bilinear, but it produces significantly higher image quality. FSR should be used where possible."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1854
+msgid "To control this property on the root viewport, set the :ref:`ProjectSettings.rendering/scaling_3d/mode<class_ProjectSettings_property_rendering/scaling_3d/mode>` project setting."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1864
+msgid ":ref:`float<class_float>` **scaling_3d_scale** = ``1.0`` :ref:`🔗<class_Viewport_property_scaling_3d_scale>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1868
+msgid "|void| **set_scaling_3d_scale**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1869
+msgid ":ref:`float<class_float>` **get_scaling_3d_scale**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1871
+msgid "Scales the 3D render buffer based on the viewport size uses an image filter specified in :ref:`ProjectSettings.rendering/scaling_3d/mode<class_ProjectSettings_property_rendering/scaling_3d/mode>` to scale the output image to the full viewport size. Values lower than ``1.0`` can be used to speed up 3D rendering at the cost of quality (undersampling). Values greater than ``1.0`` are only valid for bilinear mode and can be used to improve 3D rendering quality at a high performance cost (supersampling). See also :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_3d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_3d>` for multi-sample antialiasing, which is significantly cheaper but only smooths the edges of polygons."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1873
+msgid "When using FSR upscaling, AMD recommends exposing the following values as preset options to users \"Ultra Quality: 0.77\", \"Quality: 0.67\", \"Balanced: 0.59\", \"Performance: 0.5\" instead of exposing the entire scale."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1875
+msgid "To control this property on the root viewport, set the :ref:`ProjectSettings.rendering/scaling_3d/scale<class_ProjectSettings_property_rendering/scaling_3d/scale>` project setting."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1885
+msgid ":ref:`ScreenSpaceAA<enum_Viewport_ScreenSpaceAA>` **screen_space_aa** = ``0`` :ref:`🔗<class_Viewport_property_screen_space_aa>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1889
+msgid "|void| **set_screen_space_aa**\\ (\\ value\\: :ref:`ScreenSpaceAA<enum_Viewport_ScreenSpaceAA>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1890
+msgid ":ref:`ScreenSpaceAA<enum_Viewport_ScreenSpaceAA>` **get_screen_space_aa**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1892
+msgid "Sets the screen-space antialiasing method used. Screen-space antialiasing works by selectively blurring edges in a post-process shader. It differs from MSAA which takes multiple coverage samples while rendering objects. Screen-space AA methods are typically faster than MSAA and will smooth out specular aliasing, but tend to make scenes appear blurry."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1894
+msgid "See also :ref:`ProjectSettings.rendering/anti_aliasing/quality/screen_space_aa<class_ProjectSettings_property_rendering/anti_aliasing/quality/screen_space_aa>` and :ref:`RenderingServer.viewport_set_screen_space_aa()<class_RenderingServer_method_viewport_set_screen_space_aa>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1904
+msgid ":ref:`SDFOversize<enum_Viewport_SDFOversize>` **sdf_oversize** = ``1`` :ref:`🔗<class_Viewport_property_sdf_oversize>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1908
+msgid "|void| **set_sdf_oversize**\\ (\\ value\\: :ref:`SDFOversize<enum_Viewport_SDFOversize>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1909
+msgid ":ref:`SDFOversize<enum_Viewport_SDFOversize>` **get_sdf_oversize**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1911
+msgid "Controls how much of the original viewport's size should be covered by the 2D signed distance field. This SDF can be sampled in :ref:`CanvasItem<class_CanvasItem>` shaders and is also used for :ref:`GPUParticles2D<class_GPUParticles2D>` collision. Higher values allow portions of occluders located outside the viewport to still be taken into account in the generated signed distance field, at the cost of performance. If you notice particles falling through :ref:`LightOccluder2D<class_LightOccluder2D>`\\ s as the occluders leave the viewport, increase this setting."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1913
+msgid "The percentage is added on each axis and on both sides. For example, with the default :ref:`SDF_OVERSIZE_120_PERCENT<class_Viewport_constant_SDF_OVERSIZE_120_PERCENT>`, the signed distance field will cover 20% of the viewport's size outside the viewport on each side (top, right, bottom, left)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1923
+msgid ":ref:`SDFScale<enum_Viewport_SDFScale>` **sdf_scale** = ``1`` :ref:`🔗<class_Viewport_property_sdf_scale>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1927
+msgid "|void| **set_sdf_scale**\\ (\\ value\\: :ref:`SDFScale<enum_Viewport_SDFScale>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1928
+msgid ":ref:`SDFScale<enum_Viewport_SDFScale>` **get_sdf_scale**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1930
+msgid "The resolution scale to use for the 2D signed distance field. Higher values lead to a more precise and more stable signed distance field as the camera moves, at the cost of performance."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1940
+msgid ":ref:`bool<class_bool>` **snap_2d_transforms_to_pixel** = ``false`` :ref:`🔗<class_Viewport_property_snap_2d_transforms_to_pixel>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1944
+msgid "|void| **set_snap_2d_transforms_to_pixel**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1945
+msgid ":ref:`bool<class_bool>` **is_snap_2d_transforms_to_pixel_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1947
+msgid "If ``true``, :ref:`CanvasItem<class_CanvasItem>` nodes will internally snap to full pixels. Their position can still be sub-pixel, but the decimals will not have effect. This can lead to a crisper appearance at the cost of less smooth movement, especially when :ref:`Camera2D<class_Camera2D>` smoothing is enabled."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1957
+msgid ":ref:`bool<class_bool>` **snap_2d_vertices_to_pixel** = ``false`` :ref:`🔗<class_Viewport_property_snap_2d_vertices_to_pixel>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1961
+msgid "|void| **set_snap_2d_vertices_to_pixel**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1962
+msgid ":ref:`bool<class_bool>` **is_snap_2d_vertices_to_pixel_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1964
+msgid "If ``true``, vertices of :ref:`CanvasItem<class_CanvasItem>` nodes will snap to full pixels. Only affects the final vertex positions, not the transforms. This can lead to a crisper appearance at the cost of less smooth movement, especially when :ref:`Camera2D<class_Camera2D>` smoothing is enabled."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1974
+msgid ":ref:`float<class_float>` **texture_mipmap_bias** = ``0.0`` :ref:`🔗<class_Viewport_property_texture_mipmap_bias>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1978
+msgid "|void| **set_texture_mipmap_bias**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1979
+msgid ":ref:`float<class_float>` **get_texture_mipmap_bias**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1981
+msgid "Affects the final texture sharpness by reading from a lower or higher mipmap (also called \"texture LOD bias\"). Negative values make mipmapped textures sharper but grainier when viewed at a distance, while positive values make mipmapped textures blurrier (even when up close)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1983
+msgid "Enabling temporal antialiasing (:ref:`use_taa<class_Viewport_property_use_taa>`) will automatically apply a ``-0.5`` offset to this value, while enabling FXAA (:ref:`screen_space_aa<class_Viewport_property_screen_space_aa>`) will automatically apply a ``-0.25`` offset to this value. If both TAA and FXAA are enabled at the same time, an offset of ``-0.75`` is applied to this value."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1985
+msgid "To control this property on the root viewport, set the :ref:`ProjectSettings.rendering/textures/default_filters/texture_mipmap_bias<class_ProjectSettings_property_rendering/textures/default_filters/texture_mipmap_bias>` project setting."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1987
+msgid "\\ **Note:** If :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>` is lower than ``1.0`` (exclusive), :ref:`texture_mipmap_bias<class_Viewport_property_texture_mipmap_bias>` is used to adjust the automatic mipmap bias which is calculated internally based on the scale factor. The formula for this is ``log2(scaling_3d_scale) + mipmap_bias``."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1989
+msgid "\\ **Note:** This property is only supported in the Forward+ and Mobile renderers, not Compatibility. In Compatibility, this property is always treated as if it was set to ``0.0``."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:1999
+msgid ":ref:`bool<class_bool>` **transparent_bg** = ``false`` :ref:`🔗<class_Viewport_property_transparent_bg>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2003
+msgid "|void| **set_transparent_background**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2004
+msgid ":ref:`bool<class_bool>` **has_transparent_background**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2006
+msgid "If ``true``, the viewport should render its background as transparent."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2008
+msgid "\\ **Note:** Due to technical limitations, certain rendering features are disabled when a viewport has a transparent background. This currently applies to screen-space reflections, subsurface scattering, and depth of field."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2018
+msgid ":ref:`bool<class_bool>` **use_debanding** = ``false`` :ref:`🔗<class_Viewport_property_use_debanding>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2022
+msgid "|void| **set_use_debanding**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2023
+msgid ":ref:`bool<class_bool>` **is_using_debanding**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2025
+msgid "When using the Mobile or Forward+ renderers, set :ref:`use_debanding<class_Viewport_property_use_debanding>` to enable or disable the debanding feature of this **Viewport**. If :ref:`use_hdr_2d<class_Viewport_property_use_hdr_2d>` is ``false``, 2D rendering is *not* affected by debanding unless the :ref:`Environment.background_mode<class_Environment_property_background_mode>` is :ref:`Environment.BG_CANVAS<class_Environment_constant_BG_CANVAS>`. If :ref:`use_hdr_2d<class_Viewport_property_use_hdr_2d>` is ``true``, debanding will only be applied if this is the root **Viewport** and will affect all 2D and 3D rendering, including canvas items."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2027
+msgid "\\ :ref:`use_debanding<class_Viewport_property_use_debanding>` has no effect when using the Compatibility rendering method. The Mobile renderer can also use material debanding, which can be set with :ref:`RenderingServer.material_set_use_debanding()<class_RenderingServer_method_material_set_use_debanding>` or configured with :ref:`ProjectSettings.rendering/anti_aliasing/quality/use_debanding<class_ProjectSettings_property_rendering/anti_aliasing/quality/use_debanding>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2029
+msgid "See also :ref:`ProjectSettings.rendering/anti_aliasing/quality/use_debanding<class_ProjectSettings_property_rendering/anti_aliasing/quality/use_debanding>`, :ref:`RenderingServer.material_set_use_debanding()<class_RenderingServer_method_material_set_use_debanding>`, and :ref:`RenderingServer.viewport_set_use_debanding()<class_RenderingServer_method_viewport_set_use_debanding>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2039
+msgid ":ref:`bool<class_bool>` **use_hdr_2d** = ``false`` :ref:`🔗<class_Viewport_property_use_hdr_2d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2043
+msgid "|void| **set_use_hdr_2d**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2044
+msgid ":ref:`bool<class_bool>` **is_using_hdr_2d**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2046
+msgid "If ``true``, 2D rendering will use a high dynamic range (HDR) ``RGBA16`` format framebuffer. Additionally, 2D rendering will be performed on linear values and will be converted using the appropriate transfer function immediately before blitting to the screen (if the Viewport is attached to the screen)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2048
+msgid "Practically speaking, this means that the end result of the Viewport will not be clamped to the ``0-1`` range and can be used in 3D rendering without color encoding adjustments. This allows 2D rendering to take advantage of effects requiring high dynamic range (e.g. 2D glow) as well as substantially improves the appearance of effects requiring highly detailed gradients."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2058
+msgid ":ref:`bool<class_bool>` **use_occlusion_culling** = ``false`` :ref:`🔗<class_Viewport_property_use_occlusion_culling>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2062
+msgid "|void| **set_use_occlusion_culling**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2063
+msgid ":ref:`bool<class_bool>` **is_using_occlusion_culling**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2065
+msgid "If ``true``, :ref:`OccluderInstance3D<class_OccluderInstance3D>` nodes will be usable for occlusion culling in 3D for this viewport. For the root viewport, :ref:`ProjectSettings.rendering/occlusion_culling/use_occlusion_culling<class_ProjectSettings_property_rendering/occlusion_culling/use_occlusion_culling>` must be set to ``true`` instead."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2067
+msgid "\\ **Note:** Enabling occlusion culling has a cost on the CPU. Only enable occlusion culling if you actually plan to use it, and think whether your scene can actually benefit from occlusion culling. Large, open scenes with few or no objects blocking the view will generally not benefit much from occlusion culling. Large open scenes generally benefit more from mesh LOD and visibility ranges (:ref:`GeometryInstance3D.visibility_range_begin<class_GeometryInstance3D_property_visibility_range_begin>` and :ref:`GeometryInstance3D.visibility_range_end<class_GeometryInstance3D_property_visibility_range_end>`) compared to occlusion culling."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2069
+msgid "\\ **Note:** Due to memory constraints, occlusion culling is not supported by default in Web export templates. It can be enabled by compiling custom Web export templates with ``module_raycast_enabled=yes``."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2079
+msgid ":ref:`bool<class_bool>` **use_taa** = ``false`` :ref:`🔗<class_Viewport_property_use_taa>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2083
+msgid "|void| **set_use_taa**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2084
+msgid ":ref:`bool<class_bool>` **is_using_taa**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2086
+msgid "Enables temporal antialiasing for this viewport. TAA works by jittering the camera and accumulating the images of the last rendered frames, motion vector rendering is used to account for camera and object motion."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2088
+msgid "\\ **Note:** The implementation is not complete yet, some visual instances such as particles and skinned meshes may show artifacts."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2090
+msgid "See also :ref:`ProjectSettings.rendering/anti_aliasing/quality/use_taa<class_ProjectSettings_property_rendering/anti_aliasing/quality/use_taa>` and :ref:`RenderingServer.viewport_set_use_taa()<class_RenderingServer_method_viewport_set_use_taa>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2100
+msgid ":ref:`bool<class_bool>` **use_xr** = ``false`` :ref:`🔗<class_Viewport_property_use_xr>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2104
+msgid "|void| **set_use_xr**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2105
+msgid ":ref:`bool<class_bool>` **is_using_xr**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2107
+msgid "If ``true``, the viewport will use the primary XR interface to render XR output. When applicable this can result in a stereoscopic image and the resulting render being output to a headset."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2117
+msgid ":ref:`VRSMode<enum_Viewport_VRSMode>` **vrs_mode** = ``0`` :ref:`🔗<class_Viewport_property_vrs_mode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2121
+msgid "|void| **set_vrs_mode**\\ (\\ value\\: :ref:`VRSMode<enum_Viewport_VRSMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2122
+msgid ":ref:`VRSMode<enum_Viewport_VRSMode>` **get_vrs_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2124
+msgid "The Variable Rate Shading (VRS) mode that is used for this viewport. Note, if hardware does not support VRS this property is ignored."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2134
+msgid ":ref:`Texture2D<class_Texture2D>` **vrs_texture** :ref:`🔗<class_Viewport_property_vrs_texture>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2138
+msgid "|void| **set_vrs_texture**\\ (\\ value\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2139
+msgid ":ref:`Texture2D<class_Texture2D>` **get_vrs_texture**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2141
+msgid "Texture to use when :ref:`vrs_mode<class_Viewport_property_vrs_mode>` is set to :ref:`VRS_TEXTURE<class_Viewport_constant_VRS_TEXTURE>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2143
+msgid "The texture *must* use a lossless compression format so that colors can be matched precisely. The following VRS densities are mapped to various colors, with brighter colors representing a lower level of shading precision:"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2166
+msgid ":ref:`VRSUpdateMode<enum_Viewport_VRSUpdateMode>` **vrs_update_mode** = ``1`` :ref:`🔗<class_Viewport_property_vrs_update_mode>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2170
+msgid "|void| **set_vrs_update_mode**\\ (\\ value\\: :ref:`VRSUpdateMode<enum_Viewport_VRSUpdateMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2171
+msgid ":ref:`VRSUpdateMode<enum_Viewport_VRSUpdateMode>` **get_vrs_update_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2173
+msgid "Sets the update mode for Variable Rate Shading (VRS) for the viewport. VRS requires the input texture to be converted to the format usable by the VRS method supported by the hardware. The update mode defines how often this happens. If the GPU does not support VRS, or VRS is not enabled, this property is ignored."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2183
+msgid ":ref:`World2D<class_World2D>` **world_2d** :ref:`🔗<class_Viewport_property_world_2d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2187
+msgid "|void| **set_world_2d**\\ (\\ value\\: :ref:`World2D<class_World2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2188
+msgid ":ref:`World2D<class_World2D>` **get_world_2d**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2190
+msgid "The custom :ref:`World2D<class_World2D>` which can be used as 2D environment source."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2200
+msgid ":ref:`World3D<class_World3D>` **world_3d** :ref:`🔗<class_Viewport_property_world_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2204
+msgid "|void| **set_world_3d**\\ (\\ value\\: :ref:`World3D<class_World3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2205
+msgid ":ref:`World3D<class_World3D>` **get_world_3d**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2207
+msgid "The custom :ref:`World3D<class_World3D>` which can be used as 3D environment source."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2216
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2222
+msgid ":ref:`World2D<class_World2D>` **find_world_2d**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_find_world_2d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2224
+msgid "Returns the first valid :ref:`World2D<class_World2D>` for this viewport, searching the :ref:`world_2d<class_Viewport_property_world_2d>` property of itself and any Viewport ancestor."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2234
+msgid ":ref:`World3D<class_World3D>` **find_world_3d**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_find_world_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2236
+msgid "Returns the first valid :ref:`World3D<class_World3D>` for this viewport, searching the :ref:`world_3d<class_Viewport_property_world_3d>` property of itself and any Viewport ancestor."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2246
+msgid ":ref:`AudioListener2D<class_AudioListener2D>` **get_audio_listener_2d**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_audio_listener_2d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2248
+msgid "Returns the currently active 2D audio listener. Returns ``null`` if there are no active 2D audio listeners, in which case the active 2D camera will be treated as listener."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2258
+msgid ":ref:`AudioListener3D<class_AudioListener3D>` **get_audio_listener_3d**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_audio_listener_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2260
+msgid "Returns the currently active 3D audio listener. Returns ``null`` if there are no active 3D audio listeners, in which case the active 3D camera will be treated as listener."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2270
+msgid ":ref:`Camera2D<class_Camera2D>` **get_camera_2d**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_camera_2d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2272
+msgid "Returns the currently active 2D camera. Returns ``null`` if there are no active cameras."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2274
+msgid "\\ **Note:** If called while the *Camera Override* system is active in editor, this will return the internally managed override camera. It is therefore advised to avoid caching the return value, or to check that the cached value is still a valid instance and is the current camera before use. See :ref:`@GlobalScope.is_instance_valid()<class_@GlobalScope_method_is_instance_valid>` and :ref:`Camera2D.is_current()<class_Camera2D_method_is_current>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2284
+msgid ":ref:`Camera3D<class_Camera3D>` **get_camera_3d**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_camera_3d>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2286
+msgid "Returns the currently active 3D camera. Returns ``null`` if there are no active cameras."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2288
+msgid "\\ **Note:** If called while the *Camera Override* system is active in editor, this will return the internally managed override camera. It is therefore advised to avoid caching the return value, or to check that the cached value is a valid instance and is the current camera before use. See :ref:`@GlobalScope.is_instance_valid()<class_@GlobalScope_method_is_instance_valid>` and :ref:`Camera3D.current<class_Camera3D_property_current>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2298
+msgid ":ref:`bool<class_bool>` **get_canvas_cull_mask_bit**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Viewport_method_get_canvas_cull_mask_bit>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2300
+msgid "Returns an individual bit on the rendering layer mask."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2310
+msgid ":ref:`Array<class_Array>`\\[:ref:`Window<class_Window>`\\] **get_embedded_subwindows**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_embedded_subwindows>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2312
+msgid "Returns a list of the visible embedded :ref:`Window<class_Window>`\\ s inside the viewport."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2314
+msgid "\\ **Note:** :ref:`Window<class_Window>`\\ s inside other viewports will not be listed."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2324
+msgid ":ref:`Transform2D<class_Transform2D>` **get_final_transform**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_final_transform>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2326
+msgid "Returns the transform from the viewport's coordinate system to the embedder's coordinate system."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2336
+msgid ":ref:`Vector2<class_Vector2>` **get_mouse_position**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_mouse_position>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2338
+msgid "Returns the mouse's position in this **Viewport** using the coordinate system of this **Viewport**."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2348
+msgid ":ref:`float<class_float>` **get_oversampling**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_oversampling>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2350
+msgid "Returns viewport oversampling factor."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2360
+msgid ":ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>` **get_positional_shadow_atlas_quadrant_subdiv**\\ (\\ quadrant\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Viewport_method_get_positional_shadow_atlas_quadrant_subdiv>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2362
+msgid "Returns the positional shadow atlas quadrant subdivision of the specified quadrant."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2372
+msgid ":ref:`int<class_int>` **get_render_info**\\ (\\ type\\: :ref:`RenderInfoType<enum_Viewport_RenderInfoType>`, info\\: :ref:`RenderInfo<enum_Viewport_RenderInfo>`\\ ) :ref:`🔗<class_Viewport_method_get_render_info>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2374
+msgid "Returns rendering statistics of the given type."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2384
+msgid ":ref:`Transform2D<class_Transform2D>` **get_screen_transform**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_screen_transform>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2386
+msgid "Returns the transform from the Viewport's coordinates to the screen coordinates of the containing window manager window."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2396
+msgid ":ref:`Transform2D<class_Transform2D>` **get_stretch_transform**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_stretch_transform>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2398
+msgid "Returns the automatically computed 2D stretch transform, taking the **Viewport**'s stretch settings into account. The final value is multiplied by :ref:`Window.content_scale_factor<class_Window_property_content_scale_factor>`, but only for the root viewport. If this method is called on a :ref:`SubViewport<class_SubViewport>` (e.g., in a scene tree with :ref:`SubViewportContainer<class_SubViewportContainer>` and :ref:`SubViewport<class_SubViewport>`), the scale factor of the root window will not be applied. Using :ref:`Transform2D.get_scale()<class_Transform2D_method_get_scale>` on the returned value, this can be used to compensate for scaling when zooming a :ref:`Camera2D<class_Camera2D>` node, or to scale down a :ref:`TextureRect<class_TextureRect>` to be pixel-perfect regardless of the automatically computed scale factor."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2400
+msgid "\\ **Note:** Due to how pixel scaling works, the returned transform's X and Y scale may differ slightly, even when :ref:`Window.content_scale_aspect<class_Window_property_content_scale_aspect>` is set to a mode that preserves the pixels' aspect ratio. If :ref:`Window.content_scale_aspect<class_Window_property_content_scale_aspect>` is :ref:`Window.CONTENT_SCALE_ASPECT_IGNORE<class_Window_constant_CONTENT_SCALE_ASPECT_IGNORE>`, the X and Y scale may differ *significantly*."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2410
+msgid ":ref:`ViewportTexture<class_ViewportTexture>` **get_texture**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_texture>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2412
+msgid "Returns the viewport's texture."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2414
+msgid "\\ **Note:** When trying to store the current texture (e.g. in a file), it might be completely black or outdated if used too early, especially when used in e.g. :ref:`Node._ready()<class_Node_private_method__ready>`. To make sure the texture you get is correct, you can await :ref:`RenderingServer.frame_post_draw<class_RenderingServer_signal_frame_post_draw>` signal."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2436
+msgid "\\ **Note:** When :ref:`use_hdr_2d<class_Viewport_property_use_hdr_2d>` is ``true`` the returned texture will be an HDR image using linear encoding."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2446
+msgid ":ref:`RID<class_RID>` **get_viewport_rid**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_viewport_rid>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2448
+msgid "Returns the viewport's RID from the :ref:`RenderingServer<class_RenderingServer>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2458
+msgid ":ref:`Rect2<class_Rect2>` **get_visible_rect**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_get_visible_rect>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2460
+msgid "Returns the visible rectangle in global screen coordinates."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2470
+msgid "|void| **gui_cancel_drag**\\ (\\ ) :ref:`🔗<class_Viewport_method_gui_cancel_drag>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2472
+msgid "Cancels the drag operation that was previously started through :ref:`Control._get_drag_data()<class_Control_private_method__get_drag_data>` or forced with :ref:`Control.force_drag()<class_Control_method_force_drag>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2482
+msgid ":ref:`Variant<class_Variant>` **gui_get_drag_data**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_gui_get_drag_data>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2484
+msgid "Returns the drag data from the GUI, that was previously returned by :ref:`Control._get_drag_data()<class_Control_private_method__get_drag_data>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2494
+msgid ":ref:`String<class_String>` **gui_get_drag_description**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_gui_get_drag_description>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2496
+msgid "Returns the human-readable description of the drag data, used for assistive apps."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2506
+msgid ":ref:`Control<class_Control>` **gui_get_focus_owner**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_gui_get_focus_owner>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2508
+msgid "Returns the currently focused :ref:`Control<class_Control>` within this viewport. If no :ref:`Control<class_Control>` is focused, returns ``null``."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2518
+msgid ":ref:`Control<class_Control>` **gui_get_hovered_control**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_gui_get_hovered_control>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2520
+msgid "Returns the :ref:`Control<class_Control>` that the mouse is currently hovering over in this viewport. If no :ref:`Control<class_Control>` has the cursor, returns ``null``."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2522
+msgid "Typically the leaf :ref:`Control<class_Control>` node or deepest level of the subtree which claims hover. This is very useful when used together with :ref:`Node.is_ancestor_of()<class_Node_method_is_ancestor_of>` to find if the mouse is within a control tree."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2532
+msgid ":ref:`bool<class_bool>` **gui_is_drag_successful**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_gui_is_drag_successful>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2534
+msgid "Returns ``true`` if the drag operation is successful."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2544
+msgid ":ref:`bool<class_bool>` **gui_is_dragging**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_gui_is_dragging>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2546
+msgid "Returns ``true`` if a drag operation is currently ongoing and where the drop action could happen in this viewport."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2548
+msgid "Alternative to :ref:`Node.NOTIFICATION_DRAG_BEGIN<class_Node_constant_NOTIFICATION_DRAG_BEGIN>` and :ref:`Node.NOTIFICATION_DRAG_END<class_Node_constant_NOTIFICATION_DRAG_END>` when you prefer polling the value."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2558
+msgid "|void| **gui_release_focus**\\ (\\ ) :ref:`🔗<class_Viewport_method_gui_release_focus>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2560
+msgid "Removes the focus from the currently focused :ref:`Control<class_Control>` within this viewport. If no :ref:`Control<class_Control>` has the focus, does nothing."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2570
+msgid "|void| **gui_set_drag_description**\\ (\\ description\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_Viewport_method_gui_set_drag_description>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2572
+msgid "Sets the human-readable description of the drag data to ``description``, used for assistive apps."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2582
+msgid ":ref:`bool<class_bool>` **is_input_handled**\\ (\\ ) |const| :ref:`🔗<class_Viewport_method_is_input_handled>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2584
+msgid "Returns whether the current :ref:`InputEvent<class_InputEvent>` has been handled. Input events are not handled until :ref:`set_input_as_handled()<class_Viewport_method_set_input_as_handled>` has been called during the lifetime of an :ref:`InputEvent<class_InputEvent>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2586
+msgid "This is usually done as part of input handling methods like :ref:`Node._input()<class_Node_private_method__input>`, :ref:`Control._gui_input()<class_Control_private_method__gui_input>` or others, as well as in corresponding signal handlers."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2588
+msgid "If :ref:`handle_input_locally<class_Viewport_property_handle_input_locally>` is set to ``false``, this method will try finding the first parent viewport that is set to handle input locally, and return its value for :ref:`is_input_handled()<class_Viewport_method_is_input_handled>` instead."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2598
+msgid "|void| **notify_mouse_entered**\\ (\\ ) :ref:`🔗<class_Viewport_method_notify_mouse_entered>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2600
+msgid "Inform the Viewport that the mouse has entered its area. Use this function before sending an :ref:`InputEventMouseButton<class_InputEventMouseButton>` or :ref:`InputEventMouseMotion<class_InputEventMouseMotion>` to the **Viewport** with :ref:`push_input()<class_Viewport_method_push_input>`. See also :ref:`notify_mouse_exited()<class_Viewport_method_notify_mouse_exited>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2602
+#: ../../classes/class_viewport.rst:2616
+msgid "\\ **Note:** In most cases, it is not necessary to call this function because :ref:`SubViewport<class_SubViewport>` nodes that are children of :ref:`SubViewportContainer<class_SubViewportContainer>` are notified automatically. This is only necessary when interacting with viewports in non-default ways, for example as textures in :ref:`TextureRect<class_TextureRect>` or with an :ref:`Area3D<class_Area3D>` that forwards input events."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2612
+msgid "|void| **notify_mouse_exited**\\ (\\ ) :ref:`🔗<class_Viewport_method_notify_mouse_exited>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2614
+msgid "Inform the Viewport that the mouse has left its area. Use this function when the node that displays the viewport notices the mouse has left the area of the displayed viewport. See also :ref:`notify_mouse_entered()<class_Viewport_method_notify_mouse_entered>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2626
+msgid "|void| **push_input**\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`, in_local_coords\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_Viewport_method_push_input>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2628
+#: ../../classes/class_viewport.rst:2674
+msgid "Triggers the given ``event`` in this **Viewport**. This can be used to pass an :ref:`InputEvent<class_InputEvent>` between viewports, or to locally apply inputs that were sent over the network or saved to a file."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2630
+#: ../../classes/class_viewport.rst:2676
+msgid "If ``in_local_coords`` is ``false``, the event's position is in the embedder's coordinates and will be converted to viewport coordinates. If ``in_local_coords`` is ``true``, the event's position is in viewport coordinates."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2632
+msgid "While this method serves a similar purpose as :ref:`Input.parse_input_event()<class_Input_method_parse_input_event>`, it does not remap the specified ``event`` based on project settings like :ref:`ProjectSettings.input_devices/pointing/emulate_touch_from_mouse<class_ProjectSettings_property_input_devices/pointing/emulate_touch_from_mouse>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2634
+#: ../../classes/class_viewport.rst:2678
+msgid "Calling this method will propagate calls to child nodes for following methods in the given order:"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2636
+msgid ":ref:`Node._input()<class_Node_private_method__input>`\\"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2638
+msgid ":ref:`Control._gui_input()<class_Control_private_method__gui_input>` for :ref:`Control<class_Control>` nodes"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2640
+#: ../../classes/class_viewport.rst:2680
+msgid ":ref:`Node._shortcut_input()<class_Node_private_method__shortcut_input>`\\"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2642
+#: ../../classes/class_viewport.rst:2682
+msgid ":ref:`Node._unhandled_key_input()<class_Node_private_method__unhandled_key_input>`\\"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2644
+#: ../../classes/class_viewport.rst:2684
+msgid ":ref:`Node._unhandled_input()<class_Node_private_method__unhandled_input>`\\"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2646
+#: ../../classes/class_viewport.rst:2686
+msgid "If an earlier method marks the input as handled via :ref:`set_input_as_handled()<class_Viewport_method_set_input_as_handled>`, any later method in this list will not be called."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2648
+#: ../../classes/class_viewport.rst:2688
+msgid "If none of the methods handle the event and :ref:`physics_object_picking<class_Viewport_property_physics_object_picking>` is ``true``, the event is used for physics object picking."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2658
+msgid "|void| **push_text_input**\\ (\\ text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_Viewport_method_push_text_input>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2660
+msgid "Helper method which calls the ``set_text()`` method on the currently focused :ref:`Control<class_Control>`, provided that it is defined (e.g. if the focused Control is :ref:`Button<class_Button>` or :ref:`LineEdit<class_LineEdit>`)."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2670
+msgid "|void| **push_unhandled_input**\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`, in_local_coords\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_Viewport_method_push_unhandled_input>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2672
+msgid "**Deprecated:** Use :ref:`push_input()<class_Viewport_method_push_input>` instead."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2690
+msgid "\\ **Note:** This method doesn't propagate input events to embedded :ref:`Window<class_Window>`\\ s or :ref:`SubViewport<class_SubViewport>`\\ s."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2700
+msgid "|void| **set_canvas_cull_mask_bit**\\ (\\ layer\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Viewport_method_set_canvas_cull_mask_bit>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2702
+msgid "Set/clear individual bits on the rendering layer mask. This simplifies editing this **Viewport**'s layers."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2712
+msgid "|void| **set_input_as_handled**\\ (\\ ) :ref:`🔗<class_Viewport_method_set_input_as_handled>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2714
+msgid "Stops the input from propagating further up the :ref:`SceneTree<class_SceneTree>`."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2716
+msgid "\\ **Note:** This does not affect the methods in :ref:`Input<class_Input>`, only the way events are propagated."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2726
+msgid "|void| **set_positional_shadow_atlas_quadrant_subdiv**\\ (\\ quadrant\\: :ref:`int<class_int>`, subdiv\\: :ref:`PositionalShadowAtlasQuadrantSubdiv<enum_Viewport_PositionalShadowAtlasQuadrantSubdiv>`\\ ) :ref:`🔗<class_Viewport_method_set_positional_shadow_atlas_quadrant_subdiv>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2728
+msgid "Sets the number of subdivisions to use in the specified quadrant. A higher number of subdivisions allows you to have more shadows in the scene at once, but reduces the quality of the shadows. A good practice is to have quadrants with a varying number of subdivisions and to have as few subdivisions as possible."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2738
+msgid "|void| **update_mouse_cursor_state**\\ (\\ ) :ref:`🔗<class_Viewport_method_update_mouse_cursor_state>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2740
+msgid "Force instantly updating the display based on the current mouse cursor position. This includes updating the mouse cursor shape and sending necessary :ref:`Control.mouse_entered<class_Control_signal_mouse_entered>`, :ref:`CollisionObject2D.mouse_entered<class_CollisionObject2D_signal_mouse_entered>`, :ref:`CollisionObject3D.mouse_entered<class_CollisionObject3D_signal_mouse_entered>` and :ref:`Window.mouse_entered<class_Window_signal_mouse_entered>` signals and their respective ``mouse_exited`` counterparts."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2750
+msgid "|void| **warp_mouse**\\ (\\ position\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_Viewport_method_warp_mouse>`"
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2752
+msgid "Moves the mouse pointer to the specified position in this **Viewport** using the coordinate system of this **Viewport**."
+msgstr ""
+
+#: ../../classes/class_viewport.rst:2754
+msgid "\\ **Note:** :ref:`warp_mouse()<class_Viewport_method_warp_mouse>` is only supported on Windows, macOS and Linux. It has no effect on Android, iOS and Web."
+msgstr ""

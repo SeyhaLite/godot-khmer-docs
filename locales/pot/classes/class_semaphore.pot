@@ -1,0 +1,118 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_semaphore.rst:11
+msgid "Semaphore"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:15
+msgid "A synchronization mechanism used to control access to a shared resource by :ref:`Thread<class_Thread>`\\ s."
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:22
+msgid "A synchronization semaphore that can be used to synchronize multiple :ref:`Thread<class_Thread>`\\ s. Initialized to zero on creation. For a binary version, see :ref:`Mutex<class_Mutex>`."
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:24
+msgid "\\ **Warning:** Semaphores must be used carefully to avoid deadlocks."
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:26
+msgid "\\ **Warning:** To guarantee that the operating system is able to perform proper cleanup (no crashes, no deadlocks), these conditions must be met:"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:28
+msgid "When a **Semaphore**'s reference count reaches zero and it is therefore destroyed, no threads must be waiting on it."
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:30
+msgid "When a :ref:`Thread<class_Thread>`'s reference count reaches zero and it is therefore destroyed, it must not be waiting on any semaphore."
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:35
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:37
+msgid ":doc:`Using multiple threads <../tutorials/performance/using_multiple_threads>`"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:39
+msgid ":doc:`Thread-safe APIs <../tutorials/performance/thread_safe_apis>`"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:44
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:50
+#: ../../classes/class_semaphore.rst:54
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:50
+msgid ":ref:`post<class_Semaphore_method_post>`\\ (\\ count\\: :ref:`int<class_int>` = 1\\ )"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:52
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:52
+msgid ":ref:`try_wait<class_Semaphore_method_try_wait>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:54
+msgid ":ref:`wait<class_Semaphore_method_wait>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:64
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:70
+msgid "|void| **post**\\ (\\ count\\: :ref:`int<class_int>` = 1\\ ) :ref:`🔗<class_Semaphore_method_post>`"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:72
+msgid "Lowers the **Semaphore**, allowing one thread in, or more if ``count`` is specified."
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:82
+msgid ":ref:`bool<class_bool>` **try_wait**\\ (\\ ) :ref:`🔗<class_Semaphore_method_try_wait>`"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:84
+msgid "Like :ref:`wait()<class_Semaphore_method_wait>`, but won't block, so if the value is zero, fails immediately and returns ``false``. If non-zero, it returns ``true`` to report success."
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:94
+msgid "|void| **wait**\\ (\\ ) :ref:`🔗<class_Semaphore_method_wait>`"
+msgstr ""
+
+#: ../../classes/class_semaphore.rst:96
+msgid "Waits for the **Semaphore**, if its value is zero, blocks until non-zero."
+msgstr ""

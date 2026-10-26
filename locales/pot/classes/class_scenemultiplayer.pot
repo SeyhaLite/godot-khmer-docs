@@ -1,0 +1,416 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_scenemultiplayer.rst:11
+msgid "SceneMultiplayer"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:13
+msgid "**Inherits:** :ref:`MultiplayerAPI<class_MultiplayerAPI>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:15
+msgid "High-level multiplayer API implementation."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:22
+msgid "This class is the default implementation of :ref:`MultiplayerAPI<class_MultiplayerAPI>`, used to provide multiplayer functionalities in Godot Engine."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:24
+msgid "This implementation supports RPCs via :ref:`Node.rpc()<class_Node_method_rpc>` and :ref:`Node.rpc_id()<class_Node_method_rpc_id>` and requires :ref:`MultiplayerAPI.rpc()<class_MultiplayerAPI_method_rpc>` to be passed a :ref:`Node<class_Node>` (it will fail for other object types)."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:26
+msgid "This implementation additionally provide :ref:`SceneTree<class_SceneTree>` replication via the :ref:`MultiplayerSpawner<class_MultiplayerSpawner>` and :ref:`MultiplayerSynchronizer<class_MultiplayerSynchronizer>` nodes, and the :ref:`SceneReplicationConfig<class_SceneReplicationConfig>` resource."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:28
+msgid "\\ **Note:** The high-level multiplayer API protocol is an implementation detail and isn't meant to be used by non-Godot servers. It may change without notice."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:30
+msgid "\\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using one-click deploy. Otherwise, network communication of any kind will be blocked by Android."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:35
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:41
+#: ../../classes/class_scenemultiplayer.rst:51
+#: ../../classes/class_scenemultiplayer.rst:55
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:41
+msgid ":ref:`allow_object_decoding<class_SceneMultiplayer_property_allow_object_decoding>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:41
+#: ../../classes/class_scenemultiplayer.rst:51
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:43
+msgid ":ref:`Callable<class_Callable>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:43
+msgid ":ref:`auth_callback<class_SceneMultiplayer_property_auth_callback>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:43
+msgid "``Callable()``"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:45
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:45
+msgid ":ref:`auth_timeout<class_SceneMultiplayer_property_auth_timeout>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:45
+msgid "``3.0``"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:47
+#: ../../classes/class_scenemultiplayer.rst:49
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:47
+msgid ":ref:`max_delta_packet_size<class_SceneMultiplayer_property_max_delta_packet_size>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:47
+msgid "``65535``"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:49
+msgid ":ref:`max_sync_packet_size<class_SceneMultiplayer_property_max_sync_packet_size>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:49
+msgid "``1350``"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:51
+msgid ":ref:`refuse_new_connections<class_SceneMultiplayer_property_refuse_new_connections>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:53
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:53
+msgid ":ref:`root_path<class_SceneMultiplayer_property_root_path>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:53
+msgid "``NodePath(\"\")``"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:55
+msgid ":ref:`server_relay<class_SceneMultiplayer_property_server_relay>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:55
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:61
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:67
+#: ../../classes/class_scenemultiplayer.rst:71
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:67
+msgid ":ref:`clear<class_SceneMultiplayer_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:69
+#: ../../classes/class_scenemultiplayer.rst:75
+#: ../../classes/class_scenemultiplayer.rst:77
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:69
+msgid ":ref:`complete_auth<class_SceneMultiplayer_method_complete_auth>`\\ (\\ id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:71
+msgid ":ref:`disconnect_peer<class_SceneMultiplayer_method_disconnect_peer>`\\ (\\ id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:73
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:73
+msgid ":ref:`get_authenticating_peers<class_SceneMultiplayer_method_get_authenticating_peers>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:75
+msgid ":ref:`send_auth<class_SceneMultiplayer_method_send_auth>`\\ (\\ id\\: :ref:`int<class_int>`, data\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:77
+msgid ":ref:`send_bytes<class_SceneMultiplayer_method_send_bytes>`\\ (\\ bytes\\: :ref:`PackedByteArray<class_PackedByteArray>`, id\\: :ref:`int<class_int>` = 0, mode\\: :ref:`TransferMode<enum_MultiplayerPeer_TransferMode>` = 2, channel\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:87
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:93
+msgid "**peer_authenticating**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SceneMultiplayer_signal_peer_authenticating>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:95
+msgid "Emitted when this MultiplayerAPI's :ref:`MultiplayerAPI.multiplayer_peer<class_MultiplayerAPI_property_multiplayer_peer>` connects to a new peer and a valid :ref:`auth_callback<class_SceneMultiplayer_property_auth_callback>` is set. In this case, the :ref:`MultiplayerAPI.peer_connected<class_MultiplayerAPI_signal_peer_connected>` will not be emitted until :ref:`complete_auth()<class_SceneMultiplayer_method_complete_auth>` is called with given peer ``id``. While in this state, the peer will not be included in the list returned by :ref:`MultiplayerAPI.get_peers()<class_MultiplayerAPI_method_get_peers>` (but in the one returned by :ref:`get_authenticating_peers()<class_SceneMultiplayer_method_get_authenticating_peers>`), and only authentication data will be sent or received. See :ref:`send_auth()<class_SceneMultiplayer_method_send_auth>` for sending authentication data."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:105
+msgid "**peer_authentication_failed**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SceneMultiplayer_signal_peer_authentication_failed>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:107
+msgid "Emitted when this MultiplayerAPI's :ref:`MultiplayerAPI.multiplayer_peer<class_MultiplayerAPI_property_multiplayer_peer>` disconnects from a peer for which authentication had not yet completed. See :ref:`peer_authenticating<class_SceneMultiplayer_signal_peer_authenticating>`."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:117
+msgid "**peer_packet**\\ (\\ id\\: :ref:`int<class_int>`, packet\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_SceneMultiplayer_signal_peer_packet>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:119
+msgid "Emitted when this MultiplayerAPI's :ref:`MultiplayerAPI.multiplayer_peer<class_MultiplayerAPI_property_multiplayer_peer>` receives a ``packet`` with custom data (see :ref:`send_bytes()<class_SceneMultiplayer_method_send_bytes>`). ID is the peer ID of the peer that sent the packet."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:128
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:134
+msgid ":ref:`bool<class_bool>` **allow_object_decoding** = ``false`` :ref:`🔗<class_SceneMultiplayer_property_allow_object_decoding>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:138
+msgid "|void| **set_allow_object_decoding**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:139
+msgid ":ref:`bool<class_bool>` **is_object_decoding_allowed**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:141
+msgid "If ``true``, the MultiplayerAPI will allow encoding and decoding of object during RPCs."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:143
+msgid "\\ **Warning:** Deserialized objects can contain code which gets executed. Do not use this option if the serialized object comes from untrusted sources to avoid potential security threat such as remote code execution."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:153
+msgid ":ref:`Callable<class_Callable>` **auth_callback** = ``Callable()`` :ref:`🔗<class_SceneMultiplayer_property_auth_callback>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:157
+msgid "|void| **set_auth_callback**\\ (\\ value\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:158
+msgid ":ref:`Callable<class_Callable>` **get_auth_callback**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:160
+msgid "The callback to execute when receiving authentication data sent via :ref:`send_auth()<class_SceneMultiplayer_method_send_auth>`. If the :ref:`Callable<class_Callable>` is empty (default), peers will be automatically accepted as soon as they connect."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:170
+msgid ":ref:`float<class_float>` **auth_timeout** = ``3.0`` :ref:`🔗<class_SceneMultiplayer_property_auth_timeout>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:174
+msgid "|void| **set_auth_timeout**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:175
+msgid ":ref:`float<class_float>` **get_auth_timeout**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:177
+msgid "If set to a value greater than ``0.0``, the maximum duration in seconds peers can stay in the authenticating state, after which the authentication will automatically fail. See the :ref:`peer_authenticating<class_SceneMultiplayer_signal_peer_authenticating>` and :ref:`peer_authentication_failed<class_SceneMultiplayer_signal_peer_authentication_failed>` signals."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:187
+msgid ":ref:`int<class_int>` **max_delta_packet_size** = ``65535`` :ref:`🔗<class_SceneMultiplayer_property_max_delta_packet_size>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:191
+msgid "|void| **set_max_delta_packet_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:192
+msgid ":ref:`int<class_int>` **get_max_delta_packet_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:194
+msgid "Maximum size of each delta packet. Higher values increase the chance of receiving full updates in a single frame, but also the chance of causing networking congestion (higher latency, disconnections). See :ref:`MultiplayerSynchronizer<class_MultiplayerSynchronizer>`."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:204
+msgid ":ref:`int<class_int>` **max_sync_packet_size** = ``1350`` :ref:`🔗<class_SceneMultiplayer_property_max_sync_packet_size>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:208
+msgid "|void| **set_max_sync_packet_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:209
+msgid ":ref:`int<class_int>` **get_max_sync_packet_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:211
+msgid "Maximum size of each synchronization packet. Higher values increase the chance of receiving full updates in a single frame, but also the chance of packet loss. See :ref:`MultiplayerSynchronizer<class_MultiplayerSynchronizer>`."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:221
+msgid ":ref:`bool<class_bool>` **refuse_new_connections** = ``false`` :ref:`🔗<class_SceneMultiplayer_property_refuse_new_connections>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:225
+msgid "|void| **set_refuse_new_connections**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:226
+msgid ":ref:`bool<class_bool>` **is_refusing_new_connections**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:228
+msgid "If ``true``, the MultiplayerAPI's :ref:`MultiplayerAPI.multiplayer_peer<class_MultiplayerAPI_property_multiplayer_peer>` refuses new incoming connections."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:238
+msgid ":ref:`NodePath<class_NodePath>` **root_path** = ``NodePath(\"\")`` :ref:`🔗<class_SceneMultiplayer_property_root_path>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:242
+msgid "|void| **set_root_path**\\ (\\ value\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:243
+msgid ":ref:`NodePath<class_NodePath>` **get_root_path**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:245
+msgid "The root path to use for RPCs and replication. Instead of an absolute path, a relative path will be used to find the node upon which the RPC should be executed."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:247
+msgid "This effectively allows to have different branches of the scene tree to be managed by different MultiplayerAPI, allowing for example to run both client and server in the same scene."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:257
+msgid ":ref:`bool<class_bool>` **server_relay** = ``true`` :ref:`🔗<class_SceneMultiplayer_property_server_relay>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:261
+msgid "|void| **set_server_relay_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:262
+msgid ":ref:`bool<class_bool>` **is_server_relay_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:264
+msgid "Enable or disable the server feature that notifies clients of other peers' connection/disconnection, and relays messages between them. When this option is ``false``, clients won't be automatically notified of other peers and won't be able to send them packets through the server."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:266
+msgid "\\ **Note:** Changing this option while other peers are connected may lead to unexpected behaviors."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:268
+msgid "\\ **Note:** Support for this feature may depend on the current :ref:`MultiplayerPeer<class_MultiplayerPeer>` configuration. See :ref:`MultiplayerPeer.is_server_relay_supported()<class_MultiplayerPeer_method_is_server_relay_supported>`."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:277
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:283
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_SceneMultiplayer_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:285
+msgid "Clears the current SceneMultiplayer network state (you shouldn't call this unless you know what you are doing)."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:295
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **complete_auth**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SceneMultiplayer_method_complete_auth>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:297
+msgid "Mark the authentication step as completed for the remote peer identified by ``id``. The :ref:`MultiplayerAPI.peer_connected<class_MultiplayerAPI_signal_peer_connected>` signal will be emitted for this peer once the remote side also completes the authentication. No further authentication messages are expected to be received from this peer."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:299
+msgid "If a peer disconnects before completing authentication, either due to a network issue, the :ref:`auth_timeout<class_SceneMultiplayer_property_auth_timeout>` expiring, or manually calling :ref:`disconnect_peer()<class_SceneMultiplayer_method_disconnect_peer>`, the :ref:`peer_authentication_failed<class_SceneMultiplayer_signal_peer_authentication_failed>` signal will be emitted instead of :ref:`MultiplayerAPI.peer_disconnected<class_MultiplayerAPI_signal_peer_disconnected>`."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:309
+msgid "|void| **disconnect_peer**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_SceneMultiplayer_method_disconnect_peer>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:311
+msgid "Disconnects the peer identified by ``id``, removing it from the list of connected peers, and closing the underlying connection with it."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:321
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>` **get_authenticating_peers**\\ (\\ ) :ref:`🔗<class_SceneMultiplayer_method_get_authenticating_peers>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:323
+msgid "Returns the IDs of the peers currently trying to authenticate with this :ref:`MultiplayerAPI<class_MultiplayerAPI>`."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:333
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **send_auth**\\ (\\ id\\: :ref:`int<class_int>`, data\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_SceneMultiplayer_method_send_auth>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:335
+msgid "Sends the specified ``data`` to the remote peer identified by ``id`` as part of an authentication message. This can be used to authenticate peers, and control when :ref:`MultiplayerAPI.peer_connected<class_MultiplayerAPI_signal_peer_connected>` is emitted (and the remote peer accepted as one of the connected peers)."
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:345
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **send_bytes**\\ (\\ bytes\\: :ref:`PackedByteArray<class_PackedByteArray>`, id\\: :ref:`int<class_int>` = 0, mode\\: :ref:`TransferMode<enum_MultiplayerPeer_TransferMode>` = 2, channel\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_SceneMultiplayer_method_send_bytes>`"
+msgstr ""
+
+#: ../../classes/class_scenemultiplayer.rst:347
+msgid "Sends the given raw ``bytes`` to a specific peer identified by ``id`` (see :ref:`MultiplayerPeer.set_target_peer()<class_MultiplayerPeer_method_set_target_peer>`). Default ID is ``0``, i.e. broadcast to all peers."
+msgstr ""

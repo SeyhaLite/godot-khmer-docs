@@ -1,0 +1,1203 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_packedbytearray.rst:11
+msgid "PackedByteArray"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:13
+msgid "A packed array of bytes."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:18
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:20
+msgid "An array specifically designed to hold bytes. Packs data tightly, so it saves memory for large array sizes."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:22
+msgid "\\ **PackedByteArray** also provides methods to encode/decode various types to/from bytes. The way values are encoded is an implementation detail and shouldn't be relied upon when interacting with external apps."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:24
+msgid "\\ **Note:** Packed arrays are always passed by reference. To get a copy of an array that can be modified independently of the original array, use :ref:`duplicate()<class_PackedByteArray_method_duplicate>`. This is *not* the case for built-in properties and methods. In these cases the returned packed array is a copy, and changing it will *not* affect the original value. To update a built-in property of this type, modify the returned array and then assign it to the property again."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:26
+msgid "\\ **Note:** In a boolean context, a packed array will evaluate to ``false`` if it's empty. Otherwise, a packed array will always evaluate to ``true``."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:30
+msgid "There are notable differences when using this API with C#. See :ref:`doc_c_sharp_differences` for more information."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:35
+msgid "Constructors"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:41
+#: ../../classes/class_packedbytearray.rst:43
+#: ../../classes/class_packedbytearray.rst:45
+#: ../../classes/class_packedbytearray.rst:71
+#: ../../classes/class_packedbytearray.rst:101
+#: ../../classes/class_packedbytearray.rst:103
+#: ../../classes/class_packedbytearray.rst:105
+#: ../../classes/class_packedbytearray.rst:175
+#: ../../classes/class_packedbytearray.rst:207
+msgid ":ref:`PackedByteArray<class_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:41
+msgid ":ref:`PackedByteArray<class_PackedByteArray_constructor_PackedByteArray>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:43
+msgid ":ref:`PackedByteArray<class_PackedByteArray_constructor_PackedByteArray>`\\ (\\ from\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:45
+msgid ":ref:`PackedByteArray<class_PackedByteArray_constructor_PackedByteArray>`\\ (\\ from\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:51
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:57
+#: ../../classes/class_packedbytearray.rst:131
+#: ../../classes/class_packedbytearray.rst:151
+#: ../../classes/class_packedbytearray.rst:153
+#: ../../classes/class_packedbytearray.rst:159
+#: ../../classes/class_packedbytearray.rst:161
+#: ../../classes/class_packedbytearray.rst:205
+#: ../../classes/class_packedbytearray.rst:209
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:57
+msgid ":ref:`append<class_PackedByteArray_method_append>`\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:59
+#: ../../classes/class_packedbytearray.rst:63
+#: ../../classes/class_packedbytearray.rst:65
+#: ../../classes/class_packedbytearray.rst:67
+#: ../../classes/class_packedbytearray.rst:69
+#: ../../classes/class_packedbytearray.rst:107
+#: ../../classes/class_packedbytearray.rst:109
+#: ../../classes/class_packedbytearray.rst:111
+#: ../../classes/class_packedbytearray.rst:113
+#: ../../classes/class_packedbytearray.rst:115
+#: ../../classes/class_packedbytearray.rst:117
+#: ../../classes/class_packedbytearray.rst:119
+#: ../../classes/class_packedbytearray.rst:121
+#: ../../classes/class_packedbytearray.rst:123
+#: ../../classes/class_packedbytearray.rst:125
+#: ../../classes/class_packedbytearray.rst:127
+#: ../../classes/class_packedbytearray.rst:133
+#: ../../classes/class_packedbytearray.rst:163
+#: ../../classes/class_packedbytearray.rst:167
+#: ../../classes/class_packedbytearray.rst:171
+#: ../../classes/class_packedbytearray.rst:177
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:59
+msgid ":ref:`append_array<class_PackedByteArray_method_append_array>`\\ (\\ array\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:61
+#: ../../classes/class_packedbytearray.rst:73
+#: ../../classes/class_packedbytearray.rst:81
+#: ../../classes/class_packedbytearray.rst:83
+#: ../../classes/class_packedbytearray.rst:85
+#: ../../classes/class_packedbytearray.rst:87
+#: ../../classes/class_packedbytearray.rst:89
+#: ../../classes/class_packedbytearray.rst:91
+#: ../../classes/class_packedbytearray.rst:93
+#: ../../classes/class_packedbytearray.rst:95
+#: ../../classes/class_packedbytearray.rst:99
+#: ../../classes/class_packedbytearray.rst:129
+#: ../../classes/class_packedbytearray.rst:135
+#: ../../classes/class_packedbytearray.rst:137
+#: ../../classes/class_packedbytearray.rst:157
+#: ../../classes/class_packedbytearray.rst:165
+#: ../../classes/class_packedbytearray.rst:169
+#: ../../classes/class_packedbytearray.rst:173
+#: ../../classes/class_packedbytearray.rst:211
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:61
+msgid ":ref:`bsearch<class_PackedByteArray_method_bsearch>`\\ (\\ value\\: :ref:`int<class_int>`, before\\: :ref:`bool<class_bool>` = true\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:63
+msgid ":ref:`bswap16<class_PackedByteArray_method_bswap16>`\\ (\\ offset\\: :ref:`int<class_int>` = 0, count\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:65
+msgid ":ref:`bswap32<class_PackedByteArray_method_bswap32>`\\ (\\ offset\\: :ref:`int<class_int>` = 0, count\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:67
+msgid ":ref:`bswap64<class_PackedByteArray_method_bswap64>`\\ (\\ offset\\: :ref:`int<class_int>` = 0, count\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:69
+msgid ":ref:`clear<class_PackedByteArray_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:71
+msgid ":ref:`compress<class_PackedByteArray_method_compress>`\\ (\\ compression_mode\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:73
+msgid ":ref:`count<class_PackedByteArray_method_count>`\\ (\\ value\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:75
+#: ../../classes/class_packedbytearray.rst:77
+#: ../../classes/class_packedbytearray.rst:79
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:75
+msgid ":ref:`decode_double<class_PackedByteArray_method_decode_double>`\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:77
+msgid ":ref:`decode_float<class_PackedByteArray_method_decode_float>`\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:79
+msgid ":ref:`decode_half<class_PackedByteArray_method_decode_half>`\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:81
+msgid ":ref:`decode_s8<class_PackedByteArray_method_decode_s8>`\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:83
+msgid ":ref:`decode_s16<class_PackedByteArray_method_decode_s16>`\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:85
+msgid ":ref:`decode_s32<class_PackedByteArray_method_decode_s32>`\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:87
+msgid ":ref:`decode_s64<class_PackedByteArray_method_decode_s64>`\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:89
+msgid ":ref:`decode_u8<class_PackedByteArray_method_decode_u8>`\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:91
+msgid ":ref:`decode_u16<class_PackedByteArray_method_decode_u16>`\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:93
+msgid ":ref:`decode_u32<class_PackedByteArray_method_decode_u32>`\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:95
+msgid ":ref:`decode_u64<class_PackedByteArray_method_decode_u64>`\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:97
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:97
+msgid ":ref:`decode_var<class_PackedByteArray_method_decode_var>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, allow_objects\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:99
+msgid ":ref:`decode_var_size<class_PackedByteArray_method_decode_var_size>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, allow_objects\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:101
+msgid ":ref:`decompress<class_PackedByteArray_method_decompress>`\\ (\\ buffer_size\\: :ref:`int<class_int>`, compression_mode\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:103
+msgid ":ref:`decompress_dynamic<class_PackedByteArray_method_decompress_dynamic>`\\ (\\ max_output_size\\: :ref:`int<class_int>`, compression_mode\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:105
+msgid ":ref:`duplicate<class_PackedByteArray_method_duplicate>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:107
+msgid ":ref:`encode_double<class_PackedByteArray_method_encode_double>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:109
+msgid ":ref:`encode_float<class_PackedByteArray_method_encode_float>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:111
+msgid ":ref:`encode_half<class_PackedByteArray_method_encode_half>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:113
+msgid ":ref:`encode_s8<class_PackedByteArray_method_encode_s8>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:115
+msgid ":ref:`encode_s16<class_PackedByteArray_method_encode_s16>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:117
+msgid ":ref:`encode_s32<class_PackedByteArray_method_encode_s32>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:119
+msgid ":ref:`encode_s64<class_PackedByteArray_method_encode_s64>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:121
+msgid ":ref:`encode_u8<class_PackedByteArray_method_encode_u8>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:123
+msgid ":ref:`encode_u16<class_PackedByteArray_method_encode_u16>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:125
+msgid ":ref:`encode_u32<class_PackedByteArray_method_encode_u32>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:127
+msgid ":ref:`encode_u64<class_PackedByteArray_method_encode_u64>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:129
+msgid ":ref:`encode_var<class_PackedByteArray_method_encode_var>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`Variant<class_Variant>`, allow_objects\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:131
+msgid ":ref:`erase<class_PackedByteArray_method_erase>`\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:133
+msgid ":ref:`fill<class_PackedByteArray_method_fill>`\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:135
+msgid ":ref:`find<class_PackedByteArray_method_find>`\\ (\\ value\\: :ref:`int<class_int>`, from\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:137
+msgid ":ref:`get<class_PackedByteArray_method_get>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:139
+#: ../../classes/class_packedbytearray.rst:141
+#: ../../classes/class_packedbytearray.rst:143
+#: ../../classes/class_packedbytearray.rst:145
+#: ../../classes/class_packedbytearray.rst:147
+#: ../../classes/class_packedbytearray.rst:149
+#: ../../classes/class_packedbytearray.rst:155
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:139
+msgid ":ref:`get_string_from_ascii<class_PackedByteArray_method_get_string_from_ascii>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:141
+msgid ":ref:`get_string_from_multibyte_char<class_PackedByteArray_method_get_string_from_multibyte_char>`\\ (\\ encoding\\: :ref:`String<class_String>` = \"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:143
+msgid ":ref:`get_string_from_utf8<class_PackedByteArray_method_get_string_from_utf8>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:145
+msgid ":ref:`get_string_from_utf16<class_PackedByteArray_method_get_string_from_utf16>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:147
+msgid ":ref:`get_string_from_utf32<class_PackedByteArray_method_get_string_from_utf32>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:149
+msgid ":ref:`get_string_from_wchar<class_PackedByteArray_method_get_string_from_wchar>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:151
+msgid ":ref:`has<class_PackedByteArray_method_has>`\\ (\\ value\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:153
+msgid ":ref:`has_encoded_var<class_PackedByteArray_method_has_encoded_var>`\\ (\\ byte_offset\\: :ref:`int<class_int>`, allow_objects\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:155
+msgid ":ref:`hex_encode<class_PackedByteArray_method_hex_encode>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:157
+msgid ":ref:`insert<class_PackedByteArray_method_insert>`\\ (\\ at_index\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:159
+msgid ":ref:`is_empty<class_PackedByteArray_method_is_empty>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:161
+msgid ":ref:`push_back<class_PackedByteArray_method_push_back>`\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:163
+msgid ":ref:`remove_at<class_PackedByteArray_method_remove_at>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:165
+msgid ":ref:`resize<class_PackedByteArray_method_resize>`\\ (\\ new_size\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:167
+msgid ":ref:`reverse<class_PackedByteArray_method_reverse>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:169
+msgid ":ref:`rfind<class_PackedByteArray_method_rfind>`\\ (\\ value\\: :ref:`int<class_int>`, from\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:171
+msgid ":ref:`set<class_PackedByteArray_method_set>`\\ (\\ index\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:173
+msgid ":ref:`size<class_PackedByteArray_method_size>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:175
+msgid ":ref:`slice<class_PackedByteArray_method_slice>`\\ (\\ begin\\: :ref:`int<class_int>`, end\\: :ref:`int<class_int>` = 2147483647\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:177
+msgid ":ref:`sort<class_PackedByteArray_method_sort>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:179
+msgid ":ref:`PackedColorArray<class_PackedColorArray>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:179
+msgid ":ref:`to_color_array<class_PackedByteArray_method_to_color_array>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:181
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:181
+msgid ":ref:`to_float32_array<class_PackedByteArray_method_to_float32_array>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:183
+msgid ":ref:`PackedFloat64Array<class_PackedFloat64Array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:183
+msgid ":ref:`to_float64_array<class_PackedByteArray_method_to_float64_array>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:185
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:185
+msgid ":ref:`to_int32_array<class_PackedByteArray_method_to_int32_array>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:187
+msgid ":ref:`PackedInt64Array<class_PackedInt64Array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:187
+msgid ":ref:`to_int64_array<class_PackedByteArray_method_to_int64_array>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:189
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:189
+msgid ":ref:`to_vector2_array<class_PackedByteArray_method_to_vector2_array>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:191
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:191
+msgid ":ref:`to_vector3_array<class_PackedByteArray_method_to_vector3_array>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:193
+msgid ":ref:`PackedVector4Array<class_PackedVector4Array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:193
+msgid ":ref:`to_vector4_array<class_PackedByteArray_method_to_vector4_array>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:199
+msgid "Operators"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:205
+msgid ":ref:`operator !=<class_PackedByteArray_operator_neq_PackedByteArray>`\\ (\\ right\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:207
+msgid ":ref:`operator +<class_PackedByteArray_operator_sum_PackedByteArray>`\\ (\\ right\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:209
+msgid ":ref:`operator ==<class_PackedByteArray_operator_eq_PackedByteArray>`\\ (\\ right\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:211
+msgid ":ref:`operator []<class_PackedByteArray_operator_idx_int>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:221
+msgid "Constructor Descriptions"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:227
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **PackedByteArray**\\ (\\ ) :ref:`🔗<class_PackedByteArray_constructor_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:229
+msgid "Constructs an empty **PackedByteArray**."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:237
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **PackedByteArray**\\ (\\ from\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:239
+msgid "Constructs a **PackedByteArray** as a copy of the given **PackedByteArray**."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:247
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **PackedByteArray**\\ (\\ from\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:249
+msgid "Constructs a new **PackedByteArray**. Optionally, you can pass in a generic :ref:`Array<class_Array>` that will be converted."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:258
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:264
+msgid ":ref:`bool<class_bool>` **append**\\ (\\ value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_append>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:266
+msgid "Appends an element at the end of the array (alias of :ref:`push_back()<class_PackedByteArray_method_push_back>`)."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:276
+msgid "|void| **append_array**\\ (\\ array\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_PackedByteArray_method_append_array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:278
+msgid "Appends a **PackedByteArray** at the end of this array."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:288
+msgid ":ref:`int<class_int>` **bsearch**\\ (\\ value\\: :ref:`int<class_int>`, before\\: :ref:`bool<class_bool>` = true\\ ) |const| :ref:`🔗<class_PackedByteArray_method_bsearch>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:290
+msgid "Finds the index of an existing value (or the insertion index that maintains sorting order, if the value is not yet present in the array) using binary search. Optionally, a ``before`` specifier can be passed. If ``false``, the returned index comes after all existing entries of the value in the array."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:292
+msgid "\\ **Note:** Calling :ref:`bsearch()<class_PackedByteArray_method_bsearch>` on an unsorted array results in unexpected behavior."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:302
+msgid "|void| **bswap16**\\ (\\ offset\\: :ref:`int<class_int>` = 0, count\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_PackedByteArray_method_bswap16>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:304
+msgid "Swaps the byte order of ``count`` 16-bit segments of the array starting at ``offset``. Swap is done in-place. If ``count`` is less than zero, all segments to the end of array are processed, if processed data size is not a multiple of 2, the byte after the last processed 16-bit segment is not modified."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:314
+msgid "|void| **bswap32**\\ (\\ offset\\: :ref:`int<class_int>` = 0, count\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_PackedByteArray_method_bswap32>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:316
+msgid "Swaps the byte order of ``count`` 32-bit segments of the array starting at ``offset``. Swap is done in-place. If ``count`` is less than zero, all segments to the end of array are processed, if processed data size is not a multiple of 4, bytes after the last processed 32-bit segment are not modified."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:326
+msgid "|void| **bswap64**\\ (\\ offset\\: :ref:`int<class_int>` = 0, count\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_PackedByteArray_method_bswap64>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:328
+msgid "Swaps the byte order of ``count`` 64-bit segments of the array starting at ``offset``. Swap is done in-place. If ``count`` is less than zero, all segments to the end of array are processed, if processed data size is not a multiple of 8, bytes after the last processed 64-bit segment are not modified."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:338
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_PackedByteArray_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:340
+msgid "Clears the array. This is equivalent to using :ref:`resize()<class_PackedByteArray_method_resize>` with a size of ``0``."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:350
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **compress**\\ (\\ compression_mode\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_PackedByteArray_method_compress>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:352
+msgid "Returns a new **PackedByteArray** with the data compressed. Set the compression mode using one of :ref:`CompressionMode<enum_FileAccess_CompressionMode>`'s constants."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:362
+msgid ":ref:`int<class_int>` **count**\\ (\\ value\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_count>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:364
+msgid "Returns the number of times an element is in the array."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:374
+msgid ":ref:`float<class_float>` **decode_double**\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_double>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:376
+msgid "Decodes a 64-bit floating-point number from the bytes starting at ``byte_offset``. Fails if the byte count is insufficient. Returns ``0.0`` if a valid number can't be decoded."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:386
+msgid ":ref:`float<class_float>` **decode_float**\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_float>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:388
+msgid "Decodes a 32-bit floating-point number from the bytes starting at ``byte_offset``. Fails if the byte count is insufficient. Returns ``0.0`` if a valid number can't be decoded."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:398
+msgid ":ref:`float<class_float>` **decode_half**\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_half>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:400
+msgid "Decodes a 16-bit floating-point number from the bytes starting at ``byte_offset``. Fails if the byte count is insufficient. Returns ``0.0`` if a valid number can't be decoded."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:410
+msgid ":ref:`int<class_int>` **decode_s8**\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_s8>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:412
+msgid "Decodes a 8-bit signed integer number from the bytes starting at ``byte_offset``. Fails if the byte count is insufficient. Returns ``0`` if a valid number can't be decoded."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:422
+msgid ":ref:`int<class_int>` **decode_s16**\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_s16>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:424
+msgid "Decodes a 16-bit signed integer number from the bytes starting at ``byte_offset``. Fails if the byte count is insufficient. Returns ``0`` if a valid number can't be decoded."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:434
+msgid ":ref:`int<class_int>` **decode_s32**\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_s32>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:436
+msgid "Decodes a 32-bit signed integer number from the bytes starting at ``byte_offset``. Fails if the byte count is insufficient. Returns ``0`` if a valid number can't be decoded."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:446
+msgid ":ref:`int<class_int>` **decode_s64**\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_s64>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:448
+msgid "Decodes a 64-bit signed integer number from the bytes starting at ``byte_offset``. Fails if the byte count is insufficient. Returns ``0`` if a valid number can't be decoded."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:458
+msgid ":ref:`int<class_int>` **decode_u8**\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_u8>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:460
+msgid "Decodes a 8-bit unsigned integer number from the bytes starting at ``byte_offset``. Fails if the byte count is insufficient. Returns ``0`` if a valid number can't be decoded."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:470
+msgid ":ref:`int<class_int>` **decode_u16**\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_u16>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:472
+msgid "Decodes a 16-bit unsigned integer number from the bytes starting at ``byte_offset``. Fails if the byte count is insufficient. Returns ``0`` if a valid number can't be decoded."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:482
+msgid ":ref:`int<class_int>` **decode_u32**\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_u32>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:484
+msgid "Decodes a 32-bit unsigned integer number from the bytes starting at ``byte_offset``. Fails if the byte count is insufficient. Returns ``0`` if a valid number can't be decoded."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:494
+msgid ":ref:`int<class_int>` **decode_u64**\\ (\\ byte_offset\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_u64>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:496
+msgid "Decodes a 64-bit unsigned integer number from the bytes starting at ``byte_offset``. Fails if the byte count is insufficient. Returns ``0`` if a valid number can't be decoded."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:506
+msgid ":ref:`Variant<class_Variant>` **decode_var**\\ (\\ byte_offset\\: :ref:`int<class_int>`, allow_objects\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_var>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:508
+msgid "Decodes a :ref:`Variant<class_Variant>` from the bytes starting at ``byte_offset``. Returns ``null`` if a valid variant can't be decoded or the value is :ref:`Object<class_Object>`-derived and ``allow_objects`` is ``false``."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:518
+msgid ":ref:`int<class_int>` **decode_var_size**\\ (\\ byte_offset\\: :ref:`int<class_int>`, allow_objects\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decode_var_size>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:520
+msgid "Decodes a size of a :ref:`Variant<class_Variant>` from the bytes starting at ``byte_offset``. Requires at least 4 bytes of data starting at the offset, otherwise fails."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:530
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **decompress**\\ (\\ buffer_size\\: :ref:`int<class_int>`, compression_mode\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decompress>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:532
+msgid "Returns a new **PackedByteArray** with the data decompressed. Set ``buffer_size`` to the size of the uncompressed data. Set the compression mode using one of :ref:`CompressionMode<enum_FileAccess_CompressionMode>`'s constants."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:534
+#: ../../classes/class_packedbytearray.rst:552
+msgid "\\ **Note:** Decompression is not guaranteed to work with data not compressed by Godot, for example if data compressed with the deflate compression mode lacks a checksum or header."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:544
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **decompress_dynamic**\\ (\\ max_output_size\\: :ref:`int<class_int>`, compression_mode\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_PackedByteArray_method_decompress_dynamic>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:546
+msgid "Returns a new **PackedByteArray** with the data decompressed. Set the compression mode using one of :ref:`CompressionMode<enum_FileAccess_CompressionMode>`'s constants. **This method only accepts brotli, gzip, and deflate compression modes.**\\"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:548
+msgid "This method is potentially slower than :ref:`decompress()<class_PackedByteArray_method_decompress>`, as it may have to re-allocate its output buffer multiple times while decompressing, whereas :ref:`decompress()<class_PackedByteArray_method_decompress>` knows it's output buffer size from the beginning."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:550
+msgid "GZIP has a maximal compression ratio of 1032:1, meaning it's very possible for a small compressed payload to decompress to a potentially very large output. To guard against this, you may provide a maximum size this function is allowed to allocate in bytes via ``max_output_size``. Passing -1 will allow for unbounded output. If any positive value is passed, and the decompression exceeds that amount in bytes, then an error will be returned."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:562
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **duplicate**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_duplicate>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:564
+msgid "Creates a copy of the array, and returns it."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:574
+msgid "|void| **encode_double**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PackedByteArray_method_encode_double>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:576
+msgid "Encodes a 64-bit floating-point number as bytes at the index of ``byte_offset`` bytes. The array must have at least 8 bytes of allocated space, starting at the offset."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:586
+msgid "|void| **encode_float**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PackedByteArray_method_encode_float>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:588
+msgid "Encodes a 32-bit floating-point number as bytes at the index of ``byte_offset`` bytes. The array must have at least 4 bytes of space, starting at the offset."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:598
+msgid "|void| **encode_half**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PackedByteArray_method_encode_half>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:600
+msgid "Encodes a 16-bit floating-point number as bytes at the index of ``byte_offset`` bytes. The array must have at least 2 bytes of space, starting at the offset."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:610
+msgid "|void| **encode_s8**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_encode_s8>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:612
+msgid "Encodes a 8-bit signed integer number (signed byte) at the index of ``byte_offset`` bytes. The array must have at least 1 byte of space, starting at the offset."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:622
+msgid "|void| **encode_s16**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_encode_s16>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:624
+msgid "Encodes a 16-bit signed integer number as bytes at the index of ``byte_offset`` bytes. The array must have at least 2 bytes of space, starting at the offset."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:634
+msgid "|void| **encode_s32**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_encode_s32>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:636
+msgid "Encodes a 32-bit signed integer number as bytes at the index of ``byte_offset`` bytes. The array must have at least 4 bytes of space, starting at the offset."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:646
+msgid "|void| **encode_s64**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_encode_s64>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:648
+msgid "Encodes a 64-bit signed integer number as bytes at the index of ``byte_offset`` bytes. The array must have at least 8 bytes of space, starting at the offset."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:658
+msgid "|void| **encode_u8**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_encode_u8>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:660
+msgid "Encodes a 8-bit unsigned integer number (byte) at the index of ``byte_offset`` bytes. The array must have at least 1 byte of space, starting at the offset."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:670
+msgid "|void| **encode_u16**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_encode_u16>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:672
+msgid "Encodes a 16-bit unsigned integer number as bytes at the index of ``byte_offset`` bytes. The array must have at least 2 bytes of space, starting at the offset."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:682
+msgid "|void| **encode_u32**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_encode_u32>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:684
+msgid "Encodes a 32-bit unsigned integer number as bytes at the index of ``byte_offset`` bytes. The array must have at least 4 bytes of space, starting at the offset."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:694
+msgid "|void| **encode_u64**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_encode_u64>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:696
+msgid "Encodes a 64-bit unsigned integer number as bytes at the index of ``byte_offset`` bytes. The array must have at least 8 bytes of space, starting at the offset."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:706
+msgid ":ref:`int<class_int>` **encode_var**\\ (\\ byte_offset\\: :ref:`int<class_int>`, value\\: :ref:`Variant<class_Variant>`, allow_objects\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PackedByteArray_method_encode_var>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:708
+msgid "Encodes a :ref:`Variant<class_Variant>` at the index of ``byte_offset`` bytes. A sufficient space must be allocated, depending on the encoded variant's size. If ``allow_objects`` is ``false``, :ref:`Object<class_Object>`-derived values are not permitted and will instead be serialized as ID-only."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:718
+msgid ":ref:`bool<class_bool>` **erase**\\ (\\ value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_erase>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:720
+msgid "Removes the first occurrence of a value from the array and returns ``true``. If the value does not exist in the array, nothing happens and ``false`` is returned. To remove an element by index, use :ref:`remove_at()<class_PackedByteArray_method_remove_at>` instead."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:730
+msgid "|void| **fill**\\ (\\ value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_fill>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:732
+msgid "Assigns the given value to all elements in the array. This can typically be used together with :ref:`resize()<class_PackedByteArray_method_resize>` to create an array with a given size and initialized elements."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:742
+msgid ":ref:`int<class_int>` **find**\\ (\\ value\\: :ref:`int<class_int>`, from\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_PackedByteArray_method_find>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:744
+msgid "Searches the array for a value and returns its index or ``-1`` if not found. Optionally, the initial search index can be passed."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:754
+msgid ":ref:`int<class_int>` **get**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_get>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:756
+msgid "Returns the byte at the given ``index`` in the array. If ``index`` is out-of-bounds or negative, this method fails and returns ``0``."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:758
+msgid "This method is similar (but not identical) to the ``[]`` operator. Most notably, when this method fails, it doesn't pause project execution if run from the editor."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:768
+msgid ":ref:`String<class_String>` **get_string_from_ascii**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_get_string_from_ascii>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:770
+msgid "Converts ASCII/Latin-1 encoded array to :ref:`String<class_String>`. Fast alternative to :ref:`get_string_from_utf8()<class_PackedByteArray_method_get_string_from_utf8>` if the content is ASCII/Latin-1 only. Unlike the UTF-8 function this function maps every byte to a character in the array. Multibyte sequences will not be interpreted correctly. For parsing user input always use :ref:`get_string_from_utf8()<class_PackedByteArray_method_get_string_from_utf8>`. This is the inverse of :ref:`String.to_ascii_buffer()<class_String_method_to_ascii_buffer>`."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:780
+msgid ":ref:`String<class_String>` **get_string_from_multibyte_char**\\ (\\ encoding\\: :ref:`String<class_String>` = \"\"\\ ) |const| :ref:`🔗<class_PackedByteArray_method_get_string_from_multibyte_char>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:782
+msgid "Converts system multibyte code page encoded array to :ref:`String<class_String>`. If conversion fails, empty string is returned. This is the inverse of :ref:`String.to_multibyte_char_buffer()<class_String_method_to_multibyte_char_buffer>`."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:784
+msgid "The values permitted for ``encoding`` are system dependent. If ``encoding`` is empty string, system default encoding is used."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:786
+msgid "For Windows, see `Code Page Identifiers <https://learn.microsoft.com/en-us/windows/win32/Intl/code-page-identifiers>`__ .NET names."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:788
+msgid "For macOS and Linux/BSD, see ``libiconv`` library documentation and ``iconv --list`` for a list of supported encodings."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:798
+msgid ":ref:`String<class_String>` **get_string_from_utf8**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_get_string_from_utf8>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:800
+msgid "Converts UTF-8 encoded array to :ref:`String<class_String>`. Slower than :ref:`get_string_from_ascii()<class_PackedByteArray_method_get_string_from_ascii>` but supports UTF-8 encoded data. Use this function if you are unsure about the source of the data. For user input this function should always be preferred. Returns empty string if source array is not valid UTF-8 string. This is the inverse of :ref:`String.to_utf8_buffer()<class_String_method_to_utf8_buffer>`."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:810
+msgid ":ref:`String<class_String>` **get_string_from_utf16**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_get_string_from_utf16>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:812
+msgid "Converts UTF-16 encoded array to :ref:`String<class_String>`. If the BOM is missing, little-endianness is assumed. Returns empty string if source array is not valid UTF-16 string. This is the inverse of :ref:`String.to_utf16_buffer()<class_String_method_to_utf16_buffer>`."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:822
+msgid ":ref:`String<class_String>` **get_string_from_utf32**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_get_string_from_utf32>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:824
+msgid "Converts UTF-32 encoded array to :ref:`String<class_String>`. Returns empty string if source array is not valid UTF-32 string. This is the inverse of :ref:`String.to_utf32_buffer()<class_String_method_to_utf32_buffer>`."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:834
+msgid ":ref:`String<class_String>` **get_string_from_wchar**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_get_string_from_wchar>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:836
+msgid "Converts wide character (``wchar_t``, UTF-16 on Windows, UTF-32 on other platforms) encoded array to :ref:`String<class_String>`. Returns empty string if source array is not valid wide string. This is the inverse of :ref:`String.to_wchar_buffer()<class_String_method_to_wchar_buffer>`."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:846
+msgid ":ref:`bool<class_bool>` **has**\\ (\\ value\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedByteArray_method_has>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:848
+msgid "Returns ``true`` if the array contains ``value``."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:858
+msgid ":ref:`bool<class_bool>` **has_encoded_var**\\ (\\ byte_offset\\: :ref:`int<class_int>`, allow_objects\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_PackedByteArray_method_has_encoded_var>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:860
+msgid "Returns ``true`` if a valid :ref:`Variant<class_Variant>` value can be decoded at the ``byte_offset``. Returns ``false`` otherwise or when the value is :ref:`Object<class_Object>`-derived and ``allow_objects`` is ``false``."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:870
+msgid ":ref:`String<class_String>` **hex_encode**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_hex_encode>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:872
+msgid "Returns a hexadecimal representation of this array as a :ref:`String<class_String>`."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:897
+msgid ":ref:`int<class_int>` **insert**\\ (\\ at_index\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_insert>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:899
+msgid "Inserts a new element at a given position in the array. The position must be valid, or at the end of the array (``idx == size()``)."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:909
+msgid ":ref:`bool<class_bool>` **is_empty**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_is_empty>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:911
+msgid "Returns ``true`` if the array is empty."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:921
+msgid ":ref:`bool<class_bool>` **push_back**\\ (\\ value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_push_back>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:923
+msgid "Appends an element at the end of the array."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:933
+msgid "|void| **remove_at**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_remove_at>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:935
+msgid "Removes an element from the array by index."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:945
+msgid ":ref:`int<class_int>` **resize**\\ (\\ new_size\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_resize>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:947
+msgid "Sets the size of the array. If the array is grown, reserves elements at the end of the array. If the array is shrunk, truncates the array to the new size. Calling :ref:`resize()<class_PackedByteArray_method_resize>` once and assigning the new values is faster than adding new elements one by one."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:949
+msgid "Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` on success, or one of the following :ref:`Error<enum_@GlobalScope_Error>` constants if this method fails: :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` if the size is negative, or :ref:`@GlobalScope.ERR_OUT_OF_MEMORY<class_@GlobalScope_constant_ERR_OUT_OF_MEMORY>` if allocations fail. Use :ref:`size()<class_PackedByteArray_method_size>` to find the actual size of the array after resize."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:959
+msgid "|void| **reverse**\\ (\\ ) :ref:`🔗<class_PackedByteArray_method_reverse>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:961
+msgid "Reverses the order of the elements in the array."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:971
+msgid ":ref:`int<class_int>` **rfind**\\ (\\ value\\: :ref:`int<class_int>`, from\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_PackedByteArray_method_rfind>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:973
+msgid "Searches the array in reverse order. Optionally, a start search index can be passed. If negative, the start index is considered relative to the end of the array."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:983
+msgid "|void| **set**\\ (\\ index\\: :ref:`int<class_int>`, value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_method_set>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:985
+msgid "Changes the byte at the given index."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:995
+msgid ":ref:`int<class_int>` **size**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_size>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:997
+msgid "Returns the number of elements in the array."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1007
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **slice**\\ (\\ begin\\: :ref:`int<class_int>`, end\\: :ref:`int<class_int>` = 2147483647\\ ) |const| :ref:`🔗<class_PackedByteArray_method_slice>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1009
+msgid "Returns the slice of the **PackedByteArray**, from ``begin`` (inclusive) to ``end`` (exclusive), as a new **PackedByteArray**."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1011
+msgid "The absolute value of ``begin`` and ``end`` will be clamped to the array size, so the default value for ``end`` makes it slice to the size of the array by default (i.e. ``arr.slice(1)`` is a shorthand for ``arr.slice(1, arr.size())``)."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1013
+msgid "If either ``begin`` or ``end`` are negative, they will be relative to the end of the array (i.e. ``arr.slice(0, -2)`` is a shorthand for ``arr.slice(0, arr.size() - 2)``)."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1023
+msgid "|void| **sort**\\ (\\ ) :ref:`🔗<class_PackedByteArray_method_sort>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1025
+msgid "Sorts the elements of the array in ascending order."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1035
+msgid ":ref:`PackedColorArray<class_PackedColorArray>` **to_color_array**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_to_color_array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1037
+msgid "Returns a copy of the data converted to a :ref:`PackedColorArray<class_PackedColorArray>`, where each block of 16 bytes has been converted to a :ref:`Color<class_Color>` variant."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1039
+msgid "\\ **Note:** The size of the input array must be a multiple of 16 (size of four 32-bit float variables). The size of the new array will be ``byte_array.size() / 16``. If the original data can't be converted to :ref:`Color<class_Color>` variants, the resulting data is undefined."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1049
+msgid ":ref:`PackedFloat32Array<class_PackedFloat32Array>` **to_float32_array**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_to_float32_array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1051
+msgid "Returns a copy of the data converted to a :ref:`PackedFloat32Array<class_PackedFloat32Array>`, where each block of 4 bytes has been converted to a 32-bit float (C++ ``float``)."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1053
+msgid "The size of the input array must be a multiple of 4 (size of 32-bit float). The size of the new array will be ``byte_array.size() / 4``."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1055
+msgid "If the original data can't be converted to 32-bit floats, the resulting data is undefined."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1065
+msgid ":ref:`PackedFloat64Array<class_PackedFloat64Array>` **to_float64_array**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_to_float64_array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1067
+msgid "Returns a copy of the data converted to a :ref:`PackedFloat64Array<class_PackedFloat64Array>`, where each block of 8 bytes has been converted to a 64-bit float (C++ ``double``, Godot :ref:`float<class_float>`)."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1069
+msgid "The size of the input array must be a multiple of 8 (size of 64-bit double). The size of the new array will be ``byte_array.size() / 8``."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1071
+msgid "If the original data can't be converted to 64-bit floats, the resulting data is undefined."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1081
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>` **to_int32_array**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_to_int32_array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1083
+msgid "Returns a copy of the data converted to a :ref:`PackedInt32Array<class_PackedInt32Array>`, where each block of 4 bytes has been converted to a signed 32-bit integer (C++ ``int32_t``)."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1085
+msgid "The size of the input array must be a multiple of 4 (size of 32-bit integer). The size of the new array will be ``byte_array.size() / 4``."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1087
+msgid "If the original data can't be converted to signed 32-bit integers, the resulting data is undefined."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1097
+msgid ":ref:`PackedInt64Array<class_PackedInt64Array>` **to_int64_array**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_to_int64_array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1099
+msgid "Returns a copy of the data converted to a :ref:`PackedInt64Array<class_PackedInt64Array>`, where each block of 8 bytes has been converted to a signed 64-bit integer (C++ ``int64_t``, Godot :ref:`int<class_int>`)."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1101
+msgid "The size of the input array must be a multiple of 8 (size of 64-bit integer). The size of the new array will be ``byte_array.size() / 8``."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1103
+msgid "If the original data can't be converted to signed 64-bit integers, the resulting data is undefined."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1113
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>` **to_vector2_array**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_to_vector2_array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1115
+msgid "Returns a copy of the data converted to a :ref:`PackedVector2Array<class_PackedVector2Array>`, where each block of 8 bytes or 16 bytes (32-bit or 64-bit) has been converted to a :ref:`Vector2<class_Vector2>` variant."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1117
+msgid "\\ **Note:** The size of the input array must be a multiple of 8 or 16 (depending on the build settings, see :ref:`Vector2<class_Vector2>` for more details). The size of the new array will be ``byte_array.size() / (8 or 16)``. If the original data can't be converted to :ref:`Vector2<class_Vector2>` variants, the resulting data is undefined."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1127
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **to_vector3_array**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_to_vector3_array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1129
+msgid "Returns a copy of the data converted to a :ref:`PackedVector3Array<class_PackedVector3Array>`, where each block of 12 or 24 bytes (32-bit or 64-bit) has been converted to a :ref:`Vector3<class_Vector3>` variant."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1131
+msgid "\\ **Note:** The size of the input array must be a multiple of 12 or 24 (depending on the build settings, see :ref:`Vector3<class_Vector3>` for more details). The size of the new array will be ``byte_array.size() / (12 or 24)``. If the original data can't be converted to :ref:`Vector3<class_Vector3>` variants, the resulting data is undefined."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1141
+msgid ":ref:`PackedVector4Array<class_PackedVector4Array>` **to_vector4_array**\\ (\\ ) |const| :ref:`🔗<class_PackedByteArray_method_to_vector4_array>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1143
+msgid "Returns a copy of the data converted to a :ref:`PackedVector4Array<class_PackedVector4Array>`, where each block of 16 or 32 bytes (32-bit or 64-bit) has been converted to a :ref:`Vector4<class_Vector4>` variant."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1145
+msgid "\\ **Note:** The size of the input array must be a multiple of 16 or 32 (depending on the build settings, see :ref:`Vector4<class_Vector4>` for more details). The size of the new array will be ``byte_array.size() / (16 or 32)``. If the original data can't be converted to :ref:`Vector4<class_Vector4>` variants, the resulting data is undefined."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1154
+msgid "Operator Descriptions"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1160
+msgid ":ref:`bool<class_bool>` **operator !=**\\ (\\ right\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_PackedByteArray_operator_neq_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1162
+msgid "Returns ``true`` if contents of the arrays differ."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1172
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **operator +**\\ (\\ right\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_PackedByteArray_operator_sum_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1174
+msgid "Returns a new **PackedByteArray** with contents of ``right`` added at the end of this array. For better performance, consider using :ref:`append_array()<class_PackedByteArray_method_append_array>` instead."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1184
+msgid ":ref:`bool<class_bool>` **operator ==**\\ (\\ right\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_PackedByteArray_operator_eq_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1186
+msgid "Returns ``true`` if contents of both arrays are the same, i.e. they have all equal bytes at the corresponding indices."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1196
+msgid ":ref:`int<class_int>` **operator []**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedByteArray_operator_idx_int>`"
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1198
+msgid "Returns the byte at index ``index``. Negative indices can be used to access the elements starting from the end. Using index out of array's bounds will result in an error."
+msgstr ""
+
+#: ../../classes/class_packedbytearray.rst:1200
+msgid "Note that the byte is returned as a 64-bit :ref:`int<class_int>`."
+msgstr ""

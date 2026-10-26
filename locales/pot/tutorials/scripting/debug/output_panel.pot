@@ -1,0 +1,157 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/debug/output_panel.rst:4
+msgid "Output panel"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:6
+msgid "The output panel is found at the bottom of the screen. Click on **Output** to open it."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:10
+msgid "The output panel provides several features to make viewing text printed by the project (and editor) easier."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:15
+msgid "The output panel automatically opens when running a project by default. You can control this behavior by changing the **Run > Bottom Panel > Action on Play** editor setting."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:20
+msgid "Message categories"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:22
+msgid "Four message categories are available:"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:24
+msgid "**Log:** Standard messages printed by the project. Displayed in white or black (depending on the editor theme)."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:26
+msgid "**Error:** Messages printed by the project or editor that indicate a failure of some kind. Displayed in red."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:28
+msgid "**Warning:** Messages printed by the project or editor that report important information, but do not indicate a failure. Displayed in yellow."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:30
+msgid "**Editor:** Messages printed by the editor, typically intended to be traces of undo/redo actions. Displayed in gray."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:34
+msgid "Filtering messages"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:36
+msgid "By clicking on the buttons on the right, you can hide certain message categories. This can make it easier to find specific messages you're looking for."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:39
+msgid "You can also filter messages by their text content using the **Filter Messages** box at the bottom of the Output panel."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:43
+msgid "Clearing messages"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:45
+msgid "When running the project, existing messages are automatically cleared by default. This is controlled by the **Run > Output > Always Clear Output on Play** editor setting. Additionally, you can manually clear messages by clicking the \"cleaning brush\" icon in the top-right corner of the Output panel."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:53
+msgid "Printing messages"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:55
+msgid "Several methods are available to print messages:"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:57
+msgid ":ref:`print() <class_@GlobalScope_method_print>`: Prints a message. This method accepts multiple arguments which are concatenated together upon printing. This method has variants that separate arguments with tabs and spaces respectively: :ref:`printt() <class_@GlobalScope_method_printt>` and :ref:`prints() <class_@GlobalScope_method_prints>`."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:61
+msgid ":ref:`print_rich() <class_@GlobalScope_method_print_rich>`: Same as ``print()``, but BBCode can be used to format the text that is printed (see below)."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:63
+msgid ":ref:`push_error() <class_@GlobalScope_method_push_error>`: Prints an error message. When an error is printed in a running project, it's displayed in the **Debugger > Errors** tab instead."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:66
+msgid ":ref:`push_warning() <class_@GlobalScope_method_push_warning>`: Prints a warning message. When a warning is printed in a running project, it's displayed in the **Debugger > Errors** tab instead."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:70
+msgid "For more complex use cases, these can be used:"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:72
+msgid ":ref:`print_verbose() <class_@GlobalScope_method_print_verbose>`: Same as ``print()``, but only prints when verbose mode is enabled in the Project Settings or the project is run with the ``--verbose`` command line argument."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:75
+msgid ":ref:`printerr() <class_@GlobalScope_method_printerr>`: Same as ``print()``, but prints to the standard error stream instead of the standard output string. ``push_error()`` should be preferred in most cases."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:78
+msgid ":ref:`printraw() <class_@GlobalScope_method_printraw>`: Same as ``print()``, but prints without a blank line at the end. This is the only method that does **not** print to the editor Output panel. It prints to the standard output stream *only*, which means it's still included in file logging."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:83
+msgid ":ref:`print_debug() <class_@GDScript_method_print_debug>`: Same as ``print()``, but adds the current stack frame on a new line at the end. Only supported when running from the editor, or when the project is exported in debug mode."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:86
+msgid ":ref:`print_stack() <class_@GDScript_method_print_stack>`: Print a stack trace from the current location. Only supported when running from the editor, or when the project is exported in debug mode."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:89
+msgid ":ref:`print_tree() <class_Node_method_print_tree>`: Prints the scene tree relative to the current node. Useful for debugging node structures created at runtime."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:91
+msgid ":ref:`print_tree_pretty() <class_Node_method_print_tree_pretty>`: Same as ``print_tree()``, but with Unicode characters for a more tree-like appearance. This relies on `box-drawing characters <https://en.wikipedia.org/wiki/Box-drawing_characters>`__, so it may not render correctly with all fonts."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:96
+msgid "To get more advanced formatting capabilities, consider using :ref:`doc_gdscript_printf` along with the above printing functions."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:101
+msgid "The engine's logging facilities are covered in the :ref:`logging <doc_logging>` documentation."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:107
+msgid "Printing rich text"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:109
+msgid "Using :ref:`print_rich() <class_@GlobalScope_method_print_rich>`, you can print rich text to the editor Output panel and standard output (visible when the user runs the project from a terminal). This works by converting the BBCode to `ANSI escape codes <https://en.wikipedia.org/wiki/ANSI_escape_code>`__ that the terminal understands."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:115
+msgid "In the editor output, all BBCode tags are recognized as usual. In the terminal output, only a subset of BBCode tags will work, as documented in the linked ``print_rich()`` method description above. In the terminal, the colors will look different depending on the user's theme, while colors in the editor will use the same colors as they would in the project."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/output_panel.rst:123
+msgid "ANSI escape code support varies across terminal emulators. The exact colors displayed in terminal output also depend on the terminal theme chosen by the user."
+msgstr ""

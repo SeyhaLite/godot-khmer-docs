@@ -1,0 +1,394 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_navigationregion2d.rst:11
+msgid "NavigationRegion2D"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:13
+msgid "**Experimental:** This class may be changed or removed in future versions."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:15
+msgid "**Inherits:** :ref:`Node2D<class_Node2D>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:17
+msgid "A traversable 2D region that :ref:`NavigationAgent2D<class_NavigationAgent2D>`\\ s can use for pathfinding."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:24
+msgid "A traversable 2D region based on a :ref:`NavigationPolygon<class_NavigationPolygon>` that :ref:`NavigationAgent2D<class_NavigationAgent2D>`\\ s can use for pathfinding."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:26
+msgid "Two regions can be connected to each other if they share a similar edge. You can set the minimum distance between two vertices required to connect two edges by using :ref:`NavigationServer2D.map_set_edge_connection_margin()<class_NavigationServer2D_method_map_set_edge_connection_margin>`."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:28
+msgid "\\ **Note:** Overlapping two regions' navigation polygons is not enough for connecting two regions. They must share a similar edge."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:30
+msgid "The pathfinding cost of entering a region from another region can be controlled with the :ref:`enter_cost<class_NavigationRegion2D_property_enter_cost>` value."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:32
+msgid "\\ **Note:** This value is not added to the path cost when the start position is already inside this region."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:34
+msgid "The pathfinding cost of traveling distances inside this region can be controlled with the :ref:`travel_cost<class_NavigationRegion2D_property_travel_cost>` multiplier."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:36
+msgid "\\ **Note:** This node caches changes to its properties, so if you make changes to the underlying region :ref:`RID<class_RID>` in :ref:`NavigationServer2D<class_NavigationServer2D>`, they will not be reflected in this node's properties."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:41
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:43
+msgid ":doc:`Using NavigationRegions <../tutorials/navigation/navigation_using_navigationregions>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:48
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:54
+#: ../../classes/class_navigationregion2d.rst:64
+#: ../../classes/class_navigationregion2d.rst:80
+#: ../../classes/class_navigationregion2d.rst:88
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:54
+msgid ":ref:`enabled<class_NavigationRegion2D_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:54
+#: ../../classes/class_navigationregion2d.rst:64
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:56
+#: ../../classes/class_navigationregion2d.rst:62
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:56
+msgid ":ref:`enter_cost<class_NavigationRegion2D_property_enter_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:56
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:58
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:58
+msgid ":ref:`navigation_layers<class_NavigationRegion2D_property_navigation_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:58
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:60
+msgid ":ref:`NavigationPolygon<class_NavigationPolygon>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:60
+msgid ":ref:`navigation_polygon<class_NavigationRegion2D_property_navigation_polygon>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:62
+msgid ":ref:`travel_cost<class_NavigationRegion2D_property_travel_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:62
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:64
+msgid ":ref:`use_edge_connections<class_NavigationRegion2D_property_use_edge_connections>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:70
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:76
+#: ../../classes/class_navigationregion2d.rst:90
+#: ../../classes/class_navigationregion2d.rst:92
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:76
+msgid ":ref:`bake_navigation_polygon<class_NavigationRegion2D_method_bake_navigation_polygon>`\\ (\\ on_thread\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:78
+msgid ":ref:`Rect2<class_Rect2>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:78
+msgid ":ref:`get_bounds<class_NavigationRegion2D_method_get_bounds>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:80
+msgid ":ref:`get_navigation_layer_value<class_NavigationRegion2D_method_get_navigation_layer_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:82
+#: ../../classes/class_navigationregion2d.rst:84
+#: ../../classes/class_navigationregion2d.rst:86
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:82
+msgid ":ref:`get_navigation_map<class_NavigationRegion2D_method_get_navigation_map>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:84
+msgid ":ref:`get_region_rid<class_NavigationRegion2D_method_get_region_rid>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:86
+msgid ":ref:`get_rid<class_NavigationRegion2D_method_get_rid>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:88
+msgid ":ref:`is_baking<class_NavigationRegion2D_method_is_baking>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:90
+msgid ":ref:`set_navigation_layer_value<class_NavigationRegion2D_method_set_navigation_layer_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:92
+msgid ":ref:`set_navigation_map<class_NavigationRegion2D_method_set_navigation_map>`\\ (\\ navigation_map\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:102
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:108
+msgid "**bake_finished**\\ (\\ ) :ref:`🔗<class_NavigationRegion2D_signal_bake_finished>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:110
+msgid "Emitted when a navigation polygon bake operation is completed."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:120
+msgid "**navigation_polygon_changed**\\ (\\ ) :ref:`🔗<class_NavigationRegion2D_signal_navigation_polygon_changed>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:122
+msgid "Emitted when the used navigation polygon is replaced or changes to the internals of the current navigation polygon are committed."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:131
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:137
+msgid ":ref:`bool<class_bool>` **enabled** = ``true`` :ref:`🔗<class_NavigationRegion2D_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:141
+msgid "|void| **set_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:142
+msgid ":ref:`bool<class_bool>` **is_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:144
+msgid "Determines if the **NavigationRegion2D** is enabled or disabled."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:154
+msgid ":ref:`float<class_float>` **enter_cost** = ``0.0`` :ref:`🔗<class_NavigationRegion2D_property_enter_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:158
+msgid "|void| **set_enter_cost**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:159
+msgid ":ref:`float<class_float>` **get_enter_cost**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:161
+msgid "When pathfinding enters this region's navigation mesh from another regions navigation mesh the :ref:`enter_cost<class_NavigationRegion2D_property_enter_cost>` value is added to the path distance for determining the shortest path."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:171
+msgid ":ref:`int<class_int>` **navigation_layers** = ``1`` :ref:`🔗<class_NavigationRegion2D_property_navigation_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:175
+msgid "|void| **set_navigation_layers**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:176
+msgid ":ref:`int<class_int>` **get_navigation_layers**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:178
+msgid "A bitfield determining all navigation layers the region belongs to. These navigation layers can be checked upon when requesting a path with :ref:`NavigationServer2D.map_get_path()<class_NavigationServer2D_method_map_get_path>`."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:188
+msgid ":ref:`NavigationPolygon<class_NavigationPolygon>` **navigation_polygon** :ref:`🔗<class_NavigationRegion2D_property_navigation_polygon>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:192
+msgid "|void| **set_navigation_polygon**\\ (\\ value\\: :ref:`NavigationPolygon<class_NavigationPolygon>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:193
+msgid ":ref:`NavigationPolygon<class_NavigationPolygon>` **get_navigation_polygon**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:195
+msgid "The :ref:`NavigationPolygon<class_NavigationPolygon>` resource to use."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:205
+msgid ":ref:`float<class_float>` **travel_cost** = ``1.0`` :ref:`🔗<class_NavigationRegion2D_property_travel_cost>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:209
+msgid "|void| **set_travel_cost**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:210
+msgid ":ref:`float<class_float>` **get_travel_cost**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:212
+msgid "When pathfinding moves inside this region's navigation mesh the traveled distances are multiplied with :ref:`travel_cost<class_NavigationRegion2D_property_travel_cost>` for determining the shortest path."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:222
+msgid ":ref:`bool<class_bool>` **use_edge_connections** = ``true`` :ref:`🔗<class_NavigationRegion2D_property_use_edge_connections>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:226
+msgid "|void| **set_use_edge_connections**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:227
+msgid ":ref:`bool<class_bool>` **get_use_edge_connections**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:229
+msgid "If enabled the navigation region will use edge connections to connect with other navigation regions within proximity of the navigation map edge connection margin."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:238
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:244
+msgid "|void| **bake_navigation_polygon**\\ (\\ on_thread\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_NavigationRegion2D_method_bake_navigation_polygon>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:246
+msgid "Bakes the :ref:`NavigationPolygon<class_NavigationPolygon>`. If ``on_thread`` is set to ``true`` (default), the baking is done on a separate thread."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:256
+msgid ":ref:`Rect2<class_Rect2>` **get_bounds**\\ (\\ ) |const| :ref:`🔗<class_NavigationRegion2D_method_get_bounds>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:258
+msgid "Returns the axis-aligned rectangle for the region's transformed navigation mesh."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:268
+msgid ":ref:`bool<class_bool>` **get_navigation_layer_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_NavigationRegion2D_method_get_navigation_layer_value>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:270
+msgid "Returns whether or not the specified layer of the :ref:`navigation_layers<class_NavigationRegion2D_property_navigation_layers>` bitmask is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:280
+msgid ":ref:`RID<class_RID>` **get_navigation_map**\\ (\\ ) |const| :ref:`🔗<class_NavigationRegion2D_method_get_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:282
+msgid "Returns the current navigation map :ref:`RID<class_RID>` used by this region."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:292
+msgid ":ref:`RID<class_RID>` **get_region_rid**\\ (\\ ) |const| :ref:`🔗<class_NavigationRegion2D_method_get_region_rid>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:294
+msgid "**Deprecated:** Use :ref:`get_rid()<class_NavigationRegion2D_method_get_rid>` instead."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:296
+msgid "Returns the :ref:`RID<class_RID>` of this region on the :ref:`NavigationServer2D<class_NavigationServer2D>`."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:306
+msgid ":ref:`RID<class_RID>` **get_rid**\\ (\\ ) |const| :ref:`🔗<class_NavigationRegion2D_method_get_rid>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:308
+msgid "Returns the :ref:`RID<class_RID>` of this region on the :ref:`NavigationServer2D<class_NavigationServer2D>`. Combined with :ref:`NavigationServer2D.map_get_closest_point_owner()<class_NavigationServer2D_method_map_get_closest_point_owner>` can be used to identify the **NavigationRegion2D** closest to a point on the merged navigation map."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:318
+msgid ":ref:`bool<class_bool>` **is_baking**\\ (\\ ) |const| :ref:`🔗<class_NavigationRegion2D_method_is_baking>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:320
+msgid "Returns ``true`` when the :ref:`NavigationPolygon<class_NavigationPolygon>` is being baked on a background thread."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:330
+msgid "|void| **set_navigation_layer_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationRegion2D_method_set_navigation_layer_value>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:332
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`navigation_layers<class_NavigationRegion2D_property_navigation_layers>` bitmask, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:342
+msgid "|void| **set_navigation_map**\\ (\\ navigation_map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_NavigationRegion2D_method_set_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationregion2d.rst:344
+msgid "Sets the :ref:`RID<class_RID>` of the navigation map this region should use. By default the region will automatically join the :ref:`World2D<class_World2D>` default navigation map so this function is only required to override the default map."
+msgstr ""

@@ -1,0 +1,109 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:11
+msgid "OpenXRAndroidThreadSettingsExtension"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:13
+msgid "**Inherits:** :ref:`OpenXRExtensionWrapper<class_OpenXRExtensionWrapper>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:15
+msgid "Wraps the `XR_KHR_android_thread_settings <https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_KHR_android_thread_settings>`__ extension."
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:22
+msgid "For XR to be comfortable, it is important for applications to deliver frames quickly and consistently. In order to make sure the important application threads get their full share of time, these threads must be identified to the system, which will adjust their scheduling priority accordingly."
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:27
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:33
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:33
+msgid ":ref:`set_application_thread_type<class_OpenXRAndroidThreadSettingsExtension_method_set_application_thread_type>`\\ (\\ thread_type\\: :ref:`ThreadType<enum_OpenXRAndroidThreadSettingsExtension_ThreadType>`, thread_id\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:43
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:49
+msgid "enum **ThreadType**: :ref:`🔗<enum_OpenXRAndroidThreadSettingsExtension_ThreadType>`"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:55
+msgid ":ref:`ThreadType<enum_OpenXRAndroidThreadSettingsExtension_ThreadType>` **THREAD_TYPE_APPLICATION_MAIN** = ``0``"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:57
+msgid "Hints to the XR runtime that the thread is doing time critical CPU tasks."
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:63
+msgid ":ref:`ThreadType<enum_OpenXRAndroidThreadSettingsExtension_ThreadType>` **THREAD_TYPE_APPLICATION_WORKER** = ``1``"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:65
+msgid "Hints to the XR runtime that the thread is doing background CPU tasks."
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:71
+msgid ":ref:`ThreadType<enum_OpenXRAndroidThreadSettingsExtension_ThreadType>` **THREAD_TYPE_RENDERER_MAIN** = ``2``"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:73
+msgid "Hints to the XR runtime that the thread is doing time critical graphics device tasks."
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:79
+msgid ":ref:`ThreadType<enum_OpenXRAndroidThreadSettingsExtension_ThreadType>` **THREAD_TYPE_RENDERER_WORKER** = ``3``"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:81
+msgid "Hints to the XR runtime that the thread is doing background graphics device tasks."
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:90
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:96
+msgid ":ref:`bool<class_bool>` **set_application_thread_type**\\ (\\ thread_type\\: :ref:`ThreadType<enum_OpenXRAndroidThreadSettingsExtension_ThreadType>`, thread_id\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_OpenXRAndroidThreadSettingsExtension_method_set_application_thread_type>`"
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:98
+msgid "Sets the thread type of the given thread, so that the XR runtime can adjust its scheduling priority accordingly."
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:100
+msgid "\\ ``thread_id`` refers to the OS thread id (ie from ``gettid()``). When ``thread_id`` is ``0``, it will set the thread type of the current thread."
+msgstr ""
+
+#: ../../classes/class_openxrandroidthreadsettingsextension.rst:102
+msgid "\\ **NOTE:** The id returned by :ref:`Thread.get_id()<class_Thread_method_get_id>` is incompatible with ``thread_id``."
+msgstr ""

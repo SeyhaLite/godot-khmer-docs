@@ -1,0 +1,150 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_shape3d.rst:11
+msgid "Shape3D"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:13
+msgid "**Inherits:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:15
+msgid "**Inherited By:** :ref:`BoxShape3D<class_BoxShape3D>`, :ref:`CapsuleShape3D<class_CapsuleShape3D>`, :ref:`ConcavePolygonShape3D<class_ConcavePolygonShape3D>`, :ref:`ConvexPolygonShape3D<class_ConvexPolygonShape3D>`, :ref:`CylinderShape3D<class_CylinderShape3D>`, :ref:`HeightMapShape3D<class_HeightMapShape3D>`, :ref:`SeparationRayShape3D<class_SeparationRayShape3D>`, :ref:`SphereShape3D<class_SphereShape3D>`, :ref:`WorldBoundaryShape3D<class_WorldBoundaryShape3D>`"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:17
+msgid "Abstract base class for 3D shapes used for physics collision."
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:24
+msgid "Abstract base class for all 3D shapes, intended for use in physics."
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:26
+msgid "\\ **Performance:** Primitive shapes, especially :ref:`SphereShape3D<class_SphereShape3D>`, are fast to check collisions against. :ref:`ConvexPolygonShape3D<class_ConvexPolygonShape3D>` and :ref:`HeightMapShape3D<class_HeightMapShape3D>` are slower, and :ref:`ConcavePolygonShape3D<class_ConcavePolygonShape3D>` is the slowest."
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:33
+msgid ":doc:`Physics introduction <../tutorials/physics/physics_introduction>`"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:38
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:44
+#: ../../classes/class_shape3d.rst:46
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:44
+msgid ":ref:`custom_solver_bias<class_Shape3D_property_custom_solver_bias>`"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:44
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:46
+msgid ":ref:`margin<class_Shape3D_property_margin>`"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:46
+msgid "``0.04``"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:52
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:58
+msgid ":ref:`ArrayMesh<class_ArrayMesh>`"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:58
+msgid ":ref:`get_debug_mesh<class_Shape3D_method_get_debug_mesh>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:68
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:74
+msgid ":ref:`float<class_float>` **custom_solver_bias** = ``0.0`` :ref:`🔗<class_Shape3D_property_custom_solver_bias>`"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:78
+msgid "|void| **set_custom_solver_bias**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:79
+msgid ":ref:`float<class_float>` **get_custom_solver_bias**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:81
+msgid "The shape's custom solver bias. Defines how much bodies react to enforce contact separation when this shape is involved."
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:83
+msgid "When set to ``0``, the default value from :ref:`ProjectSettings.physics/3d/solver/default_contact_bias<class_ProjectSettings_property_physics/3d/solver/default_contact_bias>` is used."
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:85
+msgid "\\ **Note:** :ref:`custom_solver_bias<class_Shape3D_property_custom_solver_bias>` is only effective when using GodotPhysics3D. It has no effect when using Jolt Physics."
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:95
+msgid ":ref:`float<class_float>` **margin** = ``0.04`` :ref:`🔗<class_Shape3D_property_margin>`"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:99
+msgid "|void| **set_margin**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:100
+msgid ":ref:`float<class_float>` **get_margin**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:102
+msgid "The collision margin for the shape. This is not used in Godot Physics."
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:104
+msgid "Collision margins allow collision detection to be more efficient by adding an extra shell around shapes. Collision algorithms are more expensive when objects overlap by more than their margin, so a higher value for margins is better for performance, at the cost of accuracy around edges as it makes them less sharp."
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:113
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:119
+msgid ":ref:`ArrayMesh<class_ArrayMesh>` **get_debug_mesh**\\ (\\ ) :ref:`🔗<class_Shape3D_method_get_debug_mesh>`"
+msgstr ""
+
+#: ../../classes/class_shape3d.rst:121
+msgid "Returns the :ref:`ArrayMesh<class_ArrayMesh>` used to draw the debug collision for this **Shape3D**."
+msgstr ""

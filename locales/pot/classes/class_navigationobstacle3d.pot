@@ -1,0 +1,394 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_navigationobstacle3d.rst:11
+msgid "NavigationObstacle3D"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:13
+msgid "**Experimental:** This class may be changed or removed in future versions."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:15
+msgid "**Inherits:** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:17
+msgid "3D obstacle used to affect navigation mesh baking or constrain velocities of avoidance controlled agents."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:24
+msgid "An obstacle needs a navigation map and outline :ref:`vertices<class_NavigationObstacle3D_property_vertices>` defined to work correctly. The outlines can not cross or overlap and are restricted to a plane projection. This means the y-axis of the vertices is ignored, instead the obstacle's global y-axis position is used for placement. The projected shape is extruded by the obstacles height along the y-axis."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:26
+msgid "Obstacles can be included in the navigation mesh baking process when :ref:`affect_navigation_mesh<class_NavigationObstacle3D_property_affect_navigation_mesh>` is enabled. They do not add walkable geometry, instead their role is to discard other source geometry inside the shape. This can be used to prevent navigation mesh from appearing in unwanted places, e.g. inside \"solid\" geometry or on top of it. If :ref:`carve_navigation_mesh<class_NavigationObstacle3D_property_carve_navigation_mesh>` is enabled the baked shape will not be affected by offsets of the navigation mesh baking, e.g. the agent radius."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:28
+msgid "With :ref:`avoidance_enabled<class_NavigationObstacle3D_property_avoidance_enabled>` the obstacle can constrain the avoidance velocities of avoidance using agents. If the obstacle's vertices are wound in clockwise order, avoidance agents will be pushed in by the obstacle, otherwise, avoidance agents will be pushed out. Obstacles using vertices and avoidance can warp to a new position but should not be moved every single frame as each change requires a rebuild of the avoidance map."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:33
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:35
+msgid ":doc:`Using NavigationObstacles <../tutorials/navigation/navigation_using_navigationobstacles>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:46
+#: ../../classes/class_navigationobstacle3d.rst:48
+#: ../../classes/class_navigationobstacle3d.rst:52
+#: ../../classes/class_navigationobstacle3d.rst:58
+#: ../../classes/class_navigationobstacle3d.rst:74
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:46
+msgid ":ref:`affect_navigation_mesh<class_NavigationObstacle3D_property_affect_navigation_mesh>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:46
+#: ../../classes/class_navigationobstacle3d.rst:52
+#: ../../classes/class_navigationobstacle3d.rst:58
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:48
+msgid ":ref:`avoidance_enabled<class_NavigationObstacle3D_property_avoidance_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:48
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:50
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:50
+msgid ":ref:`avoidance_layers<class_NavigationObstacle3D_property_avoidance_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:50
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:52
+msgid ":ref:`carve_navigation_mesh<class_NavigationObstacle3D_property_carve_navigation_mesh>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:54
+#: ../../classes/class_navigationobstacle3d.rst:56
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:54
+msgid ":ref:`height<class_NavigationObstacle3D_property_height>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:54
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:56
+msgid ":ref:`radius<class_NavigationObstacle3D_property_radius>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:56
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:58
+msgid ":ref:`use_3d_avoidance<class_NavigationObstacle3D_property_use_3d_avoidance>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:60
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:60
+msgid ":ref:`velocity<class_NavigationObstacle3D_property_velocity>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:60
+msgid "``Vector3(0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:62
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:62
+msgid ":ref:`vertices<class_NavigationObstacle3D_property_vertices>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:62
+msgid "``PackedVector3Array()``"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:68
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:74
+msgid ":ref:`get_avoidance_layer_value<class_NavigationObstacle3D_method_get_avoidance_layer_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:76
+#: ../../classes/class_navigationobstacle3d.rst:78
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:76
+msgid ":ref:`get_navigation_map<class_NavigationObstacle3D_method_get_navigation_map>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:78
+msgid ":ref:`get_rid<class_NavigationObstacle3D_method_get_rid>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:80
+#: ../../classes/class_navigationobstacle3d.rst:82
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:80
+msgid ":ref:`set_avoidance_layer_value<class_NavigationObstacle3D_method_set_avoidance_layer_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:82
+msgid ":ref:`set_navigation_map<class_NavigationObstacle3D_method_set_navigation_map>`\\ (\\ navigation_map\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:92
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:98
+msgid ":ref:`bool<class_bool>` **affect_navigation_mesh** = ``false`` :ref:`🔗<class_NavigationObstacle3D_property_affect_navigation_mesh>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:102
+msgid "|void| **set_affect_navigation_mesh**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:103
+msgid ":ref:`bool<class_bool>` **get_affect_navigation_mesh**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:105
+msgid "If enabled and parsed in a navigation mesh baking process the obstacle will discard source geometry inside its :ref:`vertices<class_NavigationObstacle3D_property_vertices>` and :ref:`height<class_NavigationObstacle3D_property_height>` defined shape."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:115
+msgid ":ref:`bool<class_bool>` **avoidance_enabled** = ``true`` :ref:`🔗<class_NavigationObstacle3D_property_avoidance_enabled>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:119
+msgid "|void| **set_avoidance_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:120
+msgid ":ref:`bool<class_bool>` **get_avoidance_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:122
+msgid "If ``true`` the obstacle affects avoidance using agents."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:132
+msgid ":ref:`int<class_int>` **avoidance_layers** = ``1`` :ref:`🔗<class_NavigationObstacle3D_property_avoidance_layers>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:136
+msgid "|void| **set_avoidance_layers**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:137
+msgid ":ref:`int<class_int>` **get_avoidance_layers**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:139
+msgid "A bitfield determining the avoidance layers for this obstacle. Agents with a matching bit on the their avoidance mask will avoid this obstacle."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:149
+msgid ":ref:`bool<class_bool>` **carve_navigation_mesh** = ``false`` :ref:`🔗<class_NavigationObstacle3D_property_carve_navigation_mesh>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:153
+msgid "|void| **set_carve_navigation_mesh**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:154
+msgid ":ref:`bool<class_bool>` **get_carve_navigation_mesh**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:156
+msgid "If enabled the obstacle vertices will carve into the baked navigation mesh with the shape unaffected by additional offsets (e.g. agent radius)."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:158
+msgid "It will still be affected by further postprocessing of the baking process, like edge and polygon simplification."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:160
+msgid "Requires :ref:`affect_navigation_mesh<class_NavigationObstacle3D_property_affect_navigation_mesh>` to be enabled."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:170
+msgid ":ref:`float<class_float>` **height** = ``1.0`` :ref:`🔗<class_NavigationObstacle3D_property_height>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:174
+msgid "|void| **set_height**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:175
+msgid ":ref:`float<class_float>` **get_height**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:177
+msgid "Sets the obstacle height used in 2D avoidance. 2D avoidance using agent's ignore obstacles that are below or above them."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:187
+msgid ":ref:`float<class_float>` **radius** = ``0.0`` :ref:`🔗<class_NavigationObstacle3D_property_radius>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:191
+msgid "|void| **set_radius**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:192
+msgid ":ref:`float<class_float>` **get_radius**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:194
+msgid "Sets the avoidance radius for the obstacle."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:204
+msgid ":ref:`bool<class_bool>` **use_3d_avoidance** = ``false`` :ref:`🔗<class_NavigationObstacle3D_property_use_3d_avoidance>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:208
+msgid "|void| **set_use_3d_avoidance**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:209
+msgid ":ref:`bool<class_bool>` **get_use_3d_avoidance**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:211
+msgid "If ``true`` the obstacle affects 3D avoidance using agent's with obstacle :ref:`radius<class_NavigationObstacle3D_property_radius>`."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:213
+msgid "If ``false`` the obstacle affects 2D avoidance using agent's with both obstacle :ref:`vertices<class_NavigationObstacle3D_property_vertices>` as well as obstacle :ref:`radius<class_NavigationObstacle3D_property_radius>`."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:223
+msgid ":ref:`Vector3<class_Vector3>` **velocity** = ``Vector3(0, 0, 0)`` :ref:`🔗<class_NavigationObstacle3D_property_velocity>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:227
+msgid "|void| **set_velocity**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:228
+msgid ":ref:`Vector3<class_Vector3>` **get_velocity**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:230
+msgid "Sets the wanted velocity for the obstacle so other agent's can better predict the obstacle if it is moved with a velocity regularly (every frame) instead of warped to a new position. Does only affect avoidance for the obstacles :ref:`radius<class_NavigationObstacle3D_property_radius>`. Does nothing for the obstacles static vertices."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:240
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **vertices** = ``PackedVector3Array()`` :ref:`🔗<class_NavigationObstacle3D_property_vertices>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:244
+msgid "|void| **set_vertices**\\ (\\ value\\: :ref:`PackedVector3Array<class_PackedVector3Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:245
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **get_vertices**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:247
+msgid "The outline vertices of the obstacle. If the vertices are winded in clockwise order agents will be pushed in by the obstacle, else they will be pushed out. Outlines can not be crossed or overlap. Should the vertices using obstacle be warped to a new position agent's can not predict this movement and may get trapped inside the obstacle."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:249
+msgid "**Note:** The returned array is *copied* and any changes to it will not update the original property value. See :ref:`PackedVector3Array<class_PackedVector3Array>` for more details."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:258
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:264
+msgid ":ref:`bool<class_bool>` **get_avoidance_layer_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_NavigationObstacle3D_method_get_avoidance_layer_value>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:266
+msgid "Returns whether or not the specified layer of the :ref:`avoidance_layers<class_NavigationObstacle3D_property_avoidance_layers>` bitmask is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:276
+msgid ":ref:`RID<class_RID>` **get_navigation_map**\\ (\\ ) |const| :ref:`🔗<class_NavigationObstacle3D_method_get_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:278
+msgid "Returns the :ref:`RID<class_RID>` of the navigation map for this NavigationObstacle node. This function returns always the map set on the NavigationObstacle node and not the map of the abstract obstacle on the NavigationServer. If the obstacle map is changed directly with the NavigationServer API the NavigationObstacle node will not be aware of the map change. Use :ref:`set_navigation_map()<class_NavigationObstacle3D_method_set_navigation_map>` to change the navigation map for the NavigationObstacle and also update the obstacle on the NavigationServer."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:288
+msgid ":ref:`RID<class_RID>` **get_rid**\\ (\\ ) |const| :ref:`🔗<class_NavigationObstacle3D_method_get_rid>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:290
+msgid "Returns the :ref:`RID<class_RID>` of this obstacle on the :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:300
+msgid "|void| **set_avoidance_layer_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_NavigationObstacle3D_method_set_avoidance_layer_value>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:302
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`avoidance_layers<class_NavigationObstacle3D_property_avoidance_layers>` bitmask, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:312
+msgid "|void| **set_navigation_map**\\ (\\ navigation_map\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_NavigationObstacle3D_method_set_navigation_map>`"
+msgstr ""
+
+#: ../../classes/class_navigationobstacle3d.rst:314
+msgid "Sets the :ref:`RID<class_RID>` of the navigation map this NavigationObstacle node should use and also updates the ``obstacle`` on the NavigationServer."
+msgstr ""

@@ -1,0 +1,167 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editorpaths.rst:11
+msgid "EditorPaths"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:15
+msgid "Editor-only singleton that returns paths to various OS-specific data folders and files."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:22
+msgid "This editor-only singleton returns OS-specific paths to various data folders and files. It can be used in editor plugins to ensure files are saved in the correct location on each operating system."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:24
+msgid "\\ **Note:** This singleton is not accessible in exported projects. Attempting to access it in an exported project will result in a script error as the singleton won't be declared. To prevent script errors in exported projects, use :ref:`Engine.has_singleton()<class_Engine_method_has_singleton>` to check whether the singleton is available before using it."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:26
+msgid "\\ **Note:** On the Linux/BSD platform, Godot complies with the `XDG Base Directory Specification <https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html>`__. You can override environment variables following the specification to change the editor and project data paths."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:33
+msgid ":doc:`File paths in Godot projects <../tutorials/io/data_paths>`"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:38
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:44
+#: ../../classes/class_editorpaths.rst:46
+#: ../../classes/class_editorpaths.rst:48
+#: ../../classes/class_editorpaths.rst:50
+#: ../../classes/class_editorpaths.rst:52
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:44
+msgid ":ref:`get_cache_dir<class_EditorPaths_method_get_cache_dir>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:46
+msgid ":ref:`get_config_dir<class_EditorPaths_method_get_config_dir>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:48
+msgid ":ref:`get_data_dir<class_EditorPaths_method_get_data_dir>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:50
+msgid ":ref:`get_project_settings_dir<class_EditorPaths_method_get_project_settings_dir>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:52
+msgid ":ref:`get_self_contained_file<class_EditorPaths_method_get_self_contained_file>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:54
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:54
+msgid ":ref:`is_self_contained<class_EditorPaths_method_is_self_contained>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:64
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:70
+msgid ":ref:`String<class_String>` **get_cache_dir**\\ (\\ ) |const| :ref:`🔗<class_EditorPaths_method_get_cache_dir>`"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:72
+msgid "Returns the absolute path to the user's cache folder. This folder should be used for temporary data that can be removed safely whenever the editor is closed (such as generated resource thumbnails)."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:74
+#: ../../classes/class_editorpaths.rst:94
+#: ../../classes/class_editorpaths.rst:114
+msgid "\\ **Default paths per platform:**\\"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:90
+msgid ":ref:`String<class_String>` **get_config_dir**\\ (\\ ) |const| :ref:`🔗<class_EditorPaths_method_get_config_dir>`"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:92
+msgid "Returns the absolute path to the user's configuration folder. This folder should be used for *persistent* user configuration files."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:110
+msgid ":ref:`String<class_String>` **get_data_dir**\\ (\\ ) |const| :ref:`🔗<class_EditorPaths_method_get_data_dir>`"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:112
+msgid "Returns the absolute path to the user's data folder. This folder should be used for *persistent* user data files such as installed export templates."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:130
+msgid ":ref:`String<class_String>` **get_project_settings_dir**\\ (\\ ) |const| :ref:`🔗<class_EditorPaths_method_get_project_settings_dir>`"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:132
+msgid "Returns the relative path to the editor settings for this project. This is usually ``\"res://.godot/editor\"``. Projects all have a unique subdirectory inside the settings path where project-specific editor settings are saved."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:142
+msgid ":ref:`String<class_String>` **get_self_contained_file**\\ (\\ ) |const| :ref:`🔗<class_EditorPaths_method_get_self_contained_file>`"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:144
+msgid "Returns the absolute path to the self-contained file that makes the current Godot editor instance be considered as self-contained. Returns an empty string if the current Godot editor instance isn't self-contained. See also :ref:`is_self_contained()<class_EditorPaths_method_is_self_contained>`."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:154
+msgid ":ref:`bool<class_bool>` **is_self_contained**\\ (\\ ) |const| :ref:`🔗<class_EditorPaths_method_is_self_contained>`"
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:156
+msgid "Returns ``true`` if the editor is marked as self-contained, ``false`` otherwise. When self-contained mode is enabled, user configuration, data and cache files are saved in an ``editor_data/`` folder next to the editor binary. This makes portable usage easier and ensures the Godot editor minimizes file writes outside its own folder. Self-contained mode is not available for exported projects."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:158
+msgid "Self-contained mode can be enabled by creating a file named ``._sc_`` or ``_sc_`` in the same folder as the editor binary or macOS .app bundle while the editor is not running. See also :ref:`get_self_contained_file()<class_EditorPaths_method_get_self_contained_file>`."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:160
+msgid "\\ **Note:** On macOS, quarantine flag should be manually removed before using self-contained mode, see `Running on macOS <https://docs.godotengine.org/en/stable/tutorials/export/running_on_macos.html>`__."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:162
+msgid "\\ **Note:** On macOS, placing ``_sc_`` or any other file inside .app bundle will break digital signature and make it non-portable, consider placing it in the same folder as the .app bundle instead."
+msgstr ""
+
+#: ../../classes/class_editorpaths.rst:164
+msgid "\\ **Note:** The Steam release of Godot uses self-contained mode by default."
+msgstr ""

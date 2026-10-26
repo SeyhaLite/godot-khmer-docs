@@ -1,0 +1,140 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_navigationmeshgenerator.rst:11
+msgid "NavigationMeshGenerator"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:13
+msgid "**Deprecated:** This class may be changed or removed in future versions."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:15
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:17
+msgid "Helper class for creating and clearing navigation meshes."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:24
+msgid "This class is responsible for creating and clearing 3D navigation meshes used as :ref:`NavigationMesh<class_NavigationMesh>` resources inside :ref:`NavigationRegion3D<class_NavigationRegion3D>`. The **NavigationMeshGenerator** has very limited to no use for 2D as the navigation mesh baking process expects 3D node types and 3D source geometry to parse."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:26
+msgid "The entire navigation mesh baking is best done in a separate thread as the voxelization, collision tests and mesh optimization steps involved are very slow and performance-intensive operations."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:28
+msgid "Navigation mesh baking happens in multiple steps and the result depends on 3D source geometry and properties of the :ref:`NavigationMesh<class_NavigationMesh>` resource. In the first step, starting from a root node and depending on :ref:`NavigationMesh<class_NavigationMesh>` properties all valid 3D source geometry nodes are collected from the :ref:`SceneTree<class_SceneTree>`. Second, all collected nodes are parsed for their relevant 3D geometry data and a combined 3D mesh is build. Due to the many different types of parsable objects, from normal :ref:`MeshInstance3D<class_MeshInstance3D>`\\ s to :ref:`CSGShape3D<class_CSGShape3D>`\\ s or various :ref:`CollisionObject3D<class_CollisionObject3D>`\\ s, some operations to collect geometry data can trigger :ref:`RenderingServer<class_RenderingServer>` and :ref:`PhysicsServer3D<class_PhysicsServer3D>` synchronizations. Server synchronization can have a negative effect on baking time or framerate as it often involves :ref:`Mutex<class_Mutex>` locking for thread security. Many parsable objects and the continuous synchronization with other threaded Servers can increase the baking time significantly. On the other hand only a few but very large and complex objects will take some time to prepare for the Servers which can noticeably stall the next frame render. As a general rule the total number of parsable objects and their individual size and complexity should be balanced to avoid framerate issues or very long baking times. The combined mesh is then passed to the Recast Navigation Object to test the source geometry for walkable terrain suitable to :ref:`NavigationMesh<class_NavigationMesh>` agent properties by creating a voxel world around the meshes bounding area."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:30
+msgid "The finalized navigation mesh is then returned and stored inside the :ref:`NavigationMesh<class_NavigationMesh>` for use as a resource inside :ref:`NavigationRegion3D<class_NavigationRegion3D>` nodes."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:32
+msgid "\\ **Note:** Using meshes to not only define walkable surfaces but also obstruct navigation baking does not always work. The navigation baking has no concept of what is a geometry \"inside\" when dealing with mesh source geometry and this is intentional. Depending on current baking parameters, as soon as the obstructing mesh is large enough to fit a navigation mesh area inside, the baking will generate navigation mesh areas that are inside the obstructing source geometry mesh."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:37
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:39
+msgid ":doc:`Using NavigationMeshes <../tutorials/navigation/navigation_using_navigationmeshes>`"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:44
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:50
+#: ../../classes/class_navigationmeshgenerator.rst:52
+#: ../../classes/class_navigationmeshgenerator.rst:54
+#: ../../classes/class_navigationmeshgenerator.rst:56
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:50
+msgid ":ref:`bake<class_NavigationMeshGenerator_method_bake>`\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, root_node\\: :ref:`Node<class_Node>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:52
+msgid ":ref:`bake_from_source_geometry_data<class_NavigationMeshGenerator_method_bake_from_source_geometry_data>`\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, source_geometry_data\\: :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:54
+msgid ":ref:`clear<class_NavigationMeshGenerator_method_clear>`\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:56
+msgid ":ref:`parse_source_geometry_data<class_NavigationMeshGenerator_method_parse_source_geometry_data>`\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, source_geometry_data\\: :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>`, root_node\\: :ref:`Node<class_Node>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ )"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:66
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:72
+msgid "|void| **bake**\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, root_node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_NavigationMeshGenerator_method_bake>`"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:74
+msgid "**Deprecated:** This method is deprecated due to core threading changes. To upgrade existing code, first create a :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>` resource. Use this resource with :ref:`parse_source_geometry_data()<class_NavigationMeshGenerator_method_parse_source_geometry_data>` to parse the :ref:`SceneTree<class_SceneTree>` for nodes that should contribute to the navigation mesh baking. The :ref:`SceneTree<class_SceneTree>` parsing needs to happen on the main thread. After the parsing is finished use the resource with :ref:`bake_from_source_geometry_data()<class_NavigationMeshGenerator_method_bake_from_source_geometry_data>` to bake a navigation mesh."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:76
+msgid "Bakes the ``navigation_mesh`` with source geometry collected starting from the ``root_node``."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:86
+msgid "|void| **bake_from_source_geometry_data**\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, source_geometry_data\\: :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ ) :ref:`🔗<class_NavigationMeshGenerator_method_bake_from_source_geometry_data>`"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:88
+msgid "Bakes the provided ``navigation_mesh`` with the data from the provided ``source_geometry_data``. After the process is finished the optional ``callback`` will be called."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:98
+msgid "|void| **clear**\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`\\ ) :ref:`🔗<class_NavigationMeshGenerator_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:100
+msgid "Removes all polygons and vertices from the provided ``navigation_mesh`` resource."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:110
+msgid "|void| **parse_source_geometry_data**\\ (\\ navigation_mesh\\: :ref:`NavigationMesh<class_NavigationMesh>`, source_geometry_data\\: :ref:`NavigationMeshSourceGeometryData3D<class_NavigationMeshSourceGeometryData3D>`, root_node\\: :ref:`Node<class_Node>`, callback\\: :ref:`Callable<class_Callable>` = Callable()\\ ) :ref:`🔗<class_NavigationMeshGenerator_method_parse_source_geometry_data>`"
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:112
+msgid "Parses the :ref:`SceneTree<class_SceneTree>` for source geometry according to the properties of ``navigation_mesh``. Updates the provided ``source_geometry_data`` resource with the resulting data. The resource can then be used to bake a navigation mesh with :ref:`bake_from_source_geometry_data()<class_NavigationMeshGenerator_method_bake_from_source_geometry_data>`. After the process is finished the optional ``callback`` will be called."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:114
+msgid "\\ **Note:** This function needs to run on the main thread or with a deferred call as the SceneTree is not thread-safe."
+msgstr ""
+
+#: ../../classes/class_navigationmeshgenerator.rst:116
+msgid "\\ **Performance:** While convenient, reading data arrays from :ref:`Mesh<class_Mesh>` resources can affect the frame rate negatively. The data needs to be received from the GPU, stalling the :ref:`RenderingServer<class_RenderingServer>` in the process. For performance prefer the use of e.g. collision shapes or creating the data arrays entirely in code."
+msgstr ""

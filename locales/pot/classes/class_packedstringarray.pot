@@ -1,0 +1,513 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_packedstringarray.rst:11
+msgid "PackedStringArray"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:13
+msgid "A packed array of :ref:`String<class_String>`\\ s."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:18
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:20
+msgid "An array specifically designed to hold :ref:`String<class_String>`\\ s. Packs data tightly, so it saves memory for large array sizes."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:22
+msgid "If you want to join the strings in the array, use :ref:`String.join()<class_String_method_join>`."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:30
+msgid "\\ **Differences between packed arrays, typed arrays, and untyped arrays:** Packed arrays are generally faster to iterate on and modify compared to a typed array of the same type (e.g. **PackedStringArray** versus ``Array[String]``). Also, packed arrays consume less memory. As a downside, packed arrays are less flexible as they don't offer as many convenience methods such as :ref:`Array.map()<class_Array_method_map>`. Typed arrays are in turn faster to iterate on and modify than untyped arrays."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:32
+msgid "\\ **Note:** Packed arrays are always passed by reference. To get a copy of an array that can be modified independently of the original array, use :ref:`duplicate()<class_PackedStringArray_method_duplicate>`. This is *not* the case for built-in properties and methods. In these cases the returned packed array is a copy, and changing it will *not* affect the original value. To update a built-in property of this type, modify the returned array and then assign it to the property again."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:34
+msgid "\\ **Note:** In a boolean context, a packed array will evaluate to ``false`` if it's empty. Otherwise, a packed array will always evaluate to ``true``."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:38
+msgid "There are notable differences when using this API with C#. See :ref:`doc_c_sharp_differences` for more information."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:43
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:45
+msgid "`Operating System Testing Demo <https://godotengine.org/asset-library/asset/2789>`__"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:50
+msgid "Constructors"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:56
+#: ../../classes/class_packedstringarray.rst:58
+#: ../../classes/class_packedstringarray.rst:60
+#: ../../classes/class_packedstringarray.rst:82
+#: ../../classes/class_packedstringarray.rst:112
+#: ../../classes/class_packedstringarray.rst:130
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:56
+msgid ":ref:`PackedStringArray<class_PackedStringArray_constructor_PackedStringArray>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:58
+msgid ":ref:`PackedStringArray<class_PackedStringArray_constructor_PackedStringArray>`\\ (\\ from\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:60
+msgid ":ref:`PackedStringArray<class_PackedStringArray_constructor_PackedStringArray>`\\ (\\ from\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:66
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:72
+#: ../../classes/class_packedstringarray.rst:84
+#: ../../classes/class_packedstringarray.rst:92
+#: ../../classes/class_packedstringarray.rst:96
+#: ../../classes/class_packedstringarray.rst:98
+#: ../../classes/class_packedstringarray.rst:128
+#: ../../classes/class_packedstringarray.rst:132
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:72
+msgid ":ref:`append<class_PackedStringArray_method_append>`\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:74
+#: ../../classes/class_packedstringarray.rst:78
+#: ../../classes/class_packedstringarray.rst:86
+#: ../../classes/class_packedstringarray.rst:100
+#: ../../classes/class_packedstringarray.rst:104
+#: ../../classes/class_packedstringarray.rst:108
+#: ../../classes/class_packedstringarray.rst:114
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:74
+msgid ":ref:`append_array<class_PackedStringArray_method_append_array>`\\ (\\ array\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:76
+#: ../../classes/class_packedstringarray.rst:80
+#: ../../classes/class_packedstringarray.rst:88
+#: ../../classes/class_packedstringarray.rst:94
+#: ../../classes/class_packedstringarray.rst:102
+#: ../../classes/class_packedstringarray.rst:106
+#: ../../classes/class_packedstringarray.rst:110
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:76
+msgid ":ref:`bsearch<class_PackedStringArray_method_bsearch>`\\ (\\ value\\: :ref:`String<class_String>`, before\\: :ref:`bool<class_bool>` = true\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:78
+msgid ":ref:`clear<class_PackedStringArray_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:80
+msgid ":ref:`count<class_PackedStringArray_method_count>`\\ (\\ value\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:82
+msgid ":ref:`duplicate<class_PackedStringArray_method_duplicate>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:84
+msgid ":ref:`erase<class_PackedStringArray_method_erase>`\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:86
+msgid ":ref:`fill<class_PackedStringArray_method_fill>`\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:88
+msgid ":ref:`find<class_PackedStringArray_method_find>`\\ (\\ value\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = 0\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:90
+#: ../../classes/class_packedstringarray.rst:134
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:90
+msgid ":ref:`get<class_PackedStringArray_method_get>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:92
+msgid ":ref:`has<class_PackedStringArray_method_has>`\\ (\\ value\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:94
+msgid ":ref:`insert<class_PackedStringArray_method_insert>`\\ (\\ at_index\\: :ref:`int<class_int>`, value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:96
+msgid ":ref:`is_empty<class_PackedStringArray_method_is_empty>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:98
+msgid ":ref:`push_back<class_PackedStringArray_method_push_back>`\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:100
+msgid ":ref:`remove_at<class_PackedStringArray_method_remove_at>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:102
+msgid ":ref:`resize<class_PackedStringArray_method_resize>`\\ (\\ new_size\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:104
+msgid ":ref:`reverse<class_PackedStringArray_method_reverse>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:106
+msgid ":ref:`rfind<class_PackedStringArray_method_rfind>`\\ (\\ value\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:108
+msgid ":ref:`set<class_PackedStringArray_method_set>`\\ (\\ index\\: :ref:`int<class_int>`, value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:110
+msgid ":ref:`size<class_PackedStringArray_method_size>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:112
+msgid ":ref:`slice<class_PackedStringArray_method_slice>`\\ (\\ begin\\: :ref:`int<class_int>`, end\\: :ref:`int<class_int>` = 2147483647\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:114
+msgid ":ref:`sort<class_PackedStringArray_method_sort>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:116
+msgid ":ref:`PackedByteArray<class_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:116
+msgid ":ref:`to_byte_array<class_PackedStringArray_method_to_byte_array>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:122
+msgid "Operators"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:128
+msgid ":ref:`operator !=<class_PackedStringArray_operator_neq_PackedStringArray>`\\ (\\ right\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:130
+msgid ":ref:`operator +<class_PackedStringArray_operator_sum_PackedStringArray>`\\ (\\ right\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:132
+msgid ":ref:`operator ==<class_PackedStringArray_operator_eq_PackedStringArray>`\\ (\\ right\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:134
+msgid ":ref:`operator []<class_PackedStringArray_operator_idx_int>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:144
+msgid "Constructor Descriptions"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:150
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **PackedStringArray**\\ (\\ ) :ref:`🔗<class_PackedStringArray_constructor_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:152
+msgid "Constructs an empty **PackedStringArray**."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:160
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **PackedStringArray**\\ (\\ from\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:162
+msgid "Constructs a **PackedStringArray** as a copy of the given **PackedStringArray**."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:170
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **PackedStringArray**\\ (\\ from\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:172
+msgid "Constructs a new **PackedStringArray**. Optionally, you can pass in a generic :ref:`Array<class_Array>` that will be converted."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:181
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:187
+msgid ":ref:`bool<class_bool>` **append**\\ (\\ value\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_PackedStringArray_method_append>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:189
+msgid "Appends an element at the end of the array (alias of :ref:`push_back()<class_PackedStringArray_method_push_back>`)."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:199
+msgid "|void| **append_array**\\ (\\ array\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ ) :ref:`🔗<class_PackedStringArray_method_append_array>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:201
+msgid "Appends a **PackedStringArray** at the end of this array."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:211
+msgid ":ref:`int<class_int>` **bsearch**\\ (\\ value\\: :ref:`String<class_String>`, before\\: :ref:`bool<class_bool>` = true\\ ) |const| :ref:`🔗<class_PackedStringArray_method_bsearch>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:213
+msgid "Finds the index of an existing value (or the insertion index that maintains sorting order, if the value is not yet present in the array) using binary search. Optionally, a ``before`` specifier can be passed. If ``false``, the returned index comes after all existing entries of the value in the array."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:215
+msgid "\\ **Note:** Calling :ref:`bsearch()<class_PackedStringArray_method_bsearch>` on an unsorted array results in unexpected behavior."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:225
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_PackedStringArray_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:227
+msgid "Clears the array. This is equivalent to using :ref:`resize()<class_PackedStringArray_method_resize>` with a size of ``0``."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:237
+msgid ":ref:`int<class_int>` **count**\\ (\\ value\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_PackedStringArray_method_count>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:239
+msgid "Returns the number of times an element is in the array."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:249
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **duplicate**\\ (\\ ) |const| :ref:`🔗<class_PackedStringArray_method_duplicate>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:251
+msgid "Creates a copy of the array, and returns it."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:261
+msgid ":ref:`bool<class_bool>` **erase**\\ (\\ value\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_PackedStringArray_method_erase>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:263
+msgid "Removes the first occurrence of a value from the array and returns ``true``. If the value does not exist in the array, nothing happens and ``false`` is returned. To remove an element by index, use :ref:`remove_at()<class_PackedStringArray_method_remove_at>` instead."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:273
+msgid "|void| **fill**\\ (\\ value\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_PackedStringArray_method_fill>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:275
+msgid "Assigns the given value to all elements in the array. This can typically be used together with :ref:`resize()<class_PackedStringArray_method_resize>` to create an array with a given size and initialized elements."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:285
+msgid ":ref:`int<class_int>` **find**\\ (\\ value\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = 0\\ ) |const| :ref:`🔗<class_PackedStringArray_method_find>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:287
+msgid "Searches the array for a value and returns its index or ``-1`` if not found. Optionally, the initial search index can be passed."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:297
+msgid ":ref:`String<class_String>` **get**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PackedStringArray_method_get>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:299
+msgid "Returns the :ref:`String<class_String>` at the given ``index`` in the array. If ``index`` is out-of-bounds or negative, this method fails and returns an empty string."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:301
+msgid "This method is similar (but not identical) to the ``[]`` operator. Most notably, when this method fails, it doesn't pause project execution if run from the editor."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:311
+msgid ":ref:`bool<class_bool>` **has**\\ (\\ value\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_PackedStringArray_method_has>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:313
+msgid "Returns ``true`` if the array contains ``value``."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:323
+msgid ":ref:`int<class_int>` **insert**\\ (\\ at_index\\: :ref:`int<class_int>`, value\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_PackedStringArray_method_insert>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:325
+msgid "Inserts a new element at a given position in the array. The position must be valid, or at the end of the array (``idx == size()``)."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:335
+msgid ":ref:`bool<class_bool>` **is_empty**\\ (\\ ) |const| :ref:`🔗<class_PackedStringArray_method_is_empty>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:337
+msgid "Returns ``true`` if the array is empty."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:347
+msgid ":ref:`bool<class_bool>` **push_back**\\ (\\ value\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_PackedStringArray_method_push_back>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:349
+msgid "Appends a string element at end of the array."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:359
+msgid "|void| **remove_at**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedStringArray_method_remove_at>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:361
+msgid "Removes an element from the array by index."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:371
+msgid ":ref:`int<class_int>` **resize**\\ (\\ new_size\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedStringArray_method_resize>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:373
+msgid "Sets the size of the array. If the array is grown, reserves elements at the end of the array. If the array is shrunk, truncates the array to the new size. Calling :ref:`resize()<class_PackedStringArray_method_resize>` once and assigning the new values is faster than adding new elements one by one."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:375
+msgid "Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` on success, or one of the following :ref:`Error<enum_@GlobalScope_Error>` constants if this method fails: :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` if the size is negative, or :ref:`@GlobalScope.ERR_OUT_OF_MEMORY<class_@GlobalScope_constant_ERR_OUT_OF_MEMORY>` if allocations fail. Use :ref:`size()<class_PackedStringArray_method_size>` to find the actual size of the array after resize."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:385
+msgid "|void| **reverse**\\ (\\ ) :ref:`🔗<class_PackedStringArray_method_reverse>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:387
+msgid "Reverses the order of the elements in the array."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:397
+msgid ":ref:`int<class_int>` **rfind**\\ (\\ value\\: :ref:`String<class_String>`, from\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_PackedStringArray_method_rfind>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:399
+msgid "Searches the array in reverse order. Optionally, a start search index can be passed. If negative, the start index is considered relative to the end of the array."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:409
+msgid "|void| **set**\\ (\\ index\\: :ref:`int<class_int>`, value\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_PackedStringArray_method_set>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:411
+msgid "Changes the :ref:`String<class_String>` at the given index."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:421
+msgid ":ref:`int<class_int>` **size**\\ (\\ ) |const| :ref:`🔗<class_PackedStringArray_method_size>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:423
+msgid "Returns the number of elements in the array."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:433
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **slice**\\ (\\ begin\\: :ref:`int<class_int>`, end\\: :ref:`int<class_int>` = 2147483647\\ ) |const| :ref:`🔗<class_PackedStringArray_method_slice>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:435
+msgid "Returns the slice of the **PackedStringArray**, from ``begin`` (inclusive) to ``end`` (exclusive), as a new **PackedStringArray**."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:437
+msgid "The absolute value of ``begin`` and ``end`` will be clamped to the array size, so the default value for ``end`` makes it slice to the size of the array by default (i.e. ``arr.slice(1)`` is a shorthand for ``arr.slice(1, arr.size())``)."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:439
+msgid "If either ``begin`` or ``end`` are negative, they will be relative to the end of the array (i.e. ``arr.slice(0, -2)`` is a shorthand for ``arr.slice(0, arr.size() - 2)``)."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:449
+msgid "|void| **sort**\\ (\\ ) :ref:`🔗<class_PackedStringArray_method_sort>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:451
+msgid "Sorts the elements of the array in ascending order."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:461
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **to_byte_array**\\ (\\ ) |const| :ref:`🔗<class_PackedStringArray_method_to_byte_array>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:463
+msgid "Returns a :ref:`PackedByteArray<class_PackedByteArray>` with each string encoded as UTF-8. Strings are ``null`` terminated."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:472
+msgid "Operator Descriptions"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:478
+msgid ":ref:`bool<class_bool>` **operator !=**\\ (\\ right\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ ) :ref:`🔗<class_PackedStringArray_operator_neq_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:480
+msgid "Returns ``true`` if contents of the arrays differ."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:490
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **operator +**\\ (\\ right\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ ) :ref:`🔗<class_PackedStringArray_operator_sum_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:492
+msgid "Returns a new **PackedStringArray** with contents of ``right`` added at the end of this array. For better performance, consider using :ref:`append_array()<class_PackedStringArray_method_append_array>` instead."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:502
+msgid ":ref:`bool<class_bool>` **operator ==**\\ (\\ right\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ ) :ref:`🔗<class_PackedStringArray_operator_eq_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:504
+msgid "Returns ``true`` if contents of both arrays are the same, i.e. they have all equal :ref:`String<class_String>`\\ s at the corresponding indices."
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:514
+msgid ":ref:`String<class_String>` **operator []**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PackedStringArray_operator_idx_int>`"
+msgstr ""
+
+#: ../../classes/class_packedstringarray.rst:516
+msgid "Returns the :ref:`String<class_String>` at index ``index``. Negative indices can be used to access the elements starting from the end. Using index out of array's bounds will result in an error."
+msgstr ""

@@ -1,0 +1,206 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:4
+msgid "Texture blit shaders"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:6
+msgid "Texture blit shaders are used to define the behavior of blit calls on a :ref:`DrawableTexture2D <doc_drawable_textures>`."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:9
+msgid "Texture blit shaders only have one processing function, the ``blit()`` function, which runs for every pixel of the source texture inside the rect given to ``blit_rect()``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:15
+msgid "See :ref:`doc_drawable_textures` for more information on how to use texture blit shaders as part of a DrawableTexture."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:19
+msgid "Render modes"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:22
+msgid "Render mode"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:22
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:52
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:86
+msgid "Description"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:24
+msgid "**blend_disabled**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:24
+msgid "Disable blending, values (including alpha) are written as-is. Default."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:26
+msgid "**blend_mix**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:26
+msgid "Mix blend mode (alpha is transparency)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:28
+msgid "**blend_add**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:28
+msgid "Additive blend mode."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:30
+msgid "**blend_sub**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:30
+msgid "Subtractive blend mode."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:32
+msgid "**blend_mul**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:32
+msgid "Multiplicative blend mode."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:37
+msgid "There is no premultiplied alpha blend mode for Texture blit shaders."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:40
+msgid "Built-ins"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:42
+msgid "Values marked as ``in`` are read-only. Values marked as ``out`` can optionally be written to and will not necessarily contain sensible values. Values marked as ``inout`` provide a sensible default value, and can optionally be written to. Samplers cannot be written to so they are not marked."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:47
+msgid "Global built-ins"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:49
+msgid "Global built-ins are available everywhere, including custom functions."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:52
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:86
+msgid "Built-in"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:54
+msgid "in float **TIME**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:54
+msgid "Global time since the engine has started, in seconds. It repeats after every ``3,600`` seconds (which can be changed with the :ref:`rollover<class_ProjectSettings_property_rendering/limits/time/time_rollover_secs>` setting). It's affected by :ref:`time_scale<class_Engine_property_time_scale>` but not by pausing. If you need a ``TIME`` variable that is not affected by time scale, add your own :ref:`global shader uniform<doc_shading_language_global_uniforms>` and update it each frame."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:63
+msgid "in float **PI**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:63
+msgid "A ``PI`` constant (``3.141592``). The ratio of a circle's circumference to its diameter and the number of radians in a half turn."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:67
+msgid "in float **TAU**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:67
+msgid "A ``TAU`` constant (``6.283185``). An equivalent of ``PI * 2`` and amount of radians in full turn."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:70
+msgid "in float **E**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:70
+msgid "An ``E`` constant (``2.718281``). Euler's number and a base of the natural logarithm."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:76
+msgid "Blit built-ins"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:79
+msgid "Source textures"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:81
+msgid "Texture blit shaders have up to 4 source textures bound as inputs. These can be accessed with a ``sampler2D`` using ``hint_blit_source0``, ``hint_blit_source1``, ``hint_blit_source2``, and ``hint_blit_source3``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:88
+msgid "in vec4 **FRAGCOORD**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:88
+msgid "Coordinate of pixel center. In screen space. ``xy`` specifies position in viewport. Upper-left of the viewport is the origin, ``(0.0, 0.0)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:92
+msgid "in vec2 **UV**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:92
+msgid "UV from the ``vertex()`` function. This is set to sample all of a source texture."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:95
+msgid "in vec4 **MODULATE**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:95
+msgid "``MODULATE`` color passed in by RenderingServer API."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:97
+msgid "out vec4 **COLOR0**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:97
+msgid "Output color to blended with the DrawableTexture target. Initialized to ``(0.0, 0.0, 0.0, 0.0)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:100
+msgid "out vec4 **COLOR1**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:100
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:103
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:106
+msgid "Output color to blended with an extra DrawableTexture target. Initialized to ``(0.0, 0.0, 0.0, 0.0)``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:103
+msgid "out vec4 **COLOR2**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/texture_blit_shader.rst:106
+msgid "out vec4 **COLOR3**"
+msgstr ""

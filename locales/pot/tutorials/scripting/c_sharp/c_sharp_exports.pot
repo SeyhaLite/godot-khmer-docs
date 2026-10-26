@@ -1,0 +1,382 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:4
+msgid "C# exported properties"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:6
+msgid "In Godot, class members can be exported. This means their value gets saved along with the resource (such as the :ref:`scene <class_PackedScene>`) they're attached to. They will also be available for editing in the property editor. Exporting is done by using the ``[Export]`` attribute."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:21
+msgid "In that example the value ``5`` will be saved, and after building the current project it will be visible in the property editor."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:24
+msgid "One of the fundamental benefits of exporting member variables is to have them visible and editable in the editor. This way, artists and game designers can modify values that later influence how the program runs. For this, a special export syntax is provided."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:29
+msgid "Exporting can only be done with :ref:`c_sharp_variant_compatible_types`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:33
+msgid "Exporting properties can also be done in GDScript, for information on that see :ref:`doc_gdscript_exports`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:37
+msgid "Basic use"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:39
+msgid "Exporting works with fields and properties. They can have any access modifier."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:49
+msgid "Exported members can specify a default value; otherwise, the `default value of the type <https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/default-values>`_ is used instead."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:51
+msgid "An ``int`` like ``Number`` defaults to ``0``. ``Text`` defaults to null because ``string`` is a reference type."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:62
+msgid "Default values can be specified for fields and properties."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:72
+msgid "Properties with a backing field use the default value of the backing field."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:87
+msgid "A property's ``get`` is not actually executed to determine the default value. Instead, Godot analyzes the C# source code. This works fine for most cases, such as the examples on this page. However, some properties are too complex for the analyzer to understand."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:92
+msgid "For example, the following property attempts to use math to display the default value as ``5`` in the property editor, but it doesn't work:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:106
+msgid "The analyzer doesn't understand this code and falls back to the default value for ``int``, ``0``. However, when running the scene or inspecting a node with an attached tool script, ``_number`` will be ``2``, and ``NumberWithBackingField`` will return ``5``. This difference may cause confusing behavior. To avoid this, don't use complex properties. Alternatively, if the default value can be explicitly specified, it can be overridden with the :ref:`_PropertyCanRevert() <class_Object_private_method__property_can_revert>` and :ref:`_PropertyGetRevert() <class_Object_private_method__property_get_revert>` methods."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:115
+msgid "Any type of ``Resource`` or ``Node`` can be exported. The property editor shows a user-friendly assignment dialog for these types. This can be used instead of ``GD.Load`` and ``GetNode``. See :ref:`Nodes and Resources <doc_c_sharp_exports_nodes>`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:128
+msgid "Grouping exports"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:130
+msgid "It is possible to group your exported properties inside the Inspector with the ``[ExportGroup]`` attribute. Every exported property after this attribute will be added to the group. Start a new group or use ``[ExportGroup(\"\")]`` to break out."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:140
+msgid "The second argument of the attribute can be used to only group properties with the specified prefix."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:142
+msgid "Groups cannot be nested, use ``[ExportSubgroup]`` to create subgroups within a group."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:152
+msgid "You can also change the name of your main category, or create additional categories in the property list with the ``[ExportCategory]`` attribute."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:169
+msgid "The list of properties is organized based on the class inheritance, and new categories break that expectation. Use them carefully, especially when creating projects for public use."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:173
+msgid "Strings as paths"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:175
+msgid "Property hints can be used to export strings as paths"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:177
+msgid "String as a path to a file."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:184
+msgid "String as a path to a directory."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:191
+msgid "String as a path to a file, custom filter provided as hint."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:198
+msgid "Using paths in the global filesystem is also possible, but only in scripts in tool mode."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:201
+msgid "String as a path to a PNG file in the global filesystem."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:208
+msgid "String as a path to a directory in the global filesystem."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:215
+msgid "The multiline annotation tells the editor to show a large input field for editing over multiple lines."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:224
+msgid "Limiting editor input ranges"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:226
+msgid "Using the range property hint allows you to limit what can be input as a value using the editor."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:229
+msgid "Allow integer values from 0 to 20."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:236
+msgid "Allow integer values from -10 to 20."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:243
+msgid "Allow floats from -10 to 20 and snap the value to multiples of 0.2."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:250
+msgid "If you add the hints \"or_greater\" and/or \"or_less\" you can go above or below the limits when adjusting the value by typing it instead of using the slider."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:260
+msgid "Floats with easing hint"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:262
+msgid "Display a visual representation of the :ref:`ease<class_@GlobalScope_method_ease>` function when editing."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:271
+msgid "Export with suffix hint"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:273
+msgid "Display a unit hint suffix for exported variables. Works with numeric types, such as floats or vectors:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:283
+msgid "In the above example, ``\\u00b2`` is used to write the \"squared\" character (``²``)."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:287
+msgid "Colors"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:289
+msgid "Regular color given as red-green-blue-alpha value."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:296
+msgid "Color given as red-green-blue value (alpha will always be 1)."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:306
+msgid "Nodes"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:308
+msgid "Nodes can also be directly exported without having to use NodePaths."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:315
+msgid "A specific type of node can also be directly exported. The list of nodes shown after pressing \"Assign\" in the inspector is filtered to the specified type, and only a correct node can be assigned."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:324
+msgid "Custom node classes can also be exported directly. The filtering behavior depends on whether the custom class is a :ref:`global class <doc_c_sharp_global_classes>`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:328
+msgid "Exporting NodePaths like in Godot 3.x is still possible, in case you need it:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:341
+msgid "Resources"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:348
+msgid "In the Inspector, you can then drag and drop a resource file from the FileSystem dock into the variable slot."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:351
+msgid "Opening the inspector dropdown may result in an extremely long list of possible classes to create, however. Therefore, if you specify a type derived from Resource such as:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:360
+msgid "The drop-down menu will be limited to AnimationNode and all its derived classes. Custom resource classes can also be used, see :ref:`doc_c_sharp_global_classes`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:364
+msgid "It must be noted that even if the script is not being run while in the editor, the exported properties are still editable. This can be used in conjunction with a :ref:`script in \"tool\" mode <doc_gdscript_tool_mode>`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:369
+msgid "Exporting bit flags"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:371
+msgid "Members whose type is an enum with the ``[Flags]`` attribute can be exported and their values are limited to the members of the enum type. The editor will create a widget in the Inspector, allowing to select none, one, or multiple of the enum members. The value will be stored as an integer."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:376
+msgid "A flags enum uses powers of 2 for the values of the enum members. Members that combine multiple flags using logical OR (``|``) are also possible."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:395
+msgid "Integers used as bit flags can store multiple ``true``/``false`` (boolean) values in one property. By using the ``Flags`` property hint, any of the given flags can be set from the editor."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:404
+msgid "You must provide a string description for each flag. In this example, ``Fire`` has value 1, ``Water`` has value 2, ``Earth`` has value 4 and ``Wind`` corresponds to value 8. Usually, constants should be defined accordingly (e.g. ``private const int ElementWind = 8`` and so on)."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:409
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:471
+msgid "You can add explicit values using a colon:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:416
+msgid "Only power of 2 values are valid as bit flags options. The lowest allowed value is 1, as 0 means that nothing is selected. You can also add options that are a combination of other flags:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:425
+msgid "Export annotations are also provided for the physics and render layers defined in the project settings."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:438
+msgid "Using bit flags requires some understanding of bitwise operations. If in doubt, use boolean variables instead."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:442
+msgid "Exporting enums"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:444
+msgid "Members whose type is an enum can be exported and their values are limited to the members of the enum type. The editor will create a widget in the Inspector, enumerating the following as \"Thing 1\", \"Thing 2\", \"Another Thing\". The value will be stored as an integer."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:460
+msgid "Integer and string members can also be limited to a specific list of values using the ``[Export]`` annotation with the ``PropertyHint.Enum`` hint. The editor will create a widget in the Inspector, enumerating the following as Warrior, Magician, Thief. The value will be stored as an integer, corresponding to the index of the selected option (i.e. ``0``, ``1``, or ``2``)."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:478
+msgid "If the type is ``string``, the value will be stored as a string."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:485
+msgid "If you want to set an initial value, you must specify it explicitly:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:494
+msgid "Exporting inspector buttons with ``[ExportToolButton]``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:496
+msgid "If you want to create a clickable button in the inspector, you can use the ``[ExportToolButton]`` attribute.  This exports a Callable property or field as a clickable button. Since this runs in the editor, usage of the :ref:`[Tool] <doc_running_code_in_the_editor>` attribute is required. When the button is pressed, the callable is called:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:516
+msgid "You can also set an icon for the button with a second argument. If specified, an icon will be fetched via :ref:`GetThemeIcon() <class_Control_method_get_theme_icon>`, from the ``\"EditorIcons\"`` theme type."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:526
+msgid "Exporting collections"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:528
+msgid "As explained in the :ref:`C# Variant <doc_c_sharp_variant>` documentation, only certain C# arrays and the collection types defined in the ``Godot.Collections`` namespace are Variant-compatible, therefore, only those types can be exported."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:533
+msgid "Exporting Godot arrays"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:540
+msgid "Using the generic ``Godot.Collections.Array<T>`` allows specifying the type of the array elements, which will be used as a hint for the editor. The Inspector will restrict the elements to the specified type."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:549
+msgid "The default value of Godot arrays is null. A different default can be specified:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:561
+msgid "Arrays with specified types which inherit from resource can be set by drag-and-dropping multiple files from the FileSystem dock."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:573
+msgid "Exporting Godot dictionaries"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:580
+msgid "Using the generic ``Godot.Collections.Dictionary<TKey, TValue>`` allows specifying the types of the key and value elements of the dictionary."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:588
+msgid "The default value of Godot dictionaries is null. A different default can be specified:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:601
+msgid "Exporting C# arrays"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:603
+msgid "C# arrays can exported as long as the element type is a :ref:`Variant-compatible type <c_sharp_variant_compatible_types>`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:613
+msgid "The default value of C# arrays is null. A different default can be specified:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:625
+msgid "Setting exported variables from a tool script"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:627
+msgid "When changing an exported variable's value from a script in :ref:`doc_gdscript_tool_mode`, the value in the inspector won't be updated automatically. To update it, call :ref:`NotifyPropertyListChanged() <class_Object_method_notify_property_list_changed>` after setting the exported variable's value."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:634
+msgid "Advanced exports"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:636
+msgid "Not every type of export can be provided on the level of the language itself to avoid unnecessary design complexity. The following describes some more or less common exporting features which can be implemented with a low-level API."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:640
+msgid "Before reading further, you should get familiar with the way properties are handled and how they can be customized with :ref:`_Set() <class_Object_private_method__set>`, :ref:`_Get() <class_Object_private_method__get>`, and :ref:`_GetPropertyList() <class_Object_private_method__get_property_list>` methods as described in :ref:`doc_accessing_data_or_logic_from_object`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:647
+msgid "For binding properties using the above methods in C++, see :ref:`doc_binding_properties_using_set_get_property_list`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_exports.rst:650
+msgid "The script must operate in the ``tool`` mode so the above methods can work from within the editor."
+msgstr ""

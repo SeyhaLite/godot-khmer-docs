@@ -1,0 +1,61 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/3d/procedural_geometry/surfacetool.rst:4
+msgid "Using the SurfaceTool"
+msgstr ""
+
+#: ../../tutorials/3d/procedural_geometry/surfacetool.rst:6
+msgid "The :ref:`SurfaceTool <class_surfacetool>` provides a useful interface for constructing geometry. The interface is similar to the :ref:`ImmediateMesh <class_ImmediateMesh>` class. You set each per-vertex attribute (e.g. normal, uv, color) and then when you add a vertex it captures the attributes."
+msgstr ""
+
+#: ../../tutorials/3d/procedural_geometry/surfacetool.rst:11
+msgid "The SurfaceTool also provides some useful helper functions like ``index()`` and ``generate_normals()``."
+msgstr ""
+
+#: ../../tutorials/3d/procedural_geometry/surfacetool.rst:13
+msgid "Attributes are added before each vertex is added:"
+msgstr ""
+
+#: ../../tutorials/3d/procedural_geometry/surfacetool.rst:36
+msgid "When finished generating your geometry with the :ref:`SurfaceTool <class_surfacetool>`, call ``commit()`` to finish generating the mesh. If an :ref:`ArrayMesh <class_ArrayMesh>` is passed to ``commit()``, then it appends a new surface to the end of the ArrayMesh. While if nothing is passed in, ``commit()`` returns an ArrayMesh."
+msgstr ""
+
+#: ../../tutorials/3d/procedural_geometry/surfacetool.rst:58
+msgid "The code below creates a triangle without indices."
+msgstr ""
+
+#: ../../tutorials/3d/procedural_geometry/surfacetool.rst:107
+msgid "You can optionally add an index array, either by calling ``add_index()`` and adding vertices to the index array manually, or by calling ``index()`` once, which generates the index array automatically and shrinks the vertex array to remove duplicate vertices."
+msgstr ""
+
+#: ../../tutorials/3d/procedural_geometry/surfacetool.rst:175
+msgid "Similarly, if you have an index array, but you want each vertex to be unique (e.g. because you want to use unique normals or colors per face instead of per-vertex), you can call ``deindex()``."
+msgstr ""
+
+#: ../../tutorials/3d/procedural_geometry/surfacetool.rst:187
+msgid "If you don't add custom normals yourself, you can add them using ``generate_normals()``, which should be called after generating geometry and before committing the mesh using ``commit()`` or ``commit_to_arrays()``. Calling ``generate_normals(true)`` will flip the resulting normals. As a side note, ``generate_normals()`` only works if the primitive type is set to ``Mesh.PRIMITIVE_TRIANGLES``."
+msgstr ""
+
+#: ../../tutorials/3d/procedural_geometry/surfacetool.rst:192
+msgid "You may notice that normal mapping or other material properties look broken on the generated mesh. This is because normal mapping **requires** the mesh to feature *tangents*, which are separate from *normals*. You can either add custom tangents manually, or generate them automatically with ``generate_tangents()``. This method requires that each vertex have UVs and normals set already."
+msgstr ""
+
+#: ../../tutorials/3d/procedural_geometry/surfacetool.rst:212
+msgid "By default, when generating normals, they will be calculated on a per-vertex basis (i.e. they will be \"smooth normals\"). If you want flat vertex normals (i.e. a single normal vector per face), when adding vertices, call ``add_smooth_group(i)`` where ``i`` is a unique number per vertex. ``add_smooth_group()`` needs to be called while building the geometry, e.g. before the call to ``add_vertex()``."
+msgstr ""

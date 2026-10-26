@@ -1,0 +1,1518 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_animation.rst:11
+msgid "Animation"
+msgstr ""
+
+#: ../../classes/class_animation.rst:13
+msgid "**Inherits:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:15
+msgid "Holds data that can be used to animate anything in the engine."
+msgstr ""
+
+#: ../../classes/class_animation.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_animation.rst:22
+msgid "This resource holds data that can be used to animate anything in the engine. Animations are divided into tracks and each track must be linked to a node. The state of that node can be changed through time, by adding timed keys (events) to the track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:51
+msgid "Animations are just data containers, and must be added to nodes such as an :ref:`AnimationPlayer<class_AnimationPlayer>` to be played back. Animation tracks have different types, each with its own set of dedicated methods. Check :ref:`TrackType<enum_Animation_TrackType>` to see available types."
+msgstr ""
+
+#: ../../classes/class_animation.rst:53
+msgid "\\ **Note:** For 3D position/rotation/scale, using the dedicated :ref:`TYPE_POSITION_3D<class_Animation_constant_TYPE_POSITION_3D>`, :ref:`TYPE_ROTATION_3D<class_Animation_constant_TYPE_ROTATION_3D>` and :ref:`TYPE_SCALE_3D<class_Animation_constant_TYPE_SCALE_3D>` track types instead of :ref:`TYPE_VALUE<class_Animation_constant_TYPE_VALUE>` is recommended for performance reasons."
+msgstr ""
+
+#: ../../classes/class_animation.rst:58
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_animation.rst:60
+msgid ":doc:`Animation documentation index <../tutorials/animation/index>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:65
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_animation.rst:71
+#: ../../classes/class_animation.rst:107
+#: ../../classes/class_animation.rst:159
+#: ../../classes/class_animation.rst:187
+#: ../../classes/class_animation.rst:205
+#: ../../classes/class_animation.rst:207
+#: ../../classes/class_animation.rst:209
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:71
+msgid ":ref:`capture_included<class_Animation_property_capture_included>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:71
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:73
+#: ../../classes/class_animation.rst:77
+#: ../../classes/class_animation.rst:99
+#: ../../classes/class_animation.rst:101
+#: ../../classes/class_animation.rst:121
+#: ../../classes/class_animation.rst:125
+#: ../../classes/class_animation.rst:135
+#: ../../classes/class_animation.rst:151
+#: ../../classes/class_animation.rst:193
+#: ../../classes/class_animation.rst:195
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:73
+msgid ":ref:`length<class_Animation_property_length>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:73
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:75
+msgid ":ref:`LoopMode<enum_Animation_LoopMode>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:75
+msgid ":ref:`loop_mode<class_Animation_property_loop_mode>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:75
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:77
+msgid ":ref:`step<class_Animation_property_step>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:77
+msgid "``0.033333335``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:83
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_animation.rst:89
+#: ../../classes/class_animation.rst:97
+#: ../../classes/class_animation.rst:109
+#: ../../classes/class_animation.rst:111
+#: ../../classes/class_animation.rst:113
+#: ../../classes/class_animation.rst:115
+#: ../../classes/class_animation.rst:127
+#: ../../classes/class_animation.rst:129
+#: ../../classes/class_animation.rst:131
+#: ../../classes/class_animation.rst:137
+#: ../../classes/class_animation.rst:139
+#: ../../classes/class_animation.rst:141
+#: ../../classes/class_animation.rst:165
+#: ../../classes/class_animation.rst:171
+#: ../../classes/class_animation.rst:173
+#: ../../classes/class_animation.rst:183
+#: ../../classes/class_animation.rst:211
+#: ../../classes/class_animation.rst:213
+#: ../../classes/class_animation.rst:215
+#: ../../classes/class_animation.rst:217
+#: ../../classes/class_animation.rst:219
+#: ../../classes/class_animation.rst:221
+#: ../../classes/class_animation.rst:223
+#: ../../classes/class_animation.rst:225
+#: ../../classes/class_animation.rst:227
+#: ../../classes/class_animation.rst:229
+#: ../../classes/class_animation.rst:231
+#: ../../classes/class_animation.rst:233
+#: ../../classes/class_animation.rst:235
+#: ../../classes/class_animation.rst:237
+#: ../../classes/class_animation.rst:243
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:89
+msgid ":ref:`add_marker<class_Animation_method_add_marker>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, time\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:91
+#: ../../classes/class_animation.rst:95
+#: ../../classes/class_animation.rst:105
+#: ../../classes/class_animation.rst:123
+#: ../../classes/class_animation.rst:133
+#: ../../classes/class_animation.rst:143
+#: ../../classes/class_animation.rst:157
+#: ../../classes/class_animation.rst:167
+#: ../../classes/class_animation.rst:175
+#: ../../classes/class_animation.rst:179
+#: ../../classes/class_animation.rst:185
+#: ../../classes/class_animation.rst:191
+#: ../../classes/class_animation.rst:203
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:91
+msgid ":ref:`add_track<class_Animation_method_add_track>`\\ (\\ type\\: :ref:`TrackType<enum_Animation_TrackType>`, at_position\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:93
+#: ../../classes/class_animation.rst:145
+#: ../../classes/class_animation.rst:153
+#: ../../classes/class_animation.rst:155
+#: ../../classes/class_animation.rst:161
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:93
+msgid ":ref:`animation_track_get_key_animation<class_Animation_method_animation_track_get_key_animation>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:95
+msgid ":ref:`animation_track_insert_key<class_Animation_method_animation_track_insert_key>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, animation\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:97
+msgid ":ref:`animation_track_set_key_animation<class_Animation_method_animation_track_set_key_animation>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, animation\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:99
+msgid ":ref:`audio_track_get_key_end_offset<class_Animation_method_audio_track_get_key_end_offset>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:101
+msgid ":ref:`audio_track_get_key_start_offset<class_Animation_method_audio_track_get_key_start_offset>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:103
+msgid ":ref:`Resource<class_Resource>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:103
+msgid ":ref:`audio_track_get_key_stream<class_Animation_method_audio_track_get_key_stream>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:105
+msgid ":ref:`audio_track_insert_key<class_Animation_method_audio_track_insert_key>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, stream\\: :ref:`Resource<class_Resource>`, start_offset\\: :ref:`float<class_float>` = 0, end_offset\\: :ref:`float<class_float>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:107
+msgid ":ref:`audio_track_is_use_blend<class_Animation_method_audio_track_is_use_blend>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:109
+msgid ":ref:`audio_track_set_key_end_offset<class_Animation_method_audio_track_set_key_end_offset>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, offset\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:111
+msgid ":ref:`audio_track_set_key_start_offset<class_Animation_method_audio_track_set_key_start_offset>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, offset\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:113
+msgid ":ref:`audio_track_set_key_stream<class_Animation_method_audio_track_set_key_stream>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, stream\\: :ref:`Resource<class_Resource>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:115
+msgid ":ref:`audio_track_set_use_blend<class_Animation_method_audio_track_set_use_blend>`\\ (\\ track_idx\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:117
+#: ../../classes/class_animation.rst:119
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:117
+msgid ":ref:`bezier_track_get_key_in_handle<class_Animation_method_bezier_track_get_key_in_handle>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:119
+msgid ":ref:`bezier_track_get_key_out_handle<class_Animation_method_bezier_track_get_key_out_handle>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:121
+msgid ":ref:`bezier_track_get_key_value<class_Animation_method_bezier_track_get_key_value>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:123
+msgid ":ref:`bezier_track_insert_key<class_Animation_method_bezier_track_insert_key>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, value\\: :ref:`float<class_float>`, in_handle\\: :ref:`Vector2<class_Vector2>` = Vector2(0, 0), out_handle\\: :ref:`Vector2<class_Vector2>` = Vector2(0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:125
+msgid ":ref:`bezier_track_interpolate<class_Animation_method_bezier_track_interpolate>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:127
+msgid ":ref:`bezier_track_set_key_in_handle<class_Animation_method_bezier_track_set_key_in_handle>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, in_handle\\: :ref:`Vector2<class_Vector2>`, balanced_value_time_ratio\\: :ref:`float<class_float>` = 1.0\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:129
+msgid ":ref:`bezier_track_set_key_out_handle<class_Animation_method_bezier_track_set_key_out_handle>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, out_handle\\: :ref:`Vector2<class_Vector2>`, balanced_value_time_ratio\\: :ref:`float<class_float>` = 1.0\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:131
+msgid ":ref:`bezier_track_set_key_value<class_Animation_method_bezier_track_set_key_value>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:133
+msgid ":ref:`blend_shape_track_insert_key<class_Animation_method_blend_shape_track_insert_key>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, amount\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:135
+msgid ":ref:`blend_shape_track_interpolate<class_Animation_method_blend_shape_track_interpolate>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time_sec\\: :ref:`float<class_float>`, backward\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:137
+msgid ":ref:`clear<class_Animation_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:139
+msgid ":ref:`compress<class_Animation_method_compress>`\\ (\\ page_size\\: :ref:`int<class_int>` = 8192, fps\\: :ref:`int<class_int>` = 120, split_tolerance\\: :ref:`float<class_float>` = 4.0\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:141
+msgid ":ref:`copy_track<class_Animation_method_copy_track>`\\ (\\ track_idx\\: :ref:`int<class_int>`, to_animation\\: :ref:`Animation<class_Animation>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:143
+msgid ":ref:`find_track<class_Animation_method_find_track>`\\ (\\ path\\: :ref:`NodePath<class_NodePath>`, type\\: :ref:`TrackType<enum_Animation_TrackType>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:145
+msgid ":ref:`get_marker_at_time<class_Animation_method_get_marker_at_time>`\\ (\\ time\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:147
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:147
+msgid ":ref:`get_marker_color<class_Animation_method_get_marker_color>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:149
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:149
+msgid ":ref:`get_marker_names<class_Animation_method_get_marker_names>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:151
+msgid ":ref:`get_marker_time<class_Animation_method_get_marker_time>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:153
+msgid ":ref:`get_next_marker<class_Animation_method_get_next_marker>`\\ (\\ time\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:155
+msgid ":ref:`get_prev_marker<class_Animation_method_get_prev_marker>`\\ (\\ time\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:157
+msgid ":ref:`get_track_count<class_Animation_method_get_track_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:159
+msgid ":ref:`has_marker<class_Animation_method_has_marker>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:161
+msgid ":ref:`method_track_get_name<class_Animation_method_method_track_get_name>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:163
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:163
+msgid ":ref:`method_track_get_params<class_Animation_method_method_track_get_params>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:165
+msgid ":ref:`optimize<class_Animation_method_optimize>`\\ (\\ allowed_velocity_err\\: :ref:`float<class_float>` = 0.01, allowed_angular_err\\: :ref:`float<class_float>` = 0.01, precision\\: :ref:`int<class_int>` = 3\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:167
+msgid ":ref:`position_track_insert_key<class_Animation_method_position_track_insert_key>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, position\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:169
+#: ../../classes/class_animation.rst:181
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:169
+msgid ":ref:`position_track_interpolate<class_Animation_method_position_track_interpolate>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time_sec\\: :ref:`float<class_float>`, backward\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:171
+msgid ":ref:`remove_marker<class_Animation_method_remove_marker>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:173
+msgid ":ref:`remove_track<class_Animation_method_remove_track>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:175
+msgid ":ref:`rotation_track_insert_key<class_Animation_method_rotation_track_insert_key>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, rotation\\: :ref:`Quaternion<class_Quaternion>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:177
+msgid ":ref:`Quaternion<class_Quaternion>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:177
+msgid ":ref:`rotation_track_interpolate<class_Animation_method_rotation_track_interpolate>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time_sec\\: :ref:`float<class_float>`, backward\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:179
+msgid ":ref:`scale_track_insert_key<class_Animation_method_scale_track_insert_key>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, scale\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:181
+msgid ":ref:`scale_track_interpolate<class_Animation_method_scale_track_interpolate>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time_sec\\: :ref:`float<class_float>`, backward\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:183
+msgid ":ref:`set_marker_color<class_Animation_method_set_marker_color>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:185
+msgid ":ref:`track_find_key<class_Animation_method_track_find_key>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, find_mode\\: :ref:`FindMode<enum_Animation_FindMode>` = 0, limit\\: :ref:`bool<class_bool>` = false, backward\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:187
+msgid ":ref:`track_get_interpolation_loop_wrap<class_Animation_method_track_get_interpolation_loop_wrap>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:189
+msgid ":ref:`InterpolationType<enum_Animation_InterpolationType>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:189
+msgid ":ref:`track_get_interpolation_type<class_Animation_method_track_get_interpolation_type>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:191
+msgid ":ref:`track_get_key_count<class_Animation_method_track_get_key_count>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:193
+msgid ":ref:`track_get_key_time<class_Animation_method_track_get_key_time>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:195
+msgid ":ref:`track_get_key_transition<class_Animation_method_track_get_key_transition>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:197
+#: ../../classes/class_animation.rst:241
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:197
+msgid ":ref:`track_get_key_value<class_Animation_method_track_get_key_value>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:199
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:199
+msgid ":ref:`track_get_path<class_Animation_method_track_get_path>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:201
+msgid ":ref:`TrackType<enum_Animation_TrackType>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:201
+msgid ":ref:`track_get_type<class_Animation_method_track_get_type>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:203
+msgid ":ref:`track_insert_key<class_Animation_method_track_insert_key>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, key\\: :ref:`Variant<class_Variant>`, transition\\: :ref:`float<class_float>` = 1\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:205
+msgid ":ref:`track_is_compressed<class_Animation_method_track_is_compressed>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:207
+msgid ":ref:`track_is_enabled<class_Animation_method_track_is_enabled>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:209
+msgid ":ref:`track_is_imported<class_Animation_method_track_is_imported>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:211
+msgid ":ref:`track_move_down<class_Animation_method_track_move_down>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:213
+msgid ":ref:`track_move_to<class_Animation_method_track_move_to>`\\ (\\ track_idx\\: :ref:`int<class_int>`, to_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:215
+msgid ":ref:`track_move_up<class_Animation_method_track_move_up>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:217
+msgid ":ref:`track_remove_key<class_Animation_method_track_remove_key>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:219
+msgid ":ref:`track_remove_key_at_time<class_Animation_method_track_remove_key_at_time>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:221
+msgid ":ref:`track_set_enabled<class_Animation_method_track_set_enabled>`\\ (\\ track_idx\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:223
+msgid ":ref:`track_set_imported<class_Animation_method_track_set_imported>`\\ (\\ track_idx\\: :ref:`int<class_int>`, imported\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:225
+msgid ":ref:`track_set_interpolation_loop_wrap<class_Animation_method_track_set_interpolation_loop_wrap>`\\ (\\ track_idx\\: :ref:`int<class_int>`, interpolation\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:227
+msgid ":ref:`track_set_interpolation_type<class_Animation_method_track_set_interpolation_type>`\\ (\\ track_idx\\: :ref:`int<class_int>`, interpolation\\: :ref:`InterpolationType<enum_Animation_InterpolationType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:229
+msgid ":ref:`track_set_key_time<class_Animation_method_track_set_key_time>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:231
+msgid ":ref:`track_set_key_transition<class_Animation_method_track_set_key_transition>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, transition\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:233
+msgid ":ref:`track_set_key_value<class_Animation_method_track_set_key_value>`\\ (\\ track_idx\\: :ref:`int<class_int>`, key\\: :ref:`int<class_int>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:235
+msgid ":ref:`track_set_path<class_Animation_method_track_set_path>`\\ (\\ track_idx\\: :ref:`int<class_int>`, path\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:237
+msgid ":ref:`track_swap<class_Animation_method_track_swap>`\\ (\\ track_idx\\: :ref:`int<class_int>`, with_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:239
+msgid ":ref:`UpdateMode<enum_Animation_UpdateMode>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:239
+msgid ":ref:`value_track_get_update_mode<class_Animation_method_value_track_get_update_mode>`\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:241
+msgid ":ref:`value_track_interpolate<class_Animation_method_value_track_interpolate>`\\ (\\ track_idx\\: :ref:`int<class_int>`, time_sec\\: :ref:`float<class_float>`, backward\\: :ref:`bool<class_bool>` = false\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animation.rst:243
+msgid ":ref:`value_track_set_update_mode<class_Animation_method_value_track_set_update_mode>`\\ (\\ track_idx\\: :ref:`int<class_int>`, mode\\: :ref:`UpdateMode<enum_Animation_UpdateMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:253
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_animation.rst:259
+msgid "enum **TrackType**: :ref:`🔗<enum_Animation_TrackType>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:265
+msgid ":ref:`TrackType<enum_Animation_TrackType>` **TYPE_VALUE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:267
+msgid "Value tracks set values in node properties, but only those which can be interpolated. For 3D position/rotation/scale, using the dedicated :ref:`TYPE_POSITION_3D<class_Animation_constant_TYPE_POSITION_3D>`, :ref:`TYPE_ROTATION_3D<class_Animation_constant_TYPE_ROTATION_3D>` and :ref:`TYPE_SCALE_3D<class_Animation_constant_TYPE_SCALE_3D>` track types instead of :ref:`TYPE_VALUE<class_Animation_constant_TYPE_VALUE>` is recommended for performance reasons."
+msgstr ""
+
+#: ../../classes/class_animation.rst:273
+msgid ":ref:`TrackType<enum_Animation_TrackType>` **TYPE_POSITION_3D** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:275
+msgid "3D position track (values are stored in :ref:`Vector3<class_Vector3>`\\ s)."
+msgstr ""
+
+#: ../../classes/class_animation.rst:281
+msgid ":ref:`TrackType<enum_Animation_TrackType>` **TYPE_ROTATION_3D** = ``2``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:283
+msgid "3D rotation track (values are stored in :ref:`Quaternion<class_Quaternion>`\\ s)."
+msgstr ""
+
+#: ../../classes/class_animation.rst:289
+msgid ":ref:`TrackType<enum_Animation_TrackType>` **TYPE_SCALE_3D** = ``3``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:291
+msgid "3D scale track (values are stored in :ref:`Vector3<class_Vector3>`\\ s)."
+msgstr ""
+
+#: ../../classes/class_animation.rst:297
+msgid ":ref:`TrackType<enum_Animation_TrackType>` **TYPE_BLEND_SHAPE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:299
+msgid "Blend shape track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:305
+msgid ":ref:`TrackType<enum_Animation_TrackType>` **TYPE_METHOD** = ``5``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:307
+msgid "Method tracks call functions with given arguments per key."
+msgstr ""
+
+#: ../../classes/class_animation.rst:313
+msgid ":ref:`TrackType<enum_Animation_TrackType>` **TYPE_BEZIER** = ``6``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:315
+msgid "Bezier tracks are used to interpolate a value using custom curves. They can also be used to animate sub-properties of vectors and colors (e.g. alpha value of a :ref:`Color<class_Color>`)."
+msgstr ""
+
+#: ../../classes/class_animation.rst:321
+msgid ":ref:`TrackType<enum_Animation_TrackType>` **TYPE_AUDIO** = ``7``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:323
+msgid "Audio tracks are used to play an audio stream with either type of :ref:`AudioStreamPlayer<class_AudioStreamPlayer>`. The stream can be trimmed and previewed in the animation."
+msgstr ""
+
+#: ../../classes/class_animation.rst:329
+msgid ":ref:`TrackType<enum_Animation_TrackType>` **TYPE_ANIMATION** = ``8``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:331
+msgid "Animation tracks play animations in other :ref:`AnimationPlayer<class_AnimationPlayer>` nodes."
+msgstr ""
+
+#: ../../classes/class_animation.rst:341
+msgid "enum **InterpolationType**: :ref:`🔗<enum_Animation_InterpolationType>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:347
+msgid ":ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_NEAREST** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:349
+msgid "No interpolation (nearest value)."
+msgstr ""
+
+#: ../../classes/class_animation.rst:355
+msgid ":ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_LINEAR** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:357
+msgid "Linear interpolation."
+msgstr ""
+
+#: ../../classes/class_animation.rst:363
+msgid ":ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_CUBIC** = ``2``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:365
+msgid "Cubic interpolation. This looks smoother than linear interpolation, but is more expensive to interpolate. Stick to :ref:`INTERPOLATION_LINEAR<class_Animation_constant_INTERPOLATION_LINEAR>` for complex 3D animations imported from external software, even if it requires using a higher animation framerate in return."
+msgstr ""
+
+#: ../../classes/class_animation.rst:371
+msgid ":ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_LINEAR_ANGLE** = ``3``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:373
+msgid "Linear interpolation with shortest path rotation."
+msgstr ""
+
+#: ../../classes/class_animation.rst:375
+#: ../../classes/class_animation.rst:385
+msgid "\\ **Note:** The result value is always normalized and may not match the key value."
+msgstr ""
+
+#: ../../classes/class_animation.rst:381
+msgid ":ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_CUBIC_ANGLE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:383
+msgid "Cubic interpolation with shortest path rotation."
+msgstr ""
+
+#: ../../classes/class_animation.rst:395
+msgid "enum **UpdateMode**: :ref:`🔗<enum_Animation_UpdateMode>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:401
+msgid ":ref:`UpdateMode<enum_Animation_UpdateMode>` **UPDATE_CONTINUOUS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:403
+msgid "Update between keyframes and hold the value."
+msgstr ""
+
+#: ../../classes/class_animation.rst:409
+msgid ":ref:`UpdateMode<enum_Animation_UpdateMode>` **UPDATE_DISCRETE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:411
+msgid "Update at the keyframes."
+msgstr ""
+
+#: ../../classes/class_animation.rst:417
+msgid ":ref:`UpdateMode<enum_Animation_UpdateMode>` **UPDATE_CAPTURE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:419
+msgid "Same as :ref:`UPDATE_CONTINUOUS<class_Animation_constant_UPDATE_CONTINUOUS>` but works as a flag to capture the value of the current object and perform interpolation in some methods. See also :ref:`AnimationMixer.capture()<class_AnimationMixer_method_capture>`, :ref:`AnimationPlayer.playback_auto_capture<class_AnimationPlayer_property_playback_auto_capture>`, and :ref:`AnimationPlayer.play_with_capture()<class_AnimationPlayer_method_play_with_capture>`."
+msgstr ""
+
+#: ../../classes/class_animation.rst:429
+msgid "enum **LoopMode**: :ref:`🔗<enum_Animation_LoopMode>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:435
+msgid ":ref:`LoopMode<enum_Animation_LoopMode>` **LOOP_NONE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:437
+msgid "At both ends of the animation, the animation will stop playing."
+msgstr ""
+
+#: ../../classes/class_animation.rst:443
+msgid ":ref:`LoopMode<enum_Animation_LoopMode>` **LOOP_LINEAR** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:445
+msgid "At both ends of the animation, the animation will be repeated without changing the playback direction."
+msgstr ""
+
+#: ../../classes/class_animation.rst:451
+msgid ":ref:`LoopMode<enum_Animation_LoopMode>` **LOOP_PINGPONG** = ``2``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:453
+msgid "Repeats playback and reverse playback at both ends of the animation."
+msgstr ""
+
+#: ../../classes/class_animation.rst:463
+msgid "enum **LoopedFlag**: :ref:`🔗<enum_Animation_LoopedFlag>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:469
+msgid ":ref:`LoopedFlag<enum_Animation_LoopedFlag>` **LOOPED_FLAG_NONE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:471
+msgid "This flag indicates that the animation proceeds without any looping."
+msgstr ""
+
+#: ../../classes/class_animation.rst:477
+msgid ":ref:`LoopedFlag<enum_Animation_LoopedFlag>` **LOOPED_FLAG_END** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:479
+msgid "This flag indicates that the animation has reached the end of the animation and just after loop processed."
+msgstr ""
+
+#: ../../classes/class_animation.rst:485
+msgid ":ref:`LoopedFlag<enum_Animation_LoopedFlag>` **LOOPED_FLAG_START** = ``2``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:487
+msgid "This flag indicates that the animation has reached the start of the animation and just after loop processed."
+msgstr ""
+
+#: ../../classes/class_animation.rst:497
+msgid "enum **FindMode**: :ref:`🔗<enum_Animation_FindMode>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:503
+msgid ":ref:`FindMode<enum_Animation_FindMode>` **FIND_MODE_NEAREST** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:505
+msgid "Finds the nearest time key."
+msgstr ""
+
+#: ../../classes/class_animation.rst:511
+msgid ":ref:`FindMode<enum_Animation_FindMode>` **FIND_MODE_APPROX** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:513
+msgid "Finds only the key with approximating the time."
+msgstr ""
+
+#: ../../classes/class_animation.rst:519
+msgid ":ref:`FindMode<enum_Animation_FindMode>` **FIND_MODE_EXACT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_animation.rst:521
+msgid "Finds only the key with matching the time."
+msgstr ""
+
+#: ../../classes/class_animation.rst:530
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_animation.rst:536
+msgid ":ref:`bool<class_bool>` **capture_included** = ``false`` :ref:`🔗<class_Animation_property_capture_included>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:540
+msgid ":ref:`bool<class_bool>` **is_capture_included**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:542
+msgid "Returns ``true`` if the capture track is included. This is a cached readonly value for performance."
+msgstr ""
+
+#: ../../classes/class_animation.rst:552
+msgid ":ref:`float<class_float>` **length** = ``1.0`` :ref:`🔗<class_Animation_property_length>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:556
+msgid "|void| **set_length**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:557
+msgid ":ref:`float<class_float>` **get_length**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:559
+msgid "The total length of the animation (in seconds)."
+msgstr ""
+
+#: ../../classes/class_animation.rst:561
+msgid "\\ **Note:** Length is not delimited by the last key, as this one may be before or after the end to ensure correct interpolation and looping."
+msgstr ""
+
+#: ../../classes/class_animation.rst:571
+msgid ":ref:`LoopMode<enum_Animation_LoopMode>` **loop_mode** = ``0`` :ref:`🔗<class_Animation_property_loop_mode>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:575
+msgid "|void| **set_loop_mode**\\ (\\ value\\: :ref:`LoopMode<enum_Animation_LoopMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:576
+msgid ":ref:`LoopMode<enum_Animation_LoopMode>` **get_loop_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:578
+msgid "Determines the behavior of both ends of the animation timeline during animation playback. This indicates whether and how the animation should be restarted, and is also used to correctly interpolate animation cycles."
+msgstr ""
+
+#: ../../classes/class_animation.rst:588
+msgid ":ref:`float<class_float>` **step** = ``0.033333335`` :ref:`🔗<class_Animation_property_step>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:592
+msgid "|void| **set_step**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:593
+msgid ":ref:`float<class_float>` **get_step**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animation.rst:595
+msgid "The animation step value."
+msgstr ""
+
+#: ../../classes/class_animation.rst:604
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_animation.rst:610
+msgid "|void| **add_marker**\\ (\\ name\\: :ref:`StringName<class_StringName>`, time\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Animation_method_add_marker>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:612
+msgid "Adds a marker to this Animation."
+msgstr ""
+
+#: ../../classes/class_animation.rst:622
+msgid ":ref:`int<class_int>` **add_track**\\ (\\ type\\: :ref:`TrackType<enum_Animation_TrackType>`, at_position\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_Animation_method_add_track>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:624
+msgid "Adds a track to the Animation."
+msgstr ""
+
+#: ../../classes/class_animation.rst:634
+msgid ":ref:`StringName<class_StringName>` **animation_track_get_key_animation**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_animation_track_get_key_animation>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:636
+msgid "Returns the animation name at the key identified by ``key_idx``. The ``track_idx`` must be the index of an Animation Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:646
+msgid ":ref:`int<class_int>` **animation_track_insert_key**\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, animation\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Animation_method_animation_track_insert_key>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:648
+msgid "Inserts a key with value ``animation`` at the given ``time`` (in seconds). The ``track_idx`` must be the index of an Animation Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:658
+msgid "|void| **animation_track_set_key_animation**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, animation\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Animation_method_animation_track_set_key_animation>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:660
+msgid "Sets the key identified by ``key_idx`` to value ``animation``. The ``track_idx`` must be the index of an Animation Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:670
+msgid ":ref:`float<class_float>` **audio_track_get_key_end_offset**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_audio_track_get_key_end_offset>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:672
+msgid "Returns the end offset of the key identified by ``key_idx``. The ``track_idx`` must be the index of an Audio Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:674
+msgid "End offset is the number of seconds cut off at the ending of the audio stream."
+msgstr ""
+
+#: ../../classes/class_animation.rst:684
+msgid ":ref:`float<class_float>` **audio_track_get_key_start_offset**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_audio_track_get_key_start_offset>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:686
+msgid "Returns the start offset of the key identified by ``key_idx``. The ``track_idx`` must be the index of an Audio Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:688
+msgid "Start offset is the number of seconds cut off at the beginning of the audio stream."
+msgstr ""
+
+#: ../../classes/class_animation.rst:698
+msgid ":ref:`Resource<class_Resource>` **audio_track_get_key_stream**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_audio_track_get_key_stream>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:700
+msgid "Returns the audio stream of the key identified by ``key_idx``. The ``track_idx`` must be the index of an Audio Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:710
+msgid ":ref:`int<class_int>` **audio_track_insert_key**\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, stream\\: :ref:`Resource<class_Resource>`, start_offset\\: :ref:`float<class_float>` = 0, end_offset\\: :ref:`float<class_float>` = 0\\ ) :ref:`🔗<class_Animation_method_audio_track_insert_key>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:712
+msgid "Inserts an Audio Track key at the given ``time`` in seconds. The ``track_idx`` must be the index of an Audio Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:714
+msgid "\\ ``stream`` is the :ref:`AudioStream<class_AudioStream>` resource to play. ``start_offset`` is the number of seconds cut off at the beginning of the audio stream, while ``end_offset`` is at the ending."
+msgstr ""
+
+#: ../../classes/class_animation.rst:724
+msgid ":ref:`bool<class_bool>` **audio_track_is_use_blend**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_audio_track_is_use_blend>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:726
+msgid "Returns ``true`` if the track at ``track_idx`` will be blended with other animations."
+msgstr ""
+
+#: ../../classes/class_animation.rst:736
+msgid "|void| **audio_track_set_key_end_offset**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, offset\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Animation_method_audio_track_set_key_end_offset>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:738
+msgid "Sets the end offset of the key identified by ``key_idx`` to value ``offset``. The ``track_idx`` must be the index of an Audio Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:748
+msgid "|void| **audio_track_set_key_start_offset**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, offset\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Animation_method_audio_track_set_key_start_offset>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:750
+msgid "Sets the start offset of the key identified by ``key_idx`` to value ``offset``. The ``track_idx`` must be the index of an Audio Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:760
+msgid "|void| **audio_track_set_key_stream**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, stream\\: :ref:`Resource<class_Resource>`\\ ) :ref:`🔗<class_Animation_method_audio_track_set_key_stream>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:762
+msgid "Sets the stream of the key identified by ``key_idx`` to value ``stream``. The ``track_idx`` must be the index of an Audio Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:772
+msgid "|void| **audio_track_set_use_blend**\\ (\\ track_idx\\: :ref:`int<class_int>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Animation_method_audio_track_set_use_blend>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:774
+msgid "Sets whether the track will be blended with other animations. If ``true``, the audio playback volume changes depending on the blend value."
+msgstr ""
+
+#: ../../classes/class_animation.rst:784
+msgid ":ref:`Vector2<class_Vector2>` **bezier_track_get_key_in_handle**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_bezier_track_get_key_in_handle>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:786
+msgid "Returns the in handle of the key identified by ``key_idx``. The ``track_idx`` must be the index of a Bezier Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:796
+msgid ":ref:`Vector2<class_Vector2>` **bezier_track_get_key_out_handle**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_bezier_track_get_key_out_handle>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:798
+msgid "Returns the out handle of the key identified by ``key_idx``. The ``track_idx`` must be the index of a Bezier Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:808
+msgid ":ref:`float<class_float>` **bezier_track_get_key_value**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_bezier_track_get_key_value>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:810
+msgid "Returns the value of the key identified by ``key_idx``. The ``track_idx`` must be the index of a Bezier Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:820
+msgid ":ref:`int<class_int>` **bezier_track_insert_key**\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, value\\: :ref:`float<class_float>`, in_handle\\: :ref:`Vector2<class_Vector2>` = Vector2(0, 0), out_handle\\: :ref:`Vector2<class_Vector2>` = Vector2(0, 0)\\ ) :ref:`🔗<class_Animation_method_bezier_track_insert_key>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:822
+msgid "Inserts a Bezier Track key at the given ``time`` in seconds. The ``track_idx`` must be the index of a Bezier Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:824
+msgid "\\ ``in_handle`` is the left-side weight of the added Bezier curve point, ``out_handle`` is the right-side one, while ``value`` is the actual value at this point."
+msgstr ""
+
+#: ../../classes/class_animation.rst:834
+msgid ":ref:`float<class_float>` **bezier_track_interpolate**\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Animation_method_bezier_track_interpolate>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:836
+msgid "Returns the interpolated value at the given ``time`` (in seconds). The ``track_idx`` must be the index of a Bezier Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:846
+msgid "|void| **bezier_track_set_key_in_handle**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, in_handle\\: :ref:`Vector2<class_Vector2>`, balanced_value_time_ratio\\: :ref:`float<class_float>` = 1.0\\ ) :ref:`🔗<class_Animation_method_bezier_track_set_key_in_handle>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:848
+msgid "Sets the in handle of the key identified by ``key_idx`` to value ``in_handle``. The ``track_idx`` must be the index of a Bezier Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:858
+msgid "|void| **bezier_track_set_key_out_handle**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, out_handle\\: :ref:`Vector2<class_Vector2>`, balanced_value_time_ratio\\: :ref:`float<class_float>` = 1.0\\ ) :ref:`🔗<class_Animation_method_bezier_track_set_key_out_handle>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:860
+msgid "Sets the out handle of the key identified by ``key_idx`` to value ``out_handle``. The ``track_idx`` must be the index of a Bezier Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:870
+msgid "|void| **bezier_track_set_key_value**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Animation_method_bezier_track_set_key_value>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:872
+msgid "Sets the value of the key identified by ``key_idx`` to the given value. The ``track_idx`` must be the index of a Bezier Track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:882
+msgid ":ref:`int<class_int>` **blend_shape_track_insert_key**\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, amount\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Animation_method_blend_shape_track_insert_key>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:884
+msgid "Inserts a key in a given blend shape track. Returns the key index."
+msgstr ""
+
+#: ../../classes/class_animation.rst:894
+msgid ":ref:`float<class_float>` **blend_shape_track_interpolate**\\ (\\ track_idx\\: :ref:`int<class_int>`, time_sec\\: :ref:`float<class_float>`, backward\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Animation_method_blend_shape_track_interpolate>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:896
+msgid "Returns the interpolated blend shape value at the given time (in seconds). The ``track_idx`` must be the index of a blend shape track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:906
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_Animation_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:908
+msgid "Clear the animation (clear all tracks and reset all)."
+msgstr ""
+
+#: ../../classes/class_animation.rst:918
+msgid "|void| **compress**\\ (\\ page_size\\: :ref:`int<class_int>` = 8192, fps\\: :ref:`int<class_int>` = 120, split_tolerance\\: :ref:`float<class_float>` = 4.0\\ ) :ref:`🔗<class_Animation_method_compress>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:920
+msgid "Compress the animation and all its tracks in-place. This will make :ref:`track_is_compressed()<class_Animation_method_track_is_compressed>` return ``true`` once called on this **Animation**. Compressed tracks require less memory to be played, and are designed to be used for complex 3D animations (such as cutscenes) imported from external 3D software. Compression is lossy, but the difference is usually not noticeable in real world conditions."
+msgstr ""
+
+#: ../../classes/class_animation.rst:922
+msgid "\\ **Note:** Compressed tracks have various limitations (such as not being editable from the editor), so only use compressed animations if you actually need them."
+msgstr ""
+
+#: ../../classes/class_animation.rst:932
+msgid "|void| **copy_track**\\ (\\ track_idx\\: :ref:`int<class_int>`, to_animation\\: :ref:`Animation<class_Animation>`\\ ) :ref:`🔗<class_Animation_method_copy_track>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:934
+msgid "Adds a new track to ``to_animation`` that is a copy of the given track from this animation."
+msgstr ""
+
+#: ../../classes/class_animation.rst:944
+msgid ":ref:`int<class_int>` **find_track**\\ (\\ path\\: :ref:`NodePath<class_NodePath>`, type\\: :ref:`TrackType<enum_Animation_TrackType>`\\ ) |const| :ref:`🔗<class_Animation_method_find_track>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:946
+msgid "Returns the index of the specified track. If the track is not found, return -1."
+msgstr ""
+
+#: ../../classes/class_animation.rst:956
+msgid ":ref:`StringName<class_StringName>` **get_marker_at_time**\\ (\\ time\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Animation_method_get_marker_at_time>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:958
+msgid "Returns the name of the marker located at the given time."
+msgstr ""
+
+#: ../../classes/class_animation.rst:968
+msgid ":ref:`Color<class_Color>` **get_marker_color**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Animation_method_get_marker_color>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:970
+msgid "Returns the given marker's color."
+msgstr ""
+
+#: ../../classes/class_animation.rst:980
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_marker_names**\\ (\\ ) |const| :ref:`🔗<class_Animation_method_get_marker_names>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:982
+msgid "Returns every marker in this Animation, sorted ascending by time."
+msgstr ""
+
+#: ../../classes/class_animation.rst:992
+msgid ":ref:`float<class_float>` **get_marker_time**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Animation_method_get_marker_time>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:994
+msgid "Returns the given marker's time."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1004
+msgid ":ref:`StringName<class_StringName>` **get_next_marker**\\ (\\ time\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Animation_method_get_next_marker>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1006
+msgid "Returns the closest marker that comes after the given time. If no such marker exists, an empty string is returned."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1016
+msgid ":ref:`StringName<class_StringName>` **get_prev_marker**\\ (\\ time\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Animation_method_get_prev_marker>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1018
+msgid "Returns the closest marker that comes before the given time. If no such marker exists, an empty string is returned."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1028
+msgid ":ref:`int<class_int>` **get_track_count**\\ (\\ ) |const| :ref:`🔗<class_Animation_method_get_track_count>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1030
+msgid "Returns the amount of tracks in the animation."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1040
+msgid ":ref:`bool<class_bool>` **has_marker**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Animation_method_has_marker>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1042
+msgid "Returns ``true`` if this Animation contains a marker with the given name."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1052
+msgid ":ref:`StringName<class_StringName>` **method_track_get_name**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_method_track_get_name>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1054
+msgid "Returns the method name of a method track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1064
+msgid ":ref:`Array<class_Array>` **method_track_get_params**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_method_track_get_params>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1066
+msgid "Returns the arguments values to be called on a method track for a given key in a given track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1076
+msgid "|void| **optimize**\\ (\\ allowed_velocity_err\\: :ref:`float<class_float>` = 0.01, allowed_angular_err\\: :ref:`float<class_float>` = 0.01, precision\\: :ref:`int<class_int>` = 3\\ ) :ref:`🔗<class_Animation_method_optimize>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1078
+msgid "Optimize the animation and all its tracks in-place. This will preserve only as many keys as are necessary to keep the animation within the specified bounds."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1088
+msgid ":ref:`int<class_int>` **position_track_insert_key**\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, position\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_Animation_method_position_track_insert_key>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1090
+msgid "Inserts a key in a given 3D position track. Returns the key index."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1100
+msgid ":ref:`Vector3<class_Vector3>` **position_track_interpolate**\\ (\\ track_idx\\: :ref:`int<class_int>`, time_sec\\: :ref:`float<class_float>`, backward\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Animation_method_position_track_interpolate>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1102
+msgid "Returns the interpolated position value at the given time (in seconds). The ``track_idx`` must be the index of a 3D position track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1112
+msgid "|void| **remove_marker**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Animation_method_remove_marker>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1114
+msgid "Removes the marker with the given name from this Animation."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1124
+msgid "|void| **remove_track**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Animation_method_remove_track>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1126
+msgid "Removes a track by specifying the track index."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1136
+msgid ":ref:`int<class_int>` **rotation_track_insert_key**\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, rotation\\: :ref:`Quaternion<class_Quaternion>`\\ ) :ref:`🔗<class_Animation_method_rotation_track_insert_key>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1138
+msgid "Inserts a key in a given 3D rotation track. Returns the key index."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1148
+msgid ":ref:`Quaternion<class_Quaternion>` **rotation_track_interpolate**\\ (\\ track_idx\\: :ref:`int<class_int>`, time_sec\\: :ref:`float<class_float>`, backward\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Animation_method_rotation_track_interpolate>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1150
+msgid "Returns the interpolated rotation value at the given time (in seconds). The ``track_idx`` must be the index of a 3D rotation track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1160
+msgid ":ref:`int<class_int>` **scale_track_insert_key**\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, scale\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_Animation_method_scale_track_insert_key>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1162
+msgid "Inserts a key in a given 3D scale track. Returns the key index."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1172
+msgid ":ref:`Vector3<class_Vector3>` **scale_track_interpolate**\\ (\\ track_idx\\: :ref:`int<class_int>`, time_sec\\: :ref:`float<class_float>`, backward\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Animation_method_scale_track_interpolate>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1174
+msgid "Returns the interpolated scale value at the given time (in seconds). The ``track_idx`` must be the index of a 3D scale track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1184
+msgid "|void| **set_marker_color**\\ (\\ name\\: :ref:`StringName<class_StringName>`, color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_Animation_method_set_marker_color>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1186
+msgid "Sets the given marker's color."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1196
+msgid ":ref:`int<class_int>` **track_find_key**\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, find_mode\\: :ref:`FindMode<enum_Animation_FindMode>` = 0, limit\\: :ref:`bool<class_bool>` = false, backward\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Animation_method_track_find_key>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1198
+msgid "Finds the key index by time in a given track. Optionally, only find it if the approx/exact time is given."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1200
+msgid "If ``limit`` is ``true``, it does not return keys outside the animation range."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1202
+msgid "If ``backward`` is ``true``, the direction is reversed in methods that rely on one directional processing."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1204
+msgid "For example, in case ``find_mode`` is :ref:`FIND_MODE_NEAREST<class_Animation_constant_FIND_MODE_NEAREST>`, if there is no key in the current position just after seeked, the first key found is retrieved by searching before the position, but if ``backward`` is ``true``, the first key found is retrieved after the position."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1214
+msgid ":ref:`bool<class_bool>` **track_get_interpolation_loop_wrap**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_track_get_interpolation_loop_wrap>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1216
+msgid "Returns ``true`` if the track at ``track_idx`` wraps the interpolation loop. New tracks wrap the interpolation loop by default."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1226
+msgid ":ref:`InterpolationType<enum_Animation_InterpolationType>` **track_get_interpolation_type**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_track_get_interpolation_type>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1228
+msgid "Returns the interpolation type of a given track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1238
+msgid ":ref:`int<class_int>` **track_get_key_count**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_track_get_key_count>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1240
+msgid "Returns the number of keys in a given track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1250
+msgid ":ref:`float<class_float>` **track_get_key_time**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_track_get_key_time>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1252
+msgid "Returns the time at which the key is located."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1262
+msgid ":ref:`float<class_float>` **track_get_key_transition**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_track_get_key_transition>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1264
+msgid "Returns the transition curve (easing) for a specific key (see the built-in math function :ref:`@GlobalScope.ease()<class_@GlobalScope_method_ease>`)."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1274
+msgid ":ref:`Variant<class_Variant>` **track_get_key_value**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_track_get_key_value>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1276
+msgid "Returns the value of a given key in a given track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1286
+msgid ":ref:`NodePath<class_NodePath>` **track_get_path**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_track_get_path>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1288
+msgid "Gets the path of a track. For more information on the path format, see :ref:`track_set_path()<class_Animation_method_track_set_path>`."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1298
+msgid ":ref:`TrackType<enum_Animation_TrackType>` **track_get_type**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_track_get_type>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1300
+msgid "Gets the type of a track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1310
+msgid ":ref:`int<class_int>` **track_insert_key**\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`, key\\: :ref:`Variant<class_Variant>`, transition\\: :ref:`float<class_float>` = 1\\ ) :ref:`🔗<class_Animation_method_track_insert_key>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1312
+msgid "Inserts a generic key in a given track. Returns the key index."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1322
+msgid ":ref:`bool<class_bool>` **track_is_compressed**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_track_is_compressed>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1324
+msgid "Returns ``true`` if the track is compressed, ``false`` otherwise. See also :ref:`compress()<class_Animation_method_compress>`."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1334
+msgid ":ref:`bool<class_bool>` **track_is_enabled**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_track_is_enabled>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1336
+msgid "Returns ``true`` if the track at index ``track_idx`` is enabled."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1346
+msgid ":ref:`bool<class_bool>` **track_is_imported**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_track_is_imported>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1348
+msgid "Returns ``true`` if the given track is imported. Else, return ``false``."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1358
+msgid "|void| **track_move_down**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Animation_method_track_move_down>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1360
+msgid "Moves a track down."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1370
+msgid "|void| **track_move_to**\\ (\\ track_idx\\: :ref:`int<class_int>`, to_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Animation_method_track_move_to>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1372
+msgid "Changes the index position of track ``track_idx`` to the one defined in ``to_idx``."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1382
+msgid "|void| **track_move_up**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Animation_method_track_move_up>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1384
+msgid "Moves a track up."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1394
+msgid "|void| **track_remove_key**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Animation_method_track_remove_key>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1396
+msgid "Removes a key by index in a given track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1406
+msgid "|void| **track_remove_key_at_time**\\ (\\ track_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Animation_method_track_remove_key_at_time>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1408
+msgid "Removes a key at ``time`` in a given track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1418
+msgid "|void| **track_set_enabled**\\ (\\ track_idx\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Animation_method_track_set_enabled>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1420
+msgid "Enables/disables the given track. Tracks are enabled by default."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1430
+msgid "|void| **track_set_imported**\\ (\\ track_idx\\: :ref:`int<class_int>`, imported\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Animation_method_track_set_imported>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1432
+msgid "Sets the given track as imported or not."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1442
+msgid "|void| **track_set_interpolation_loop_wrap**\\ (\\ track_idx\\: :ref:`int<class_int>`, interpolation\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Animation_method_track_set_interpolation_loop_wrap>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1444
+msgid "If ``true``, the track at ``track_idx`` wraps the interpolation loop."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1454
+msgid "|void| **track_set_interpolation_type**\\ (\\ track_idx\\: :ref:`int<class_int>`, interpolation\\: :ref:`InterpolationType<enum_Animation_InterpolationType>`\\ ) :ref:`🔗<class_Animation_method_track_set_interpolation_type>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1456
+msgid "Sets the interpolation type of a given track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1466
+msgid "|void| **track_set_key_time**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, time\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Animation_method_track_set_key_time>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1468
+msgid "Sets the time of an existing key."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1478
+msgid "|void| **track_set_key_transition**\\ (\\ track_idx\\: :ref:`int<class_int>`, key_idx\\: :ref:`int<class_int>`, transition\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Animation_method_track_set_key_transition>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1480
+msgid "Sets the transition curve (easing) for a specific key (see the built-in math function :ref:`@GlobalScope.ease()<class_@GlobalScope_method_ease>`)."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1490
+msgid "|void| **track_set_key_value**\\ (\\ track_idx\\: :ref:`int<class_int>`, key\\: :ref:`int<class_int>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_Animation_method_track_set_key_value>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1492
+msgid "Sets the value of an existing key."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1502
+msgid "|void| **track_set_path**\\ (\\ track_idx\\: :ref:`int<class_int>`, path\\: :ref:`NodePath<class_NodePath>`\\ ) :ref:`🔗<class_Animation_method_track_set_path>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1504
+msgid "Sets the path of a track. Paths must be valid scene-tree paths to a node and must be specified starting from the :ref:`AnimationMixer.root_node<class_AnimationMixer_property_root_node>` that will reproduce the animation. Tracks that control properties or bones must append their name after the path, separated by ``\":\"``."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1506
+msgid "For example, ``\"character/skeleton:ankle\"`` or ``\"character/mesh:transform/local\"``."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1516
+msgid "|void| **track_swap**\\ (\\ track_idx\\: :ref:`int<class_int>`, with_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Animation_method_track_swap>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1518
+msgid "Swaps the track ``track_idx``'s index position with the track ``with_idx``."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1528
+msgid ":ref:`UpdateMode<enum_Animation_UpdateMode>` **value_track_get_update_mode**\\ (\\ track_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Animation_method_value_track_get_update_mode>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1530
+msgid "Returns the update mode of a value track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1540
+msgid ":ref:`Variant<class_Variant>` **value_track_interpolate**\\ (\\ track_idx\\: :ref:`int<class_int>`, time_sec\\: :ref:`float<class_float>`, backward\\: :ref:`bool<class_bool>` = false\\ ) |const| :ref:`🔗<class_Animation_method_value_track_interpolate>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1542
+msgid "Returns the interpolated value at the given time (in seconds). The ``track_idx`` must be the index of a value track."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1544
+msgid "A ``backward`` mainly affects the direction of key retrieval of the track with :ref:`UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` converted by :ref:`AnimationMixer.ANIMATION_CALLBACK_MODE_DISCRETE_FORCE_CONTINUOUS<class_AnimationMixer_constant_ANIMATION_CALLBACK_MODE_DISCRETE_FORCE_CONTINUOUS>` to match the result with :ref:`track_find_key()<class_Animation_method_track_find_key>`."
+msgstr ""
+
+#: ../../classes/class_animation.rst:1554
+msgid "|void| **value_track_set_update_mode**\\ (\\ track_idx\\: :ref:`int<class_int>`, mode\\: :ref:`UpdateMode<enum_Animation_UpdateMode>`\\ ) :ref:`🔗<class_Animation_method_value_track_set_update_mode>`"
+msgstr ""
+
+#: ../../classes/class_animation.rst:1556
+msgid "Sets the update mode of a value track."
+msgstr ""

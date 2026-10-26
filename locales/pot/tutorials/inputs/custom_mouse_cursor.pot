@@ -1,0 +1,81 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:4
+msgid "Customizing the mouse cursor"
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:6
+msgid "You might want to change the appearance of the mouse cursor in your game in order to suit the overall design. There are two ways to customize the mouse cursor:"
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:10
+msgid "Using project settings. This is simpler, but more limited."
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:11
+msgid "Using a script. This is more customizable, but involves scripting."
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:15
+msgid "You could display a \"software\" mouse cursor by hiding the mouse cursor and moving a Sprite2D to the cursor position in a ``_process()`` method, but this will add at least one frame of latency compared to a \"hardware\" mouse cursor. Therefore, it's recommended to use the approach described here whenever possible."
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:21
+msgid "If you have to use the \"software\" approach, consider adding an extrapolation step to better display the actual mouse input."
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:25
+msgid "Using project settings"
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:27
+msgid "Open the **Project Settings** and go to **Display > Mouse Cursor**. You will see the settings :ref:`Custom Image <class_ProjectSettings_property_display/mouse_cursor/custom_image>`, :ref:`Custom Image Hotspot <class_ProjectSettings_property_display/mouse_cursor/custom_image_hotspot>`, and :ref:`Tooltip Position Offset <class_ProjectSettings_property_display/mouse_cursor/tooltip_position_offset>`."
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:34
+msgid "**Custom Image** is the desired image that you would like to set as the mouse cursor. **Custom Hotspot** is the point in the image that you would like to use as the cursor's detection point."
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:39
+msgid "The custom image **must** be 256×256 pixels at most. To avoid rendering issues, sizes of 128×128 or smaller are recommended."
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:42
+msgid "On the web platform, the maximum allowed cursor image size is 128×128."
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:45
+msgid "Using a script"
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:47
+msgid "Create a Node and attach the following script."
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:91
+msgid "Check :ref:`Input.set_custom_mouse_cursor() <class_Input_method_set_custom_mouse_cursor>`'s documentation for more information on usage and platform-specific caveats."
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:95
+msgid "Cursor list"
+msgstr ""
+
+#: ../../tutorials/inputs/custom_mouse_cursor.rst:97
+msgid "There are multiple mouse cursors you can define, documented in the :ref:`Input.CursorShape <enum_Input_CursorShape>` enum. Which ones you want to use depends on your use case."
+msgstr ""

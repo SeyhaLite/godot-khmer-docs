@@ -1,0 +1,601 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_copytransformmodifier3d.rst:11
+msgid "CopyTransformModifier3D"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:13
+msgid "**Inherits:** :ref:`BoneConstraint3D<class_BoneConstraint3D>` **<** :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:15
+msgid "A :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` that apply transform to the bone which copied from reference."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:22
+msgid "Apply the copied transform of the bone set by :ref:`BoneConstraint3D.set_reference_bone()<class_BoneConstraint3D_method_set_reference_bone>` to the bone set by :ref:`BoneConstraint3D.set_apply_bone()<class_BoneConstraint3D_method_set_apply_bone>` with processing it with some masks and options."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:24
+msgid "There are 4 ways to apply the transform, depending on the combination of :ref:`set_relative()<class_CopyTransformModifier3D_method_set_relative>` and :ref:`set_additive()<class_CopyTransformModifier3D_method_set_additive>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:26
+msgid "\\ **Relative + Additive:**\\"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:28
+msgid "Extract reference pose relative to the rest and add it to the apply bone's pose."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:30
+msgid "\\ **Relative + Not Additive:**\\"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:32
+msgid "Extract reference pose relative to the rest and add it to the apply bone's rest."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:34
+msgid "\\ **Not Relative + Additive:**\\"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:36
+msgid "Extract reference pose absolutely and add it to the apply bone's pose."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:38
+msgid "\\ **Not Relative + Not Additive:**\\"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:40
+msgid "Extract reference pose absolutely and the apply bone's pose is replaced with it."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:42
+msgid "\\ **Note:** Relative option is available only in the case :ref:`BoneConstraint3D.get_reference_type()<class_BoneConstraint3D_method_get_reference_type>` is :ref:`BoneConstraint3D.REFERENCE_TYPE_BONE<class_BoneConstraint3D_constant_REFERENCE_TYPE_BONE>`. See also :ref:`ReferenceType<enum_BoneConstraint3D_ReferenceType>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:47
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:53
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:53
+msgid ":ref:`setting_count<class_CopyTransformModifier3D_property_setting_count>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:53
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:59
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:65
+#: ../../classes/class_copytransformmodifier3d.rst:69
+msgid "|bitfield|\\[:ref:`AxisFlag<enum_CopyTransformModifier3D_AxisFlag>`\\]"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:65
+msgid ":ref:`get_axis_flags<class_CopyTransformModifier3D_method_get_axis_flags>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:67
+msgid "|bitfield|\\[:ref:`TransformFlag<enum_CopyTransformModifier3D_TransformFlag>`\\]"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:67
+msgid ":ref:`get_copy_flags<class_CopyTransformModifier3D_method_get_copy_flags>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:69
+msgid ":ref:`get_invert_flags<class_CopyTransformModifier3D_method_get_invert_flags>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:71
+#: ../../classes/class_copytransformmodifier3d.rst:73
+#: ../../classes/class_copytransformmodifier3d.rst:75
+#: ../../classes/class_copytransformmodifier3d.rst:77
+#: ../../classes/class_copytransformmodifier3d.rst:79
+#: ../../classes/class_copytransformmodifier3d.rst:81
+#: ../../classes/class_copytransformmodifier3d.rst:83
+#: ../../classes/class_copytransformmodifier3d.rst:85
+#: ../../classes/class_copytransformmodifier3d.rst:87
+#: ../../classes/class_copytransformmodifier3d.rst:89
+#: ../../classes/class_copytransformmodifier3d.rst:91
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:71
+msgid ":ref:`is_additive<class_CopyTransformModifier3D_method_is_additive>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:73
+msgid ":ref:`is_axis_x_enabled<class_CopyTransformModifier3D_method_is_axis_x_enabled>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:75
+msgid ":ref:`is_axis_x_inverted<class_CopyTransformModifier3D_method_is_axis_x_inverted>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:77
+msgid ":ref:`is_axis_y_enabled<class_CopyTransformModifier3D_method_is_axis_y_enabled>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:79
+msgid ":ref:`is_axis_y_inverted<class_CopyTransformModifier3D_method_is_axis_y_inverted>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:81
+msgid ":ref:`is_axis_z_enabled<class_CopyTransformModifier3D_method_is_axis_z_enabled>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:83
+msgid ":ref:`is_axis_z_inverted<class_CopyTransformModifier3D_method_is_axis_z_inverted>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:85
+msgid ":ref:`is_position_copying<class_CopyTransformModifier3D_method_is_position_copying>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:87
+msgid ":ref:`is_relative<class_CopyTransformModifier3D_method_is_relative>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:89
+msgid ":ref:`is_rotation_copying<class_CopyTransformModifier3D_method_is_rotation_copying>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:91
+msgid ":ref:`is_scale_copying<class_CopyTransformModifier3D_method_is_scale_copying>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:93
+#: ../../classes/class_copytransformmodifier3d.rst:95
+#: ../../classes/class_copytransformmodifier3d.rst:97
+#: ../../classes/class_copytransformmodifier3d.rst:99
+#: ../../classes/class_copytransformmodifier3d.rst:101
+#: ../../classes/class_copytransformmodifier3d.rst:103
+#: ../../classes/class_copytransformmodifier3d.rst:105
+#: ../../classes/class_copytransformmodifier3d.rst:107
+#: ../../classes/class_copytransformmodifier3d.rst:109
+#: ../../classes/class_copytransformmodifier3d.rst:111
+#: ../../classes/class_copytransformmodifier3d.rst:113
+#: ../../classes/class_copytransformmodifier3d.rst:115
+#: ../../classes/class_copytransformmodifier3d.rst:117
+#: ../../classes/class_copytransformmodifier3d.rst:119
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:93
+msgid ":ref:`set_additive<class_CopyTransformModifier3D_method_set_additive>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:95
+msgid ":ref:`set_axis_flags<class_CopyTransformModifier3D_method_set_axis_flags>`\\ (\\ index\\: :ref:`int<class_int>`, axis_flags\\: |bitfield|\\[:ref:`AxisFlag<enum_CopyTransformModifier3D_AxisFlag>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:97
+msgid ":ref:`set_axis_x_enabled<class_CopyTransformModifier3D_method_set_axis_x_enabled>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:99
+msgid ":ref:`set_axis_x_inverted<class_CopyTransformModifier3D_method_set_axis_x_inverted>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:101
+msgid ":ref:`set_axis_y_enabled<class_CopyTransformModifier3D_method_set_axis_y_enabled>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:103
+msgid ":ref:`set_axis_y_inverted<class_CopyTransformModifier3D_method_set_axis_y_inverted>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:105
+msgid ":ref:`set_axis_z_enabled<class_CopyTransformModifier3D_method_set_axis_z_enabled>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:107
+msgid ":ref:`set_axis_z_inverted<class_CopyTransformModifier3D_method_set_axis_z_inverted>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:109
+msgid ":ref:`set_copy_flags<class_CopyTransformModifier3D_method_set_copy_flags>`\\ (\\ index\\: :ref:`int<class_int>`, copy_flags\\: |bitfield|\\[:ref:`TransformFlag<enum_CopyTransformModifier3D_TransformFlag>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:111
+msgid ":ref:`set_copy_position<class_CopyTransformModifier3D_method_set_copy_position>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:113
+msgid ":ref:`set_copy_rotation<class_CopyTransformModifier3D_method_set_copy_rotation>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:115
+msgid ":ref:`set_copy_scale<class_CopyTransformModifier3D_method_set_copy_scale>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:117
+msgid ":ref:`set_invert_flags<class_CopyTransformModifier3D_method_set_invert_flags>`\\ (\\ index\\: :ref:`int<class_int>`, axis_flags\\: |bitfield|\\[:ref:`AxisFlag<enum_CopyTransformModifier3D_AxisFlag>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:119
+msgid ":ref:`set_relative<class_CopyTransformModifier3D_method_set_relative>`\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:129
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:135
+msgid "flags **TransformFlag**: :ref:`🔗<enum_CopyTransformModifier3D_TransformFlag>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:141
+msgid ":ref:`TransformFlag<enum_CopyTransformModifier3D_TransformFlag>` **TRANSFORM_FLAG_POSITION** = ``1``"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:143
+msgid "If set, allows to copy the position."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:149
+msgid ":ref:`TransformFlag<enum_CopyTransformModifier3D_TransformFlag>` **TRANSFORM_FLAG_ROTATION** = ``2``"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:151
+msgid "If set, allows to copy the rotation."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:157
+msgid ":ref:`TransformFlag<enum_CopyTransformModifier3D_TransformFlag>` **TRANSFORM_FLAG_SCALE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:159
+msgid "If set, allows to copy the scale."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:165
+msgid ":ref:`TransformFlag<enum_CopyTransformModifier3D_TransformFlag>` **TRANSFORM_FLAG_ALL** = ``7``"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:167
+msgid "If set, allows to copy the position/rotation/scale."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:177
+msgid "flags **AxisFlag**: :ref:`🔗<enum_CopyTransformModifier3D_AxisFlag>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:183
+msgid ":ref:`AxisFlag<enum_CopyTransformModifier3D_AxisFlag>` **AXIS_FLAG_X** = ``1``"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:185
+msgid "If set, allows to process the X-axis."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:191
+msgid ":ref:`AxisFlag<enum_CopyTransformModifier3D_AxisFlag>` **AXIS_FLAG_Y** = ``2``"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:193
+msgid "If set, allows to process the Y-axis."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:199
+msgid ":ref:`AxisFlag<enum_CopyTransformModifier3D_AxisFlag>` **AXIS_FLAG_Z** = ``4``"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:201
+msgid "If set, allows to process the Z-axis."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:207
+msgid ":ref:`AxisFlag<enum_CopyTransformModifier3D_AxisFlag>` **AXIS_FLAG_ALL** = ``7``"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:209
+msgid "If set, allows to process the all axes."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:218
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:224
+msgid ":ref:`int<class_int>` **setting_count** = ``0`` :ref:`🔗<class_CopyTransformModifier3D_property_setting_count>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:228
+msgid "|void| **set_setting_count**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:229
+msgid ":ref:`int<class_int>` **get_setting_count**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:231
+msgid "The number of settings in the modifier."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:240
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:246
+msgid "|bitfield|\\[:ref:`AxisFlag<enum_CopyTransformModifier3D_AxisFlag>`\\] **get_axis_flags**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_get_axis_flags>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:248
+msgid "Returns the axis flags of the setting at ``index``."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:258
+msgid "|bitfield|\\[:ref:`TransformFlag<enum_CopyTransformModifier3D_TransformFlag>`\\] **get_copy_flags**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_get_copy_flags>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:260
+msgid "Returns the copy flags of the setting at ``index``."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:270
+msgid "|bitfield|\\[:ref:`AxisFlag<enum_CopyTransformModifier3D_AxisFlag>`\\] **get_invert_flags**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_get_invert_flags>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:272
+msgid "Returns the invert flags of the setting at ``index``."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:282
+msgid ":ref:`bool<class_bool>` **is_additive**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_additive>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:284
+msgid "Returns ``true`` if the additive option is enabled in the setting at ``index``."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:294
+msgid ":ref:`bool<class_bool>` **is_axis_x_enabled**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_axis_x_enabled>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:296
+msgid "Returns ``true`` if the enable flags has the flag for the X-axis in the setting at ``index``. See also :ref:`set_axis_flags()<class_CopyTransformModifier3D_method_set_axis_flags>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:306
+msgid ":ref:`bool<class_bool>` **is_axis_x_inverted**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_axis_x_inverted>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:308
+msgid "Returns ``true`` if the invert flags has the flag for the X-axis in the setting at ``index``. See also :ref:`set_invert_flags()<class_CopyTransformModifier3D_method_set_invert_flags>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:318
+msgid ":ref:`bool<class_bool>` **is_axis_y_enabled**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_axis_y_enabled>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:320
+msgid "Returns ``true`` if the enable flags has the flag for the Y-axis in the setting at ``index``. See also :ref:`set_axis_flags()<class_CopyTransformModifier3D_method_set_axis_flags>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:330
+msgid ":ref:`bool<class_bool>` **is_axis_y_inverted**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_axis_y_inverted>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:332
+msgid "Returns ``true`` if the invert flags has the flag for the Y-axis in the setting at ``index``. See also :ref:`set_invert_flags()<class_CopyTransformModifier3D_method_set_invert_flags>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:342
+msgid ":ref:`bool<class_bool>` **is_axis_z_enabled**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_axis_z_enabled>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:344
+msgid "Returns ``true`` if the enable flags has the flag for the Z-axis in the setting at ``index``. See also :ref:`set_axis_flags()<class_CopyTransformModifier3D_method_set_axis_flags>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:354
+msgid ":ref:`bool<class_bool>` **is_axis_z_inverted**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_axis_z_inverted>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:356
+msgid "Returns ``true`` if the invert flags has the flag for the Z-axis in the setting at ``index``. See also :ref:`set_invert_flags()<class_CopyTransformModifier3D_method_set_invert_flags>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:366
+msgid ":ref:`bool<class_bool>` **is_position_copying**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_position_copying>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:368
+msgid "Returns ``true`` if the copy flags has the flag for the position in the setting at ``index``. See also :ref:`set_copy_flags()<class_CopyTransformModifier3D_method_set_copy_flags>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:378
+msgid ":ref:`bool<class_bool>` **is_relative**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_relative>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:380
+msgid "Returns ``true`` if the relative option is enabled in the setting at ``index``."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:390
+msgid ":ref:`bool<class_bool>` **is_rotation_copying**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_rotation_copying>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:392
+msgid "Returns ``true`` if the copy flags has the flag for the rotation in the setting at ``index``. See also :ref:`set_copy_flags()<class_CopyTransformModifier3D_method_set_copy_flags>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:402
+msgid ":ref:`bool<class_bool>` **is_scale_copying**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_scale_copying>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:404
+msgid "Returns ``true`` if the copy flags has the flag for the scale in the setting at ``index``. See also :ref:`set_copy_flags()<class_CopyTransformModifier3D_method_set_copy_flags>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:414
+msgid "|void| **set_additive**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_additive>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:416
+msgid "Sets additive option in the setting at ``index`` to ``enabled``. This mainly affects the process of applying transform to the :ref:`BoneConstraint3D.set_apply_bone()<class_BoneConstraint3D_method_set_apply_bone>`."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:418
+msgid "If sets ``enabled`` to ``true``, the processed transform is added to the pose of the current apply bone."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:420
+msgid "If sets ``enabled`` to ``false``, the pose of the current apply bone is replaced with the processed transform. However, if set :ref:`set_relative()<class_CopyTransformModifier3D_method_set_relative>` to ``true``, the transform is relative to rest."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:430
+msgid "|void| **set_axis_flags**\\ (\\ index\\: :ref:`int<class_int>`, axis_flags\\: |bitfield|\\[:ref:`AxisFlag<enum_CopyTransformModifier3D_AxisFlag>`\\]\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_flags>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:432
+msgid "Sets the flags to copy axes. If the flag is valid, the axis is copied."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:442
+msgid "|void| **set_axis_x_enabled**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_x_enabled>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:444
+msgid "If sets ``enabled`` to ``true``, the X-axis will be copied."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:454
+msgid "|void| **set_axis_x_inverted**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_x_inverted>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:456
+msgid "If sets ``enabled`` to ``true``, the X-axis will be inverted."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:466
+msgid "|void| **set_axis_y_enabled**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_y_enabled>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:468
+msgid "If sets ``enabled`` to ``true``, the Y-axis will be copied."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:478
+msgid "|void| **set_axis_y_inverted**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_y_inverted>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:480
+msgid "If sets ``enabled`` to ``true``, the Y-axis will be inverted."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:490
+msgid "|void| **set_axis_z_enabled**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_z_enabled>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:492
+msgid "If sets ``enabled`` to ``true``, the Z-axis will be copied."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:502
+msgid "|void| **set_axis_z_inverted**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_z_inverted>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:504
+msgid "If sets ``enabled`` to ``true``, the Z-axis will be inverted."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:514
+msgid "|void| **set_copy_flags**\\ (\\ index\\: :ref:`int<class_int>`, copy_flags\\: |bitfield|\\[:ref:`TransformFlag<enum_CopyTransformModifier3D_TransformFlag>`\\]\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_copy_flags>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:516
+msgid "Sets the flags to process the transform operations. If the flag is valid, the transform operation is processed."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:518
+msgid "\\ **Note:** If the rotation is valid for only one axis, it respects the roll of the valid axis. If the rotation is valid for two axes, it discards the roll of the invalid axis."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:528
+msgid "|void| **set_copy_position**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_copy_position>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:530
+msgid "If sets ``enabled`` to ``true``, the position will be copied."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:540
+msgid "|void| **set_copy_rotation**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_copy_rotation>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:542
+msgid "If sets ``enabled`` to ``true``, the rotation will be copied."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:552
+msgid "|void| **set_copy_scale**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_copy_scale>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:554
+msgid "If sets ``enabled`` to ``true``, the scale will be copied."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:564
+msgid "|void| **set_invert_flags**\\ (\\ index\\: :ref:`int<class_int>`, axis_flags\\: |bitfield|\\[:ref:`AxisFlag<enum_CopyTransformModifier3D_AxisFlag>`\\]\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_invert_flags>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:566
+msgid "Sets the flags to inverte axes. If the flag is valid, the axis is copied."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:568
+msgid "\\ **Note:** An inverted scale means an inverse number, not a negative scale. For example, inverting ``2.0`` means ``0.5``."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:570
+msgid "\\ **Note:** An inverted rotation flips the elements of the quaternion. For example, a two-axis inversion will flip the roll of each axis, and a three-axis inversion will flip the final orientation. However, be aware that flipping only one axis may cause unintended rotation by the unflipped axes, due to the characteristics of the quaternion."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:580
+msgid "|void| **set_relative**\\ (\\ index\\: :ref:`int<class_int>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_relative>`"
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:582
+msgid "Sets relative option in the setting at ``index`` to ``enabled``."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:584
+msgid "If sets ``enabled`` to ``true``, the extracted and applying transform is relative to the rest."
+msgstr ""
+
+#: ../../classes/class_copytransformmodifier3d.rst:586
+msgid "If sets ``enabled`` to ``false``, the extracted transform is absolute."
+msgstr ""

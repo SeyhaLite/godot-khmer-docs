@@ -1,0 +1,555 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_raycast3d.rst:11
+msgid "RayCast3D"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:13
+msgid "**Inherits:** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:15
+msgid "A ray in 3D space, used to find the first collision object it intersects."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:22
+msgid "A raycast represents a ray from its origin to its :ref:`target_position<class_RayCast3D_property_target_position>` that finds the closest object along its path, if it intersects any."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:24
+msgid "\\ **RayCast3D** can ignore some objects by adding them to an exception list, by making its detection reporting ignore :ref:`Area3D<class_Area3D>`\\ s (:ref:`collide_with_areas<class_RayCast3D_property_collide_with_areas>`) or :ref:`PhysicsBody3D<class_PhysicsBody3D>`\\ s (:ref:`collide_with_bodies<class_RayCast3D_property_collide_with_bodies>`), or by configuring physics layers."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:26
+msgid "\\ **RayCast3D** calculates intersection every physics frame, and it holds the result until the next physics frame. For an immediate raycast, or if you want to configure a **RayCast3D** multiple times within the same physics frame, use :ref:`force_raycast_update()<class_RayCast3D_method_force_raycast_update>`."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:28
+msgid "To sweep over a region of 3D space, you can approximate the region with multiple **RayCast3D**\\ s or use :ref:`ShapeCast3D<class_ShapeCast3D>`."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:33
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:35
+msgid ":doc:`Ray-casting <../tutorials/physics/ray-casting>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:37
+msgid "`3D Voxel Demo <https://godotengine.org/asset-library/asset/2755>`__"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:42
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:48
+#: ../../classes/class_raycast3d.rst:50
+#: ../../classes/class_raycast3d.rst:58
+#: ../../classes/class_raycast3d.rst:60
+#: ../../classes/class_raycast3d.rst:62
+#: ../../classes/class_raycast3d.rst:64
+#: ../../classes/class_raycast3d.rst:94
+#: ../../classes/class_raycast3d.rst:100
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:48
+msgid ":ref:`collide_with_areas<class_RayCast3D_property_collide_with_areas>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:48
+#: ../../classes/class_raycast3d.rst:64
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:50
+msgid ":ref:`collide_with_bodies<class_RayCast3D_property_collide_with_bodies>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:50
+#: ../../classes/class_raycast3d.rst:58
+#: ../../classes/class_raycast3d.rst:60
+#: ../../classes/class_raycast3d.rst:62
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:52
+#: ../../classes/class_raycast3d.rst:56
+#: ../../classes/class_raycast3d.rst:90
+#: ../../classes/class_raycast3d.rst:92
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:52
+msgid ":ref:`collision_mask<class_RayCast3D_property_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:52
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:54
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:54
+msgid ":ref:`debug_shape_custom_color<class_RayCast3D_property_debug_shape_custom_color>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:54
+msgid "``Color(0, 0, 0, 1)``"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:56
+msgid ":ref:`debug_shape_thickness<class_RayCast3D_property_debug_shape_thickness>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:56
+msgid "``2``"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:58
+msgid ":ref:`enabled<class_RayCast3D_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:60
+msgid ":ref:`exclude_parent<class_RayCast3D_property_exclude_parent>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:62
+msgid ":ref:`hit_back_faces<class_RayCast3D_property_hit_back_faces>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:64
+msgid ":ref:`hit_from_inside<class_RayCast3D_property_hit_from_inside>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:66
+#: ../../classes/class_raycast3d.rst:96
+#: ../../classes/class_raycast3d.rst:98
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:66
+msgid ":ref:`target_position<class_RayCast3D_property_target_position>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:66
+msgid "``Vector3(0, -1, 0)``"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:72
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:78
+#: ../../classes/class_raycast3d.rst:80
+#: ../../classes/class_raycast3d.rst:82
+#: ../../classes/class_raycast3d.rst:84
+#: ../../classes/class_raycast3d.rst:102
+#: ../../classes/class_raycast3d.rst:104
+#: ../../classes/class_raycast3d.rst:106
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:78
+msgid ":ref:`add_exception<class_RayCast3D_method_add_exception>`\\ (\\ node\\: :ref:`CollisionObject3D<class_CollisionObject3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:80
+msgid ":ref:`add_exception_rid<class_RayCast3D_method_add_exception_rid>`\\ (\\ rid\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:82
+msgid ":ref:`clear_exceptions<class_RayCast3D_method_clear_exceptions>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:84
+msgid ":ref:`force_raycast_update<class_RayCast3D_method_force_raycast_update>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:86
+msgid ":ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:86
+msgid ":ref:`get_collider<class_RayCast3D_method_get_collider>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:88
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:88
+msgid ":ref:`get_collider_rid<class_RayCast3D_method_get_collider_rid>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:90
+msgid ":ref:`get_collider_shape<class_RayCast3D_method_get_collider_shape>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:92
+msgid ":ref:`get_collision_face_index<class_RayCast3D_method_get_collision_face_index>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:94
+msgid ":ref:`get_collision_mask_value<class_RayCast3D_method_get_collision_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:96
+msgid ":ref:`get_collision_normal<class_RayCast3D_method_get_collision_normal>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:98
+msgid ":ref:`get_collision_point<class_RayCast3D_method_get_collision_point>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:100
+msgid ":ref:`is_colliding<class_RayCast3D_method_is_colliding>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:102
+msgid ":ref:`remove_exception<class_RayCast3D_method_remove_exception>`\\ (\\ node\\: :ref:`CollisionObject3D<class_CollisionObject3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:104
+msgid ":ref:`remove_exception_rid<class_RayCast3D_method_remove_exception_rid>`\\ (\\ rid\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:106
+msgid ":ref:`set_collision_mask_value<class_RayCast3D_method_set_collision_mask_value>`\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:116
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:122
+msgid ":ref:`bool<class_bool>` **collide_with_areas** = ``false`` :ref:`🔗<class_RayCast3D_property_collide_with_areas>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:126
+msgid "|void| **set_collide_with_areas**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:127
+msgid ":ref:`bool<class_bool>` **is_collide_with_areas_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:129
+msgid "If ``true``, collisions with :ref:`Area3D<class_Area3D>`\\ s will be reported."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:139
+msgid ":ref:`bool<class_bool>` **collide_with_bodies** = ``true`` :ref:`🔗<class_RayCast3D_property_collide_with_bodies>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:143
+msgid "|void| **set_collide_with_bodies**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:144
+msgid ":ref:`bool<class_bool>` **is_collide_with_bodies_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:146
+msgid "If ``true``, collisions with :ref:`PhysicsBody3D<class_PhysicsBody3D>`\\ s will be reported."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:156
+msgid ":ref:`int<class_int>` **collision_mask** = ``1`` :ref:`🔗<class_RayCast3D_property_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:160
+msgid "|void| **set_collision_mask**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:161
+msgid ":ref:`int<class_int>` **get_collision_mask**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:163
+msgid "The ray's collision mask. Only objects in at least one collision layer enabled in the mask will be detected. See `Collision layers and masks <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ in the documentation for more information."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:173
+msgid ":ref:`Color<class_Color>` **debug_shape_custom_color** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_RayCast3D_property_debug_shape_custom_color>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:177
+msgid "|void| **set_debug_shape_custom_color**\\ (\\ value\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:178
+msgid ":ref:`Color<class_Color>` **get_debug_shape_custom_color**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:180
+msgid "The custom color to use to draw the shape in the editor and at run-time if **Visible Collision Shapes** is enabled in the **Debug** menu. This color will be highlighted at run-time if the **RayCast3D** is colliding with something."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:182
+msgid "If set to ``Color(0.0, 0.0, 0.0)`` (by default), the color set in :ref:`ProjectSettings.debug/shapes/collision/shape_color<class_ProjectSettings_property_debug/shapes/collision/shape_color>` is used."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:192
+msgid ":ref:`int<class_int>` **debug_shape_thickness** = ``2`` :ref:`🔗<class_RayCast3D_property_debug_shape_thickness>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:196
+msgid "|void| **set_debug_shape_thickness**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:197
+msgid ":ref:`int<class_int>` **get_debug_shape_thickness**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:199
+msgid "If set to ``1``, a line is used as the debug shape. Otherwise, a truncated pyramid is drawn to represent the **RayCast3D**. Requires **Visible Collision Shapes** to be enabled in the **Debug** menu for the debug shape to be visible at run-time."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:209
+msgid ":ref:`bool<class_bool>` **enabled** = ``true`` :ref:`🔗<class_RayCast3D_property_enabled>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:213
+msgid "|void| **set_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:214
+msgid ":ref:`bool<class_bool>` **is_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:216
+msgid "If ``true``, collisions will be reported."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:226
+msgid ":ref:`bool<class_bool>` **exclude_parent** = ``true`` :ref:`🔗<class_RayCast3D_property_exclude_parent>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:230
+msgid "|void| **set_exclude_parent_body**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:231
+msgid ":ref:`bool<class_bool>` **get_exclude_parent_body**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:233
+msgid "If ``true``, this raycast will not report collisions with its parent node. This property only has an effect if the parent node is a :ref:`CollisionObject3D<class_CollisionObject3D>`. See also :ref:`Node.get_parent()<class_Node_method_get_parent>` and :ref:`add_exception()<class_RayCast3D_method_add_exception>`."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:243
+msgid ":ref:`bool<class_bool>` **hit_back_faces** = ``true`` :ref:`🔗<class_RayCast3D_property_hit_back_faces>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:247
+msgid "|void| **set_hit_back_faces**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:248
+msgid ":ref:`bool<class_bool>` **is_hit_back_faces_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:250
+msgid "If ``true``, the ray will hit back faces with concave polygon shapes with back face enabled or heightmap shapes."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:260
+msgid ":ref:`bool<class_bool>` **hit_from_inside** = ``false`` :ref:`🔗<class_RayCast3D_property_hit_from_inside>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:264
+msgid "|void| **set_hit_from_inside**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:265
+msgid ":ref:`bool<class_bool>` **is_hit_from_inside_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:267
+msgid "If ``true``, the ray will detect a hit when starting inside shapes. In this case the collision normal will be ``Vector3(0, 0, 0)``. Does not affect shapes with no volume like concave polygon or heightmap."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:277
+msgid ":ref:`Vector3<class_Vector3>` **target_position** = ``Vector3(0, -1, 0)`` :ref:`🔗<class_RayCast3D_property_target_position>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:281
+msgid "|void| **set_target_position**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:282
+msgid ":ref:`Vector3<class_Vector3>` **get_target_position**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:284
+msgid "The ray's destination point, relative to this raycast's :ref:`Node3D.position<class_Node3D_property_position>`."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:293
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:299
+msgid "|void| **add_exception**\\ (\\ node\\: :ref:`CollisionObject3D<class_CollisionObject3D>`\\ ) :ref:`🔗<class_RayCast3D_method_add_exception>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:301
+msgid "Adds a collision exception so the ray does not report collisions with the specified ``node``."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:311
+msgid "|void| **add_exception_rid**\\ (\\ rid\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_RayCast3D_method_add_exception_rid>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:313
+msgid "Adds a collision exception so the ray does not report collisions with the specified :ref:`RID<class_RID>`."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:323
+msgid "|void| **clear_exceptions**\\ (\\ ) :ref:`🔗<class_RayCast3D_method_clear_exceptions>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:325
+msgid "Removes all collision exceptions for this ray."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:335
+msgid "|void| **force_raycast_update**\\ (\\ ) :ref:`🔗<class_RayCast3D_method_force_raycast_update>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:337
+msgid "Updates the collision information for the ray immediately, without waiting for the next ``_physics_process`` call. Use this method, for example, when the ray or its parent has changed state."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:339
+msgid "\\ **Note:** :ref:`enabled<class_RayCast3D_property_enabled>` does not need to be ``true`` for this to work."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:349
+msgid ":ref:`Object<class_Object>` **get_collider**\\ (\\ ) |const| :ref:`🔗<class_RayCast3D_method_get_collider>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:351
+msgid "Returns the first object that the ray intersects, or ``null`` if no object is intersecting the ray (i.e. :ref:`is_colliding()<class_RayCast3D_method_is_colliding>` returns ``false``)."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:353
+msgid "\\ **Note:** This object is not guaranteed to be a :ref:`CollisionObject3D<class_CollisionObject3D>`. For example, if the ray intersects a :ref:`CSGShape3D<class_CSGShape3D>` or a :ref:`GridMap<class_GridMap>`, the method will return a :ref:`CSGShape3D<class_CSGShape3D>` or :ref:`GridMap<class_GridMap>` instance."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:363
+msgid ":ref:`RID<class_RID>` **get_collider_rid**\\ (\\ ) |const| :ref:`🔗<class_RayCast3D_method_get_collider_rid>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:365
+msgid "Returns the :ref:`RID<class_RID>` of the first object that the ray intersects, or an empty :ref:`RID<class_RID>` if no object is intersecting the ray (i.e. :ref:`is_colliding()<class_RayCast3D_method_is_colliding>` returns ``false``)."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:375
+msgid ":ref:`int<class_int>` **get_collider_shape**\\ (\\ ) |const| :ref:`🔗<class_RayCast3D_method_get_collider_shape>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:377
+msgid "Returns the shape ID of the first object that the ray intersects, or ``0`` if no object is intersecting the ray (i.e. :ref:`is_colliding()<class_RayCast3D_method_is_colliding>` returns ``false``)."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:379
+msgid "To get the intersected shape node, for a :ref:`CollisionObject3D<class_CollisionObject3D>` target, use:"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:408
+msgid ":ref:`int<class_int>` **get_collision_face_index**\\ (\\ ) |const| :ref:`🔗<class_RayCast3D_method_get_collision_face_index>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:410
+msgid "Returns the collision object's face index at the collision point, or ``-1`` if the shape intersecting the ray is not a :ref:`ConcavePolygonShape3D<class_ConcavePolygonShape3D>`."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:420
+msgid ":ref:`bool<class_bool>` **get_collision_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_RayCast3D_method_get_collision_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:422
+msgid "Returns whether or not the specified layer of the :ref:`collision_mask<class_RayCast3D_property_collision_mask>` is enabled, given a ``layer_number`` between 1 and 32."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:432
+msgid ":ref:`Vector3<class_Vector3>` **get_collision_normal**\\ (\\ ) |const| :ref:`🔗<class_RayCast3D_method_get_collision_normal>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:434
+msgid "Returns the normal of the intersecting object's shape at the collision point, or ``Vector3(0, 0, 0)`` if the ray starts inside the shape and :ref:`hit_from_inside<class_RayCast3D_property_hit_from_inside>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:436
+msgid "\\ **Note:** Check that :ref:`is_colliding()<class_RayCast3D_method_is_colliding>` returns ``true`` before calling this method to ensure the returned normal is valid and up-to-date."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:446
+msgid ":ref:`Vector3<class_Vector3>` **get_collision_point**\\ (\\ ) |const| :ref:`🔗<class_RayCast3D_method_get_collision_point>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:448
+msgid "Returns the collision point at which the ray intersects the closest object, in the global coordinate system. If :ref:`hit_from_inside<class_RayCast3D_property_hit_from_inside>` is ``true`` and the ray starts inside of a collision shape, this function will return the origin point of the ray."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:450
+msgid "\\ **Note:** Check that :ref:`is_colliding()<class_RayCast3D_method_is_colliding>` returns ``true`` before calling this method to ensure the returned point is valid and up-to-date."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:460
+msgid ":ref:`bool<class_bool>` **is_colliding**\\ (\\ ) |const| :ref:`🔗<class_RayCast3D_method_is_colliding>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:462
+msgid "Returns whether any object is intersecting with the ray's vector (considering the vector length)."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:472
+msgid "|void| **remove_exception**\\ (\\ node\\: :ref:`CollisionObject3D<class_CollisionObject3D>`\\ ) :ref:`🔗<class_RayCast3D_method_remove_exception>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:474
+msgid "Removes a collision exception so the ray can report collisions with the specified ``node``."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:484
+msgid "|void| **remove_exception_rid**\\ (\\ rid\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_RayCast3D_method_remove_exception_rid>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:486
+msgid "Removes a collision exception so the ray can report collisions with the specified :ref:`RID<class_RID>`."
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:496
+msgid "|void| **set_collision_mask_value**\\ (\\ layer_number\\: :ref:`int<class_int>`, value\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_RayCast3D_method_set_collision_mask_value>`"
+msgstr ""
+
+#: ../../classes/class_raycast3d.rst:498
+msgid "Based on ``value``, enables or disables the specified layer in the :ref:`collision_mask<class_RayCast3D_property_collision_mask>`, given a ``layer_number`` between 1 and 32."
+msgstr ""

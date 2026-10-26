@@ -1,0 +1,137 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_concavepolygonshape3d.rst:11
+msgid "ConcavePolygonShape3D"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:13
+msgid "**Inherits:** :ref:`Shape3D<class_Shape3D>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:15
+msgid "A 3D trimesh shape used for physics collision."
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:22
+msgid "A 3D trimesh shape, intended for use in physics. Usually used to provide a shape for a :ref:`CollisionShape3D<class_CollisionShape3D>`."
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:24
+msgid "Being just a collection of interconnected triangles, **ConcavePolygonShape3D** is the most freely configurable single 3D shape. It can be used to form polyhedra of any nature, or even shapes that don't enclose a volume. However, **ConcavePolygonShape3D** is *hollow* even if the interconnected triangles do enclose a volume, which often makes it unsuitable for physics or detection."
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:26
+msgid "\\ **Note:** When used for collision, **ConcavePolygonShape3D** is intended to work with static :ref:`CollisionShape3D<class_CollisionShape3D>` nodes like :ref:`StaticBody3D<class_StaticBody3D>` and will likely not behave well for :ref:`CharacterBody3D<class_CharacterBody3D>`\\ s or :ref:`RigidBody3D<class_RigidBody3D>`\\ s in a mode other than Static."
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:28
+msgid "\\ **Warning:** Physics bodies that are small have a chance to clip through this shape when moving fast. This happens because on one frame, the physics body may be on the \"outside\" of the shape, and on the next frame it may be \"inside\" it. **ConcavePolygonShape3D** is hollow, so it won't detect a collision."
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:30
+msgid "\\ **Performance:** Due to its complexity, **ConcavePolygonShape3D** is the slowest 3D collision shape to check collisions against. Its use should generally be limited to level geometry. For convex geometry, :ref:`ConvexPolygonShape3D<class_ConvexPolygonShape3D>` should be used. For dynamic physics bodies that need concave collision, several :ref:`ConvexPolygonShape3D<class_ConvexPolygonShape3D>`\\ s can be used to represent its collision by using convex decomposition; see :ref:`ConvexPolygonShape3D<class_ConvexPolygonShape3D>`'s documentation for instructions."
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:35
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:37
+msgid "`3D Physics Tests Demo <https://godotengine.org/asset-library/asset/2747>`__"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:42
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:48
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:48
+msgid ":ref:`backface_collision<class_ConcavePolygonShape3D_property_backface_collision>`"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:48
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:54
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:60
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>`"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:60
+msgid ":ref:`get_faces<class_ConcavePolygonShape3D_method_get_faces>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:62
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:62
+msgid ":ref:`set_faces<class_ConcavePolygonShape3D_method_set_faces>`\\ (\\ faces\\: :ref:`PackedVector3Array<class_PackedVector3Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:72
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:78
+msgid ":ref:`bool<class_bool>` **backface_collision** = ``false`` :ref:`🔗<class_ConcavePolygonShape3D_property_backface_collision>`"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:82
+msgid "|void| **set_backface_collision_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:83
+msgid ":ref:`bool<class_bool>` **is_backface_collision_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:85
+msgid "If set to ``true``, collisions occur on both sides of the concave shape faces. Otherwise they occur only along the face normals."
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:94
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:100
+msgid ":ref:`PackedVector3Array<class_PackedVector3Array>` **get_faces**\\ (\\ ) |const| :ref:`🔗<class_ConcavePolygonShape3D_method_get_faces>`"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:102
+msgid "Returns the faces of the trimesh shape as an array of vertices. The array (of length divisible by three) is naturally divided into triples; each triple of vertices defines a triangle."
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:112
+msgid "|void| **set_faces**\\ (\\ faces\\: :ref:`PackedVector3Array<class_PackedVector3Array>`\\ ) :ref:`🔗<class_ConcavePolygonShape3D_method_set_faces>`"
+msgstr ""
+
+#: ../../classes/class_concavepolygonshape3d.rst:114
+msgid "Sets the faces of the trimesh shape from an array of vertices. The ``faces`` array should be composed of triples such that each triple of vertices defines a triangle."
+msgstr ""

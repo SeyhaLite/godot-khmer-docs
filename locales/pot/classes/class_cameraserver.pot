@@ -1,0 +1,242 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_cameraserver.rst:11
+msgid "CameraServer"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:15
+msgid "Server keeping track of different cameras accessible in Godot."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:22
+msgid "The **CameraServer** keeps track of different cameras accessible in Godot. These are external cameras such as webcams or the cameras on your phone."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:24
+msgid "It is notably used to provide AR modules with a video feed from the camera."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:26
+msgid "\\ **Note:** This class is currently only implemented on Linux, Android, macOS, and iOS. On other platforms no :ref:`CameraFeed<class_CameraFeed>`\\ s will be available. To get a :ref:`CameraFeed<class_CameraFeed>` on iOS, enable :ref:`EditorExportPlatformIOS.modules/camera<class_EditorExportPlatformIOS_property_modules/camera>`."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:31
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:37
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:37
+msgid ":ref:`monitoring_feeds<class_CameraServer_property_monitoring_feeds>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:37
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:43
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:49
+#: ../../classes/class_cameraserver.rst:57
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:49
+msgid ":ref:`add_feed<class_CameraServer_method_add_feed>`\\ (\\ feed\\: :ref:`CameraFeed<class_CameraFeed>`\\ )"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:51
+msgid ":ref:`Array<class_Array>`\\[:ref:`CameraFeed<class_CameraFeed>`\\]"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:51
+msgid ":ref:`feeds<class_CameraServer_method_feeds>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:53
+msgid ":ref:`CameraFeed<class_CameraFeed>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:53
+msgid ":ref:`get_feed<class_CameraServer_method_get_feed>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:55
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:55
+msgid ":ref:`get_feed_count<class_CameraServer_method_get_feed_count>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:57
+msgid ":ref:`remove_feed<class_CameraServer_method_remove_feed>`\\ (\\ feed\\: :ref:`CameraFeed<class_CameraFeed>`\\ )"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:67
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:73
+msgid "**camera_feed_added**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_CameraServer_signal_camera_feed_added>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:75
+msgid "Emitted when a :ref:`CameraFeed<class_CameraFeed>` is added (e.g. a webcam is plugged in)."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:85
+msgid "**camera_feed_removed**\\ (\\ id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_CameraServer_signal_camera_feed_removed>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:87
+msgid "Emitted when a :ref:`CameraFeed<class_CameraFeed>` is removed (e.g. a webcam is unplugged)."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:97
+msgid "**camera_feeds_updated**\\ (\\ ) :ref:`🔗<class_CameraServer_signal_camera_feeds_updated>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:99
+msgid "Emitted when camera feeds are updated."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:108
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:114
+msgid "enum **FeedImage**: :ref:`🔗<enum_CameraServer_FeedImage>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:120
+msgid ":ref:`FeedImage<enum_CameraServer_FeedImage>` **FEED_RGBA_IMAGE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:122
+msgid "The RGBA camera image."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:128
+msgid ":ref:`FeedImage<enum_CameraServer_FeedImage>` **FEED_YCBCR_IMAGE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:130
+msgid "The `YCbCr <https://en.wikipedia.org/wiki/YCbCr>`__ camera image."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:136
+msgid ":ref:`FeedImage<enum_CameraServer_FeedImage>` **FEED_Y_IMAGE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:138
+msgid "The Y component camera image."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:144
+msgid ":ref:`FeedImage<enum_CameraServer_FeedImage>` **FEED_CBCR_IMAGE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:146
+msgid "The CbCr component camera image."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:155
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:161
+msgid ":ref:`bool<class_bool>` **monitoring_feeds** = ``false`` :ref:`🔗<class_CameraServer_property_monitoring_feeds>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:165
+msgid "|void| **set_monitoring_feeds**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:166
+msgid ":ref:`bool<class_bool>` **is_monitoring_feeds**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:168
+msgid "If ``true``, the server is actively monitoring available camera feeds."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:170
+msgid "This has a performance cost, so only set it to ``true`` when you're actively accessing the camera."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:172
+msgid "\\ **Note:** After setting it to ``true``, you can receive updated camera feeds through the :ref:`camera_feeds_updated<class_CameraServer_signal_camera_feeds_updated>` signal."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:208
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:214
+msgid "|void| **add_feed**\\ (\\ feed\\: :ref:`CameraFeed<class_CameraFeed>`\\ ) :ref:`🔗<class_CameraServer_method_add_feed>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:216
+msgid "Adds the camera ``feed`` to the camera server."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:226
+msgid ":ref:`Array<class_Array>`\\[:ref:`CameraFeed<class_CameraFeed>`\\] **feeds**\\ (\\ ) :ref:`🔗<class_CameraServer_method_feeds>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:228
+msgid "Returns an array of :ref:`CameraFeed<class_CameraFeed>`\\ s."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:238
+msgid ":ref:`CameraFeed<class_CameraFeed>` **get_feed**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_CameraServer_method_get_feed>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:240
+msgid "Returns the :ref:`CameraFeed<class_CameraFeed>` corresponding to the camera with the given ``index``."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:250
+msgid ":ref:`int<class_int>` **get_feed_count**\\ (\\ ) :ref:`🔗<class_CameraServer_method_get_feed_count>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:252
+msgid "Returns the number of :ref:`CameraFeed<class_CameraFeed>`\\ s registered."
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:262
+msgid "|void| **remove_feed**\\ (\\ feed\\: :ref:`CameraFeed<class_CameraFeed>`\\ ) :ref:`🔗<class_CameraServer_method_remove_feed>`"
+msgstr ""
+
+#: ../../classes/class_cameraserver.rst:264
+msgid "Removes the specified camera ``feed``."
+msgstr ""

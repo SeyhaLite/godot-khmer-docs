@@ -1,0 +1,248 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_randomnumbergenerator.rst:11
+msgid "RandomNumberGenerator"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:15
+msgid "Provides methods for generating pseudo-random numbers."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:22
+msgid "RandomNumberGenerator is a class for generating pseudo-random numbers. It currently uses `PCG32 <https://www.pcg-random.org/>`__."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:24
+msgid "\\ **Note:** The underlying algorithm is an implementation detail and should not be depended upon."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:26
+msgid "To generate a random float number (within a given range) based on a time-dependent seed:"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:37
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:39
+msgid ":doc:`Random number generation <../tutorials/math/random_number_generation>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:44
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:50
+#: ../../classes/class_randomnumbergenerator.rst:52
+#: ../../classes/class_randomnumbergenerator.rst:64
+#: ../../classes/class_randomnumbergenerator.rst:72
+#: ../../classes/class_randomnumbergenerator.rst:74
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:50
+msgid ":ref:`seed<class_RandomNumberGenerator_property_seed>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:50
+#: ../../classes/class_randomnumbergenerator.rst:52
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:52
+msgid ":ref:`state<class_RandomNumberGenerator_property_state>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:58
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:64
+msgid ":ref:`rand_weighted<class_RandomNumberGenerator_method_rand_weighted>`\\ (\\ weights\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:66
+#: ../../classes/class_randomnumbergenerator.rst:68
+#: ../../classes/class_randomnumbergenerator.rst:70
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:66
+msgid ":ref:`randf<class_RandomNumberGenerator_method_randf>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:68
+msgid ":ref:`randf_range<class_RandomNumberGenerator_method_randf_range>`\\ (\\ from\\: :ref:`float<class_float>`, to\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:70
+msgid ":ref:`randfn<class_RandomNumberGenerator_method_randfn>`\\ (\\ mean\\: :ref:`float<class_float>` = 0.0, deviation\\: :ref:`float<class_float>` = 1.0\\ )"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:72
+msgid ":ref:`randi<class_RandomNumberGenerator_method_randi>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:74
+msgid ":ref:`randi_range<class_RandomNumberGenerator_method_randi_range>`\\ (\\ from\\: :ref:`int<class_int>`, to\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:76
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:76
+msgid ":ref:`randomize<class_RandomNumberGenerator_method_randomize>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:86
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:92
+msgid ":ref:`int<class_int>` **seed** = ``0`` :ref:`🔗<class_RandomNumberGenerator_property_seed>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:96
+msgid "|void| **set_seed**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:97
+msgid ":ref:`int<class_int>` **get_seed**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:99
+msgid "Initializes the random number generator state based on the given seed value. A given seed will give a reproducible sequence of pseudo-random numbers."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:101
+msgid "\\ **Note:** The RNG does not have an avalanche effect, and can output similar random streams given similar seeds. Consider using a hash function to improve your seed quality if they're sourced externally."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:103
+msgid "\\ **Note:** The default value of this property is pseudo-random, and changes when calling :ref:`randomize()<class_RandomNumberGenerator_method_randomize>`. The ``0`` value documented here is a placeholder, and not the actual default seed."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:105
+msgid "\\ **Note:** Setting this property produces a side effect of changing the internal :ref:`state<class_RandomNumberGenerator_property_state>`, so make sure to initialize the seed *before* modifying the :ref:`state<class_RandomNumberGenerator_property_state>`:"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:121
+msgid ":ref:`int<class_int>` **state** = ``0`` :ref:`🔗<class_RandomNumberGenerator_property_state>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:125
+msgid "|void| **set_state**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:126
+msgid ":ref:`int<class_int>` **get_state**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:128
+msgid "The current state of the random number generator. Save and restore this property to restore the generator to a previous state:"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:139
+msgid "\\ **Note:** Do not set state to arbitrary values, since the random number generator requires the state to have certain qualities to behave properly. It should only be set to values that came from the state property itself. To initialize the random number generator with arbitrary input, use :ref:`seed<class_RandomNumberGenerator_property_seed>` instead."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:141
+msgid "\\ **Note:** The default value of this property is pseudo-random, and changes when calling :ref:`randomize()<class_RandomNumberGenerator_method_randomize>`. The ``0`` value documented here is a placeholder, and not the actual default state."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:150
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:156
+msgid ":ref:`int<class_int>` **rand_weighted**\\ (\\ weights\\: :ref:`PackedFloat32Array<class_PackedFloat32Array>`\\ ) :ref:`🔗<class_RandomNumberGenerator_method_rand_weighted>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:158
+msgid "Returns a random integer between ``0`` and the size of the array that is passed as a parameter. Each value in the array should be a floating-point number that represents the relative likelihood that it will be returned as an index. A higher value means the value is more likely to be returned as an index, while a value of ``0`` means it will never be returned as an index."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:160
+msgid "For example, if ``[0.5, 1, 1, 2]`` is passed as a parameter, then the method is twice as likely to return ``3`` (the index of the value ``2``) and twice as unlikely to return ``0`` (the index of the value ``0.5``) compared to the indices ``1`` and ``2``."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:162
+msgid "Prints an error and returns ``-1`` if the array is empty."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:188
+msgid ":ref:`float<class_float>` **randf**\\ (\\ ) :ref:`🔗<class_RandomNumberGenerator_method_randf>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:190
+msgid "Returns a pseudo-random float between ``0.0`` and ``1.0`` (inclusive)."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:200
+msgid ":ref:`float<class_float>` **randf_range**\\ (\\ from\\: :ref:`float<class_float>`, to\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_RandomNumberGenerator_method_randf_range>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:202
+msgid "Returns a pseudo-random float between ``from`` and ``to`` (inclusive)."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:212
+msgid ":ref:`float<class_float>` **randfn**\\ (\\ mean\\: :ref:`float<class_float>` = 0.0, deviation\\: :ref:`float<class_float>` = 1.0\\ ) :ref:`🔗<class_RandomNumberGenerator_method_randfn>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:214
+msgid "Returns a `normally-distributed <https://en.wikipedia.org/wiki/Normal_distribution>`__, pseudo-random floating-point number from the specified ``mean`` and a standard ``deviation``. This is also known as a Gaussian distribution."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:216
+msgid "\\ **Note:** This method uses the `Box-Muller transform <https://en.wikipedia.org/wiki/Box%E2%80%93Muller_transform>`__ algorithm."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:226
+msgid ":ref:`int<class_int>` **randi**\\ (\\ ) :ref:`🔗<class_RandomNumberGenerator_method_randi>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:228
+msgid "Returns a pseudo-random 32-bit unsigned integer between ``0`` and ``4294967295`` (inclusive)."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:238
+msgid ":ref:`int<class_int>` **randi_range**\\ (\\ from\\: :ref:`int<class_int>`, to\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_RandomNumberGenerator_method_randi_range>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:240
+msgid "Returns a pseudo-random 32-bit signed integer between ``from`` and ``to`` (inclusive)."
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:250
+msgid "|void| **randomize**\\ (\\ ) :ref:`🔗<class_RandomNumberGenerator_method_randomize>`"
+msgstr ""
+
+#: ../../classes/class_randomnumbergenerator.rst:252
+msgid "Sets up a time-based seed for this **RandomNumberGenerator** instance. Unlike the :ref:`@GlobalScope<class_@GlobalScope>` random number generation functions, different **RandomNumberGenerator** instances can use different seeds."
+msgstr ""

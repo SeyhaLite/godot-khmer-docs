@@ -1,0 +1,210 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_audiostreamgenerator.rst:11
+msgid "AudioStreamGenerator"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:13
+msgid "**Inherits:** :ref:`AudioStream<class_AudioStream>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:15
+msgid "An audio stream with utilities for procedural sound generation."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:22
+msgid "**AudioStreamGenerator** is a type of audio stream that does not play back sounds on its own; instead, it expects a script to generate audio data for it. See also :ref:`AudioStreamGeneratorPlayback<class_AudioStreamGeneratorPlayback>`."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:24
+msgid "Here's a sample on how to use it to generate a sine wave:"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:83
+msgid "In the example above, the \"AudioStreamPlayer\" node must use an **AudioStreamGenerator** as its stream. The ``fill_buffer`` function provides audio data for approximating a sine wave."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:85
+msgid "See also :ref:`AudioEffectSpectrumAnalyzer<class_AudioEffectSpectrumAnalyzer>` for performing real-time audio spectrum analysis."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:87
+msgid "\\ **Note:** Due to performance constraints, this class is best used from C# or from a compiled language via GDExtension. If you still want to use this class from GDScript, consider using a lower :ref:`mix_rate<class_AudioStreamGenerator_property_mix_rate>` such as 11,025 Hz or 22,050 Hz."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:92
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:94
+msgid ":doc:`Audio streams <../tutorials/audio/audio_streams>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:96
+msgid "`Audio Generator Demo <https://godotengine.org/asset-library/asset/2759>`__"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:101
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:107
+#: ../../classes/class_audiostreamgenerator.rst:109
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:107
+msgid ":ref:`buffer_length<class_AudioStreamGenerator_property_buffer_length>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:107
+msgid "``0.5``"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:109
+msgid ":ref:`mix_rate<class_AudioStreamGenerator_property_mix_rate>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:109
+msgid "``44100.0``"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:111
+msgid ":ref:`AudioStreamGeneratorMixRate<enum_AudioStreamGenerator_AudioStreamGeneratorMixRate>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:111
+msgid ":ref:`mix_rate_mode<class_AudioStreamGenerator_property_mix_rate_mode>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:111
+msgid "``2``"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:121
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:127
+msgid "enum **AudioStreamGeneratorMixRate**: :ref:`🔗<enum_AudioStreamGenerator_AudioStreamGeneratorMixRate>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:133
+msgid ":ref:`AudioStreamGeneratorMixRate<enum_AudioStreamGenerator_AudioStreamGeneratorMixRate>` **MIX_RATE_OUTPUT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:135
+msgid "Current :ref:`AudioServer<class_AudioServer>` output mixing rate."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:141
+msgid ":ref:`AudioStreamGeneratorMixRate<enum_AudioStreamGenerator_AudioStreamGeneratorMixRate>` **MIX_RATE_INPUT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:143
+msgid "Current :ref:`AudioServer<class_AudioServer>` input mixing rate."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:149
+msgid ":ref:`AudioStreamGeneratorMixRate<enum_AudioStreamGenerator_AudioStreamGeneratorMixRate>` **MIX_RATE_CUSTOM** = ``2``"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:151
+msgid "Custom mixing rate, specified by :ref:`mix_rate<class_AudioStreamGenerator_property_mix_rate>`."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:157
+msgid ":ref:`AudioStreamGeneratorMixRate<enum_AudioStreamGenerator_AudioStreamGeneratorMixRate>` **MIX_RATE_MAX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:159
+msgid "Maximum value for the mixing rate mode enum."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:168
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:174
+msgid ":ref:`float<class_float>` **buffer_length** = ``0.5`` :ref:`🔗<class_AudioStreamGenerator_property_buffer_length>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:178
+msgid "|void| **set_buffer_length**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:179
+msgid ":ref:`float<class_float>` **get_buffer_length**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:181
+msgid "The length of the buffer to generate (in seconds). Lower values result in less latency, but require the script to generate audio data faster, resulting in increased CPU usage and more risk for audio cracking if the CPU can't keep up."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:191
+msgid ":ref:`float<class_float>` **mix_rate** = ``44100.0`` :ref:`🔗<class_AudioStreamGenerator_property_mix_rate>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:195
+msgid "|void| **set_mix_rate**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:196
+msgid ":ref:`float<class_float>` **get_mix_rate**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:198
+msgid "The sample rate to use (in Hz). Higher values are more demanding for the CPU to generate, but result in better quality."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:200
+msgid "In games, common sample rates in use are ``11025``, ``16000``, ``22050``, ``32000``, ``44100``, and ``48000``."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:202
+msgid "According to the `Nyquist-Shannon sampling theorem <https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem>`__, there is no quality difference to human hearing when going past 40,000 Hz (since most humans can only hear up to ~20,000 Hz, often less). If you are generating lower-pitched sounds such as voices, lower sample rates such as ``32000`` or ``22050`` may be usable with no loss in quality."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:204
+msgid "\\ **Note:** **AudioStreamGenerator** is not automatically resampling input data, to produce expected result :ref:`mix_rate_mode<class_AudioStreamGenerator_property_mix_rate_mode>` should match the sampling rate of input data."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:206
+msgid "\\ **Note:** If you are using :ref:`AudioEffectCapture<class_AudioEffectCapture>` as the source of your data, set :ref:`mix_rate_mode<class_AudioStreamGenerator_property_mix_rate_mode>` to :ref:`MIX_RATE_INPUT<class_AudioStreamGenerator_constant_MIX_RATE_INPUT>` or :ref:`MIX_RATE_OUTPUT<class_AudioStreamGenerator_constant_MIX_RATE_OUTPUT>` to automatically match current :ref:`AudioServer<class_AudioServer>` mixing rate."
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:216
+msgid ":ref:`AudioStreamGeneratorMixRate<enum_AudioStreamGenerator_AudioStreamGeneratorMixRate>` **mix_rate_mode** = ``2`` :ref:`🔗<class_AudioStreamGenerator_property_mix_rate_mode>`"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:220
+msgid "|void| **set_mix_rate_mode**\\ (\\ value\\: :ref:`AudioStreamGeneratorMixRate<enum_AudioStreamGenerator_AudioStreamGeneratorMixRate>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:221
+msgid ":ref:`AudioStreamGeneratorMixRate<enum_AudioStreamGenerator_AudioStreamGeneratorMixRate>` **get_mix_rate_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreamgenerator.rst:223
+msgid "Mixing rate mode. If set to :ref:`MIX_RATE_CUSTOM<class_AudioStreamGenerator_constant_MIX_RATE_CUSTOM>`, :ref:`mix_rate<class_AudioStreamGenerator_property_mix_rate>` is used, otherwise current :ref:`AudioServer<class_AudioServer>` mixing rate is used."
+msgstr ""

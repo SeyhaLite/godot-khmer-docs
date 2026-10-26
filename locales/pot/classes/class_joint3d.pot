@@ -1,0 +1,199 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_joint3d.rst:11
+msgid "Joint3D"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:13
+msgid "**Inherits:** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:15
+msgid "**Inherited By:** :ref:`ConeTwistJoint3D<class_ConeTwistJoint3D>`, :ref:`Generic6DOFJoint3D<class_Generic6DOFJoint3D>`, :ref:`HingeJoint3D<class_HingeJoint3D>`, :ref:`PinJoint3D<class_PinJoint3D>`, :ref:`SliderJoint3D<class_SliderJoint3D>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:17
+msgid "Abstract base class for all 3D physics joints."
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:24
+msgid "Abstract base class for all joints in 3D physics. 3D joints bind together two physics bodies (:ref:`node_a<class_Joint3D_property_node_a>` and :ref:`node_b<class_Joint3D_property_node_b>`) and apply a constraint. If only one body is defined, it is attached to a fixed :ref:`StaticBody3D<class_StaticBody3D>` without collision shapes."
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:31
+msgid "`3D Truck Town Demo <https://godotengine.org/asset-library/asset/2752>`__"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:36
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:42
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:42
+msgid ":ref:`exclude_nodes_from_collision<class_Joint3D_property_exclude_nodes_from_collision>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:42
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:44
+#: ../../classes/class_joint3d.rst:46
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:44
+msgid ":ref:`node_a<class_Joint3D_property_node_a>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:44
+#: ../../classes/class_joint3d.rst:46
+msgid "``NodePath(\"\")``"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:46
+msgid ":ref:`node_b<class_Joint3D_property_node_b>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:48
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:48
+msgid ":ref:`solver_priority<class_Joint3D_property_solver_priority>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:48
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:54
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:60
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:60
+msgid ":ref:`get_rid<class_Joint3D_method_get_rid>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:70
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:76
+msgid ":ref:`bool<class_bool>` **exclude_nodes_from_collision** = ``true`` :ref:`🔗<class_Joint3D_property_exclude_nodes_from_collision>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:80
+msgid "|void| **set_exclude_nodes_from_collision**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:81
+msgid ":ref:`bool<class_bool>` **get_exclude_nodes_from_collision**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:83
+msgid "If ``true``, the two bodies bound together do not collide with each other."
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:93
+msgid ":ref:`NodePath<class_NodePath>` **node_a** = ``NodePath(\"\")`` :ref:`🔗<class_Joint3D_property_node_a>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:97
+msgid "|void| **set_node_a**\\ (\\ value\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:98
+msgid ":ref:`NodePath<class_NodePath>` **get_node_a**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:100
+msgid "Path to the first node (A) attached to the joint. The node must inherit :ref:`PhysicsBody3D<class_PhysicsBody3D>`."
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:102
+msgid "If left empty and :ref:`node_b<class_Joint3D_property_node_b>` is set, the body is attached to a fixed :ref:`StaticBody3D<class_StaticBody3D>` without collision shapes."
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:112
+msgid ":ref:`NodePath<class_NodePath>` **node_b** = ``NodePath(\"\")`` :ref:`🔗<class_Joint3D_property_node_b>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:116
+msgid "|void| **set_node_b**\\ (\\ value\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:117
+msgid ":ref:`NodePath<class_NodePath>` **get_node_b**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:119
+msgid "Path to the second node (B) attached to the joint. The node must inherit :ref:`PhysicsBody3D<class_PhysicsBody3D>`."
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:121
+msgid "If left empty and :ref:`node_a<class_Joint3D_property_node_a>` is set, the body is attached to a fixed :ref:`StaticBody3D<class_StaticBody3D>` without collision shapes."
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:131
+msgid ":ref:`int<class_int>` **solver_priority** = ``1`` :ref:`🔗<class_Joint3D_property_solver_priority>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:135
+msgid "|void| **set_solver_priority**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:136
+msgid ":ref:`int<class_int>` **get_solver_priority**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:138
+msgid "The priority used to define which solver is executed first for multiple joints. The lower the value, the higher the priority."
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:140
+msgid "\\ **Note:** Only supported when using GodotPhysics3D. This property is ignored when using Jolt Physics."
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:149
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:155
+msgid ":ref:`RID<class_RID>` **get_rid**\\ (\\ ) |const| :ref:`🔗<class_Joint3D_method_get_rid>`"
+msgstr ""
+
+#: ../../classes/class_joint3d.rst:157
+msgid "Returns the joint's internal :ref:`RID<class_RID>` from the :ref:`PhysicsServer3D<class_PhysicsServer3D>`."
+msgstr ""

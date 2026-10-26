@@ -1,0 +1,745 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_projection.rst:11
+msgid "Projection"
+msgstr ""
+
+#: ../../classes/class_projection.rst:13
+msgid "A 4×4 matrix for 3D projective transformations."
+msgstr ""
+
+#: ../../classes/class_projection.rst:18
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_projection.rst:20
+msgid "A 4×4 matrix used for 3D projective transformations. It can represent transformations such as translation, rotation, scaling, shearing, and perspective division. It consists of four :ref:`Vector4<class_Vector4>` columns."
+msgstr ""
+
+#: ../../classes/class_projection.rst:22
+msgid "For purely linear transformations (translation, rotation, and scale), it is recommended to use :ref:`Transform3D<class_Transform3D>`, as it is more performant and requires less memory."
+msgstr ""
+
+#: ../../classes/class_projection.rst:24
+msgid "Used internally as :ref:`Camera3D<class_Camera3D>`'s projection matrix."
+msgstr ""
+
+#: ../../classes/class_projection.rst:26
+msgid "\\ **Note:** In a boolean context, a projection will evaluate to ``false`` if it's equal to :ref:`IDENTITY<class_Projection_constant_IDENTITY>`. Otherwise, a projection will always evaluate to ``true``."
+msgstr ""
+
+#: ../../classes/class_projection.rst:30
+msgid "There are notable differences when using this API with C#. See :ref:`doc_c_sharp_differences` for more information."
+msgstr ""
+
+#: ../../classes/class_projection.rst:35
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_projection.rst:41
+#: ../../classes/class_projection.rst:43
+#: ../../classes/class_projection.rst:45
+#: ../../classes/class_projection.rst:47
+#: ../../classes/class_projection.rst:143
+#: ../../classes/class_projection.rst:147
+msgid ":ref:`Vector4<class_Vector4>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:41
+msgid ":ref:`w<class_Projection_property_w>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:41
+msgid "``Vector4(0, 0, 0, 1)``"
+msgstr ""
+
+#: ../../classes/class_projection.rst:43
+msgid ":ref:`x<class_Projection_property_x>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:43
+msgid "``Vector4(1, 0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_projection.rst:45
+msgid ":ref:`y<class_Projection_property_y>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:45
+msgid "``Vector4(0, 1, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_projection.rst:47
+msgid ":ref:`z<class_Projection_property_z>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:47
+msgid "``Vector4(0, 0, 1, 0)``"
+msgstr ""
+
+#: ../../classes/class_projection.rst:53
+msgid "Constructors"
+msgstr ""
+
+#: ../../classes/class_projection.rst:59
+#: ../../classes/class_projection.rst:61
+#: ../../classes/class_projection.rst:63
+#: ../../classes/class_projection.rst:65
+#: ../../classes/class_projection.rst:77
+#: ../../classes/class_projection.rst:79
+#: ../../classes/class_projection.rst:81
+#: ../../classes/class_projection.rst:83
+#: ../../classes/class_projection.rst:85
+#: ../../classes/class_projection.rst:87
+#: ../../classes/class_projection.rst:89
+#: ../../classes/class_projection.rst:91
+#: ../../classes/class_projection.rst:93
+#: ../../classes/class_projection.rst:95
+#: ../../classes/class_projection.rst:99
+#: ../../classes/class_projection.rst:121
+#: ../../classes/class_projection.rst:125
+#: ../../classes/class_projection.rst:127
+#: ../../classes/class_projection.rst:141
+msgid ":ref:`Projection<class_Projection>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:59
+msgid ":ref:`Projection<class_Projection_constructor_Projection>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:61
+msgid ":ref:`Projection<class_Projection_constructor_Projection>`\\ (\\ from\\: :ref:`Projection<class_Projection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:63
+msgid ":ref:`Projection<class_Projection_constructor_Projection>`\\ (\\ from\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:65
+msgid ":ref:`Projection<class_Projection_constructor_Projection>`\\ (\\ x_axis\\: :ref:`Vector4<class_Vector4>`, y_axis\\: :ref:`Vector4<class_Vector4>`, z_axis\\: :ref:`Vector4<class_Vector4>`, w_axis\\: :ref:`Vector4<class_Vector4>`\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:71
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_projection.rst:77
+msgid ":ref:`create_depth_correction<class_Projection_method_create_depth_correction>`\\ (\\ flip_y\\: :ref:`bool<class_bool>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:79
+msgid ":ref:`create_fit_aabb<class_Projection_method_create_fit_aabb>`\\ (\\ aabb\\: :ref:`AABB<class_AABB>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:81
+msgid ":ref:`create_for_hmd<class_Projection_method_create_for_hmd>`\\ (\\ eye\\: :ref:`int<class_int>`, aspect\\: :ref:`float<class_float>`, intraocular_dist\\: :ref:`float<class_float>`, display_width\\: :ref:`float<class_float>`, display_to_lens\\: :ref:`float<class_float>`, oversample\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:83
+msgid ":ref:`create_frustum<class_Projection_method_create_frustum>`\\ (\\ left\\: :ref:`float<class_float>`, right\\: :ref:`float<class_float>`, bottom\\: :ref:`float<class_float>`, top\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:85
+msgid ":ref:`create_frustum_aspect<class_Projection_method_create_frustum_aspect>`\\ (\\ size\\: :ref:`float<class_float>`, aspect\\: :ref:`float<class_float>`, offset\\: :ref:`Vector2<class_Vector2>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`, flip_fov\\: :ref:`bool<class_bool>` = false\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:87
+msgid ":ref:`create_light_atlas_rect<class_Projection_method_create_light_atlas_rect>`\\ (\\ rect\\: :ref:`Rect2<class_Rect2>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:89
+msgid ":ref:`create_orthogonal<class_Projection_method_create_orthogonal>`\\ (\\ left\\: :ref:`float<class_float>`, right\\: :ref:`float<class_float>`, bottom\\: :ref:`float<class_float>`, top\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:91
+msgid ":ref:`create_orthogonal_aspect<class_Projection_method_create_orthogonal_aspect>`\\ (\\ size\\: :ref:`float<class_float>`, aspect\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`, flip_fov\\: :ref:`bool<class_bool>` = false\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:93
+msgid ":ref:`create_perspective<class_Projection_method_create_perspective>`\\ (\\ fovy\\: :ref:`float<class_float>`, aspect\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`, flip_fov\\: :ref:`bool<class_bool>` = false\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:95
+msgid ":ref:`create_perspective_hmd<class_Projection_method_create_perspective_hmd>`\\ (\\ fovy\\: :ref:`float<class_float>`, aspect\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`, flip_fov\\: :ref:`bool<class_bool>`, eye\\: :ref:`int<class_int>`, intraocular_dist\\: :ref:`float<class_float>`, convergence_dist\\: :ref:`float<class_float>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:97
+#: ../../classes/class_projection.rst:101
+#: ../../classes/class_projection.rst:105
+#: ../../classes/class_projection.rst:107
+#: ../../classes/class_projection.rst:109
+#: ../../classes/class_projection.rst:117
+#: ../../classes/class_projection.rst:119
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:97
+msgid ":ref:`determinant<class_Projection_method_determinant>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:99
+msgid ":ref:`flipped_y<class_Projection_method_flipped_y>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:101
+msgid ":ref:`get_aspect<class_Projection_method_get_aspect>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:103
+#: ../../classes/class_projection.rst:115
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:103
+msgid ":ref:`get_far_plane_half_extents<class_Projection_method_get_far_plane_half_extents>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:105
+msgid ":ref:`get_fov<class_Projection_method_get_fov>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:107
+msgid ":ref:`get_fovy<class_Projection_method_get_fovy>`\\ (\\ fovx\\: :ref:`float<class_float>`, aspect\\: :ref:`float<class_float>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:109
+msgid ":ref:`get_lod_multiplier<class_Projection_method_get_lod_multiplier>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:111
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:111
+msgid ":ref:`get_pixels_per_meter<class_Projection_method_get_pixels_per_meter>`\\ (\\ for_pixel_width\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:113
+msgid ":ref:`Plane<class_Plane>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:113
+msgid ":ref:`get_projection_plane<class_Projection_method_get_projection_plane>`\\ (\\ plane\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:115
+msgid ":ref:`get_viewport_half_extents<class_Projection_method_get_viewport_half_extents>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:117
+msgid ":ref:`get_z_far<class_Projection_method_get_z_far>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:119
+msgid ":ref:`get_z_near<class_Projection_method_get_z_near>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:121
+msgid ":ref:`inverse<class_Projection_method_inverse>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:123
+#: ../../classes/class_projection.rst:139
+#: ../../classes/class_projection.rst:145
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:123
+msgid ":ref:`is_orthogonal<class_Projection_method_is_orthogonal>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:125
+msgid ":ref:`jitter_offseted<class_Projection_method_jitter_offseted>`\\ (\\ offset\\: :ref:`Vector2<class_Vector2>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:127
+msgid ":ref:`perspective_znear_adjusted<class_Projection_method_perspective_znear_adjusted>`\\ (\\ new_znear\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_projection.rst:133
+msgid "Operators"
+msgstr ""
+
+#: ../../classes/class_projection.rst:139
+msgid ":ref:`operator !=<class_Projection_operator_neq_Projection>`\\ (\\ right\\: :ref:`Projection<class_Projection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:141
+msgid ":ref:`operator *<class_Projection_operator_mul_Projection>`\\ (\\ right\\: :ref:`Projection<class_Projection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:143
+msgid ":ref:`operator *<class_Projection_operator_mul_Vector4>`\\ (\\ right\\: :ref:`Vector4<class_Vector4>`\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:145
+msgid ":ref:`operator ==<class_Projection_operator_eq_Projection>`\\ (\\ right\\: :ref:`Projection<class_Projection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:147
+msgid ":ref:`operator []<class_Projection_operator_idx_int>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:157
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_projection.rst:163
+msgid "enum **Planes**: :ref:`🔗<enum_Projection_Planes>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:169
+msgid ":ref:`Planes<enum_Projection_Planes>` **PLANE_NEAR** = ``0``"
+msgstr ""
+
+#: ../../classes/class_projection.rst:171
+msgid "The index value of the projection's near clipping plane."
+msgstr ""
+
+#: ../../classes/class_projection.rst:177
+msgid ":ref:`Planes<enum_Projection_Planes>` **PLANE_FAR** = ``1``"
+msgstr ""
+
+#: ../../classes/class_projection.rst:179
+msgid "The index value of the projection's far clipping plane."
+msgstr ""
+
+#: ../../classes/class_projection.rst:185
+msgid ":ref:`Planes<enum_Projection_Planes>` **PLANE_LEFT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_projection.rst:187
+msgid "The index value of the projection's left clipping plane."
+msgstr ""
+
+#: ../../classes/class_projection.rst:193
+msgid ":ref:`Planes<enum_Projection_Planes>` **PLANE_TOP** = ``3``"
+msgstr ""
+
+#: ../../classes/class_projection.rst:195
+msgid "The index value of the projection's top clipping plane."
+msgstr ""
+
+#: ../../classes/class_projection.rst:201
+msgid ":ref:`Planes<enum_Projection_Planes>` **PLANE_RIGHT** = ``4``"
+msgstr ""
+
+#: ../../classes/class_projection.rst:203
+msgid "The index value of the projection's right clipping plane."
+msgstr ""
+
+#: ../../classes/class_projection.rst:209
+msgid ":ref:`Planes<enum_Projection_Planes>` **PLANE_BOTTOM** = ``5``"
+msgstr ""
+
+#: ../../classes/class_projection.rst:211
+msgid "The index value of the projection bottom clipping plane."
+msgstr ""
+
+#: ../../classes/class_projection.rst:220
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_projection.rst:226
+msgid "**IDENTITY** = ``Projection(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1)`` :ref:`🔗<class_Projection_constant_IDENTITY>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:228
+msgid "A **Projection** with no transformation defined. When applied to other data structures, no transformation is performed."
+msgstr ""
+
+#: ../../classes/class_projection.rst:234
+msgid "**ZERO** = ``Projection(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)`` :ref:`🔗<class_Projection_constant_ZERO>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:236
+msgid "A **Projection** with all values initialized to 0. When applied to other data structures, they will be zeroed."
+msgstr ""
+
+#: ../../classes/class_projection.rst:245
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_projection.rst:251
+msgid ":ref:`Vector4<class_Vector4>` **w** = ``Vector4(0, 0, 0, 1)`` :ref:`🔗<class_Projection_property_w>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:253
+msgid "The projection matrix's W vector (column 3). Equivalent to array index ``3``."
+msgstr ""
+
+#: ../../classes/class_projection.rst:263
+msgid ":ref:`Vector4<class_Vector4>` **x** = ``Vector4(1, 0, 0, 0)`` :ref:`🔗<class_Projection_property_x>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:265
+msgid "The projection matrix's X vector (column 0). Equivalent to array index ``0``."
+msgstr ""
+
+#: ../../classes/class_projection.rst:275
+msgid ":ref:`Vector4<class_Vector4>` **y** = ``Vector4(0, 1, 0, 0)`` :ref:`🔗<class_Projection_property_y>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:277
+msgid "The projection matrix's Y vector (column 1). Equivalent to array index ``1``."
+msgstr ""
+
+#: ../../classes/class_projection.rst:287
+msgid ":ref:`Vector4<class_Vector4>` **z** = ``Vector4(0, 0, 1, 0)`` :ref:`🔗<class_Projection_property_z>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:289
+msgid "The projection matrix's Z vector (column 2). Equivalent to array index ``2``."
+msgstr ""
+
+#: ../../classes/class_projection.rst:298
+msgid "Constructor Descriptions"
+msgstr ""
+
+#: ../../classes/class_projection.rst:304
+msgid ":ref:`Projection<class_Projection>` **Projection**\\ (\\ ) :ref:`🔗<class_Projection_constructor_Projection>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:306
+msgid "Constructs a default-initialized **Projection** identical to :ref:`IDENTITY<class_Projection_constant_IDENTITY>`."
+msgstr ""
+
+#: ../../classes/class_projection.rst:308
+msgid "\\ **Note:** In C#, this constructs a **Projection** identical to :ref:`ZERO<class_Projection_constant_ZERO>`."
+msgstr ""
+
+#: ../../classes/class_projection.rst:316
+msgid ":ref:`Projection<class_Projection>` **Projection**\\ (\\ from\\: :ref:`Projection<class_Projection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:318
+msgid "Constructs a **Projection** as a copy of the given **Projection**."
+msgstr ""
+
+#: ../../classes/class_projection.rst:326
+msgid ":ref:`Projection<class_Projection>` **Projection**\\ (\\ from\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:328
+msgid "Constructs a Projection as a copy of the given :ref:`Transform3D<class_Transform3D>`."
+msgstr ""
+
+#: ../../classes/class_projection.rst:336
+msgid ":ref:`Projection<class_Projection>` **Projection**\\ (\\ x_axis\\: :ref:`Vector4<class_Vector4>`, y_axis\\: :ref:`Vector4<class_Vector4>`, z_axis\\: :ref:`Vector4<class_Vector4>`, w_axis\\: :ref:`Vector4<class_Vector4>`\\ )"
+msgstr ""
+
+#: ../../classes/class_projection.rst:338
+msgid "Constructs a Projection from four :ref:`Vector4<class_Vector4>` values (matrix columns)."
+msgstr ""
+
+#: ../../classes/class_projection.rst:347
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_projection.rst:353
+msgid ":ref:`Projection<class_Projection>` **create_depth_correction**\\ (\\ flip_y\\: :ref:`bool<class_bool>`\\ ) |static| :ref:`🔗<class_Projection_method_create_depth_correction>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:355
+msgid "Creates a new **Projection** that projects positions from a depth range of ``-1`` to ``1`` to one that ranges from ``0`` to ``1``, and flips the projected positions vertically, according to ``flip_y``."
+msgstr ""
+
+#: ../../classes/class_projection.rst:365
+msgid ":ref:`Projection<class_Projection>` **create_fit_aabb**\\ (\\ aabb\\: :ref:`AABB<class_AABB>`\\ ) |static| :ref:`🔗<class_Projection_method_create_fit_aabb>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:367
+msgid "Creates a new **Projection** that scales a given projection to fit around a given :ref:`AABB<class_AABB>` in projection space."
+msgstr ""
+
+#: ../../classes/class_projection.rst:377
+msgid ":ref:`Projection<class_Projection>` **create_for_hmd**\\ (\\ eye\\: :ref:`int<class_int>`, aspect\\: :ref:`float<class_float>`, intraocular_dist\\: :ref:`float<class_float>`, display_width\\: :ref:`float<class_float>`, display_to_lens\\: :ref:`float<class_float>`, oversample\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ ) |static| :ref:`🔗<class_Projection_method_create_for_hmd>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:379
+msgid "Creates a new **Projection** for projecting positions onto a head-mounted display with the given X:Y aspect ratio, distance between eyes, display width, distance to lens, oversampling factor, and depth clipping planes."
+msgstr ""
+
+#: ../../classes/class_projection.rst:381
+#: ../../classes/class_projection.rst:473
+msgid "\\ ``eye`` creates the projection for the left eye when set to 1, or the right eye when set to 2."
+msgstr ""
+
+#: ../../classes/class_projection.rst:391
+msgid ":ref:`Projection<class_Projection>` **create_frustum**\\ (\\ left\\: :ref:`float<class_float>`, right\\: :ref:`float<class_float>`, bottom\\: :ref:`float<class_float>`, top\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ ) |static| :ref:`🔗<class_Projection_method_create_frustum>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:393
+msgid "Creates a new **Projection** that projects positions in a frustum with the given clipping planes."
+msgstr ""
+
+#: ../../classes/class_projection.rst:403
+msgid ":ref:`Projection<class_Projection>` **create_frustum_aspect**\\ (\\ size\\: :ref:`float<class_float>`, aspect\\: :ref:`float<class_float>`, offset\\: :ref:`Vector2<class_Vector2>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`, flip_fov\\: :ref:`bool<class_bool>` = false\\ ) |static| :ref:`🔗<class_Projection_method_create_frustum_aspect>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:405
+msgid "Creates a new **Projection** that projects positions in a frustum with the given size, X:Y aspect ratio, offset, and clipping planes."
+msgstr ""
+
+#: ../../classes/class_projection.rst:407
+#: ../../classes/class_projection.rst:445
+#: ../../classes/class_projection.rst:459
+#: ../../classes/class_projection.rst:475
+msgid "\\ ``flip_fov`` determines whether the projection's field of view is flipped over its diagonal."
+msgstr ""
+
+#: ../../classes/class_projection.rst:417
+msgid ":ref:`Projection<class_Projection>` **create_light_atlas_rect**\\ (\\ rect\\: :ref:`Rect2<class_Rect2>`\\ ) |static| :ref:`🔗<class_Projection_method_create_light_atlas_rect>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:419
+msgid "Creates a new **Projection** that projects positions into the given :ref:`Rect2<class_Rect2>`."
+msgstr ""
+
+#: ../../classes/class_projection.rst:429
+msgid ":ref:`Projection<class_Projection>` **create_orthogonal**\\ (\\ left\\: :ref:`float<class_float>`, right\\: :ref:`float<class_float>`, bottom\\: :ref:`float<class_float>`, top\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`\\ ) |static| :ref:`🔗<class_Projection_method_create_orthogonal>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:431
+msgid "Creates a new **Projection** that projects positions using an orthogonal projection with the given clipping planes."
+msgstr ""
+
+#: ../../classes/class_projection.rst:441
+msgid ":ref:`Projection<class_Projection>` **create_orthogonal_aspect**\\ (\\ size\\: :ref:`float<class_float>`, aspect\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`, flip_fov\\: :ref:`bool<class_bool>` = false\\ ) |static| :ref:`🔗<class_Projection_method_create_orthogonal_aspect>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:443
+msgid "Creates a new **Projection** that projects positions using an orthogonal projection with the given size, X:Y aspect ratio, and clipping planes."
+msgstr ""
+
+#: ../../classes/class_projection.rst:455
+msgid ":ref:`Projection<class_Projection>` **create_perspective**\\ (\\ fovy\\: :ref:`float<class_float>`, aspect\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`, flip_fov\\: :ref:`bool<class_bool>` = false\\ ) |static| :ref:`🔗<class_Projection_method_create_perspective>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:457
+msgid "Creates a new **Projection** that projects positions using a perspective projection with the given Y-axis field of view (in degrees), X:Y aspect ratio, and clipping planes."
+msgstr ""
+
+#: ../../classes/class_projection.rst:469
+msgid ":ref:`Projection<class_Projection>` **create_perspective_hmd**\\ (\\ fovy\\: :ref:`float<class_float>`, aspect\\: :ref:`float<class_float>`, z_near\\: :ref:`float<class_float>`, z_far\\: :ref:`float<class_float>`, flip_fov\\: :ref:`bool<class_bool>`, eye\\: :ref:`int<class_int>`, intraocular_dist\\: :ref:`float<class_float>`, convergence_dist\\: :ref:`float<class_float>`\\ ) |static| :ref:`🔗<class_Projection_method_create_perspective_hmd>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:471
+msgid "Creates a new **Projection** that projects positions using a perspective projection with the given Y-axis field of view (in degrees), X:Y aspect ratio, and clipping distances. The projection is adjusted for a head-mounted display with the given distance between eyes and distance to a point that can be focused on."
+msgstr ""
+
+#: ../../classes/class_projection.rst:485
+msgid ":ref:`float<class_float>` **determinant**\\ (\\ ) |const| :ref:`🔗<class_Projection_method_determinant>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:487
+msgid "Returns a scalar value that is the signed factor by which areas are scaled by this matrix. If the sign is negative, the matrix flips the orientation of the area."
+msgstr ""
+
+#: ../../classes/class_projection.rst:489
+msgid "The determinant can be used to calculate the invertibility of a matrix or solve linear systems of equations involving the matrix, among other applications."
+msgstr ""
+
+#: ../../classes/class_projection.rst:499
+msgid ":ref:`Projection<class_Projection>` **flipped_y**\\ (\\ ) |const| :ref:`🔗<class_Projection_method_flipped_y>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:501
+msgid "Returns a copy of this **Projection** with the signs of the values of the Y column flipped."
+msgstr ""
+
+#: ../../classes/class_projection.rst:511
+msgid ":ref:`float<class_float>` **get_aspect**\\ (\\ ) |const| :ref:`🔗<class_Projection_method_get_aspect>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:513
+msgid "Returns the X:Y aspect ratio of this **Projection**'s viewport."
+msgstr ""
+
+#: ../../classes/class_projection.rst:523
+msgid ":ref:`Vector2<class_Vector2>` **get_far_plane_half_extents**\\ (\\ ) |const| :ref:`🔗<class_Projection_method_get_far_plane_half_extents>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:525
+msgid "Returns the dimensions of the far clipping plane of the projection, divided by two."
+msgstr ""
+
+#: ../../classes/class_projection.rst:535
+msgid ":ref:`float<class_float>` **get_fov**\\ (\\ ) |const| :ref:`🔗<class_Projection_method_get_fov>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:537
+msgid "Returns the horizontal field of view of the projection (in degrees)."
+msgstr ""
+
+#: ../../classes/class_projection.rst:547
+msgid ":ref:`float<class_float>` **get_fovy**\\ (\\ fovx\\: :ref:`float<class_float>`, aspect\\: :ref:`float<class_float>`\\ ) |static| :ref:`🔗<class_Projection_method_get_fovy>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:549
+msgid "Returns the vertical field of view of the projection (in degrees) associated with the given horizontal field of view (in degrees) and aspect ratio."
+msgstr ""
+
+#: ../../classes/class_projection.rst:551
+msgid "\\ **Note:** Unlike most methods of **Projection**, ``aspect`` is expected to be 1 divided by the X:Y aspect ratio."
+msgstr ""
+
+#: ../../classes/class_projection.rst:561
+msgid ":ref:`float<class_float>` **get_lod_multiplier**\\ (\\ ) |const| :ref:`🔗<class_Projection_method_get_lod_multiplier>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:563
+msgid "Returns the factor by which the visible level of detail is scaled by this **Projection**."
+msgstr ""
+
+#: ../../classes/class_projection.rst:573
+msgid ":ref:`int<class_int>` **get_pixels_per_meter**\\ (\\ for_pixel_width\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Projection_method_get_pixels_per_meter>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:575
+msgid "Returns ``for_pixel_width`` divided by the viewport's width measured in meters on the near plane, after this **Projection** is applied."
+msgstr ""
+
+#: ../../classes/class_projection.rst:585
+msgid ":ref:`Plane<class_Plane>` **get_projection_plane**\\ (\\ plane\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Projection_method_get_projection_plane>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:587
+msgid "Returns the clipping plane of this **Projection** whose index is given by ``plane``."
+msgstr ""
+
+#: ../../classes/class_projection.rst:589
+msgid "\\ ``plane`` should be equal to one of :ref:`PLANE_NEAR<class_Projection_constant_PLANE_NEAR>`, :ref:`PLANE_FAR<class_Projection_constant_PLANE_FAR>`, :ref:`PLANE_LEFT<class_Projection_constant_PLANE_LEFT>`, :ref:`PLANE_TOP<class_Projection_constant_PLANE_TOP>`, :ref:`PLANE_RIGHT<class_Projection_constant_PLANE_RIGHT>`, or :ref:`PLANE_BOTTOM<class_Projection_constant_PLANE_BOTTOM>`."
+msgstr ""
+
+#: ../../classes/class_projection.rst:599
+msgid ":ref:`Vector2<class_Vector2>` **get_viewport_half_extents**\\ (\\ ) |const| :ref:`🔗<class_Projection_method_get_viewport_half_extents>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:601
+msgid "Returns the dimensions of the viewport plane that this **Projection** projects positions onto, divided by two."
+msgstr ""
+
+#: ../../classes/class_projection.rst:611
+msgid ":ref:`float<class_float>` **get_z_far**\\ (\\ ) |const| :ref:`🔗<class_Projection_method_get_z_far>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:613
+msgid "Returns the distance for this **Projection** beyond which positions are clipped."
+msgstr ""
+
+#: ../../classes/class_projection.rst:623
+msgid ":ref:`float<class_float>` **get_z_near**\\ (\\ ) |const| :ref:`🔗<class_Projection_method_get_z_near>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:625
+msgid "Returns the distance for this **Projection** before which positions are clipped."
+msgstr ""
+
+#: ../../classes/class_projection.rst:635
+msgid ":ref:`Projection<class_Projection>` **inverse**\\ (\\ ) |const| :ref:`🔗<class_Projection_method_inverse>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:637
+msgid "Returns a **Projection** that performs the inverse of this **Projection**'s projective transformation."
+msgstr ""
+
+#: ../../classes/class_projection.rst:647
+msgid ":ref:`bool<class_bool>` **is_orthogonal**\\ (\\ ) |const| :ref:`🔗<class_Projection_method_is_orthogonal>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:649
+msgid "Returns ``true`` if this **Projection** performs an orthogonal projection."
+msgstr ""
+
+#: ../../classes/class_projection.rst:659
+msgid ":ref:`Projection<class_Projection>` **jitter_offseted**\\ (\\ offset\\: :ref:`Vector2<class_Vector2>`\\ ) |const| :ref:`🔗<class_Projection_method_jitter_offseted>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:661
+msgid "Returns a **Projection** with the X and Y values from the given :ref:`Vector2<class_Vector2>` added to the first and second values of the final column respectively."
+msgstr ""
+
+#: ../../classes/class_projection.rst:671
+msgid ":ref:`Projection<class_Projection>` **perspective_znear_adjusted**\\ (\\ new_znear\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Projection_method_perspective_znear_adjusted>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:673
+msgid "Returns a **Projection** with the near clipping distance adjusted to be ``new_znear``."
+msgstr ""
+
+#: ../../classes/class_projection.rst:675
+msgid "\\ **Note:** The original **Projection** must be a perspective projection."
+msgstr ""
+
+#: ../../classes/class_projection.rst:684
+msgid "Operator Descriptions"
+msgstr ""
+
+#: ../../classes/class_projection.rst:690
+msgid ":ref:`bool<class_bool>` **operator !=**\\ (\\ right\\: :ref:`Projection<class_Projection>`\\ ) :ref:`🔗<class_Projection_operator_neq_Projection>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:692
+msgid "Returns ``true`` if the projections are not equal."
+msgstr ""
+
+#: ../../classes/class_projection.rst:694
+msgid "\\ **Note:** Due to floating-point precision errors, this may return ``true``, even if the projections are virtually equal. An ``is_equal_approx`` method may be added in a future version of Godot."
+msgstr ""
+
+#: ../../classes/class_projection.rst:704
+msgid ":ref:`Projection<class_Projection>` **operator ***\\ (\\ right\\: :ref:`Projection<class_Projection>`\\ ) :ref:`🔗<class_Projection_operator_mul_Projection>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:706
+msgid "Returns a **Projection** that applies the combined transformations of this **Projection** and ``right``."
+msgstr ""
+
+#: ../../classes/class_projection.rst:716
+msgid ":ref:`Vector4<class_Vector4>` **operator ***\\ (\\ right\\: :ref:`Vector4<class_Vector4>`\\ ) :ref:`🔗<class_Projection_operator_mul_Vector4>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:718
+msgid "Projects (multiplies) the given :ref:`Vector4<class_Vector4>` by this **Projection** matrix."
+msgstr ""
+
+#: ../../classes/class_projection.rst:728
+msgid ":ref:`bool<class_bool>` **operator ==**\\ (\\ right\\: :ref:`Projection<class_Projection>`\\ ) :ref:`🔗<class_Projection_operator_eq_Projection>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:730
+msgid "Returns ``true`` if the projections are equal."
+msgstr ""
+
+#: ../../classes/class_projection.rst:732
+msgid "\\ **Note:** Due to floating-point precision errors, this may return ``false``, even if the projections are virtually equal. An ``is_equal_approx`` method may be added in a future version of Godot."
+msgstr ""
+
+#: ../../classes/class_projection.rst:742
+msgid ":ref:`Vector4<class_Vector4>` **operator []**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Projection_operator_idx_int>`"
+msgstr ""
+
+#: ../../classes/class_projection.rst:744
+msgid "Returns the column of the **Projection** with the given index."
+msgstr ""
+
+#: ../../classes/class_projection.rst:746
+msgid "Indices are in the following order: x, y, z, w."
+msgstr ""

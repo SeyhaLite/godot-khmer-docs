@@ -1,0 +1,1458 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:4
+msgid "Spatial shaders"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:6
+msgid "Spatial shaders are used for shading 3D objects. They are the most complex type of shader Godot offers. Spatial shaders are highly configurable with different render modes and different rendering options (e.g. Subsurface Scattering, Transmission, Ambient Occlusion, Rim lighting, etc.). Users can optionally write vertex, fragment, and light processor functions to affect how objects are drawn."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:12
+msgid "Render modes"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:14
+msgid "For visual examples of these render modes, see :ref:`Standard Material 3D and ORM Material 3D<doc_standard_material_3d>`."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:17
+msgid "Render mode"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:17
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:132
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:172
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:245
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:368
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:575
+msgid "Description"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:19
+msgid "**blend_mix**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:19
+msgid "Mix blend mode (alpha is transparency), default."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:21
+msgid "**blend_add**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:21
+msgid "Additive blend mode."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:23
+msgid "**blend_sub**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:23
+msgid "Subtractive blend mode."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:25
+msgid "**blend_mul**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:25
+msgid "Multiplicative blend mode."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:27
+msgid "**blend_premul_alpha**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:27
+msgid "Premultiplied alpha blend mode (fully transparent = add, fully opaque = mix)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:29
+msgid "**depth_draw_opaque**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:29
+msgid "Only draw depth for opaque geometry (not transparent)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:31
+msgid "**depth_draw_always**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:31
+msgid "Always draw depth (opaque and transparent)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:33
+msgid "**depth_draw_never**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:33
+msgid "Never draw depth."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:35
+msgid "**depth_prepass_alpha**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:35
+msgid "Do opaque depth pre-pass for transparent geometry."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:37
+msgid "**depth_test_disabled**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:37
+msgid "Disable depth testing."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:39
+msgid "**depth_test_default**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:39
+msgid "Depth test will discard the pixel if it is behind other pixels. In Forward+ only, the pixel is also discarded if it's at the exact same depth as another pixel."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:42
+msgid "**depth_test_inverted**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:42
+msgid "Depth test will discard the pixel if it is in front of other pixels. Useful for stencil effects."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:44
+msgid "**sss_mode_skin**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:44
+msgid "Subsurface Scattering mode for skin (optimizes visuals for human skin, e.g. boosted red channel)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:46
+msgid "**cull_back**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:46
+msgid "Cull back-faces (default)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:48
+msgid "**cull_front**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:48
+msgid "Cull front-faces."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:50
+msgid "**cull_disabled**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:50
+msgid "Culling disabled (double sided)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:52
+msgid "**unshaded**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:52
+msgid "Result is just albedo. No lighting/shading happens in material, making it faster to render."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:54
+msgid "**wireframe**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:54
+msgid "Geometry draws using lines (useful for troubleshooting). When using the Compatibility renderer, you must call ``RenderingServer.set_debug_generate_wireframes(true)`` *before* the mesh is loaded for wireframe rendering to work. In the Compatibility renderer, backface culling is always disabled in wireframe mode, while in the Forward+ and Mobile renderers, the cull mode is respected."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:60
+msgid "**debug_shadow_splits**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:60
+msgid "Directional shadows are drawn using different colors for each split (useful for troubleshooting)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:62
+msgid "**diffuse_burley**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:62
+msgid "Burley (Disney PBS) for diffuse (default)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:64
+msgid "**diffuse_lambert**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:64
+msgid "Lambert shading for diffuse."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:66
+msgid "**diffuse_lambert_wrap**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:66
+msgid "Lambert-wrap shading (roughness-dependent) for diffuse."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:68
+msgid "**diffuse_toon**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:68
+msgid "Toon shading for diffuse."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:70
+msgid "**specular_schlick_ggx**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:70
+msgid "Schlick-GGX for direct light specular lobes (default)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:72
+msgid "**specular_toon**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:72
+msgid "Toon for direct light specular lobes."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:74
+msgid "**specular_disabled**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:74
+msgid "Disable direct light specular lobes. Doesn't affect reflected light (use ``SPECULAR = 0.0`` instead)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:76
+msgid "**skip_vertex_transform**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:76
+msgid "``VERTEX``, ``NORMAL``, ``TANGENT``, and ``BITANGENT`` need to be transformed manually in the ``vertex()`` function."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:79
+msgid "**world_vertex_coords**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:79
+msgid "``VERTEX``, ``NORMAL``, ``TANGENT``, and ``BITANGENT`` are modified in world space instead of model space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:82
+msgid "**ensure_correct_normals**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:82
+msgid "Use when non-uniform scale is applied to mesh *(note: currently unimplemented)*."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:84
+msgid "**shadows_disabled**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:84
+msgid "Disable computing shadows in shader. The shader will not receive shadows, but can still cast them."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:86
+msgid "**ambient_light_disabled**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:86
+msgid "Disable contribution from ambient light and radiance map."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:88
+msgid "**shadow_to_opacity**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:88
+msgid "Lighting modifies the alpha so shadowed areas are opaque and non-shadowed areas are transparent. Useful for overlaying shadows onto a camera feed in AR."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:92
+msgid "**vertex_lighting**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:92
+msgid "Use vertex-based lighting instead of per-pixel lighting."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:94
+msgid "**particle_trails**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:94
+msgid "Enables the trails when used on particle geometry."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:96
+msgid "**alpha_to_coverage**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:96
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:98
+msgid "Alpha antialiasing mode, see `here <https://github.com/godotengine/godot/pull/40364>`_ for more."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:98
+msgid "**alpha_to_coverage_and_one**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:100
+msgid "**fog_disabled**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:100
+msgid "Disable receiving depth-based or volumetric fog. Useful for ``blend_add`` materials like particles."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:104
+msgid "Stencil modes"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:108
+msgid "Stencil support is experimental, use at your own risk. We will try to not break compatibility as much as possible, but if significant flaws are found in the API, it may change in the next minor version."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:113
+msgid "Stencil operations are a set of operations that allow writing to an efficient buffer in an hardware-accelerated manner. This is generally used to mask in or out parts of the scene."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:117
+msgid "Some of the most well-known uses are:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:119
+msgid "Outlines: Mask out the inner mesh that is being outlined to avoid inner outlines."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:120
+msgid "X-Ray: Display a mesh behind other objects."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:121
+msgid "Portals: Draw geometry that is normally \"impossible\" (non-Euclidian) by masking objects."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:125
+msgid "You can only read from the stencil buffer in the transparent pass. Any attempt to read in the opaque pass will fail, as it's currently not supported behavior."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:128
+msgid "Note that for compositor effects, the main renderer's stencil buffer can't be copied to a custom texture."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:132
+msgid "Stencil mode"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:134
+msgid "**read**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:134
+msgid "Read from the stencil buffer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:136
+msgid "**write**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:136
+msgid "Write reference value to the stencil buffer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:138
+msgid "**write_if_depth_fail**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:138
+msgid "Write reference value to the stencil buffer if the depth test fails."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:140
+msgid "**compare_always**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:140
+msgid "Always pass stencil test."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:142
+msgid "**compare_equal**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:142
+msgid "Pass stencil test if the reference value is equal to the stencil buffer value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:144
+msgid "**compare_not_equal**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:144
+msgid "Pass stencil test if the reference value is not equal to the stencil buffer value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:146
+msgid "**compare_less**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:146
+msgid "Pass stencil test if the reference value is less than the stencil buffer value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:148
+msgid "**compare_less_or_equal**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:148
+msgid "Pass stencil test if the reference value is less than or equal to the stencil buffer value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:150
+msgid "**compare_greater**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:150
+msgid "Pass stencil test if the reference value is greater than the stencil buffer value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:152
+msgid "**compare_greater_or_equal**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:152
+msgid "Pass stencil test if the reference value is greater than or equal to the stencil buffer value."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:156
+msgid "Built-ins"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:158
+msgid "Values marked as ``in`` are read-only. Values marked as ``out`` can optionally be written to and will not necessarily contain sensible values. Values marked as ``inout`` provide a sensible default value, and can optionally be written to. Samplers cannot be written to so they are not marked."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:162
+msgid "Not all built-ins are available in all processing functions. To access a vertex built-in from the ``fragment()`` function, you can use a :ref:`varying <doc_shading_language_varyings>`. The same applies for accessing fragment built-ins from the ``light()`` function."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:167
+msgid "Global built-ins"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:169
+msgid "Global built-ins are available everywhere, including custom functions."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:172
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:245
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:368
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:575
+msgid "Built-in"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:174
+msgid "in float **TIME**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:174
+msgid "Global time since the engine has started, in seconds. It repeats after every ``3,600`` seconds (which can be changed with the :ref:`rollover<class_ProjectSettings_property_rendering/limits/time/time_rollover_secs>` setting). It's affected by :ref:`time_scale<class_Engine_property_time_scale>` but not by pausing. If you need a ``TIME`` variable that is not affected by time scale, add your own :ref:`global shader uniform<doc_shading_language_global_uniforms>` and update it each frame."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:182
+msgid "in float **PI**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:182
+msgid "A ``PI`` constant (``3.141592``). The ratio of a circle's circumference to its diameter and the number of radians in a half turn."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:185
+msgid "in float **TAU**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:185
+msgid "A ``TAU`` constant (``6.283185``). Equivalent to ``PI * 2`` and the number of radians in a full turn."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:188
+msgid "in float **E**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:188
+msgid "An ``E`` constant (``2.718281``). Euler's number, the base of the natural logarithm."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:190
+msgid "in bool **OUTPUT_IS_SRGB**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:190
+msgid "``true`` when output is in sRGB color space (this is ``true`` in the Compatibility renderer, ``false`` in Forward+ and Mobile)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:193
+msgid "in float **CLIP_SPACE_FAR**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:193
+msgid "Clip space far ``z`` value. In the Forward+ or Mobile renderers, it's ``0.0``. In the Compatibility renderer, it's ``-1.0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:197
+msgid "in bool **IS_MULTIVIEW**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:197
+msgid "``true`` when output is stereoscopic (XR), ``false`` when output is monoscopic."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:199
+msgid "in bool **IN_SHADOW_PASS**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:199
+msgid "``true`` when the shader is being rendered in a shadow mapping pass, ``false`` otherwise. This can be used to render objects differently in shadow maps compared to their regular rendering."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:204
+msgid "Vertex built-ins"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:206
+msgid "Vertex data (``VERTEX``, ``NORMAL``, ``TANGENT``, and ``BITANGENT``) are presented in model space (also called local space). If not written to, these values will not be modified and be passed through as they came, then transformed into view space to be used in ``fragment()``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:210
+msgid "They can optionally be presented in world space by using the ``world_vertex_coords`` render mode."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:212
+msgid "Users can disable the built-in modelview transform (projection will still happen later) and do it manually with the following code:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:227
+msgid "Other built-ins, such as ``UV``, ``UV2``, and ``COLOR``, are also passed through to the ``fragment()`` function if not modified."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:229
+msgid "Users can override the modelview and projection transforms using the ``POSITION`` built-in. If ``POSITION`` is written to anywhere in the shader, it will always be used, so the user becomes responsible for ensuring that it always has an acceptable value. When ``POSITION`` is used, the value from ``VERTEX`` is ignored and projection does not happen. However, the value passed to the fragment shader still comes from ``VERTEX``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:234
+msgid "For instancing, the ``INSTANCE_CUSTOM`` variable contains the instance custom data. When using particles, this information is usually:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:237
+msgid "**x**: Rotation angle in radians."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:238
+msgid "**y**: Phase during lifetime (``0.0`` to ``1.0``)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:239
+msgid "**z**: Animation frame."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:241
+msgid "This allows you to easily adjust the shader to a particle system using default particle material. When writing a custom particle shader, this value can be used as desired."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:247
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:370
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:577
+msgid "in vec2 **VIEWPORT_SIZE**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:247
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:370
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:577
+msgid "Size of viewport (in pixels)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:249
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:396
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:589
+msgid "in mat4 **VIEW_MATRIX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:249
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:396
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:589
+msgid "World space to view space transform."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:251
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:398
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:587
+msgid "in mat4 **INV_VIEW_MATRIX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:251
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:398
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:587
+msgid "View space to world space transform."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:253
+msgid "in mat4 **MAIN_CAM_INV_VIEW_MATRIX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:253
+msgid "View space to world space transform of the camera used to draw the current viewport."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:256
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:402
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:593
+msgid "in mat4 **INV_PROJECTION_MATRIX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:256
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:402
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:593
+msgid "Clip space to view space transform."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:258
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:404
+msgid "in vec3 **NODE_POSITION_WORLD**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:258
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:404
+msgid "Node position, in world space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:260
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:406
+msgid "in vec3 **NODE_POSITION_VIEW**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:260
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:406
+msgid "Node position, in view space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:262
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:408
+msgid "in vec3 **CAMERA_POSITION_WORLD**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:262
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:408
+msgid "Camera position, in world space. Represents the midpoint of the two eyes when in multiview/stereo rendering."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:266
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:411
+msgid "in vec3 **CAMERA_DIRECTION_WORLD**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:266
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:411
+msgid "Camera direction, in world space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:268
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:413
+msgid "in uint **CAMERA_VISIBLE_LAYERS**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:268
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:413
+msgid "Cull layers of the camera rendering the current pass."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:270
+msgid "in int **INSTANCE_ID**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:270
+msgid "Instance ID for instancing."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:272
+msgid "in vec4 **INSTANCE_CUSTOM**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:272
+msgid "Instance custom data (for particles, mostly)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:274
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:422
+msgid "in int **VIEW_INDEX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:274
+msgid "The view that we are rendering. ``VIEW_MONO_LEFT`` (``0``) for Mono (not multiview) or left eye, ``VIEW_RIGHT`` (``1``) for right eye."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:278
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:426
+msgid "in int **VIEW_MONO_LEFT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:278
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:426
+msgid "Constant for Mono or left eye, always ``0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:280
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:428
+msgid "in int **VIEW_RIGHT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:280
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:428
+msgid "Constant for right eye, always ``1``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:282
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:430
+msgid "in vec3 **EYE_OFFSET**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:282
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:430
+msgid "Position offset for the eye being rendered, in view space. Only applicable for multiview rendering."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:285
+msgid "inout vec3 **VERTEX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:285
+msgid "Position of the vertex, in model space. In world space if ``world_vertex_coords`` is used."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:288
+msgid "in int **VERTEX_ID**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:288
+msgid "The index of the current vertex in the vertex buffer."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:290
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:443
+msgid "inout vec3 **NORMAL**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:290
+msgid "Normal in model space. In world space if ``world_vertex_coords`` is used."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:293
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:446
+msgid "inout vec3 **TANGENT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:293
+msgid "Tangent in model space. In world space if ``world_vertex_coords`` is used."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:296
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:449
+msgid "inout vec3 **BINORMAL**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:296
+msgid "Binormal in model space. In world space if ``world_vertex_coords`` is used."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:299
+msgid "out vec4 **POSITION**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:299
+msgid "If written to on any branch, overrides final vertex position in clip space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:302
+msgid "inout vec2 **UV**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:302
+msgid "UV main channel."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:304
+msgid "inout vec2 **UV2**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:304
+msgid "UV secondary channel."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:306
+msgid "inout vec4 **COLOR**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:306
+msgid "Color from vertices. Limited to values between ``0.0`` and ``1.0`` for each channel and 8 bits per channel precision (256 possible levels). Alpha channel is supported. Values outside the allowed range are clamped, and values may be rounded due to precision limitations. Use ``CUSTOM0``-``CUSTOM3`` to pass data with more precision if needed."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:314
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:490
+msgid "out float **ROUGHNESS**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:314
+msgid "Roughness for vertex lighting."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:316
+msgid "inout float **POINT_SIZE**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:316
+msgid "Point size for point rendering."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:318
+msgid "inout mat4 **MODELVIEW_MATRIX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:318
+msgid "Model/local space to view space transform (use if possible)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:321
+msgid "inout mat3 **MODELVIEW_NORMAL_MATRIX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:323
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:390
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:585
+msgid "in mat4 **MODEL_MATRIX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:323
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:390
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:585
+msgid "Model/local space to world space transform."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:325
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:392
+msgid "in mat3 **MODEL_NORMAL_MATRIX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:327
+msgid "inout mat4 **PROJECTION_MATRIX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:327
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:400
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:591
+msgid "View space to clip space transform."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:329
+msgid "in uvec4 **BONE_INDICES**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:331
+msgid "in vec4 **BONE_WEIGHTS**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:333
+msgid "in vec4 **CUSTOM0**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:333
+msgid "Custom value from vertex primitive. When using extra UVs, ``xy`` is UV3 and ``zw`` is UV4."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:336
+msgid "in vec4 **CUSTOM1**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:336
+msgid "Custom value from vertex primitive. When using extra UVs, ``xy`` is UV5 and ``zw`` is UV6."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:339
+msgid "in vec4 **CUSTOM2**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:339
+msgid "Custom value from vertex primitive. When using extra UVs, ``xy`` is UV7 and ``zw`` is UV8."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:342
+msgid "in vec4 **CUSTOM3**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:342
+msgid "Custom value from vertex primitive."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:344
+msgid "out float **Z_CLIP_SCALE**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:344
+msgid "If written to on any branch, scales the vertex towards the camera to avoid clipping into things like walls. Lighting and shadows will continue to work correctly when this is written to, but screen-space effects like SSAO and SSR may break with lower scales. Try to keep this value as close to ``1.0`` as possible."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:354
+msgid "``MODELVIEW_MATRIX`` combines both the ``MODEL_MATRIX`` and ``VIEW_MATRIX`` and is better suited when floating point issues may arise. For example, if the object is very far away from the world origin, you may run into floating point issues when using the separated ``MODEL_MATRIX`` and ``VIEW_MATRIX``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:358
+msgid "``INV_VIEW_MATRIX`` is the matrix used for rendering the object in that pass, unlike ``MAIN_CAM_INV_VIEW_MATRIX``, which is the matrix of the camera in the scene. In the shadow pass, ``INV_VIEW_MATRIX``'s view is based on the camera that is located at the position of the light."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:361
+msgid "Fragment built-ins"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:363
+msgid "The default use of a Godot fragment processor function is to set up the material properties of your object and to let the built-in renderer handle the final shading. However, you are not required to use all these properties, and if you don't write to them, Godot will optimize away the corresponding functionality."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:372
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:579
+msgid "in vec4 **FRAGCOORD**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:372
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:579
+msgid "Coordinate of pixel center in screen space. ``xy`` specifies position in window. Upper-left of the viewport is the origin, ``(0.0, 0.0)``. Bottom-right of the viewport is ``(1.0, 1.0)``. ``z`` specifies fragment depth. It is also used as the output value for the fragment depth unless ``DEPTH`` is written to."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:377
+msgid "in bool **FRONT_FACING**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:377
+msgid "``true`` if current face is front facing, ``false`` otherwise."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:379
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:603
+msgid "in vec3 **VIEW**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:379
+msgid "Normalized vector from fragment position to camera (in view space). This is the same for both perspective and orthogonal cameras."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:382
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:599
+msgid "in vec2 **UV**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:382
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:599
+msgid "UV that comes from the ``vertex()`` function."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:384
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:601
+msgid "in vec2 **UV2**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:384
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:601
+msgid "UV2 that comes from the ``vertex()`` function."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:386
+msgid "in vec4 **COLOR**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:386
+msgid "COLOR that comes from the ``vertex()`` function."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:388
+msgid "in vec2 **POINT_COORD**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:388
+msgid "Point coordinate for drawing points with ``POINT_SIZE``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:392
+msgid "Model/local space to world space transform for normals. This is the same as ``MODEL_MATRIX`` by default unless the object is scaled non-uniformly, in which case this is set to ``transpose(inverse(mat3(MODEL_MATRIX)))``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:400
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:591
+msgid "in mat4 **PROJECTION_MATRIX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:415
+msgid "in vec3 **VERTEX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:415
+msgid "Position of the fragment (pixel), in view space. It is the ``VERTEX`` value from ``vertex()`` interpolated between the face's vertices and transformed into view space. If ``skip_vertex_transform`` is enabled, it may not be in view space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:419
+msgid "inout vec3 **LIGHT_VERTEX**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:419
+msgid "A writable version of ``VERTEX`` that can be used to alter light and shadows. Writing to this will not change the position of the fragment."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:422
+msgid "The view that we are rendering. Used to distinguish between views in multiview/stereo rendering. ``VIEW_MONO_LEFT`` (``0``) for Mono (not multiview) or left eye, ``VIEW_RIGHT`` (``1``) for right eye."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:433
+msgid "sampler2D **SCREEN_TEXTURE**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:433
+msgid "Removed in Godot 4. Use a ``sampler2D`` with ``hint_screen_texture`` instead."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:435
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:597
+msgid "in vec2 **SCREEN_UV**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:435
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:597
+msgid "Screen UV coordinate for the current pixel."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:437
+msgid "sampler2D **DEPTH_TEXTURE**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:437
+msgid "Removed in Godot 4. Use a ``sampler2D`` with ``hint_depth_texture`` instead."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:439
+msgid "out float **DEPTH**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:439
+msgid "Custom depth value (range ``[0.0, 1.0]``). If ``DEPTH`` is written to in any shader branch, then you are responsible for setting ``DEPTH`` for **all** other branches. Otherwise, the graphics API will leave them uninitialized."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:443
+msgid "Normal that comes from the ``vertex()`` function, in view space. If ``skip_vertex_transform`` is enabled, it may not be in view space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:446
+msgid "Tangent that comes from the ``vertex()`` function, in view space. If ``skip_vertex_transform`` is enabled, it may not be in view space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:449
+msgid "Binormal that comes from the ``vertex()`` function, in view space. If ``skip_vertex_transform`` is enabled, it may not be in view space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:452
+msgid "out vec3 **NORMAL_MAP**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:452
+msgid "Set normal here in tangent space if reading normal from a texture instead of ``NORMAL``. The blue channel is ignored, as it's reconstructed in the engine instead. This allows normal maps with :abbr:`RGTC (Red-Green Texture Compression)` compression to work."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:456
+msgid "out float **NORMAL_MAP_DEPTH**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:456
+msgid "Depth from ``NORMAL_MAP``. Defaults to ``1.0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:458
+msgid "out vec3 **BENT_NORMAL_MAP**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:458
+msgid "Set bent normal map here in tangent space to enable :ref:`bent normals <doc_standard_material_3d_bent_normal_map>`. This is used to improve specular occlusion, and requires a specially authored bent normal map. The blue channel is ignored, as it's reconstructed in the engine instead. This allows bent normal maps with :abbr:`RGTC (Red-Green Texture Compression)` compression to work."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:464
+msgid "out vec3 **ALBEDO**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:464
+msgid "Albedo (default white). Base color."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:466
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:633
+msgid "out float **ALPHA**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:466
+msgid "Alpha (range ``[0.0, 1.0]``). If read from or written to, the material will go to the transparent pipeline."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:469
+msgid "out float **ALPHA_SCISSOR_THRESHOLD**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:469
+msgid "If written to on any branch, values below a certain amount of alpha are discarded."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:471
+msgid "out float **ALPHA_HASH_SCALE**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:471
+msgid "Alpha hash scale when using the alpha hash transparency mode. Defaults to ``1.0``. Higher values result in more visible pixels in the dithering pattern."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:474
+msgid "out float **ALPHA_ANTIALIASING_EDGE**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:474
+msgid "The threshold below which alpha to coverage antialiasing should be used. Defaults to ``0.0``. Requires the ``alpha_to_coverage`` render mode. Should be set to a value lower than ``ALPHA_SCISSOR_THRESHOLD`` to be effective."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:478
+msgid "out vec2 **ALPHA_TEXTURE_COORDINATE**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:478
+msgid "The texture coordinate to use for alpha-to-coverge antialiasing. Requires the ``alpha_to_coverage`` render mode. Typically set to ``UV * vec2(albedo_texture_size)`` where ``albedo_texture_size`` is the size of the albedo texture in pixels."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:482
+msgid "out float **PREMUL_ALPHA_FACTOR**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:482
+msgid "Premultiplied alpha factor. Only effective if ``render_mode blend_premul_alpha;`` is used. This should be written to when using a *shaded* material with premultiplied alpha blending for interaction with lighting. This is not required for unshaded materials."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:486
+msgid "out float **METALLIC**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:486
+msgid "Metallic (range ``[0.0, 1.0]``)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:488
+msgid "out float **SPECULAR**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:488
+msgid "Specular (not physically accurate to change). Defaults to ``0.5``. ``0.0`` disables reflections."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:490
+msgid "Roughness (range ``[0.0, 1.0]``)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:492
+msgid "out float **RIM**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:492
+msgid "Rim (range ``[0.0, 1.0]``). If used, Godot calculates rim lighting. Rim size depends on ``ROUGHNESS``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:495
+msgid "out float **RIM_TINT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:495
+msgid "Rim Tint, range from ``0.0`` (white) to ``1.0`` (albedo). If used, Godot calculates rim lighting."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:497
+msgid "out float **CLEARCOAT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:497
+msgid "Small specular blob added on top of the existing one. If used, Godot calculates clearcoat."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:499
+msgid "out float **CLEARCOAT_ROUGHNESS**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:499
+msgid "The roughness of the clearcoat. If used, Godot calculates clearcoat."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:501
+msgid "out float **ANISOTROPY**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:501
+msgid "For distorting the specular blob according to tangent space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:503
+msgid "out vec2 **ANISOTROPY_FLOW**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:503
+msgid "Distortion direction, use with flowmaps."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:505
+msgid "out float **SSS_STRENGTH**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:505
+msgid "Strength of subsurface scattering. If used, subsurface scattering will be applied to the object."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:507
+msgid "out vec4 **SSS_TRANSMITTANCE_COLOR**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:507
+msgid "Color of subsurface scattering transmittance. If used, subsurface scattering transmittance will be applied to the object."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:510
+msgid "out float **SSS_TRANSMITTANCE_DEPTH**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:510
+msgid "Depth of subsurface scattering transmittance. Higher values allow the effect to reach deeper into the object."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:513
+msgid "out float **SSS_TRANSMITTANCE_BOOST**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:513
+msgid "Boosts the subsurface scattering transmittance if set above ``0.0``. This makes the effect show up even on directly lit surfaces"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:516
+msgid "inout vec3 **BACKLIGHT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:516
+msgid "Color of backlighting (works like direct light, but it's received even if the normal is slightly facing away from the light). If used, backlighting will be applied to the object. Can be used as a cheaper approximation of subsurface scattering."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:520
+msgid "out float **AO**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:520
+msgid "Strength of ambient occlusion. For use with pre-baked AO."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:522
+msgid "out float **AO_LIGHT_AFFECT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:522
+msgid "How much ambient occlusion affects direct light (range ``[0.0, 1.0]``, default ``0.0``)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:524
+msgid "out vec3 **EMISSION**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:524
+msgid "Emission color (can go over ``(1.0, 1.0, 1.0)`` for HDR)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:526
+msgid "out vec4 **FOG**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:526
+msgid "If written to on any branch, blends final pixel color with ``FOG.rgb`` based on ``FOG.a``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:528
+msgid "out vec4 **RADIANCE**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:528
+msgid "If written to on any branch, blends environment map radiance with ``RADIANCE.rgb`` based on ``RADIANCE.a``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:531
+msgid "out vec4 **IRRADIANCE**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:531
+msgid "If written to on any branch, blends environment map irradiance with ``IRRADIANCE.rgb`` based on ``IRRADIANCE.a``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:537
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:639
+msgid "Shaders going through the transparent pipeline when ``ALPHA`` is written to may exhibit transparency sorting issues. Read the :ref:`transparency sorting section in the 3D rendering limitations page <doc_3d_rendering_limitations_transparency_sorting>` for more information and ways to avoid issues."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:543
+msgid "Light built-ins"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:545
+msgid "Writing light processor functions is completely optional. You can skip the ``light()`` function by using the ``unshaded`` render mode. If no light function is written, Godot will use the material properties written to in the ``fragment()`` function to calculate the lighting for you (subject to the render mode)."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:549
+msgid "The ``light()`` function is called for every light in every pixel. It is called within a loop for each light type."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:551
+msgid "Below is an example of a custom ``light()`` function using a Lambertian lighting model:"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:566
+msgid "If you want the lights to add together, add the light contribution to ``DIFFUSE_LIGHT`` using ``+=``, rather than overwriting it."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:570
+msgid "The ``light()`` function won't be run if the ``vertex_lighting`` render mode is enabled, or if :ref:`Rendering > Quality > Shading > Force Vertex Shading<class_ProjectSettings_property_rendering/shading/overrides/force_vertex_shading>` is enabled in the Project Settings. (It's enabled by default on mobile platforms.)"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:595
+msgid "in vec3 **NORMAL**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:595
+msgid "Normal vector, in view space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:603
+msgid "View vector, in view space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:605
+msgid "in vec3 **LIGHT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:605
+msgid "Light vector, in view space."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:607
+msgid "in vec3 **LIGHT_COLOR**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:607
+msgid ":ref:`Light color<class_Light3D_property_light_color>` multiplied by :ref:`light energy<class_Light3D_property_light_energy>` multiplied by ``PI``. The ``PI`` multiplication is present because physically-based lighting models include a division by ``PI``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:612
+msgid "in float **SPECULAR_AMOUNT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:612
+msgid "For :ref:`class_OmniLight3D` and :ref:`class_SpotLight3D`, ``2.0`` multiplied by :ref:`light_specular<class_Light3D_property_light_specular>`. For :ref:`class_DirectionalLight3D`, ``1.0``."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:617
+msgid "in bool **LIGHT_IS_DIRECTIONAL**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:617
+msgid "``true`` if this pass is a :ref:`class_DirectionalLight3D`."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:619
+msgid "in float **ATTENUATION**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:619
+msgid "Attenuation based on distance or shadow."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:621
+msgid "in vec3 **ALBEDO**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:621
+msgid "Base albedo."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:623
+msgid "in vec3 **BACKLIGHT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:625
+msgid "in float **METALLIC**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:625
+msgid "Metallic."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:627
+msgid "in float **ROUGHNESS**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:627
+msgid "Roughness."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:629
+msgid "out vec3 **DIFFUSE_LIGHT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:629
+msgid "Diffuse light result."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:631
+msgid "out vec3 **SPECULAR_LIGHT**"
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:631
+msgid "Specular light result."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:633
+msgid "Alpha (range ``[0.0, 1.0]``). If written to on any branch, the material will go through the transparent pipeline."
+msgstr ""
+
+#: ../../tutorials/shaders/shader_reference/spatial_shader.rst:644
+msgid "Transparent materials also cannot cast shadows or appear in ``hint_screen_texture`` and ``hint_depth_texture`` uniforms. This in turn prevents those materials from appearing in screen-space reflections or refraction. :ref:`SDFGI <doc_using_sdfgi>` sharp reflections are not visible on transparent materials (only rough reflections are visible on transparent materials)."
+msgstr ""

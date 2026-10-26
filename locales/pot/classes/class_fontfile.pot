@@ -1,0 +1,1583 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_fontfile.rst:11
+msgid "FontFile"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:13
+msgid "**Inherits:** :ref:`Font<class_Font>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:15
+msgid "Holds font source data and prerendered glyph cache, imported from a dynamic or a bitmap font."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:22
+msgid "**FontFile** contains a set of glyphs to represent Unicode characters imported from a font file, as well as a cache of rasterized glyphs, and a set of fallback :ref:`Font<class_Font>`\\ s to use."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:24
+msgid "Use :ref:`FontVariation<class_FontVariation>` to access specific OpenType variation of the font, create simulated bold / slanted version, and draw lines of text."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:26
+msgid "For more complex text processing, use :ref:`FontVariation<class_FontVariation>` in conjunction with :ref:`TextLine<class_TextLine>` or :ref:`TextParagraph<class_TextParagraph>`."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:28
+msgid "Supported font formats:"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:30
+msgid "Dynamic font importer: TrueType (.ttf), TrueType collection (.ttc), OpenType (.otf), OpenType collection (.otc), WOFF (.woff), WOFF2 (.woff2), Type 1 (.pfb, .pfm)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:32
+msgid "Bitmap font importer: AngelCode BMFont (.fnt, .font), text and binary (version 3) format variants."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:34
+msgid "Monospace image font importer: All supported image formats."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:36
+msgid "\\ **Note:** A character is a symbol that represents an item (letter, digit etc.) in an abstract way."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:38
+msgid "\\ **Note:** A glyph is a bitmap or a shape used to draw one or more characters in a context-dependent manner. Glyph indices are bound to the specific font data source."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:40
+msgid "\\ **Note:** If none of the font data sources contain glyphs for a character used in a string, the character in question will be replaced with a box displaying its hexadecimal code."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:62
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:64
+msgid ":doc:`Runtime file loading and saving <../tutorials/io/runtime_file_loading_and_saving>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:69
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:75
+#: ../../classes/class_fontfile.rst:81
+#: ../../classes/class_fontfile.rst:95
+#: ../../classes/class_fontfile.rst:97
+#: ../../classes/class_fontfile.rst:101
+#: ../../classes/class_fontfile.rst:103
+#: ../../classes/class_fontfile.rst:109
+#: ../../classes/class_fontfile.rst:179
+#: ../../classes/class_fontfile.rst:183
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:75
+msgid ":ref:`allow_system_fallback<class_FontFile_property_allow_system_fallback>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:75
+#: ../../classes/class_fontfile.rst:81
+#: ../../classes/class_fontfile.rst:101
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:77
+msgid ":ref:`FontAntialiasing<enum_TextServer_FontAntialiasing>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:77
+msgid ":ref:`antialiasing<class_FontFile_property_antialiasing>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:77
+#: ../../classes/class_fontfile.rst:99
+#: ../../classes/class_fontfile.rst:117
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:79
+msgid ":ref:`PackedByteArray<class_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:79
+msgid ":ref:`data<class_FontFile_property_data>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:79
+msgid "``PackedByteArray()``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:81
+msgid ":ref:`disable_embedded_bitmaps<class_FontFile_property_disable_embedded_bitmaps>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:83
+#: ../../classes/class_fontfile.rst:89
+#: ../../classes/class_fontfile.rst:93
+#: ../../classes/class_fontfile.rst:105
+#: ../../classes/class_fontfile.rst:107
+#: ../../classes/class_fontfile.rst:141
+#: ../../classes/class_fontfile.rst:151
+#: ../../classes/class_fontfile.rst:157
+#: ../../classes/class_fontfile.rst:159
+#: ../../classes/class_fontfile.rst:163
+#: ../../classes/class_fontfile.rst:171
+#: ../../classes/class_fontfile.rst:189
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:83
+msgid ":ref:`fixed_size<class_FontFile_property_fixed_size>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:83
+#: ../../classes/class_fontfile.rst:85
+#: ../../classes/class_fontfile.rst:91
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:85
+msgid ":ref:`FixedSizeScaleMode<enum_TextServer_FixedSizeScaleMode>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:85
+msgid ":ref:`fixed_size_scale_mode<class_FontFile_property_fixed_size_scale_mode>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:87
+#: ../../classes/class_fontfile.rst:115
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:87
+msgid ":ref:`font_name<class_FontFile_property_font_name>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:87
+#: ../../classes/class_fontfile.rst:115
+msgid "``\"\"``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:89
+msgid ":ref:`font_stretch<class_FontFile_property_font_stretch>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:89
+msgid "``100``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:91
+msgid "|bitfield|\\[:ref:`FontStyle<enum_TextServer_FontStyle>`\\]"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:91
+msgid ":ref:`font_style<class_FontFile_property_font_style>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:93
+msgid ":ref:`font_weight<class_FontFile_property_font_weight>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:93
+msgid "``400``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:95
+msgid ":ref:`force_autohinter<class_FontFile_property_force_autohinter>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:95
+#: ../../classes/class_fontfile.rst:97
+#: ../../classes/class_fontfile.rst:103
+#: ../../classes/class_fontfile.rst:109
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:97
+msgid ":ref:`generate_mipmaps<class_FontFile_property_generate_mipmaps>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:99
+msgid ":ref:`Hinting<enum_TextServer_Hinting>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:99
+msgid ":ref:`hinting<class_FontFile_property_hinting>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:101
+msgid ":ref:`keep_rounding_remainders<class_FontFile_property_keep_rounding_remainders>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:103
+msgid ":ref:`modulate_color_glyphs<class_FontFile_property_modulate_color_glyphs>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:105
+msgid ":ref:`msdf_pixel_range<class_FontFile_property_msdf_pixel_range>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:105
+msgid "``16``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:107
+msgid ":ref:`msdf_size<class_FontFile_property_msdf_size>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:107
+msgid "``48``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:109
+msgid ":ref:`multichannel_signed_distance_field<class_FontFile_property_multichannel_signed_distance_field>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:111
+#: ../../classes/class_fontfile.rst:197
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:111
+msgid ":ref:`opentype_feature_overrides<class_FontFile_property_opentype_feature_overrides>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:111
+msgid "``{}``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:113
+#: ../../classes/class_fontfile.rst:139
+#: ../../classes/class_fontfile.rst:143
+#: ../../classes/class_fontfile.rst:145
+#: ../../classes/class_fontfile.rst:147
+#: ../../classes/class_fontfile.rst:149
+#: ../../classes/class_fontfile.rst:153
+#: ../../classes/class_fontfile.rst:155
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:113
+msgid ":ref:`oversampling<class_FontFile_property_oversampling>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:113
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:115
+msgid ":ref:`style_name<class_FontFile_property_style_name>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:117
+msgid ":ref:`SubpixelPositioning<enum_TextServer_SubpixelPositioning>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:117
+msgid ":ref:`subpixel_positioning<class_FontFile_property_subpixel_positioning>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:123
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:129
+#: ../../classes/class_fontfile.rst:131
+#: ../../classes/class_fontfile.rst:133
+#: ../../classes/class_fontfile.rst:135
+#: ../../classes/class_fontfile.rst:137
+#: ../../classes/class_fontfile.rst:203
+#: ../../classes/class_fontfile.rst:205
+#: ../../classes/class_fontfile.rst:207
+#: ../../classes/class_fontfile.rst:209
+#: ../../classes/class_fontfile.rst:211
+#: ../../classes/class_fontfile.rst:213
+#: ../../classes/class_fontfile.rst:215
+#: ../../classes/class_fontfile.rst:217
+#: ../../classes/class_fontfile.rst:219
+#: ../../classes/class_fontfile.rst:221
+#: ../../classes/class_fontfile.rst:223
+#: ../../classes/class_fontfile.rst:225
+#: ../../classes/class_fontfile.rst:227
+#: ../../classes/class_fontfile.rst:229
+#: ../../classes/class_fontfile.rst:231
+#: ../../classes/class_fontfile.rst:233
+#: ../../classes/class_fontfile.rst:235
+#: ../../classes/class_fontfile.rst:237
+#: ../../classes/class_fontfile.rst:239
+#: ../../classes/class_fontfile.rst:241
+#: ../../classes/class_fontfile.rst:243
+#: ../../classes/class_fontfile.rst:245
+#: ../../classes/class_fontfile.rst:247
+#: ../../classes/class_fontfile.rst:249
+#: ../../classes/class_fontfile.rst:251
+#: ../../classes/class_fontfile.rst:253
+#: ../../classes/class_fontfile.rst:255
+#: ../../classes/class_fontfile.rst:257
+#: ../../classes/class_fontfile.rst:259
+#: ../../classes/class_fontfile.rst:261
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:129
+msgid ":ref:`clear_cache<class_FontFile_method_clear_cache>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:131
+msgid ":ref:`clear_glyphs<class_FontFile_method_clear_glyphs>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:133
+msgid ":ref:`clear_kerning_map<class_FontFile_method_clear_kerning_map>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:135
+msgid ":ref:`clear_size_cache<class_FontFile_method_clear_size_cache>`\\ (\\ cache_index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:137
+msgid ":ref:`clear_textures<class_FontFile_method_clear_textures>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:139
+msgid ":ref:`get_cache_ascent<class_FontFile_method_get_cache_ascent>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:141
+msgid ":ref:`get_cache_count<class_FontFile_method_get_cache_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:143
+msgid ":ref:`get_cache_descent<class_FontFile_method_get_cache_descent>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:145
+msgid ":ref:`get_cache_scale<class_FontFile_method_get_cache_scale>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:147
+msgid ":ref:`get_cache_underline_position<class_FontFile_method_get_cache_underline_position>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:149
+msgid ":ref:`get_cache_underline_thickness<class_FontFile_method_get_cache_underline_thickness>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:151
+msgid ":ref:`get_char_from_glyph_index<class_FontFile_method_get_char_from_glyph_index>`\\ (\\ size\\: :ref:`int<class_int>`, glyph_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:153
+msgid ":ref:`get_embolden<class_FontFile_method_get_embolden>`\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:155
+msgid ":ref:`get_extra_baseline_offset<class_FontFile_method_get_extra_baseline_offset>`\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:157
+msgid ":ref:`get_extra_spacing<class_FontFile_method_get_extra_spacing>`\\ (\\ cache_index\\: :ref:`int<class_int>`, spacing\\: :ref:`SpacingType<enum_TextServer_SpacingType>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:159
+msgid ":ref:`get_face_index<class_FontFile_method_get_face_index>`\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:161
+#: ../../classes/class_fontfile.rst:167
+#: ../../classes/class_fontfile.rst:169
+#: ../../classes/class_fontfile.rst:175
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:161
+msgid ":ref:`get_glyph_advance<class_FontFile_method_get_glyph_advance>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, glyph\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:163
+msgid ":ref:`get_glyph_index<class_FontFile_method_get_glyph_index>`\\ (\\ size\\: :ref:`int<class_int>`, char\\: :ref:`int<class_int>`, variation_selector\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:165
+#: ../../classes/class_fontfile.rst:193
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:165
+msgid ":ref:`get_glyph_list<class_FontFile_method_get_glyph_list>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:167
+msgid ":ref:`get_glyph_offset<class_FontFile_method_get_glyph_offset>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:169
+msgid ":ref:`get_glyph_size<class_FontFile_method_get_glyph_size>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:171
+msgid ":ref:`get_glyph_texture_idx<class_FontFile_method_get_glyph_texture_idx>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:173
+msgid ":ref:`Rect2<class_Rect2>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:173
+msgid ":ref:`get_glyph_uv_rect<class_FontFile_method_get_glyph_uv_rect>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:175
+msgid ":ref:`get_kerning<class_FontFile_method_get_kerning>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, glyph_pair\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:177
+#: ../../classes/class_fontfile.rst:187
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\]"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:177
+msgid ":ref:`get_kerning_list<class_FontFile_method_get_kerning_list>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:179
+msgid ":ref:`get_language_support_override<class_FontFile_method_get_language_support_override>`\\ (\\ language\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:181
+#: ../../classes/class_fontfile.rst:185
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:181
+msgid ":ref:`get_language_support_overrides<class_FontFile_method_get_language_support_overrides>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:183
+msgid ":ref:`get_script_support_override<class_FontFile_method_get_script_support_override>`\\ (\\ script\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:185
+msgid ":ref:`get_script_support_overrides<class_FontFile_method_get_script_support_overrides>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:187
+msgid ":ref:`get_size_cache_list<class_FontFile_method_get_size_cache_list>`\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:189
+msgid ":ref:`get_texture_count<class_FontFile_method_get_texture_count>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:191
+msgid ":ref:`Image<class_Image>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:191
+msgid ":ref:`get_texture_image<class_FontFile_method_get_texture_image>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, texture_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:193
+msgid ":ref:`get_texture_offsets<class_FontFile_method_get_texture_offsets>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, texture_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:195
+msgid ":ref:`Transform2D<class_Transform2D>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:195
+msgid ":ref:`get_transform<class_FontFile_method_get_transform>`\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:197
+msgid ":ref:`get_variation_coordinates<class_FontFile_method_get_variation_coordinates>`\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:199
+#: ../../classes/class_fontfile.rst:201
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:199
+msgid ":ref:`load_bitmap_font<class_FontFile_method_load_bitmap_font>`\\ (\\ path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:201
+msgid ":ref:`load_dynamic_font<class_FontFile_method_load_dynamic_font>`\\ (\\ path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:203
+msgid ":ref:`remove_cache<class_FontFile_method_remove_cache>`\\ (\\ cache_index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:205
+msgid ":ref:`remove_glyph<class_FontFile_method_remove_glyph>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:207
+msgid ":ref:`remove_kerning<class_FontFile_method_remove_kerning>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, glyph_pair\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:209
+msgid ":ref:`remove_language_support_override<class_FontFile_method_remove_language_support_override>`\\ (\\ language\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:211
+msgid ":ref:`remove_script_support_override<class_FontFile_method_remove_script_support_override>`\\ (\\ script\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:213
+msgid ":ref:`remove_size_cache<class_FontFile_method_remove_size_cache>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:215
+msgid ":ref:`remove_texture<class_FontFile_method_remove_texture>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, texture_index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:217
+msgid ":ref:`render_glyph<class_FontFile_method_render_glyph>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:219
+msgid ":ref:`render_range<class_FontFile_method_render_range>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, start\\: :ref:`int<class_int>`, end\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:221
+msgid ":ref:`set_cache_ascent<class_FontFile_method_set_cache_ascent>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, ascent\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:223
+msgid ":ref:`set_cache_descent<class_FontFile_method_set_cache_descent>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, descent\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:225
+msgid ":ref:`set_cache_scale<class_FontFile_method_set_cache_scale>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, scale\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:227
+msgid ":ref:`set_cache_underline_position<class_FontFile_method_set_cache_underline_position>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, underline_position\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:229
+msgid ":ref:`set_cache_underline_thickness<class_FontFile_method_set_cache_underline_thickness>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, underline_thickness\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:231
+msgid ":ref:`set_embolden<class_FontFile_method_set_embolden>`\\ (\\ cache_index\\: :ref:`int<class_int>`, strength\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:233
+msgid ":ref:`set_extra_baseline_offset<class_FontFile_method_set_extra_baseline_offset>`\\ (\\ cache_index\\: :ref:`int<class_int>`, baseline_offset\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:235
+msgid ":ref:`set_extra_spacing<class_FontFile_method_set_extra_spacing>`\\ (\\ cache_index\\: :ref:`int<class_int>`, spacing\\: :ref:`SpacingType<enum_TextServer_SpacingType>`, value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:237
+msgid ":ref:`set_face_index<class_FontFile_method_set_face_index>`\\ (\\ cache_index\\: :ref:`int<class_int>`, face_index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:239
+msgid ":ref:`set_glyph_advance<class_FontFile_method_set_glyph_advance>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, glyph\\: :ref:`int<class_int>`, advance\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:241
+msgid ":ref:`set_glyph_offset<class_FontFile_method_set_glyph_offset>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`, offset\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:243
+msgid ":ref:`set_glyph_size<class_FontFile_method_set_glyph_size>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`, gl_size\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:245
+msgid ":ref:`set_glyph_texture_idx<class_FontFile_method_set_glyph_texture_idx>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`, texture_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:247
+msgid ":ref:`set_glyph_uv_rect<class_FontFile_method_set_glyph_uv_rect>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`, uv_rect\\: :ref:`Rect2<class_Rect2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:249
+msgid ":ref:`set_kerning<class_FontFile_method_set_kerning>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, glyph_pair\\: :ref:`Vector2i<class_Vector2i>`, kerning\\: :ref:`Vector2<class_Vector2>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:251
+msgid ":ref:`set_language_support_override<class_FontFile_method_set_language_support_override>`\\ (\\ language\\: :ref:`String<class_String>`, supported\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:253
+msgid ":ref:`set_script_support_override<class_FontFile_method_set_script_support_override>`\\ (\\ script\\: :ref:`String<class_String>`, supported\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:255
+msgid ":ref:`set_texture_image<class_FontFile_method_set_texture_image>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, texture_index\\: :ref:`int<class_int>`, image\\: :ref:`Image<class_Image>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:257
+msgid ":ref:`set_texture_offsets<class_FontFile_method_set_texture_offsets>`\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, texture_index\\: :ref:`int<class_int>`, offset\\: :ref:`PackedInt32Array<class_PackedInt32Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:259
+msgid ":ref:`set_transform<class_FontFile_method_set_transform>`\\ (\\ cache_index\\: :ref:`int<class_int>`, transform\\: :ref:`Transform2D<class_Transform2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:261
+msgid ":ref:`set_variation_coordinates<class_FontFile_method_set_variation_coordinates>`\\ (\\ cache_index\\: :ref:`int<class_int>`, variation_coordinates\\: :ref:`Dictionary<class_Dictionary>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:271
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:277
+msgid ":ref:`bool<class_bool>` **allow_system_fallback** = ``true`` :ref:`🔗<class_FontFile_property_allow_system_fallback>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:281
+msgid "|void| **set_allow_system_fallback**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:282
+msgid ":ref:`bool<class_bool>` **is_allow_system_fallback**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:284
+msgid "If set to ``true``, system fonts can be automatically used as fallbacks."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:294
+msgid ":ref:`FontAntialiasing<enum_TextServer_FontAntialiasing>` **antialiasing** = ``1`` :ref:`🔗<class_FontFile_property_antialiasing>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:298
+msgid "|void| **set_antialiasing**\\ (\\ value\\: :ref:`FontAntialiasing<enum_TextServer_FontAntialiasing>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:299
+msgid ":ref:`FontAntialiasing<enum_TextServer_FontAntialiasing>` **get_antialiasing**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:301
+msgid "Font anti-aliasing mode."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:311
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **data** = ``PackedByteArray()`` :ref:`🔗<class_FontFile_property_data>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:315
+msgid "|void| **set_data**\\ (\\ value\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:316
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **get_data**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:318
+msgid "Contents of the dynamic font source file."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:320
+msgid "**Note:** The returned array is *copied* and any changes to it will not update the original property value. See :ref:`PackedByteArray<class_PackedByteArray>` for more details."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:330
+msgid ":ref:`bool<class_bool>` **disable_embedded_bitmaps** = ``true`` :ref:`🔗<class_FontFile_property_disable_embedded_bitmaps>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:334
+msgid "|void| **set_disable_embedded_bitmaps**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:335
+msgid ":ref:`bool<class_bool>` **get_disable_embedded_bitmaps**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:337
+msgid "If set to ``true``, embedded font bitmap loading is disabled (bitmap-only and color fonts ignore this property)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:347
+msgid ":ref:`int<class_int>` **fixed_size** = ``0`` :ref:`🔗<class_FontFile_property_fixed_size>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:351
+msgid "|void| **set_fixed_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:352
+msgid ":ref:`int<class_int>` **get_fixed_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:354
+msgid "Font size, used only for the bitmap fonts."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:364
+msgid ":ref:`FixedSizeScaleMode<enum_TextServer_FixedSizeScaleMode>` **fixed_size_scale_mode** = ``0`` :ref:`🔗<class_FontFile_property_fixed_size_scale_mode>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:368
+msgid "|void| **set_fixed_size_scale_mode**\\ (\\ value\\: :ref:`FixedSizeScaleMode<enum_TextServer_FixedSizeScaleMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:369
+msgid ":ref:`FixedSizeScaleMode<enum_TextServer_FixedSizeScaleMode>` **get_fixed_size_scale_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:371
+msgid "Scaling mode, used only for the bitmap fonts with :ref:`fixed_size<class_FontFile_property_fixed_size>` greater than zero."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:381
+msgid ":ref:`String<class_String>` **font_name** = ``\"\"`` :ref:`🔗<class_FontFile_property_font_name>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:385
+msgid "|void| **set_font_name**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:386
+msgid ":ref:`String<class_String>` **get_font_name**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:388
+msgid "Font family name."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:398
+msgid ":ref:`int<class_int>` **font_stretch** = ``100`` :ref:`🔗<class_FontFile_property_font_stretch>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:402
+msgid "|void| **set_font_stretch**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:403
+msgid ":ref:`int<class_int>` **get_font_stretch**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:405
+msgid "Font stretch amount, compared to a normal width. A percentage value between ``50%`` and ``200%``."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:415
+msgid "|bitfield|\\[:ref:`FontStyle<enum_TextServer_FontStyle>`\\] **font_style** = ``0`` :ref:`🔗<class_FontFile_property_font_style>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:419
+msgid "|void| **set_font_style**\\ (\\ value\\: |bitfield|\\[:ref:`FontStyle<enum_TextServer_FontStyle>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:420
+msgid "|bitfield|\\[:ref:`FontStyle<enum_TextServer_FontStyle>`\\] **get_font_style**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:422
+msgid "Font style flags."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:432
+msgid ":ref:`int<class_int>` **font_weight** = ``400`` :ref:`🔗<class_FontFile_property_font_weight>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:436
+msgid "|void| **set_font_weight**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:437
+msgid ":ref:`int<class_int>` **get_font_weight**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:439
+msgid "Weight (boldness) of the font. A value in the ``100...999`` range, normal font weight is ``400``, bold font weight is ``700``."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:449
+msgid ":ref:`bool<class_bool>` **force_autohinter** = ``false`` :ref:`🔗<class_FontFile_property_force_autohinter>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:453
+msgid "|void| **set_force_autohinter**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:454
+msgid ":ref:`bool<class_bool>` **is_force_autohinter**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:456
+msgid "If set to ``true``, auto-hinting is supported and preferred over font built-in hinting. Used by dynamic fonts only (MSDF fonts don't support hinting)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:466
+msgid ":ref:`bool<class_bool>` **generate_mipmaps** = ``false`` :ref:`🔗<class_FontFile_property_generate_mipmaps>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:470
+msgid "|void| **set_generate_mipmaps**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:471
+msgid ":ref:`bool<class_bool>` **get_generate_mipmaps**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:473
+msgid "If set to ``true``, generate mipmaps for the font textures."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:483
+msgid ":ref:`Hinting<enum_TextServer_Hinting>` **hinting** = ``1`` :ref:`🔗<class_FontFile_property_hinting>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:487
+msgid "|void| **set_hinting**\\ (\\ value\\: :ref:`Hinting<enum_TextServer_Hinting>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:488
+msgid ":ref:`Hinting<enum_TextServer_Hinting>` **get_hinting**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:490
+msgid "Font hinting mode. Used by dynamic fonts only."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:500
+msgid ":ref:`bool<class_bool>` **keep_rounding_remainders** = ``true`` :ref:`🔗<class_FontFile_property_keep_rounding_remainders>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:504
+msgid "|void| **set_keep_rounding_remainders**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:505
+msgid ":ref:`bool<class_bool>` **get_keep_rounding_remainders**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:507
+msgid "If set to ``true``, when aligning glyphs to the pixel boundaries rounding remainders are accumulated to ensure more uniform glyph distribution. This setting has no effect if subpixel positioning is enabled."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:517
+msgid ":ref:`bool<class_bool>` **modulate_color_glyphs** = ``false`` :ref:`🔗<class_FontFile_property_modulate_color_glyphs>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:521
+msgid "|void| **set_modulate_color_glyphs**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:522
+msgid ":ref:`bool<class_bool>` **is_modulate_color_glyphs**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:524
+msgid "If set to ``true``, color modulation is applied when drawing colored glyphs, otherwise it's applied to the monochrome glyphs only."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:534
+msgid ":ref:`int<class_int>` **msdf_pixel_range** = ``16`` :ref:`🔗<class_FontFile_property_msdf_pixel_range>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:538
+msgid "|void| **set_msdf_pixel_range**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:539
+msgid ":ref:`int<class_int>` **get_msdf_pixel_range**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:541
+msgid "The width of the range around the shape between the minimum and maximum representable signed distance. If using font outlines, :ref:`msdf_pixel_range<class_FontFile_property_msdf_pixel_range>` must be set to at least *twice* the size of the largest font outline. The default :ref:`msdf_pixel_range<class_FontFile_property_msdf_pixel_range>` value of ``16`` allows outline sizes up to ``8`` to look correct."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:551
+msgid ":ref:`int<class_int>` **msdf_size** = ``48`` :ref:`🔗<class_FontFile_property_msdf_size>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:555
+msgid "|void| **set_msdf_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:556
+msgid ":ref:`int<class_int>` **get_msdf_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:558
+msgid "Source font size used to generate MSDF textures. Higher values allow for more precision, but are slower to render and require more memory. Only increase this value if you notice a visible lack of precision in glyph rendering."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:568
+msgid ":ref:`bool<class_bool>` **multichannel_signed_distance_field** = ``false`` :ref:`🔗<class_FontFile_property_multichannel_signed_distance_field>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:572
+msgid "|void| **set_multichannel_signed_distance_field**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:573
+msgid ":ref:`bool<class_bool>` **is_multichannel_signed_distance_field**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:575
+msgid "If set to ``true``, glyphs of all sizes are rendered using single multichannel signed distance field (MSDF) generated from the dynamic font vector data. Since this approach does not rely on rasterizing the font every time its size changes, this allows for resizing the font in real-time without any performance penalty. Text will also not look grainy for :ref:`Control<class_Control>`\\ s that are scaled down (or for :ref:`Label3D<class_Label3D>`\\ s viewed from a long distance). As a downside, font hinting is not available with MSDF. The lack of font hinting may result in less crisp and less readable fonts at small sizes."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:577
+msgid "\\ **Note:** If using font outlines, :ref:`msdf_pixel_range<class_FontFile_property_msdf_pixel_range>` must be set to at least *twice* the size of the largest font outline."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:579
+msgid "\\ **Note:** MSDF font rendering does not render glyphs with overlapping shapes correctly. Overlapping shapes are not valid per the OpenType standard, but are still commonly found in many font files, especially those converted by Google Fonts. To avoid issues with overlapping glyphs, consider downloading the font file directly from the type foundry instead of relying on Google Fonts."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:589
+msgid ":ref:`Dictionary<class_Dictionary>` **opentype_feature_overrides** = ``{}`` :ref:`🔗<class_FontFile_property_opentype_feature_overrides>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:593
+msgid "|void| **set_opentype_feature_overrides**\\ (\\ value\\: :ref:`Dictionary<class_Dictionary>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:594
+msgid ":ref:`Dictionary<class_Dictionary>` **get_opentype_feature_overrides**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:596
+msgid "Font OpenType feature set override."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:606
+msgid ":ref:`float<class_float>` **oversampling** = ``0.0`` :ref:`🔗<class_FontFile_property_oversampling>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:610
+msgid "|void| **set_oversampling**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:611
+msgid ":ref:`float<class_float>` **get_oversampling**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:613
+msgid "If set to a positive value, overrides the oversampling factor of the viewport this font is used in. See :ref:`Viewport.oversampling<class_Viewport_property_oversampling>`. This value doesn't override the ``oversampling`` parameter of ``draw_*`` methods."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:623
+msgid ":ref:`String<class_String>` **style_name** = ``\"\"`` :ref:`🔗<class_FontFile_property_style_name>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:627
+msgid "|void| **set_font_style_name**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:628
+msgid ":ref:`String<class_String>` **get_font_style_name**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:630
+msgid "Font style name."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:640
+msgid ":ref:`SubpixelPositioning<enum_TextServer_SubpixelPositioning>` **subpixel_positioning** = ``1`` :ref:`🔗<class_FontFile_property_subpixel_positioning>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:644
+msgid "|void| **set_subpixel_positioning**\\ (\\ value\\: :ref:`SubpixelPositioning<enum_TextServer_SubpixelPositioning>`\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:645
+msgid ":ref:`SubpixelPositioning<enum_TextServer_SubpixelPositioning>` **get_subpixel_positioning**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:647
+msgid "Font glyph subpixel positioning mode. Subpixel positioning provides shaper text and better kerning for smaller font sizes, at the cost of higher memory usage and lower font rasterization speed. Use :ref:`TextServer.SUBPIXEL_POSITIONING_AUTO<class_TextServer_constant_SUBPIXEL_POSITIONING_AUTO>` to automatically enable it based on the font size."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:656
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:662
+msgid "|void| **clear_cache**\\ (\\ ) :ref:`🔗<class_FontFile_method_clear_cache>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:664
+msgid "Removes all font cache entries."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:674
+msgid "|void| **clear_glyphs**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`\\ ) :ref:`🔗<class_FontFile_method_clear_glyphs>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:676
+msgid "Removes all rendered glyph information from the cache entry."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:678
+#: ../../classes/class_fontfile.rst:1132
+msgid "\\ **Note:** This function will not remove textures associated with the glyphs, use :ref:`remove_texture()<class_FontFile_method_remove_texture>` to remove them manually."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:688
+msgid "|void| **clear_kerning_map**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FontFile_method_clear_kerning_map>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:690
+msgid "Removes all kerning overrides."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:700
+msgid "|void| **clear_size_cache**\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FontFile_method_clear_size_cache>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:702
+msgid "Removes all font sizes from the cache entry."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:712
+msgid "|void| **clear_textures**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`\\ ) :ref:`🔗<class_FontFile_method_clear_textures>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:714
+msgid "Removes all textures from font cache entry."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:716
+msgid "\\ **Note:** This function will not remove glyphs associated with the texture, use :ref:`remove_glyph()<class_FontFile_method_remove_glyph>` to remove them manually."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:726
+msgid ":ref:`float<class_float>` **get_cache_ascent**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_cache_ascent>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:728
+msgid "Returns the font ascent (number of pixels above the baseline)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:738
+msgid ":ref:`int<class_int>` **get_cache_count**\\ (\\ ) |const| :ref:`🔗<class_FontFile_method_get_cache_count>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:740
+msgid "Returns number of the font cache entries."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:750
+msgid ":ref:`float<class_float>` **get_cache_descent**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_cache_descent>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:752
+msgid "Returns the font descent (number of pixels below the baseline)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:762
+msgid ":ref:`float<class_float>` **get_cache_scale**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_cache_scale>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:764
+msgid "Returns scaling factor of the color bitmap font."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:774
+msgid ":ref:`float<class_float>` **get_cache_underline_position**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_cache_underline_position>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:776
+msgid "Returns pixel offset of the underline below the baseline."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:786
+msgid ":ref:`float<class_float>` **get_cache_underline_thickness**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_cache_underline_thickness>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:788
+msgid "Returns thickness of the underline in pixels."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:798
+msgid ":ref:`int<class_int>` **get_char_from_glyph_index**\\ (\\ size\\: :ref:`int<class_int>`, glyph_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_char_from_glyph_index>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:800
+msgid "Returns character code associated with ``glyph_index``, or ``0`` if ``glyph_index`` is invalid. See :ref:`get_glyph_index()<class_FontFile_method_get_glyph_index>`."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:810
+msgid ":ref:`float<class_float>` **get_embolden**\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_embolden>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:812
+msgid "Returns embolden strength, if is not equal to zero, emboldens the font outlines. Negative values reduce the outline thickness."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:822
+msgid ":ref:`float<class_float>` **get_extra_baseline_offset**\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_extra_baseline_offset>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:824
+msgid "Returns extra baseline offset (as a fraction of font height)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:834
+msgid ":ref:`int<class_int>` **get_extra_spacing**\\ (\\ cache_index\\: :ref:`int<class_int>`, spacing\\: :ref:`SpacingType<enum_TextServer_SpacingType>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_extra_spacing>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:836
+msgid "Returns spacing for ``spacing`` in pixels (not relative to the font size)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:846
+msgid ":ref:`int<class_int>` **get_face_index**\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_face_index>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:848
+msgid "Returns an active face index in the TrueType / OpenType collection."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:858
+msgid ":ref:`Vector2<class_Vector2>` **get_glyph_advance**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, glyph\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_glyph_advance>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:860
+msgid "Returns glyph advance (offset of the next glyph)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:862
+#: ../../classes/class_fontfile.rst:1340
+msgid "\\ **Note:** Advance for glyphs outlines is the same as the base glyph advance and is not saved."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:872
+msgid ":ref:`int<class_int>` **get_glyph_index**\\ (\\ size\\: :ref:`int<class_int>`, char\\: :ref:`int<class_int>`, variation_selector\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_glyph_index>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:874
+msgid "Returns the glyph index of a ``char``, optionally modified by the ``variation_selector``."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:884
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>` **get_glyph_list**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_glyph_list>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:886
+msgid "Returns list of rendered glyphs in the cache entry."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:896
+msgid ":ref:`Vector2<class_Vector2>` **get_glyph_offset**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_glyph_offset>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:898
+msgid "Returns glyph offset from the baseline."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:908
+msgid ":ref:`Vector2<class_Vector2>` **get_glyph_size**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_glyph_size>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:910
+msgid "Returns glyph size."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:920
+msgid ":ref:`int<class_int>` **get_glyph_texture_idx**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_glyph_texture_idx>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:922
+msgid "Returns index of the cache texture containing the glyph."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:932
+msgid ":ref:`Rect2<class_Rect2>` **get_glyph_uv_rect**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_glyph_uv_rect>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:934
+msgid "Returns rectangle in the cache texture containing the glyph."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:944
+msgid ":ref:`Vector2<class_Vector2>` **get_kerning**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, glyph_pair\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_kerning>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:946
+msgid "Returns kerning for the pair of glyphs."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:956
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\] **get_kerning_list**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_kerning_list>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:958
+msgid "Returns list of the kerning overrides."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:968
+msgid ":ref:`bool<class_bool>` **get_language_support_override**\\ (\\ language\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_language_support_override>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:970
+msgid "Returns ``true`` if support override is enabled for the ``language``."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:980
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_language_support_overrides**\\ (\\ ) |const| :ref:`🔗<class_FontFile_method_get_language_support_overrides>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:982
+msgid "Returns list of language support overrides."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:992
+msgid ":ref:`bool<class_bool>` **get_script_support_override**\\ (\\ script\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_script_support_override>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:994
+msgid "Returns ``true`` if support override is enabled for the ``script``."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1004
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_script_support_overrides**\\ (\\ ) |const| :ref:`🔗<class_FontFile_method_get_script_support_overrides>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1006
+msgid "Returns list of script support overrides."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1016
+msgid ":ref:`Array<class_Array>`\\[:ref:`Vector2i<class_Vector2i>`\\] **get_size_cache_list**\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_size_cache_list>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1018
+msgid "Returns list of the font sizes in the cache. Each size is :ref:`Vector2i<class_Vector2i>` with font size and outline size."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1028
+msgid ":ref:`int<class_int>` **get_texture_count**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_texture_count>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1030
+msgid "Returns number of textures used by font cache entry."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1040
+msgid ":ref:`Image<class_Image>` **get_texture_image**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, texture_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_texture_image>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1042
+msgid "Returns a copy of the font cache texture image."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1052
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>` **get_texture_offsets**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, texture_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_texture_offsets>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1054
+msgid "Returns a copy of the array containing glyph packing data."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1064
+msgid ":ref:`Transform2D<class_Transform2D>` **get_transform**\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_transform>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1066
+msgid "Returns 2D transform, applied to the font outlines, can be used for slanting, flipping and rotating glyphs."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1076
+msgid ":ref:`Dictionary<class_Dictionary>` **get_variation_coordinates**\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_FontFile_method_get_variation_coordinates>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1078
+msgid "Returns variation coordinates for the specified font cache entry. See :ref:`Font.get_supported_variation_list()<class_Font_method_get_supported_variation_list>` for more info."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1088
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **load_bitmap_font**\\ (\\ path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_FontFile_method_load_bitmap_font>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1090
+msgid "Loads an AngelCode BMFont (.fnt, .font) bitmap font from file ``path``."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1092
+#: ../../classes/class_fontfile.rst:1106
+msgid "\\ **Warning:** This method should only be used in the editor or in cases when you need to load external fonts at run-time, such as fonts located at the ``user://`` directory."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1102
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **load_dynamic_font**\\ (\\ path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_FontFile_method_load_dynamic_font>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1104
+msgid "Loads a TrueType (.ttf), OpenType (.otf), WOFF (.woff), WOFF2 (.woff2) or Type 1 (.pfb, .pfm) dynamic font from file ``path``."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1116
+msgid "|void| **remove_cache**\\ (\\ cache_index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FontFile_method_remove_cache>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1118
+msgid "Removes specified font cache entry."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1128
+msgid "|void| **remove_glyph**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FontFile_method_remove_glyph>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1130
+msgid "Removes specified rendered glyph information from the cache entry."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1142
+msgid "|void| **remove_kerning**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, glyph_pair\\: :ref:`Vector2i<class_Vector2i>`\\ ) :ref:`🔗<class_FontFile_method_remove_kerning>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1144
+msgid "Removes kerning override for the pair of glyphs."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1154
+msgid "|void| **remove_language_support_override**\\ (\\ language\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_FontFile_method_remove_language_support_override>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1156
+msgid "Remove language support override."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1166
+msgid "|void| **remove_script_support_override**\\ (\\ script\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_FontFile_method_remove_script_support_override>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1168
+msgid "Removes script support override."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1178
+msgid "|void| **remove_size_cache**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`\\ ) :ref:`🔗<class_FontFile_method_remove_size_cache>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1180
+msgid "Removes specified font size from the cache entry."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1190
+msgid "|void| **remove_texture**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, texture_index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FontFile_method_remove_texture>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1192
+msgid "Removes specified texture from the cache entry."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1194
+msgid "\\ **Note:** This function will not remove glyphs associated with the texture. Remove them manually using :ref:`remove_glyph()<class_FontFile_method_remove_glyph>`."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1204
+msgid "|void| **render_glyph**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FontFile_method_render_glyph>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1206
+msgid "Renders specified glyph to the font cache texture."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1216
+msgid "|void| **render_range**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, start\\: :ref:`int<class_int>`, end\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FontFile_method_render_range>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1218
+msgid "Renders the range of characters to the font cache texture."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1228
+msgid "|void| **set_cache_ascent**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, ascent\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_FontFile_method_set_cache_ascent>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1230
+msgid "Sets the font ascent (number of pixels above the baseline)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1240
+msgid "|void| **set_cache_descent**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, descent\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_FontFile_method_set_cache_descent>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1242
+msgid "Sets the font descent (number of pixels below the baseline)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1252
+msgid "|void| **set_cache_scale**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, scale\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_FontFile_method_set_cache_scale>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1254
+msgid "Sets scaling factor of the color bitmap font."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1264
+msgid "|void| **set_cache_underline_position**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, underline_position\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_FontFile_method_set_cache_underline_position>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1266
+msgid "Sets pixel offset of the underline below the baseline."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1276
+msgid "|void| **set_cache_underline_thickness**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, underline_thickness\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_FontFile_method_set_cache_underline_thickness>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1278
+msgid "Sets thickness of the underline in pixels."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1288
+msgid "|void| **set_embolden**\\ (\\ cache_index\\: :ref:`int<class_int>`, strength\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_FontFile_method_set_embolden>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1290
+msgid "Sets embolden strength, if is not equal to zero, emboldens the font outlines. Negative values reduce the outline thickness."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1300
+msgid "|void| **set_extra_baseline_offset**\\ (\\ cache_index\\: :ref:`int<class_int>`, baseline_offset\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_FontFile_method_set_extra_baseline_offset>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1302
+msgid "Sets extra baseline offset (as a fraction of font height)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1312
+msgid "|void| **set_extra_spacing**\\ (\\ cache_index\\: :ref:`int<class_int>`, spacing\\: :ref:`SpacingType<enum_TextServer_SpacingType>`, value\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FontFile_method_set_extra_spacing>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1314
+msgid "Sets the spacing for ``spacing`` to ``value`` in pixels (not relative to the font size)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1324
+msgid "|void| **set_face_index**\\ (\\ cache_index\\: :ref:`int<class_int>`, face_index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FontFile_method_set_face_index>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1326
+msgid "Sets an active face index in the TrueType / OpenType collection."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1336
+msgid "|void| **set_glyph_advance**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, glyph\\: :ref:`int<class_int>`, advance\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_FontFile_method_set_glyph_advance>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1338
+msgid "Sets glyph advance (offset of the next glyph)."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1350
+msgid "|void| **set_glyph_offset**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`, offset\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_FontFile_method_set_glyph_offset>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1352
+msgid "Sets glyph offset from the baseline."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1362
+msgid "|void| **set_glyph_size**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`, gl_size\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_FontFile_method_set_glyph_size>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1364
+msgid "Sets glyph size."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1374
+msgid "|void| **set_glyph_texture_idx**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`, texture_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_FontFile_method_set_glyph_texture_idx>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1376
+msgid "Sets index of the cache texture containing the glyph."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1386
+msgid "|void| **set_glyph_uv_rect**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, glyph\\: :ref:`int<class_int>`, uv_rect\\: :ref:`Rect2<class_Rect2>`\\ ) :ref:`🔗<class_FontFile_method_set_glyph_uv_rect>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1388
+msgid "Sets rectangle in the cache texture containing the glyph."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1398
+msgid "|void| **set_kerning**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`int<class_int>`, glyph_pair\\: :ref:`Vector2i<class_Vector2i>`, kerning\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_FontFile_method_set_kerning>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1400
+msgid "Sets kerning for the pair of glyphs."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1410
+msgid "|void| **set_language_support_override**\\ (\\ language\\: :ref:`String<class_String>`, supported\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_FontFile_method_set_language_support_override>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1412
+msgid "Adds override for :ref:`Font.is_language_supported()<class_Font_method_is_language_supported>`."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1422
+msgid "|void| **set_script_support_override**\\ (\\ script\\: :ref:`String<class_String>`, supported\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_FontFile_method_set_script_support_override>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1424
+msgid "Adds override for :ref:`Font.is_script_supported()<class_Font_method_is_script_supported>`."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1434
+msgid "|void| **set_texture_image**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, texture_index\\: :ref:`int<class_int>`, image\\: :ref:`Image<class_Image>`\\ ) :ref:`🔗<class_FontFile_method_set_texture_image>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1436
+msgid "Sets font cache texture image."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1446
+msgid "|void| **set_texture_offsets**\\ (\\ cache_index\\: :ref:`int<class_int>`, size\\: :ref:`Vector2i<class_Vector2i>`, texture_index\\: :ref:`int<class_int>`, offset\\: :ref:`PackedInt32Array<class_PackedInt32Array>`\\ ) :ref:`🔗<class_FontFile_method_set_texture_offsets>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1448
+msgid "Sets array containing glyph packing data."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1458
+msgid "|void| **set_transform**\\ (\\ cache_index\\: :ref:`int<class_int>`, transform\\: :ref:`Transform2D<class_Transform2D>`\\ ) :ref:`🔗<class_FontFile_method_set_transform>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1460
+msgid "Sets 2D transform, applied to the font outlines, can be used for slanting, flipping, and rotating glyphs."
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1470
+msgid "|void| **set_variation_coordinates**\\ (\\ cache_index\\: :ref:`int<class_int>`, variation_coordinates\\: :ref:`Dictionary<class_Dictionary>`\\ ) :ref:`🔗<class_FontFile_method_set_variation_coordinates>`"
+msgstr ""
+
+#: ../../classes/class_fontfile.rst:1472
+msgid "Sets variation coordinates for the specified font cache entry. See :ref:`Font.get_supported_variation_list()<class_Font_method_get_supported_variation_list>` for more info."
+msgstr ""

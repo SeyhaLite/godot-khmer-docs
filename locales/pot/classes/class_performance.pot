@@ -1,0 +1,726 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_performance.rst:11
+msgid "Performance"
+msgstr ""
+
+#: ../../classes/class_performance.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:15
+msgid "Exposes performance-related data."
+msgstr ""
+
+#: ../../classes/class_performance.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_performance.rst:22
+msgid "This class provides access to a number of different monitors related to performance, such as memory usage, draw calls, and FPS. These are the same as the values displayed in the **Monitor** tab in the editor's **Debugger** panel. By using the :ref:`get_monitor()<class_Performance_method_get_monitor>` method of this class, you can access this data from your code."
+msgstr ""
+
+#: ../../classes/class_performance.rst:24
+msgid "You can add custom monitors using the :ref:`add_custom_monitor()<class_Performance_method_add_custom_monitor>` method. Custom monitors are available in **Monitor** tab in the editor's **Debugger** panel together with built-in monitors."
+msgstr ""
+
+#: ../../classes/class_performance.rst:26
+msgid "\\ **Note:** Some of the built-in monitors are only available in debug mode and will always return ``0`` when used in a project exported in release mode."
+msgstr ""
+
+#: ../../classes/class_performance.rst:28
+msgid "\\ **Note:** Some of the built-in monitors are not updated in real-time for performance reasons, so there may be a delay of up to 1 second between changes."
+msgstr ""
+
+#: ../../classes/class_performance.rst:30
+msgid "\\ **Note:** Custom monitors do not support negative values. Negative values are clamped to 0."
+msgstr ""
+
+#: ../../classes/class_performance.rst:35
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_performance.rst:41
+#: ../../classes/class_performance.rst:55
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_performance.rst:41
+msgid ":ref:`add_custom_monitor<class_Performance_method_add_custom_monitor>`\\ (\\ id\\: :ref:`StringName<class_StringName>`, callable\\: :ref:`Callable<class_Callable>`, arguments\\: :ref:`Array<class_Array>` = [], type\\: :ref:`MonitorType<enum_Performance_MonitorType>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_performance.rst:43
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:43
+msgid ":ref:`get_custom_monitor<class_Performance_method_get_custom_monitor>`\\ (\\ id\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_performance.rst:45
+msgid ":ref:`Array<class_Array>`\\[:ref:`StringName<class_StringName>`\\]"
+msgstr ""
+
+#: ../../classes/class_performance.rst:45
+msgid ":ref:`get_custom_monitor_names<class_Performance_method_get_custom_monitor_names>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_performance.rst:47
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:47
+msgid ":ref:`get_custom_monitor_types<class_Performance_method_get_custom_monitor_types>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_performance.rst:49
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:49
+msgid ":ref:`get_monitor<class_Performance_method_get_monitor>`\\ (\\ monitor\\: :ref:`Monitor<enum_Performance_Monitor>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_performance.rst:51
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:51
+msgid ":ref:`get_monitor_modification_time<class_Performance_method_get_monitor_modification_time>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_performance.rst:53
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:53
+msgid ":ref:`has_custom_monitor<class_Performance_method_has_custom_monitor>`\\ (\\ id\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_performance.rst:55
+msgid ":ref:`remove_custom_monitor<class_Performance_method_remove_custom_monitor>`\\ (\\ id\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_performance.rst:65
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_performance.rst:71
+msgid "enum **Monitor**: :ref:`🔗<enum_Performance_Monitor>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:77
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **TIME_FPS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:79
+msgid "The number of frames rendered in the last second. This metric is only updated once per second, even if queried more often. *Higher is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:85
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **TIME_PROCESS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:87
+msgid "Time it took to complete one frame, in seconds. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:93
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **TIME_PHYSICS_PROCESS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:95
+msgid "Time it took to complete one physics frame, in seconds. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:101
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **TIME_NAVIGATION_PROCESS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:103
+msgid "Time it took to complete one navigation step, in seconds. This includes navigation map updates as well as agent avoidance calculations. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:109
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **MEMORY_STATIC** = ``4``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:111
+msgid "Static memory currently used, in bytes. Not available in release builds. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:117
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **MEMORY_STATIC_MAX** = ``5``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:119
+msgid "Available static memory. Not available in release builds. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:125
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **MEMORY_MESSAGE_BUFFER_MAX** = ``6``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:127
+msgid "Largest amount of memory the message queue buffer has used, in bytes. The message queue is used for deferred functions calls and notifications. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:133
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **OBJECT_COUNT** = ``7``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:135
+msgid "Number of objects currently instantiated (including nodes). *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:141
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **OBJECT_RESOURCE_COUNT** = ``8``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:143
+msgid "Number of resources currently used. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:149
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **OBJECT_NODE_COUNT** = ``9``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:151
+msgid "Number of nodes currently instantiated in the scene tree. This also includes the root node. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:157
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **OBJECT_ORPHAN_NODE_COUNT** = ``10``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:159
+msgid "Number of orphan nodes, i.e. nodes which are not parented to a node of the scene tree. *Lower is better.*\\"
+msgstr ""
+
+#: ../../classes/class_performance.rst:161
+msgid "\\ **Note:** This is only available in debug mode and will always return ``0`` when used in a project exported in release mode."
+msgstr ""
+
+#: ../../classes/class_performance.rst:167
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **RENDER_TOTAL_OBJECTS_IN_FRAME** = ``11``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:169
+msgid "The total number of objects in the last rendered frame. This metric doesn't include culled objects (either via hiding nodes, frustum culling or occlusion culling). *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:175
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **RENDER_TOTAL_PRIMITIVES_IN_FRAME** = ``12``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:177
+msgid "The total number of vertices or indices rendered in the last rendered frame. This metric doesn't include primitives from culled objects (either via hiding nodes, frustum culling or occlusion culling). Due to the depth prepass and shadow passes, the number of primitives is always higher than the actual number of vertices in the scene (typically double or triple the original vertex count). *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:183
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **RENDER_TOTAL_DRAW_CALLS_IN_FRAME** = ``13``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:185
+msgid "The total number of draw calls performed in the last rendered frame. This metric doesn't include culled objects (either via hiding nodes, frustum culling or occlusion culling), since they do not result in draw calls. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:191
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **RENDER_VIDEO_MEM_USED** = ``14``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:193
+msgid "The amount of video memory used (texture and vertex memory combined, in bytes). Since this metric also includes miscellaneous allocations, this value is always greater than the sum of :ref:`RENDER_TEXTURE_MEM_USED<class_Performance_constant_RENDER_TEXTURE_MEM_USED>` and :ref:`RENDER_BUFFER_MEM_USED<class_Performance_constant_RENDER_BUFFER_MEM_USED>`. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:199
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **RENDER_TEXTURE_MEM_USED** = ``15``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:201
+msgid "The amount of texture memory used (in bytes). *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:207
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **RENDER_BUFFER_MEM_USED** = ``16``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:209
+msgid "The amount of render buffer memory used (in bytes). *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:215
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **PHYSICS_2D_ACTIVE_OBJECTS** = ``17``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:217
+msgid "Number of active :ref:`RigidBody2D<class_RigidBody2D>` nodes in the game. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:223
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **PHYSICS_2D_COLLISION_PAIRS** = ``18``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:225
+msgid "Number of collision pairs in the 2D physics engine. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:231
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **PHYSICS_2D_ISLAND_COUNT** = ``19``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:233
+msgid "Number of islands in the 2D physics engine. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:239
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **PHYSICS_3D_ACTIVE_OBJECTS** = ``20``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:241
+msgid "Number of active :ref:`RigidBody3D<class_RigidBody3D>` and :ref:`VehicleBody3D<class_VehicleBody3D>` nodes in the game. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:247
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **PHYSICS_3D_COLLISION_PAIRS** = ``21``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:249
+msgid "Number of collision pairs in the 3D physics engine. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:255
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **PHYSICS_3D_ISLAND_COUNT** = ``22``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:257
+msgid "Number of islands in the 3D physics engine. *Lower is better.*"
+msgstr ""
+
+#: ../../classes/class_performance.rst:263
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **AUDIO_OUTPUT_LATENCY** = ``23``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:265
+msgid "Output latency of the :ref:`AudioServer<class_AudioServer>`. Equivalent to calling :ref:`AudioServer.get_output_latency()<class_AudioServer_method_get_output_latency>`, it is not recommended to call this every frame."
+msgstr ""
+
+#: ../../classes/class_performance.rst:271
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_ACTIVE_MAPS** = ``24``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:273
+msgid "Number of active navigation maps in :ref:`NavigationServer2D<class_NavigationServer2D>` and :ref:`NavigationServer3D<class_NavigationServer3D>`. This also includes the empty default navigation maps created by :ref:`World2D<class_World2D>` and :ref:`World3D<class_World3D>` instances."
+msgstr ""
+
+#: ../../classes/class_performance.rst:279
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_REGION_COUNT** = ``25``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:281
+msgid "Number of active navigation regions in :ref:`NavigationServer2D<class_NavigationServer2D>` and :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:287
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_AGENT_COUNT** = ``26``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:289
+msgid "Number of active navigation agents processing avoidance in :ref:`NavigationServer2D<class_NavigationServer2D>` and :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:295
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_LINK_COUNT** = ``27``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:297
+msgid "Number of active navigation links in :ref:`NavigationServer2D<class_NavigationServer2D>` and :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:303
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_POLYGON_COUNT** = ``28``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:305
+msgid "Number of navigation mesh polygons in :ref:`NavigationServer2D<class_NavigationServer2D>` and :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:311
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_EDGE_COUNT** = ``29``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:313
+msgid "Number of navigation mesh polygon edges in :ref:`NavigationServer2D<class_NavigationServer2D>` and :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:319
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_EDGE_MERGE_COUNT** = ``30``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:321
+msgid "Number of navigation mesh polygon edges that were merged due to edge key overlap in :ref:`NavigationServer2D<class_NavigationServer2D>` and :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:327
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_EDGE_CONNECTION_COUNT** = ``31``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:329
+msgid "Number of polygon edges that are considered connected by edge proximity :ref:`NavigationServer2D<class_NavigationServer2D>` and :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:335
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_EDGE_FREE_COUNT** = ``32``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:337
+msgid "Number of navigation mesh polygon edges that could not be merged in :ref:`NavigationServer2D<class_NavigationServer2D>` and :ref:`NavigationServer3D<class_NavigationServer3D>`. The edges still may be connected by edge proximity or with links."
+msgstr ""
+
+#: ../../classes/class_performance.rst:343
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_OBSTACLE_COUNT** = ``33``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:345
+msgid "Number of active navigation obstacles in the :ref:`NavigationServer2D<class_NavigationServer2D>` and :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:351
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **PIPELINE_COMPILATIONS_CANVAS** = ``34``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:353
+msgid "Number of pipeline compilations that were triggered by the 2D canvas renderer."
+msgstr ""
+
+#: ../../classes/class_performance.rst:359
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **PIPELINE_COMPILATIONS_MESH** = ``35``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:361
+msgid "Number of pipeline compilations that were triggered by loading meshes. These compilations will show up as longer loading times the first time a user runs the game and the pipeline is required."
+msgstr ""
+
+#: ../../classes/class_performance.rst:367
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **PIPELINE_COMPILATIONS_SURFACE** = ``36``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:369
+msgid "Number of pipeline compilations that were triggered by building the surface cache before rendering the scene. These compilations will show up as a stutter when loading a scene the first time a user runs the game and the pipeline is required."
+msgstr ""
+
+#: ../../classes/class_performance.rst:375
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **PIPELINE_COMPILATIONS_DRAW** = ``37``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:377
+msgid "Number of pipeline compilations that were triggered while drawing the scene. These compilations will show up as stutters during gameplay the first time a user runs the game and the pipeline is required."
+msgstr ""
+
+#: ../../classes/class_performance.rst:383
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **PIPELINE_COMPILATIONS_SPECIALIZATION** = ``38``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:385
+msgid "Number of pipeline compilations that were triggered to optimize the current scene. These compilations are done in the background and should not cause any stutters whatsoever."
+msgstr ""
+
+#: ../../classes/class_performance.rst:391
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_2D_ACTIVE_MAPS** = ``39``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:393
+msgid "Number of active navigation maps in the :ref:`NavigationServer2D<class_NavigationServer2D>`. This also includes the empty default navigation maps created by :ref:`World2D<class_World2D>` instances."
+msgstr ""
+
+#: ../../classes/class_performance.rst:399
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_2D_REGION_COUNT** = ``40``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:401
+msgid "Number of active navigation regions in the :ref:`NavigationServer2D<class_NavigationServer2D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:407
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_2D_AGENT_COUNT** = ``41``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:409
+msgid "Number of active navigation agents processing avoidance in the :ref:`NavigationServer2D<class_NavigationServer2D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:415
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_2D_LINK_COUNT** = ``42``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:417
+msgid "Number of active navigation links in the :ref:`NavigationServer2D<class_NavigationServer2D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:423
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_2D_POLYGON_COUNT** = ``43``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:425
+msgid "Number of navigation mesh polygons in the :ref:`NavigationServer2D<class_NavigationServer2D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:431
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_2D_EDGE_COUNT** = ``44``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:433
+msgid "Number of navigation mesh polygon edges in the :ref:`NavigationServer2D<class_NavigationServer2D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:439
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_2D_EDGE_MERGE_COUNT** = ``45``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:441
+msgid "Number of navigation mesh polygon edges that were merged due to edge key overlap in the :ref:`NavigationServer2D<class_NavigationServer2D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:447
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_2D_EDGE_CONNECTION_COUNT** = ``46``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:449
+msgid "Number of polygon edges that are considered connected by edge proximity :ref:`NavigationServer2D<class_NavigationServer2D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:455
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_2D_EDGE_FREE_COUNT** = ``47``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:457
+msgid "Number of navigation mesh polygon edges that could not be merged in the :ref:`NavigationServer2D<class_NavigationServer2D>`. The edges still may be connected by edge proximity or with links."
+msgstr ""
+
+#: ../../classes/class_performance.rst:463
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_2D_OBSTACLE_COUNT** = ``48``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:465
+msgid "Number of active navigation obstacles in the :ref:`NavigationServer2D<class_NavigationServer2D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:471
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_3D_ACTIVE_MAPS** = ``49``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:473
+msgid "Number of active navigation maps in the :ref:`NavigationServer3D<class_NavigationServer3D>`. This also includes the empty default navigation maps created by :ref:`World3D<class_World3D>` instances."
+msgstr ""
+
+#: ../../classes/class_performance.rst:479
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_3D_REGION_COUNT** = ``50``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:481
+msgid "Number of active navigation regions in the :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:487
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_3D_AGENT_COUNT** = ``51``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:489
+msgid "Number of active navigation agents processing avoidance in the :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:495
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_3D_LINK_COUNT** = ``52``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:497
+msgid "Number of active navigation links in the :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:503
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_3D_POLYGON_COUNT** = ``53``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:505
+msgid "Number of navigation mesh polygons in the :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:511
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_3D_EDGE_COUNT** = ``54``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:513
+msgid "Number of navigation mesh polygon edges in the :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:519
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_3D_EDGE_MERGE_COUNT** = ``55``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:521
+msgid "Number of navigation mesh polygon edges that were merged due to edge key overlap in the :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:527
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_3D_EDGE_CONNECTION_COUNT** = ``56``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:529
+msgid "Number of polygon edges that are considered connected by edge proximity :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:535
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_3D_EDGE_FREE_COUNT** = ``57``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:537
+msgid "Number of navigation mesh polygon edges that could not be merged in the :ref:`NavigationServer3D<class_NavigationServer3D>`. The edges still may be connected by edge proximity or with links."
+msgstr ""
+
+#: ../../classes/class_performance.rst:543
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **NAVIGATION_3D_OBSTACLE_COUNT** = ``58``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:545
+msgid "Number of active navigation obstacles in the :ref:`NavigationServer3D<class_NavigationServer3D>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:551
+msgid ":ref:`Monitor<enum_Performance_Monitor>` **MONITOR_MAX** = ``59``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:553
+msgid "Represents the size of the :ref:`Monitor<enum_Performance_Monitor>` enum."
+msgstr ""
+
+#: ../../classes/class_performance.rst:563
+msgid "enum **MonitorType**: :ref:`🔗<enum_Performance_MonitorType>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:569
+msgid ":ref:`MonitorType<enum_Performance_MonitorType>` **MONITOR_TYPE_QUANTITY** = ``0``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:571
+msgid "Monitor output is formatted as an integer value."
+msgstr ""
+
+#: ../../classes/class_performance.rst:577
+msgid ":ref:`MonitorType<enum_Performance_MonitorType>` **MONITOR_TYPE_MEMORY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:579
+msgid "Monitor output is formatted as computer memory. Submitted values should represent a number of bytes."
+msgstr ""
+
+#: ../../classes/class_performance.rst:585
+msgid ":ref:`MonitorType<enum_Performance_MonitorType>` **MONITOR_TYPE_TIME** = ``2``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:587
+msgid "Monitor output is formatted as time in milliseconds. Submitted values should represent a time in seconds (not milliseconds)."
+msgstr ""
+
+#: ../../classes/class_performance.rst:593
+msgid ":ref:`MonitorType<enum_Performance_MonitorType>` **MONITOR_TYPE_PERCENTAGE** = ``3``"
+msgstr ""
+
+#: ../../classes/class_performance.rst:595
+msgid "Monitor output is formatted as a percentage. Submitted values should represent a fractional value rather than the percentage directly, e.g. ``0.5`` for ``50.00%``."
+msgstr ""
+
+#: ../../classes/class_performance.rst:604
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_performance.rst:610
+msgid "|void| **add_custom_monitor**\\ (\\ id\\: :ref:`StringName<class_StringName>`, callable\\: :ref:`Callable<class_Callable>`, arguments\\: :ref:`Array<class_Array>` = [], type\\: :ref:`MonitorType<enum_Performance_MonitorType>` = 0\\ ) :ref:`🔗<class_Performance_method_add_custom_monitor>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:612
+msgid "Adds a custom monitor with the name ``id``. You can specify the category of the monitor using slash delimiters in ``id`` (for example: ``\"Game/NumberOfNPCs\"``). If there is more than one slash delimiter, then the default category is used. The default category is ``\"Custom\"``. Prints an error if given ``id`` is already present."
+msgstr ""
+
+#: ../../classes/class_performance.rst:666
+msgid "The debugger calls the callable to get the value of custom monitor. The callable must return a zero or positive integer or floating-point number."
+msgstr ""
+
+#: ../../classes/class_performance.rst:668
+msgid "Callables are called with arguments supplied in argument array."
+msgstr ""
+
+#: ../../classes/class_performance.rst:678
+msgid ":ref:`Variant<class_Variant>` **get_custom_monitor**\\ (\\ id\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Performance_method_get_custom_monitor>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:680
+msgid "Returns the value of custom monitor with given ``id``. The callable is called to get the value of custom monitor. See also :ref:`has_custom_monitor()<class_Performance_method_has_custom_monitor>`. Prints an error if the given ``id`` is absent."
+msgstr ""
+
+#: ../../classes/class_performance.rst:690
+msgid ":ref:`Array<class_Array>`\\[:ref:`StringName<class_StringName>`\\] **get_custom_monitor_names**\\ (\\ ) :ref:`🔗<class_Performance_method_get_custom_monitor_names>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:692
+msgid "Returns the names of active custom monitors in an :ref:`Array<class_Array>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:702
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>` **get_custom_monitor_types**\\ (\\ ) :ref:`🔗<class_Performance_method_get_custom_monitor_types>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:704
+msgid "Returns the :ref:`MonitorType<enum_Performance_MonitorType>` values of active custom monitors in an :ref:`Array<class_Array>`."
+msgstr ""
+
+#: ../../classes/class_performance.rst:714
+msgid ":ref:`float<class_float>` **get_monitor**\\ (\\ monitor\\: :ref:`Monitor<enum_Performance_Monitor>`\\ ) |const| :ref:`🔗<class_Performance_method_get_monitor>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:716
+msgid "Returns the value of one of the available built-in monitors. You should provide one of the :ref:`Monitor<enum_Performance_Monitor>` constants as the argument, like this:"
+msgstr ""
+
+#: ../../classes/class_performance.rst:731
+msgid "See :ref:`get_custom_monitor()<class_Performance_method_get_custom_monitor>` to query custom performance monitors' values."
+msgstr ""
+
+#: ../../classes/class_performance.rst:741
+msgid ":ref:`int<class_int>` **get_monitor_modification_time**\\ (\\ ) :ref:`🔗<class_Performance_method_get_monitor_modification_time>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:743
+msgid "Returns the last tick in which custom monitor was added/removed (in microseconds since the engine started). This is set to :ref:`Time.get_ticks_usec()<class_Time_method_get_ticks_usec>` when the monitor is updated."
+msgstr ""
+
+#: ../../classes/class_performance.rst:753
+msgid ":ref:`bool<class_bool>` **has_custom_monitor**\\ (\\ id\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Performance_method_has_custom_monitor>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:755
+msgid "Returns ``true`` if custom monitor with the given ``id`` is present, ``false`` otherwise."
+msgstr ""
+
+#: ../../classes/class_performance.rst:765
+msgid "|void| **remove_custom_monitor**\\ (\\ id\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Performance_method_remove_custom_monitor>`"
+msgstr ""
+
+#: ../../classes/class_performance.rst:767
+msgid "Removes the custom monitor with given ``id``. Prints an error if the given ``id`` is already absent."
+msgstr ""

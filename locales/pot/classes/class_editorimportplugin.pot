@@ -1,0 +1,309 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editorimportplugin.rst:11
+msgid "EditorImportPlugin"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:13
+msgid "**Inherits:** :ref:`ResourceImporter<class_ResourceImporter>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:15
+msgid "Registers a custom resource importer in the editor. Use the class to parse any file and import it as a new resource type."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:22
+msgid "**EditorImportPlugin**\\ s provide a way to extend the editor's resource import functionality. Use them to import resources from custom files or to provide alternatives to the editor's existing importers."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:24
+msgid "EditorImportPlugins work by associating with specific file extensions and a resource type. See :ref:`_get_recognized_extensions()<class_EditorImportPlugin_private_method__get_recognized_extensions>` and :ref:`_get_resource_type()<class_EditorImportPlugin_private_method__get_resource_type>`. They may optionally specify some import presets that affect the import process. EditorImportPlugins are responsible for creating the resources and saving them in the ``.godot/imported`` directory (see :ref:`ProjectSettings.application/config/use_hidden_project_data_directory<class_ProjectSettings_property_application/config/use_hidden_project_data_directory>`)."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:26
+msgid "Below is an example EditorImportPlugin that imports a :ref:`Mesh<class_Mesh>` from a file with the extension \".special\" or \".spec\":"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:140
+msgid "To use **EditorImportPlugin**, register it using the :ref:`EditorPlugin.add_import_plugin()<class_EditorPlugin_method_add_import_plugin>` method first."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:145
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:147
+msgid ":doc:`Import plugins <../tutorials/plugins/editor/import_plugins>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:152
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:158
+#: ../../classes/class_editorimportplugin.rst:168
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:158
+msgid ":ref:`_can_import_threaded<class_EditorImportPlugin_private_method__can_import_threaded>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:160
+#: ../../classes/class_editorimportplugin.rst:164
+#: ../../classes/class_editorimportplugin.rst:170
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:160
+msgid ":ref:`_get_format_version<class_EditorImportPlugin_private_method__get_format_version>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:162
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\]"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:162
+msgid ":ref:`_get_import_options<class_EditorImportPlugin_private_method__get_import_options>`\\ (\\ path\\: :ref:`String<class_String>`, preset_index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:164
+msgid ":ref:`_get_import_order<class_EditorImportPlugin_private_method__get_import_order>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:166
+#: ../../classes/class_editorimportplugin.rst:172
+#: ../../classes/class_editorimportplugin.rst:178
+#: ../../classes/class_editorimportplugin.rst:180
+#: ../../classes/class_editorimportplugin.rst:182
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:166
+msgid ":ref:`_get_importer_name<class_EditorImportPlugin_private_method__get_importer_name>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:168
+msgid ":ref:`_get_option_visibility<class_EditorImportPlugin_private_method__get_option_visibility>`\\ (\\ path\\: :ref:`String<class_String>`, option_name\\: :ref:`StringName<class_StringName>`, options\\: :ref:`Dictionary<class_Dictionary>`\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:170
+msgid ":ref:`_get_preset_count<class_EditorImportPlugin_private_method__get_preset_count>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:172
+msgid ":ref:`_get_preset_name<class_EditorImportPlugin_private_method__get_preset_name>`\\ (\\ preset_index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:174
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:174
+msgid ":ref:`_get_priority<class_EditorImportPlugin_private_method__get_priority>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:176
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:176
+msgid ":ref:`_get_recognized_extensions<class_EditorImportPlugin_private_method__get_recognized_extensions>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:178
+msgid ":ref:`_get_resource_type<class_EditorImportPlugin_private_method__get_resource_type>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:180
+msgid ":ref:`_get_save_extension<class_EditorImportPlugin_private_method__get_save_extension>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:182
+msgid ":ref:`_get_visible_name<class_EditorImportPlugin_private_method__get_visible_name>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:184
+#: ../../classes/class_editorimportplugin.rst:186
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:184
+msgid ":ref:`_import<class_EditorImportPlugin_private_method__import>`\\ (\\ source_file\\: :ref:`String<class_String>`, save_path\\: :ref:`String<class_String>`, options\\: :ref:`Dictionary<class_Dictionary>`, platform_variants\\: :ref:`Array<class_Array>`\\[:ref:`String<class_String>`\\], gen_files\\: :ref:`Array<class_Array>`\\[:ref:`String<class_String>`\\]\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:186
+msgid ":ref:`append_import_external_resource<class_EditorImportPlugin_method_append_import_external_resource>`\\ (\\ path\\: :ref:`String<class_String>`, custom_options\\: :ref:`Dictionary<class_Dictionary>` = {}, custom_importer\\: :ref:`String<class_String>` = \"\", generator_parameters\\: :ref:`Variant<class_Variant>` = null\\ )"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:196
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:202
+msgid ":ref:`bool<class_bool>` **_can_import_threaded**\\ (\\ ) |virtual| |const| :ref:`🔗<class_EditorImportPlugin_private_method__can_import_threaded>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:204
+msgid "Tells whether this importer can be run in parallel on threads, or, on the contrary, it's only safe for the editor to call it from the main thread, for one file at a time."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:206
+msgid "If this importer's implementation is thread-safe and can be run in parallel, override this with ``true`` to optimize for concurrency."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:208
+msgid "If not overridden, returns ``false``."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:218
+msgid ":ref:`int<class_int>` **_get_format_version**\\ (\\ ) |virtual| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_format_version>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:220
+msgid "Gets the format version of this importer. Increment this version when making incompatible changes to the format of the imported resources."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:222
+msgid "If not overridden, the format version is ``0``."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:232
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\] **_get_import_options**\\ (\\ path\\: :ref:`String<class_String>`, preset_index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_import_options>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:234
+msgid "Gets the options and default values for the preset at this index. Returns an Array of Dictionaries with the following keys: ``name``, ``default_value``, ``property_hint`` (optional), ``hint_string`` (optional), ``usage`` (optional)."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:244
+msgid ":ref:`int<class_int>` **_get_import_order**\\ (\\ ) |virtual| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_import_order>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:246
+msgid "Gets the order of this importer to be run when importing resources. Importers with *lower* import orders will be called first, and higher values will be called later. Use this to ensure the importer runs after the dependencies are already imported. The default import order is ``0`` unless overridden by a specific importer. See :ref:`ImportOrder<enum_ResourceImporter_ImportOrder>` for some predefined values."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:256
+msgid ":ref:`String<class_String>` **_get_importer_name**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_importer_name>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:258
+msgid "Gets the unique name of the importer."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:268
+msgid ":ref:`bool<class_bool>` **_get_option_visibility**\\ (\\ path\\: :ref:`String<class_String>`, option_name\\: :ref:`StringName<class_StringName>`, options\\: :ref:`Dictionary<class_Dictionary>`\\ ) |virtual| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_option_visibility>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:270
+msgid "Gets whether the import option specified by ``option_name`` should be visible in the Import dock. The default implementation always returns ``true``, making all options visible. This is mainly useful for hiding options that depend on others if one of them is disabled."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:307
+msgid ":ref:`int<class_int>` **_get_preset_count**\\ (\\ ) |virtual| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_preset_count>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:309
+msgid "Gets the number of initial presets defined by the plugin. Use :ref:`_get_import_options()<class_EditorImportPlugin_private_method__get_import_options>` to get the default options for the preset and :ref:`_get_preset_name()<class_EditorImportPlugin_private_method__get_preset_name>` to get the name of the preset."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:311
+msgid "By default, there are no presets."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:321
+msgid ":ref:`String<class_String>` **_get_preset_name**\\ (\\ preset_index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_preset_name>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:323
+msgid "Gets the name of the options preset at this index."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:333
+msgid ":ref:`float<class_float>` **_get_priority**\\ (\\ ) |virtual| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_priority>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:335
+msgid "Gets the priority of this plugin for the recognized extension. Higher priority plugins will be preferred. The default priority is ``1.0``."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:345
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **_get_recognized_extensions**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_recognized_extensions>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:347
+msgid "Gets the list of file extensions to associate with this loader (case-insensitive). e.g. ``[\"obj\"]``."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:357
+msgid ":ref:`String<class_String>` **_get_resource_type**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_resource_type>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:359
+msgid "Gets the Godot resource type associated with this loader. e.g. ``\"Mesh\"`` or ``\"Animation\"``."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:369
+msgid ":ref:`String<class_String>` **_get_save_extension**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_save_extension>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:371
+msgid "Gets the extension used to save this resource in the ``.godot/imported`` directory (see :ref:`ProjectSettings.application/config/use_hidden_project_data_directory<class_ProjectSettings_property_application/config/use_hidden_project_data_directory>`)."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:381
+msgid ":ref:`String<class_String>` **_get_visible_name**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_EditorImportPlugin_private_method__get_visible_name>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:383
+msgid "Gets the name to display in the import window. You should choose this name as a continuation to \"Import as\", e.g. \"Import as Special Mesh\"."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:393
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **_import**\\ (\\ source_file\\: :ref:`String<class_String>`, save_path\\: :ref:`String<class_String>`, options\\: :ref:`Dictionary<class_Dictionary>`, platform_variants\\: :ref:`Array<class_Array>`\\[:ref:`String<class_String>`\\], gen_files\\: :ref:`Array<class_Array>`\\[:ref:`String<class_String>`\\]\\ ) |virtual| |required| |const| :ref:`🔗<class_EditorImportPlugin_private_method__import>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:395
+msgid "Imports ``source_file`` with the import ``options`` specified. Should return :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` if the import is successful, other values indicate failure."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:397
+msgid "The imported resource is expected to be saved to ``save_path + \".\" + _get_save_extension()``. If a different variant is preferred for a :doc:`feature tag <../tutorials/export/feature_tags>`, save the variant to ``save_path + \".\" + tag + \".\" + _get_save_extension()`` and add the feature tag to ``platform_variants``."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:399
+msgid "If additional resource files are generated in the resource filesystem (``res://``), add their full path to ``gen_files`` so that the editor knows they depend on ``source_file``."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:401
+msgid "This method must be overridden to do the actual importing work. See this class' description for an example of overriding this method."
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:411
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **append_import_external_resource**\\ (\\ path\\: :ref:`String<class_String>`, custom_options\\: :ref:`Dictionary<class_Dictionary>` = {}, custom_importer\\: :ref:`String<class_String>` = \"\", generator_parameters\\: :ref:`Variant<class_Variant>` = null\\ ) :ref:`🔗<class_EditorImportPlugin_method_append_import_external_resource>`"
+msgstr ""
+
+#: ../../classes/class_editorimportplugin.rst:413
+msgid "This function can only be called during the :ref:`_import()<class_EditorImportPlugin_private_method__import>` callback and it allows manually importing resources from it. This is useful when the imported file generates external resources that require importing (as example, images). Custom parameters for the \".import\" file can be passed via the ``custom_options``. Additionally, in cases where multiple importers can handle a file, the ``custom_importer`` can be specified to force a specific one. This function performs a resource import and returns immediately with a success or error code. ``generator_parameters`` defines optional extra metadata which will be stored as ``generator_parameters`` in the ``remap`` section of the ``.import`` file, for example to store a md5 hash of the source data."
+msgstr ""

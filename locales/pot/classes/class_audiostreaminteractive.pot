@@ -1,0 +1,572 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_audiostreaminteractive.rst:11
+msgid "AudioStreamInteractive"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:13
+msgid "**Inherits:** :ref:`AudioStream<class_AudioStream>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:15
+msgid "Audio stream that can playback music interactively, combining clips and a transition table."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:22
+msgid "This is an audio stream that can playback music interactively, combining clips and a transition table. Clips must be added first, and then the transition rules via the :ref:`add_transition()<class_AudioStreamInteractive_method_add_transition>`. Additionally, this stream exports a property parameter to control the playback via :ref:`AudioStreamPlayer<class_AudioStreamPlayer>`, :ref:`AudioStreamPlayer2D<class_AudioStreamPlayer2D>`, or :ref:`AudioStreamPlayer3D<class_AudioStreamPlayer3D>`."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:24
+msgid "The way this is used is by filling a number of clips, then configuring the transition table. From there, clips are selected for playback and the music will smoothly go from the current to the new one while using the corresponding transition rule defined in the transition table."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:31
+msgid ":doc:`Audio streams <../tutorials/audio/audio_streams>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:36
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:42
+#: ../../classes/class_audiostreaminteractive.rst:44
+#: ../../classes/class_audiostreaminteractive.rst:62
+#: ../../classes/class_audiostreaminteractive.rst:72
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:42
+msgid ":ref:`clip_count<class_AudioStreamInteractive_property_clip_count>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:42
+#: ../../classes/class_audiostreaminteractive.rst:44
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:44
+msgid ":ref:`initial_clip<class_AudioStreamInteractive_property_initial_clip>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:50
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:56
+#: ../../classes/class_audiostreaminteractive.rst:58
+#: ../../classes/class_audiostreaminteractive.rst:86
+#: ../../classes/class_audiostreaminteractive.rst:88
+#: ../../classes/class_audiostreaminteractive.rst:90
+#: ../../classes/class_audiostreaminteractive.rst:92
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:56
+msgid ":ref:`add_transition<class_AudioStreamInteractive_method_add_transition>`\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`, from_time\\: :ref:`TransitionFromTime<enum_AudioStreamInteractive_TransitionFromTime>`, to_time\\: :ref:`TransitionToTime<enum_AudioStreamInteractive_TransitionToTime>`, fade_mode\\: :ref:`FadeMode<enum_AudioStreamInteractive_FadeMode>`, fade_beats\\: :ref:`float<class_float>`, use_filler_clip\\: :ref:`bool<class_bool>` = false, filler_clip\\: :ref:`int<class_int>` = -1, hold_previous\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:58
+msgid ":ref:`erase_transition<class_AudioStreamInteractive_method_erase_transition>`\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:60
+msgid ":ref:`AutoAdvanceMode<enum_AudioStreamInteractive_AutoAdvanceMode>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:60
+msgid ":ref:`get_clip_auto_advance<class_AudioStreamInteractive_method_get_clip_auto_advance>`\\ (\\ clip_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:62
+msgid ":ref:`get_clip_auto_advance_next_clip<class_AudioStreamInteractive_method_get_clip_auto_advance_next_clip>`\\ (\\ clip_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:64
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:64
+msgid ":ref:`get_clip_name<class_AudioStreamInteractive_method_get_clip_name>`\\ (\\ clip_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:66
+msgid ":ref:`AudioStream<class_AudioStream>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:66
+msgid ":ref:`get_clip_stream<class_AudioStreamInteractive_method_get_clip_stream>`\\ (\\ clip_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:68
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:68
+msgid ":ref:`get_transition_fade_beats<class_AudioStreamInteractive_method_get_transition_fade_beats>`\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:70
+msgid ":ref:`FadeMode<enum_AudioStreamInteractive_FadeMode>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:70
+msgid ":ref:`get_transition_fade_mode<class_AudioStreamInteractive_method_get_transition_fade_mode>`\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:72
+msgid ":ref:`get_transition_filler_clip<class_AudioStreamInteractive_method_get_transition_filler_clip>`\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:74
+msgid ":ref:`TransitionFromTime<enum_AudioStreamInteractive_TransitionFromTime>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:74
+msgid ":ref:`get_transition_from_time<class_AudioStreamInteractive_method_get_transition_from_time>`\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:76
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:76
+msgid ":ref:`get_transition_list<class_AudioStreamInteractive_method_get_transition_list>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:78
+msgid ":ref:`TransitionToTime<enum_AudioStreamInteractive_TransitionToTime>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:78
+msgid ":ref:`get_transition_to_time<class_AudioStreamInteractive_method_get_transition_to_time>`\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:80
+#: ../../classes/class_audiostreaminteractive.rst:82
+#: ../../classes/class_audiostreaminteractive.rst:84
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:80
+msgid ":ref:`has_transition<class_AudioStreamInteractive_method_has_transition>`\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:82
+msgid ":ref:`is_transition_holding_previous<class_AudioStreamInteractive_method_is_transition_holding_previous>`\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:84
+msgid ":ref:`is_transition_using_filler_clip<class_AudioStreamInteractive_method_is_transition_using_filler_clip>`\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:86
+msgid ":ref:`set_clip_auto_advance<class_AudioStreamInteractive_method_set_clip_auto_advance>`\\ (\\ clip_index\\: :ref:`int<class_int>`, mode\\: :ref:`AutoAdvanceMode<enum_AudioStreamInteractive_AutoAdvanceMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:88
+msgid ":ref:`set_clip_auto_advance_next_clip<class_AudioStreamInteractive_method_set_clip_auto_advance_next_clip>`\\ (\\ clip_index\\: :ref:`int<class_int>`, auto_advance_next_clip\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:90
+msgid ":ref:`set_clip_name<class_AudioStreamInteractive_method_set_clip_name>`\\ (\\ clip_index\\: :ref:`int<class_int>`, name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:92
+msgid ":ref:`set_clip_stream<class_AudioStreamInteractive_method_set_clip_stream>`\\ (\\ clip_index\\: :ref:`int<class_int>`, stream\\: :ref:`AudioStream<class_AudioStream>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:102
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:108
+msgid "enum **TransitionFromTime**: :ref:`🔗<enum_AudioStreamInteractive_TransitionFromTime>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:114
+msgid ":ref:`TransitionFromTime<enum_AudioStreamInteractive_TransitionFromTime>` **TRANSITION_FROM_TIME_IMMEDIATE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:116
+msgid "Start transition as soon as possible, don't wait for any specific time position."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:122
+msgid ":ref:`TransitionFromTime<enum_AudioStreamInteractive_TransitionFromTime>` **TRANSITION_FROM_TIME_NEXT_BEAT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:124
+msgid "Transition when the clip playback position reaches the next beat."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:130
+msgid ":ref:`TransitionFromTime<enum_AudioStreamInteractive_TransitionFromTime>` **TRANSITION_FROM_TIME_NEXT_BAR** = ``2``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:132
+msgid "Transition when the clip playback position reaches the next bar."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:138
+msgid ":ref:`TransitionFromTime<enum_AudioStreamInteractive_TransitionFromTime>` **TRANSITION_FROM_TIME_END** = ``3``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:140
+msgid "Transition when the current clip finished playing."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:150
+msgid "enum **TransitionToTime**: :ref:`🔗<enum_AudioStreamInteractive_TransitionToTime>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:156
+msgid ":ref:`TransitionToTime<enum_AudioStreamInteractive_TransitionToTime>` **TRANSITION_TO_TIME_SAME_POSITION** = ``0``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:158
+msgid "Transition to the same position in the destination clip. This is useful when both clips have exactly the same length and the music should fade between them."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:164
+msgid ":ref:`TransitionToTime<enum_AudioStreamInteractive_TransitionToTime>` **TRANSITION_TO_TIME_START** = ``1``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:166
+msgid "Transition to the start of the destination clip."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:172
+msgid ":ref:`TransitionToTime<enum_AudioStreamInteractive_TransitionToTime>` **TRANSITION_TO_TIME_PREVIOUS_POSITION** = ``2``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:174
+msgid "Transition to the last played position in the destination clip, if there was a previous transition from that clip. Otherwise, plays from the start of the destination clip."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:184
+msgid "enum **FadeMode**: :ref:`🔗<enum_AudioStreamInteractive_FadeMode>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:190
+msgid ":ref:`FadeMode<enum_AudioStreamInteractive_FadeMode>` **FADE_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:192
+msgid "Do not use fade for the transition. This is useful when transitioning from a clip-end to clip-beginning, and each clip has their begin/end."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:198
+msgid ":ref:`FadeMode<enum_AudioStreamInteractive_FadeMode>` **FADE_IN** = ``1``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:200
+msgid "Use a fade-in in the next clip, let the current clip finish."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:206
+msgid ":ref:`FadeMode<enum_AudioStreamInteractive_FadeMode>` **FADE_OUT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:208
+msgid "Use a fade-out in the current clip, the next clip will start by itself."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:214
+msgid ":ref:`FadeMode<enum_AudioStreamInteractive_FadeMode>` **FADE_CROSS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:216
+msgid "Use a cross-fade between clips."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:222
+msgid ":ref:`FadeMode<enum_AudioStreamInteractive_FadeMode>` **FADE_AUTOMATIC** = ``4``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:224
+msgid "Use automatic fade logic depending on the transition from/to. It is recommended to use this by default."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:234
+msgid "enum **AutoAdvanceMode**: :ref:`🔗<enum_AudioStreamInteractive_AutoAdvanceMode>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:240
+msgid ":ref:`AutoAdvanceMode<enum_AudioStreamInteractive_AutoAdvanceMode>` **AUTO_ADVANCE_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:242
+msgid "Disable auto-advance (default)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:248
+msgid ":ref:`AutoAdvanceMode<enum_AudioStreamInteractive_AutoAdvanceMode>` **AUTO_ADVANCE_ENABLED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:250
+msgid "Enable auto-advance, a clip must be specified."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:256
+msgid ":ref:`AutoAdvanceMode<enum_AudioStreamInteractive_AutoAdvanceMode>` **AUTO_ADVANCE_RETURN_TO_HOLD** = ``2``"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:258
+msgid "Enable auto-advance, but instead of specifying a clip, the playback will return to hold (see :ref:`add_transition()<class_AudioStreamInteractive_method_add_transition>`)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:267
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:273
+msgid "**CLIP_ANY** = ``-1`` :ref:`🔗<class_AudioStreamInteractive_constant_CLIP_ANY>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:275
+msgid "This constant describes that any clip is valid for a specific transition as either source or destination."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:284
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:290
+msgid ":ref:`int<class_int>` **clip_count** = ``0`` :ref:`🔗<class_AudioStreamInteractive_property_clip_count>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:294
+msgid "|void| **set_clip_count**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:295
+msgid ":ref:`int<class_int>` **get_clip_count**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:297
+msgid "Amount of clips contained in this interactive player."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:307
+msgid ":ref:`int<class_int>` **initial_clip** = ``0`` :ref:`🔗<class_AudioStreamInteractive_property_initial_clip>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:311
+msgid "|void| **set_initial_clip**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:312
+msgid ":ref:`int<class_int>` **get_initial_clip**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:314
+msgid "Index of the initial clip, which will be played first when this stream is played."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:323
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:329
+msgid "|void| **add_transition**\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`, from_time\\: :ref:`TransitionFromTime<enum_AudioStreamInteractive_TransitionFromTime>`, to_time\\: :ref:`TransitionToTime<enum_AudioStreamInteractive_TransitionToTime>`, fade_mode\\: :ref:`FadeMode<enum_AudioStreamInteractive_FadeMode>`, fade_beats\\: :ref:`float<class_float>`, use_filler_clip\\: :ref:`bool<class_bool>` = false, filler_clip\\: :ref:`int<class_int>` = -1, hold_previous\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_AudioStreamInteractive_method_add_transition>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:331
+msgid "Add a transition between two clips. Provide the indices of the source and destination clips, or use the :ref:`CLIP_ANY<class_AudioStreamInteractive_constant_CLIP_ANY>` constant to indicate that transition happens to/from any clip to this one."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:333
+msgid "\\* ``from_time`` indicates the moment in the current clip the transition will begin after triggered."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:335
+msgid "\\* ``to_time`` indicates the time in the next clip that the playback will start from."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:337
+msgid "\\* ``fade_mode`` indicates how the fade will happen between clips. If unsure, just use :ref:`FADE_AUTOMATIC<class_AudioStreamInteractive_constant_FADE_AUTOMATIC>` which uses the most common type of fade for each situation."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:339
+msgid "\\* ``fade_beats`` indicates how many beats the fade will take. Using decimals is allowed."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:341
+msgid "\\* ``use_filler_clip`` indicates that there will be a filler clip used between the source and destination clips."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:343
+msgid "\\* ``filler_clip`` the index of the filler clip."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:345
+msgid "\\* If ``hold_previous`` is used, then this clip will be remembered. This can be used together with :ref:`AUTO_ADVANCE_RETURN_TO_HOLD<class_AudioStreamInteractive_constant_AUTO_ADVANCE_RETURN_TO_HOLD>` to return to this clip after another is done playing."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:355
+msgid "|void| **erase_transition**\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_AudioStreamInteractive_method_erase_transition>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:357
+msgid "Erase a transition by providing ``from_clip`` and ``to_clip`` clip indices. :ref:`CLIP_ANY<class_AudioStreamInteractive_constant_CLIP_ANY>` can be used for either argument or both."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:367
+msgid ":ref:`AutoAdvanceMode<enum_AudioStreamInteractive_AutoAdvanceMode>` **get_clip_auto_advance**\\ (\\ clip_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_get_clip_auto_advance>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:369
+msgid "Return whether a clip has auto-advance enabled. See :ref:`set_clip_auto_advance()<class_AudioStreamInteractive_method_set_clip_auto_advance>`."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:379
+msgid ":ref:`int<class_int>` **get_clip_auto_advance_next_clip**\\ (\\ clip_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_get_clip_auto_advance_next_clip>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:381
+msgid "Return the clip towards which the clip referenced by ``clip_index`` will auto-advance to."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:391
+msgid ":ref:`StringName<class_StringName>` **get_clip_name**\\ (\\ clip_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_get_clip_name>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:393
+msgid "Return the name of a clip."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:403
+msgid ":ref:`AudioStream<class_AudioStream>` **get_clip_stream**\\ (\\ clip_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_get_clip_stream>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:405
+msgid "Return the :ref:`AudioStream<class_AudioStream>` associated with a clip."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:415
+msgid ":ref:`float<class_float>` **get_transition_fade_beats**\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_get_transition_fade_beats>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:417
+msgid "Return the time (in beats) for a transition (see :ref:`add_transition()<class_AudioStreamInteractive_method_add_transition>`)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:427
+msgid ":ref:`FadeMode<enum_AudioStreamInteractive_FadeMode>` **get_transition_fade_mode**\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_get_transition_fade_mode>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:429
+msgid "Return the mode for a transition (see :ref:`add_transition()<class_AudioStreamInteractive_method_add_transition>`)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:439
+msgid ":ref:`int<class_int>` **get_transition_filler_clip**\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_get_transition_filler_clip>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:441
+msgid "Return the filler clip for a transition (see :ref:`add_transition()<class_AudioStreamInteractive_method_add_transition>`)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:451
+msgid ":ref:`TransitionFromTime<enum_AudioStreamInteractive_TransitionFromTime>` **get_transition_from_time**\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_get_transition_from_time>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:453
+msgid "Return the source time position for a transition (see :ref:`add_transition()<class_AudioStreamInteractive_method_add_transition>`)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:463
+msgid ":ref:`PackedInt32Array<class_PackedInt32Array>` **get_transition_list**\\ (\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_get_transition_list>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:465
+msgid "Return the list of transitions (from, to interleaved)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:475
+msgid ":ref:`TransitionToTime<enum_AudioStreamInteractive_TransitionToTime>` **get_transition_to_time**\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_get_transition_to_time>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:477
+msgid "Return the destination time position for a transition (see :ref:`add_transition()<class_AudioStreamInteractive_method_add_transition>`)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:487
+msgid ":ref:`bool<class_bool>` **has_transition**\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_has_transition>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:489
+msgid "Returns ``true`` if a given transition exists (was added via :ref:`add_transition()<class_AudioStreamInteractive_method_add_transition>`)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:499
+msgid ":ref:`bool<class_bool>` **is_transition_holding_previous**\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_is_transition_holding_previous>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:501
+msgid "Return whether a transition uses the *hold previous* functionality (see :ref:`add_transition()<class_AudioStreamInteractive_method_add_transition>`)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:511
+msgid ":ref:`bool<class_bool>` **is_transition_using_filler_clip**\\ (\\ from_clip\\: :ref:`int<class_int>`, to_clip\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioStreamInteractive_method_is_transition_using_filler_clip>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:513
+msgid "Return whether a transition uses the *filler clip* functionality (see :ref:`add_transition()<class_AudioStreamInteractive_method_add_transition>`)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:523
+msgid "|void| **set_clip_auto_advance**\\ (\\ clip_index\\: :ref:`int<class_int>`, mode\\: :ref:`AutoAdvanceMode<enum_AudioStreamInteractive_AutoAdvanceMode>`\\ ) :ref:`🔗<class_AudioStreamInteractive_method_set_clip_auto_advance>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:525
+msgid "Set whether a clip will auto-advance by changing the auto-advance mode."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:535
+msgid "|void| **set_clip_auto_advance_next_clip**\\ (\\ clip_index\\: :ref:`int<class_int>`, auto_advance_next_clip\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_AudioStreamInteractive_method_set_clip_auto_advance_next_clip>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:537
+msgid "Set the index of the next clip towards which this clip will auto advance to when finished. If the clip being played loops, then auto-advance will be ignored."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:547
+msgid "|void| **set_clip_name**\\ (\\ clip_index\\: :ref:`int<class_int>`, name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_AudioStreamInteractive_method_set_clip_name>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:549
+msgid "Set the name of the current clip (for easier identification)."
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:559
+msgid "|void| **set_clip_stream**\\ (\\ clip_index\\: :ref:`int<class_int>`, stream\\: :ref:`AudioStream<class_AudioStream>`\\ ) :ref:`🔗<class_AudioStreamInteractive_method_set_clip_stream>`"
+msgstr ""
+
+#: ../../classes/class_audiostreaminteractive.rst:561
+msgid "Set the :ref:`AudioStream<class_AudioStream>` associated with the current clip."
+msgstr ""

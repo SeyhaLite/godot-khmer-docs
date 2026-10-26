@@ -1,0 +1,325 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:4
+msgid "The .gdextension file"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:7
+msgid "Introduction"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:9
+msgid "The ``.gdextension`` file in your project contains the instructions for how to load the GDExtension. The instructions are separated into specific sections. This page should give you a quick overview of the different options available to you. For an introduction how to get started with C++ (godot-cpp), take a look at the :ref:`GDExtension C++ Example <doc_godot_cpp_getting_started>`."
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:15
+msgid "Configuration section"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:18
+msgid "Property"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:18
+msgid "Type"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:18
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:89
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:112
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:125
+msgid "Description"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:20
+msgid "**entry_symbol**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:20
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:24
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:27
+msgid "String"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:20
+msgid "Name of the entry function for initializing the GDExtension. This function should be defined in the ``register_types.cpp`` file when using godot-cpp. Adding this is necessary for the extension to work."
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:24
+msgid "**compatibility_minimum**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:24
+msgid "Minimum compatible version. This prevents older versions of Godot from loading extensions that depend on features from newer versions of Godot. **Only supported in Godot 4.1 or later**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:27
+msgid "**compatibility_maximum**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:27
+msgid "Maximum compatible version. This prevents newer versions of Godot from loading the extension. **Only supported in Godot 4.3 or later**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:30
+msgid "**reloadable**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:30
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:34
+msgid "Boolean"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:30
+msgid "Reloads the extension upon recompilation. Reloading is supported for the godot-cpp binding in Godot 4.2 or later. Other language bindings may or may not support it as well. This flag should be mainly used for developing or debugging an extension."
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:34
+msgid "**android_aar_plugin**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:34
+msgid "The GDExtension is part of a :ref:`v2 Android plugin <doc_android_plugin>`. During export this flag will indicate to the editor that the GDExtension native shared libraries are exported by the Android plugin AAR binaries."
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:40
+msgid "Libraries section"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:42
+msgid "In this section you can set the paths to the compiled binaries of your GDExtension libraries. By specifying feature flags you can filter which version should be loaded and exported with your game depending on which feature flags are active. Every feature flag must match to Godot's feature flags or your custom export flags to be loaded in an exported game. For instance ``macos.debug`` means that it will be loaded if Godot has both the ``macos`` and ``debug`` flag active. Each line of the section is evaluated from top to bottom."
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:49
+msgid "Here is an example of what that can look like:"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:69
+msgid "Paths can be relative or absolute (starting with ``res://``). Relative paths are recommended, as they allow the extension to keep working if it's installed to a different folder than what's specified in the path."
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:73
+msgid "Entries are matched in order, so if two sets of feature tags could match the same system, be sure to put the more specific ones first:"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:83
+msgid "Here are lists of some of the available built-in options (for more look at the :ref:`feature tags <doc_feature_tags>`):"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:86
+msgid "Running system"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:89
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:112
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:125
+msgid "Flag"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:91
+msgid "**windows**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:91
+msgid "Windows operating system"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:93
+msgid "**macos**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:93
+msgid "Mac operating system"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:95
+msgid "**linux**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:95
+msgid "Linux operating system"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:97
+msgid "**bsd**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:97
+msgid "BSD operating system"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:99
+msgid "**linuxbsd**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:99
+msgid "Linux or BSD operating system"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:101
+msgid "**android**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:101
+msgid "Android operating system"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:103
+msgid "**ios**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:103
+msgid "iOS operating system"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:105
+msgid "**web**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:105
+msgid "Web browser"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:109
+msgid "Build"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:114
+msgid "**debug**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:114
+msgid "Build with debugging features (editor builds always have debugging features)"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:116
+msgid "**release**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:116
+msgid "Optimized build without debugging features"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:118
+msgid "**editor**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:118
+msgid "Editor build"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:122
+msgid "Architecture"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:127
+msgid "**double**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:127
+msgid "double-precision build"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:129
+msgid "**single**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:129
+msgid "single-precision build"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:131
+msgid "**x86_64**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:131
+msgid "64-bit x86 build"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:133
+msgid "**arm64**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:133
+msgid "64-bit ARM build"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:135
+msgid "**rv64**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:135
+msgid "64-bit RISC-V build"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:137
+msgid "**riscv**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:137
+msgid "RISC-V build (any bitness)"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:139
+msgid "**wasm32**"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:139
+msgid "32-bit WebAssembly build"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:143
+msgid "Icons section"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:145
+msgid "By default, Godot uses the Node icon in the scene dock for GDExtension nodes. A custom icon can be set by reference to its name and resource path of an SVG file."
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:148
+msgid "For example:"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:156
+msgid "The path should point to a 16×16 pixel SVG image, with two options enabled on the image in the Import dock:"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:159
+msgid "**Editor > Scale with Editor Scale**."
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:160
+msgid "**Editor > Convert Colors with Editor Theme**."
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:162
+msgid "Enabling both options ensures the icon behaves as closely as possible to the stock editor icons. Read the guide for :ref:`creating icons <doc_editor_icons>` for more information."
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:167
+msgid "Dependencies section"
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:169
+msgid "In this section, you set the paths of the GDExtension dependencies. This is used internally to export the dependencies when exporting your game executable. You are able to set which dependency is loaded depending on the feature flags of the exported executable. In addition, you are able to set an optional subdirectory to move your dependencies into. If no path is supplied, Godot will move the libraries into the same directory as your game executable."
+msgstr ""
+
+#: ../../engine_details/engine_api/gdextension/gdextension_file.rst:176
+msgid "On macOS, it is necessary to have shared libraries inside a folder called ``Frameworks`` with a directory structure like this: ``Game.app/Contents/Frameworks``."
+msgstr ""

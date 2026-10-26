@@ -1,0 +1,165 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:4
+msgid "JetBrains Rider"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:6
+msgid "`JetBrains Rider <https://www.jetbrains.com/rider/>`_ is a commercial `JetBrains <https://www.jetbrains.com/>`_ IDE for C++, C# and GDScript that uses the same solution system as Visual Studio."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:11
+msgid "This documentation is for contributing to the game engine, not for using JetBrains Rider as a C# or GDScript editor. To code C# or GDScript in an external editor, see :ref:`the C# guide to configure an external editor <doc_c_sharp_setup_external_editor>`."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:16
+msgid "Importing the project"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:18
+msgid "If you already use Visual Studio as your main IDE, you can use the same solution file in Rider. Rider and Visual Studio use the same solution format, so you can switch between the two IDEs without rebuilding the solution file. Debug configurations need to be changed when going from one IDE to another."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:22
+msgid "If you are starting from the scratch, please follow :ref:`instructions<doc_compiling_index>`, specifically:"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:24
+msgid "Install all the dependencies."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:25
+msgid "Figure out the scons command for compiling to target a specific platform."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:27
+msgid "Provide scons with additional arguments to request a solution file generation:"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:29
+msgid "Add `vsproj=yes dev_build=yes` to the scons command"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:31
+msgid "The ``vsproj`` parameter signals that you want Visual Studio solution generated. The ``dev_build`` parameter ensures the debug symbols are included, allowing to e.g. step through code using breakpoints."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:34
+msgid "Each SCons run only generates the ``.generated.props`` file for a single Solution Configuration. Please run SCons once per target you plan to use:"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:43
+msgid "Open the generated ``godot.sln`` in Rider."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:45
+msgid "Ensure that the appropriate Solution configuration is selected on the Rider toolbar. It affects resolve of the SDKs, code analysis, build, run, etc."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:50
+msgid "Compiling and debugging the project"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:51
+msgid "Rider comes with a built-in debugger that can be used to debug the Godot project. You can launch the debugger by pressing the **Debug** icon at the top of the screen, this only works for the Project Manager, if you want to debug the editor, you need to configure the debugger first."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:58
+msgid "Click on the **Godot > Edit Configurations** option at the top of the screen."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:63
+msgid "Ensure the following values for the C++ Project Run Configuration:"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:65
+msgid "Exe Path : ``$(LocalDebuggerCommand)``"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:66
+msgid "Program Arguments: ``-e --path <path to the Godot project>``"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:67
+msgid "Working Directory: ``$(LocalDebuggerWorkingDirectory)``"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:68
+msgid "Before Launch has a value of \"Build Project\""
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:70
+msgid "This will tell the executable to debug the specified project without opening the Project Manager. Use the root path to the project folder, not ``project.godot`` file path."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:76
+msgid "Finally click on \"Apply\" and \"OK\" to save the changes."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:78
+msgid "When you press the **Debug** icon at the top of the screen, JetBrains Rider will launch the Godot editor with the debugger attached."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:80
+msgid "Alternatively you can use **Run > Attach to Process** to attach the debugger to a running Godot instance."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:85
+msgid "You can find the Godot instance by searching for ``godot.editor`` and then clicking ``Attach with LLDB``"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:93
+msgid "Debug visualizers"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:94
+msgid "Debug visualizers customize how complex data structures are displayed during debugging. The \"natvis\" (short for \"Native Visualization\") files built-in with Godot are automatically used."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:97
+msgid "On macOS and Linux, natvis support requires Rider 2026.2 or later."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:100
+msgid "Unit testing"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:101
+msgid "Leverage Rider :ref:`doctest<doc_unit_testing>` support. Please refer to `the instructions <https://github.com/JetBrains/godot-support/wiki/Godot-doctest-Unit-Tests>`_."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:105
+msgid "Profiling"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:106
+msgid "Please refer to `the profiling instructions <https://github.com/JetBrains/godot-support/wiki/Profiling-Godot-engine-(native-code)-with-dotTrace-or-JetBrains-Rider>`_."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:108
+msgid "Please consult the `JetBrains Rider documentation <https://www.jetbrains.com/rider/documentation/>`_ for any specific information about the JetBrains IDE."
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:111
+msgid "Known issues"
+msgstr ""
+
+#: ../../engine_details/development/configuring_an_ide/rider.rst:112
+msgid "Debugging Windows MinGV build - symbols are not loaded. Reported `RIDER-106816 <https://youtrack.jetbrains.com/issue/RIDER-106816/Upgrade-LLDB-to-actual-version>`_."
+msgstr ""

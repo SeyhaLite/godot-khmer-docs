@@ -1,0 +1,243 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:4
+msgid "Using the ObjectDB profiler"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:6
+msgid "Since Godot 4.6, there is a new **ObjectDB Profiler** tab in the Debugger bottom panel. This profiler allows you to take snapshots of the current state of the ObjectDB, which is the database that contains all the :ref:`class_object`-derived classes currently allocated in memory. This is useful for identifying memory leaks and understanding the memory usage of your project."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:12
+msgid "Additionally, this tool is able to visualize differences between two snapshots. This can be used to identify improvements or regressions in memory usage after making changes to your project. Reducing memory usage can lead to better performance, even in cases where memory is not a bottleneck. By reducing memory usage, you can perform fewer allocations, which can be a costly operation, especially if performed in large amounts during gameplay."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:21
+msgid "See :ref:`doc_node_alternatives` for information on using lighter-weight alternatives to nodes, which can help reduce memory usage in your project."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:26
+msgid "The ObjectDB profiler does **not** track every bit of memory used by the engine or by external libraries. Native engine classes that are not exposed to the scripting API will not appear in snapshots."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:30
+msgid "Consider using external memory profiling tools if you need access to this information."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:33
+msgid "Usage"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:35
+msgid "Open the ObjectDB Profiler tab in the :menu:`Debugger` bottom panel. You will land on the summary page with no snapshots taken yet."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:38
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:42
+msgid "ObjectDB profiler summary with no snapshots taken"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:44
+msgid "Run the project, then get to a point where you'd like to take a snapshot (for example, after loading a level). Click :button:`Take ObjectDB Snapshot` to take a snapshot at the current point in time. If the button appears grayed out, make sure the project is running first."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:49
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:53
+msgid "ObjectDB profiler summary with one snapshot taken"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:55
+msgid "You can take multiple snapshots during a single run of the project. Also, you can right-click a snapshot in the snapshot list to rename it, show it in the file manager, or delete it."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:61
+msgid "It's a good idea to rename snapshots after taking them to give them descriptive names (e.g., ``before_optimization``, ``after_optimization``). Regardless of the name, the date at which the snapshot was taken remains saved in the snapshot file itself."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:66
+msgid "Snapshot files have a ``.odb_snapshot`` extension and are located in ``user://objectdb_snapshots/`` (see :ref:`Data paths <doc_data_paths_accessing_persistent_user_data>` details). These can safely be copied across devices, as they're platform-independent."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:71
+msgid "Viewing differences between snapshots"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:73
+msgid "After taking at least two snapshots, the :menu:`Diff Against` dropdown becomes available. Here, you can select another snapshot to compare the currently selected snapshot with."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:77
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:81
+msgid "Diff Against dropdown in the bottom-left corner of the ObjectDB profiler"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:83
+msgid "The summary page will then show the differences between the two snapshots:"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:85
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:89
+msgid "Two snapshots being compared in the Summary tab"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:91
+msgid "This also applies to every other tab in the ObjectDB profiler, which will show the differences between the two snapshots in additional columns."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:95
+msgid "Classes"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:97
+msgid "In the Classes tab, you can view how many instances of each class have been created at the moment the snapshot was taken:"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:100
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:104
+msgid "One snapshots being viewed in the Classes tab"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:106
+msgid "When in diff mode, it will show the class instance count for the currently selected snapshot (column A) and the snapshot that is being diffed against (column B). It will also show the difference in instance count in the column Delta."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:110
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:114
+msgid "Two snapshots being compared in the Classes tab. Here, column A is ``second_session``, column B is ``first_session``"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:116
+msgid "You can click on a class in the list on the right to view it in the inspector."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:118
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:122
+msgid "A selected class instance being viewed in the inspector"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:126
+msgid "Previewing instances in the inspector is also available in other tabs (Nodes, Objects, and RefCounted)."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:130
+msgid "Objects"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:132
+msgid "The Objects tab is similar, but differs in the way it presents data. Here, every instance is listed in a linear fashion, instead of grouping them by class. When selecting an object, you will see a list of other objects it references on the right (:menu:`Outbound References`), as well as a list of objects it's being referenced by (:menu:`Inbound References`)."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:138
+msgid "This allows you to view objects either in a \"top-down\" manner (viewing what objects a given object references) or in a \"bottom-up\" manner (viewing what objects reference a given object)."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:142
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:146
+msgid "The Objects tab being used to view objects in a \"top-down\" manner"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:148
+msgid "In the above image, clicking the ``default_font`` object in the list will switch the view to the perspective of that object. This object is being referenced by a lot of other objects as well, which effectively switches to a \"bottom-up\" perspective."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:153
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:157
+msgid "The Objects tab being used to view objects in a \"bottom-up\" manner"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:160
+msgid "Nodes"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:162
+msgid "Next, the Nodes tab shows the scene tree at the time the snapshot was taken."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:164
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:168
+msgid "The Nodes tab being used to view the scene tree"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:170
+msgid "This tab is particularly interesting in diff view, since it supports showing the difference between the two snapshots in a more visual manner. When :button:`Combined Diff` is unchecked, you can see the differences side by side."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:174
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:178
+msgid "Separate diff view in the Nodes tab"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:180
+msgid "When :button:`Combined Diff` is checked, you can see the differences merged into a single tree, with added nodes highlighted in green and removed nodes highlighted in red."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:184
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:188
+msgid "Combined diff view in the Nodes tab"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:190
+msgid "Additionally, you can view a list of orphan nodes (nodes that are not attached to the scene tree root) at the end of the tree view. You can view it more easily by collapsing the root node, since these are listed outside the main scene tree."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:195
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:199
+msgid "Orphan nodes at the end of the nodes tree in the ObjectDB profiler"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:202
+msgid "RefCounted"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:204
+msgid "The last tab is the RefCounted tab. This tab is similar to the Objects tab, but it shows the reference counts of :ref:`class_refcounted`-derived classes directly in the table. The table has four columns:"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:208
+msgid "**Native Refs:** The number of native engine references to the object."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:209
+msgid "**ObjectDB Refs:** The number of ObjectDB references to the object."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:210
+msgid "**Total Refs:** The sum of native references and ObjectDB references."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:211
+msgid "**ObjectDB Cycles:** The number of circular references detected."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:213
+msgid "When in diff view, snapshot B is always listed *above* snapshot A if a RefCounted instance exists in both snapshots."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:216
+msgid "The list on the right shows details on the selected instance, including a list of references and whether these are duplicates."
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:219
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:223
+msgid "The RefCounted tab being used to view RefCounted instances"
+msgstr ""
+
+#: ../../tutorials/scripting/debug/objectdb_profiler.rst:227
+msgid "The RefCounted tab does **not** list objects that derive directly from :ref:`class_object`, as these don't use reference counting."
+msgstr ""

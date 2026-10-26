@@ -1,0 +1,3841 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_physicsserver3d.rst:11
+msgid "PhysicsServer3D"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:15
+msgid "**Inherited By:** :ref:`PhysicsServer3DExtension<class_PhysicsServer3DExtension>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:17
+msgid "A server interface for low-level 3D physics access."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:24
+msgid "PhysicsServer3D is the server responsible for all 3D physics. It can directly create and manipulate all physics objects:"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:26
+msgid "A *space* is a self-contained world for a physics simulation. It contains bodies, areas, and joints. Its state can be queried for collision and intersection information, and several parameters of the simulation can be modified."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:28
+msgid "A *shape* is a geometric shape such as a sphere, a box, a cylinder, or a polygon. It can be used for collision detection by adding it to a body/area, possibly with an extra transformation relative to the body/area's origin. Bodies/areas can have multiple (transformed) shapes added to them, and a single shape can be added to bodies/areas multiple times with different local transformations."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:30
+msgid "A *body* is a physical object which can be in static, kinematic, or rigid mode. Its state (such as position and velocity) can be queried and updated. A force integration callback can be set to customize the body's physics."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:32
+msgid "An *area* is a region in space which can be used to detect bodies and areas entering and exiting it. A body monitoring callback can be set to report entering/exiting body shapes, and similarly an area monitoring callback can be set. Gravity and damping can be overridden within the area by setting area parameters."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:34
+msgid "A *joint* is a constraint, either between two bodies or on one body relative to a point. Parameters such as the joint bias and the rest length of a spring joint can be adjusted."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:36
+msgid "Physics objects in **PhysicsServer3D** may be created and manipulated independently; they do not have to be tied to nodes in the scene tree."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:38
+msgid "\\ **Note:** All the 3D physics nodes use the physics server internally. Adding a physics node to the scene tree will cause a corresponding physics object to be created in the physics server. A rigid body node registers a callback that updates the node's transform with the transform of the respective body object in the physics server (every physics update). An area node registers a callback to inform the area node about overlaps with the respective area object in the physics server. The raycast node queries the direct state of the relevant space in the physics server."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:43
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:49
+#: ../../classes/class_physicsserver3d.rst:51
+#: ../../classes/class_physicsserver3d.rst:53
+#: ../../classes/class_physicsserver3d.rst:75
+#: ../../classes/class_physicsserver3d.rst:77
+#: ../../classes/class_physicsserver3d.rst:79
+#: ../../classes/class_physicsserver3d.rst:81
+#: ../../classes/class_physicsserver3d.rst:83
+#: ../../classes/class_physicsserver3d.rst:85
+#: ../../classes/class_physicsserver3d.rst:87
+#: ../../classes/class_physicsserver3d.rst:89
+#: ../../classes/class_physicsserver3d.rst:91
+#: ../../classes/class_physicsserver3d.rst:93
+#: ../../classes/class_physicsserver3d.rst:95
+#: ../../classes/class_physicsserver3d.rst:97
+#: ../../classes/class_physicsserver3d.rst:99
+#: ../../classes/class_physicsserver3d.rst:101
+#: ../../classes/class_physicsserver3d.rst:103
+#: ../../classes/class_physicsserver3d.rst:105
+#: ../../classes/class_physicsserver3d.rst:107
+#: ../../classes/class_physicsserver3d.rst:109
+#: ../../classes/class_physicsserver3d.rst:111
+#: ../../classes/class_physicsserver3d.rst:113
+#: ../../classes/class_physicsserver3d.rst:115
+#: ../../classes/class_physicsserver3d.rst:117
+#: ../../classes/class_physicsserver3d.rst:119
+#: ../../classes/class_physicsserver3d.rst:121
+#: ../../classes/class_physicsserver3d.rst:123
+#: ../../classes/class_physicsserver3d.rst:125
+#: ../../classes/class_physicsserver3d.rst:165
+#: ../../classes/class_physicsserver3d.rst:167
+#: ../../classes/class_physicsserver3d.rst:169
+#: ../../classes/class_physicsserver3d.rst:171
+#: ../../classes/class_physicsserver3d.rst:173
+#: ../../classes/class_physicsserver3d.rst:175
+#: ../../classes/class_physicsserver3d.rst:177
+#: ../../classes/class_physicsserver3d.rst:179
+#: ../../classes/class_physicsserver3d.rst:181
+#: ../../classes/class_physicsserver3d.rst:183
+#: ../../classes/class_physicsserver3d.rst:185
+#: ../../classes/class_physicsserver3d.rst:187
+#: ../../classes/class_physicsserver3d.rst:189
+#: ../../classes/class_physicsserver3d.rst:191
+#: ../../classes/class_physicsserver3d.rst:193
+#: ../../classes/class_physicsserver3d.rst:195
+#: ../../classes/class_physicsserver3d.rst:197
+#: ../../classes/class_physicsserver3d.rst:199
+#: ../../classes/class_physicsserver3d.rst:201
+#: ../../classes/class_physicsserver3d.rst:203
+#: ../../classes/class_physicsserver3d.rst:205
+#: ../../classes/class_physicsserver3d.rst:207
+#: ../../classes/class_physicsserver3d.rst:209
+#: ../../classes/class_physicsserver3d.rst:221
+#: ../../classes/class_physicsserver3d.rst:229
+#: ../../classes/class_physicsserver3d.rst:235
+#: ../../classes/class_physicsserver3d.rst:237
+#: ../../classes/class_physicsserver3d.rst:247
+#: ../../classes/class_physicsserver3d.rst:249
+#: ../../classes/class_physicsserver3d.rst:251
+#: ../../classes/class_physicsserver3d.rst:255
+#: ../../classes/class_physicsserver3d.rst:263
+#: ../../classes/class_physicsserver3d.rst:265
+#: ../../classes/class_physicsserver3d.rst:267
+#: ../../classes/class_physicsserver3d.rst:269
+#: ../../classes/class_physicsserver3d.rst:271
+#: ../../classes/class_physicsserver3d.rst:273
+#: ../../classes/class_physicsserver3d.rst:281
+#: ../../classes/class_physicsserver3d.rst:283
+#: ../../classes/class_physicsserver3d.rst:285
+#: ../../classes/class_physicsserver3d.rst:289
+#: ../../classes/class_physicsserver3d.rst:297
+#: ../../classes/class_physicsserver3d.rst:299
+#: ../../classes/class_physicsserver3d.rst:303
+#: ../../classes/class_physicsserver3d.rst:305
+#: ../../classes/class_physicsserver3d.rst:307
+#: ../../classes/class_physicsserver3d.rst:309
+#: ../../classes/class_physicsserver3d.rst:311
+#: ../../classes/class_physicsserver3d.rst:313
+#: ../../classes/class_physicsserver3d.rst:345
+#: ../../classes/class_physicsserver3d.rst:347
+#: ../../classes/class_physicsserver3d.rst:349
+#: ../../classes/class_physicsserver3d.rst:351
+#: ../../classes/class_physicsserver3d.rst:353
+#: ../../classes/class_physicsserver3d.rst:355
+#: ../../classes/class_physicsserver3d.rst:357
+#: ../../classes/class_physicsserver3d.rst:359
+#: ../../classes/class_physicsserver3d.rst:361
+#: ../../classes/class_physicsserver3d.rst:363
+#: ../../classes/class_physicsserver3d.rst:365
+#: ../../classes/class_physicsserver3d.rst:367
+#: ../../classes/class_physicsserver3d.rst:369
+#: ../../classes/class_physicsserver3d.rst:371
+#: ../../classes/class_physicsserver3d.rst:373
+#: ../../classes/class_physicsserver3d.rst:375
+#: ../../classes/class_physicsserver3d.rst:377
+#: ../../classes/class_physicsserver3d.rst:379
+#: ../../classes/class_physicsserver3d.rst:381
+#: ../../classes/class_physicsserver3d.rst:391
+#: ../../classes/class_physicsserver3d.rst:393
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:49
+msgid ":ref:`area_add_shape<class_PhysicsServer3D_method_area_add_shape>`\\ (\\ area\\: :ref:`RID<class_RID>`, shape\\: :ref:`RID<class_RID>`, transform\\: :ref:`Transform3D<class_Transform3D>` = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0), disabled\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:51
+msgid ":ref:`area_attach_object_instance_id<class_PhysicsServer3D_method_area_attach_object_instance_id>`\\ (\\ area\\: :ref:`RID<class_RID>`, id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:53
+msgid ":ref:`area_clear_shapes<class_PhysicsServer3D_method_area_clear_shapes>`\\ (\\ area\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:55
+#: ../../classes/class_physicsserver3d.rst:65
+#: ../../classes/class_physicsserver3d.rst:71
+#: ../../classes/class_physicsserver3d.rst:127
+#: ../../classes/class_physicsserver3d.rst:149
+#: ../../classes/class_physicsserver3d.rst:155
+#: ../../classes/class_physicsserver3d.rst:213
+#: ../../classes/class_physicsserver3d.rst:215
+#: ../../classes/class_physicsserver3d.rst:217
+#: ../../classes/class_physicsserver3d.rst:223
+#: ../../classes/class_physicsserver3d.rst:225
+#: ../../classes/class_physicsserver3d.rst:227
+#: ../../classes/class_physicsserver3d.rst:241
+#: ../../classes/class_physicsserver3d.rst:253
+#: ../../classes/class_physicsserver3d.rst:287
+#: ../../classes/class_physicsserver3d.rst:315
+#: ../../classes/class_physicsserver3d.rst:337
+#: ../../classes/class_physicsserver3d.rst:383
+#: ../../classes/class_physicsserver3d.rst:395
+#: ../../classes/class_physicsserver3d.rst:397
+msgid ":ref:`RID<class_RID>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:55
+msgid ":ref:`area_create<class_PhysicsServer3D_method_area_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:57
+#: ../../classes/class_physicsserver3d.rst:59
+#: ../../classes/class_physicsserver3d.rst:61
+#: ../../classes/class_physicsserver3d.rst:67
+#: ../../classes/class_physicsserver3d.rst:129
+#: ../../classes/class_physicsserver3d.rst:131
+#: ../../classes/class_physicsserver3d.rst:141
+#: ../../classes/class_physicsserver3d.rst:145
+#: ../../classes/class_physicsserver3d.rst:151
+#: ../../classes/class_physicsserver3d.rst:239
+#: ../../classes/class_physicsserver3d.rst:257
+#: ../../classes/class_physicsserver3d.rst:319
+#: ../../classes/class_physicsserver3d.rst:321
+#: ../../classes/class_physicsserver3d.rst:335
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:57
+msgid ":ref:`area_get_collision_layer<class_PhysicsServer3D_method_area_get_collision_layer>`\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:59
+msgid ":ref:`area_get_collision_mask<class_PhysicsServer3D_method_area_get_collision_mask>`\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:61
+msgid ":ref:`area_get_object_instance_id<class_PhysicsServer3D_method_area_get_object_instance_id>`\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:63
+#: ../../classes/class_physicsserver3d.rst:147
+#: ../../classes/class_physicsserver3d.rst:157
+#: ../../classes/class_physicsserver3d.rst:291
+#: ../../classes/class_physicsserver3d.rst:339
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:63
+msgid ":ref:`area_get_param<class_PhysicsServer3D_method_area_get_param>`\\ (\\ area\\: :ref:`RID<class_RID>`, param\\: :ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:65
+msgid ":ref:`area_get_shape<class_PhysicsServer3D_method_area_get_shape>`\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:67
+msgid ":ref:`area_get_shape_count<class_PhysicsServer3D_method_area_get_shape_count>`\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:69
+#: ../../classes/class_physicsserver3d.rst:73
+#: ../../classes/class_physicsserver3d.rst:153
+msgid ":ref:`Transform3D<class_Transform3D>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:69
+msgid ":ref:`area_get_shape_transform<class_PhysicsServer3D_method_area_get_shape_transform>`\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:71
+msgid ":ref:`area_get_space<class_PhysicsServer3D_method_area_get_space>`\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:73
+msgid ":ref:`area_get_transform<class_PhysicsServer3D_method_area_get_transform>`\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:75
+msgid ":ref:`area_remove_shape<class_PhysicsServer3D_method_area_remove_shape>`\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:77
+msgid ":ref:`area_set_area_monitor_callback<class_PhysicsServer3D_method_area_set_area_monitor_callback>`\\ (\\ area\\: :ref:`RID<class_RID>`, callback\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:79
+msgid ":ref:`area_set_collision_layer<class_PhysicsServer3D_method_area_set_collision_layer>`\\ (\\ area\\: :ref:`RID<class_RID>`, layer\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:81
+msgid ":ref:`area_set_collision_mask<class_PhysicsServer3D_method_area_set_collision_mask>`\\ (\\ area\\: :ref:`RID<class_RID>`, mask\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:83
+msgid ":ref:`area_set_monitor_callback<class_PhysicsServer3D_method_area_set_monitor_callback>`\\ (\\ area\\: :ref:`RID<class_RID>`, callback\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:85
+msgid ":ref:`area_set_monitorable<class_PhysicsServer3D_method_area_set_monitorable>`\\ (\\ area\\: :ref:`RID<class_RID>`, monitorable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:87
+msgid ":ref:`area_set_param<class_PhysicsServer3D_method_area_set_param>`\\ (\\ area\\: :ref:`RID<class_RID>`, param\\: :ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:89
+msgid ":ref:`area_set_ray_pickable<class_PhysicsServer3D_method_area_set_ray_pickable>`\\ (\\ area\\: :ref:`RID<class_RID>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:91
+msgid ":ref:`area_set_shape<class_PhysicsServer3D_method_area_set_shape>`\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, shape\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:93
+msgid ":ref:`area_set_shape_disabled<class_PhysicsServer3D_method_area_set_shape_disabled>`\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:95
+msgid ":ref:`area_set_shape_transform<class_PhysicsServer3D_method_area_set_shape_transform>`\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:97
+msgid ":ref:`area_set_space<class_PhysicsServer3D_method_area_set_space>`\\ (\\ area\\: :ref:`RID<class_RID>`, space\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:99
+msgid ":ref:`area_set_transform<class_PhysicsServer3D_method_area_set_transform>`\\ (\\ area\\: :ref:`RID<class_RID>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:101
+msgid ":ref:`body_add_collision_exception<class_PhysicsServer3D_method_body_add_collision_exception>`\\ (\\ body\\: :ref:`RID<class_RID>`, excepted_body\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:103
+msgid ":ref:`body_add_constant_central_force<class_PhysicsServer3D_method_body_add_constant_central_force>`\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:105
+msgid ":ref:`body_add_constant_force<class_PhysicsServer3D_method_body_add_constant_force>`\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`, position\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:107
+msgid ":ref:`body_add_constant_torque<class_PhysicsServer3D_method_body_add_constant_torque>`\\ (\\ body\\: :ref:`RID<class_RID>`, torque\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:109
+msgid ":ref:`body_add_shape<class_PhysicsServer3D_method_body_add_shape>`\\ (\\ body\\: :ref:`RID<class_RID>`, shape\\: :ref:`RID<class_RID>`, transform\\: :ref:`Transform3D<class_Transform3D>` = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0), disabled\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:111
+msgid ":ref:`body_apply_central_force<class_PhysicsServer3D_method_body_apply_central_force>`\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:113
+msgid ":ref:`body_apply_central_impulse<class_PhysicsServer3D_method_body_apply_central_impulse>`\\ (\\ body\\: :ref:`RID<class_RID>`, impulse\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:115
+msgid ":ref:`body_apply_force<class_PhysicsServer3D_method_body_apply_force>`\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`, position\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:117
+msgid ":ref:`body_apply_impulse<class_PhysicsServer3D_method_body_apply_impulse>`\\ (\\ body\\: :ref:`RID<class_RID>`, impulse\\: :ref:`Vector3<class_Vector3>`, position\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:119
+msgid ":ref:`body_apply_torque<class_PhysicsServer3D_method_body_apply_torque>`\\ (\\ body\\: :ref:`RID<class_RID>`, torque\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:121
+msgid ":ref:`body_apply_torque_impulse<class_PhysicsServer3D_method_body_apply_torque_impulse>`\\ (\\ body\\: :ref:`RID<class_RID>`, impulse\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:123
+msgid ":ref:`body_attach_object_instance_id<class_PhysicsServer3D_method_body_attach_object_instance_id>`\\ (\\ body\\: :ref:`RID<class_RID>`, id\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:125
+msgid ":ref:`body_clear_shapes<class_PhysicsServer3D_method_body_clear_shapes>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:127
+msgid ":ref:`body_create<class_PhysicsServer3D_method_body_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:129
+msgid ":ref:`body_get_collision_layer<class_PhysicsServer3D_method_body_get_collision_layer>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:131
+msgid ":ref:`body_get_collision_mask<class_PhysicsServer3D_method_body_get_collision_mask>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:133
+#: ../../classes/class_physicsserver3d.rst:219
+#: ../../classes/class_physicsserver3d.rst:233
+#: ../../classes/class_physicsserver3d.rst:245
+#: ../../classes/class_physicsserver3d.rst:279
+#: ../../classes/class_physicsserver3d.rst:293
+#: ../../classes/class_physicsserver3d.rst:301
+#: ../../classes/class_physicsserver3d.rst:323
+#: ../../classes/class_physicsserver3d.rst:325
+#: ../../classes/class_physicsserver3d.rst:327
+#: ../../classes/class_physicsserver3d.rst:331
+#: ../../classes/class_physicsserver3d.rst:333
+#: ../../classes/class_physicsserver3d.rst:341
+#: ../../classes/class_physicsserver3d.rst:387
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:133
+msgid ":ref:`body_get_collision_priority<class_PhysicsServer3D_method_body_get_collision_priority>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:135
+#: ../../classes/class_physicsserver3d.rst:137
+#: ../../classes/class_physicsserver3d.rst:275
+#: ../../classes/class_physicsserver3d.rst:277
+#: ../../classes/class_physicsserver3d.rst:329
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:135
+msgid ":ref:`body_get_constant_force<class_PhysicsServer3D_method_body_get_constant_force>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:137
+msgid ":ref:`body_get_constant_torque<class_PhysicsServer3D_method_body_get_constant_torque>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:139
+msgid ":ref:`PhysicsDirectBodyState3D<class_PhysicsDirectBodyState3D>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:139
+msgid ":ref:`body_get_direct_state<class_PhysicsServer3D_method_body_get_direct_state>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:141
+msgid ":ref:`body_get_max_contacts_reported<class_PhysicsServer3D_method_body_get_max_contacts_reported>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:143
+msgid ":ref:`BodyMode<enum_PhysicsServer3D_BodyMode>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:143
+msgid ":ref:`body_get_mode<class_PhysicsServer3D_method_body_get_mode>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:145
+msgid ":ref:`body_get_object_instance_id<class_PhysicsServer3D_method_body_get_object_instance_id>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:147
+msgid ":ref:`body_get_param<class_PhysicsServer3D_method_body_get_param>`\\ (\\ body\\: :ref:`RID<class_RID>`, param\\: :ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:149
+msgid ":ref:`body_get_shape<class_PhysicsServer3D_method_body_get_shape>`\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:151
+msgid ":ref:`body_get_shape_count<class_PhysicsServer3D_method_body_get_shape_count>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:153
+msgid ":ref:`body_get_shape_transform<class_PhysicsServer3D_method_body_get_shape_transform>`\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:155
+msgid ":ref:`body_get_space<class_PhysicsServer3D_method_body_get_space>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:157
+msgid ":ref:`body_get_state<class_PhysicsServer3D_method_body_get_state>`\\ (\\ body\\: :ref:`RID<class_RID>`, state\\: :ref:`BodyState<enum_PhysicsServer3D_BodyState>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:159
+#: ../../classes/class_physicsserver3d.rst:161
+#: ../../classes/class_physicsserver3d.rst:163
+#: ../../classes/class_physicsserver3d.rst:211
+#: ../../classes/class_physicsserver3d.rst:231
+#: ../../classes/class_physicsserver3d.rst:243
+#: ../../classes/class_physicsserver3d.rst:261
+#: ../../classes/class_physicsserver3d.rst:343
+#: ../../classes/class_physicsserver3d.rst:389
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:159
+msgid ":ref:`body_is_axis_locked<class_PhysicsServer3D_method_body_is_axis_locked>`\\ (\\ body\\: :ref:`RID<class_RID>`, axis\\: :ref:`BodyAxis<enum_PhysicsServer3D_BodyAxis>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:161
+msgid ":ref:`body_is_continuous_collision_detection_enabled<class_PhysicsServer3D_method_body_is_continuous_collision_detection_enabled>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:163
+msgid ":ref:`body_is_omitting_force_integration<class_PhysicsServer3D_method_body_is_omitting_force_integration>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:165
+msgid ":ref:`body_remove_collision_exception<class_PhysicsServer3D_method_body_remove_collision_exception>`\\ (\\ body\\: :ref:`RID<class_RID>`, excepted_body\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:167
+msgid ":ref:`body_remove_shape<class_PhysicsServer3D_method_body_remove_shape>`\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:169
+msgid ":ref:`body_reset_mass_properties<class_PhysicsServer3D_method_body_reset_mass_properties>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:171
+msgid ":ref:`body_set_axis_lock<class_PhysicsServer3D_method_body_set_axis_lock>`\\ (\\ body\\: :ref:`RID<class_RID>`, axis\\: :ref:`BodyAxis<enum_PhysicsServer3D_BodyAxis>`, lock\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:173
+msgid ":ref:`body_set_axis_velocity<class_PhysicsServer3D_method_body_set_axis_velocity>`\\ (\\ body\\: :ref:`RID<class_RID>`, axis_velocity\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:175
+msgid ":ref:`body_set_collision_layer<class_PhysicsServer3D_method_body_set_collision_layer>`\\ (\\ body\\: :ref:`RID<class_RID>`, layer\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:177
+msgid ":ref:`body_set_collision_mask<class_PhysicsServer3D_method_body_set_collision_mask>`\\ (\\ body\\: :ref:`RID<class_RID>`, mask\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:179
+msgid ":ref:`body_set_collision_priority<class_PhysicsServer3D_method_body_set_collision_priority>`\\ (\\ body\\: :ref:`RID<class_RID>`, priority\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:181
+msgid ":ref:`body_set_constant_force<class_PhysicsServer3D_method_body_set_constant_force>`\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:183
+msgid ":ref:`body_set_constant_torque<class_PhysicsServer3D_method_body_set_constant_torque>`\\ (\\ body\\: :ref:`RID<class_RID>`, torque\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:185
+msgid ":ref:`body_set_enable_continuous_collision_detection<class_PhysicsServer3D_method_body_set_enable_continuous_collision_detection>`\\ (\\ body\\: :ref:`RID<class_RID>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:187
+msgid ":ref:`body_set_force_integration_callback<class_PhysicsServer3D_method_body_set_force_integration_callback>`\\ (\\ body\\: :ref:`RID<class_RID>`, callable\\: :ref:`Callable<class_Callable>`, userdata\\: :ref:`Variant<class_Variant>` = null\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:189
+msgid ":ref:`body_set_max_contacts_reported<class_PhysicsServer3D_method_body_set_max_contacts_reported>`\\ (\\ body\\: :ref:`RID<class_RID>`, amount\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:191
+msgid ":ref:`body_set_mode<class_PhysicsServer3D_method_body_set_mode>`\\ (\\ body\\: :ref:`RID<class_RID>`, mode\\: :ref:`BodyMode<enum_PhysicsServer3D_BodyMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:193
+msgid ":ref:`body_set_omit_force_integration<class_PhysicsServer3D_method_body_set_omit_force_integration>`\\ (\\ body\\: :ref:`RID<class_RID>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:195
+msgid ":ref:`body_set_param<class_PhysicsServer3D_method_body_set_param>`\\ (\\ body\\: :ref:`RID<class_RID>`, param\\: :ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:197
+msgid ":ref:`body_set_ray_pickable<class_PhysicsServer3D_method_body_set_ray_pickable>`\\ (\\ body\\: :ref:`RID<class_RID>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:199
+msgid ":ref:`body_set_shape<class_PhysicsServer3D_method_body_set_shape>`\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, shape\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:201
+msgid ":ref:`body_set_shape_disabled<class_PhysicsServer3D_method_body_set_shape_disabled>`\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:203
+msgid ":ref:`body_set_shape_transform<class_PhysicsServer3D_method_body_set_shape_transform>`\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:205
+msgid ":ref:`body_set_space<class_PhysicsServer3D_method_body_set_space>`\\ (\\ body\\: :ref:`RID<class_RID>`, space\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:207
+msgid ":ref:`body_set_state<class_PhysicsServer3D_method_body_set_state>`\\ (\\ body\\: :ref:`RID<class_RID>`, state\\: :ref:`BodyState<enum_PhysicsServer3D_BodyState>`, value\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:209
+msgid ":ref:`body_set_state_sync_callback<class_PhysicsServer3D_method_body_set_state_sync_callback>`\\ (\\ body\\: :ref:`RID<class_RID>`, callable\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:211
+msgid ":ref:`body_test_motion<class_PhysicsServer3D_method_body_test_motion>`\\ (\\ body\\: :ref:`RID<class_RID>`, parameters\\: :ref:`PhysicsTestMotionParameters3D<class_PhysicsTestMotionParameters3D>`, result\\: :ref:`PhysicsTestMotionResult3D<class_PhysicsTestMotionResult3D>` = null\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:213
+msgid ":ref:`box_shape_create<class_PhysicsServer3D_method_box_shape_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:215
+msgid ":ref:`capsule_shape_create<class_PhysicsServer3D_method_capsule_shape_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:217
+msgid ":ref:`concave_polygon_shape_create<class_PhysicsServer3D_method_concave_polygon_shape_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:219
+msgid ":ref:`cone_twist_joint_get_param<class_PhysicsServer3D_method_cone_twist_joint_get_param>`\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`ConeTwistJointParam<enum_PhysicsServer3D_ConeTwistJointParam>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:221
+msgid ":ref:`cone_twist_joint_set_param<class_PhysicsServer3D_method_cone_twist_joint_set_param>`\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`ConeTwistJointParam<enum_PhysicsServer3D_ConeTwistJointParam>`, value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:223
+msgid ":ref:`convex_polygon_shape_create<class_PhysicsServer3D_method_convex_polygon_shape_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:225
+msgid ":ref:`custom_shape_create<class_PhysicsServer3D_method_custom_shape_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:227
+msgid ":ref:`cylinder_shape_create<class_PhysicsServer3D_method_cylinder_shape_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:229
+msgid ":ref:`free_rid<class_PhysicsServer3D_method_free_rid>`\\ (\\ rid\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:231
+msgid ":ref:`generic_6dof_joint_get_flag<class_PhysicsServer3D_method_generic_6dof_joint_get_flag>`\\ (\\ joint\\: :ref:`RID<class_RID>`, axis\\: :ref:`Axis<enum_Vector3_Axis>`, flag\\: :ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:233
+msgid ":ref:`generic_6dof_joint_get_param<class_PhysicsServer3D_method_generic_6dof_joint_get_param>`\\ (\\ joint\\: :ref:`RID<class_RID>`, axis\\: :ref:`Axis<enum_Vector3_Axis>`, param\\: :ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:235
+msgid ":ref:`generic_6dof_joint_set_flag<class_PhysicsServer3D_method_generic_6dof_joint_set_flag>`\\ (\\ joint\\: :ref:`RID<class_RID>`, axis\\: :ref:`Axis<enum_Vector3_Axis>`, flag\\: :ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:237
+msgid ":ref:`generic_6dof_joint_set_param<class_PhysicsServer3D_method_generic_6dof_joint_set_param>`\\ (\\ joint\\: :ref:`RID<class_RID>`, axis\\: :ref:`Axis<enum_Vector3_Axis>`, param\\: :ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>`, value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:239
+msgid ":ref:`get_process_info<class_PhysicsServer3D_method_get_process_info>`\\ (\\ process_info\\: :ref:`ProcessInfo<enum_PhysicsServer3D_ProcessInfo>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:241
+msgid ":ref:`heightmap_shape_create<class_PhysicsServer3D_method_heightmap_shape_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:243
+msgid ":ref:`hinge_joint_get_flag<class_PhysicsServer3D_method_hinge_joint_get_flag>`\\ (\\ joint\\: :ref:`RID<class_RID>`, flag\\: :ref:`HingeJointFlag<enum_PhysicsServer3D_HingeJointFlag>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:245
+msgid ":ref:`hinge_joint_get_param<class_PhysicsServer3D_method_hinge_joint_get_param>`\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:247
+msgid ":ref:`hinge_joint_set_flag<class_PhysicsServer3D_method_hinge_joint_set_flag>`\\ (\\ joint\\: :ref:`RID<class_RID>`, flag\\: :ref:`HingeJointFlag<enum_PhysicsServer3D_HingeJointFlag>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:249
+msgid ":ref:`hinge_joint_set_param<class_PhysicsServer3D_method_hinge_joint_set_param>`\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>`, value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:251
+msgid ":ref:`joint_clear<class_PhysicsServer3D_method_joint_clear>`\\ (\\ joint\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:253
+msgid ":ref:`joint_create<class_PhysicsServer3D_method_joint_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:255
+msgid ":ref:`joint_disable_collisions_between_bodies<class_PhysicsServer3D_method_joint_disable_collisions_between_bodies>`\\ (\\ joint\\: :ref:`RID<class_RID>`, disable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:257
+msgid ":ref:`joint_get_solver_priority<class_PhysicsServer3D_method_joint_get_solver_priority>`\\ (\\ joint\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:259
+msgid ":ref:`JointType<enum_PhysicsServer3D_JointType>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:259
+msgid ":ref:`joint_get_type<class_PhysicsServer3D_method_joint_get_type>`\\ (\\ joint\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:261
+msgid ":ref:`joint_is_disabled_collisions_between_bodies<class_PhysicsServer3D_method_joint_is_disabled_collisions_between_bodies>`\\ (\\ joint\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:263
+msgid ":ref:`joint_make_cone_twist<class_PhysicsServer3D_method_joint_make_cone_twist>`\\ (\\ joint\\: :ref:`RID<class_RID>`, body_A\\: :ref:`RID<class_RID>`, local_ref_A\\: :ref:`Transform3D<class_Transform3D>`, body_B\\: :ref:`RID<class_RID>`, local_ref_B\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:265
+msgid ":ref:`joint_make_generic_6dof<class_PhysicsServer3D_method_joint_make_generic_6dof>`\\ (\\ joint\\: :ref:`RID<class_RID>`, body_A\\: :ref:`RID<class_RID>`, local_ref_A\\: :ref:`Transform3D<class_Transform3D>`, body_B\\: :ref:`RID<class_RID>`, local_ref_B\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:267
+msgid ":ref:`joint_make_hinge<class_PhysicsServer3D_method_joint_make_hinge>`\\ (\\ joint\\: :ref:`RID<class_RID>`, body_A\\: :ref:`RID<class_RID>`, hinge_A\\: :ref:`Transform3D<class_Transform3D>`, body_B\\: :ref:`RID<class_RID>`, hinge_B\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:269
+msgid ":ref:`joint_make_pin<class_PhysicsServer3D_method_joint_make_pin>`\\ (\\ joint\\: :ref:`RID<class_RID>`, body_A\\: :ref:`RID<class_RID>`, local_A\\: :ref:`Vector3<class_Vector3>`, body_B\\: :ref:`RID<class_RID>`, local_B\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:271
+msgid ":ref:`joint_make_slider<class_PhysicsServer3D_method_joint_make_slider>`\\ (\\ joint\\: :ref:`RID<class_RID>`, body_A\\: :ref:`RID<class_RID>`, local_ref_A\\: :ref:`Transform3D<class_Transform3D>`, body_B\\: :ref:`RID<class_RID>`, local_ref_B\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:273
+msgid ":ref:`joint_set_solver_priority<class_PhysicsServer3D_method_joint_set_solver_priority>`\\ (\\ joint\\: :ref:`RID<class_RID>`, priority\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:275
+msgid ":ref:`pin_joint_get_local_a<class_PhysicsServer3D_method_pin_joint_get_local_a>`\\ (\\ joint\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:277
+msgid ":ref:`pin_joint_get_local_b<class_PhysicsServer3D_method_pin_joint_get_local_b>`\\ (\\ joint\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:279
+msgid ":ref:`pin_joint_get_param<class_PhysicsServer3D_method_pin_joint_get_param>`\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`PinJointParam<enum_PhysicsServer3D_PinJointParam>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:281
+msgid ":ref:`pin_joint_set_local_a<class_PhysicsServer3D_method_pin_joint_set_local_a>`\\ (\\ joint\\: :ref:`RID<class_RID>`, local_A\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:283
+msgid ":ref:`pin_joint_set_local_b<class_PhysicsServer3D_method_pin_joint_set_local_b>`\\ (\\ joint\\: :ref:`RID<class_RID>`, local_B\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:285
+msgid ":ref:`pin_joint_set_param<class_PhysicsServer3D_method_pin_joint_set_param>`\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`PinJointParam<enum_PhysicsServer3D_PinJointParam>`, value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:287
+msgid ":ref:`separation_ray_shape_create<class_PhysicsServer3D_method_separation_ray_shape_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:289
+msgid ":ref:`set_active<class_PhysicsServer3D_method_set_active>`\\ (\\ active\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:291
+msgid ":ref:`shape_get_data<class_PhysicsServer3D_method_shape_get_data>`\\ (\\ shape\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:293
+msgid ":ref:`shape_get_margin<class_PhysicsServer3D_method_shape_get_margin>`\\ (\\ shape\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:295
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:295
+msgid ":ref:`shape_get_type<class_PhysicsServer3D_method_shape_get_type>`\\ (\\ shape\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:297
+msgid ":ref:`shape_set_data<class_PhysicsServer3D_method_shape_set_data>`\\ (\\ shape\\: :ref:`RID<class_RID>`, data\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:299
+msgid ":ref:`shape_set_margin<class_PhysicsServer3D_method_shape_set_margin>`\\ (\\ shape\\: :ref:`RID<class_RID>`, margin\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:301
+msgid ":ref:`slider_joint_get_param<class_PhysicsServer3D_method_slider_joint_get_param>`\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:303
+msgid ":ref:`slider_joint_set_param<class_PhysicsServer3D_method_slider_joint_set_param>`\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>`, value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:305
+msgid ":ref:`soft_body_add_collision_exception<class_PhysicsServer3D_method_soft_body_add_collision_exception>`\\ (\\ body\\: :ref:`RID<class_RID>`, body_b\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:307
+msgid ":ref:`soft_body_apply_central_force<class_PhysicsServer3D_method_soft_body_apply_central_force>`\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:309
+msgid ":ref:`soft_body_apply_central_impulse<class_PhysicsServer3D_method_soft_body_apply_central_impulse>`\\ (\\ body\\: :ref:`RID<class_RID>`, impulse\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:311
+msgid ":ref:`soft_body_apply_point_force<class_PhysicsServer3D_method_soft_body_apply_point_force>`\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`, force\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:313
+msgid ":ref:`soft_body_apply_point_impulse<class_PhysicsServer3D_method_soft_body_apply_point_impulse>`\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`, impulse\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:315
+msgid ":ref:`soft_body_create<class_PhysicsServer3D_method_soft_body_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:317
+msgid ":ref:`AABB<class_AABB>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:317
+msgid ":ref:`soft_body_get_bounds<class_PhysicsServer3D_method_soft_body_get_bounds>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:319
+msgid ":ref:`soft_body_get_collision_layer<class_PhysicsServer3D_method_soft_body_get_collision_layer>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:321
+msgid ":ref:`soft_body_get_collision_mask<class_PhysicsServer3D_method_soft_body_get_collision_mask>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:323
+msgid ":ref:`soft_body_get_damping_coefficient<class_PhysicsServer3D_method_soft_body_get_damping_coefficient>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:325
+msgid ":ref:`soft_body_get_drag_coefficient<class_PhysicsServer3D_method_soft_body_get_drag_coefficient>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:327
+msgid ":ref:`soft_body_get_linear_stiffness<class_PhysicsServer3D_method_soft_body_get_linear_stiffness>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:329
+msgid ":ref:`soft_body_get_point_global_position<class_PhysicsServer3D_method_soft_body_get_point_global_position>`\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:331
+msgid ":ref:`soft_body_get_pressure_coefficient<class_PhysicsServer3D_method_soft_body_get_pressure_coefficient>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:333
+msgid ":ref:`soft_body_get_shrinking_factor<class_PhysicsServer3D_method_soft_body_get_shrinking_factor>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:335
+msgid ":ref:`soft_body_get_simulation_precision<class_PhysicsServer3D_method_soft_body_get_simulation_precision>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:337
+msgid ":ref:`soft_body_get_space<class_PhysicsServer3D_method_soft_body_get_space>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:339
+msgid ":ref:`soft_body_get_state<class_PhysicsServer3D_method_soft_body_get_state>`\\ (\\ body\\: :ref:`RID<class_RID>`, state\\: :ref:`BodyState<enum_PhysicsServer3D_BodyState>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:341
+msgid ":ref:`soft_body_get_total_mass<class_PhysicsServer3D_method_soft_body_get_total_mass>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:343
+msgid ":ref:`soft_body_is_point_pinned<class_PhysicsServer3D_method_soft_body_is_point_pinned>`\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:345
+msgid ":ref:`soft_body_move_point<class_PhysicsServer3D_method_soft_body_move_point>`\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`, global_position\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:347
+msgid ":ref:`soft_body_pin_point<class_PhysicsServer3D_method_soft_body_pin_point>`\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`, pin\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:349
+msgid ":ref:`soft_body_remove_all_pinned_points<class_PhysicsServer3D_method_soft_body_remove_all_pinned_points>`\\ (\\ body\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:351
+msgid ":ref:`soft_body_remove_collision_exception<class_PhysicsServer3D_method_soft_body_remove_collision_exception>`\\ (\\ body\\: :ref:`RID<class_RID>`, body_b\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:353
+msgid ":ref:`soft_body_set_collision_layer<class_PhysicsServer3D_method_soft_body_set_collision_layer>`\\ (\\ body\\: :ref:`RID<class_RID>`, layer\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:355
+msgid ":ref:`soft_body_set_collision_mask<class_PhysicsServer3D_method_soft_body_set_collision_mask>`\\ (\\ body\\: :ref:`RID<class_RID>`, mask\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:357
+msgid ":ref:`soft_body_set_damping_coefficient<class_PhysicsServer3D_method_soft_body_set_damping_coefficient>`\\ (\\ body\\: :ref:`RID<class_RID>`, damping_coefficient\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:359
+msgid ":ref:`soft_body_set_drag_coefficient<class_PhysicsServer3D_method_soft_body_set_drag_coefficient>`\\ (\\ body\\: :ref:`RID<class_RID>`, drag_coefficient\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:361
+msgid ":ref:`soft_body_set_linear_stiffness<class_PhysicsServer3D_method_soft_body_set_linear_stiffness>`\\ (\\ body\\: :ref:`RID<class_RID>`, stiffness\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:363
+msgid ":ref:`soft_body_set_mesh<class_PhysicsServer3D_method_soft_body_set_mesh>`\\ (\\ body\\: :ref:`RID<class_RID>`, mesh\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:365
+msgid ":ref:`soft_body_set_pressure_coefficient<class_PhysicsServer3D_method_soft_body_set_pressure_coefficient>`\\ (\\ body\\: :ref:`RID<class_RID>`, pressure_coefficient\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:367
+msgid ":ref:`soft_body_set_ray_pickable<class_PhysicsServer3D_method_soft_body_set_ray_pickable>`\\ (\\ body\\: :ref:`RID<class_RID>`, enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:369
+msgid ":ref:`soft_body_set_shrinking_factor<class_PhysicsServer3D_method_soft_body_set_shrinking_factor>`\\ (\\ body\\: :ref:`RID<class_RID>`, shrinking_factor\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:371
+msgid ":ref:`soft_body_set_simulation_precision<class_PhysicsServer3D_method_soft_body_set_simulation_precision>`\\ (\\ body\\: :ref:`RID<class_RID>`, simulation_precision\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:373
+msgid ":ref:`soft_body_set_space<class_PhysicsServer3D_method_soft_body_set_space>`\\ (\\ body\\: :ref:`RID<class_RID>`, space\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:375
+msgid ":ref:`soft_body_set_state<class_PhysicsServer3D_method_soft_body_set_state>`\\ (\\ body\\: :ref:`RID<class_RID>`, state\\: :ref:`BodyState<enum_PhysicsServer3D_BodyState>`, variant\\: :ref:`Variant<class_Variant>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:377
+msgid ":ref:`soft_body_set_total_mass<class_PhysicsServer3D_method_soft_body_set_total_mass>`\\ (\\ body\\: :ref:`RID<class_RID>`, total_mass\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:379
+msgid ":ref:`soft_body_set_transform<class_PhysicsServer3D_method_soft_body_set_transform>`\\ (\\ body\\: :ref:`RID<class_RID>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:381
+msgid ":ref:`soft_body_update_rendering_server<class_PhysicsServer3D_method_soft_body_update_rendering_server>`\\ (\\ body\\: :ref:`RID<class_RID>`, rendering_server_handler\\: :ref:`PhysicsServer3DRenderingServerHandler<class_PhysicsServer3DRenderingServerHandler>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:383
+msgid ":ref:`space_create<class_PhysicsServer3D_method_space_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:385
+msgid ":ref:`PhysicsDirectSpaceState3D<class_PhysicsDirectSpaceState3D>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:385
+msgid ":ref:`space_get_direct_state<class_PhysicsServer3D_method_space_get_direct_state>`\\ (\\ space\\: :ref:`RID<class_RID>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:387
+msgid ":ref:`space_get_param<class_PhysicsServer3D_method_space_get_param>`\\ (\\ space\\: :ref:`RID<class_RID>`, param\\: :ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:389
+msgid ":ref:`space_is_active<class_PhysicsServer3D_method_space_is_active>`\\ (\\ space\\: :ref:`RID<class_RID>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:391
+msgid ":ref:`space_set_active<class_PhysicsServer3D_method_space_set_active>`\\ (\\ space\\: :ref:`RID<class_RID>`, active\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:393
+msgid ":ref:`space_set_param<class_PhysicsServer3D_method_space_set_param>`\\ (\\ space\\: :ref:`RID<class_RID>`, param\\: :ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>`, value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:395
+msgid ":ref:`sphere_shape_create<class_PhysicsServer3D_method_sphere_shape_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:397
+msgid ":ref:`world_boundary_shape_create<class_PhysicsServer3D_method_world_boundary_shape_create>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:407
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:413
+msgid "enum **JointType**: :ref:`🔗<enum_PhysicsServer3D_JointType>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:419
+msgid ":ref:`JointType<enum_PhysicsServer3D_JointType>` **JOINT_TYPE_PIN** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:421
+msgid "The :ref:`Joint3D<class_Joint3D>` is a :ref:`PinJoint3D<class_PinJoint3D>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:427
+msgid ":ref:`JointType<enum_PhysicsServer3D_JointType>` **JOINT_TYPE_HINGE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:429
+msgid "The :ref:`Joint3D<class_Joint3D>` is a :ref:`HingeJoint3D<class_HingeJoint3D>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:435
+msgid ":ref:`JointType<enum_PhysicsServer3D_JointType>` **JOINT_TYPE_SLIDER** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:437
+msgid "The :ref:`Joint3D<class_Joint3D>` is a :ref:`SliderJoint3D<class_SliderJoint3D>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:443
+msgid ":ref:`JointType<enum_PhysicsServer3D_JointType>` **JOINT_TYPE_CONE_TWIST** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:445
+msgid "The :ref:`Joint3D<class_Joint3D>` is a :ref:`ConeTwistJoint3D<class_ConeTwistJoint3D>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:451
+msgid ":ref:`JointType<enum_PhysicsServer3D_JointType>` **JOINT_TYPE_6DOF** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:453
+msgid "The :ref:`Joint3D<class_Joint3D>` is a :ref:`Generic6DOFJoint3D<class_Generic6DOFJoint3D>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:459
+msgid ":ref:`JointType<enum_PhysicsServer3D_JointType>` **JOINT_TYPE_MAX** = ``5``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:461
+msgid "Represents the size of the :ref:`JointType<enum_PhysicsServer3D_JointType>` enum."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:471
+msgid "enum **PinJointParam**: :ref:`🔗<enum_PhysicsServer3D_PinJointParam>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:477
+msgid ":ref:`PinJointParam<enum_PhysicsServer3D_PinJointParam>` **PIN_JOINT_BIAS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:479
+msgid "The strength with which the pinned objects try to stay in positional relation to each other. The higher, the stronger."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:481
+#: ../../classes/class_physicsserver3d.rst:491
+#: ../../classes/class_physicsserver3d.rst:501
+#: ../../classes/class_physicsserver3d.rst:521
+#: ../../classes/class_physicsserver3d.rst:547
+#: ../../classes/class_physicsserver3d.rst:565
+#: ../../classes/class_physicsserver3d.rst:643
+#: ../../classes/class_physicsserver3d.rst:653
+#: ../../classes/class_physicsserver3d.rst:663
+#: ../../classes/class_physicsserver3d.rst:673
+#: ../../classes/class_physicsserver3d.rst:683
+#: ../../classes/class_physicsserver3d.rst:693
+#: ../../classes/class_physicsserver3d.rst:703
+#: ../../classes/class_physicsserver3d.rst:713
+#: ../../classes/class_physicsserver3d.rst:723
+#: ../../classes/class_physicsserver3d.rst:733
+#: ../../classes/class_physicsserver3d.rst:743
+#: ../../classes/class_physicsserver3d.rst:753
+#: ../../classes/class_physicsserver3d.rst:763
+#: ../../classes/class_physicsserver3d.rst:773
+#: ../../classes/class_physicsserver3d.rst:783
+#: ../../classes/class_physicsserver3d.rst:793
+#: ../../classes/class_physicsserver3d.rst:803
+#: ../../classes/class_physicsserver3d.rst:813
+#: ../../classes/class_physicsserver3d.rst:823
+#: ../../classes/class_physicsserver3d.rst:833
+#: ../../classes/class_physicsserver3d.rst:881
+#: ../../classes/class_physicsserver3d.rst:891
+#: ../../classes/class_physicsserver3d.rst:901
+#: ../../classes/class_physicsserver3d.rst:937
+#: ../../classes/class_physicsserver3d.rst:947
+#: ../../classes/class_physicsserver3d.rst:957
+#: ../../classes/class_physicsserver3d.rst:1035
+#: ../../classes/class_physicsserver3d.rst:1045
+#: ../../classes/class_physicsserver3d.rst:1055
+#: ../../classes/class_physicsserver3d.rst:1065
+#: ../../classes/class_physicsserver3d.rst:1075
+#: ../../classes/class_physicsserver3d.rst:1809
+#: ../../classes/class_physicsserver3d.rst:1819
+msgid "\\ **Note:** Only supported when using GodotPhysics3D. This parameter is ignored when using Jolt Physics."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:487
+msgid ":ref:`PinJointParam<enum_PhysicsServer3D_PinJointParam>` **PIN_JOINT_DAMPING** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:489
+msgid "The strength with which the pinned objects try to stay in velocity relation to each other. The higher, the stronger."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:497
+msgid ":ref:`PinJointParam<enum_PhysicsServer3D_PinJointParam>` **PIN_JOINT_IMPULSE_CLAMP** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:499
+msgid "If above 0, this value is the maximum value for an impulse that this Joint3D puts on its ends."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:511
+msgid "enum **HingeJointParam**: :ref:`🔗<enum_PhysicsServer3D_HingeJointParam>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:517
+msgid ":ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>` **HINGE_JOINT_BIAS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:519
+msgid "The speed with which the two bodies get pulled together when they move in different directions."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:527
+msgid ":ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>` **HINGE_JOINT_LIMIT_UPPER** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:529
+msgid "The maximum rotation across the Hinge."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:535
+msgid ":ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>` **HINGE_JOINT_LIMIT_LOWER** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:537
+msgid "The minimum rotation across the Hinge."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:543
+msgid ":ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>` **HINGE_JOINT_LIMIT_BIAS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:545
+msgid "The speed with which the rotation across the axis perpendicular to the hinge gets corrected."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:553
+msgid ":ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>` **HINGE_JOINT_LIMIT_SOFTNESS** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:555
+msgid "**Note:** Only supported when using GodotPhysics3D. This parameter is ignored when using Jolt Physics."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:561
+msgid ":ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>` **HINGE_JOINT_LIMIT_RELAXATION** = ``5``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:563
+msgid "The lower this value, the more the rotation gets slowed down."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:571
+msgid ":ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>` **HINGE_JOINT_MOTOR_TARGET_VELOCITY** = ``6``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:573
+msgid "Target speed for the motor."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:579
+msgid ":ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>` **HINGE_JOINT_MOTOR_MAX_IMPULSE** = ``7``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:581
+msgid "Maximum acceleration for the motor."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:591
+msgid "enum **HingeJointFlag**: :ref:`🔗<enum_PhysicsServer3D_HingeJointFlag>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:597
+msgid ":ref:`HingeJointFlag<enum_PhysicsServer3D_HingeJointFlag>` **HINGE_JOINT_FLAG_USE_LIMIT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:599
+msgid "If ``true``, the Hinge has a maximum and a minimum rotation."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:605
+msgid ":ref:`HingeJointFlag<enum_PhysicsServer3D_HingeJointFlag>` **HINGE_JOINT_FLAG_ENABLE_MOTOR** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:607
+msgid "If ``true``, a motor turns the Hinge."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:617
+msgid "enum **SliderJointParam**: :ref:`🔗<enum_PhysicsServer3D_SliderJointParam>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:623
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_LINEAR_LIMIT_UPPER** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:625
+msgid "The maximum difference between the pivot points on their X axis before damping happens."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:631
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_LINEAR_LIMIT_LOWER** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:633
+msgid "The minimum difference between the pivot points on their X axis before damping happens."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:639
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_LINEAR_LIMIT_SOFTNESS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:641
+msgid "A factor applied to the movement across the slider axis once the limits get surpassed. The lower, the slower the movement."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:649
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_LINEAR_LIMIT_RESTITUTION** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:651
+msgid "The amount of restitution once the limits are surpassed. The lower, the more velocity-energy gets lost."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:659
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_LINEAR_LIMIT_DAMPING** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:661
+msgid "The amount of damping once the slider limits are surpassed."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:669
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_LINEAR_MOTION_SOFTNESS** = ``5``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:671
+msgid "A factor applied to the movement across the slider axis as long as the slider is in the limits. The lower, the slower the movement."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:679
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_LINEAR_MOTION_RESTITUTION** = ``6``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:681
+msgid "The amount of restitution inside the slider limits."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:689
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_LINEAR_MOTION_DAMPING** = ``7``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:691
+msgid "The amount of damping inside the slider limits."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:699
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_LINEAR_ORTHOGONAL_SOFTNESS** = ``8``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:701
+msgid "A factor applied to the movement across axes orthogonal to the slider."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:709
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_LINEAR_ORTHOGONAL_RESTITUTION** = ``9``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:711
+msgid "The amount of restitution when movement is across axes orthogonal to the slider."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:719
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_LINEAR_ORTHOGONAL_DAMPING** = ``10``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:721
+msgid "The amount of damping when movement is across axes orthogonal to the slider."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:729
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_ANGULAR_LIMIT_UPPER** = ``11``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:731
+msgid "The upper limit of rotation in the slider."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:739
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_ANGULAR_LIMIT_LOWER** = ``12``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:741
+msgid "The lower limit of rotation in the slider."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:749
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_ANGULAR_LIMIT_SOFTNESS** = ``13``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:751
+msgid "A factor applied to the all rotation once the limit is surpassed."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:759
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_ANGULAR_LIMIT_RESTITUTION** = ``14``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:761
+msgid "The amount of restitution of the rotation when the limit is surpassed."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:769
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_ANGULAR_LIMIT_DAMPING** = ``15``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:771
+msgid "The amount of damping of the rotation when the limit is surpassed."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:779
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_ANGULAR_MOTION_SOFTNESS** = ``16``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:781
+msgid "A factor that gets applied to the all rotation in the limits."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:789
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_ANGULAR_MOTION_RESTITUTION** = ``17``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:791
+msgid "The amount of restitution of the rotation in the limits."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:799
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_ANGULAR_MOTION_DAMPING** = ``18``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:801
+msgid "The amount of damping of the rotation in the limits."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:809
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_ANGULAR_ORTHOGONAL_SOFTNESS** = ``19``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:811
+msgid "A factor that gets applied to the all rotation across axes orthogonal to the slider."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:819
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_ANGULAR_ORTHOGONAL_RESTITUTION** = ``20``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:821
+msgid "The amount of restitution of the rotation across axes orthogonal to the slider."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:829
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_ANGULAR_ORTHOGONAL_DAMPING** = ``21``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:831
+msgid "The amount of damping of the rotation across axes orthogonal to the slider."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:839
+msgid ":ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` **SLIDER_JOINT_MAX** = ``22``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:841
+msgid "Represents the size of the :ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>` enum."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:851
+msgid "enum **ConeTwistJointParam**: :ref:`🔗<enum_PhysicsServer3D_ConeTwistJointParam>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:857
+msgid ":ref:`ConeTwistJointParam<enum_PhysicsServer3D_ConeTwistJointParam>` **CONE_TWIST_JOINT_SWING_SPAN** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:859
+msgid "Swing is rotation from side to side, around the axis perpendicular to the twist axis."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:861
+msgid "The swing span defines, how much rotation will not get corrected along the swing axis."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:863
+msgid "Could be defined as looseness in the :ref:`ConeTwistJoint3D<class_ConeTwistJoint3D>`. If below 0.05, this behavior is locked."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:869
+msgid ":ref:`ConeTwistJointParam<enum_PhysicsServer3D_ConeTwistJointParam>` **CONE_TWIST_JOINT_TWIST_SPAN** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:871
+msgid "Twist is the rotation around the twist axis, this value defined how far the joint can twist. Twist is locked if below 0.05."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:877
+msgid ":ref:`ConeTwistJointParam<enum_PhysicsServer3D_ConeTwistJointParam>` **CONE_TWIST_JOINT_BIAS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:879
+msgid "The speed with which the swing or twist will take place. The higher, the faster."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:887
+msgid ":ref:`ConeTwistJointParam<enum_PhysicsServer3D_ConeTwistJointParam>` **CONE_TWIST_JOINT_SOFTNESS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:889
+msgid "The ease with which the Joint3D twists, if it's too low, it takes more force to twist the joint."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:897
+msgid ":ref:`ConeTwistJointParam<enum_PhysicsServer3D_ConeTwistJointParam>` **CONE_TWIST_JOINT_RELAXATION** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:899
+msgid "Defines, how fast the swing- and twist-speed-difference on both sides gets synced."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:911
+msgid "enum **G6DOFJointAxisParam**: :ref:`🔗<enum_PhysicsServer3D_G6DOFJointAxisParam>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:917
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_LINEAR_LOWER_LIMIT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:919
+msgid "The minimum difference between the pivot points' axes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:925
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_LINEAR_UPPER_LIMIT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:927
+msgid "The maximum difference between the pivot points' axes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:933
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_LINEAR_LIMIT_SOFTNESS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:935
+msgid "A factor that gets applied to the movement across the axes. The lower, the slower the movement."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:943
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_LINEAR_RESTITUTION** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:945
+msgid "The amount of restitution on the axes movement. The lower, the more velocity-energy gets lost."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:953
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_LINEAR_DAMPING** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:955
+msgid "The amount of damping that happens at the linear motion across the axes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:963
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_LINEAR_MOTOR_TARGET_VELOCITY** = ``5``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:965
+msgid "The velocity that the joint's linear motor will attempt to reach."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:971
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_LINEAR_MOTOR_FORCE_LIMIT** = ``6``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:973
+msgid "The maximum force that the linear motor can apply while trying to reach the target velocity."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:979
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_LINEAR_SPRING_STIFFNESS** = ``7``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:983
+#: ../../classes/class_physicsserver3d.rst:995
+#: ../../classes/class_physicsserver3d.rst:1007
+#: ../../classes/class_physicsserver3d.rst:1101
+#: ../../classes/class_physicsserver3d.rst:1113
+#: ../../classes/class_physicsserver3d.rst:1125
+#: ../../classes/class_physicsserver3d.rst:1171
+#: ../../classes/class_physicsserver3d.rst:1183
+#: ../../classes/class_physicsserver3d.rst:1855
+#: ../../classes/class_physicsserver3d.rst:1867
+#: ../../classes/class_physicsserver3d.rst:1879
+#: ../../classes/class_physicsserver3d.rst:1891
+#: ../../classes/class_physicsserver3d.rst:1903
+#: ../../classes/class_physicsserver3d.rst:1915
+msgid "There is currently no description for this enum. Please help us by `contributing one <https://contributing.godotengine.org/en/latest/documentation/class_reference.html>`__!"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:991
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_LINEAR_SPRING_DAMPING** = ``8``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1003
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_LINEAR_SPRING_EQUILIBRIUM_POINT** = ``9``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1015
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_LOWER_LIMIT** = ``10``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1017
+msgid "The minimum rotation in negative direction to break loose and rotate around the axes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1023
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_UPPER_LIMIT** = ``11``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1025
+msgid "The minimum rotation in positive direction to break loose and rotate around the axes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1031
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_LIMIT_SOFTNESS** = ``12``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1033
+msgid "A factor that gets multiplied onto all rotations across the axes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1041
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_DAMPING** = ``13``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1043
+msgid "The amount of rotational damping across the axes. The lower, the more damping occurs."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1051
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_RESTITUTION** = ``14``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1053
+msgid "The amount of rotational restitution across the axes. The lower, the more restitution occurs."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1061
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_FORCE_LIMIT** = ``15``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1063
+msgid "The maximum amount of force that can occur, when rotating around the axes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1071
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_ERP** = ``16``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1073
+msgid "When correcting the crossing of limits in rotation across the axes, this error tolerance factor defines how much the correction gets slowed down. The lower, the slower."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1081
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_MOTOR_TARGET_VELOCITY** = ``17``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1083
+msgid "Target speed for the motor at the axes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1089
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_MOTOR_FORCE_LIMIT** = ``18``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1091
+msgid "Maximum acceleration for the motor at the axes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1097
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_SPRING_STIFFNESS** = ``19``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1109
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_SPRING_DAMPING** = ``20``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1121
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_SPRING_EQUILIBRIUM_POINT** = ``21``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1133
+msgid ":ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_MAX** = ``22``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1135
+msgid "Represents the size of the :ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` enum."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1145
+msgid "enum **G6DOFJointAxisFlag**: :ref:`🔗<enum_PhysicsServer3D_G6DOFJointAxisFlag>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1151
+msgid ":ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>` **G6DOF_JOINT_FLAG_ENABLE_LINEAR_LIMIT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1153
+msgid "If set, linear motion is possible within the given limits."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1159
+msgid ":ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>` **G6DOF_JOINT_FLAG_ENABLE_ANGULAR_LIMIT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1161
+msgid "If set, rotational motion is possible."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1167
+msgid ":ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>` **G6DOF_JOINT_FLAG_ENABLE_ANGULAR_SPRING** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1179
+msgid ":ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>` **G6DOF_JOINT_FLAG_ENABLE_LINEAR_SPRING** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1191
+msgid ":ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>` **G6DOF_JOINT_FLAG_ENABLE_MOTOR** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1193
+msgid "If set, there is a rotational motor across these axes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1199
+msgid ":ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>` **G6DOF_JOINT_FLAG_ENABLE_LINEAR_MOTOR** = ``5``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1201
+msgid "If set, there is a linear motor on this axis that targets a specific velocity."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1207
+msgid ":ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>` **G6DOF_JOINT_FLAG_MAX** = ``6``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1209
+msgid "Represents the size of the :ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>` enum."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1219
+msgid "enum **ShapeType**: :ref:`🔗<enum_PhysicsServer3D_ShapeType>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1225
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **SHAPE_WORLD_BOUNDARY** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1227
+msgid "Constant for creating a world boundary shape (used by the :ref:`WorldBoundaryShape3D<class_WorldBoundaryShape3D>` resource)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1233
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **SHAPE_SEPARATION_RAY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1235
+msgid "Constant for creating a separation ray shape (used by the :ref:`SeparationRayShape3D<class_SeparationRayShape3D>` resource)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1241
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **SHAPE_SPHERE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1243
+msgid "Constant for creating a sphere shape (used by the :ref:`SphereShape3D<class_SphereShape3D>` resource)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1249
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **SHAPE_BOX** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1251
+msgid "Constant for creating a box shape (used by the :ref:`BoxShape3D<class_BoxShape3D>` resource)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1257
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **SHAPE_CAPSULE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1259
+msgid "Constant for creating a capsule shape (used by the :ref:`CapsuleShape3D<class_CapsuleShape3D>` resource)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1265
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **SHAPE_CYLINDER** = ``5``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1267
+msgid "Constant for creating a cylinder shape (used by the :ref:`CylinderShape3D<class_CylinderShape3D>` resource)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1273
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **SHAPE_CONVEX_POLYGON** = ``6``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1275
+msgid "Constant for creating a convex polygon shape (used by the :ref:`ConvexPolygonShape3D<class_ConvexPolygonShape3D>` resource)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1281
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **SHAPE_CONCAVE_POLYGON** = ``7``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1283
+msgid "Constant for creating a concave polygon (trimesh) shape (used by the :ref:`ConcavePolygonShape3D<class_ConcavePolygonShape3D>` resource)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1289
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **SHAPE_HEIGHTMAP** = ``8``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1291
+msgid "Constant for creating a heightmap shape (used by the :ref:`HeightMapShape3D<class_HeightMapShape3D>` resource)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1297
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **SHAPE_SOFT_BODY** = ``9``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1299
+msgid "Constant used internally for a soft body shape. Any attempt to create this kind of shape results in an error."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1305
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **SHAPE_CUSTOM** = ``10``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1307
+msgid "Constant used internally for a custom shape. Any attempt to create this kind of shape results in an error when using Godot Physics or Jolt Physics."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1317
+msgid "enum **AreaParameter**: :ref:`🔗<enum_PhysicsServer3D_AreaParameter>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1323
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_GRAVITY_OVERRIDE_MODE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1325
+msgid "Constant to set/get gravity override mode in an area. See :ref:`AreaSpaceOverrideMode<enum_PhysicsServer3D_AreaSpaceOverrideMode>` for possible values."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1331
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_GRAVITY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1333
+msgid "Constant to set/get gravity strength in an area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1339
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_GRAVITY_VECTOR** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1341
+msgid "Constant to set/get gravity vector/center in an area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1347
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_GRAVITY_IS_POINT** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1349
+msgid "Constant to set/get whether the gravity vector of an area is a direction, or a center point."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1355
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_GRAVITY_POINT_UNIT_DISTANCE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1357
+msgid "Constant to set/get the distance at which the gravity strength is equal to the gravity controlled by :ref:`AREA_PARAM_GRAVITY<class_PhysicsServer3D_constant_AREA_PARAM_GRAVITY>`. For example, on a planet 100 meters in radius with a surface gravity of 4.0 m/s², set the gravity to 4.0 and the unit distance to 100.0. The gravity will have falloff according to the inverse square law, so in the example, at 200 meters from the center the gravity will be 1.0 m/s² (twice the distance, 1/4th the gravity), at 50 meters it will be 16.0 m/s² (half the distance, 4x the gravity), and so on."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1359
+msgid "The above is true only when the unit distance is a positive number. When this is set to 0.0, the gravity will be constant regardless of distance."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1365
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_LINEAR_DAMP_OVERRIDE_MODE** = ``5``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1367
+msgid "Constant to set/get linear damping override mode in an area. See :ref:`AreaSpaceOverrideMode<enum_PhysicsServer3D_AreaSpaceOverrideMode>` for possible values."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1373
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_LINEAR_DAMP** = ``6``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1375
+msgid "Constant to set/get the linear damping factor of an area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1381
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_ANGULAR_DAMP_OVERRIDE_MODE** = ``7``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1383
+msgid "Constant to set/get angular damping override mode in an area. See :ref:`AreaSpaceOverrideMode<enum_PhysicsServer3D_AreaSpaceOverrideMode>` for possible values."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1389
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_ANGULAR_DAMP** = ``8``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1391
+msgid "Constant to set/get the angular damping factor of an area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1397
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_PRIORITY** = ``9``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1399
+msgid "Constant to set/get the priority (order of processing) of an area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1405
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_WIND_FORCE_MAGNITUDE** = ``10``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1407
+msgid "Constant to set/get the magnitude of area-specific wind force. This wind force only applies to :ref:`SoftBody3D<class_SoftBody3D>` nodes. Other physics bodies are currently not affected by wind."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1413
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_WIND_SOURCE** = ``11``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1415
+msgid "Constant to set/get the 3D vector that specifies the origin from which an area-specific wind blows."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1421
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_WIND_DIRECTION** = ``12``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1423
+msgid "Constant to set/get the 3D vector that specifies the direction in which an area-specific wind blows."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1429
+msgid ":ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_WIND_ATTENUATION_FACTOR** = ``13``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1431
+msgid "Constant to set/get the exponential rate at which wind force decreases with distance from its origin."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1441
+msgid "enum **AreaSpaceOverrideMode**: :ref:`🔗<enum_PhysicsServer3D_AreaSpaceOverrideMode>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1447
+msgid ":ref:`AreaSpaceOverrideMode<enum_PhysicsServer3D_AreaSpaceOverrideMode>` **AREA_SPACE_OVERRIDE_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1449
+msgid "This area does not affect gravity/damp. These are generally areas that exist only to detect collisions, and objects entering or exiting them."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1455
+msgid ":ref:`AreaSpaceOverrideMode<enum_PhysicsServer3D_AreaSpaceOverrideMode>` **AREA_SPACE_OVERRIDE_COMBINE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1457
+msgid "This area adds its gravity/damp values to whatever has been calculated so far. This way, many overlapping areas can combine their physics to make interesting effects."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1463
+msgid ":ref:`AreaSpaceOverrideMode<enum_PhysicsServer3D_AreaSpaceOverrideMode>` **AREA_SPACE_OVERRIDE_COMBINE_REPLACE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1465
+msgid "This area adds its gravity/damp values to whatever has been calculated so far. Then stops taking into account the rest of the areas, even the default one."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1471
+msgid ":ref:`AreaSpaceOverrideMode<enum_PhysicsServer3D_AreaSpaceOverrideMode>` **AREA_SPACE_OVERRIDE_REPLACE** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1473
+msgid "This area replaces any gravity/damp, even the default one, and stops taking into account the rest of the areas."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1479
+msgid ":ref:`AreaSpaceOverrideMode<enum_PhysicsServer3D_AreaSpaceOverrideMode>` **AREA_SPACE_OVERRIDE_REPLACE_COMBINE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1481
+msgid "This area replaces any gravity/damp calculated so far, but keeps calculating the rest of the areas, down to the default one."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1491
+msgid "enum **BodyMode**: :ref:`🔗<enum_PhysicsServer3D_BodyMode>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1497
+msgid ":ref:`BodyMode<enum_PhysicsServer3D_BodyMode>` **BODY_MODE_STATIC** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1499
+msgid "Constant for static bodies. In this mode, a body can be only moved by user code and doesn't collide with other bodies along its path when moved."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1505
+msgid ":ref:`BodyMode<enum_PhysicsServer3D_BodyMode>` **BODY_MODE_KINEMATIC** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1507
+msgid "Constant for kinematic bodies. In this mode, a body can be only moved by user code and collides with other bodies along its path."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1513
+msgid ":ref:`BodyMode<enum_PhysicsServer3D_BodyMode>` **BODY_MODE_RIGID** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1515
+msgid "Constant for rigid bodies. In this mode, a body can be pushed by other bodies and has forces applied."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1521
+msgid ":ref:`BodyMode<enum_PhysicsServer3D_BodyMode>` **BODY_MODE_RIGID_LINEAR** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1523
+msgid "Constant for linear rigid bodies. In this mode, a body can not rotate, and only its linear velocity is affected by external forces."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1533
+msgid "enum **BodyParameter**: :ref:`🔗<enum_PhysicsServer3D_BodyParameter>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1539
+msgid ":ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` **BODY_PARAM_BOUNCE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1541
+msgid "Constant to set/get a body's bounce factor."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1547
+msgid ":ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` **BODY_PARAM_FRICTION** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1549
+msgid "Constant to set/get a body's friction."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1555
+msgid ":ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` **BODY_PARAM_MASS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1557
+msgid "Constant to set/get a body's mass."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1563
+msgid ":ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` **BODY_PARAM_INERTIA** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1565
+msgid "Constant to set/get a body's inertia."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1571
+msgid ":ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` **BODY_PARAM_CENTER_OF_MASS** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1573
+msgid "Constant to set/get a body's center of mass position in the body's local coordinate system."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1579
+msgid ":ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` **BODY_PARAM_GRAVITY_SCALE** = ``5``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1581
+msgid "Constant to set/get a body's gravity multiplier."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1587
+msgid ":ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` **BODY_PARAM_LINEAR_DAMP_MODE** = ``6``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1589
+msgid "Constant to set/get a body's linear damping mode. See :ref:`BodyDampMode<enum_PhysicsServer3D_BodyDampMode>` for possible values."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1595
+msgid ":ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` **BODY_PARAM_ANGULAR_DAMP_MODE** = ``7``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1597
+msgid "Constant to set/get a body's angular damping mode. See :ref:`BodyDampMode<enum_PhysicsServer3D_BodyDampMode>` for possible values."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1603
+msgid ":ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` **BODY_PARAM_LINEAR_DAMP** = ``8``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1605
+msgid "Constant to set/get a body's linear damping factor."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1611
+msgid ":ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` **BODY_PARAM_ANGULAR_DAMP** = ``9``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1613
+msgid "Constant to set/get a body's angular damping factor."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1619
+msgid ":ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` **BODY_PARAM_MAX** = ``10``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1621
+msgid "Represents the size of the :ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` enum."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1631
+msgid "enum **BodyDampMode**: :ref:`🔗<enum_PhysicsServer3D_BodyDampMode>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1637
+msgid ":ref:`BodyDampMode<enum_PhysicsServer3D_BodyDampMode>` **BODY_DAMP_MODE_COMBINE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1639
+msgid "The body's damping value is added to any value set in areas or the default value."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1645
+msgid ":ref:`BodyDampMode<enum_PhysicsServer3D_BodyDampMode>` **BODY_DAMP_MODE_REPLACE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1647
+msgid "The body's damping value replaces any value set in areas or the default value."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1657
+msgid "enum **BodyState**: :ref:`🔗<enum_PhysicsServer3D_BodyState>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1663
+msgid ":ref:`BodyState<enum_PhysicsServer3D_BodyState>` **BODY_STATE_TRANSFORM** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1665
+msgid "Constant to set/get the current transform matrix of the body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1671
+msgid ":ref:`BodyState<enum_PhysicsServer3D_BodyState>` **BODY_STATE_LINEAR_VELOCITY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1673
+msgid "Constant to set/get the current linear velocity of the body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1679
+msgid ":ref:`BodyState<enum_PhysicsServer3D_BodyState>` **BODY_STATE_ANGULAR_VELOCITY** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1681
+msgid "Constant to set/get the current angular velocity of the body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1687
+msgid ":ref:`BodyState<enum_PhysicsServer3D_BodyState>` **BODY_STATE_SLEEPING** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1689
+msgid "Constant to sleep/wake up a body, or to get whether it is sleeping."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1695
+msgid ":ref:`BodyState<enum_PhysicsServer3D_BodyState>` **BODY_STATE_CAN_SLEEP** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1697
+msgid "Constant to set/get whether the body can sleep."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1707
+msgid "enum **AreaBodyStatus**: :ref:`🔗<enum_PhysicsServer3D_AreaBodyStatus>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1713
+msgid ":ref:`AreaBodyStatus<enum_PhysicsServer3D_AreaBodyStatus>` **AREA_BODY_ADDED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1715
+msgid "The value of the first parameter and area callback function receives, when an object enters one of its shapes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1721
+msgid ":ref:`AreaBodyStatus<enum_PhysicsServer3D_AreaBodyStatus>` **AREA_BODY_REMOVED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1723
+msgid "The value of the first parameter and area callback function receives, when an object exits one of its shapes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1733
+msgid "enum **ProcessInfo**: :ref:`🔗<enum_PhysicsServer3D_ProcessInfo>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1739
+msgid ":ref:`ProcessInfo<enum_PhysicsServer3D_ProcessInfo>` **INFO_ACTIVE_OBJECTS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1741
+msgid "Constant to get the number of objects that are not sleeping."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1747
+msgid ":ref:`ProcessInfo<enum_PhysicsServer3D_ProcessInfo>` **INFO_COLLISION_PAIRS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1749
+msgid "Constant to get the number of possible collisions."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1755
+msgid ":ref:`ProcessInfo<enum_PhysicsServer3D_ProcessInfo>` **INFO_ISLAND_COUNT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1757
+msgid "Constant to get the number of space regions where a collision could occur."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1767
+msgid "enum **SpaceParameter**: :ref:`🔗<enum_PhysicsServer3D_SpaceParameter>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1773
+msgid ":ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>` **SPACE_PARAM_CONTACT_RECYCLE_RADIUS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1775
+msgid "Constant to set/get the maximum distance a pair of bodies has to move before their collision status has to be recalculated."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1781
+msgid ":ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>` **SPACE_PARAM_CONTACT_MAX_SEPARATION** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1783
+msgid "Constant to set/get the maximum distance a shape can be from another before they are considered separated and the contact is discarded."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1789
+msgid ":ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>` **SPACE_PARAM_CONTACT_MAX_ALLOWED_PENETRATION** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1791
+msgid "Constant to set/get the maximum distance a shape can penetrate another shape before it is considered a collision."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1797
+msgid ":ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>` **SPACE_PARAM_CONTACT_DEFAULT_BIAS** = ``3``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1799
+msgid "Constant to set/get the default solver bias for all physics contacts. A solver bias is a factor controlling how much two objects \"rebound\", after overlapping, to avoid leaving them in that state because of numerical imprecision."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1805
+msgid ":ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>` **SPACE_PARAM_BODY_LINEAR_VELOCITY_SLEEP_THRESHOLD** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1807
+msgid "Constant to set/get the threshold linear velocity of activity. A body marked as potentially inactive for both linear and angular velocity will be put to sleep after the time given."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1815
+msgid ":ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>` **SPACE_PARAM_BODY_ANGULAR_VELOCITY_SLEEP_THRESHOLD** = ``5``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1817
+msgid "Constant to set/get the threshold angular velocity of activity. A body marked as potentially inactive for both linear and angular velocity will be put to sleep after the time given."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1825
+msgid ":ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>` **SPACE_PARAM_BODY_TIME_TO_SLEEP** = ``6``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1827
+msgid "Constant to set/get the maximum time of activity. A body marked as potentially inactive for both linear and angular velocity will be put to sleep after this time."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1833
+msgid ":ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>` **SPACE_PARAM_SOLVER_ITERATIONS** = ``7``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1835
+msgid "Constant to set/get the number of solver iterations for contacts and constraints. The greater the number of iterations, the more accurate the collisions and constraints will be. However, a greater number of iterations requires more CPU power, which can decrease performance."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1845
+msgid "enum **BodyAxis**: :ref:`🔗<enum_PhysicsServer3D_BodyAxis>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1851
+msgid ":ref:`BodyAxis<enum_PhysicsServer3D_BodyAxis>` **BODY_AXIS_LINEAR_X** = ``1``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1863
+msgid ":ref:`BodyAxis<enum_PhysicsServer3D_BodyAxis>` **BODY_AXIS_LINEAR_Y** = ``2``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1875
+msgid ":ref:`BodyAxis<enum_PhysicsServer3D_BodyAxis>` **BODY_AXIS_LINEAR_Z** = ``4``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1887
+msgid ":ref:`BodyAxis<enum_PhysicsServer3D_BodyAxis>` **BODY_AXIS_ANGULAR_X** = ``8``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1899
+msgid ":ref:`BodyAxis<enum_PhysicsServer3D_BodyAxis>` **BODY_AXIS_ANGULAR_Y** = ``16``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1911
+msgid ":ref:`BodyAxis<enum_PhysicsServer3D_BodyAxis>` **BODY_AXIS_ANGULAR_Z** = ``32``"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1926
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1932
+msgid "|void| **area_add_shape**\\ (\\ area\\: :ref:`RID<class_RID>`, shape\\: :ref:`RID<class_RID>`, transform\\: :ref:`Transform3D<class_Transform3D>` = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0), disabled\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_add_shape>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1934
+msgid "Adds a shape to the area, along with a transform matrix. Shapes are usually referenced by their index, so you should track which shape has a given index."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1944
+msgid "|void| **area_attach_object_instance_id**\\ (\\ area\\: :ref:`RID<class_RID>`, id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_attach_object_instance_id>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1946
+#: ../../classes/class_physicsserver3d.rst:2426
+msgid "Assigns the area to a descendant of :ref:`Object<class_Object>`, so it can exist in the node tree."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1956
+msgid "|void| **area_clear_shapes**\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_clear_shapes>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1958
+msgid "Removes all shapes from an area. It does not delete the shapes, so they can be reassigned later."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1968
+msgid ":ref:`RID<class_RID>` **area_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1970
+msgid "Creates a 3D area object in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. The default settings for the created area include a collision layer and mask set to ``1``, and ``monitorable`` set to ``false``."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1972
+msgid "Use :ref:`area_add_shape()<class_PhysicsServer3D_method_area_add_shape>` to add shapes to it, use :ref:`area_set_transform()<class_PhysicsServer3D_method_area_set_transform>` to set its transform, and use :ref:`area_set_space()<class_PhysicsServer3D_method_area_set_space>` to add the area to a space. If you want the area to be detectable use :ref:`area_set_monitorable()<class_PhysicsServer3D_method_area_set_monitorable>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1982
+msgid ":ref:`int<class_int>` **area_get_collision_layer**\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_area_get_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1984
+msgid "Returns the physics layer or layers an area belongs to."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1994
+msgid ":ref:`int<class_int>` **area_get_collision_mask**\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_area_get_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:1996
+msgid "Returns the physics layer or layers an area can contact with."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2006
+msgid ":ref:`int<class_int>` **area_get_object_instance_id**\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_area_get_object_instance_id>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2008
+#: ../../classes/class_physicsserver3d.rst:2564
+msgid "Gets the instance ID of the object the area is assigned to."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2018
+msgid ":ref:`Variant<class_Variant>` **area_get_param**\\ (\\ area\\: :ref:`RID<class_RID>`, param\\: :ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_area_get_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2020
+msgid "Returns an area parameter value. A list of available parameters is on the :ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` constants."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2030
+msgid ":ref:`RID<class_RID>` **area_get_shape**\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_area_get_shape>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2032
+msgid "Returns the :ref:`RID<class_RID>` of the nth shape of an area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2042
+msgid ":ref:`int<class_int>` **area_get_shape_count**\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_area_get_shape_count>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2044
+msgid "Returns the number of shapes assigned to an area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2054
+msgid ":ref:`Transform3D<class_Transform3D>` **area_get_shape_transform**\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_area_get_shape_transform>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2056
+msgid "Returns the transform matrix of a shape within an area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2066
+msgid ":ref:`RID<class_RID>` **area_get_space**\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_area_get_space>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2068
+msgid "Returns the space assigned to the area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2078
+msgid ":ref:`Transform3D<class_Transform3D>` **area_get_transform**\\ (\\ area\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_area_get_transform>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2080
+msgid "Returns the transform matrix for an area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2090
+msgid "|void| **area_remove_shape**\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_remove_shape>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2092
+msgid "Removes a shape from an area. It does not delete the shape, so it can be reassigned later."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2102
+msgid "|void| **area_set_area_monitor_callback**\\ (\\ area\\: :ref:`RID<class_RID>`, callback\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_area_monitor_callback>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2104
+msgid "Sets the area's area monitor callback. This callback will be called when any other (shape of an) area enters or exits (a shape of) the given area, and must take the following five parameters:"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2106
+msgid "an integer ``status``: either :ref:`AREA_BODY_ADDED<class_PhysicsServer3D_constant_AREA_BODY_ADDED>` or :ref:`AREA_BODY_REMOVED<class_PhysicsServer3D_constant_AREA_BODY_REMOVED>` depending on whether the other area's shape entered or exited the area,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2108
+msgid "an :ref:`RID<class_RID>` ``area_rid``: the :ref:`RID<class_RID>` of the other area that entered or exited the area,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2110
+msgid "an integer ``instance_id``: the ``ObjectID`` attached to the other area,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2112
+msgid "an integer ``area_shape_idx``: the index of the shape of the other area that entered or exited the area,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2114
+msgid "an integer ``self_shape_idx``: the index of the shape of the area where the other area entered or exited."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2116
+msgid "By counting (or keeping track of) the shapes that enter and exit, it can be determined if an area (with all its shapes) is entering for the first time or exiting for the last time."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2126
+msgid "|void| **area_set_collision_layer**\\ (\\ area\\: :ref:`RID<class_RID>`, layer\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2128
+msgid "Assigns the area to one or many physics layers."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2138
+msgid "|void| **area_set_collision_mask**\\ (\\ area\\: :ref:`RID<class_RID>`, mask\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2140
+msgid "Sets which physics layers the area will monitor."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2150
+msgid "|void| **area_set_monitor_callback**\\ (\\ area\\: :ref:`RID<class_RID>`, callback\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_monitor_callback>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2152
+msgid "Sets the area's body monitor callback. This callback will be called when any other (shape of a) body enters or exits (a shape of) the given area, and must take the following five parameters:"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2154
+msgid "an integer ``status``: either :ref:`AREA_BODY_ADDED<class_PhysicsServer3D_constant_AREA_BODY_ADDED>` or :ref:`AREA_BODY_REMOVED<class_PhysicsServer3D_constant_AREA_BODY_REMOVED>` depending on whether the other body shape entered or exited the area,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2156
+msgid "an :ref:`RID<class_RID>` ``body_rid``: the :ref:`RID<class_RID>` of the body that entered or exited the area,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2158
+msgid "an integer ``instance_id``: the ``ObjectID`` attached to the body,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2160
+msgid "an integer ``body_shape_idx``: the index of the shape of the body that entered or exited the area,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2162
+msgid "an integer ``self_shape_idx``: the index of the shape of the area where the body entered or exited."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2164
+msgid "By counting (or keeping track of) the shapes that enter and exit, it can be determined if a body (with all its shapes) is entering for the first time or exiting for the last time."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2174
+msgid "|void| **area_set_monitorable**\\ (\\ area\\: :ref:`RID<class_RID>`, monitorable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_monitorable>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2178
+#: ../../classes/class_physicsserver3d.rst:2228
+#: ../../classes/class_physicsserver3d.rst:2650
+#: ../../classes/class_physicsserver3d.rst:2726
+#: ../../classes/class_physicsserver3d.rst:2926
+#: ../../classes/class_physicsserver3d.rst:3236
+#: ../../classes/class_physicsserver3d.rst:3250
+#: ../../classes/class_physicsserver3d.rst:3314
+#: ../../classes/class_physicsserver3d.rst:3340
+#: ../../classes/class_physicsserver3d.rst:3354
+#: ../../classes/class_physicsserver3d.rst:3368
+msgid "There is currently no description for this method. Please help us by `contributing one <https://contributing.godotengine.org/en/latest/documentation/class_reference.html>`__!"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2188
+msgid "|void| **area_set_param**\\ (\\ area\\: :ref:`RID<class_RID>`, param\\: :ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2190
+msgid "Sets the value for an area parameter. A list of available parameters is on the :ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` constants."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2200
+msgid "|void| **area_set_ray_pickable**\\ (\\ area\\: :ref:`RID<class_RID>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_ray_pickable>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2202
+msgid "Sets object pickable with rays."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2212
+msgid "|void| **area_set_shape**\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, shape\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_shape>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2214
+msgid "Substitutes a given area shape by another. The old shape is selected by its index, the new one by its :ref:`RID<class_RID>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2224
+msgid "|void| **area_set_shape_disabled**\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_shape_disabled>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2238
+msgid "|void| **area_set_shape_transform**\\ (\\ area\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_shape_transform>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2240
+msgid "Sets the transform matrix for an area shape."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2250
+msgid "|void| **area_set_space**\\ (\\ area\\: :ref:`RID<class_RID>`, space\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_space>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2252
+msgid "Assigns a space to the area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2262
+msgid "|void| **area_set_transform**\\ (\\ area\\: :ref:`RID<class_RID>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_area_set_transform>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2264
+msgid "Sets the transform matrix for an area."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2274
+msgid "|void| **body_add_collision_exception**\\ (\\ body\\: :ref:`RID<class_RID>`, excepted_body\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_add_collision_exception>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2276
+msgid "Adds a body to the list of bodies exempt from collisions."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2286
+msgid "|void| **body_add_constant_central_force**\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_add_constant_central_force>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2288
+msgid "Adds a constant directional force without affecting rotation that keeps being applied over time until cleared with ``body_set_constant_force(body, Vector3(0, 0, 0))``."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2290
+msgid "This is equivalent to using :ref:`body_add_constant_force()<class_PhysicsServer3D_method_body_add_constant_force>` at the body's center of mass."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2300
+msgid "|void| **body_add_constant_force**\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`, position\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 0, 0)\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_add_constant_force>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2302
+msgid "Adds a constant positioned force to the body that keeps being applied over time until cleared with ``body_set_constant_force(body, Vector3(0, 0, 0))``."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2304
+#: ../../classes/class_physicsserver3d.rst:2372
+#: ../../classes/class_physicsserver3d.rst:2388
+msgid "\\ ``position`` is the offset from the body origin in global coordinates."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2314
+msgid "|void| **body_add_constant_torque**\\ (\\ body\\: :ref:`RID<class_RID>`, torque\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_add_constant_torque>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2316
+msgid "Adds a constant rotational force without affecting position that keeps being applied over time until cleared with ``body_set_constant_torque(body, Vector3(0, 0, 0))``."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2326
+msgid "|void| **body_add_shape**\\ (\\ body\\: :ref:`RID<class_RID>`, shape\\: :ref:`RID<class_RID>`, transform\\: :ref:`Transform3D<class_Transform3D>` = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0), disabled\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_add_shape>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2328
+msgid "Adds a shape to the body, along with a transform matrix. Shapes are usually referenced by their index, so you should track which shape has a given index."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2338
+msgid "|void| **body_apply_central_force**\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_apply_central_force>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2340
+msgid "Applies a directional force without affecting rotation. A force is time dependent and meant to be applied every physics update."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2342
+msgid "This is equivalent to using :ref:`body_apply_force()<class_PhysicsServer3D_method_body_apply_force>` at the body's center of mass."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2352
+msgid "|void| **body_apply_central_impulse**\\ (\\ body\\: :ref:`RID<class_RID>`, impulse\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_apply_central_impulse>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2354
+msgid "Applies a directional impulse without affecting rotation."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2356
+#: ../../classes/class_physicsserver3d.rst:2386
+#: ../../classes/class_physicsserver3d.rst:2414
+#: ../../classes/class_physicsserver3d.rst:3626
+#: ../../classes/class_physicsserver3d.rst:3652
+msgid "An impulse is time-independent! Applying an impulse every frame would result in a framerate-dependent force. For this reason, it should only be used when simulating one-time impacts (use the \"_force\" functions otherwise)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2358
+msgid "This is equivalent to using :ref:`body_apply_impulse()<class_PhysicsServer3D_method_body_apply_impulse>` at the body's center of mass."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2368
+msgid "|void| **body_apply_force**\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`, position\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 0, 0)\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_apply_force>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2370
+msgid "Applies a positioned force to the body. A force is time dependent and meant to be applied every physics update."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2382
+msgid "|void| **body_apply_impulse**\\ (\\ body\\: :ref:`RID<class_RID>`, impulse\\: :ref:`Vector3<class_Vector3>`, position\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 0, 0)\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_apply_impulse>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2384
+msgid "Applies a positioned impulse to the body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2398
+msgid "|void| **body_apply_torque**\\ (\\ body\\: :ref:`RID<class_RID>`, torque\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_apply_torque>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2400
+msgid "Applies a rotational force without affecting position. A force is time dependent and meant to be applied every physics update."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2410
+msgid "|void| **body_apply_torque_impulse**\\ (\\ body\\: :ref:`RID<class_RID>`, impulse\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_apply_torque_impulse>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2412
+msgid "Applies a rotational impulse to the body without affecting the position."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2424
+msgid "|void| **body_attach_object_instance_id**\\ (\\ body\\: :ref:`RID<class_RID>`, id\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_attach_object_instance_id>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2436
+msgid "|void| **body_clear_shapes**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_clear_shapes>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2438
+msgid "Removes all shapes from a body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2448
+msgid ":ref:`RID<class_RID>` **body_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2450
+msgid "Creates a 3D body object in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. The default settings for the created area include a collision layer and mask set to ``1``, and body mode set to :ref:`BODY_MODE_RIGID<class_PhysicsServer3D_constant_BODY_MODE_RIGID>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2452
+msgid "Use :ref:`body_add_shape()<class_PhysicsServer3D_method_body_add_shape>` to add shapes to it, use :ref:`body_set_state()<class_PhysicsServer3D_method_body_set_state>` to set its transform, and use :ref:`body_set_space()<class_PhysicsServer3D_method_body_set_space>` to add the body to a space."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2462
+msgid ":ref:`int<class_int>` **body_get_collision_layer**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2464
+msgid "Returns the physics layer or layers a body belongs to."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2474
+msgid ":ref:`int<class_int>` **body_get_collision_mask**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2476
+msgid "Returns the physics layer or layers a body can collide with."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2486
+msgid ":ref:`float<class_float>` **body_get_collision_priority**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_collision_priority>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2488
+msgid "Returns the body's collision priority."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2498
+msgid ":ref:`Vector3<class_Vector3>` **body_get_constant_force**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_constant_force>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2500
+msgid "Returns the body's total constant positional forces applied during each physics update."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2502
+#: ../../classes/class_physicsserver3d.rst:2788
+msgid "See :ref:`body_add_constant_force()<class_PhysicsServer3D_method_body_add_constant_force>` and :ref:`body_add_constant_central_force()<class_PhysicsServer3D_method_body_add_constant_central_force>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2512
+msgid ":ref:`Vector3<class_Vector3>` **body_get_constant_torque**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_constant_torque>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2514
+msgid "Returns the body's total constant rotational forces applied during each physics update."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2516
+#: ../../classes/class_physicsserver3d.rst:2802
+msgid "See :ref:`body_add_constant_torque()<class_PhysicsServer3D_method_body_add_constant_torque>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2526
+msgid ":ref:`PhysicsDirectBodyState3D<class_PhysicsDirectBodyState3D>` **body_get_direct_state**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_get_direct_state>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2528
+msgid "Returns the :ref:`PhysicsDirectBodyState3D<class_PhysicsDirectBodyState3D>` of the body. Returns ``null`` if the body is destroyed or removed from the physics space."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2538
+msgid ":ref:`int<class_int>` **body_get_max_contacts_reported**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_max_contacts_reported>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2540
+msgid "Returns the maximum contacts that can be reported. See :ref:`body_set_max_contacts_reported()<class_PhysicsServer3D_method_body_set_max_contacts_reported>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2550
+msgid ":ref:`BodyMode<enum_PhysicsServer3D_BodyMode>` **body_get_mode**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_mode>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2552
+msgid "Returns the body mode."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2562
+msgid ":ref:`int<class_int>` **body_get_object_instance_id**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_object_instance_id>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2574
+msgid ":ref:`Variant<class_Variant>` **body_get_param**\\ (\\ body\\: :ref:`RID<class_RID>`, param\\: :ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2576
+msgid "Returns the value of a body parameter. A list of available parameters is on the :ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` constants."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2586
+msgid ":ref:`RID<class_RID>` **body_get_shape**\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_shape>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2588
+msgid "Returns the :ref:`RID<class_RID>` of the nth shape of a body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2598
+msgid ":ref:`int<class_int>` **body_get_shape_count**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_shape_count>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2600
+msgid "Returns the number of shapes assigned to a body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2610
+msgid ":ref:`Transform3D<class_Transform3D>` **body_get_shape_transform**\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_shape_transform>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2612
+msgid "Returns the transform matrix of a body shape."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2622
+msgid ":ref:`RID<class_RID>` **body_get_space**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_space>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2624
+msgid "Returns the :ref:`RID<class_RID>` of the space assigned to a body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2634
+msgid ":ref:`Variant<class_Variant>` **body_get_state**\\ (\\ body\\: :ref:`RID<class_RID>`, state\\: :ref:`BodyState<enum_PhysicsServer3D_BodyState>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_get_state>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2636
+msgid "Returns a body state."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2646
+msgid ":ref:`bool<class_bool>` **body_is_axis_locked**\\ (\\ body\\: :ref:`RID<class_RID>`, axis\\: :ref:`BodyAxis<enum_PhysicsServer3D_BodyAxis>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_is_axis_locked>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2660
+msgid ":ref:`bool<class_bool>` **body_is_continuous_collision_detection_enabled**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_is_continuous_collision_detection_enabled>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2662
+#: ../../classes/class_physicsserver3d.rst:2814
+msgid "If ``true``, the continuous collision detection mode is enabled."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2672
+msgid ":ref:`bool<class_bool>` **body_is_omitting_force_integration**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_body_is_omitting_force_integration>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2674
+msgid "Returns ``true`` if the body is omitting the standard force integration. See :ref:`body_set_omit_force_integration()<class_PhysicsServer3D_method_body_set_omit_force_integration>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2684
+msgid "|void| **body_remove_collision_exception**\\ (\\ body\\: :ref:`RID<class_RID>`, excepted_body\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_remove_collision_exception>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2686
+msgid "Removes a body from the list of bodies exempt from collisions."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2688
+#: ../../classes/class_physicsserver3d.rst:2816
+msgid "Continuous collision detection tries to predict where a moving body will collide, instead of moving it and correcting its movement if it collided."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2698
+msgid "|void| **body_remove_shape**\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_remove_shape>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2700
+msgid "Removes a shape from a body. The shape is not deleted, so it can be reused afterwards."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2710
+msgid "|void| **body_reset_mass_properties**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_reset_mass_properties>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2712
+msgid "Restores the default inertia and center of mass based on shapes to cancel any custom values previously set using :ref:`body_set_param()<class_PhysicsServer3D_method_body_set_param>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2722
+msgid "|void| **body_set_axis_lock**\\ (\\ body\\: :ref:`RID<class_RID>`, axis\\: :ref:`BodyAxis<enum_PhysicsServer3D_BodyAxis>`, lock\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_axis_lock>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2736
+msgid "|void| **body_set_axis_velocity**\\ (\\ body\\: :ref:`RID<class_RID>`, axis_velocity\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_axis_velocity>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2738
+msgid "Sets an axis velocity. The velocity in the given vector axis will be set as the given vector length. This is useful for jumping behavior."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2748
+msgid "|void| **body_set_collision_layer**\\ (\\ body\\: :ref:`RID<class_RID>`, layer\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2750
+msgid "Sets the physics layer or layers a body belongs to."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2760
+msgid "|void| **body_set_collision_mask**\\ (\\ body\\: :ref:`RID<class_RID>`, mask\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2762
+msgid "Sets the physics layer or layers a body can collide with."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2772
+msgid "|void| **body_set_collision_priority**\\ (\\ body\\: :ref:`RID<class_RID>`, priority\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_collision_priority>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2774
+msgid "Sets the body's collision priority."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2784
+msgid "|void| **body_set_constant_force**\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_constant_force>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2786
+msgid "Sets the body's total constant positional forces applied during each physics update."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2798
+msgid "|void| **body_set_constant_torque**\\ (\\ body\\: :ref:`RID<class_RID>`, torque\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_constant_torque>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2800
+msgid "Sets the body's total constant rotational forces applied during each physics update."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2812
+msgid "|void| **body_set_enable_continuous_collision_detection**\\ (\\ body\\: :ref:`RID<class_RID>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_enable_continuous_collision_detection>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2826
+msgid "|void| **body_set_force_integration_callback**\\ (\\ body\\: :ref:`RID<class_RID>`, callable\\: :ref:`Callable<class_Callable>`, userdata\\: :ref:`Variant<class_Variant>` = null\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_force_integration_callback>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2828
+msgid "Sets the body's custom force integration callback function to ``callable``. Use an empty :ref:`Callable<class_Callable>` (``Callable()``) to clear the custom callback."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2830
+msgid "The function ``callable`` will be called every physics tick, before the standard force integration (see :ref:`body_set_omit_force_integration()<class_PhysicsServer3D_method_body_set_omit_force_integration>`). It can be used for example to update the body's linear and angular velocity based on contact with other bodies."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2832
+msgid "If ``userdata`` is not ``null``, the function ``callable`` must take the following two parameters:"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2834
+msgid "``state``: a :ref:`PhysicsDirectBodyState3D<class_PhysicsDirectBodyState3D>`, used to retrieve and modify the body's state,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2836
+msgid "``userdata``: a :ref:`Variant<class_Variant>`; its value will be the ``userdata`` passed into this method."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2838
+msgid "If ``userdata`` is ``null``, then ``callable`` must take only the ``state`` parameter."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2848
+msgid "|void| **body_set_max_contacts_reported**\\ (\\ body\\: :ref:`RID<class_RID>`, amount\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_max_contacts_reported>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2850
+msgid "Sets the maximum contacts to report. Bodies can keep a log of the contacts with other bodies. This is enabled by setting the maximum number of contacts reported to a number greater than 0."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2860
+msgid "|void| **body_set_mode**\\ (\\ body\\: :ref:`RID<class_RID>`, mode\\: :ref:`BodyMode<enum_PhysicsServer3D_BodyMode>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_mode>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2862
+msgid "Sets the body mode."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2872
+msgid "|void| **body_set_omit_force_integration**\\ (\\ body\\: :ref:`RID<class_RID>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_omit_force_integration>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2874
+msgid "Sets whether the body omits the standard force integration. If ``enable`` is ``true``, the body will not automatically use applied forces, torques, and damping to update the body's linear and angular velocity. In this case, :ref:`body_set_force_integration_callback()<class_PhysicsServer3D_method_body_set_force_integration_callback>` can be used to manually update the linear and angular velocity instead."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2876
+msgid "This method is called when the property :ref:`RigidBody3D.custom_integrator<class_RigidBody3D_property_custom_integrator>` is set."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2886
+msgid "|void| **body_set_param**\\ (\\ body\\: :ref:`RID<class_RID>`, param\\: :ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2888
+msgid "Sets a body parameter. A list of available parameters is on the :ref:`BodyParameter<enum_PhysicsServer3D_BodyParameter>` constants."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2898
+msgid "|void| **body_set_ray_pickable**\\ (\\ body\\: :ref:`RID<class_RID>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_ray_pickable>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2900
+msgid "Sets the body pickable with rays if ``enable`` is set."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2910
+msgid "|void| **body_set_shape**\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, shape\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_shape>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2912
+msgid "Substitutes a given body shape by another. The old shape is selected by its index, the new one by its :ref:`RID<class_RID>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2922
+msgid "|void| **body_set_shape_disabled**\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, disabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_shape_disabled>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2936
+msgid "|void| **body_set_shape_transform**\\ (\\ body\\: :ref:`RID<class_RID>`, shape_idx\\: :ref:`int<class_int>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_shape_transform>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2938
+msgid "Sets the transform matrix for a body shape."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2948
+msgid "|void| **body_set_space**\\ (\\ body\\: :ref:`RID<class_RID>`, space\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_space>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2950
+msgid "Assigns a space to the body (see :ref:`space_create()<class_PhysicsServer3D_method_space_create>`)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2960
+msgid "|void| **body_set_state**\\ (\\ body\\: :ref:`RID<class_RID>`, state\\: :ref:`BodyState<enum_PhysicsServer3D_BodyState>`, value\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_state>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2962
+msgid "Sets a body state."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2972
+msgid "|void| **body_set_state_sync_callback**\\ (\\ body\\: :ref:`RID<class_RID>`, callable\\: :ref:`Callable<class_Callable>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_set_state_sync_callback>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2974
+msgid "Sets the body's state synchronization callback function to ``callable``. Use an empty :ref:`Callable<class_Callable>` (``Callable()``) to clear the callback."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2976
+msgid "The function ``callable`` will be called every physics frame, assuming that the body was active during the previous physics tick, and can be used to fetch the latest state from the physics server."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2978
+msgid "The function ``callable`` must take the following parameters:"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2980
+msgid "``state``: a :ref:`PhysicsDirectBodyState3D<class_PhysicsDirectBodyState3D>`, used to retrieve the body's state."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2990
+msgid ":ref:`bool<class_bool>` **body_test_motion**\\ (\\ body\\: :ref:`RID<class_RID>`, parameters\\: :ref:`PhysicsTestMotionParameters3D<class_PhysicsTestMotionParameters3D>`, result\\: :ref:`PhysicsTestMotionResult3D<class_PhysicsTestMotionResult3D>` = null\\ ) :ref:`🔗<class_PhysicsServer3D_method_body_test_motion>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:2992
+msgid "Returns ``true`` if a collision would result from moving along a motion vector from a given point in space. :ref:`PhysicsTestMotionParameters3D<class_PhysicsTestMotionParameters3D>` is passed to set motion parameters. :ref:`PhysicsTestMotionResult3D<class_PhysicsTestMotionResult3D>` can be passed to return additional information."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3002
+msgid ":ref:`RID<class_RID>` **box_shape_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_box_shape_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3004
+msgid "Creates a 3D box shape in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. Use :ref:`shape_set_data()<class_PhysicsServer3D_method_shape_set_data>` to set the box's half-extents."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3014
+msgid ":ref:`RID<class_RID>` **capsule_shape_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_capsule_shape_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3016
+msgid "Creates a 3D capsule shape in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. Use :ref:`shape_set_data()<class_PhysicsServer3D_method_shape_set_data>` to set the capsule's height and radius."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3026
+msgid ":ref:`RID<class_RID>` **concave_polygon_shape_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_concave_polygon_shape_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3028
+msgid "Creates a 3D concave polygon shape in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. Use :ref:`shape_set_data()<class_PhysicsServer3D_method_shape_set_data>` to set the concave polygon's triangles."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3038
+msgid ":ref:`float<class_float>` **cone_twist_joint_get_param**\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`ConeTwistJointParam<enum_PhysicsServer3D_ConeTwistJointParam>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_cone_twist_joint_get_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3040
+msgid "Gets a cone twist joint parameter."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3050
+msgid "|void| **cone_twist_joint_set_param**\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`ConeTwistJointParam<enum_PhysicsServer3D_ConeTwistJointParam>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_cone_twist_joint_set_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3052
+msgid "Sets a cone twist joint parameter."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3062
+msgid ":ref:`RID<class_RID>` **convex_polygon_shape_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_convex_polygon_shape_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3064
+msgid "Creates a 3D convex polygon shape in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. Use :ref:`shape_set_data()<class_PhysicsServer3D_method_shape_set_data>` to set the convex polygon's points."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3074
+msgid ":ref:`RID<class_RID>` **custom_shape_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_custom_shape_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3076
+msgid "Creates a custom shape in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. Use :ref:`shape_set_data()<class_PhysicsServer3D_method_shape_set_data>` to set the shape's data."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3078
+msgid "\\ **Note:** Custom shapes are not supported by the built-in physics servers, so calling this method always produces an error when using Godot Physics or Jolt Physics. Custom physics servers implemented as GDExtensions may support a custom shape."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3088
+msgid ":ref:`RID<class_RID>` **cylinder_shape_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_cylinder_shape_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3090
+msgid "Creates a 3D cylinder shape in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. Use :ref:`shape_set_data()<class_PhysicsServer3D_method_shape_set_data>` to set the cylinder's height and radius."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3100
+msgid "|void| **free_rid**\\ (\\ rid\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_free_rid>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3102
+msgid "Destroys any of the objects created by PhysicsServer3D. If the :ref:`RID<class_RID>` passed is not one of the objects that can be created by PhysicsServer3D, an error will be sent to the console."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3112
+msgid ":ref:`bool<class_bool>` **generic_6dof_joint_get_flag**\\ (\\ joint\\: :ref:`RID<class_RID>`, axis\\: :ref:`Axis<enum_Vector3_Axis>`, flag\\: :ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_generic_6dof_joint_get_flag>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3114
+msgid "Returns the value of a generic 6DOF joint flag."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3124
+msgid ":ref:`float<class_float>` **generic_6dof_joint_get_param**\\ (\\ joint\\: :ref:`RID<class_RID>`, axis\\: :ref:`Axis<enum_Vector3_Axis>`, param\\: :ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_generic_6dof_joint_get_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3126
+msgid "Returns the value of a generic 6DOF joint parameter."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3136
+msgid "|void| **generic_6dof_joint_set_flag**\\ (\\ joint\\: :ref:`RID<class_RID>`, axis\\: :ref:`Axis<enum_Vector3_Axis>`, flag\\: :ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_generic_6dof_joint_set_flag>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3138
+msgid "Sets the value of a given generic 6DOF joint flag."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3148
+msgid "|void| **generic_6dof_joint_set_param**\\ (\\ joint\\: :ref:`RID<class_RID>`, axis\\: :ref:`Axis<enum_Vector3_Axis>`, param\\: :ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_generic_6dof_joint_set_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3150
+msgid "Sets the value of a given generic 6DOF joint parameter."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3160
+msgid ":ref:`int<class_int>` **get_process_info**\\ (\\ process_info\\: :ref:`ProcessInfo<enum_PhysicsServer3D_ProcessInfo>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_get_process_info>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3162
+msgid "Returns the value of a physics engine state specified by ``process_info``."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3172
+msgid ":ref:`RID<class_RID>` **heightmap_shape_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_heightmap_shape_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3174
+msgid "Creates a 3D heightmap shape in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. Use :ref:`shape_set_data()<class_PhysicsServer3D_method_shape_set_data>` to set the heightmap's data."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3184
+msgid ":ref:`bool<class_bool>` **hinge_joint_get_flag**\\ (\\ joint\\: :ref:`RID<class_RID>`, flag\\: :ref:`HingeJointFlag<enum_PhysicsServer3D_HingeJointFlag>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_hinge_joint_get_flag>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3186
+msgid "Gets a hinge joint flag."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3196
+msgid ":ref:`float<class_float>` **hinge_joint_get_param**\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_hinge_joint_get_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3198
+msgid "Gets a hinge joint parameter."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3208
+msgid "|void| **hinge_joint_set_flag**\\ (\\ joint\\: :ref:`RID<class_RID>`, flag\\: :ref:`HingeJointFlag<enum_PhysicsServer3D_HingeJointFlag>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_hinge_joint_set_flag>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3210
+msgid "Sets a hinge joint flag."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3220
+msgid "|void| **hinge_joint_set_param**\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`HingeJointParam<enum_PhysicsServer3D_HingeJointParam>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_hinge_joint_set_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3222
+msgid "Sets a hinge joint parameter."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3232
+msgid "|void| **joint_clear**\\ (\\ joint\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_joint_clear>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3246
+msgid ":ref:`RID<class_RID>` **joint_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_joint_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3260
+msgid "|void| **joint_disable_collisions_between_bodies**\\ (\\ joint\\: :ref:`RID<class_RID>`, disable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_joint_disable_collisions_between_bodies>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3262
+msgid "Sets whether the bodies attached to the :ref:`Joint3D<class_Joint3D>` will collide with each other."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3272
+msgid ":ref:`int<class_int>` **joint_get_solver_priority**\\ (\\ joint\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_joint_get_solver_priority>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3274
+msgid "Gets the priority value of the Joint3D."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3276
+msgid "\\ **Note:** Only supported when using GodotPhysics3D. This method always returns ``1`` when using Jolt Physics, as it does not support joint solver priority."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3286
+msgid ":ref:`JointType<enum_PhysicsServer3D_JointType>` **joint_get_type**\\ (\\ joint\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_joint_get_type>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3288
+msgid "Returns the type of the Joint3D."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3298
+msgid ":ref:`bool<class_bool>` **joint_is_disabled_collisions_between_bodies**\\ (\\ joint\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_joint_is_disabled_collisions_between_bodies>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3300
+msgid "Returns whether the bodies attached to the :ref:`Joint3D<class_Joint3D>` will collide with each other."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3310
+msgid "|void| **joint_make_cone_twist**\\ (\\ joint\\: :ref:`RID<class_RID>`, body_A\\: :ref:`RID<class_RID>`, local_ref_A\\: :ref:`Transform3D<class_Transform3D>`, body_B\\: :ref:`RID<class_RID>`, local_ref_B\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_joint_make_cone_twist>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3324
+msgid "|void| **joint_make_generic_6dof**\\ (\\ joint\\: :ref:`RID<class_RID>`, body_A\\: :ref:`RID<class_RID>`, local_ref_A\\: :ref:`Transform3D<class_Transform3D>`, body_B\\: :ref:`RID<class_RID>`, local_ref_B\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_joint_make_generic_6dof>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3326
+msgid "Make the joint a generic six degrees of freedom (6DOF) joint. Use :ref:`generic_6dof_joint_set_flag()<class_PhysicsServer3D_method_generic_6dof_joint_set_flag>` and :ref:`generic_6dof_joint_set_param()<class_PhysicsServer3D_method_generic_6dof_joint_set_param>` to set the joint's flags and parameters respectively."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3336
+msgid "|void| **joint_make_hinge**\\ (\\ joint\\: :ref:`RID<class_RID>`, body_A\\: :ref:`RID<class_RID>`, hinge_A\\: :ref:`Transform3D<class_Transform3D>`, body_B\\: :ref:`RID<class_RID>`, hinge_B\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_joint_make_hinge>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3350
+msgid "|void| **joint_make_pin**\\ (\\ joint\\: :ref:`RID<class_RID>`, body_A\\: :ref:`RID<class_RID>`, local_A\\: :ref:`Vector3<class_Vector3>`, body_B\\: :ref:`RID<class_RID>`, local_B\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_joint_make_pin>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3364
+msgid "|void| **joint_make_slider**\\ (\\ joint\\: :ref:`RID<class_RID>`, body_A\\: :ref:`RID<class_RID>`, local_ref_A\\: :ref:`Transform3D<class_Transform3D>`, body_B\\: :ref:`RID<class_RID>`, local_ref_B\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_joint_make_slider>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3378
+msgid "|void| **joint_set_solver_priority**\\ (\\ joint\\: :ref:`RID<class_RID>`, priority\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_joint_set_solver_priority>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3380
+msgid "Sets the priority value of the Joint3D."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3382
+msgid "\\ **Note:** Only supported when using GodotPhysics3D. This method has no effect when using Jolt Physics, as it does not support joint solver priority."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3392
+msgid ":ref:`Vector3<class_Vector3>` **pin_joint_get_local_a**\\ (\\ joint\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_pin_joint_get_local_a>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3394
+msgid "Returns position of the joint in the local space of body a of the joint."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3404
+msgid ":ref:`Vector3<class_Vector3>` **pin_joint_get_local_b**\\ (\\ joint\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_pin_joint_get_local_b>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3406
+msgid "Returns position of the joint in the local space of body b of the joint."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3416
+msgid ":ref:`float<class_float>` **pin_joint_get_param**\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`PinJointParam<enum_PhysicsServer3D_PinJointParam>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_pin_joint_get_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3418
+msgid "Gets a pin joint parameter."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3428
+msgid "|void| **pin_joint_set_local_a**\\ (\\ joint\\: :ref:`RID<class_RID>`, local_A\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_pin_joint_set_local_a>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3430
+msgid "Sets position of the joint in the local space of body a of the joint."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3440
+msgid "|void| **pin_joint_set_local_b**\\ (\\ joint\\: :ref:`RID<class_RID>`, local_B\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_pin_joint_set_local_b>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3442
+msgid "Sets position of the joint in the local space of body b of the joint."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3452
+msgid "|void| **pin_joint_set_param**\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`PinJointParam<enum_PhysicsServer3D_PinJointParam>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_pin_joint_set_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3454
+msgid "Sets a pin joint parameter."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3464
+msgid ":ref:`RID<class_RID>` **separation_ray_shape_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_separation_ray_shape_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3466
+msgid "Creates a 3D separation ray shape in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. Use :ref:`shape_set_data()<class_PhysicsServer3D_method_shape_set_data>` to set the shape's ``length`` and ``slide_on_slope`` properties."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3476
+msgid "|void| **set_active**\\ (\\ active\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_set_active>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3478
+msgid "Activates or deactivates the 3D physics engine."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3488
+msgid ":ref:`Variant<class_Variant>` **shape_get_data**\\ (\\ shape\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_shape_get_data>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3490
+msgid "Returns the shape data that configures the shape, such as the half-extents of a box or the triangles of a concave (trimesh) shape. See :ref:`shape_set_data()<class_PhysicsServer3D_method_shape_set_data>` for the precise format of this data in each case."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3500
+msgid ":ref:`float<class_float>` **shape_get_margin**\\ (\\ shape\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_shape_get_margin>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3502
+msgid "Returns the collision margin for the shape."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3504
+msgid "\\ **Note:** This is not used in Godot Physics, so will always return ``0``."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3514
+msgid ":ref:`ShapeType<enum_PhysicsServer3D_ShapeType>` **shape_get_type**\\ (\\ shape\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_shape_get_type>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3516
+msgid "Returns the shape's type."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3526
+msgid "|void| **shape_set_data**\\ (\\ shape\\: :ref:`RID<class_RID>`, data\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_shape_set_data>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3528
+msgid "Sets the shape data that configures the shape. The ``data`` to be passed depends on the shape's type (see :ref:`shape_get_type()<class_PhysicsServer3D_method_shape_get_type>`):"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3530
+msgid ":ref:`SHAPE_WORLD_BOUNDARY<class_PhysicsServer3D_constant_SHAPE_WORLD_BOUNDARY>`: a :ref:`Plane<class_Plane>`,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3532
+msgid ":ref:`SHAPE_SEPARATION_RAY<class_PhysicsServer3D_constant_SHAPE_SEPARATION_RAY>`: a dictionary containing the key ``\"length\"`` with a :ref:`float<class_float>` value and the key ``\"slide_on_slope\"`` with a :ref:`bool<class_bool>` value,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3534
+msgid ":ref:`SHAPE_SPHERE<class_PhysicsServer3D_constant_SHAPE_SPHERE>`: a :ref:`float<class_float>` that is the radius of the sphere,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3536
+msgid ":ref:`SHAPE_BOX<class_PhysicsServer3D_constant_SHAPE_BOX>`: a :ref:`Vector3<class_Vector3>` containing the half-extents of the box,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3538
+msgid ":ref:`SHAPE_CAPSULE<class_PhysicsServer3D_constant_SHAPE_CAPSULE>`: a dictionary containing the keys ``\"height\"`` and ``\"radius\"`` with :ref:`float<class_float>` values,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3540
+msgid ":ref:`SHAPE_CYLINDER<class_PhysicsServer3D_constant_SHAPE_CYLINDER>`: a dictionary containing the keys ``\"height\"`` and ``\"radius\"`` with :ref:`float<class_float>` values,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3542
+msgid ":ref:`SHAPE_CONVEX_POLYGON<class_PhysicsServer3D_constant_SHAPE_CONVEX_POLYGON>`: a :ref:`PackedVector3Array<class_PackedVector3Array>` of points defining a convex polygon (the shape will be the convex hull of the points),"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3544
+msgid ":ref:`SHAPE_CONCAVE_POLYGON<class_PhysicsServer3D_constant_SHAPE_CONCAVE_POLYGON>`: a dictionary containing the key ``\"faces\"`` with a :ref:`PackedVector3Array<class_PackedVector3Array>` value (with a length divisible by 3, so that each 3-tuple of points forms a face) and the key ``\"backface_collision\"`` with a :ref:`bool<class_bool>` value,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3546
+msgid ":ref:`SHAPE_HEIGHTMAP<class_PhysicsServer3D_constant_SHAPE_HEIGHTMAP>`: a dictionary containing the keys ``\"width\"`` and ``\"depth\"`` with :ref:`int<class_int>` values, and the key ``\"heights\"`` with a value that is a packed array of :ref:`float<class_float>`\\ s of length ``width * depth`` (that is a :ref:`PackedFloat32Array<class_PackedFloat32Array>`, or a :ref:`PackedFloat64Array<class_PackedFloat64Array>` if Godot was compiled with the ``precision=double`` option), and optionally the keys ``\"min_height\"`` and ``\"max_height\"`` with :ref:`float<class_float>` values,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3548
+msgid ":ref:`SHAPE_SOFT_BODY<class_PhysicsServer3D_constant_SHAPE_SOFT_BODY>`: the input ``data`` is ignored and this method has no effect,"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3550
+msgid ":ref:`SHAPE_CUSTOM<class_PhysicsServer3D_constant_SHAPE_CUSTOM>`: the input ``data`` is interpreted by a custom physics server, if it supports custom shapes."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3560
+msgid "|void| **shape_set_margin**\\ (\\ shape\\: :ref:`RID<class_RID>`, margin\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_shape_set_margin>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3562
+msgid "Sets the collision margin for the shape."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3564
+msgid "\\ **Note:** This is not used in Godot Physics."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3574
+msgid ":ref:`float<class_float>` **slider_joint_get_param**\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_slider_joint_get_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3576
+#: ../../classes/class_physicsserver3d.rst:3588
+msgid "Gets a slider joint parameter."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3586
+msgid "|void| **slider_joint_set_param**\\ (\\ joint\\: :ref:`RID<class_RID>`, param\\: :ref:`SliderJointParam<enum_PhysicsServer3D_SliderJointParam>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_slider_joint_set_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3598
+msgid "|void| **soft_body_add_collision_exception**\\ (\\ body\\: :ref:`RID<class_RID>`, body_b\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_add_collision_exception>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3600
+msgid "Adds the given body to the list of bodies exempt from collisions."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3610
+msgid "|void| **soft_body_apply_central_force**\\ (\\ body\\: :ref:`RID<class_RID>`, force\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_apply_central_force>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3612
+msgid "Distributes and applies a force to all points. A force is time dependent and meant to be applied every physics update."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3622
+msgid "|void| **soft_body_apply_central_impulse**\\ (\\ body\\: :ref:`RID<class_RID>`, impulse\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_apply_central_impulse>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3624
+msgid "Distributes and applies an impulse to all points."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3636
+msgid "|void| **soft_body_apply_point_force**\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`, force\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_apply_point_force>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3638
+msgid "Applies a force to a point. A force is time dependent and meant to be applied every physics update."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3648
+msgid "|void| **soft_body_apply_point_impulse**\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`, impulse\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_apply_point_impulse>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3650
+msgid "Applies an impulse to a point."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3662
+msgid ":ref:`RID<class_RID>` **soft_body_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3664
+msgid "Creates a new soft body and returns its internal :ref:`RID<class_RID>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3674
+msgid ":ref:`AABB<class_AABB>` **soft_body_get_bounds**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_bounds>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3676
+msgid "Returns the bounds of the given soft body in global coordinates."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3686
+msgid ":ref:`int<class_int>` **soft_body_get_collision_layer**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3688
+msgid "Returns the physics layer or layers that the given soft body belongs to."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3698
+msgid ":ref:`int<class_int>` **soft_body_get_collision_mask**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3700
+msgid "Returns the physics layer or layers that the given soft body can collide with."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3710
+msgid ":ref:`float<class_float>` **soft_body_get_damping_coefficient**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_damping_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3712
+msgid "Returns the damping coefficient of the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3722
+msgid ":ref:`float<class_float>` **soft_body_get_drag_coefficient**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_drag_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3724
+msgid "Returns the drag coefficient of the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3734
+msgid ":ref:`float<class_float>` **soft_body_get_linear_stiffness**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_linear_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3736
+msgid "Returns the linear stiffness of the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3746
+msgid ":ref:`Vector3<class_Vector3>` **soft_body_get_point_global_position**\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_point_global_position>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3748
+msgid "Returns the current position of the given soft body point in global coordinates."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3758
+msgid ":ref:`float<class_float>` **soft_body_get_pressure_coefficient**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_pressure_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3760
+msgid "Returns the pressure coefficient of the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3770
+msgid ":ref:`float<class_float>` **soft_body_get_shrinking_factor**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_shrinking_factor>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3772
+msgid "Returns the shrinking factor of the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3782
+msgid ":ref:`int<class_int>` **soft_body_get_simulation_precision**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_simulation_precision>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3784
+msgid "Returns the simulation precision of the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3794
+msgid ":ref:`RID<class_RID>` **soft_body_get_space**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_space>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3796
+msgid "Returns the :ref:`RID<class_RID>` of the space assigned to the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3806
+msgid ":ref:`Variant<class_Variant>` **soft_body_get_state**\\ (\\ body\\: :ref:`RID<class_RID>`, state\\: :ref:`BodyState<enum_PhysicsServer3D_BodyState>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_state>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3808
+msgid "Returns the given soft body state."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3810
+#: ../../classes/class_physicsserver3d.rst:4032
+msgid "\\ **Note:** Godot's default physics implementation does not support :ref:`BODY_STATE_LINEAR_VELOCITY<class_PhysicsServer3D_constant_BODY_STATE_LINEAR_VELOCITY>`, :ref:`BODY_STATE_ANGULAR_VELOCITY<class_PhysicsServer3D_constant_BODY_STATE_ANGULAR_VELOCITY>`, :ref:`BODY_STATE_SLEEPING<class_PhysicsServer3D_constant_BODY_STATE_SLEEPING>`, or :ref:`BODY_STATE_CAN_SLEEP<class_PhysicsServer3D_constant_BODY_STATE_CAN_SLEEP>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3820
+msgid ":ref:`float<class_float>` **soft_body_get_total_mass**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_get_total_mass>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3822
+msgid "Returns the total mass assigned to the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3832
+msgid ":ref:`bool<class_bool>` **soft_body_is_point_pinned**\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_soft_body_is_point_pinned>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3834
+msgid "Returns whether the given soft body point is pinned."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3844
+msgid "|void| **soft_body_move_point**\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`, global_position\\: :ref:`Vector3<class_Vector3>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_move_point>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3846
+msgid "Moves the given soft body point to a position in global coordinates."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3856
+msgid "|void| **soft_body_pin_point**\\ (\\ body\\: :ref:`RID<class_RID>`, point_index\\: :ref:`int<class_int>`, pin\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_pin_point>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3858
+msgid "Pins or unpins the given soft body point based on the value of ``pin``."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3860
+msgid "\\ **Note:** Pinning a point effectively makes it kinematic, preventing it from being affected by forces, but you can still move it using :ref:`soft_body_move_point()<class_PhysicsServer3D_method_soft_body_move_point>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3870
+msgid "|void| **soft_body_remove_all_pinned_points**\\ (\\ body\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_remove_all_pinned_points>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3872
+msgid "Unpins all points of the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3882
+msgid "|void| **soft_body_remove_collision_exception**\\ (\\ body\\: :ref:`RID<class_RID>`, body_b\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_remove_collision_exception>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3884
+msgid "Removes the given body from the list of bodies exempt from collisions."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3894
+msgid "|void| **soft_body_set_collision_layer**\\ (\\ body\\: :ref:`RID<class_RID>`, layer\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_collision_layer>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3896
+msgid "Sets the physics layer or layers the given soft body belongs to."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3906
+msgid "|void| **soft_body_set_collision_mask**\\ (\\ body\\: :ref:`RID<class_RID>`, mask\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_collision_mask>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3908
+msgid "Sets the physics layer or layers the given soft body can collide with."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3918
+msgid "|void| **soft_body_set_damping_coefficient**\\ (\\ body\\: :ref:`RID<class_RID>`, damping_coefficient\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_damping_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3920
+msgid "Sets the damping coefficient of the given soft body. Higher values will slow down the body more noticeably when forces are applied."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3930
+msgid "|void| **soft_body_set_drag_coefficient**\\ (\\ body\\: :ref:`RID<class_RID>`, drag_coefficient\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_drag_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3932
+msgid "Sets the drag coefficient of the given soft body. Higher values increase this body's air resistance."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3934
+msgid "\\ **Note:** This value is currently unused by Godot's default physics implementation."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3944
+msgid "|void| **soft_body_set_linear_stiffness**\\ (\\ body\\: :ref:`RID<class_RID>`, stiffness\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_linear_stiffness>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3946
+msgid "Sets the linear stiffness of the given soft body. Higher values will result in a stiffer body, while lower values will increase the body's ability to bend. The value can be between ``0.0`` and ``1.0`` (inclusive)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3956
+msgid "|void| **soft_body_set_mesh**\\ (\\ body\\: :ref:`RID<class_RID>`, mesh\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_mesh>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3958
+msgid "Sets the mesh of the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3968
+msgid "|void| **soft_body_set_pressure_coefficient**\\ (\\ body\\: :ref:`RID<class_RID>`, pressure_coefficient\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_pressure_coefficient>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3970
+msgid "Sets the pressure coefficient of the given soft body. Simulates pressure build-up from inside this body. Higher values increase the strength of this effect."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3980
+msgid "|void| **soft_body_set_ray_pickable**\\ (\\ body\\: :ref:`RID<class_RID>`, enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_ray_pickable>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3982
+msgid "Sets whether the given soft body will be pickable when using object picking."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3992
+msgid "|void| **soft_body_set_shrinking_factor**\\ (\\ body\\: :ref:`RID<class_RID>`, shrinking_factor\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_shrinking_factor>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:3994
+msgid "Sets the shrinking factor of the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4004
+msgid "|void| **soft_body_set_simulation_precision**\\ (\\ body\\: :ref:`RID<class_RID>`, simulation_precision\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_simulation_precision>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4006
+msgid "Sets the simulation precision of the given soft body. Increasing this value will improve the resulting simulation, but can affect performance. Use with care."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4016
+msgid "|void| **soft_body_set_space**\\ (\\ body\\: :ref:`RID<class_RID>`, space\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_space>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4018
+msgid "Assigns a space to the given soft body (see :ref:`space_create()<class_PhysicsServer3D_method_space_create>`)."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4028
+msgid "|void| **soft_body_set_state**\\ (\\ body\\: :ref:`RID<class_RID>`, state\\: :ref:`BodyState<enum_PhysicsServer3D_BodyState>`, variant\\: :ref:`Variant<class_Variant>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_state>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4030
+msgid "Sets the given body state for the given body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4042
+msgid "|void| **soft_body_set_total_mass**\\ (\\ body\\: :ref:`RID<class_RID>`, total_mass\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_total_mass>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4044
+msgid "Sets the total mass for the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4054
+msgid "|void| **soft_body_set_transform**\\ (\\ body\\: :ref:`RID<class_RID>`, transform\\: :ref:`Transform3D<class_Transform3D>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_set_transform>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4056
+msgid "Sets the global transform of the given soft body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4066
+msgid "|void| **soft_body_update_rendering_server**\\ (\\ body\\: :ref:`RID<class_RID>`, rendering_server_handler\\: :ref:`PhysicsServer3DRenderingServerHandler<class_PhysicsServer3DRenderingServerHandler>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_soft_body_update_rendering_server>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4068
+msgid "Requests that the physics server updates the rendering server with the latest positions of the given soft body's points through the ``rendering_server_handler`` interface."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4078
+msgid ":ref:`RID<class_RID>` **space_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_space_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4080
+msgid "Creates a space. A space is a collection of parameters for the physics engine that can be assigned to an area or a body. It can be assigned to an area with :ref:`area_set_space()<class_PhysicsServer3D_method_area_set_space>`, or to a body with :ref:`body_set_space()<class_PhysicsServer3D_method_body_set_space>`."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4090
+msgid ":ref:`PhysicsDirectSpaceState3D<class_PhysicsDirectSpaceState3D>` **space_get_direct_state**\\ (\\ space\\: :ref:`RID<class_RID>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_space_get_direct_state>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4092
+msgid "Returns the state of a space, a :ref:`PhysicsDirectSpaceState3D<class_PhysicsDirectSpaceState3D>`. This object can be used to make collision/intersection queries."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4102
+msgid ":ref:`float<class_float>` **space_get_param**\\ (\\ space\\: :ref:`RID<class_RID>`, param\\: :ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_space_get_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4104
+msgid "Returns the value of a space parameter."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4114
+msgid ":ref:`bool<class_bool>` **space_is_active**\\ (\\ space\\: :ref:`RID<class_RID>`\\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_space_is_active>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4116
+msgid "Returns whether the space is active."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4126
+msgid "|void| **space_set_active**\\ (\\ space\\: :ref:`RID<class_RID>`, active\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_space_set_active>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4128
+msgid "Marks a space as active. It will not have an effect, unless it is assigned to an area or body."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4138
+msgid "|void| **space_set_param**\\ (\\ space\\: :ref:`RID<class_RID>`, param\\: :ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_PhysicsServer3D_method_space_set_param>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4140
+msgid "Sets the value for a space parameter. A list of available parameters is on the :ref:`SpaceParameter<enum_PhysicsServer3D_SpaceParameter>` constants."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4150
+msgid ":ref:`RID<class_RID>` **sphere_shape_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_sphere_shape_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4152
+msgid "Creates a 3D sphere shape in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. Use :ref:`shape_set_data()<class_PhysicsServer3D_method_shape_set_data>` to set the sphere's radius."
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4162
+msgid ":ref:`RID<class_RID>` **world_boundary_shape_create**\\ (\\ ) :ref:`🔗<class_PhysicsServer3D_method_world_boundary_shape_create>`"
+msgstr ""
+
+#: ../../classes/class_physicsserver3d.rst:4164
+msgid "Creates a 3D world boundary shape in the physics server, and returns the :ref:`RID<class_RID>` that identifies it. Use :ref:`shape_set_data()<class_PhysicsServer3D_method_shape_set_data>` to set the shape's normal direction and distance properties."
+msgstr ""

@@ -1,0 +1,625 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:4
+msgid "Static typing in GDScript"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:6
+msgid "In this guide, you will learn:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:8
+msgid "how to use static typing in GDScript;"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:9
+msgid "that static types can help you avoid bugs;"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:10
+msgid "that static typing improves your experience with the editor."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:12
+msgid "Where and how you use this language feature is entirely up to you: you can use it only in some sensitive GDScript files, use it everywhere, or don't use it at all."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:15
+msgid "Static types can be used on variables, constants, functions, parameters, and return types."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:19
+msgid "A brief look at static typing"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:21
+msgid "With static typing, GDScript can detect more errors without even running the code. Also type hints give you and your teammates more information as you're working, as the arguments' types show up when you call a method. Static typing improves editor autocompletion and :ref:`documentation <doc_gdscript_documentation_comments>` of your scripts."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:27
+msgid "Imagine you're programming an inventory system. You code an ``Item`` class, then an ``Inventory``. To add items to the inventory, the people who work with your code should always pass an ``Item`` to the ``Inventory.add()`` method. With types, you can enforce this:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:43
+msgid "Static types also give you better code completion options. Below, you can see the difference between a dynamic and a static typed completion options."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:46
+msgid "You've probably encountered a lack of autocomplete suggestions after a dot:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:48
+msgid "Completion options for dynamic typed code."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:51
+msgid "This is due to dynamic code. Godot cannot know what value type you're passing to the function. If you write the type explicitly however, you will get all methods, properties, constants, etc. from the value:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:55
+msgid "Completion options for static typed code."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:60
+msgid "If you prefer static typing, we recommend enabling the **Text Editor > Completion > Add Type Hints** editor setting. Also consider enabling `some warnings <Warning system_>`_ that are disabled by default."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:66
+msgid "Also, typed GDScript improves performance by using optimized opcodes when operand/argument types are known at compile time. More GDScript optimizations are planned in the future, such as JIT/AOT compilation."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:70
+msgid "Overall, typed programming gives you a more structured experience. It helps prevent errors and improves the self-documenting aspect of your scripts. This is especially helpful when you're working in a team or on a long-term project: studies have shown that developers spend most of their time reading other people's code, or scripts they wrote in the past and forgot about. The clearer and the more structured the code, the faster it is to understand, the faster you can move forward."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:79
+msgid "How to use static typing"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:81
+msgid "To define the type of a variable, parameter, or constant, write a colon after the name, followed by its type. E.g. ``var health: int``. This forces the variable's type to always stay the same:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:92
+msgid "Godot will try to infer types if you write a colon, but you omit the type:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:103
+msgid "There is no difference between ``=`` and ``:=`` for constants."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:104
+msgid "You don't need to write type hints for constants, as Godot sets it automatically from the assigned value. But you can still do so to make the intent of your code clearer. Also, this is useful for typed arrays (like ``const A: Array[int] = [1, 2, 3]``), since untyped arrays are used by default."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:110
+msgid "What can be a type hint"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:112
+msgid "Here is a complete list of what can be used as a type hint:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:114
+msgid "``Variant``. Any type. In most cases this is not much different from an untyped declaration, but increases readability. As a return type, forces the function to explicitly return some value."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:117
+msgid "*(Only return type)* ``void``. Indicates that the function does not return any value."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:118
+msgid ":ref:`Built-in types <doc_gdscript_builtin_types>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:119
+msgid "Native classes (``Object``, ``Node``, ``Area2D``, ``Camera2D``, etc.)."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:120
+msgid ":ref:`Global classes <doc_gdscript_basics_class_name>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:121
+msgid ":ref:`Inner classes <doc_gdscript_basics_inner_classes>`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:122
+msgid "Global, native and custom named enums. Note that an enum type is just an ``int``, there is no guarantee that the value belongs to the set of enum values."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:124
+msgid "Constants (including local ones) if they contain a preloaded class or enum."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:126
+msgid "You can use any class, including your custom classes, as types. There are two ways to use them in scripts. The first method is to preload the script you want to use as a type in a constant:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:135
+msgid "The second method is to use the ``class_name`` keyword when you create the script. For the example above, your ``rifle.gd`` would look like this:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:143
+msgid "If you use ``class_name``, Godot registers the ``Rifle`` type globally in the editor, and you can use it anywhere, without having to preload it into a constant:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:151
+msgid "Specify the return type of a function with the arrow ``->``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:153
+msgid "To define the return type of a function, write a dash and a right angle bracket ``->`` after its declaration, followed by the return type:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:161
+msgid "The type ``void`` means the function does not return anything. You can use any type, as with variables:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:170
+msgid "You can also use your own classes as return types:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:184
+msgid "Covariance and contravariance"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:186
+msgid "When inheriting base class methods, you should follow the `Liskov substitution principle <https://en.wikipedia.org/wiki/Liskov_substitution_principle>`__."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:189
+msgid "**Covariance:** When you inherit a method, you can specify a return type that is more specific (**subtype**) than the parent method."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:192
+msgid "**Contravariance:** When you inherit a method, you can specify a parameter type that is less specific (**supertype**) than the parent method."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:195
+msgid "Example:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:216
+msgid "Specify the element type of an ``Array``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:218
+msgid "To define the type of an ``Array``, enclose the type name in ``[]``."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:220
+msgid "An array's type applies to ``for`` loop variables, as well as some operators like ``[]``, ``[...] =`` (assignment), and ``+``. Array methods (such as ``push_back``) and other operators (such as ``==``) are still untyped. Built-in types, native and custom classes, and enums may be used as element types. Nested array types (like ``Array[Array[int]]``) are not supported."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:244
+msgid "Since Godot 4.2, you can also specify a type for the loop variable in a ``for`` loop. For instance, you can write:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:253
+msgid "The array will remain untyped, but the ``name`` variable within the ``for`` loop will always be of ``String`` type."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:257
+msgid "Specify the element type of a ``Dictionary``"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:259
+msgid "To define the type of a ``Dictionary``'s keys and values, enclose the type name in ``[]`` and separate the key and value type with a comma."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:262
+msgid "A dictionary's value type applies to ``for`` loop variables, as well as some operators like ``[]`` and ``[...] =`` (assignment). Dictionary methods that return values and other operators (such as ``==``) are still untyped. Built-in types, native and custom classes, and enums may be used as element types. Nested typed collections (like ``Dictionary[String, Dictionary[String, int]]``) are not supported."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:286
+msgid "Type casting"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:288
+msgid "Type casting is an important concept in typed languages. Casting is the conversion of a value from one type to another."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:291
+msgid "Imagine an ``Enemy`` in your game, that ``extends Area2D``. You want it to collide with the ``Player``, a ``CharacterBody2D`` with a script called ``PlayerController`` attached to it. You use the ``body_entered`` signal to detect the collision. With typed code, the body you detect is going to be a generic ``PhysicsBody2D``, and not your ``PlayerController`` on the ``_on_body_entered`` callback."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:297
+msgid "You can check if this ``PhysicsBody2D`` is your ``Player`` with the ``as`` keyword, and using the colon ``:`` again to force the variable to use this type. This forces the variable to stick to the ``PlayerController`` type:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:310
+msgid "As we're dealing with a custom type, if the ``body`` doesn't extend ``PlayerController``, the ``player`` variable will be set to ``null``. We can use this to check if the body is the player or not. We will also get full autocompletion on the player variable thanks to that cast."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:317
+msgid "The ``as`` keyword silently casts the variable to ``null`` in case of a type mismatch at runtime, without an error/warning. While this may be convenient in some cases, it can also lead to bugs. Use the ``as`` keyword only if this behavior is intended. A safer alternative is to use the ``is`` keyword:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:333
+msgid "You can also simplify the code by using the ``is not`` operator:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:340
+msgid "Alternatively, you can use the ``assert()`` statement:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:355
+msgid "If you try to cast with a built-in type and it fails, Godot will throw an error."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:360
+msgid "Safe lines"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:362
+msgid "You can also use casting to ensure safe lines. Safe lines are a tool to tell you when ambiguous lines of code are type-safe. As you can mix and match typed and dynamic code, at times, Godot doesn't have enough information to know if an instruction will trigger an error or not at runtime."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:367
+msgid "This happens when you get a child node. Let's take a timer for example: with dynamic code, you can get the node with ``$Timer``. GDScript supports `duck-typing <https://stackoverflow.com/a/4205163/8125343>`__, so even if your timer is of type ``Timer``, it is also a ``Node`` and an ``Object``, two classes it extends. With dynamic GDScript, you also don't care about the node's type as long as it has the methods you need to call."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:374
+msgid "You can use casting to tell Godot the type you expect when you get a node: ``($Timer as Timer)``, ``($Player as CharacterBody2D)``, etc. Godot will ensure the type works and if so, the line number will turn green at the left of the script editor."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:379
+msgid "Unsafe vs Safe Line"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:382
+msgid "Unsafe line (line 7) vs Safe Lines (line 6 and 8)"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:386
+msgid "Safe lines do not always mean better or more reliable code. See the note above about the ``as`` keyword. For example:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:394
+msgid "Even though ``node_2`` declaration is marked as an unsafe line, it is more reliable than ``node_1`` declaration. Because if you change the node type in the scene and accidentally forget to change it in the script, the error will be detected immediately when the scene is loaded. Unlike ``node_1``, which will be silently cast to ``null`` and the error will be detected later."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:402
+msgid "You can turn off safe lines or change their color in the editor settings."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:405
+msgid "Typed or dynamic: stick to one style"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:407
+msgid "Typed GDScript and dynamic GDScript can coexist in the same project. But it's recommended to stick to either style for consistency in your codebase, and for your peers. It's easier for everyone to work together if you follow the same guidelines, and faster to read and understand other people's code."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:412
+msgid "Typed code takes a little more writing, but you get the benefits we discussed above. Here's an example of the same, empty script, in a dynamic style:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:427
+msgid "And with static typing:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:441
+msgid "As you can see, you can also use types with the engine's virtual methods. Signal callbacks, like any methods, can also use types. Here's a ``body_entered`` signal in a dynamic style:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:450
+msgid "And the same callback, with type hints:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:458
+msgid "Warning system"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:462
+msgid "Detailed documentation about the GDScript warning system has been moved to :ref:`doc_gdscript_warning_system`."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:465
+msgid "Godot gives you warnings about your code as you write it. The engine identifies sections of your code that may lead to issues at runtime, but lets you decide whether or not you want to leave the code as it is."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:469
+msgid "We have a number of warnings aimed specifically at users of typed GDScript. By default, these warnings are disabled, you can enable them in Project Settings (**Debug > GDScript**, make sure **Advanced Settings** is enabled)."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:473
+msgid "You can enable the ``UNTYPED_DECLARATION`` warning if you want to always use static types. Additionally, you can enable the ``INFERRED_DECLARATION`` warning if you prefer a more readable and reliable, but more verbose syntax."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:477
+msgid "``UNSAFE_*`` warnings make unsafe operations more noticeable, than unsafe lines. Currently, ``UNSAFE_*`` warnings do not cover all cases that unsafe lines cover."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:481
+msgid "Common unsafe operations and their safe counterparts"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:484
+msgid "Global scope methods"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:486
+msgid "The following global scope methods are not statically typed, but they have typed counterparts available. These methods return statically typed values:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:490
+msgid "Method"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:490
+msgid "Statically typed equivalents"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:492
+msgid ":ref:`abs()<class_@GlobalScope_method_abs>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`absf() <class_@GlobalScope_method_absf>`, :ref:`absi() <class_@GlobalScope_method_absi>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector2.abs() <class_Vector2_method_abs>`, :ref:`Vector2i.abs() <class_Vector2i_method_abs>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector3.abs() <class_Vector3_method_abs>`, :ref:`Vector3i.abs() <class_Vector3i_method_abs>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector4.abs() <class_Vector4_method_abs>`, :ref:`Vector4i.abs() <class_Vector4i_method_abs>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:501
+msgid ":ref:`ceil() <class_@GlobalScope_method_ceil>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`ceilf() <class_@GlobalScope_method_ceilf>`, :ref:`ceili() <class_@GlobalScope_method_ceili>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector2.ceil() <class_Vector2_method_ceil>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector3.ceil() <class_Vector3_method_ceil>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector4.ceil() <class_Vector4_method_ceil>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:507
+msgid ":ref:`clamp() <class_@GlobalScope_method_clamp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`clampf() <class_@GlobalScope_method_clampf>`, :ref:`clampi() <class_@GlobalScope_method_clampi>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector2.clamp() <class_Vector2_method_clamp>`, :ref:`Vector2i.clamp() <class_Vector2i_method_clamp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector3.clamp() <class_Vector3_method_clamp>`, :ref:`Vector3i.clamp() <class_Vector3i_method_clamp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector4.clamp() <class_Vector4_method_clamp>`, :ref:`Vector4i.clamp() <class_Vector4i_method_clamp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Color.clamp() <class_Color_method_clamp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid "(untyped ``clamp()`` does not work on Color)"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:518
+msgid ":ref:`floor() <class_@GlobalScope_method_floor>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`floorf() <class_@GlobalScope_method_floorf>`, :ref:`floori() <class_@GlobalScope_method_floori>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector2.floor() <class_Vector2_method_floor>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector3.floor() <class_Vector3_method_floor>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector4.floor() <class_Vector4_method_floor>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:524
+msgid ":ref:`lerp() <class_@GlobalScope_method_lerp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`lerpf() <class_@GlobalScope_method_lerpf>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector2.lerp() <class_Vector2_method_lerp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector3.lerp() <class_Vector3_method_lerp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector4.lerp() <class_Vector4_method_lerp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Color.lerp() <class_Color_method_lerp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Quaternion.slerp() <class_Quaternion_method_slerp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Basis.slerp() <class_Basis_method_slerp>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Transform2D.interpolate_with() <class_Transform2D_method_interpolate_with>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Transform3D.interpolate_with() <class_Transform3D_method_interpolate_with>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:534
+msgid ":ref:`round() <class_@GlobalScope_method_round>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`roundf() <class_@GlobalScope_method_roundf>`, :ref:`roundi() <class_@GlobalScope_method_roundi>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector2.round() <class_Vector2_method_round>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector3.round() <class_Vector3_method_round>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector4.round() <class_Vector4_method_round>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:540
+msgid ":ref:`sign() <class_@GlobalScope_method_sign>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`signf() <class_@GlobalScope_method_signf>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`signi() <class_@GlobalScope_method_signi>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector2.sign() <class_Vector2_method_sign>`, :ref:`Vector2i.sign() <class_Vector2i_method_sign>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector3.sign() <class_Vector3_method_sign>`, :ref:`Vector3i.sign() <class_Vector3i_method_sign>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector4.sign() <class_Vector4_method_sign>`, :ref:`Vector4i.sign() <class_Vector4i_method_sign>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:549
+msgid ":ref:`snapped() <class_@GlobalScope_method_snapped>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`snappedf() <class_@GlobalScope_method_snappedf>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`snappedi() <class_@GlobalScope_method_snappedi>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector2.snapped() <class_Vector2_method_snapped>`, :ref:`Vector2i.snapped() <class_Vector2i_method_snapped>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector3.snapped() <class_Vector3_method_snapped>`, :ref:`Vector3i.snapped() <class_Vector3i_method_snapped>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:0
+msgid ":ref:`Vector4.snapped() <class_Vector4_method_snapped>`, :ref:`Vector4i.snapped() <class_Vector4i_method_snapped>`"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:559
+msgid "When using static typing, use the typed global scope methods whenever possible. This ensures you have safe lines and benefit from typed instructions for better performance."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:564
+msgid "``UNSAFE_PROPERTY_ACCESS`` and ``UNSAFE_METHOD_ACCESS`` warnings"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:566
+msgid "In this example, we aim to set a property and call a method on an object that has a script attached with ``class_name MyScript`` and that ``extends Node2D``. If we have a reference to the object as a ``Node2D`` (for instance, as it was passed to us by the physics system), we can first check if the property and method exist and then set and call them if they do:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:580
+msgid "However, this code will produce ``UNSAFE_PROPERTY_ACCESS`` and ``UNSAFE_METHOD_ACCESS`` warnings as the property and method are not present in the referenced type - in this case a ``Node2D``. To make these operations safe, you can first check if the object is of type ``MyScript`` using the ``is`` keyword and then declare a variable with the type ``MyScript`` on which you can set its properties and call its methods:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:594
+msgid "Alternatively, you can declare a variable and use the ``as`` operator to try to cast the object. You'll then want to check whether the cast was successful by confirming that the variable was assigned:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:606
+msgid "``UNSAFE_CAST`` warning"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:608
+msgid "In this example, we would like the label connected to an object entering our collision area to show the area's name. Once the object enters the collision area, the physics system sends a signal with a ``Node2D`` object, and the most straightforward (but not statically typed) solution to do what we want could be achieved like this:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:619
+msgid "This piece of code produces an ``UNSAFE_PROPERTY_ACCESS`` warning because ``label`` is not defined in ``Node2D``. To solve this, we could first check if the ``label`` property exist and cast it to type ``Label`` before settings its text property like so:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:630
+msgid "However, this produces an ``UNSAFE_CAST`` warning because ``body.label`` is of a ``Variant`` type. To safely get the property in the type you want, you can use the ``Object.get()`` method which returns the object as a ``Variant`` value or returns ``null`` if the property doesn't exist. You can then determine whether the property contains an object of the right type using the ``is`` keyword, and finally declare a statically typed variable with the object:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:646
+msgid "Cases where you can't specify types"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:650
+msgid "To wrap up this introduction, let's mention cases where you can't use type hints. This will trigger a **syntax error**."
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:653
+msgid "You can't specify the type of individual elements in an array or a dictionary:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:664
+msgid "Nested types are not currently supported:"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:671
+msgid "Summary"
+msgstr ""
+
+#: ../../tutorials/scripting/gdscript/static_typing.rst:676
+msgid "Typed GDScript is a powerful tool. It helps you write more structured code, avoid common errors, and create scalable and reliable systems. Static types improve GDScript performance and more optimizations are planned for the future."
+msgstr ""

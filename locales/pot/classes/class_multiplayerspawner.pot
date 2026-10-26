@@ -1,0 +1,251 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_multiplayerspawner.rst:-1
+msgid "network"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:14
+msgid "MultiplayerSpawner"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:16
+msgid "**Inherits:** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:18
+msgid "Automatically replicates spawnable nodes from the authority to other multiplayer peers."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:23
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:25
+msgid "Spawnable scenes can be configured in the editor or through code (see :ref:`add_spawnable_scene()<class_MultiplayerSpawner_method_add_spawnable_scene>`)."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:27
+msgid "Also supports custom node spawns through :ref:`spawn()<class_MultiplayerSpawner_method_spawn>`, calling :ref:`spawn_function<class_MultiplayerSpawner_property_spawn_function>` on all peers."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:29
+msgid "Internally, **MultiplayerSpawner** uses :ref:`MultiplayerAPI.object_configuration_add()<class_MultiplayerAPI_method_object_configuration_add>` to notify spawns passing the spawned node as the ``object`` and itself as the ``configuration``, and :ref:`MultiplayerAPI.object_configuration_remove()<class_MultiplayerAPI_method_object_configuration_remove>` to notify despawns in a similar way."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:34
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:40
+msgid ":ref:`Callable<class_Callable>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:40
+msgid ":ref:`spawn_function<class_MultiplayerSpawner_property_spawn_function>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:42
+#: ../../classes/class_multiplayerspawner.rst:62
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:42
+msgid ":ref:`spawn_limit<class_MultiplayerSpawner_property_spawn_limit>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:42
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:44
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:44
+msgid ":ref:`spawn_path<class_MultiplayerSpawner_property_spawn_path>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:44
+msgid "``NodePath(\"\")``"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:50
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:56
+#: ../../classes/class_multiplayerspawner.rst:58
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:56
+msgid ":ref:`add_spawnable_scene<class_MultiplayerSpawner_method_add_spawnable_scene>`\\ (\\ path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:58
+msgid ":ref:`clear_spawnable_scenes<class_MultiplayerSpawner_method_clear_spawnable_scenes>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:60
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:60
+msgid ":ref:`get_spawnable_scene<class_MultiplayerSpawner_method_get_spawnable_scene>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:62
+msgid ":ref:`get_spawnable_scene_count<class_MultiplayerSpawner_method_get_spawnable_scene_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:64
+msgid ":ref:`Node<class_Node>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:64
+msgid ":ref:`spawn<class_MultiplayerSpawner_method_spawn>`\\ (\\ data\\: :ref:`Variant<class_Variant>` = null\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:74
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:80
+msgid "**despawned**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_MultiplayerSpawner_signal_despawned>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:82
+msgid "Emitted when a spawnable scene or custom spawn was despawned by the multiplayer authority. Only called on remote peers."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:92
+msgid "**spawned**\\ (\\ node\\: :ref:`Node<class_Node>`\\ ) :ref:`🔗<class_MultiplayerSpawner_signal_spawned>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:94
+msgid "Emitted when a spawnable scene or custom spawn was spawned by the multiplayer authority. Only called on remote peers."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:103
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:109
+msgid ":ref:`Callable<class_Callable>` **spawn_function** :ref:`🔗<class_MultiplayerSpawner_property_spawn_function>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:113
+msgid "|void| **set_spawn_function**\\ (\\ value\\: :ref:`Callable<class_Callable>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:114
+msgid ":ref:`Callable<class_Callable>` **get_spawn_function**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:116
+msgid "Method called on all peers when a custom :ref:`spawn()<class_MultiplayerSpawner_method_spawn>` is requested by the authority. Will receive the ``data`` parameter, and should return a :ref:`Node<class_Node>` that is not in the scene tree."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:118
+msgid "\\ **Note:** The returned node should **not** be added to the scene with :ref:`Node.add_child()<class_Node_method_add_child>`. This is done automatically."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:128
+msgid ":ref:`int<class_int>` **spawn_limit** = ``0`` :ref:`🔗<class_MultiplayerSpawner_property_spawn_limit>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:132
+msgid "|void| **set_spawn_limit**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:133
+msgid ":ref:`int<class_int>` **get_spawn_limit**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:135
+msgid "Maximum number of nodes allowed to be spawned by this spawner. Includes both spawnable scenes and custom spawns."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:137
+msgid "When set to ``0`` (the default), there is no limit."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:147
+msgid ":ref:`NodePath<class_NodePath>` **spawn_path** = ``NodePath(\"\")`` :ref:`🔗<class_MultiplayerSpawner_property_spawn_path>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:151
+msgid "|void| **set_spawn_path**\\ (\\ value\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:152
+msgid ":ref:`NodePath<class_NodePath>` **get_spawn_path**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:154
+msgid "Path to the spawn root. Spawnable scenes that are added as direct children are replicated to other peers."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:163
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:169
+msgid "|void| **add_spawnable_scene**\\ (\\ path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_MultiplayerSpawner_method_add_spawnable_scene>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:171
+msgid "Adds a scene path to spawnable scenes, making it automatically replicated from the multiplayer authority to other peers when added as children of the node pointed by :ref:`spawn_path<class_MultiplayerSpawner_property_spawn_path>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:181
+msgid "|void| **clear_spawnable_scenes**\\ (\\ ) :ref:`🔗<class_MultiplayerSpawner_method_clear_spawnable_scenes>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:183
+msgid "Clears all spawnable scenes. Does not despawn existing instances on remote peers."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:193
+msgid ":ref:`String<class_String>` **get_spawnable_scene**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_MultiplayerSpawner_method_get_spawnable_scene>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:195
+msgid "Returns the spawnable scene path by index."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:205
+msgid ":ref:`int<class_int>` **get_spawnable_scene_count**\\ (\\ ) |const| :ref:`🔗<class_MultiplayerSpawner_method_get_spawnable_scene_count>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:207
+msgid "Returns the count of spawnable scene paths."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:217
+msgid ":ref:`Node<class_Node>` **spawn**\\ (\\ data\\: :ref:`Variant<class_Variant>` = null\\ ) :ref:`🔗<class_MultiplayerSpawner_method_spawn>`"
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:219
+msgid "Requests a custom spawn, with ``data`` passed to :ref:`spawn_function<class_MultiplayerSpawner_property_spawn_function>` on all peers. Returns the locally spawned node instance already inside the scene tree, and added as a child of the node pointed by :ref:`spawn_path<class_MultiplayerSpawner_property_spawn_path>`."
+msgstr ""
+
+#: ../../classes/class_multiplayerspawner.rst:221
+msgid "\\ **Note:** Spawnable scenes are spawned automatically. :ref:`spawn()<class_MultiplayerSpawner_method_spawn>` is only needed for custom spawns."
+msgstr ""

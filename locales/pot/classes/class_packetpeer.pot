@@ -1,0 +1,192 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_packetpeer.rst:11
+msgid "PacketPeer"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:15
+msgid "**Inherited By:** :ref:`ENetPacketPeer<class_ENetPacketPeer>`, :ref:`MultiplayerPeer<class_MultiplayerPeer>`, :ref:`PacketPeerDTLS<class_PacketPeerDTLS>`, :ref:`PacketPeerExtension<class_PacketPeerExtension>`, :ref:`PacketPeerStream<class_PacketPeerStream>`, :ref:`PacketPeerUDP<class_PacketPeerUDP>`, :ref:`WebRTCDataChannel<class_WebRTCDataChannel>`, :ref:`WebSocketPeer<class_WebSocketPeer>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:17
+msgid "Abstraction and base class for packet-based protocols."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:24
+msgid "PacketPeer is an abstraction and base class for packet-based protocols (such as UDP). It provides an API for sending and receiving packets both as raw data or variables. This makes it easy to transfer data over a protocol, without having to encode data as low-level bytes or having to worry about network ordering."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:26
+msgid "\\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using one-click deploy. Otherwise, network communication of any kind will be blocked by Android."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:31
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:37
+#: ../../classes/class_packetpeer.rst:49
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:37
+msgid ":ref:`encode_buffer_max_size<class_PacketPeer_property_encode_buffer_max_size>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:37
+msgid "``8388608``"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:43
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:49
+msgid ":ref:`get_available_packet_count<class_PacketPeer_method_get_available_packet_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:51
+msgid ":ref:`PackedByteArray<class_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:51
+msgid ":ref:`get_packet<class_PacketPeer_method_get_packet>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:53
+#: ../../classes/class_packetpeer.rst:57
+#: ../../classes/class_packetpeer.rst:59
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:53
+msgid ":ref:`get_packet_error<class_PacketPeer_method_get_packet_error>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:55
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:55
+msgid ":ref:`get_var<class_PacketPeer_method_get_var>`\\ (\\ allow_objects\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:57
+msgid ":ref:`put_packet<class_PacketPeer_method_put_packet>`\\ (\\ buffer\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:59
+msgid ":ref:`put_var<class_PacketPeer_method_put_var>`\\ (\\ var\\: :ref:`Variant<class_Variant>`, full_objects\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:69
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:75
+msgid ":ref:`int<class_int>` **encode_buffer_max_size** = ``8388608`` :ref:`🔗<class_PacketPeer_property_encode_buffer_max_size>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:79
+msgid "|void| **set_encode_buffer_max_size**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:80
+msgid ":ref:`int<class_int>` **get_encode_buffer_max_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:82
+msgid "Maximum buffer size allowed when encoding :ref:`Variant<class_Variant>`\\ s. Raise this value to support heavier memory allocations."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:84
+msgid "The :ref:`put_var()<class_PacketPeer_method_put_var>` method allocates memory on the stack, and the buffer used will grow automatically to the closest power of two to match the size of the :ref:`Variant<class_Variant>`. If the :ref:`Variant<class_Variant>` is bigger than :ref:`encode_buffer_max_size<class_PacketPeer_property_encode_buffer_max_size>`, the method will error out with :ref:`@GlobalScope.ERR_OUT_OF_MEMORY<class_@GlobalScope_constant_ERR_OUT_OF_MEMORY>`."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:93
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:99
+msgid ":ref:`int<class_int>` **get_available_packet_count**\\ (\\ ) |const| :ref:`🔗<class_PacketPeer_method_get_available_packet_count>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:101
+msgid "Returns the number of packets currently available in the ring-buffer."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:111
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **get_packet**\\ (\\ ) :ref:`🔗<class_PacketPeer_method_get_packet>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:113
+msgid "Gets a raw packet."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:123
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **get_packet_error**\\ (\\ ) |const| :ref:`🔗<class_PacketPeer_method_get_packet_error>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:125
+msgid "Returns the error state of the last packet received (via :ref:`get_packet()<class_PacketPeer_method_get_packet>` and :ref:`get_var()<class_PacketPeer_method_get_var>`)."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:135
+msgid ":ref:`Variant<class_Variant>` **get_var**\\ (\\ allow_objects\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PacketPeer_method_get_var>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:137
+msgid "Gets a Variant. If ``allow_objects`` is ``true``, decoding objects is allowed."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:139
+msgid "Internally, this uses the same decoding mechanism as the :ref:`@GlobalScope.bytes_to_var()<class_@GlobalScope_method_bytes_to_var>` method."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:141
+msgid "\\ **Warning:** Deserialized objects can contain code which gets executed. Do not use this option if the serialized object comes from untrusted sources to avoid potential security threats such as remote code execution."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:151
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **put_packet**\\ (\\ buffer\\: :ref:`PackedByteArray<class_PackedByteArray>`\\ ) :ref:`🔗<class_PacketPeer_method_put_packet>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:153
+msgid "Sends a raw packet."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:163
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **put_var**\\ (\\ var\\: :ref:`Variant<class_Variant>`, full_objects\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_PacketPeer_method_put_var>`"
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:165
+msgid "Sends a :ref:`Variant<class_Variant>` as a packet. If ``full_objects`` is ``true``, encoding objects is allowed (and can potentially include code)."
+msgstr ""
+
+#: ../../classes/class_packetpeer.rst:167
+msgid "Internally, this uses the same encoding mechanism as the :ref:`@GlobalScope.var_to_bytes()<class_@GlobalScope_method_var_to_bytes>` method."
+msgstr ""

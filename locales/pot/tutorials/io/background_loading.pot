@@ -1,0 +1,69 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/io/background_loading.rst:4
+msgid "Background loading"
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:6
+msgid "Commonly, games need to load resources asynchronously. When switching the main scene of your game (e.g. going to a new level), you might want to show a loading screen with some indication that progress is being made, or you may want to load additional resources during gameplay."
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:12
+msgid "The standard load method (:ref:`ResourceLoader.load <class_ResourceLoader_method_load>` or GDScript's simpler :ref:`load <class_@GDScript_method_load>`) blocks your thread, making your game appear unresponsive while the resource is being loaded."
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:17
+msgid "One way around this is using ``ResourceLoader`` to load resources asynchronously in background threads."
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:21
+msgid "Using ResourceLoader"
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:23
+msgid "Generally, you queue requests to load resources for a path using :ref:`ResourceLoader.load_threaded_request <class_ResourceLoader_method_load_threaded_request>`, which will then be loaded in threads in the background."
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:27
+msgid "You can check the status with :ref:`ResourceLoader.load_threaded_get_status <class_ResourceLoader_method_load_threaded_get_status>`. Progress can be obtained by passing an array variable via progress which will return a one element array containing the percentage."
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:32
+msgid "Finally, you retrieve loaded resources by calling :ref:`ResourceLoader.load_threaded_get <class_ResourceLoader_method_load_threaded_get>`."
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:35
+msgid "Once you call ``load_threaded_get()``, either the resource finished loading in the background and will be returned instantly or the load will block at this point like ``load()`` would. If you want to guarantee this does not block, you either need to ensure there is enough time between requesting the load and retrieving the resource or you need to check the status manually."
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:42
+msgid "Example"
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:44
+msgid "This example demonstrates how to load a scene in the background. We will have a button spawn an enemy when pressed. The enemy will be ``Enemy.tscn`` which we will load on ``_ready`` and instantiate when pressed. The path will be ``\"Enemy.tscn\"`` which is located at ``res://Enemy.tscn``."
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:49
+msgid "First, we will start a request to load the resource and connect the button:"
+msgstr ""
+
+#: ../../tutorials/io/background_loading.rst:75
+msgid "Now ``_on_button_pressed`` will be called when the button is pressed. This method will be used to spawn an enemy."
+msgstr ""

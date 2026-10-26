@@ -1,0 +1,294 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_texturelayered.rst:11
+msgid "TextureLayered"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:13
+msgid "**Inherits:** :ref:`Texture<class_Texture>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:15
+msgid "**Inherited By:** :ref:`CompressedTextureLayered<class_CompressedTextureLayered>`, :ref:`ImageTextureLayered<class_ImageTextureLayered>`, :ref:`PlaceholderTextureLayered<class_PlaceholderTextureLayered>`, :ref:`TextureLayeredRD<class_TextureLayeredRD>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:17
+msgid "Base class for texture types which contain the data of multiple :ref:`Image<class_Image>`\\ s. Each image is of the same size and format."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:24
+msgid "Base class for :ref:`ImageTextureLayered<class_ImageTextureLayered>` and :ref:`CompressedTextureLayered<class_CompressedTextureLayered>`. Cannot be used directly, but contains all the functions necessary for accessing the derived resource types. See also :ref:`Texture3D<class_Texture3D>`."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:26
+msgid "Data is set on a per-layer basis. For :ref:`Texture2DArray<class_Texture2DArray>`\\ s, the layer specifies the array layer."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:28
+msgid "All images need to have the same width, height and number of mipmap levels."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:30
+msgid "A **TextureLayered** can be loaded with :ref:`ResourceLoader.load()<class_ResourceLoader_method_load>`."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:32
+msgid "Internally, Godot maps these files to their respective counterparts in the target rendering driver (Vulkan, OpenGL3)."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:37
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:43
+#: ../../classes/class_texturelayered.rst:57
+msgid ":ref:`Format<enum_Image_Format>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:43
+msgid ":ref:`_get_format<class_TextureLayered_private_method__get_format>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:45
+#: ../../classes/class_texturelayered.rst:49
+#: ../../classes/class_texturelayered.rst:51
+#: ../../classes/class_texturelayered.rst:53
+#: ../../classes/class_texturelayered.rst:59
+#: ../../classes/class_texturelayered.rst:65
+#: ../../classes/class_texturelayered.rst:67
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:45
+msgid ":ref:`_get_height<class_TextureLayered_private_method__get_height>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:47
+#: ../../classes/class_texturelayered.rst:61
+msgid ":ref:`Image<class_Image>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:47
+msgid ":ref:`_get_layer_data<class_TextureLayered_private_method__get_layer_data>`\\ (\\ layer_index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:49
+msgid ":ref:`_get_layered_type<class_TextureLayered_private_method__get_layered_type>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:51
+msgid ":ref:`_get_layers<class_TextureLayered_private_method__get_layers>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:53
+msgid ":ref:`_get_width<class_TextureLayered_private_method__get_width>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:55
+#: ../../classes/class_texturelayered.rst:69
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:55
+msgid ":ref:`_has_mipmaps<class_TextureLayered_private_method__has_mipmaps>`\\ (\\ ) |virtual| |required| |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:57
+msgid ":ref:`get_format<class_TextureLayered_method_get_format>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:59
+msgid ":ref:`get_height<class_TextureLayered_method_get_height>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:61
+msgid ":ref:`get_layer_data<class_TextureLayered_method_get_layer_data>`\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:63
+msgid ":ref:`LayeredType<enum_TextureLayered_LayeredType>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:63
+msgid ":ref:`get_layered_type<class_TextureLayered_method_get_layered_type>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:65
+msgid ":ref:`get_layers<class_TextureLayered_method_get_layers>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:67
+msgid ":ref:`get_width<class_TextureLayered_method_get_width>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:69
+msgid ":ref:`has_mipmaps<class_TextureLayered_method_has_mipmaps>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:79
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:85
+msgid "enum **LayeredType**: :ref:`🔗<enum_TextureLayered_LayeredType>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:91
+msgid ":ref:`LayeredType<enum_TextureLayered_LayeredType>` **LAYERED_TYPE_2D_ARRAY** = ``0``"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:93
+msgid "Texture is a generic :ref:`Texture2DArray<class_Texture2DArray>`."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:99
+msgid ":ref:`LayeredType<enum_TextureLayered_LayeredType>` **LAYERED_TYPE_CUBEMAP** = ``1``"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:101
+msgid "Texture is a :ref:`Cubemap<class_Cubemap>`, with each side in its own layer (6 in total)."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:107
+msgid ":ref:`LayeredType<enum_TextureLayered_LayeredType>` **LAYERED_TYPE_CUBEMAP_ARRAY** = ``2``"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:109
+msgid "Texture is a :ref:`CubemapArray<class_CubemapArray>`, with each cubemap being made of 6 layers."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:118
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:124
+msgid ":ref:`Format<enum_Image_Format>` **_get_format**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_TextureLayered_private_method__get_format>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:126
+msgid "Called when the **TextureLayered**'s format is queried."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:136
+msgid ":ref:`int<class_int>` **_get_height**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_TextureLayered_private_method__get_height>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:138
+msgid "Called when the **TextureLayered**'s height is queried."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:148
+msgid ":ref:`Image<class_Image>` **_get_layer_data**\\ (\\ layer_index\\: :ref:`int<class_int>`\\ ) |virtual| |required| |const| :ref:`🔗<class_TextureLayered_private_method__get_layer_data>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:150
+msgid "Called when the data for a layer in the **TextureLayered** is queried."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:160
+msgid ":ref:`int<class_int>` **_get_layered_type**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_TextureLayered_private_method__get_layered_type>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:162
+msgid "Called when the layers' type in the **TextureLayered** is queried."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:172
+msgid ":ref:`int<class_int>` **_get_layers**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_TextureLayered_private_method__get_layers>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:174
+msgid "Called when the number of layers in the **TextureLayered** is queried."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:184
+msgid ":ref:`int<class_int>` **_get_width**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_TextureLayered_private_method__get_width>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:186
+msgid "Called when the **TextureLayered**'s width queried."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:196
+msgid ":ref:`bool<class_bool>` **_has_mipmaps**\\ (\\ ) |virtual| |required| |const| :ref:`🔗<class_TextureLayered_private_method__has_mipmaps>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:198
+msgid "Called when the presence of mipmaps in the **TextureLayered** is queried."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:208
+msgid ":ref:`Format<enum_Image_Format>` **get_format**\\ (\\ ) |const| :ref:`🔗<class_TextureLayered_method_get_format>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:210
+msgid "Returns the current format being used by this texture."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:220
+msgid ":ref:`int<class_int>` **get_height**\\ (\\ ) |const| :ref:`🔗<class_TextureLayered_method_get_height>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:222
+msgid "Returns the height of the texture in pixels. Height is typically represented by the Y axis."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:232
+msgid ":ref:`Image<class_Image>` **get_layer_data**\\ (\\ layer\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TextureLayered_method_get_layer_data>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:234
+msgid "Returns an :ref:`Image<class_Image>` resource with the data from specified ``layer``."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:244
+msgid ":ref:`LayeredType<enum_TextureLayered_LayeredType>` **get_layered_type**\\ (\\ ) |const| :ref:`🔗<class_TextureLayered_method_get_layered_type>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:246
+msgid "Returns the **TextureLayered**'s type. The type determines how the data is accessed, with cubemaps having special types."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:256
+msgid ":ref:`int<class_int>` **get_layers**\\ (\\ ) |const| :ref:`🔗<class_TextureLayered_method_get_layers>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:258
+msgid "Returns the number of referenced :ref:`Image<class_Image>`\\ s."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:268
+msgid ":ref:`int<class_int>` **get_width**\\ (\\ ) |const| :ref:`🔗<class_TextureLayered_method_get_width>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:270
+msgid "Returns the width of the texture in pixels. Width is typically represented by the X axis."
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:280
+msgid ":ref:`bool<class_bool>` **has_mipmaps**\\ (\\ ) |const| :ref:`🔗<class_TextureLayered_method_has_mipmaps>`"
+msgstr ""
+
+#: ../../classes/class_texturelayered.rst:282
+msgid "Returns ``true`` if the layers have generated mipmaps."
+msgstr ""

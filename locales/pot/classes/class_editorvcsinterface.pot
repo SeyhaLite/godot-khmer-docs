@@ -1,0 +1,571 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editorvcsinterface.rst:11
+msgid "EditorVCSInterface"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:13
+msgid "**Inherits:** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:15
+msgid "Version Control System (VCS) interface, which reads and writes to the local VCS in use."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:22
+msgid "Defines the API that the editor uses to extract information from the underlying VCS. The implementation of this API is included in VCS plugins, which are GDExtension plugins that inherit **EditorVCSInterface** and are attached (on demand) to the singleton instance of **EditorVCSInterface**. Instead of performing the task themselves, all the virtual functions listed below are calling the internally overridden functions in the VCS plugins to provide a plug-n-play experience. A custom VCS plugin is supposed to inherit from **EditorVCSInterface** and override each of these virtual functions."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:27
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:29
+msgid ":doc:`Version control systems <../tutorials/best_practices/version_control_systems>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:34
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:40
+#: ../../classes/class_editorvcsinterface.rst:42
+#: ../../classes/class_editorvcsinterface.rst:70
+#: ../../classes/class_editorvcsinterface.rst:82
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:40
+msgid ":ref:`_allow_amends<class_EditorVCSInterface_private_method__allow_amends>`\\ (\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:42
+msgid ":ref:`_checkout_branch<class_EditorVCSInterface_private_method__checkout_branch>`\\ (\\ branch_name\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:44
+#: ../../classes/class_editorvcsinterface.rst:46
+#: ../../classes/class_editorvcsinterface.rst:48
+#: ../../classes/class_editorvcsinterface.rst:50
+#: ../../classes/class_editorvcsinterface.rst:52
+#: ../../classes/class_editorvcsinterface.rst:72
+#: ../../classes/class_editorvcsinterface.rst:74
+#: ../../classes/class_editorvcsinterface.rst:76
+#: ../../classes/class_editorvcsinterface.rst:78
+#: ../../classes/class_editorvcsinterface.rst:80
+#: ../../classes/class_editorvcsinterface.rst:84
+#: ../../classes/class_editorvcsinterface.rst:86
+#: ../../classes/class_editorvcsinterface.rst:102
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:44
+msgid ":ref:`_commit<class_EditorVCSInterface_private_method__commit>`\\ (\\ msg\\: :ref:`String<class_String>`, amend\\: :ref:`bool<class_bool>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:46
+msgid ":ref:`_create_branch<class_EditorVCSInterface_private_method__create_branch>`\\ (\\ branch_name\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:48
+msgid ":ref:`_create_remote<class_EditorVCSInterface_private_method__create_remote>`\\ (\\ remote_name\\: :ref:`String<class_String>`, remote_url\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:50
+msgid ":ref:`_discard_file<class_EditorVCSInterface_private_method__discard_file>`\\ (\\ file_path\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:52
+msgid ":ref:`_fetch<class_EditorVCSInterface_private_method__fetch>`\\ (\\ remote\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:54
+#: ../../classes/class_editorvcsinterface.rst:66
+msgid ":ref:`Array<class_Array>`\\[:ref:`String<class_String>`\\]"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:54
+msgid ":ref:`_get_branch_list<class_EditorVCSInterface_private_method__get_branch_list>`\\ (\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:56
+#: ../../classes/class_editorvcsinterface.rst:68
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:56
+msgid ":ref:`_get_current_branch_name<class_EditorVCSInterface_private_method__get_current_branch_name>`\\ (\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:58
+#: ../../classes/class_editorvcsinterface.rst:60
+#: ../../classes/class_editorvcsinterface.rst:62
+#: ../../classes/class_editorvcsinterface.rst:64
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\]"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:58
+msgid ":ref:`_get_diff<class_EditorVCSInterface_private_method__get_diff>`\\ (\\ identifier\\: :ref:`String<class_String>`, area\\: :ref:`int<class_int>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:60
+msgid ":ref:`_get_line_diff<class_EditorVCSInterface_private_method__get_line_diff>`\\ (\\ file_path\\: :ref:`String<class_String>`, text\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:62
+msgid ":ref:`_get_modified_files_data<class_EditorVCSInterface_private_method__get_modified_files_data>`\\ (\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:64
+msgid ":ref:`_get_previous_commits<class_EditorVCSInterface_private_method__get_previous_commits>`\\ (\\ max_commits\\: :ref:`int<class_int>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:66
+msgid ":ref:`_get_remotes<class_EditorVCSInterface_private_method__get_remotes>`\\ (\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:68
+msgid ":ref:`_get_vcs_name<class_EditorVCSInterface_private_method__get_vcs_name>`\\ (\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:70
+msgid ":ref:`_initialize<class_EditorVCSInterface_private_method__initialize>`\\ (\\ project_path\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:72
+msgid ":ref:`_pull<class_EditorVCSInterface_private_method__pull>`\\ (\\ remote\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:74
+msgid ":ref:`_push<class_EditorVCSInterface_private_method__push>`\\ (\\ remote\\: :ref:`String<class_String>`, force\\: :ref:`bool<class_bool>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:76
+msgid ":ref:`_remove_branch<class_EditorVCSInterface_private_method__remove_branch>`\\ (\\ branch_name\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:78
+msgid ":ref:`_remove_remote<class_EditorVCSInterface_private_method__remove_remote>`\\ (\\ remote_name\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:80
+msgid ":ref:`_set_credentials<class_EditorVCSInterface_private_method__set_credentials>`\\ (\\ username\\: :ref:`String<class_String>`, password\\: :ref:`String<class_String>`, ssh_public_key_path\\: :ref:`String<class_String>`, ssh_private_key_path\\: :ref:`String<class_String>`, ssh_passphrase\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:82
+msgid ":ref:`_shut_down<class_EditorVCSInterface_private_method__shut_down>`\\ (\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:84
+msgid ":ref:`_stage_file<class_EditorVCSInterface_private_method__stage_file>`\\ (\\ file_path\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:86
+msgid ":ref:`_unstage_file<class_EditorVCSInterface_private_method__unstage_file>`\\ (\\ file_path\\: :ref:`String<class_String>`\\ ) |virtual| |required|"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:88
+#: ../../classes/class_editorvcsinterface.rst:90
+#: ../../classes/class_editorvcsinterface.rst:92
+#: ../../classes/class_editorvcsinterface.rst:94
+#: ../../classes/class_editorvcsinterface.rst:96
+#: ../../classes/class_editorvcsinterface.rst:98
+#: ../../classes/class_editorvcsinterface.rst:100
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:88
+msgid ":ref:`add_diff_hunks_into_diff_file<class_EditorVCSInterface_method_add_diff_hunks_into_diff_file>`\\ (\\ diff_file\\: :ref:`Dictionary<class_Dictionary>`, diff_hunks\\: :ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:90
+msgid ":ref:`add_line_diffs_into_diff_hunk<class_EditorVCSInterface_method_add_line_diffs_into_diff_hunk>`\\ (\\ diff_hunk\\: :ref:`Dictionary<class_Dictionary>`, line_diffs\\: :ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:92
+msgid ":ref:`create_commit<class_EditorVCSInterface_method_create_commit>`\\ (\\ msg\\: :ref:`String<class_String>`, author\\: :ref:`String<class_String>`, id\\: :ref:`String<class_String>`, unix_timestamp\\: :ref:`int<class_int>`, offset_minutes\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:94
+msgid ":ref:`create_diff_file<class_EditorVCSInterface_method_create_diff_file>`\\ (\\ new_file\\: :ref:`String<class_String>`, old_file\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:96
+msgid ":ref:`create_diff_hunk<class_EditorVCSInterface_method_create_diff_hunk>`\\ (\\ old_start\\: :ref:`int<class_int>`, new_start\\: :ref:`int<class_int>`, old_lines\\: :ref:`int<class_int>`, new_lines\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:98
+msgid ":ref:`create_diff_line<class_EditorVCSInterface_method_create_diff_line>`\\ (\\ new_line_no\\: :ref:`int<class_int>`, old_line_no\\: :ref:`int<class_int>`, content\\: :ref:`String<class_String>`, status\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:100
+msgid ":ref:`create_status_file<class_EditorVCSInterface_method_create_status_file>`\\ (\\ file_path\\: :ref:`String<class_String>`, change_type\\: :ref:`ChangeType<enum_EditorVCSInterface_ChangeType>`, area\\: :ref:`TreeArea<enum_EditorVCSInterface_TreeArea>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:102
+msgid ":ref:`popup_error<class_EditorVCSInterface_method_popup_error>`\\ (\\ msg\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:112
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:118
+msgid "enum **ChangeType**: :ref:`🔗<enum_EditorVCSInterface_ChangeType>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:124
+msgid ":ref:`ChangeType<enum_EditorVCSInterface_ChangeType>` **CHANGE_TYPE_NEW** = ``0``"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:126
+msgid "A new file has been added."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:132
+msgid ":ref:`ChangeType<enum_EditorVCSInterface_ChangeType>` **CHANGE_TYPE_MODIFIED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:134
+msgid "An earlier added file has been modified."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:140
+msgid ":ref:`ChangeType<enum_EditorVCSInterface_ChangeType>` **CHANGE_TYPE_RENAMED** = ``2``"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:142
+msgid "An earlier added file has been renamed."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:148
+msgid ":ref:`ChangeType<enum_EditorVCSInterface_ChangeType>` **CHANGE_TYPE_DELETED** = ``3``"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:150
+msgid "An earlier added file has been deleted."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:156
+msgid ":ref:`ChangeType<enum_EditorVCSInterface_ChangeType>` **CHANGE_TYPE_TYPECHANGE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:158
+msgid "An earlier added file has been typechanged."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:164
+msgid ":ref:`ChangeType<enum_EditorVCSInterface_ChangeType>` **CHANGE_TYPE_UNMERGED** = ``5``"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:166
+msgid "A file is left unmerged."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:176
+msgid "enum **TreeArea**: :ref:`🔗<enum_EditorVCSInterface_TreeArea>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:182
+msgid ":ref:`TreeArea<enum_EditorVCSInterface_TreeArea>` **TREE_AREA_COMMIT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:184
+msgid "A commit is encountered from the commit area."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:190
+msgid ":ref:`TreeArea<enum_EditorVCSInterface_TreeArea>` **TREE_AREA_STAGED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:192
+msgid "A file is encountered from the staged area."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:198
+msgid ":ref:`TreeArea<enum_EditorVCSInterface_TreeArea>` **TREE_AREA_UNSTAGED** = ``2``"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:200
+msgid "A file is encountered from the unstaged area."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:209
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:215
+msgid ":ref:`bool<class_bool>` **_allow_amends**\\ (\\ ) |virtual| :ref:`🔗<class_EditorVCSInterface_private_method__allow_amends>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:217
+msgid "Returns whether or not the plugin allows commit amends."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:227
+msgid ":ref:`bool<class_bool>` **_checkout_branch**\\ (\\ branch_name\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__checkout_branch>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:229
+msgid "Checks out a ``branch_name`` in the VCS."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:239
+msgid "|void| **_commit**\\ (\\ msg\\: :ref:`String<class_String>`, amend\\: :ref:`bool<class_bool>`\\ ) |virtual| :ref:`🔗<class_EditorVCSInterface_private_method__commit>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:241
+msgid "Commits the currently staged changes and applies the commit ``msg`` to the resulting commit. If ``amend`` is ``true`` the commit will modify the most recent commit instead."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:251
+msgid "|void| **_create_branch**\\ (\\ branch_name\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__create_branch>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:253
+msgid "Creates a new branch named ``branch_name`` in the VCS."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:263
+msgid "|void| **_create_remote**\\ (\\ remote_name\\: :ref:`String<class_String>`, remote_url\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__create_remote>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:265
+msgid "Creates a new remote destination with name ``remote_name`` and points it to ``remote_url``. This can be an HTTPS remote or an SSH remote."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:275
+msgid "|void| **_discard_file**\\ (\\ file_path\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__discard_file>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:277
+msgid "Discards the changes made in a file present at ``file_path``."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:287
+msgid "|void| **_fetch**\\ (\\ remote\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__fetch>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:289
+msgid "Fetches new changes from the ``remote``, but doesn't write changes to the current working directory. Equivalent to ``git fetch``."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:299
+msgid ":ref:`Array<class_Array>`\\[:ref:`String<class_String>`\\] **_get_branch_list**\\ (\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__get_branch_list>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:301
+msgid "Gets an instance of an :ref:`Array<class_Array>` of :ref:`String<class_String>`\\ s containing available branch names in the VCS."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:311
+msgid ":ref:`String<class_String>` **_get_current_branch_name**\\ (\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__get_current_branch_name>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:313
+msgid "Gets the current branch name defined in the VCS."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:323
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\] **_get_diff**\\ (\\ identifier\\: :ref:`String<class_String>`, area\\: :ref:`int<class_int>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__get_diff>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:325
+msgid "Returns an array of :ref:`Dictionary<class_Dictionary>` items (see :ref:`create_diff_file()<class_EditorVCSInterface_method_create_diff_file>`, :ref:`create_diff_hunk()<class_EditorVCSInterface_method_create_diff_hunk>`, :ref:`create_diff_line()<class_EditorVCSInterface_method_create_diff_line>`, :ref:`add_line_diffs_into_diff_hunk()<class_EditorVCSInterface_method_add_line_diffs_into_diff_hunk>` and :ref:`add_diff_hunks_into_diff_file()<class_EditorVCSInterface_method_add_diff_hunks_into_diff_file>`), each containing information about a diff. If ``identifier`` is a file path, returns a file diff, and if it is a commit identifier, then returns a commit diff."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:335
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\] **_get_line_diff**\\ (\\ file_path\\: :ref:`String<class_String>`, text\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__get_line_diff>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:337
+msgid "Returns an :ref:`Array<class_Array>` of :ref:`Dictionary<class_Dictionary>` items (see :ref:`create_diff_hunk()<class_EditorVCSInterface_method_create_diff_hunk>`), each containing a line diff between a file at ``file_path`` and the ``text`` which is passed in."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:347
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\] **_get_modified_files_data**\\ (\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__get_modified_files_data>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:349
+msgid "Returns an :ref:`Array<class_Array>` of :ref:`Dictionary<class_Dictionary>` items (see :ref:`create_status_file()<class_EditorVCSInterface_method_create_status_file>`), each containing the status data of every modified file in the project folder."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:359
+msgid ":ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\] **_get_previous_commits**\\ (\\ max_commits\\: :ref:`int<class_int>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__get_previous_commits>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:361
+msgid "Returns an :ref:`Array<class_Array>` of :ref:`Dictionary<class_Dictionary>` items (see :ref:`create_commit()<class_EditorVCSInterface_method_create_commit>`), each containing the data for a past commit."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:371
+msgid ":ref:`Array<class_Array>`\\[:ref:`String<class_String>`\\] **_get_remotes**\\ (\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__get_remotes>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:373
+msgid "Returns an :ref:`Array<class_Array>` of :ref:`String<class_String>`\\ s, each containing the name of a remote configured in the VCS."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:383
+msgid ":ref:`String<class_String>` **_get_vcs_name**\\ (\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__get_vcs_name>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:385
+msgid "Returns the name of the underlying VCS provider."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:395
+msgid ":ref:`bool<class_bool>` **_initialize**\\ (\\ project_path\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__initialize>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:397
+msgid "Initializes the VCS plugin when called from the editor. Returns whether or not the plugin was successfully initialized. A VCS project is initialized at ``project_path``."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:407
+msgid "|void| **_pull**\\ (\\ remote\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__pull>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:409
+msgid "Pulls changes from the remote. This can give rise to merge conflicts."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:419
+msgid "|void| **_push**\\ (\\ remote\\: :ref:`String<class_String>`, force\\: :ref:`bool<class_bool>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__push>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:421
+msgid "Pushes changes to the ``remote``. If ``force`` is ``true``, a force push will override the change history already present on the remote."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:431
+msgid "|void| **_remove_branch**\\ (\\ branch_name\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__remove_branch>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:433
+msgid "Remove a branch from the local VCS."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:443
+msgid "|void| **_remove_remote**\\ (\\ remote_name\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__remove_remote>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:445
+msgid "Remove a remote from the local VCS."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:455
+msgid "|void| **_set_credentials**\\ (\\ username\\: :ref:`String<class_String>`, password\\: :ref:`String<class_String>`, ssh_public_key_path\\: :ref:`String<class_String>`, ssh_private_key_path\\: :ref:`String<class_String>`, ssh_passphrase\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__set_credentials>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:457
+msgid "Set user credentials in the underlying VCS. ``username`` and ``password`` are used only during HTTPS authentication unless not already mentioned in the remote URL. ``ssh_public_key_path``, ``ssh_private_key_path``, and ``ssh_passphrase`` are only used during SSH authentication."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:467
+msgid ":ref:`bool<class_bool>` **_shut_down**\\ (\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__shut_down>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:469
+msgid "Shuts down VCS plugin instance. Called when the user either closes the editor or shuts down the VCS plugin through the editor UI."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:479
+msgid "|void| **_stage_file**\\ (\\ file_path\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__stage_file>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:481
+msgid "Stages the file present at ``file_path`` to the staged area."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:491
+msgid "|void| **_unstage_file**\\ (\\ file_path\\: :ref:`String<class_String>`\\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__unstage_file>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:493
+msgid "Unstages the file present at ``file_path`` from the staged area to the unstaged area."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:503
+msgid ":ref:`Dictionary<class_Dictionary>` **add_diff_hunks_into_diff_file**\\ (\\ diff_file\\: :ref:`Dictionary<class_Dictionary>`, diff_hunks\\: :ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\]\\ ) :ref:`🔗<class_EditorVCSInterface_method_add_diff_hunks_into_diff_file>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:505
+msgid "Helper function to add an array of ``diff_hunks`` into a ``diff_file``."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:515
+msgid ":ref:`Dictionary<class_Dictionary>` **add_line_diffs_into_diff_hunk**\\ (\\ diff_hunk\\: :ref:`Dictionary<class_Dictionary>`, line_diffs\\: :ref:`Array<class_Array>`\\[:ref:`Dictionary<class_Dictionary>`\\]\\ ) :ref:`🔗<class_EditorVCSInterface_method_add_line_diffs_into_diff_hunk>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:517
+msgid "Helper function to add an array of ``line_diffs`` into a ``diff_hunk``."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:527
+msgid ":ref:`Dictionary<class_Dictionary>` **create_commit**\\ (\\ msg\\: :ref:`String<class_String>`, author\\: :ref:`String<class_String>`, id\\: :ref:`String<class_String>`, unix_timestamp\\: :ref:`int<class_int>`, offset_minutes\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_EditorVCSInterface_method_create_commit>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:529
+msgid "Helper function to create a commit :ref:`Dictionary<class_Dictionary>` item. ``msg`` is the commit message of the commit. ``author`` is a single human-readable string containing all the author's details, e.g. the email and name configured in the VCS. ``id`` is the identifier of the commit, in whichever format your VCS may provide an identifier to commits. ``unix_timestamp`` is the UTC Unix timestamp of when the commit was created. ``offset_minutes`` is the timezone offset in minutes, recorded from the system timezone where the commit was created."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:539
+msgid ":ref:`Dictionary<class_Dictionary>` **create_diff_file**\\ (\\ new_file\\: :ref:`String<class_String>`, old_file\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorVCSInterface_method_create_diff_file>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:541
+msgid "Helper function to create a :ref:`Dictionary<class_Dictionary>` for storing old and new diff file paths."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:551
+msgid ":ref:`Dictionary<class_Dictionary>` **create_diff_hunk**\\ (\\ old_start\\: :ref:`int<class_int>`, new_start\\: :ref:`int<class_int>`, old_lines\\: :ref:`int<class_int>`, new_lines\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_EditorVCSInterface_method_create_diff_hunk>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:553
+msgid "Helper function to create a :ref:`Dictionary<class_Dictionary>` for storing diff hunk data. ``old_start`` is the starting line number in old file. ``new_start`` is the starting line number in new file. ``old_lines`` is the number of lines in the old file. ``new_lines`` is the number of lines in the new file."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:563
+msgid ":ref:`Dictionary<class_Dictionary>` **create_diff_line**\\ (\\ new_line_no\\: :ref:`int<class_int>`, old_line_no\\: :ref:`int<class_int>`, content\\: :ref:`String<class_String>`, status\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorVCSInterface_method_create_diff_line>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:565
+msgid "Helper function to create a :ref:`Dictionary<class_Dictionary>` for storing a line diff. ``new_line_no`` is the line number in the new file (can be ``-1`` if the line is deleted). ``old_line_no`` is the line number in the old file (can be ``-1`` if the line is added). ``content`` is the diff text. ``status`` is a single character string which stores the line origin."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:575
+msgid ":ref:`Dictionary<class_Dictionary>` **create_status_file**\\ (\\ file_path\\: :ref:`String<class_String>`, change_type\\: :ref:`ChangeType<enum_EditorVCSInterface_ChangeType>`, area\\: :ref:`TreeArea<enum_EditorVCSInterface_TreeArea>`\\ ) :ref:`🔗<class_EditorVCSInterface_method_create_status_file>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:577
+msgid "Helper function to create a :ref:`Dictionary<class_Dictionary>` used by editor to read the status of a file."
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:587
+msgid "|void| **popup_error**\\ (\\ msg\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorVCSInterface_method_popup_error>`"
+msgstr ""
+
+#: ../../classes/class_editorvcsinterface.rst:589
+msgid "Pops up an error message in the editor which is shown as coming from the underlying VCS. Use this to show VCS specific error messages."
+msgstr ""

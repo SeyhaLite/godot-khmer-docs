@@ -1,0 +1,2130 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_lineedit.rst:-1
+msgid "text, input"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:14
+msgid "LineEdit"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:16
+msgid "**Inherits:** :ref:`Control<class_Control>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:18
+msgid "An input field for single-line text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:23
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:25
+msgid "**LineEdit** provides an input field for editing a single line of text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:27
+msgid "When the **LineEdit** control is focused using the keyboard arrow keys, it will only gain focus and not enter edit mode."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:29
+msgid "To enter edit mode, click on the control with the mouse, see also :ref:`keep_editing_on_text_submit<class_LineEdit_property_keep_editing_on_text_submit>`."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:31
+msgid "To exit edit mode, press ``ui_text_submit`` or ``ui_cancel`` (by default :kbd:`Escape`) actions."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:33
+msgid "Check :ref:`edit()<class_LineEdit_method_edit>`, :ref:`unedit()<class_LineEdit_method_unedit>`, :ref:`is_editing()<class_LineEdit_method_is_editing>`, and :ref:`editing_toggled<class_LineEdit_signal_editing_toggled>` for more information."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:35
+msgid "While entering text, it is possible to insert special characters using Unicode, OEM or Windows alt codes:"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:37
+msgid "To enter Unicode codepoints, hold :kbd:`Alt` and type the codepoint on the numpad. For example, to enter the character ``á`` (U+00E1), hold :kbd:`Alt` and type :kbd:`+E1` on the numpad (the leading zeroes can be omitted)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:39
+msgid "To enter OEM codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (OEM 160), hold :kbd:`Alt` and type ``160`` on the numpad."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:41
+msgid "To enter Windows codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (Windows 0225), hold :kbd:`Alt` and type :kbd:`0`, :kbd:`2`, :kbd:`2`, :kbd:`5` on the numpad. The leading zero here must **not** be omitted, as this is how Windows codepoints are distinguished from OEM codepoints."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:43
+msgid "\\ **Important:**\\"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:45
+msgid "Focusing the **LineEdit** with ``ui_focus_next`` (by default :kbd:`Tab`) or ``ui_focus_prev`` (by default :kbd:`Shift + Tab`) or :ref:`Control.grab_focus()<class_Control_method_grab_focus>` still enters edit mode (for compatibility)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:47
+msgid "\\ **LineEdit** features many built-in shortcuts that are always available (:kbd:`Ctrl` here maps to :kbd:`Cmd` on macOS):"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:49
+msgid ":kbd:`Ctrl + C`: Copy"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:51
+msgid ":kbd:`Ctrl + X`: Cut"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:53
+msgid ":kbd:`Ctrl + V` or :kbd:`Ctrl + Y`: Paste/\"yank\""
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:55
+msgid ":kbd:`Ctrl + Z`: Undo"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:57
+msgid ":kbd:`Ctrl + ~`: Swap input direction."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:59
+msgid ":kbd:`Ctrl + Shift + Z`: Redo"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:61
+msgid ":kbd:`Ctrl + U`: Delete text from the caret position to the beginning of the line"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:63
+msgid ":kbd:`Ctrl + K`: Delete text from the caret position to the end of the line"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:65
+msgid ":kbd:`Ctrl + A`: Select all text"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:67
+msgid ":kbd:`Up Arrow`/:kbd:`Down Arrow`: Move the caret to the beginning/end of the line"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:69
+msgid "On macOS, some extra keyboard shortcuts are available:"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:71
+msgid ":kbd:`Cmd + F`: Same as :kbd:`Right Arrow`, move the caret one character right"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:73
+msgid ":kbd:`Cmd + B`: Same as :kbd:`Left Arrow`, move the caret one character left"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:75
+msgid ":kbd:`Cmd + P`: Same as :kbd:`Up Arrow`, move the caret to the previous line"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:77
+msgid ":kbd:`Cmd + N`: Same as :kbd:`Down Arrow`, move the caret to the next line"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:79
+msgid ":kbd:`Cmd + D`: Same as :kbd:`Delete`, delete the character on the right side of caret"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:81
+msgid ":kbd:`Cmd + H`: Same as :kbd:`Backspace`, delete the character on the left side of the caret"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:83
+msgid ":kbd:`Cmd + A`: Same as :kbd:`Home`, move the caret to the beginning of the line"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:85
+msgid ":kbd:`Cmd + E`: Same as :kbd:`End`, move the caret to the end of the line"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:87
+msgid ":kbd:`Cmd + Left Arrow`: Same as :kbd:`Home`, move the caret to the beginning of the line"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:89
+msgid ":kbd:`Cmd + Right Arrow`: Same as :kbd:`End`, move the caret to the end of the line"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:91
+msgid "\\ **Note:** Caret movement shortcuts listed above are not affected by :ref:`shortcut_keys_enabled<class_LineEdit_property_shortcut_keys_enabled>`."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:96
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:102
+msgid ":ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:102
+msgid ":ref:`alignment<class_LineEdit_property_alignment>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:102
+#: ../../classes/class_lineedit.rst:110
+#: ../../classes/class_lineedit.rst:136
+#: ../../classes/class_lineedit.rst:142
+#: ../../classes/class_lineedit.rst:164
+#: ../../classes/class_lineedit.rst:170
+#: ../../classes/class_lineedit.rst:176
+#: ../../classes/class_lineedit.rst:270
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:104
+#: ../../classes/class_lineedit.rst:106
+#: ../../classes/class_lineedit.rst:112
+#: ../../classes/class_lineedit.rst:114
+#: ../../classes/class_lineedit.rst:116
+#: ../../classes/class_lineedit.rst:118
+#: ../../classes/class_lineedit.rst:120
+#: ../../classes/class_lineedit.rst:122
+#: ../../classes/class_lineedit.rst:124
+#: ../../classes/class_lineedit.rst:126
+#: ../../classes/class_lineedit.rst:128
+#: ../../classes/class_lineedit.rst:130
+#: ../../classes/class_lineedit.rst:132
+#: ../../classes/class_lineedit.rst:138
+#: ../../classes/class_lineedit.rst:144
+#: ../../classes/class_lineedit.rst:154
+#: ../../classes/class_lineedit.rst:158
+#: ../../classes/class_lineedit.rst:160
+#: ../../classes/class_lineedit.rst:162
+#: ../../classes/class_lineedit.rst:172
+#: ../../classes/class_lineedit.rst:174
+#: ../../classes/class_lineedit.rst:216
+#: ../../classes/class_lineedit.rst:218
+#: ../../classes/class_lineedit.rst:220
+#: ../../classes/class_lineedit.rst:222
+#: ../../classes/class_lineedit.rst:226
+#: ../../classes/class_lineedit.rst:228
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:104
+msgid ":ref:`backspace_deletes_composite_character_enabled<class_LineEdit_property_backspace_deletes_composite_character_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:104
+#: ../../classes/class_lineedit.rst:106
+#: ../../classes/class_lineedit.rst:112
+#: ../../classes/class_lineedit.rst:114
+#: ../../classes/class_lineedit.rst:116
+#: ../../classes/class_lineedit.rst:124
+#: ../../classes/class_lineedit.rst:130
+#: ../../classes/class_lineedit.rst:132
+#: ../../classes/class_lineedit.rst:138
+#: ../../classes/class_lineedit.rst:154
+#: ../../classes/class_lineedit.rst:158
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:106
+msgid ":ref:`caret_blink<class_LineEdit_property_caret_blink>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:108
+#: ../../classes/class_lineedit.rst:152
+#: ../../classes/class_lineedit.rst:208
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:108
+msgid ":ref:`caret_blink_interval<class_LineEdit_property_caret_blink_interval>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:108
+msgid "``0.65``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:110
+#: ../../classes/class_lineedit.rst:142
+#: ../../classes/class_lineedit.rst:204
+#: ../../classes/class_lineedit.rst:206
+#: ../../classes/class_lineedit.rst:212
+#: ../../classes/class_lineedit.rst:214
+#: ../../classes/class_lineedit.rst:266
+#: ../../classes/class_lineedit.rst:268
+#: ../../classes/class_lineedit.rst:270
+#: ../../classes/class_lineedit.rst:274
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:110
+msgid ":ref:`caret_column<class_LineEdit_property_caret_column>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:112
+msgid ":ref:`caret_force_displayed<class_LineEdit_property_caret_force_displayed>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:114
+msgid ":ref:`caret_mid_grapheme<class_LineEdit_property_caret_mid_grapheme>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:116
+msgid ":ref:`clear_button_enabled<class_LineEdit_property_clear_button_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:118
+msgid ":ref:`context_menu_enabled<class_LineEdit_property_context_menu_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:118
+#: ../../classes/class_lineedit.rst:120
+#: ../../classes/class_lineedit.rst:122
+#: ../../classes/class_lineedit.rst:126
+#: ../../classes/class_lineedit.rst:128
+#: ../../classes/class_lineedit.rst:144
+#: ../../classes/class_lineedit.rst:160
+#: ../../classes/class_lineedit.rst:162
+#: ../../classes/class_lineedit.rst:172
+#: ../../classes/class_lineedit.rst:174
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:120
+msgid ":ref:`deselect_on_focus_loss_enabled<class_LineEdit_property_deselect_on_focus_loss_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:122
+msgid ":ref:`drag_and_drop_selection_enabled<class_LineEdit_property_drag_and_drop_selection_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:124
+msgid ":ref:`draw_control_chars<class_LineEdit_property_draw_control_chars>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:126
+msgid ":ref:`editable<class_LineEdit_property_editable>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:128
+msgid ":ref:`emoji_menu_enabled<class_LineEdit_property_emoji_menu_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:130
+msgid ":ref:`expand_to_text_length<class_LineEdit_property_expand_to_text_length>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:132
+msgid ":ref:`flat<class_LineEdit_property_flat>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:134
+msgid ":ref:`FocusMode<enum_Control_FocusMode>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:134
+msgid "focus_mode"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:134
+msgid "``2`` (overrides :ref:`Control<class_Control_property_focus_mode>`)"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:136
+msgid ":ref:`ExpandMode<enum_LineEdit_ExpandMode>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:136
+msgid ":ref:`icon_expand_mode<class_LineEdit_property_icon_expand_mode>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:138
+msgid ":ref:`keep_editing_on_text_submit<class_LineEdit_property_keep_editing_on_text_submit>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:140
+#: ../../classes/class_lineedit.rst:148
+#: ../../classes/class_lineedit.rst:156
+#: ../../classes/class_lineedit.rst:168
+#: ../../classes/class_lineedit.rst:210
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:140
+msgid ":ref:`language<class_LineEdit_property_language>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:140
+#: ../../classes/class_lineedit.rst:148
+#: ../../classes/class_lineedit.rst:168
+msgid "``\"\"``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:142
+msgid ":ref:`max_length<class_LineEdit_property_max_length>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:144
+msgid ":ref:`middle_mouse_paste_enabled<class_LineEdit_property_middle_mouse_paste_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:146
+msgid ":ref:`CursorShape<enum_Control_CursorShape>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:146
+msgid "mouse_default_cursor_shape"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:146
+msgid "``1`` (overrides :ref:`Control<class_Control_property_mouse_default_cursor_shape>`)"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:148
+msgid ":ref:`placeholder_text<class_LineEdit_property_placeholder_text>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:150
+#: ../../classes/class_lineedit.rst:276
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:150
+msgid ":ref:`right_icon<class_LineEdit_property_right_icon>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:152
+msgid ":ref:`right_icon_scale<class_LineEdit_property_right_icon_scale>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:152
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:154
+msgid ":ref:`secret<class_LineEdit_property_secret>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:156
+msgid ":ref:`secret_character<class_LineEdit_property_secret_character>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:156
+msgid "``\"•\"``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:158
+msgid ":ref:`select_all_on_focus<class_LineEdit_property_select_all_on_focus>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:160
+msgid ":ref:`selecting_enabled<class_LineEdit_property_selecting_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:162
+msgid ":ref:`shortcut_keys_enabled<class_LineEdit_property_shortcut_keys_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:164
+msgid ":ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:164
+msgid ":ref:`structured_text_bidi_override<class_LineEdit_property_structured_text_bidi_override>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:166
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:166
+msgid ":ref:`structured_text_bidi_override_options<class_LineEdit_property_structured_text_bidi_override_options>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:166
+msgid "``[]``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:168
+msgid ":ref:`text<class_LineEdit_property_text>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:170
+msgid ":ref:`TextDirection<enum_Control_TextDirection>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:170
+msgid ":ref:`text_direction<class_LineEdit_property_text_direction>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:172
+msgid ":ref:`virtual_keyboard_enabled<class_LineEdit_property_virtual_keyboard_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:174
+msgid ":ref:`virtual_keyboard_show_on_focus<class_LineEdit_property_virtual_keyboard_show_on_focus>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:176
+msgid ":ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:176
+msgid ":ref:`virtual_keyboard_type<class_LineEdit_property_virtual_keyboard_type>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:182
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:188
+#: ../../classes/class_lineedit.rst:190
+#: ../../classes/class_lineedit.rst:192
+#: ../../classes/class_lineedit.rst:194
+#: ../../classes/class_lineedit.rst:196
+#: ../../classes/class_lineedit.rst:198
+#: ../../classes/class_lineedit.rst:200
+#: ../../classes/class_lineedit.rst:224
+#: ../../classes/class_lineedit.rst:230
+#: ../../classes/class_lineedit.rst:232
+#: ../../classes/class_lineedit.rst:234
+#: ../../classes/class_lineedit.rst:236
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:188
+msgid ":ref:`apply_ime<class_LineEdit_method_apply_ime>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:190
+msgid ":ref:`cancel_ime<class_LineEdit_method_cancel_ime>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:192
+msgid ":ref:`clear<class_LineEdit_method_clear>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:194
+msgid ":ref:`delete_char_at_caret<class_LineEdit_method_delete_char_at_caret>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:196
+msgid ":ref:`delete_text<class_LineEdit_method_delete_text>`\\ (\\ from_column\\: :ref:`int<class_int>`, to_column\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:198
+msgid ":ref:`deselect<class_LineEdit_method_deselect>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:200
+msgid ":ref:`edit<class_LineEdit_method_edit>`\\ (\\ hide_focus\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:202
+msgid ":ref:`PopupMenu<class_PopupMenu>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:202
+msgid ":ref:`get_menu<class_LineEdit_method_get_menu>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:204
+msgid ":ref:`get_next_composite_character_column<class_LineEdit_method_get_next_composite_character_column>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:206
+msgid ":ref:`get_previous_composite_character_column<class_LineEdit_method_get_previous_composite_character_column>`\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:208
+msgid ":ref:`get_scroll_offset<class_LineEdit_method_get_scroll_offset>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:210
+msgid ":ref:`get_selected_text<class_LineEdit_method_get_selected_text>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:212
+msgid ":ref:`get_selection_from_column<class_LineEdit_method_get_selection_from_column>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:214
+msgid ":ref:`get_selection_to_column<class_LineEdit_method_get_selection_to_column>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:216
+msgid ":ref:`has_ime_text<class_LineEdit_method_has_ime_text>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:218
+msgid ":ref:`has_redo<class_LineEdit_method_has_redo>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:220
+msgid ":ref:`has_selection<class_LineEdit_method_has_selection>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:222
+msgid ":ref:`has_undo<class_LineEdit_method_has_undo>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:224
+msgid ":ref:`insert_text_at_caret<class_LineEdit_method_insert_text_at_caret>`\\ (\\ text\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:226
+msgid ":ref:`is_editing<class_LineEdit_method_is_editing>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:228
+msgid ":ref:`is_menu_visible<class_LineEdit_method_is_menu_visible>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:230
+msgid ":ref:`menu_option<class_LineEdit_method_menu_option>`\\ (\\ option\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:232
+msgid ":ref:`select<class_LineEdit_method_select>`\\ (\\ from\\: :ref:`int<class_int>` = 0, to\\: :ref:`int<class_int>` = -1\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:234
+msgid ":ref:`select_all<class_LineEdit_method_select_all>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:236
+msgid ":ref:`unedit<class_LineEdit_method_unedit>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:242
+msgid "Theme Properties"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:248
+#: ../../classes/class_lineedit.rst:250
+#: ../../classes/class_lineedit.rst:252
+#: ../../classes/class_lineedit.rst:254
+#: ../../classes/class_lineedit.rst:256
+#: ../../classes/class_lineedit.rst:258
+#: ../../classes/class_lineedit.rst:260
+#: ../../classes/class_lineedit.rst:262
+#: ../../classes/class_lineedit.rst:264
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:248
+msgid ":ref:`caret_color<class_LineEdit_theme_color_caret_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:248
+msgid "``Color(0.95, 0.95, 0.95, 1)``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:250
+msgid ":ref:`clear_button_color<class_LineEdit_theme_color_clear_button_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:250
+#: ../../classes/class_lineedit.rst:254
+msgid "``Color(0.875, 0.875, 0.875, 1)``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:252
+msgid ":ref:`clear_button_color_pressed<class_LineEdit_theme_color_clear_button_color_pressed>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:252
+#: ../../classes/class_lineedit.rst:260
+msgid "``Color(1, 1, 1, 1)``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:254
+msgid ":ref:`font_color<class_LineEdit_theme_color_font_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:256
+msgid ":ref:`font_outline_color<class_LineEdit_theme_color_font_outline_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:256
+msgid "``Color(0, 0, 0, 1)``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:258
+msgid ":ref:`font_placeholder_color<class_LineEdit_theme_color_font_placeholder_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:258
+msgid "``Color(0.875, 0.875, 0.875, 0.6)``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:260
+msgid ":ref:`font_selected_color<class_LineEdit_theme_color_font_selected_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:262
+msgid ":ref:`font_uneditable_color<class_LineEdit_theme_color_font_uneditable_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:262
+msgid "``Color(0.875, 0.875, 0.875, 0.5)``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:264
+msgid ":ref:`selection_color<class_LineEdit_theme_color_selection_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:264
+msgid "``Color(0.5, 0.5, 0.5, 1)``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:266
+msgid ":ref:`caret_width<class_LineEdit_theme_constant_caret_width>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:266
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:268
+msgid ":ref:`minimum_character_width<class_LineEdit_theme_constant_minimum_character_width>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:268
+msgid "``4``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:270
+msgid ":ref:`outline_size<class_LineEdit_theme_constant_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:272
+msgid ":ref:`Font<class_Font>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:272
+msgid ":ref:`font<class_LineEdit_theme_font_font>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:274
+msgid ":ref:`font_size<class_LineEdit_theme_font_size_font_size>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:276
+msgid ":ref:`clear<class_LineEdit_theme_icon_clear>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:278
+#: ../../classes/class_lineedit.rst:280
+#: ../../classes/class_lineedit.rst:282
+msgid ":ref:`StyleBox<class_StyleBox>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:278
+msgid ":ref:`focus<class_LineEdit_theme_style_focus>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:280
+msgid ":ref:`normal<class_LineEdit_theme_style_normal>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:282
+msgid ":ref:`read_only<class_LineEdit_theme_style_read_only>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:292
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:298
+msgid "**editing_toggled**\\ (\\ toggled_on\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_LineEdit_signal_editing_toggled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:300
+msgid "Emitted when the **LineEdit** switches in or out of edit mode."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:310
+msgid "**text_change_rejected**\\ (\\ rejected_substring\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_LineEdit_signal_text_change_rejected>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:312
+msgid "Emitted when appending text that overflows the :ref:`max_length<class_LineEdit_property_max_length>`. The appended text is truncated to fit :ref:`max_length<class_LineEdit_property_max_length>`, and the part that couldn't fit is passed as the ``rejected_substring`` argument."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:322
+msgid "**text_changed**\\ (\\ new_text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_LineEdit_signal_text_changed>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:324
+msgid "Emitted when the text changes."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:334
+msgid "**text_submitted**\\ (\\ new_text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_LineEdit_signal_text_submitted>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:336
+msgid "Emitted when the user presses the ``ui_text_submit`` action (by default: :kbd:`Enter` or :kbd:`Kp Enter`) while the **LineEdit** has focus."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:345
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:351
+msgid "enum **MenuItems**: :ref:`🔗<enum_LineEdit_MenuItems>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:357
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_CUT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:359
+msgid "Cuts (copies and clears) the selected text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:365
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_COPY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:367
+msgid "Copies the selected text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:373
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_PASTE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:375
+msgid "Pastes the clipboard text over the selected text (or at the caret's position)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:377
+msgid "Non-printable escape characters are automatically stripped from the OS clipboard via :ref:`String.strip_escapes()<class_String_method_strip_escapes>`."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:383
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_CLEAR** = ``3``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:385
+msgid "Erases the whole **LineEdit** text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:391
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_SELECT_ALL** = ``4``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:393
+msgid "Selects the whole **LineEdit** text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:399
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_UNDO** = ``5``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:401
+msgid "Undoes the previous action."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:407
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_REDO** = ``6``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:409
+msgid "Reverse the last undo action."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:415
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_SUBMENU_TEXT_DIR** = ``7``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:417
+msgid "ID of \"Text Writing Direction\" submenu."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:423
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_DIR_INHERITED** = ``8``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:425
+msgid "Sets text direction to inherited."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:431
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_DIR_AUTO** = ``9``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:433
+msgid "Sets text direction to automatic."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:439
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_DIR_LTR** = ``10``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:441
+msgid "Sets text direction to left-to-right."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:447
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_DIR_RTL** = ``11``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:449
+msgid "Sets text direction to right-to-left."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:455
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_DISPLAY_UCC** = ``12``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:457
+msgid "Toggles control character display."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:463
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_SUBMENU_INSERT_UCC** = ``13``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:465
+msgid "ID of \"Insert Control Character\" submenu."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:471
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_LRM** = ``14``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:473
+msgid "Inserts left-to-right mark (LRM) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:479
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_RLM** = ``15``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:481
+msgid "Inserts right-to-left mark (RLM) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:487
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_LRE** = ``16``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:489
+msgid "Inserts start of left-to-right embedding (LRE) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:495
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_RLE** = ``17``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:497
+msgid "Inserts start of right-to-left embedding (RLE) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:503
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_LRO** = ``18``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:505
+msgid "Inserts start of left-to-right override (LRO) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:511
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_RLO** = ``19``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:513
+msgid "Inserts start of right-to-left override (RLO) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:519
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_PDF** = ``20``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:521
+msgid "Inserts pop direction formatting (PDF) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:527
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_ALM** = ``21``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:529
+msgid "Inserts Arabic letter mark (ALM) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:535
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_LRI** = ``22``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:537
+msgid "Inserts left-to-right isolate (LRI) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:543
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_RLI** = ``23``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:545
+msgid "Inserts right-to-left isolate (RLI) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:551
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_FSI** = ``24``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:553
+msgid "Inserts first strong isolate (FSI) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:559
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_PDI** = ``25``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:561
+msgid "Inserts pop direction isolate (PDI) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:567
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_ZWJ** = ``26``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:569
+msgid "Inserts zero width joiner (ZWJ) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:575
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_ZWNJ** = ``27``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:577
+msgid "Inserts zero width non-joiner (ZWNJ) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:583
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_WJ** = ``28``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:585
+msgid "Inserts word joiner (WJ) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:591
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_INSERT_SHY** = ``29``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:593
+msgid "Inserts soft hyphen (SHY) character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:599
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_EMOJI_AND_SYMBOL** = ``30``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:601
+msgid "Opens system emoji and symbol picker."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:607
+msgid ":ref:`MenuItems<enum_LineEdit_MenuItems>` **MENU_MAX** = ``31``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:609
+msgid "Represents the size of the :ref:`MenuItems<enum_LineEdit_MenuItems>` enum."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:619
+msgid "enum **VirtualKeyboardType**: :ref:`🔗<enum_LineEdit_VirtualKeyboardType>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:625
+msgid ":ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>` **KEYBOARD_TYPE_DEFAULT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:627
+msgid "Default text virtual keyboard."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:633
+msgid ":ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>` **KEYBOARD_TYPE_MULTILINE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:635
+msgid "Multiline virtual keyboard."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:641
+msgid ":ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>` **KEYBOARD_TYPE_NUMBER** = ``2``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:643
+msgid "Virtual number keypad, useful for PIN entry."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:649
+msgid ":ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>` **KEYBOARD_TYPE_NUMBER_DECIMAL** = ``3``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:651
+msgid "Virtual number keypad, useful for entering fractional numbers."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:657
+msgid ":ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>` **KEYBOARD_TYPE_PHONE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:659
+msgid "Virtual phone number keypad."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:665
+msgid ":ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>` **KEYBOARD_TYPE_EMAIL_ADDRESS** = ``5``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:667
+msgid "Virtual keyboard with additional keys to assist with typing email addresses."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:673
+msgid ":ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>` **KEYBOARD_TYPE_PASSWORD** = ``6``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:675
+msgid "Virtual keyboard for entering a password. On most platforms, this should disable autocomplete and autocapitalization."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:677
+msgid "\\ **Note:** This is not supported on Web. Instead, this behaves identically to :ref:`KEYBOARD_TYPE_DEFAULT<class_LineEdit_constant_KEYBOARD_TYPE_DEFAULT>`."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:683
+msgid ":ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>` **KEYBOARD_TYPE_URL** = ``7``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:685
+msgid "Virtual keyboard with additional keys to assist with typing URLs."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:695
+msgid "enum **ExpandMode**: :ref:`🔗<enum_LineEdit_ExpandMode>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:701
+msgid ":ref:`ExpandMode<enum_LineEdit_ExpandMode>` **EXPAND_MODE_ORIGINAL_SIZE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:703
+msgid "Use the original size for the right icon."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:709
+msgid ":ref:`ExpandMode<enum_LineEdit_ExpandMode>` **EXPAND_MODE_FIT_TO_TEXT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:711
+msgid "Scale the right icon's size to match the size of the text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:717
+msgid ":ref:`ExpandMode<enum_LineEdit_ExpandMode>` **EXPAND_MODE_FIT_TO_LINE_EDIT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:719
+msgid "Scale the right icon to fit the LineEdit."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:728
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:734
+msgid ":ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` **alignment** = ``0`` :ref:`🔗<class_LineEdit_property_alignment>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:738
+msgid "|void| **set_horizontal_alignment**\\ (\\ value\\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:739
+msgid ":ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` **get_horizontal_alignment**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:741
+msgid "The text's horizontal alignment."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:751
+msgid ":ref:`bool<class_bool>` **backspace_deletes_composite_character_enabled** = ``false`` :ref:`🔗<class_LineEdit_property_backspace_deletes_composite_character_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:755
+msgid "|void| **set_backspace_deletes_composite_character_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:756
+msgid ":ref:`bool<class_bool>` **is_backspace_deletes_composite_character_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:758
+msgid "If ``true`` and :ref:`caret_mid_grapheme<class_LineEdit_property_caret_mid_grapheme>` is ``false``, backspace deletes an entire composite character such as ❤️‍🩹, instead of deleting part of the composite character."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:768
+msgid ":ref:`bool<class_bool>` **caret_blink** = ``false`` :ref:`🔗<class_LineEdit_property_caret_blink>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:772
+msgid "|void| **set_caret_blink_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:773
+msgid ":ref:`bool<class_bool>` **is_caret_blink_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:775
+msgid "If ``true``, makes the caret blink."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:785
+msgid ":ref:`float<class_float>` **caret_blink_interval** = ``0.65`` :ref:`🔗<class_LineEdit_property_caret_blink_interval>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:789
+msgid "|void| **set_caret_blink_interval**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:790
+msgid ":ref:`float<class_float>` **get_caret_blink_interval**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:792
+msgid "The interval at which the caret blinks (in seconds)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:802
+msgid ":ref:`int<class_int>` **caret_column** = ``0`` :ref:`🔗<class_LineEdit_property_caret_column>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:806
+msgid "|void| **set_caret_column**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:807
+msgid ":ref:`int<class_int>` **get_caret_column**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:809
+msgid "The caret's column position inside the **LineEdit**. When set, the text may scroll to accommodate it."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:819
+msgid ":ref:`bool<class_bool>` **caret_force_displayed** = ``false`` :ref:`🔗<class_LineEdit_property_caret_force_displayed>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:823
+msgid "|void| **set_caret_force_displayed**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:824
+msgid ":ref:`bool<class_bool>` **is_caret_force_displayed**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:826
+msgid "If ``true``, the **LineEdit** will always show the caret, even if not editing or focus is lost."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:836
+msgid ":ref:`bool<class_bool>` **caret_mid_grapheme** = ``false`` :ref:`🔗<class_LineEdit_property_caret_mid_grapheme>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:840
+msgid "|void| **set_caret_mid_grapheme_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:841
+msgid ":ref:`bool<class_bool>` **is_caret_mid_grapheme_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:843
+msgid "Allow moving caret, selecting and removing the individual composite character components."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:845
+msgid "\\ **Note:** :kbd:`Backspace` is always removing individual composite character components."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:855
+msgid ":ref:`bool<class_bool>` **clear_button_enabled** = ``false`` :ref:`🔗<class_LineEdit_property_clear_button_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:859
+msgid "|void| **set_clear_button_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:860
+msgid ":ref:`bool<class_bool>` **is_clear_button_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:862
+msgid "If ``true``, the **LineEdit** will show a clear button if :ref:`text<class_LineEdit_property_text>` is not empty, which can be used to clear the text quickly."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:872
+msgid ":ref:`bool<class_bool>` **context_menu_enabled** = ``true`` :ref:`🔗<class_LineEdit_property_context_menu_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:876
+msgid "|void| **set_context_menu_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:877
+msgid ":ref:`bool<class_bool>` **is_context_menu_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:879
+msgid "If ``true``, the context menu will appear when right-clicked."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:889
+msgid ":ref:`bool<class_bool>` **deselect_on_focus_loss_enabled** = ``true`` :ref:`🔗<class_LineEdit_property_deselect_on_focus_loss_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:893
+msgid "|void| **set_deselect_on_focus_loss_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:894
+msgid ":ref:`bool<class_bool>` **is_deselect_on_focus_loss_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:896
+msgid "If ``true``, the selected text will be deselected when focus is lost."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:906
+msgid ":ref:`bool<class_bool>` **drag_and_drop_selection_enabled** = ``true`` :ref:`🔗<class_LineEdit_property_drag_and_drop_selection_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:910
+msgid "|void| **set_drag_and_drop_selection_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:911
+msgid ":ref:`bool<class_bool>` **is_drag_and_drop_selection_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:913
+msgid "If ``true``, allow drag and drop of selected text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:923
+msgid ":ref:`bool<class_bool>` **draw_control_chars** = ``false`` :ref:`🔗<class_LineEdit_property_draw_control_chars>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:927
+msgid "|void| **set_draw_control_chars**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:928
+msgid ":ref:`bool<class_bool>` **get_draw_control_chars**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:930
+msgid "If ``true``, control characters are displayed."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:940
+msgid ":ref:`bool<class_bool>` **editable** = ``true`` :ref:`🔗<class_LineEdit_property_editable>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:944
+msgid "|void| **set_editable**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:945
+msgid ":ref:`bool<class_bool>` **is_editable**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:947
+msgid "If ``false``, existing text cannot be modified and new text cannot be added."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:957
+msgid ":ref:`bool<class_bool>` **emoji_menu_enabled** = ``true`` :ref:`🔗<class_LineEdit_property_emoji_menu_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:961
+msgid "|void| **set_emoji_menu_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:962
+msgid ":ref:`bool<class_bool>` **is_emoji_menu_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:964
+msgid "If ``true``, \"Emoji and Symbols\" menu is enabled."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:974
+msgid ":ref:`bool<class_bool>` **expand_to_text_length** = ``false`` :ref:`🔗<class_LineEdit_property_expand_to_text_length>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:978
+msgid "|void| **set_expand_to_text_length_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:979
+msgid ":ref:`bool<class_bool>` **is_expand_to_text_length_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:981
+msgid "If ``true``, the **LineEdit** width will increase to stay longer than the :ref:`text<class_LineEdit_property_text>`. It will **not** compress if the :ref:`text<class_LineEdit_property_text>` is shortened."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:991
+msgid ":ref:`bool<class_bool>` **flat** = ``false`` :ref:`🔗<class_LineEdit_property_flat>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:995
+msgid "|void| **set_flat**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:996
+msgid ":ref:`bool<class_bool>` **is_flat**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:998
+msgid "If ``true``, the **LineEdit** doesn't display decoration."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1008
+msgid ":ref:`ExpandMode<enum_LineEdit_ExpandMode>` **icon_expand_mode** = ``0`` :ref:`🔗<class_LineEdit_property_icon_expand_mode>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1012
+msgid "|void| **set_icon_expand_mode**\\ (\\ value\\: :ref:`ExpandMode<enum_LineEdit_ExpandMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1013
+msgid ":ref:`ExpandMode<enum_LineEdit_ExpandMode>` **get_icon_expand_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1015
+msgid "Define the scaling behavior of the :ref:`right_icon<class_LineEdit_property_right_icon>`."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1025
+msgid ":ref:`bool<class_bool>` **keep_editing_on_text_submit** = ``false`` :ref:`🔗<class_LineEdit_property_keep_editing_on_text_submit>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1029
+msgid "|void| **set_keep_editing_on_text_submit**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1030
+msgid ":ref:`bool<class_bool>` **is_editing_kept_on_text_submit**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1032
+msgid "If ``true``, the **LineEdit** will not exit edit mode when text is submitted by pressing ``ui_text_submit`` action (by default: :kbd:`Enter` or :kbd:`Kp Enter`)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1042
+msgid ":ref:`String<class_String>` **language** = ``\"\"`` :ref:`🔗<class_LineEdit_property_language>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1046
+msgid "|void| **set_language**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1047
+msgid ":ref:`String<class_String>` **get_language**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1049
+msgid "Language code used for line-breaking and text shaping algorithms. If left empty, the current locale is used instead."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1059
+msgid ":ref:`int<class_int>` **max_length** = ``0`` :ref:`🔗<class_LineEdit_property_max_length>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1063
+msgid "|void| **set_max_length**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1064
+msgid ":ref:`int<class_int>` **get_max_length**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1066
+msgid "Maximum number of characters that can be entered inside the **LineEdit**. If ``0``, there is no limit."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1068
+msgid "When a limit is defined, characters that would exceed :ref:`max_length<class_LineEdit_property_max_length>` are truncated. This happens both for existing :ref:`text<class_LineEdit_property_text>` contents when setting the max length, or for new text inserted in the **LineEdit**, including pasting."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1070
+msgid "If any input text is truncated, the :ref:`text_change_rejected<class_LineEdit_signal_text_change_rejected>` signal is emitted with the truncated substring as a parameter:"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1105
+msgid ":ref:`bool<class_bool>` **middle_mouse_paste_enabled** = ``true`` :ref:`🔗<class_LineEdit_property_middle_mouse_paste_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1109
+msgid "|void| **set_middle_mouse_paste_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1110
+msgid ":ref:`bool<class_bool>` **is_middle_mouse_paste_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1112
+msgid "If ``false``, using middle mouse button to paste clipboard will be disabled."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1114
+msgid "\\ **Note:** This method is only implemented on Linux."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1124
+msgid ":ref:`String<class_String>` **placeholder_text** = ``\"\"`` :ref:`🔗<class_LineEdit_property_placeholder_text>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1128
+msgid "|void| **set_placeholder**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1129
+msgid ":ref:`String<class_String>` **get_placeholder**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1131
+msgid "Text shown when the **LineEdit** is empty. It is **not** the **LineEdit**'s default value (see :ref:`text<class_LineEdit_property_text>`)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1141
+msgid ":ref:`Texture2D<class_Texture2D>` **right_icon** :ref:`🔗<class_LineEdit_property_right_icon>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1145
+msgid "|void| **set_right_icon**\\ (\\ value\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1146
+msgid ":ref:`Texture2D<class_Texture2D>` **get_right_icon**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1148
+msgid "Sets the icon that will appear in the right end of the **LineEdit** if there's no :ref:`text<class_LineEdit_property_text>`, or always, if :ref:`clear_button_enabled<class_LineEdit_property_clear_button_enabled>` is set to ``false``."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1158
+msgid ":ref:`float<class_float>` **right_icon_scale** = ``1.0`` :ref:`🔗<class_LineEdit_property_right_icon_scale>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1162
+msgid "|void| **set_right_icon_scale**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1163
+msgid ":ref:`float<class_float>` **get_right_icon_scale**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1165
+msgid "Scale ratio of the icon when :ref:`icon_expand_mode<class_LineEdit_property_icon_expand_mode>` is set to :ref:`EXPAND_MODE_FIT_TO_LINE_EDIT<class_LineEdit_constant_EXPAND_MODE_FIT_TO_LINE_EDIT>`."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1175
+msgid ":ref:`bool<class_bool>` **secret** = ``false`` :ref:`🔗<class_LineEdit_property_secret>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1179
+msgid "|void| **set_secret**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1180
+msgid ":ref:`bool<class_bool>` **is_secret**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1182
+msgid "If ``true``, every character is replaced with the secret character (see :ref:`secret_character<class_LineEdit_property_secret_character>`)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1192
+msgid ":ref:`String<class_String>` **secret_character** = ``\"•\"`` :ref:`🔗<class_LineEdit_property_secret_character>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1196
+msgid "|void| **set_secret_character**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1197
+msgid ":ref:`String<class_String>` **get_secret_character**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1199
+msgid "The character to use to mask secret input. Only a single character can be used as the secret character. If it is longer than one character, only the first one will be used. If it is empty, a space will be used instead."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1209
+msgid ":ref:`bool<class_bool>` **select_all_on_focus** = ``false`` :ref:`🔗<class_LineEdit_property_select_all_on_focus>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1213
+msgid "|void| **set_select_all_on_focus**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1214
+msgid ":ref:`bool<class_bool>` **is_select_all_on_focus**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1216
+msgid "If ``true``, the **LineEdit** will select the whole text when it gains focus."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1226
+msgid ":ref:`bool<class_bool>` **selecting_enabled** = ``true`` :ref:`🔗<class_LineEdit_property_selecting_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1230
+msgid "|void| **set_selecting_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1231
+msgid ":ref:`bool<class_bool>` **is_selecting_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1233
+msgid "If ``false``, it's impossible to select the text using mouse nor keyboard."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1243
+msgid ":ref:`bool<class_bool>` **shortcut_keys_enabled** = ``true`` :ref:`🔗<class_LineEdit_property_shortcut_keys_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1247
+msgid "|void| **set_shortcut_keys_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1248
+msgid ":ref:`bool<class_bool>` **is_shortcut_keys_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1250
+msgid "If ``true``, shortcut keys for context menu items are enabled, even if the context menu is disabled."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1260
+msgid ":ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>` **structured_text_bidi_override** = ``0`` :ref:`🔗<class_LineEdit_property_structured_text_bidi_override>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1264
+msgid "|void| **set_structured_text_bidi_override**\\ (\\ value\\: :ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1265
+msgid ":ref:`StructuredTextParser<enum_TextServer_StructuredTextParser>` **get_structured_text_bidi_override**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1267
+msgid "Set BiDi algorithm override for the structured text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1277
+msgid ":ref:`Array<class_Array>` **structured_text_bidi_override_options** = ``[]`` :ref:`🔗<class_LineEdit_property_structured_text_bidi_override_options>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1281
+msgid "|void| **set_structured_text_bidi_override_options**\\ (\\ value\\: :ref:`Array<class_Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1282
+msgid ":ref:`Array<class_Array>` **get_structured_text_bidi_override_options**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1284
+msgid "Set additional options for BiDi override."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1294
+msgid ":ref:`String<class_String>` **text** = ``\"\"`` :ref:`🔗<class_LineEdit_property_text>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1298
+msgid "|void| **set_text**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1299
+msgid ":ref:`String<class_String>` **get_text**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1301
+msgid "String value of the **LineEdit**."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1303
+msgid "\\ **Note:** Changing text using this property won't emit the :ref:`text_changed<class_LineEdit_signal_text_changed>` signal."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1313
+msgid ":ref:`TextDirection<enum_Control_TextDirection>` **text_direction** = ``0`` :ref:`🔗<class_LineEdit_property_text_direction>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1317
+msgid "|void| **set_text_direction**\\ (\\ value\\: :ref:`TextDirection<enum_Control_TextDirection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1318
+msgid ":ref:`TextDirection<enum_Control_TextDirection>` **get_text_direction**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1320
+msgid "Base text writing direction."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1330
+msgid ":ref:`bool<class_bool>` **virtual_keyboard_enabled** = ``true`` :ref:`🔗<class_LineEdit_property_virtual_keyboard_enabled>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1334
+msgid "|void| **set_virtual_keyboard_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1335
+msgid ":ref:`bool<class_bool>` **is_virtual_keyboard_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1337
+msgid "If ``true``, the native virtual keyboard is enabled on platforms that support it."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1347
+msgid ":ref:`bool<class_bool>` **virtual_keyboard_show_on_focus** = ``true`` :ref:`🔗<class_LineEdit_property_virtual_keyboard_show_on_focus>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1351
+msgid "|void| **set_virtual_keyboard_show_on_focus**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1352
+msgid ":ref:`bool<class_bool>` **get_virtual_keyboard_show_on_focus**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1354
+msgid "If ``true``, the native virtual keyboard is shown on focus events on platforms that support it."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1364
+msgid ":ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>` **virtual_keyboard_type** = ``0`` :ref:`🔗<class_LineEdit_property_virtual_keyboard_type>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1368
+msgid "|void| **set_virtual_keyboard_type**\\ (\\ value\\: :ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>`\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1369
+msgid ":ref:`VirtualKeyboardType<enum_LineEdit_VirtualKeyboardType>` **get_virtual_keyboard_type**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1371
+msgid "Specifies the type of virtual keyboard to show."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1380
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1386
+msgid "|void| **apply_ime**\\ (\\ ) :ref:`🔗<class_LineEdit_method_apply_ime>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1388
+msgid "Applies text from the `Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__ (IME) and closes the IME if it is open."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1398
+msgid "|void| **cancel_ime**\\ (\\ ) :ref:`🔗<class_LineEdit_method_cancel_ime>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1400
+msgid "Closes the `Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__ (IME) if it is open. Any text in the IME will be lost."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1410
+msgid "|void| **clear**\\ (\\ ) :ref:`🔗<class_LineEdit_method_clear>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1412
+msgid "Erases the **LineEdit**'s :ref:`text<class_LineEdit_property_text>`."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1422
+msgid "|void| **delete_char_at_caret**\\ (\\ ) :ref:`🔗<class_LineEdit_method_delete_char_at_caret>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1424
+msgid "Deletes one character at the caret's current position (equivalent to pressing :kbd:`Delete`)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1434
+msgid "|void| **delete_text**\\ (\\ from_column\\: :ref:`int<class_int>`, to_column\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_LineEdit_method_delete_text>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1436
+msgid "Deletes a section of the :ref:`text<class_LineEdit_property_text>` going from position ``from_column`` to ``to_column``. Both parameters should be within the text's length."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1446
+msgid "|void| **deselect**\\ (\\ ) :ref:`🔗<class_LineEdit_method_deselect>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1448
+msgid "Clears the current selection."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1458
+msgid "|void| **edit**\\ (\\ hide_focus\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_LineEdit_method_edit>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1460
+msgid "Allows entering edit mode whether the **LineEdit** is focused or not. If ``hide_focus`` is ``true``, the focused state will not be shown (see :ref:`Control.grab_focus()<class_Control_method_grab_focus>`)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1462
+msgid "See also :ref:`keep_editing_on_text_submit<class_LineEdit_property_keep_editing_on_text_submit>`."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1472
+msgid ":ref:`PopupMenu<class_PopupMenu>` **get_menu**\\ (\\ ) |const| :ref:`🔗<class_LineEdit_method_get_menu>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1474
+msgid "Returns the :ref:`PopupMenu<class_PopupMenu>` of this **LineEdit**. By default, this menu is displayed when right-clicking on the **LineEdit**."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1476
+msgid "You can add custom menu items or remove standard ones. Make sure your IDs don't conflict with the standard ones (see :ref:`MenuItems<enum_LineEdit_MenuItems>`). For example:"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1521
+msgid "\\ **Warning:** This is a required internal node, removing and freeing it may cause a crash. If you wish to hide it or any of its children, use their :ref:`Window.visible<class_Window_property_visible>` property."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1531
+msgid ":ref:`int<class_int>` **get_next_composite_character_column**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_LineEdit_method_get_next_composite_character_column>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1533
+msgid "Returns the correct column at the end of a composite character like ❤️‍🩹 (mending heart; Unicode: ``U+2764 U+FE0F U+200D U+1FA79``) which is comprised of more than one Unicode code point, if the caret is at the start of the composite character. Also returns the correct column with the caret at mid grapheme and for non-composite characters."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1535
+msgid "\\ **Note:** To check at caret location use ``get_next_composite_character_column(get_caret_column())``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1545
+msgid ":ref:`int<class_int>` **get_previous_composite_character_column**\\ (\\ column\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_LineEdit_method_get_previous_composite_character_column>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1547
+msgid "Returns the correct column at the start of a composite character like ❤️‍🩹 (mending heart; Unicode: ``U+2764 U+FE0F U+200D U+1FA79``) which is comprised of more than one Unicode code point, if the caret is at the end of the composite character. Also returns the correct column with the caret at mid grapheme and for non-composite characters."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1549
+msgid "\\ **Note:** To check at caret location use ``get_previous_composite_character_column(get_caret_column())``"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1559
+msgid ":ref:`float<class_float>` **get_scroll_offset**\\ (\\ ) |const| :ref:`🔗<class_LineEdit_method_get_scroll_offset>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1561
+msgid "Returns the scroll offset due to :ref:`caret_column<class_LineEdit_property_caret_column>`, as a number of characters."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1571
+msgid ":ref:`String<class_String>` **get_selected_text**\\ (\\ ) :ref:`🔗<class_LineEdit_method_get_selected_text>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1573
+msgid "Returns the text inside the selection."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1583
+msgid ":ref:`int<class_int>` **get_selection_from_column**\\ (\\ ) |const| :ref:`🔗<class_LineEdit_method_get_selection_from_column>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1585
+msgid "Returns the selection begin column."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1595
+msgid ":ref:`int<class_int>` **get_selection_to_column**\\ (\\ ) |const| :ref:`🔗<class_LineEdit_method_get_selection_to_column>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1597
+msgid "Returns the selection end column."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1607
+msgid ":ref:`bool<class_bool>` **has_ime_text**\\ (\\ ) |const| :ref:`🔗<class_LineEdit_method_has_ime_text>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1609
+msgid "Returns ``true`` if the user has text in the `Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__ (IME)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1619
+msgid ":ref:`bool<class_bool>` **has_redo**\\ (\\ ) |const| :ref:`🔗<class_LineEdit_method_has_redo>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1621
+msgid "Returns ``true`` if a \"redo\" action is available."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1631
+msgid ":ref:`bool<class_bool>` **has_selection**\\ (\\ ) |const| :ref:`🔗<class_LineEdit_method_has_selection>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1633
+msgid "Returns ``true`` if the user has selected text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1643
+msgid ":ref:`bool<class_bool>` **has_undo**\\ (\\ ) |const| :ref:`🔗<class_LineEdit_method_has_undo>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1645
+msgid "Returns ``true`` if an \"undo\" action is available."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1655
+msgid "|void| **insert_text_at_caret**\\ (\\ text\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_LineEdit_method_insert_text_at_caret>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1657
+msgid "Inserts ``text`` at the caret. If the resulting value is longer than :ref:`max_length<class_LineEdit_property_max_length>`, nothing happens."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1667
+msgid ":ref:`bool<class_bool>` **is_editing**\\ (\\ ) |const| :ref:`🔗<class_LineEdit_method_is_editing>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1669
+msgid "Returns whether the **LineEdit** is being edited."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1679
+msgid ":ref:`bool<class_bool>` **is_menu_visible**\\ (\\ ) |const| :ref:`🔗<class_LineEdit_method_is_menu_visible>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1681
+msgid "Returns whether the menu is visible. Use this instead of ``get_menu().visible`` to improve performance (so the creation of the menu is avoided)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1691
+msgid "|void| **menu_option**\\ (\\ option\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_LineEdit_method_menu_option>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1693
+msgid "Executes a given action as defined in the :ref:`MenuItems<enum_LineEdit_MenuItems>` enum."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1703
+msgid "|void| **select**\\ (\\ from\\: :ref:`int<class_int>` = 0, to\\: :ref:`int<class_int>` = -1\\ ) :ref:`🔗<class_LineEdit_method_select>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1705
+msgid "Selects characters inside **LineEdit** between ``from`` and ``to``. By default, ``from`` is at the beginning and ``to`` at the end."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1734
+msgid "|void| **select_all**\\ (\\ ) :ref:`🔗<class_LineEdit_method_select_all>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1736
+msgid "Selects the whole :ref:`String<class_String>`."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1746
+msgid "|void| **unedit**\\ (\\ ) :ref:`🔗<class_LineEdit_method_unedit>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1748
+msgid "Allows exiting edit mode while preserving focus."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1757
+msgid "Theme Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1763
+msgid ":ref:`Color<class_Color>` **caret_color** = ``Color(0.95, 0.95, 0.95, 1)`` :ref:`🔗<class_LineEdit_theme_color_caret_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1765
+msgid "Color of the **LineEdit**'s caret (text cursor). This can be set to a fully transparent color to hide the caret entirely."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1775
+msgid ":ref:`Color<class_Color>` **clear_button_color** = ``Color(0.875, 0.875, 0.875, 1)`` :ref:`🔗<class_LineEdit_theme_color_clear_button_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1777
+msgid "Color used as default tint for the clear button."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1787
+msgid ":ref:`Color<class_Color>` **clear_button_color_pressed** = ``Color(1, 1, 1, 1)`` :ref:`🔗<class_LineEdit_theme_color_clear_button_color_pressed>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1789
+msgid "Color used for the clear button when it's pressed."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1799
+msgid ":ref:`Color<class_Color>` **font_color** = ``Color(0.875, 0.875, 0.875, 1)`` :ref:`🔗<class_LineEdit_theme_color_font_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1801
+msgid "Default font color."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1811
+msgid ":ref:`Color<class_Color>` **font_outline_color** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_LineEdit_theme_color_font_outline_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1813
+msgid "The tint of text outline of the **LineEdit**."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1823
+msgid ":ref:`Color<class_Color>` **font_placeholder_color** = ``Color(0.875, 0.875, 0.875, 0.6)`` :ref:`🔗<class_LineEdit_theme_color_font_placeholder_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1825
+msgid "Font color for :ref:`placeholder_text<class_LineEdit_property_placeholder_text>`."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1835
+msgid ":ref:`Color<class_Color>` **font_selected_color** = ``Color(1, 1, 1, 1)`` :ref:`🔗<class_LineEdit_theme_color_font_selected_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1837
+msgid "Font color for selected text (inside the selection rectangle)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1847
+msgid ":ref:`Color<class_Color>` **font_uneditable_color** = ``Color(0.875, 0.875, 0.875, 0.5)`` :ref:`🔗<class_LineEdit_theme_color_font_uneditable_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1849
+msgid "Font color when editing is disabled."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1859
+msgid ":ref:`Color<class_Color>` **selection_color** = ``Color(0.5, 0.5, 0.5, 1)`` :ref:`🔗<class_LineEdit_theme_color_selection_color>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1861
+msgid "Color of the selection rectangle."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1871
+msgid ":ref:`int<class_int>` **caret_width** = ``1`` :ref:`🔗<class_LineEdit_theme_constant_caret_width>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1873
+msgid "The caret's width in pixels. Greater values can be used to improve accessibility by ensuring the caret is easily visible, or to ensure consistency with a large font size."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1883
+msgid ":ref:`int<class_int>` **minimum_character_width** = ``4`` :ref:`🔗<class_LineEdit_theme_constant_minimum_character_width>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1885
+msgid "Minimum horizontal space for the text (not counting the clear button and content margins). This value is measured in count of 'M' characters (i.e. this number of 'M' characters can be displayed without scrolling)."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1895
+msgid ":ref:`int<class_int>` **outline_size** = ``0`` :ref:`🔗<class_LineEdit_theme_constant_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1897
+msgid "The size of the text outline."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1899
+msgid "\\ **Note:** If using a font with :ref:`FontFile.multichannel_signed_distance_field<class_FontFile_property_multichannel_signed_distance_field>` enabled, its :ref:`FontFile.msdf_pixel_range<class_FontFile_property_msdf_pixel_range>` must be set to at least *twice* the value of :ref:`outline_size<class_LineEdit_theme_constant_outline_size>` for outline rendering to look correct. Otherwise, the outline may appear to be cut off earlier than intended."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1909
+msgid ":ref:`Font<class_Font>` **font** :ref:`🔗<class_LineEdit_theme_font_font>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1911
+msgid "Font used for the text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1921
+msgid ":ref:`int<class_int>` **font_size** :ref:`🔗<class_LineEdit_theme_font_size_font_size>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1923
+msgid "Font size of the **LineEdit**'s text."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1933
+msgid ":ref:`Texture2D<class_Texture2D>` **clear** :ref:`🔗<class_LineEdit_theme_icon_clear>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1935
+msgid "Texture for the clear button. See :ref:`clear_button_enabled<class_LineEdit_property_clear_button_enabled>`."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1945
+msgid ":ref:`StyleBox<class_StyleBox>` **focus** :ref:`🔗<class_LineEdit_theme_style_focus>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1947
+msgid "Background used when **LineEdit** has GUI focus. The :ref:`focus<class_LineEdit_theme_style_focus>` :ref:`StyleBox<class_StyleBox>` is displayed *over* the base :ref:`StyleBox<class_StyleBox>`, so a partially transparent :ref:`StyleBox<class_StyleBox>` should be used to ensure the base :ref:`StyleBox<class_StyleBox>` remains visible. A :ref:`StyleBox<class_StyleBox>` that represents an outline or an underline works well for this purpose. To disable the focus visual effect, assign a :ref:`StyleBoxEmpty<class_StyleBoxEmpty>` resource. Note that disabling the focus visual effect will harm keyboard/controller navigation usability, so this is not recommended for accessibility reasons."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1957
+msgid ":ref:`StyleBox<class_StyleBox>` **normal** :ref:`🔗<class_LineEdit_theme_style_normal>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1959
+msgid "Default background for the **LineEdit**."
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1969
+msgid ":ref:`StyleBox<class_StyleBox>` **read_only** :ref:`🔗<class_LineEdit_theme_style_read_only>`"
+msgstr ""
+
+#: ../../classes/class_lineedit.rst:1971
+msgid "Background used when **LineEdit** is in read-only mode (:ref:`editable<class_LineEdit_property_editable>` is set to ``false``)."
+msgstr ""

@@ -1,0 +1,196 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_xrcontroller3d.rst:11
+msgid "XRController3D"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:13
+msgid "**Inherits:** :ref:`XRNode3D<class_XRNode3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:15
+msgid "A 3D node representing a spatially-tracked controller."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:22
+msgid "This is a helper 3D node that is linked to the tracking of controllers. It also offers several handy passthroughs to the state of buttons and such on the controllers."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:24
+msgid "Controllers are linked by their ID. You can create controller nodes before the controllers are available. If your game always uses two controllers (one for each hand), you can predefine the controllers with ID 1 and 2; they will become active as soon as the controllers are identified. If you expect additional controllers to be used, you should react to the signals and add XRController3D nodes to your scene."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:26
+msgid "The position of the controller node is automatically updated by the :ref:`XRServer<class_XRServer>`. This makes this node ideal to add child nodes to visualize the controller."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:28
+msgid "The current :ref:`XRInterface<class_XRInterface>` defines the names of inputs. In the case of OpenXR, these are the names of actions in the current action set from the OpenXR action map."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:33
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:35
+msgid ":doc:`XR documentation index <../tutorials/xr/index>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:40
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:46
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:46
+msgid ":ref:`get_float<class_XRController3D_method_get_float>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:48
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:48
+msgid ":ref:`get_input<class_XRController3D_method_get_input>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:50
+msgid ":ref:`TrackerHand<enum_XRPositionalTracker_TrackerHand>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:50
+msgid ":ref:`get_tracker_hand<class_XRController3D_method_get_tracker_hand>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:52
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:52
+msgid ":ref:`get_vector2<class_XRController3D_method_get_vector2>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:54
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:54
+msgid ":ref:`is_button_pressed<class_XRController3D_method_is_button_pressed>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:64
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:70
+msgid "**button_pressed**\\ (\\ action_name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_XRController3D_signal_button_pressed>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:72
+msgid "Emitted when a button on this controller is pressed."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:82
+msgid "**button_released**\\ (\\ action_name\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_XRController3D_signal_button_released>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:84
+msgid "Emitted when a button on this controller is released."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:94
+msgid "**input_float_changed**\\ (\\ action_name\\: :ref:`String<class_String>`, value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_XRController3D_signal_input_float_changed>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:96
+msgid "Emitted when a trigger or similar input on this controller changes value."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:106
+msgid "**input_vector2_changed**\\ (\\ action_name\\: :ref:`String<class_String>`, value\\: :ref:`Vector2<class_Vector2>`\\ ) :ref:`🔗<class_XRController3D_signal_input_vector2_changed>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:108
+msgid "Emitted when a thumbstick or thumbpad on this controller is moved."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:118
+msgid "**profile_changed**\\ (\\ role\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_XRController3D_signal_profile_changed>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:120
+msgid "Emitted when the interaction profile on this controller is changed."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:129
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:135
+msgid ":ref:`float<class_float>` **get_float**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_XRController3D_method_get_float>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:137
+msgid "Returns a numeric value for the input with the given ``name``. This is used for triggers and grip sensors."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:139
+#: ../../classes/class_xrcontroller3d.rst:153
+#: ../../classes/class_xrcontroller3d.rst:179
+#: ../../classes/class_xrcontroller3d.rst:193
+msgid "\\ **Note:** The current :ref:`XRInterface<class_XRInterface>` defines the ``name`` for each input. In the case of OpenXR, these are the names of actions in the current action set."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:149
+msgid ":ref:`Variant<class_Variant>` **get_input**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_XRController3D_method_get_input>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:151
+msgid "Returns a :ref:`Variant<class_Variant>` for the input with the given ``name``. This works for any input type, the variant will be typed according to the actions configuration."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:163
+msgid ":ref:`TrackerHand<enum_XRPositionalTracker_TrackerHand>` **get_tracker_hand**\\ (\\ ) |const| :ref:`🔗<class_XRController3D_method_get_tracker_hand>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:165
+msgid "Returns the hand holding this controller, if known."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:175
+msgid ":ref:`Vector2<class_Vector2>` **get_vector2**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_XRController3D_method_get_vector2>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:177
+msgid "Returns a :ref:`Vector2<class_Vector2>` for the input with the given ``name``. This is used for thumbsticks and thumbpads found on many controllers."
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:189
+msgid ":ref:`bool<class_bool>` **is_button_pressed**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_XRController3D_method_is_button_pressed>`"
+msgstr ""
+
+#: ../../classes/class_xrcontroller3d.rst:191
+msgid "Returns ``true`` if the button with the given ``name`` is pressed."
+msgstr ""

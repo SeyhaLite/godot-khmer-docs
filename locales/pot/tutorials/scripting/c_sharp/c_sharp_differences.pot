@@ -1,0 +1,2481 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:4
+msgid "C# API differences to GDScript"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:6
+msgid "This is an (incomplete) list of API differences between C# and GDScript."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:9
+msgid "General differences"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:11
+msgid "As explained in :ref:`doc_c_sharp_general_differences`, ``PascalCase`` is used to access Godot APIs in C# instead of the ``snake_case`` used by GDScript and C++. Where possible, fields and getters/setters have been converted to properties. In general, the C# Godot API strives to be as idiomatic as is reasonably possible. See the :ref:`doc_c_sharp_styleguide`, which we encourage you to also use for your own C# code."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:18
+msgid "In GDScript, the setters/getters of a property can be called directly, although this is not encouraged. In C#, only the property is defined. For example, to translate the GDScript code ``x.set_name(\"Friend\")`` to C#, write ``x.Name = \"Friend\";``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:23
+msgid "A C# IDE will provide intellisense, which is extremely useful when figuring out renamed C# APIs. The built-in Godot script editor has no support for C# intellisense, and it also doesn't provide many other C# development tools that are considered essential. See :ref:`doc_c_sharp_setup_external_editor`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:29
+msgid "Global scope"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:31
+msgid "Global functions and some constants had to be moved to classes, since C# does not allow declaring them in namespaces. Most global constants were moved to their own enums."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:36
+msgid "Constants"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:38
+msgid "In C#, only primitive types can be constant. For example, the ``TAU`` constant is replaced by the ``Mathf.Tau`` constant, but the ``Vector2.RIGHT`` constant is replaced by the ``Vector2.Right`` read-only property. This behaves similarly to a constant, but can't be used in some contexts like ``switch`` statements."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:43
+msgid "Global enum constants were moved to their own enums. For example, ``ERR_*`` constants were moved to the ``Error`` enum."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:46
+msgid "Special cases:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:49
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:89
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:123
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:253
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:372
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:401
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:510
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:595
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:606
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:624
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:661
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:677
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:692
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:709
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:721
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:729
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:742
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:750
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:763
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:797
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:805
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:813
+msgid "GDScript"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:49
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:89
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:123
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:253
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:372
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:401
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:510
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:595
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:606
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:624
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:661
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:677
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:692
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:709
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:721
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:729
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:742
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:750
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:763
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:797
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:805
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:813
+msgid "C#"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:51
+msgid "``TYPE_*``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:51
+msgid "``Variant.Type`` enum"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:52
+msgid "``OP_*``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:52
+msgid "``Variant.Operator`` enum"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:56
+msgid "Math functions"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:58
+msgid "Math global functions, like ``abs``, ``acos``, ``asin``, ``atan`` and ``atan2``, are located under ``Mathf`` as ``Abs``, ``Acos``, ``Asin``, ``Atan`` and ``Atan2``. The ``PI`` constant can be found as ``Mathf.Pi``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:62
+msgid "C# also provides static `System.Math`_ and `System.MathF`_ classes that may contain other useful mathematical operations."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:69
+msgid "Random functions"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:71
+msgid "Random global functions, like ``rand_range`` and ``rand_seed``, are located under ``GD``. Example: ``GD.RandRange`` and ``GD.RandSeed``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:74
+msgid "Consider using `System.Random`_ or, if you need cryptographically strong randomness, `System.Security.Cryptography.RandomNumberGenerator`_."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:81
+msgid "Other functions"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:83
+msgid "Many other global functions like ``print`` and ``var_to_str`` are located under ``GD``. Example: ``GD.Print`` and ``GD.VarToStr``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:86
+msgid "Exceptions:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:91
+msgid "``weakref(obj)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:91
+msgid "``GodotObject.WeakRef(obj)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:92
+msgid "``instance_from_id(id)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:92
+msgid "``GodotObject.InstanceFromId(id)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:93
+msgid "``is_instance_id_valid(id)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:93
+msgid "``GodotObject.IsInstanceIdValid(id)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:94
+msgid "``is_instance_valid(obj)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:94
+msgid "``GodotObject.IsInstanceValid(obj)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:98
+msgid "Tips"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:100
+msgid "Sometimes it can be useful to use the ``using static`` directive. This directive allows to access the members and nested types of a class without specifying the class name."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:103
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:284
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:349
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:360
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:386
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:883
+msgid "Example:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:118
+msgid "Full list of equivalences"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:120
+msgid "List of Godot's global scope functions and their equivalent in C#:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:125
+msgid "abs"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:125
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:126
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:127
+msgid "Mathf.Abs"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:126
+msgid "absf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:127
+msgid "absi"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:128
+msgid "acos"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:128
+msgid "Mathf.Acos"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:129
+msgid "acosh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:129
+msgid "Mathf.Acosh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:130
+msgid "angle_difference"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:130
+msgid "Mathf.AngleDifference"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:131
+msgid "asin"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:131
+msgid "Mathf.Asin"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:132
+msgid "asinh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:132
+msgid "Mathf.Asinh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:133
+msgid "atan"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:133
+msgid "Mathf.Atan"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:134
+msgid "atan2"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:134
+msgid "Mathf.Atan2"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:135
+msgid "atanh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:135
+msgid "Mathf.Atanh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:136
+msgid "bezier_derivative"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:136
+msgid "Mathf.BezierDerivative"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:137
+msgid "bezier_interpolate"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:137
+msgid "Mathf.BezierInterpolate"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:138
+msgid "bytes_to_var"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:138
+msgid "GD.BytesToVar"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:139
+msgid "bytes_to_var_with_objects"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:139
+msgid "GD.BytesToVarWithObjects"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:140
+msgid "ceil"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:140
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:141
+msgid "Mathf.Ceil"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:141
+msgid "ceilf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:142
+msgid "ceili"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:142
+msgid "Mathf.CeilToInt"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:143
+msgid "clamp"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:143
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:144
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:145
+msgid "Mathf.Clamp"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:144
+msgid "clampf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:145
+msgid "clampi"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:146
+msgid "cos"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:146
+msgid "Mathf.Cos"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:147
+msgid "cosh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:147
+msgid "Mathf.Cosh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:148
+msgid "cubic_interpolate"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:148
+msgid "Mathf.CubicInterpolate"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:149
+msgid "cubic_interpolate_angle"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:149
+msgid "Mathf.CubicInterpolateAngle"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:150
+msgid "cubic_interpolate_angle_in_time"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:150
+msgid "Mathf.CubicInterpolateInTime"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:151
+msgid "cubic_interpolate_in_time"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:151
+msgid "Mathf.CubicInterpolateAngleInTime"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:152
+msgid "db_to_linear"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:152
+msgid "Mathf.DbToLinear"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:153
+msgid "deg_to_rad"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:153
+msgid "Mathf.DegToRad"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:154
+msgid "ease"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:154
+msgid "Mathf.Ease"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:155
+msgid "error_string"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:155
+msgid "Error.ToString"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:156
+msgid "exp"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:156
+msgid "Mathf.Exp"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:157
+msgid "floor"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:157
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:158
+msgid "Mathf.Floor"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:158
+msgid "floorf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:159
+msgid "floori"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:159
+msgid "Mathf.FloorToInt"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:160
+msgid "fmod"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:160
+msgid "operator %"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:161
+msgid "fposmod"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:161
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:187
+msgid "Mathf.PosMod"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:162
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:427
+msgid "hash"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:162
+msgid "GD.Hash"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:163
+msgid "instance_from_id"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:163
+msgid "GodotObject.InstanceFromId"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:164
+msgid "inverse_lerp"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:164
+msgid "Mathf.InverseLerp"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:165
+msgid "is_equal_approx"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:165
+msgid "Mathf.IsEqualApprox"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:166
+msgid "is_finite"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:166
+msgid "Mathf.IsFinite or `float.IsFinite`_ or `double.IsFinite`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:167
+msgid "is_inf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:167
+msgid "Mathf.IsInf or `float.IsInfinity`_ or `double.IsInfinity`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:168
+msgid "is_instance_id_valid"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:168
+msgid "GodotObject.IsInstanceIdValid"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:169
+msgid "is_instance_valid"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:169
+msgid "GodotObject.IsInstanceValid"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:170
+msgid "is_nan"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:170
+msgid "Mathf.IsNaN or `float.IsNaN`_ or `double.IsNaN`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:171
+msgid "is_same"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:171
+msgid "operator == or `object.ReferenceEquals`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:172
+msgid "is_zero_approx"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:172
+msgid "Mathf.IsZeroApprox"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:173
+msgid "lerp"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:173
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:175
+msgid "Mathf.Lerp"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:174
+msgid "lerp_angle"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:174
+msgid "Mathf.LerpAngle"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:175
+msgid "lerpf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:176
+msgid "linear_to_db"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:176
+msgid "Mathf.LinearToDb"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:177
+msgid "log"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:177
+msgid "Mathf.Log"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:178
+msgid "max"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:178
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:179
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:180
+msgid "Mathf.Max"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:179
+msgid "maxf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:180
+msgid "maxi"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:181
+msgid "min"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:181
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:182
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:183
+msgid "Mathf.Min"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:182
+msgid "minf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:183
+msgid "mini"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:184
+msgid "move_toward"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:184
+msgid "Mathf.MoveToward"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:185
+msgid "nearest_po2"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:185
+msgid "Mathf.NearestPo2"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:186
+msgid "pingpong"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:186
+msgid "Mathf.PingPong"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:187
+msgid "posmod"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:188
+msgid "pow"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:188
+msgid "Mathf.Pow"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:189
+msgid "print"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:189
+msgid "GD.Print"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:190
+msgid "print_rich"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:190
+msgid "GD.PrintRich"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:191
+msgid "print_verbose"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:191
+msgid "Use OS.IsStdoutVerbose and GD.Print"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:192
+msgid "printerr"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:192
+msgid "GD.PrintErr"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:193
+msgid "printraw"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:193
+msgid "GD.PrintRaw"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:194
+msgid "prints"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:194
+msgid "GD.PrintS"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:195
+msgid "printt"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:195
+msgid "GD.PrintT"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:196
+msgid "push_error"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:196
+msgid "GD.PushError"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:197
+msgid "push_warning"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:197
+msgid "GD.PushWarning"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:198
+msgid "rad_to_deg"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:198
+msgid "Mathf.RadToDeg"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:199
+msgid "rand_from_seed"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:199
+msgid "GD.RandFromSeed"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:200
+msgid "randf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:200
+msgid "GD.Randf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:201
+msgid "randf_range"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:201
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:204
+msgid "GD.RandRange"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:202
+msgid "randfn"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:202
+msgid "GD.Randfn"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:203
+msgid "randi"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:203
+msgid "GD.Randi"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:204
+msgid "randi_range"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:205
+msgid "randomize"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:205
+msgid "GD.Randomize"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:206
+msgid "remap"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:206
+msgid "Mathf.Remap"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:207
+msgid "rid_allocate_id"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:207
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:208
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:258
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:260
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:261
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:263
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:264
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:410
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:424
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:425
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:426
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:430
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:467
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:472
+msgid "N/A"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:208
+msgid "rid_from_int64"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:209
+msgid "rotate_toward"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:209
+msgid "Mathf.RotateToward"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:210
+msgid "round"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:210
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:211
+msgid "Mathf.Round"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:211
+msgid "roundf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:212
+msgid "roundi"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:212
+msgid "Mathf.RoundToInt"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:213
+msgid "seed"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:213
+msgid "GD.Seed"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:214
+msgid "sign"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:214
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:215
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:216
+msgid "Mathf.Sign"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:215
+msgid "signf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:216
+msgid "signi"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:217
+msgid "sin"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:217
+msgid "Mathf.Sin"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:218
+msgid "sinh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:218
+msgid "Mathf.Sinh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:219
+msgid "smoothstep"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:219
+msgid "Mathf.SmoothStep"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:220
+msgid "snapped"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:220
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:221
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:222
+msgid "Mathf.Snapped"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:221
+msgid "snappedf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:222
+msgid "snappedi"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:223
+msgid "sqrt"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:223
+msgid "Mathf.Sqrt"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:224
+msgid "step_decimals"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:224
+msgid "Mathf.StepDecimals"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:225
+msgid "str"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:225
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:419
+msgid "Use `$ string interpolation`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:226
+msgid "str_to_var"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:226
+msgid "GD.StrToVar"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:227
+msgid "tan"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:227
+msgid "Mathf.Tan"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:228
+msgid "tanh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:228
+msgid "Mathf.Tanh"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:229
+msgid "type_convert"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:229
+msgid "Variant.As<T> or GD.Convert"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:230
+msgid "type_string"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:230
+msgid "Variant.Type.ToString"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:231
+msgid "typeof"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:231
+msgid "Variant.VariantType"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:232
+msgid "var_to_bytes"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:232
+msgid "GD.VarToBytes"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:233
+msgid "var_to_bytes_with_objects"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:233
+msgid "GD.VarToBytesWithObjects"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:234
+msgid "var_to_str"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:234
+msgid "GD.VarToStr"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:235
+msgid "weakref"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:235
+msgid "GodotObject.WeakRef"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:236
+msgid "wrap"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:236
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:237
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:238
+msgid "Mathf.Wrap"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:237
+msgid "wrapf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:238
+msgid "wrapi"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:250
+msgid "List of GDScript utility functions and their equivalent in C#:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:255
+msgid "assert"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:255
+msgid "`System.Diagnostics.Debug.Assert`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:256
+msgid "char"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:256
+msgid "Use explicit conversion: ``(char)65``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:257
+msgid "convert"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:257
+msgid "GD.Convert"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:258
+msgid "dict_to_inst"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:259
+msgid "get_stack"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:259
+msgid "`System.Environment.StackTrace`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:260
+msgid "inst_to_dict"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:261
+msgid "len"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:262
+msgid "load"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:262
+msgid "GD.Load"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:263
+msgid "preload"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:264
+msgid "print_debug"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:265
+msgid "print_stack"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:265
+msgid "GD.Print(`System.Environment.StackTrace`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:266
+msgid "range"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:266
+msgid "GD.Range or `System.Linq.Enumerable.Range`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:267
+msgid "type_exists"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:267
+msgid "ClassDB.ClassExists(type)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:274
+msgid "``preload``, as it works in GDScript, is not available in C#. Use ``GD.Load`` or ``ResourceLoader.Load`` instead."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:278
+msgid "``@export`` annotation"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:280
+msgid "Use the ``[Export]`` attribute instead of the GDScript ``@export`` annotation. This attribute can also be provided with optional :ref:`PropertyHint<enum_@GlobalScope_PropertyHint>` and ``hintString`` parameters. Default values can be set by assigning a value."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:305
+msgid "See also: :ref:`doc_c_sharp_exports`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:308
+msgid "``signal`` keyword"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:310
+msgid "Use the ``[Signal]`` attribute to declare a signal instead of the GDScript ``signal`` keyword. This attribute should be used on a `delegate`, whose name signature will be used to define the signal. The `delegate` must have the ``EventHandler`` suffix, an `event` will be generated in the class with the same name but without the suffix, use that event's name with ``EmitSignal``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:319
+msgid "See also: :ref:`doc_c_sharp_signals`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:322
+msgid "`@onready` annotation"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:324
+msgid "GDScript has the ability to defer the initialization of a member variable until the ready function is called with `@onready` (cf. :ref:`doc_gdscript_onready_annotation`). For example:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:332
+msgid "However C# does not have this ability. To achieve the same effect you need to do this."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:344
+msgid "Singletons"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:346
+msgid "Singletons are available as static classes rather than using the singleton pattern. This is to make code less verbose than it would be with an ``Instance`` property."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:355
+msgid "However, in some very rare cases this is not enough. For example, you may want to access a member from the base class ``GodotObject``, like ``Connect``. For such use cases we provide a static property named ``Singleton`` that returns the singleton instance. The type of this instance is ``GodotObject``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:366
+msgid "If you are developing main screen plugins, it is essential to note that ``EditorInterface`` is not a static class in C#, unlike in GDScript. Therefore, you must use the singleton pattern to obtain an instance of the ``EditorInterface``:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:374
+msgid "``EditorInterface``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:374
+msgid "``EditorInterface.Singleton``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:378
+msgid "String"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:380
+msgid "Use ``System.String`` (``string``). Most of Godot's String methods have an equivalent in ``System.String`` or are provided by the ``StringExtensions`` class as extension methods."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:384
+msgid "Note that C# strings use UTF-16 encoding, while Godot Strings use UTF-32 encoding."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:393
+msgid "Strings are immutable in .NET, so all methods that manipulate a string don't modify the original string and return a newly created string with the modifications applied. To avoid creating multiple string allocations consider using a `StringBuilder`_."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:398
+msgid "List of Godot's String methods and their equivalent in C#:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:403
+msgid "begins_with"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:403
+msgid "`string.StartsWith`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:404
+msgid "bigrams"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:404
+msgid "StringExtensions.Bigrams"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:405
+msgid "bin_to_int"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:405
+msgid "StringExtensions.BinToInt"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:406
+msgid "c_escape"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:406
+msgid "StringExtensions.CEscape"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:407
+msgid "c_unescape"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:407
+msgid "StringExtensions.CUnescape"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:408
+msgid "capitalize"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:408
+msgid "StringExtensions.Capitalize"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:409
+msgid "casecmp_to"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:409
+msgid "StringExtensions.CasecmpTo or StringExtensions.CompareTo (Consider using `string.Equals`_ or `string.Compare`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:410
+msgid "chr"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:411
+msgid "contains"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:411
+msgid "`string.Contains`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:412
+msgid "count"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:412
+msgid "StringExtensions.Count (Consider using `RegEx`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:413
+msgid "countn"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:413
+msgid "StringExtensions.CountN (Consider using `RegEx`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:414
+msgid "dedent"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:414
+msgid "StringExtensions.Dedent"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:415
+msgid "ends_with"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:415
+msgid "`string.EndsWith`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:416
+msgid "erase"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:416
+msgid "`string.Remove`_ (Consider using `StringBuilder`_ to manipulate strings)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:417
+msgid "find"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:417
+msgid "StringExtensions.Find (Consider using `string.IndexOf`_ or `string.IndexOfAny`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:418
+msgid "findn"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:418
+msgid "StringExtensions.FindN (Consider using `string.IndexOf`_ or `string.IndexOfAny`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:419
+msgid "format"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:420
+msgid "get_base_dir"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:420
+msgid "StringExtensions.GetBaseDir"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:421
+msgid "get_basename"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:421
+msgid "StringExtensions.GetBaseName"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:422
+msgid "get_extension"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:422
+msgid "StringExtensions.GetExtension"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:423
+msgid "get_file"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:423
+msgid "StringExtensions.GetFile"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:424
+msgid "get_slice"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:425
+msgid "get_slice_count"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:426
+msgid "get_slicec"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:427
+msgid "StringExtensions.Hash (Consider using `object.GetHashCode`_ unless you need to guarantee the same behavior as in GDScript)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:428
+msgid "hex_decode"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:428
+msgid "StringExtensions.HexDecode (Consider using `System.Convert.FromHexString`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:429
+msgid "hex_to_int"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:429
+msgid "StringExtensions.HexToInt (Consider using `int.Parse`_ or `long.Parse`_ with `System.Globalization.NumberStyles.HexNumber`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:430
+msgid "humanize_size"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:431
+msgid "indent"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:431
+msgid "StringExtensions.Indent"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:432
+msgid "insert"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:432
+msgid "`string.Insert`_ (Consider using `StringBuilder`_ to manipulate strings)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:433
+msgid "is_absolute_path"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:433
+msgid "StringExtensions.IsAbsolutePath"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:434
+msgid "is_empty"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:434
+msgid "`string.IsNullOrEmpty`_ or `string.IsNullOrWhiteSpace`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:435
+msgid "is_relative_path"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:435
+msgid "StringExtensions.IsRelativePath"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:436
+msgid "is_subsequence_of"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:436
+msgid "StringExtensions.IsSubsequenceOf"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:437
+msgid "is_subsequence_ofn"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:437
+msgid "StringExtensions.IsSubsequenceOfN"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:438
+msgid "is_valid_filename"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:438
+msgid "StringExtensions.IsValidFileName"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:439
+msgid "is_valid_float"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:439
+msgid "StringExtensions.IsValidFloat (Consider using `float.TryParse`_ or `double.TryParse`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:440
+msgid "is_valid_hex_number"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:440
+msgid "StringExtensions.IsValidHexNumber"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:441
+msgid "is_valid_html_color"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:441
+msgid "StringExtensions.IsValidHtmlColor"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:442
+msgid "is_valid_identifier"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:442
+msgid "StringExtensions.IsValidIdentifier"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:443
+msgid "is_valid_int"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:443
+msgid "StringExtensions.IsValidInt (Consider using `int.TryParse`_ or `long.TryParse`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:444
+msgid "is_valid_ip_address"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:444
+msgid "StringExtensions.IsValidIPAddress"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:445
+msgid "join"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:445
+msgid "`string.Join`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:446
+msgid "json_escape"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:446
+msgid "StringExtensions.JSONEscape"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:447
+msgid "left"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:447
+msgid "StringExtensions.Left (Consider using `string.Substring`_ or `string.AsSpan`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:448
+msgid "length"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:448
+msgid "`string.Length`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:449
+msgid "lpad"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:449
+msgid "`string.PadLeft`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:450
+msgid "lstrip"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:450
+msgid "`string.TrimStart`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:451
+msgid "match"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:451
+msgid "StringExtensions.Match (Consider using `RegEx`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:452
+msgid "matchn"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:452
+msgid "StringExtensions.MatchN (Consider using `RegEx`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:453
+msgid "md5_buffer"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:453
+msgid "StringExtensions.Md5Buffer (Consider using `System.Security.Cryptography.MD5.HashData`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:454
+msgid "md5_text"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:454
+msgid "StringExtensions.Md5Text (Consider using `System.Security.Cryptography.MD5.HashData`_ with StringExtensions.HexEncode)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:455
+msgid "naturalnocasecmp_to"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:455
+msgid "N/A (Consider using `string.Equals`_ or `string.Compare`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:456
+msgid "nocasecmp_to"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:456
+msgid "StringExtensions.NocasecmpTo or StringExtensions.CompareTo (Consider using `string.Equals`_ or `string.Compare`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:457
+msgid "num"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:457
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:459
+msgid "`float.ToString`_ or `double.ToString`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:458
+msgid "num_int64"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:458
+msgid "`int.ToString`_ or `long.ToString`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:459
+msgid "num_scientific"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:460
+msgid "num_uint64"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:460
+msgid "`uint.ToString`_ or `ulong.ToString`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:461
+msgid "pad_decimals"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:461
+msgid "StringExtensions.PadDecimals"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:462
+msgid "pad_zeros"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:462
+msgid "StringExtensions.PadZeros"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:463
+msgid "path_join"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:463
+msgid "StringExtensions.PathJoin"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:464
+msgid "repeat"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:464
+msgid "Use `string constructor`_ or a `StringBuilder`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:465
+msgid "replace"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:465
+msgid "`string.Replace`_ or `RegEx`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:466
+msgid "replacen"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:466
+msgid "StringExtensions.ReplaceN (Consider using `string.Replace`_ or `RegEx`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:467
+msgid "reverse"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:468
+msgid "rfind"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:468
+msgid "StringExtensions.RFind (Consider using `string.LastIndexOf`_ or `string.LastIndexOfAny`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:469
+msgid "rfindn"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:469
+msgid "StringExtensions.RFindN (Consider using `string.LastIndexOf`_ or `string.LastIndexOfAny`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:470
+msgid "right"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:470
+msgid "StringExtensions.Right (Consider using `string.Substring`_ or `string.AsSpan`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:471
+msgid "rpad"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:471
+msgid "`string.PadRight`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:472
+msgid "rsplit"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:473
+msgid "rstrip"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:473
+msgid "`string.TrimEnd`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:474
+msgid "sha1_buffer"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:474
+msgid "StringExtensions.Sha1Buffer (Consider using `System.Security.Cryptography.SHA1.HashData`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:475
+msgid "sha1_text"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:475
+msgid "StringExtensions.Sha1Text (Consider using `System.Security.Cryptography.SHA1.HashData`_ with StringExtensions.HexEncode)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:476
+msgid "sha256_buffer"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:476
+msgid "StringExtensions.Sha256Buffer (Consider using `System.Security.Cryptography.SHA256.HashData`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:477
+msgid "sha256_text"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:477
+msgid "StringExtensions.Sha256Text (Consider using `System.Security.Cryptography.SHA256.HashData`_ with StringExtensions.HexEncode)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:478
+msgid "similarity"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:478
+msgid "StringExtensions.Similarity"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:479
+msgid "simplify_path"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:479
+msgid "StringExtensions.SimplifyPath"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:480
+msgid "split"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:480
+msgid "StringExtensions.Split (Consider using `string.Split`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:481
+msgid "split_floats"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:481
+msgid "StringExtensions.SplitFloat"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:482
+msgid "strip_edges"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:482
+msgid "StringExtensions.StripEdges (Consider using `string.Trim`_, `string.TrimStart`_ or `string.TrimEnd`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:483
+msgid "strip_escapes"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:483
+msgid "StringExtensions.StripEscapes"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:484
+msgid "substr"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:484
+msgid "StringExtensions.Substr (Consider using `string.Substring`_ or `string.AsSpan`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:485
+msgid "to_ascii_buffer"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:485
+msgid "StringExtensions.ToAsciiBuffer (Consider using `System.Text.Encoding.ASCII.GetBytes`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:486
+msgid "to_camel_case"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:486
+msgid "StringExtensions.ToCamelCase"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:487
+msgid "to_float"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:487
+msgid "StringExtensions.ToFloat (Consider using `float.TryParse`_ or `double.TryParse`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:488
+msgid "to_int"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:488
+msgid "StringExtensions.ToInt (Consider using `int.TryParse`_ or `long.TryParse`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:489
+msgid "to_lower"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:489
+msgid "`string.ToLower`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:490
+msgid "to_pascal_case"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:490
+msgid "StringExtensions.ToPascalCase"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:491
+msgid "to_snake_case"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:491
+msgid "StringExtensions.ToSnakeCase"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:492
+msgid "to_upper"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:492
+msgid "`string.ToUpper`_"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:493
+msgid "to_utf16_buffer"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:493
+msgid "StringExtensions.ToUtf16Buffer (Consider using `System.Text.Encoding.UTF16.GetBytes`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:494
+msgid "to_utf32_buffer"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:494
+msgid "StringExtensions.ToUtf32Buffer (Consider using `System.Text.Encoding.UTF32.GetBytes`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:495
+msgid "to_utf8_buffer"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:495
+msgid "StringExtensions.ToUtf8Buffer (Consider using `System.Text.Encoding.UTF8.GetBytes`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:496
+msgid "to_wchar_buffer"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:496
+msgid "StringExtensions.ToUtf16Buffer in Windows and StringExtensions.ToUtf32Buffer in other platforms"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:497
+msgid "trim_prefix"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:497
+msgid "StringExtensions.TrimPrefix"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:498
+msgid "trim_suffix"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:498
+msgid "StringExtensions.TrimSuffix"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:499
+msgid "unicode_at"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:499
+msgid "`string[int]`_ indexer"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:500
+msgid "uri_decode"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:500
+msgid "StringExtensions.URIDecode (Consider using `System.Uri.UnescapeDataString`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:501
+msgid "uri_encode"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:501
+msgid "StringExtensions.URIEncode (Consider using `System.Uri.EscapeDataString`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:502
+msgid "validate_node_name"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:502
+msgid "StringExtensions.ValidateNodeName"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:503
+msgid "xml_escape"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:503
+msgid "StringExtensions.XMLEscape"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:504
+msgid "xml_unescape"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:504
+msgid "StringExtensions.XMLUnescape"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:507
+msgid "List of Godot's PackedByteArray methods that create a String and their C# equivalent:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:512
+msgid "get_string_from_ascii"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:512
+msgid "StringExtensions.GetStringFromAscii (Consider using `System.Text.Encoding.ASCII.GetString`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:513
+msgid "get_string_from_utf16"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:513
+msgid "StringExtensions.GetStringFromUtf16 (Consider using `System.Text.Encoding.UTF16.GetString`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:514
+msgid "get_string_from_utf32"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:514
+msgid "StringExtensions.GetStringFromUtf32 (Consider using `System.Text.Encoding.UTF32.GetString`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:515
+msgid "get_string_from_utf8"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:515
+msgid "StringExtensions.GetStringFromUtf8 (Consider using `System.Text.Encoding.UTF8.GetString`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:516
+msgid "hex_encode"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:516
+msgid "StringExtensions.HexEncode (Consider using `System.Convert.ToHexString`_)"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:521
+msgid ".NET provides path utility methods under the `System.IO.Path`_ class. They can only be used with native OS paths, not Godot paths (paths that start with ``res://`` or ``user://``). See :ref:`doc_data_paths`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:590
+msgid "NodePath"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:592
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:674
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:726
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:747
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:760
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:794
+msgid "The following method was converted to a property with a different name:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:597
+msgid "``is_empty()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:597
+msgid "``IsEmpty``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:601
+msgid "Signal"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:603
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:621
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:658
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:689
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:706
+msgid "The following methods were converted to properties with their respective names changed:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:608
+msgid "``get_name()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:608
+msgid "``Name``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:609
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:626
+msgid "``get_object()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:609
+msgid "``Owner``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:612
+msgid "The ``Signal`` type implements the awaitable pattern which means it can be used with the ``await`` keyword. See :ref:`doc_c_sharp_differences_await`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:615
+msgid "Instead of using the ``Signal`` type, the recommended way to use Godot signals in C# is to use the generated C# events. See :ref:`doc_c_sharp_signals`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:619
+msgid "Callable"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:626
+msgid "``Target``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:627
+msgid "``get_method()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:627
+msgid "``Method``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:630
+msgid "Currently C# supports ``Callable`` if one of the following holds:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:632
+msgid "``Callable`` was created using the C# ``Callable`` type."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:633
+msgid "``Callable`` is a basic version of the engine's ``Callable``. Custom ``Callable``\\ s are unsupported. A ``Callable`` is custom when any of the following holds:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:636
+msgid "``Callable`` has bound information (``Callable``\\ s created with ``bind``/``unbind`` are unsupported)."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:637
+msgid "``Callable`` was created from other languages through the GDExtension API."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:639
+msgid "Some methods such as ``bind`` and ``unbind`` are not implemented, use lambdas instead:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:651
+msgid "The lambda captures the ``name`` variable so it can be bound to the ``SayHello`` method."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:654
+msgid "RID"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:656
+msgid "This type is named ``Rid`` in C# to follow the .NET naming convention."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:663
+msgid "``get_id()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:663
+msgid "``Id``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:664
+msgid "``is_valid()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:664
+msgid "``IsValid``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:668
+msgid "Basis"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:670
+msgid "Structs cannot have parameterless constructors in C#. Therefore, ``new Basis()`` initializes all primitive members to their default value. Use ``Basis.Identity`` for the equivalent of ``Basis()`` in GDScript and C++."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:679
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:695
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:712
+msgid "``get_scale()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:679
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:695
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:712
+msgid "``Scale``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:683
+msgid "Transform2D"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:685
+msgid "Structs cannot have parameterless constructors in C#. Therefore, ``new Transform2D()`` initializes all primitive members to their default value. Please use ``Transform2D.Identity`` for the equivalent of ``Transform2D()`` in GDScript and C++."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:694
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:711
+msgid "``get_rotation()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:694
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:711
+msgid "``Rotation``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:696
+msgid "``get_skew()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:696
+msgid "``Skew``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:700
+msgid "Transform3D"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:702
+msgid "Structs cannot have parameterless constructors in C#. Therefore, ``new Transform3D()`` initializes all primitive members to their default value. Please use ``Transform3D.Identity`` for the equivalent of ``Transform3D()`` in GDScript and C++."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:716
+msgid "Rect2"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:718
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:739
+msgid "The following field was converted to a property with a *slightly* different name:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:723
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:744
+msgid "``end``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:723
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:744
+msgid "``End``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:731
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:752
+msgid "``get_area()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:731
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:752
+msgid "``Area``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:735
+msgid "Rect2i"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:737
+msgid "This type is named ``Rect2I`` in C# to follow the .NET naming convention."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:756
+msgid "AABB"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:758
+msgid "This type is named ``Aabb`` in C# to follow the .NET naming convention."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:765
+msgid "``get_volume()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:765
+msgid "``Volume``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:769
+msgid "Quaternion"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:771
+msgid "Structs cannot have parameterless constructors in C#. Therefore, ``new Quaternion()`` initializes all primitive members to their default value. Please use ``Quaternion.Identity`` for the equivalent of ``Quaternion()`` in GDScript and C++."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:776
+msgid "Projection"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:778
+msgid "Structs cannot have parameterless constructors in C#. Therefore, ``new Projection()`` initializes all primitive members to their default value. Please use ``Projection.Identity`` for the equivalent of ``Projection()`` in GDScript and C++."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:783
+msgid "Color"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:785
+msgid "Structs cannot have parameterless constructors in C#. Therefore, ``new Color()`` initializes all primitive members to their default value (which represents the transparent black color). Please use ``Colors.Black`` for the equivalent of ``Color()`` in GDScript and C++."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:789
+msgid "The global ``Color8`` method to construct a Color from bytes is available as a static method in the Color type."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:792
+msgid "The Color constants are available in the ``Colors`` static class as readonly properties."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:799
+msgid "``get_luminance()``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:799
+msgid "``Luminance``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:802
+msgid "The following method was converted to a method with a different name:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:807
+msgid "``html(String)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:807
+msgid "``FromHtml(ReadOnlySpan<char>)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:810
+msgid "The following methods are available as constructors:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:815
+msgid "``hex(int)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:815
+msgid "``Color(uint)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:816
+msgid "``hex64(int)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:816
+msgid "``Color(ulong)``"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:820
+msgid "Array"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:822
+msgid "The equivalent of packed arrays are ``System.Array``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:824
+msgid "See also :ref:`PackedArray in C# <doc_c_sharp_collections_packedarray>`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:826
+msgid "Use ``Godot.Collections.Array`` for an untyped ``Variant`` array. ``Godot.Collections.Array<T>`` is a type-safe wrapper around ``Godot.Collections.Array``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:829
+msgid "See also :ref:`Array in C# <doc_c_sharp_collections_array>`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:832
+msgid "Dictionary"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:834
+msgid "Use ``Godot.Collections.Dictionary`` for an untyped ``Variant`` dictionary. ``Godot.Collections.Dictionary<TKey, TValue>`` is a type-safe wrapper around ``Godot.Collections.Dictionary``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:837
+msgid "See also :ref:`Dictionary in C# <doc_c_sharp_collections_dictionary>`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:840
+msgid "Variant"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:842
+msgid "``Godot.Variant`` is used to represent Godot's native :ref:`Variant <class_Variant>` type. Any :ref:`Variant-compatible type <c_sharp_variant_compatible_types>` can be converted from/to it."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:845
+msgid "See also: :ref:`doc_c_sharp_variant`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:848
+msgid "Communicating with other scripting languages"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:850
+msgid "This is explained extensively in :ref:`doc_cross_language_scripting`."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:855
+msgid "``await`` keyword"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:857
+msgid "Something similar to GDScript's ``await`` keyword can be achieved with C#'s `await keyword <https://docs.microsoft.com/en-US/dotnet/csharp/language-reference/keywords/await>`_."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:860
+msgid "The ``await`` keyword in C# can be used with any awaitable expression. It's commonly used with operands of the types `Task`_, `Task<TResult>`_, `ValueTask`_, or `ValueTask<TResult>`_."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:863
+msgid "An expression ``t`` is awaitable if one of the following holds:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:865
+msgid "``t`` is of compile-time type ``dynamic``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:866
+msgid "``t`` has an accessible instance or extension method called ``GetAwaiter`` with no parameters and no type parameters, and a return type ``A`` for which all of the following hold:"
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:870
+msgid "``A`` implements the interface ``System.Runtime.CompilerServices.INotifyCompletion``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:871
+msgid "``A`` has an accessible, readable instance property ``IsCompleted`` of type ``bool``."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:872
+msgid "``A`` has an accessible instance method ``GetResult`` with no parameters and no type parameters."
+msgstr ""
+
+#: ../../tutorials/scripting/c_sharp/c_sharp_differences.rst:880
+msgid "An equivalent of awaiting a signal in GDScript can be achieved with the ``await`` keyword and ``GodotObject.ToSignal``."
+msgstr ""

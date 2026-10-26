@@ -1,0 +1,3112 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_window.rst:11
+msgid "Window"
+msgstr ""
+
+#: ../../classes/class_window.rst:13
+msgid "**Inherits:** :ref:`Viewport<class_Viewport>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:15
+msgid "**Inherited By:** :ref:`AcceptDialog<class_AcceptDialog>`, :ref:`Popup<class_Popup>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:17
+msgid "Base class for all windows, dialogs, and popups."
+msgstr ""
+
+#: ../../classes/class_window.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_window.rst:24
+msgid "A node that creates a window. The window can either be a native system window or embedded inside another **Window** (see :ref:`Viewport.gui_embed_subwindows<class_Viewport_property_gui_embed_subwindows>`)."
+msgstr ""
+
+#: ../../classes/class_window.rst:26
+msgid "At runtime, **Window**\\ s will not close automatically when requested. You need to handle it manually using the :ref:`close_requested<class_Window_signal_close_requested>` signal (this applies both to pressing the close button and clicking outside of a popup)."
+msgstr ""
+
+#: ../../classes/class_window.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_window.rst:33
+msgid ":doc:`HDR output <../tutorials/rendering/hdr_output>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:35
+msgid "`Multiple Windows demo <https://github.com/godotengine/godot-demo-projects/tree/master/misc/multiple_windows>`__"
+msgstr ""
+
+#: ../../classes/class_window.rst:40
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_window.rst:46
+#: ../../classes/class_window.rst:48
+#: ../../classes/class_window.rst:112
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:46
+msgid ":ref:`accessibility_description<class_Window_property_accessibility_description>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:46
+#: ../../classes/class_window.rst:48
+#: ../../classes/class_window.rst:112
+msgid "``\"\"``"
+msgstr ""
+
+#: ../../classes/class_window.rst:48
+msgid ":ref:`accessibility_name<class_Window_property_accessibility_name>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:50
+#: ../../classes/class_window.rst:52
+#: ../../classes/class_window.rst:54
+#: ../../classes/class_window.rst:68
+#: ../../classes/class_window.rst:70
+#: ../../classes/class_window.rst:72
+#: ../../classes/class_window.rst:74
+#: ../../classes/class_window.rst:76
+#: ../../classes/class_window.rst:80
+#: ../../classes/class_window.rst:84
+#: ../../classes/class_window.rst:88
+#: ../../classes/class_window.rst:92
+#: ../../classes/class_window.rst:98
+#: ../../classes/class_window.rst:100
+#: ../../classes/class_window.rst:104
+#: ../../classes/class_window.rst:114
+#: ../../classes/class_window.rst:116
+#: ../../classes/class_window.rst:118
+#: ../../classes/class_window.rst:120
+#: ../../classes/class_window.rst:122
+#: ../../classes/class_window.rst:124
+#: ../../classes/class_window.rst:126
+#: ../../classes/class_window.rst:154
+#: ../../classes/class_window.rst:162
+#: ../../classes/class_window.rst:196
+#: ../../classes/class_window.rst:198
+#: ../../classes/class_window.rst:200
+#: ../../classes/class_window.rst:202
+#: ../../classes/class_window.rst:204
+#: ../../classes/class_window.rst:206
+#: ../../classes/class_window.rst:208
+#: ../../classes/class_window.rst:210
+#: ../../classes/class_window.rst:212
+#: ../../classes/class_window.rst:214
+#: ../../classes/class_window.rst:216
+#: ../../classes/class_window.rst:218
+#: ../../classes/class_window.rst:220
+#: ../../classes/class_window.rst:224
+#: ../../classes/class_window.rst:226
+#: ../../classes/class_window.rst:228
+#: ../../classes/class_window.rst:230
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:50
+msgid ":ref:`always_on_top<class_Window_property_always_on_top>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:50
+#: ../../classes/class_window.rst:54
+#: ../../classes/class_window.rst:68
+#: ../../classes/class_window.rst:70
+#: ../../classes/class_window.rst:72
+#: ../../classes/class_window.rst:74
+#: ../../classes/class_window.rst:76
+#: ../../classes/class_window.rst:80
+#: ../../classes/class_window.rst:84
+#: ../../classes/class_window.rst:88
+#: ../../classes/class_window.rst:92
+#: ../../classes/class_window.rst:98
+#: ../../classes/class_window.rst:100
+#: ../../classes/class_window.rst:104
+#: ../../classes/class_window.rst:114
+#: ../../classes/class_window.rst:116
+#: ../../classes/class_window.rst:118
+#: ../../classes/class_window.rst:120
+#: ../../classes/class_window.rst:122
+#: ../../classes/class_window.rst:126
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_window.rst:52
+msgid ":ref:`auto_translate<class_Window_property_auto_translate>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:54
+msgid ":ref:`borderless<class_Window_property_borderless>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:56
+msgid ":ref:`ContentScaleAspect<enum_Window_ContentScaleAspect>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:56
+msgid ":ref:`content_scale_aspect<class_Window_property_content_scale_aspect>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:56
+#: ../../classes/class_window.rst:60
+#: ../../classes/class_window.rst:64
+#: ../../classes/class_window.rst:78
+#: ../../classes/class_window.rst:90
+#: ../../classes/class_window.rst:316
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_window.rst:58
+#: ../../classes/class_window.rst:168
+#: ../../classes/class_window.rst:178
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:58
+msgid ":ref:`content_scale_factor<class_Window_property_content_scale_factor>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:58
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_window.rst:60
+msgid ":ref:`ContentScaleMode<enum_Window_ContentScaleMode>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:60
+msgid ":ref:`content_scale_mode<class_Window_property_content_scale_mode>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:62
+#: ../../classes/class_window.rst:82
+#: ../../classes/class_window.rst:86
+#: ../../classes/class_window.rst:102
+#: ../../classes/class_window.rst:106
+#: ../../classes/class_window.rst:170
+#: ../../classes/class_window.rst:172
+msgid ":ref:`Vector2i<class_Vector2i>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:62
+msgid ":ref:`content_scale_size<class_Window_property_content_scale_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:62
+#: ../../classes/class_window.rst:82
+#: ../../classes/class_window.rst:86
+#: ../../classes/class_window.rst:102
+msgid "``Vector2i(0, 0)``"
+msgstr ""
+
+#: ../../classes/class_window.rst:64
+msgid ":ref:`ContentScaleStretch<enum_Window_ContentScaleStretch>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:64
+msgid ":ref:`content_scale_stretch<class_Window_property_content_scale_stretch>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:66
+#: ../../classes/class_window.rst:176
+#: ../../classes/class_window.rst:182
+#: ../../classes/class_window.rst:186
+#: ../../classes/class_window.rst:192
+#: ../../classes/class_window.rst:308
+#: ../../classes/class_window.rst:310
+#: ../../classes/class_window.rst:312
+#: ../../classes/class_window.rst:314
+#: ../../classes/class_window.rst:316
+#: ../../classes/class_window.rst:320
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:66
+msgid ":ref:`current_screen<class_Window_property_current_screen>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:68
+msgid ":ref:`exclude_from_capture<class_Window_property_exclude_from_capture>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:70
+msgid ":ref:`exclusive<class_Window_property_exclusive>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:72
+msgid ":ref:`extend_to_title<class_Window_property_extend_to_title>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:74
+msgid ":ref:`force_native<class_Window_property_force_native>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:76
+msgid ":ref:`hdr_output_requested<class_Window_property_hdr_output_requested>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:78
+msgid ":ref:`WindowInitialPosition<enum_Window_WindowInitialPosition>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:78
+msgid ":ref:`initial_position<class_Window_property_initial_position>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:80
+msgid ":ref:`keep_title_visible<class_Window_property_keep_title_visible>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:82
+msgid ":ref:`max_size<class_Window_property_max_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:84
+msgid ":ref:`maximize_disabled<class_Window_property_maximize_disabled>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:86
+msgid ":ref:`min_size<class_Window_property_min_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:88
+msgid ":ref:`minimize_disabled<class_Window_property_minimize_disabled>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:90
+msgid ":ref:`Mode<enum_Window_Mode>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:90
+msgid ":ref:`mode<class_Window_property_mode>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:92
+msgid ":ref:`mouse_passthrough<class_Window_property_mouse_passthrough>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:94
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:94
+msgid ":ref:`mouse_passthrough_polygon<class_Window_property_mouse_passthrough_polygon>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:94
+msgid "``PackedVector2Array()``"
+msgstr ""
+
+#: ../../classes/class_window.rst:96
+msgid ":ref:`Rect2i<class_Rect2i>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:96
+msgid ":ref:`nonclient_area<class_Window_property_nonclient_area>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:96
+msgid "``Rect2i(0, 0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_window.rst:98
+msgid ":ref:`popup_window<class_Window_property_popup_window>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:100
+msgid ":ref:`popup_wm_hint<class_Window_property_popup_wm_hint>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:102
+msgid ":ref:`position<class_Window_property_position>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:104
+msgid ":ref:`sharp_corners<class_Window_property_sharp_corners>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:106
+msgid ":ref:`size<class_Window_property_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:106
+msgid "``Vector2i(100, 100)``"
+msgstr ""
+
+#: ../../classes/class_window.rst:108
+msgid ":ref:`Theme<class_Theme>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:108
+msgid ":ref:`theme<class_Window_property_theme>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:110
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:110
+msgid ":ref:`theme_type_variation<class_Window_property_theme_type_variation>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:110
+msgid "``&\"\"``"
+msgstr ""
+
+#: ../../classes/class_window.rst:112
+msgid ":ref:`title<class_Window_property_title>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:114
+msgid ":ref:`transient<class_Window_property_transient>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:116
+msgid ":ref:`transient_to_focused<class_Window_property_transient_to_focused>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:118
+msgid ":ref:`transparent<class_Window_property_transparent>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:120
+msgid ":ref:`unfocusable<class_Window_property_unfocusable>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:122
+msgid ":ref:`unresizable<class_Window_property_unresizable>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:124
+msgid ":ref:`visible<class_Window_property_visible>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:124
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_window.rst:126
+msgid ":ref:`wrap_controls<class_Window_property_wrap_controls>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:132
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_window.rst:138
+#: ../../classes/class_window.rst:160
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:138
+msgid ":ref:`_get_contents_minimum_size<class_Window_private_method__get_contents_minimum_size>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:140
+#: ../../classes/class_window.rst:142
+#: ../../classes/class_window.rst:144
+#: ../../classes/class_window.rst:146
+#: ../../classes/class_window.rst:148
+#: ../../classes/class_window.rst:150
+#: ../../classes/class_window.rst:152
+#: ../../classes/class_window.rst:156
+#: ../../classes/class_window.rst:158
+#: ../../classes/class_window.rst:194
+#: ../../classes/class_window.rst:222
+#: ../../classes/class_window.rst:232
+#: ../../classes/class_window.rst:234
+#: ../../classes/class_window.rst:236
+#: ../../classes/class_window.rst:238
+#: ../../classes/class_window.rst:240
+#: ../../classes/class_window.rst:242
+#: ../../classes/class_window.rst:244
+#: ../../classes/class_window.rst:246
+#: ../../classes/class_window.rst:248
+#: ../../classes/class_window.rst:250
+#: ../../classes/class_window.rst:252
+#: ../../classes/class_window.rst:254
+#: ../../classes/class_window.rst:256
+#: ../../classes/class_window.rst:258
+#: ../../classes/class_window.rst:260
+#: ../../classes/class_window.rst:262
+#: ../../classes/class_window.rst:264
+#: ../../classes/class_window.rst:266
+#: ../../classes/class_window.rst:268
+#: ../../classes/class_window.rst:270
+#: ../../classes/class_window.rst:272
+#: ../../classes/class_window.rst:274
+#: ../../classes/class_window.rst:276
+#: ../../classes/class_window.rst:278
+#: ../../classes/class_window.rst:280
+#: ../../classes/class_window.rst:282
+#: ../../classes/class_window.rst:284
+#: ../../classes/class_window.rst:286
+#: ../../classes/class_window.rst:288
+#: ../../classes/class_window.rst:290
+#: ../../classes/class_window.rst:292
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_window.rst:140
+msgid ":ref:`add_theme_color_override<class_Window_method_add_theme_color_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, color\\: :ref:`Color<class_Color>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:142
+msgid ":ref:`add_theme_constant_override<class_Window_method_add_theme_constant_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, constant\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:144
+msgid ":ref:`add_theme_font_override<class_Window_method_add_theme_font_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, font\\: :ref:`Font<class_Font>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:146
+msgid ":ref:`add_theme_font_size_override<class_Window_method_add_theme_font_size_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, font_size\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:148
+msgid ":ref:`add_theme_icon_override<class_Window_method_add_theme_icon_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:150
+msgid ":ref:`add_theme_stylebox_override<class_Window_method_add_theme_stylebox_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, stylebox\\: :ref:`StyleBox<class_StyleBox>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:152
+msgid ":ref:`begin_bulk_theme_override<class_Window_method_begin_bulk_theme_override>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:154
+msgid ":ref:`can_draw<class_Window_method_can_draw>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:156
+msgid ":ref:`child_controls_changed<class_Window_method_child_controls_changed>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:158
+msgid ":ref:`end_bulk_theme_override<class_Window_method_end_bulk_theme_override>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:160
+msgid ":ref:`get_contents_minimum_size<class_Window_method_get_contents_minimum_size>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:162
+msgid ":ref:`get_flag<class_Window_method_get_flag>`\\ (\\ flag\\: :ref:`Flags<enum_Window_Flags>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:164
+msgid ":ref:`Window<class_Window>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:164
+msgid ":ref:`get_focused_window<class_Window_method_get_focused_window>`\\ (\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_window.rst:166
+msgid ":ref:`LayoutDirection<enum_Window_LayoutDirection>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:166
+msgid ":ref:`get_layout_direction<class_Window_method_get_layout_direction>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:168
+msgid ":ref:`get_output_max_linear_value<class_Window_method_get_output_max_linear_value>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:170
+msgid ":ref:`get_position_with_decorations<class_Window_method_get_position_with_decorations>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:172
+msgid ":ref:`get_size_with_decorations<class_Window_method_get_size_with_decorations>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:174
+#: ../../classes/class_window.rst:304
+#: ../../classes/class_window.rst:306
+msgid ":ref:`Color<class_Color>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:174
+msgid ":ref:`get_theme_color<class_Window_method_get_theme_color>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:176
+msgid ":ref:`get_theme_constant<class_Window_method_get_theme_constant>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:178
+msgid ":ref:`get_theme_default_base_scale<class_Window_method_get_theme_default_base_scale>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:180
+#: ../../classes/class_window.rst:184
+#: ../../classes/class_window.rst:318
+msgid ":ref:`Font<class_Font>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:180
+msgid ":ref:`get_theme_default_font<class_Window_method_get_theme_default_font>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:182
+msgid ":ref:`get_theme_default_font_size<class_Window_method_get_theme_default_font_size>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:184
+msgid ":ref:`get_theme_font<class_Window_method_get_theme_font>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:186
+msgid ":ref:`get_theme_font_size<class_Window_method_get_theme_font_size>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:188
+#: ../../classes/class_window.rst:322
+#: ../../classes/class_window.rst:324
+msgid ":ref:`Texture2D<class_Texture2D>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:188
+msgid ":ref:`get_theme_icon<class_Window_method_get_theme_icon>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:190
+#: ../../classes/class_window.rst:326
+#: ../../classes/class_window.rst:328
+msgid ":ref:`StyleBox<class_StyleBox>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:190
+msgid ":ref:`get_theme_stylebox<class_Window_method_get_theme_stylebox>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:192
+msgid ":ref:`get_window_id<class_Window_method_get_window_id>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:194
+msgid ":ref:`grab_focus<class_Window_method_grab_focus>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:196
+msgid ":ref:`has_focus<class_Window_method_has_focus>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:198
+msgid ":ref:`has_theme_color<class_Window_method_has_theme_color>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:200
+msgid ":ref:`has_theme_color_override<class_Window_method_has_theme_color_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:202
+msgid ":ref:`has_theme_constant<class_Window_method_has_theme_constant>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:204
+msgid ":ref:`has_theme_constant_override<class_Window_method_has_theme_constant_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:206
+msgid ":ref:`has_theme_font<class_Window_method_has_theme_font>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:208
+msgid ":ref:`has_theme_font_override<class_Window_method_has_theme_font_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:210
+msgid ":ref:`has_theme_font_size<class_Window_method_has_theme_font_size>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:212
+msgid ":ref:`has_theme_font_size_override<class_Window_method_has_theme_font_size_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:214
+msgid ":ref:`has_theme_icon<class_Window_method_has_theme_icon>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:216
+msgid ":ref:`has_theme_icon_override<class_Window_method_has_theme_icon_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:218
+msgid ":ref:`has_theme_stylebox<class_Window_method_has_theme_stylebox>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:220
+msgid ":ref:`has_theme_stylebox_override<class_Window_method_has_theme_stylebox_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:222
+msgid ":ref:`hide<class_Window_method_hide>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:224
+msgid ":ref:`is_embedded<class_Window_method_is_embedded>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:226
+msgid ":ref:`is_layout_rtl<class_Window_method_is_layout_rtl>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:228
+msgid ":ref:`is_maximize_allowed<class_Window_method_is_maximize_allowed>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:230
+msgid ":ref:`is_using_font_oversampling<class_Window_method_is_using_font_oversampling>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:232
+msgid ":ref:`move_to_center<class_Window_method_move_to_center>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:234
+msgid ":ref:`move_to_foreground<class_Window_method_move_to_foreground>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:236
+msgid ":ref:`popup<class_Window_method_popup>`\\ (\\ rect\\: :ref:`Rect2i<class_Rect2i>` = Rect2i(0, 0, 0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:238
+msgid ":ref:`popup_centered<class_Window_method_popup_centered>`\\ (\\ minsize\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:240
+msgid ":ref:`popup_centered_clamped<class_Window_method_popup_centered_clamped>`\\ (\\ minsize\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(0, 0), fallback_ratio\\: :ref:`float<class_float>` = 0.75\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:242
+msgid ":ref:`popup_centered_ratio<class_Window_method_popup_centered_ratio>`\\ (\\ ratio\\: :ref:`float<class_float>` = 0.8\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:244
+msgid ":ref:`popup_exclusive<class_Window_method_popup_exclusive>`\\ (\\ from_node\\: :ref:`Node<class_Node>`, rect\\: :ref:`Rect2i<class_Rect2i>` = Rect2i(0, 0, 0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:246
+msgid ":ref:`popup_exclusive_centered<class_Window_method_popup_exclusive_centered>`\\ (\\ from_node\\: :ref:`Node<class_Node>`, minsize\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(0, 0)\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:248
+msgid ":ref:`popup_exclusive_centered_clamped<class_Window_method_popup_exclusive_centered_clamped>`\\ (\\ from_node\\: :ref:`Node<class_Node>`, minsize\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(0, 0), fallback_ratio\\: :ref:`float<class_float>` = 0.75\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:250
+msgid ":ref:`popup_exclusive_centered_ratio<class_Window_method_popup_exclusive_centered_ratio>`\\ (\\ from_node\\: :ref:`Node<class_Node>`, ratio\\: :ref:`float<class_float>` = 0.8\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:252
+msgid ":ref:`popup_exclusive_on_parent<class_Window_method_popup_exclusive_on_parent>`\\ (\\ from_node\\: :ref:`Node<class_Node>`, parent_rect\\: :ref:`Rect2i<class_Rect2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:254
+msgid ":ref:`popup_on_parent<class_Window_method_popup_on_parent>`\\ (\\ parent_rect\\: :ref:`Rect2i<class_Rect2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:256
+msgid ":ref:`remove_theme_color_override<class_Window_method_remove_theme_color_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:258
+msgid ":ref:`remove_theme_constant_override<class_Window_method_remove_theme_constant_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:260
+msgid ":ref:`remove_theme_font_override<class_Window_method_remove_theme_font_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:262
+msgid ":ref:`remove_theme_font_size_override<class_Window_method_remove_theme_font_size_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:264
+msgid ":ref:`remove_theme_icon_override<class_Window_method_remove_theme_icon_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:266
+msgid ":ref:`remove_theme_stylebox_override<class_Window_method_remove_theme_stylebox_override>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:268
+msgid ":ref:`request_attention<class_Window_method_request_attention>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:270
+msgid ":ref:`reset_size<class_Window_method_reset_size>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:272
+msgid ":ref:`set_flag<class_Window_method_set_flag>`\\ (\\ flag\\: :ref:`Flags<enum_Window_Flags>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:274
+msgid ":ref:`set_ime_active<class_Window_method_set_ime_active>`\\ (\\ active\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:276
+msgid ":ref:`set_ime_position<class_Window_method_set_ime_position>`\\ (\\ position\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:278
+msgid ":ref:`set_layout_direction<class_Window_method_set_layout_direction>`\\ (\\ direction\\: :ref:`LayoutDirection<enum_Window_LayoutDirection>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:280
+msgid ":ref:`set_taskbar_progress_state<class_Window_method_set_taskbar_progress_state>`\\ (\\ state\\: :ref:`ProgressState<enum_DisplayServer_ProgressState>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:282
+msgid ":ref:`set_taskbar_progress_value<class_Window_method_set_taskbar_progress_value>`\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:284
+msgid ":ref:`set_unparent_when_invisible<class_Window_method_set_unparent_when_invisible>`\\ (\\ unparent\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:286
+msgid ":ref:`set_use_font_oversampling<class_Window_method_set_use_font_oversampling>`\\ (\\ enable\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:288
+msgid ":ref:`show<class_Window_method_show>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:290
+msgid ":ref:`start_drag<class_Window_method_start_drag>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:292
+msgid ":ref:`start_resize<class_Window_method_start_resize>`\\ (\\ edge\\: :ref:`WindowResizeEdge<enum_DisplayServer_WindowResizeEdge>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:298
+msgid "Theme Properties"
+msgstr ""
+
+#: ../../classes/class_window.rst:304
+msgid ":ref:`title_color<class_Window_theme_color_title_color>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:304
+msgid "``Color(0.875, 0.875, 0.875, 1)``"
+msgstr ""
+
+#: ../../classes/class_window.rst:306
+msgid ":ref:`title_outline_modulate<class_Window_theme_color_title_outline_modulate>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:306
+msgid "``Color(0, 0, 0, 1)``"
+msgstr ""
+
+#: ../../classes/class_window.rst:308
+msgid ":ref:`close_h_offset<class_Window_theme_constant_close_h_offset>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:308
+msgid "``18``"
+msgstr ""
+
+#: ../../classes/class_window.rst:310
+msgid ":ref:`close_v_offset<class_Window_theme_constant_close_v_offset>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:310
+msgid "``24``"
+msgstr ""
+
+#: ../../classes/class_window.rst:312
+msgid ":ref:`resize_margin<class_Window_theme_constant_resize_margin>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:312
+msgid "``4``"
+msgstr ""
+
+#: ../../classes/class_window.rst:314
+msgid ":ref:`title_height<class_Window_theme_constant_title_height>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:314
+msgid "``36``"
+msgstr ""
+
+#: ../../classes/class_window.rst:316
+msgid ":ref:`title_outline_size<class_Window_theme_constant_title_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:318
+msgid ":ref:`title_font<class_Window_theme_font_title_font>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:320
+msgid ":ref:`title_font_size<class_Window_theme_font_size_title_font_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:322
+msgid ":ref:`close<class_Window_theme_icon_close>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:324
+msgid ":ref:`close_pressed<class_Window_theme_icon_close_pressed>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:326
+msgid ":ref:`embedded_border<class_Window_theme_style_embedded_border>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:328
+msgid ":ref:`embedded_unfocused_border<class_Window_theme_style_embedded_unfocused_border>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:338
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_window.rst:344
+msgid "**about_to_popup**\\ (\\ ) :ref:`🔗<class_Window_signal_about_to_popup>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:346
+msgid "Emitted right after :ref:`popup()<class_Window_method_popup>` call, before the **Window** appears or does anything."
+msgstr ""
+
+#: ../../classes/class_window.rst:356
+msgid "**close_requested**\\ (\\ ) :ref:`🔗<class_Window_signal_close_requested>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:358
+msgid "Emitted when the **Window**'s close button is pressed or when :ref:`popup_window<class_Window_property_popup_window>` is enabled and user clicks outside the window."
+msgstr ""
+
+#: ../../classes/class_window.rst:360
+msgid "This signal can be used to handle window closing, e.g. by connecting it to :ref:`hide()<class_Window_method_hide>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:370
+msgid "**dpi_changed**\\ (\\ ) :ref:`🔗<class_Window_signal_dpi_changed>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:372
+msgid "Emitted when the **Window**'s DPI changes as a result of OS-level changes (e.g. moving the window from a Retina display to a lower resolution one)."
+msgstr ""
+
+#: ../../classes/class_window.rst:374
+msgid "\\ **Note:** Only implemented on macOS and Linux (Wayland)."
+msgstr ""
+
+#: ../../classes/class_window.rst:384
+msgid "**files_dropped**\\ (\\ files\\: :ref:`PackedStringArray<class_PackedStringArray>`\\ ) :ref:`🔗<class_Window_signal_files_dropped>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:386
+msgid "Emitted when files are dragged from the OS file manager and dropped in the game window. The argument is a list of file paths."
+msgstr ""
+
+#: ../../classes/class_window.rst:396
+msgid "\\ **Note:** This signal only works with native windows, i.e. the main window and **Window**-derived nodes when :ref:`Viewport.gui_embed_subwindows<class_Viewport_property_gui_embed_subwindows>` is disabled in the main viewport."
+msgstr ""
+
+#: ../../classes/class_window.rst:406
+msgid "**focus_entered**\\ (\\ ) :ref:`🔗<class_Window_signal_focus_entered>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:408
+msgid "Emitted when the **Window** gains focus."
+msgstr ""
+
+#: ../../classes/class_window.rst:418
+msgid "**focus_exited**\\ (\\ ) :ref:`🔗<class_Window_signal_focus_exited>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:420
+msgid "Emitted when the **Window** loses its focus."
+msgstr ""
+
+#: ../../classes/class_window.rst:430
+msgid "**go_back_requested**\\ (\\ ) :ref:`🔗<class_Window_signal_go_back_requested>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:432
+msgid "Emitted when a go back request is sent (e.g. pressing the \"Back\" button on Android), right after :ref:`Node.NOTIFICATION_WM_GO_BACK_REQUEST<class_Node_constant_NOTIFICATION_WM_GO_BACK_REQUEST>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:442
+msgid "**mouse_entered**\\ (\\ ) :ref:`🔗<class_Window_signal_mouse_entered>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:444
+msgid "Emitted when the mouse cursor enters the **Window**'s visible area, that is not occluded behind other :ref:`Control<class_Control>`\\ s or windows, provided its :ref:`Viewport.gui_disable_input<class_Viewport_property_gui_disable_input>` is ``false`` and regardless if it's currently focused or not."
+msgstr ""
+
+#: ../../classes/class_window.rst:454
+msgid "**mouse_exited**\\ (\\ ) :ref:`🔗<class_Window_signal_mouse_exited>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:456
+msgid "Emitted when the mouse cursor leaves the **Window**'s visible area, that is not occluded behind other :ref:`Control<class_Control>`\\ s or windows, provided its :ref:`Viewport.gui_disable_input<class_Viewport_property_gui_disable_input>` is ``false`` and regardless if it's currently focused or not."
+msgstr ""
+
+#: ../../classes/class_window.rst:466
+msgid "**nonclient_window_input**\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) :ref:`🔗<class_Window_signal_nonclient_window_input>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:468
+msgid "Emitted when the mouse event is received by the custom decoration area defined by :ref:`nonclient_area<class_Window_property_nonclient_area>`, and normal input to the window is blocked (such as when it has an exclusive child opened). ``event``'s position is in the embedder's coordinate system."
+msgstr ""
+
+#: ../../classes/class_window.rst:478
+msgid "**output_max_linear_value_changed**\\ (\\ output_max_linear_value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Window_signal_output_max_linear_value_changed>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:480
+msgid "Emitted when the output max linear value returned by :ref:`get_output_max_linear_value()<class_Window_method_get_output_max_linear_value>` has changed. This occurs when HDR output is enabled or disabled and when any HDR output luminance values of the window have changed, such as when the player adjusts their screen brightness setting or moves the window to a different screen. ``output_max_linear_value`` is the new value."
+msgstr ""
+
+#: ../../classes/class_window.rst:490
+msgid "**theme_changed**\\ (\\ ) :ref:`🔗<class_Window_signal_theme_changed>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:492
+msgid "Emitted when the :ref:`NOTIFICATION_THEME_CHANGED<class_Window_constant_NOTIFICATION_THEME_CHANGED>` notification is sent."
+msgstr ""
+
+#: ../../classes/class_window.rst:502
+msgid "**title_changed**\\ (\\ ) :ref:`🔗<class_Window_signal_title_changed>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:504
+msgid "Emitted when window title bar text is changed."
+msgstr ""
+
+#: ../../classes/class_window.rst:514
+msgid "**titlebar_changed**\\ (\\ ) :ref:`🔗<class_Window_signal_titlebar_changed>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:516
+msgid "Emitted when window title bar decorations are changed, e.g. macOS window enter/exit full screen mode, or extend-to-title flag is changed."
+msgstr ""
+
+#: ../../classes/class_window.rst:526
+msgid "**visibility_changed**\\ (\\ ) :ref:`🔗<class_Window_signal_visibility_changed>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:528
+msgid "Emitted when **Window** is made visible or disappears."
+msgstr ""
+
+#: ../../classes/class_window.rst:538
+msgid "**window_input**\\ (\\ event\\: :ref:`InputEvent<class_InputEvent>`\\ ) :ref:`🔗<class_Window_signal_window_input>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:540
+msgid "Emitted when the **Window** is currently focused and receives any input, passing the received event as an argument. The event's position, if present, is in the embedder's coordinate system."
+msgstr ""
+
+#: ../../classes/class_window.rst:549
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_window.rst:555
+msgid "enum **Mode**: :ref:`🔗<enum_Window_Mode>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:561
+msgid ":ref:`Mode<enum_Window_Mode>` **MODE_WINDOWED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_window.rst:563
+msgid "Windowed mode, i.e. **Window** doesn't occupy the whole screen (unless set to the size of the screen)."
+msgstr ""
+
+#: ../../classes/class_window.rst:569
+msgid ":ref:`Mode<enum_Window_Mode>` **MODE_MINIMIZED** = ``1``"
+msgstr ""
+
+#: ../../classes/class_window.rst:571
+msgid "Minimized window mode, i.e. **Window** is not visible and available on window manager's window list. Normally happens when the minimize button is pressed."
+msgstr ""
+
+#: ../../classes/class_window.rst:577
+msgid ":ref:`Mode<enum_Window_Mode>` **MODE_MAXIMIZED** = ``2``"
+msgstr ""
+
+#: ../../classes/class_window.rst:579
+msgid "Maximized window mode, i.e. **Window** will occupy whole screen area except task bar and still display its borders. Normally happens when the maximize button is pressed."
+msgstr ""
+
+#: ../../classes/class_window.rst:585
+msgid ":ref:`Mode<enum_Window_Mode>` **MODE_FULLSCREEN** = ``3``"
+msgstr ""
+
+#: ../../classes/class_window.rst:587
+msgid "Full screen mode with full multi-window support."
+msgstr ""
+
+#: ../../classes/class_window.rst:589
+msgid "Full screen window covers the entire display area of a screen and has no decorations. The display's video mode is not changed."
+msgstr ""
+
+#: ../../classes/class_window.rst:591
+#: ../../classes/class_window.rst:609
+msgid "\\ **On Android:** This enables immersive mode."
+msgstr ""
+
+#: ../../classes/class_window.rst:593
+msgid "\\ **On macOS:** A new desktop is used to display the running project."
+msgstr ""
+
+#: ../../classes/class_window.rst:595
+#: ../../classes/class_window.rst:619
+msgid "\\ **Note:** Regardless of the platform, enabling full screen will change the window size to match the monitor's size. Therefore, make sure your project supports :doc:`multiple resolutions <../tutorials/rendering/multiple_resolutions>` when enabling full screen mode."
+msgstr ""
+
+#: ../../classes/class_window.rst:601
+msgid ":ref:`Mode<enum_Window_Mode>` **MODE_EXCLUSIVE_FULLSCREEN** = ``4``"
+msgstr ""
+
+#: ../../classes/class_window.rst:603
+msgid "A single window full screen mode. This mode has less overhead, but only one window can be open on a given screen at a time (opening a child window or application switching will trigger a full screen transition)."
+msgstr ""
+
+#: ../../classes/class_window.rst:605
+msgid "Full screen window covers the entire display area of a screen and has no border or decorations. The display's video mode is not changed."
+msgstr ""
+
+#: ../../classes/class_window.rst:607
+msgid "\\ **Note:** This mode might not work with screen recording software."
+msgstr ""
+
+#: ../../classes/class_window.rst:611
+msgid "\\ **On Windows:** Depending on video driver, full screen transition might cause screens to go black for a moment."
+msgstr ""
+
+#: ../../classes/class_window.rst:613
+msgid "\\ **On macOS:** A new desktop is used to display the running project. Exclusive full screen mode prevents Dock and Menu from showing up when the mouse pointer is hovering the edge of the screen."
+msgstr ""
+
+#: ../../classes/class_window.rst:615
+msgid "\\ **On Linux (X11):** Exclusive full screen mode bypasses compositor."
+msgstr ""
+
+#: ../../classes/class_window.rst:617
+msgid "\\ **On Linux (Wayland):** Equivalent to :ref:`MODE_FULLSCREEN<class_Window_constant_MODE_FULLSCREEN>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:629
+msgid "enum **Flags**: :ref:`🔗<enum_Window_Flags>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:635
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_RESIZE_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_window.rst:637
+msgid "The window can't be resized by dragging its resize grip. It's still possible to resize the window using :ref:`size<class_Window_property_size>`. This flag is ignored for full screen windows. Set with :ref:`unresizable<class_Window_property_unresizable>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:639
+#: ../../classes/class_window.rst:659
+#: ../../classes/class_window.rst:681
+msgid "\\ **Note:** This flag is implemented on Linux (X11), macOS, Windows, and embedded windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:645
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_BORDERLESS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_window.rst:647
+msgid "The window do not have native title bar and other decorations. This flag is ignored for full-screen windows. Set with :ref:`borderless<class_Window_property_borderless>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:649
+msgid "\\ **Note:** This flag is implemented on Linux (X11/Wayland), macOS, Windows, and embedded windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:655
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_ALWAYS_ON_TOP** = ``2``"
+msgstr ""
+
+#: ../../classes/class_window.rst:657
+msgid "The window is floating on top of all other windows. This flag is ignored for full-screen windows. Set with :ref:`always_on_top<class_Window_property_always_on_top>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:665
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_TRANSPARENT** = ``3``"
+msgstr ""
+
+#: ../../classes/class_window.rst:667
+msgid "The window background can be transparent. Set with :ref:`transparent<class_Window_property_transparent>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:669
+msgid "\\ **Note:** This flag has no effect if either :ref:`ProjectSettings.display/window/per_pixel_transparency/allowed<class_ProjectSettings_property_display/window/per_pixel_transparency/allowed>`, or the window's :ref:`Viewport.transparent_bg<class_Viewport_property_transparent_bg>` is set to ``false``."
+msgstr ""
+
+#: ../../classes/class_window.rst:671
+msgid "\\ **Note:** Transparency support is implemented on Linux (X11/Wayland), macOS, Windows, and embedded windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:677
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_NO_FOCUS** = ``4``"
+msgstr ""
+
+#: ../../classes/class_window.rst:679
+msgid "The window can't be focused. No-focus window will ignore all input, except mouse clicks. Set with :ref:`unfocusable<class_Window_property_unfocusable>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:687
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_POPUP** = ``5``"
+msgstr ""
+
+#: ../../classes/class_window.rst:689
+msgid "Window is part of menu or :ref:`OptionButton<class_OptionButton>` dropdown. This flag can't be changed when the window is visible. An active popup window will exclusively receive all input, without stealing focus from its parent. Popup windows are automatically closed when uses click outside it, or when an application is switched. Popup window must have transient parent set (see :ref:`transient<class_Window_property_transient>`)."
+msgstr ""
+
+#: ../../classes/class_window.rst:691
+msgid "\\ **Note:** This flag is implemented on Linux (X11/Wayland), macOS, Windows, and embedded :ref:`Popup<class_Popup>` windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:697
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_EXTEND_TO_TITLE** = ``6``"
+msgstr ""
+
+#: ../../classes/class_window.rst:699
+msgid "Window content is expanded to the full size of the window. Unlike borderless window, the frame is left intact and can be used to resize the window, title bar is transparent, but have minimize/maximize/close buttons. Set with :ref:`extend_to_title<class_Window_property_extend_to_title>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:701
+#: ../../classes/class_window.rst:713
+#: ../../classes/class_window.rst:725
+#: ../../classes/class_window.rst:737
+#: ../../classes/class_window.rst:751
+#: ../../classes/class_window.rst:763
+#: ../../classes/class_window.rst:775
+msgid "\\ **Note:** This flag has no effect in embedded windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:703
+msgid "\\ **Note:** This flag is implemented only on macOS."
+msgstr ""
+
+#: ../../classes/class_window.rst:709
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_MOUSE_PASSTHROUGH** = ``7``"
+msgstr ""
+
+#: ../../classes/class_window.rst:711
+msgid "All mouse events are passed to the underlying window of the same application."
+msgstr ""
+
+#: ../../classes/class_window.rst:715
+msgid "\\ **Note:** This flag is implemented on Linux (X11), macOS, Windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:721
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_SHARP_CORNERS** = ``8``"
+msgstr ""
+
+#: ../../classes/class_window.rst:723
+msgid "Window style is overridden, forcing sharp corners."
+msgstr ""
+
+#: ../../classes/class_window.rst:727
+msgid "\\ **Note:** This flag is implemented only on Windows (11)."
+msgstr ""
+
+#: ../../classes/class_window.rst:733
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_EXCLUDE_FROM_CAPTURE** = ``9``"
+msgstr ""
+
+#: ../../classes/class_window.rst:735
+msgid "Windows is excluded from screenshots taken by :ref:`DisplayServer.screen_get_image()<class_DisplayServer_method_screen_get_image>`, :ref:`DisplayServer.screen_get_image_rect()<class_DisplayServer_method_screen_get_image_rect>`, and :ref:`DisplayServer.screen_get_pixel()<class_DisplayServer_method_screen_get_pixel>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:739
+msgid "\\ **Note:** This flag is implemented on macOS and Windows (10, 20H1)."
+msgstr ""
+
+#: ../../classes/class_window.rst:741
+msgid "\\ **Note:** Setting this flag will prevent standard screenshot methods from capturing a window image, but does **NOT** guarantee that other apps won't be able to capture an image. It should not be used as a DRM or security measure."
+msgstr ""
+
+#: ../../classes/class_window.rst:747
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_POPUP_WM_HINT** = ``10``"
+msgstr ""
+
+#: ../../classes/class_window.rst:749
+msgid "Signals the window manager that this window is supposed to be an implementation-defined \"popup\" (usually a floating, borderless, untileable and immovable child window)."
+msgstr ""
+
+#: ../../classes/class_window.rst:753
+msgid "\\ **Note:** This flag is implemented on Linux (Wayland)."
+msgstr ""
+
+#: ../../classes/class_window.rst:759
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_MINIMIZE_DISABLED** = ``11``"
+msgstr ""
+
+#: ../../classes/class_window.rst:761
+msgid "Window minimize button is disabled."
+msgstr ""
+
+#: ../../classes/class_window.rst:765
+#: ../../classes/class_window.rst:777
+msgid "\\ **Note:** This flag is implemented on Linux (X11), macOS, and Windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:771
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_MAXIMIZE_DISABLED** = ``12``"
+msgstr ""
+
+#: ../../classes/class_window.rst:773
+msgid "Window maximize button is disabled."
+msgstr ""
+
+#: ../../classes/class_window.rst:783
+msgid ":ref:`Flags<enum_Window_Flags>` **FLAG_MAX** = ``13``"
+msgstr ""
+
+#: ../../classes/class_window.rst:785
+msgid "Max value of the :ref:`Flags<enum_Window_Flags>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:795
+msgid "enum **ContentScaleMode**: :ref:`🔗<enum_Window_ContentScaleMode>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:801
+msgid ":ref:`ContentScaleMode<enum_Window_ContentScaleMode>` **CONTENT_SCALE_MODE_DISABLED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_window.rst:803
+msgid "The content will not be scaled to match the **Window**'s size (:ref:`content_scale_size<class_Window_property_content_scale_size>` is ignored)."
+msgstr ""
+
+#: ../../classes/class_window.rst:809
+msgid ":ref:`ContentScaleMode<enum_Window_ContentScaleMode>` **CONTENT_SCALE_MODE_CANVAS_ITEMS** = ``1``"
+msgstr ""
+
+#: ../../classes/class_window.rst:811
+msgid "The content will be rendered at the target size. This is more performance-expensive than :ref:`CONTENT_SCALE_MODE_VIEWPORT<class_Window_constant_CONTENT_SCALE_MODE_VIEWPORT>`, but provides better results."
+msgstr ""
+
+#: ../../classes/class_window.rst:817
+msgid ":ref:`ContentScaleMode<enum_Window_ContentScaleMode>` **CONTENT_SCALE_MODE_VIEWPORT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_window.rst:819
+msgid "The content will be rendered at the base size and then scaled to the target size. More performant than :ref:`CONTENT_SCALE_MODE_CANVAS_ITEMS<class_Window_constant_CONTENT_SCALE_MODE_CANVAS_ITEMS>`, but results in pixelated image."
+msgstr ""
+
+#: ../../classes/class_window.rst:829
+msgid "enum **ContentScaleAspect**: :ref:`🔗<enum_Window_ContentScaleAspect>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:835
+msgid ":ref:`ContentScaleAspect<enum_Window_ContentScaleAspect>` **CONTENT_SCALE_ASPECT_IGNORE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_window.rst:837
+msgid "The aspect will be ignored. Scaling will simply stretch the content to fit the target size."
+msgstr ""
+
+#: ../../classes/class_window.rst:843
+msgid ":ref:`ContentScaleAspect<enum_Window_ContentScaleAspect>` **CONTENT_SCALE_ASPECT_KEEP** = ``1``"
+msgstr ""
+
+#: ../../classes/class_window.rst:845
+msgid "The content's aspect will be preserved. If the target size has different aspect from the base one, the image will be centered and black bars will appear on left and right sides."
+msgstr ""
+
+#: ../../classes/class_window.rst:851
+msgid ":ref:`ContentScaleAspect<enum_Window_ContentScaleAspect>` **CONTENT_SCALE_ASPECT_KEEP_WIDTH** = ``2``"
+msgstr ""
+
+#: ../../classes/class_window.rst:853
+msgid "The content can be expanded vertically. Scaling horizontally will result in keeping the width ratio and then black bars on left and right sides."
+msgstr ""
+
+#: ../../classes/class_window.rst:859
+msgid ":ref:`ContentScaleAspect<enum_Window_ContentScaleAspect>` **CONTENT_SCALE_ASPECT_KEEP_HEIGHT** = ``3``"
+msgstr ""
+
+#: ../../classes/class_window.rst:861
+msgid "The content can be expanded horizontally. Scaling vertically will result in keeping the height ratio and then black bars on top and bottom sides."
+msgstr ""
+
+#: ../../classes/class_window.rst:867
+msgid ":ref:`ContentScaleAspect<enum_Window_ContentScaleAspect>` **CONTENT_SCALE_ASPECT_EXPAND** = ``4``"
+msgstr ""
+
+#: ../../classes/class_window.rst:869
+msgid "The content's aspect will be preserved. If the target size has different aspect from the base one, the content will stay in the top-left corner and add an extra visible area in the stretched space."
+msgstr ""
+
+#: ../../classes/class_window.rst:879
+msgid "enum **ContentScaleStretch**: :ref:`🔗<enum_Window_ContentScaleStretch>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:885
+msgid ":ref:`ContentScaleStretch<enum_Window_ContentScaleStretch>` **CONTENT_SCALE_STRETCH_FRACTIONAL** = ``0``"
+msgstr ""
+
+#: ../../classes/class_window.rst:887
+msgid "The content will be stretched according to a fractional factor. This fills all the space available in the window, but allows \"pixel wobble\" to occur due to uneven pixel scaling."
+msgstr ""
+
+#: ../../classes/class_window.rst:893
+msgid ":ref:`ContentScaleStretch<enum_Window_ContentScaleStretch>` **CONTENT_SCALE_STRETCH_INTEGER** = ``1``"
+msgstr ""
+
+#: ../../classes/class_window.rst:895
+msgid "The content will be stretched only according to an integer factor, preserving sharp pixels. This may leave a black background visible on the window's edges depending on the window size."
+msgstr ""
+
+#: ../../classes/class_window.rst:905
+msgid "enum **LayoutDirection**: :ref:`🔗<enum_Window_LayoutDirection>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:911
+msgid ":ref:`LayoutDirection<enum_Window_LayoutDirection>` **LAYOUT_DIRECTION_INHERITED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_window.rst:913
+msgid "Automatic layout direction, determined from the parent window layout direction."
+msgstr ""
+
+#: ../../classes/class_window.rst:919
+msgid ":ref:`LayoutDirection<enum_Window_LayoutDirection>` **LAYOUT_DIRECTION_APPLICATION_LOCALE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_window.rst:921
+msgid "Automatic layout direction, determined from the current locale."
+msgstr ""
+
+#: ../../classes/class_window.rst:927
+msgid ":ref:`LayoutDirection<enum_Window_LayoutDirection>` **LAYOUT_DIRECTION_LTR** = ``2``"
+msgstr ""
+
+#: ../../classes/class_window.rst:929
+msgid "Left-to-right layout direction."
+msgstr ""
+
+#: ../../classes/class_window.rst:935
+msgid ":ref:`LayoutDirection<enum_Window_LayoutDirection>` **LAYOUT_DIRECTION_RTL** = ``3``"
+msgstr ""
+
+#: ../../classes/class_window.rst:937
+msgid "Right-to-left layout direction."
+msgstr ""
+
+#: ../../classes/class_window.rst:943
+msgid ":ref:`LayoutDirection<enum_Window_LayoutDirection>` **LAYOUT_DIRECTION_SYSTEM_LOCALE** = ``4``"
+msgstr ""
+
+#: ../../classes/class_window.rst:945
+msgid "Automatic layout direction, determined from the system locale."
+msgstr ""
+
+#: ../../classes/class_window.rst:951
+msgid ":ref:`LayoutDirection<enum_Window_LayoutDirection>` **LAYOUT_DIRECTION_MAX** = ``5``"
+msgstr ""
+
+#: ../../classes/class_window.rst:953
+msgid "Represents the size of the :ref:`LayoutDirection<enum_Window_LayoutDirection>` enum."
+msgstr ""
+
+#: ../../classes/class_window.rst:959
+msgid ":ref:`LayoutDirection<enum_Window_LayoutDirection>` **LAYOUT_DIRECTION_LOCALE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_window.rst:961
+msgid "**Deprecated:** Use :ref:`LAYOUT_DIRECTION_APPLICATION_LOCALE<class_Window_constant_LAYOUT_DIRECTION_APPLICATION_LOCALE>` instead."
+msgstr ""
+
+#: ../../classes/class_window.rst:973
+msgid "enum **WindowInitialPosition**: :ref:`🔗<enum_Window_WindowInitialPosition>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:979
+msgid ":ref:`WindowInitialPosition<enum_Window_WindowInitialPosition>` **WINDOW_INITIAL_POSITION_ABSOLUTE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_window.rst:981
+msgid "Initial window position is determined by :ref:`position<class_Window_property_position>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:987
+msgid ":ref:`WindowInitialPosition<enum_Window_WindowInitialPosition>` **WINDOW_INITIAL_POSITION_CENTER_PRIMARY_SCREEN** = ``1``"
+msgstr ""
+
+#: ../../classes/class_window.rst:989
+msgid "Initial window position is the center of the primary screen."
+msgstr ""
+
+#: ../../classes/class_window.rst:995
+msgid ":ref:`WindowInitialPosition<enum_Window_WindowInitialPosition>` **WINDOW_INITIAL_POSITION_CENTER_MAIN_WINDOW_SCREEN** = ``2``"
+msgstr ""
+
+#: ../../classes/class_window.rst:997
+msgid "Initial window position is the center of the main window screen."
+msgstr ""
+
+#: ../../classes/class_window.rst:1003
+msgid ":ref:`WindowInitialPosition<enum_Window_WindowInitialPosition>` **WINDOW_INITIAL_POSITION_CENTER_OTHER_SCREEN** = ``3``"
+msgstr ""
+
+#: ../../classes/class_window.rst:1005
+msgid "Initial window position is the center of :ref:`current_screen<class_Window_property_current_screen>` screen."
+msgstr ""
+
+#: ../../classes/class_window.rst:1011
+msgid ":ref:`WindowInitialPosition<enum_Window_WindowInitialPosition>` **WINDOW_INITIAL_POSITION_CENTER_SCREEN_WITH_MOUSE_FOCUS** = ``4``"
+msgstr ""
+
+#: ../../classes/class_window.rst:1013
+msgid "Initial window position is the center of the screen containing the mouse pointer."
+msgstr ""
+
+#: ../../classes/class_window.rst:1019
+msgid ":ref:`WindowInitialPosition<enum_Window_WindowInitialPosition>` **WINDOW_INITIAL_POSITION_CENTER_SCREEN_WITH_KEYBOARD_FOCUS** = ``5``"
+msgstr ""
+
+#: ../../classes/class_window.rst:1021
+msgid "Initial window position is the center of the screen containing the window with the keyboard focus."
+msgstr ""
+
+#: ../../classes/class_window.rst:1030
+msgid "Constants"
+msgstr ""
+
+#: ../../classes/class_window.rst:1036
+msgid "**NOTIFICATION_VISIBILITY_CHANGED** = ``30`` :ref:`🔗<class_Window_constant_NOTIFICATION_VISIBILITY_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1038
+msgid "Emitted when **Window**'s visibility changes, right before :ref:`visibility_changed<class_Window_signal_visibility_changed>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1044
+msgid "**NOTIFICATION_THEME_CHANGED** = ``32`` :ref:`🔗<class_Window_constant_NOTIFICATION_THEME_CHANGED>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1046
+msgid "Sent when the node needs to refresh its theme items. This happens in one of the following cases:"
+msgstr ""
+
+#: ../../classes/class_window.rst:1048
+msgid "The :ref:`theme<class_Window_property_theme>` property is changed on this node or any of its ancestors."
+msgstr ""
+
+#: ../../classes/class_window.rst:1050
+msgid "The :ref:`theme_type_variation<class_Window_property_theme_type_variation>` property is changed on this node."
+msgstr ""
+
+#: ../../classes/class_window.rst:1052
+msgid "The node enters the scene tree."
+msgstr ""
+
+#: ../../classes/class_window.rst:1054
+msgid "\\ **Note:** As an optimization, this notification won't be sent from changes that occur while this node is outside of the scene tree. Instead, all of the theme item updates can be applied at once when the node enters the scene tree."
+msgstr ""
+
+#: ../../classes/class_window.rst:1063
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_window.rst:1069
+msgid ":ref:`String<class_String>` **accessibility_description** = ``\"\"`` :ref:`🔗<class_Window_property_accessibility_description>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1073
+msgid "|void| **set_accessibility_description**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1074
+msgid ":ref:`String<class_String>` **get_accessibility_description**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1076
+msgid "The human-readable node description that is reported to assistive apps."
+msgstr ""
+
+#: ../../classes/class_window.rst:1086
+msgid ":ref:`String<class_String>` **accessibility_name** = ``\"\"`` :ref:`🔗<class_Window_property_accessibility_name>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1090
+msgid "|void| **set_accessibility_name**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1091
+msgid ":ref:`String<class_String>` **get_accessibility_name**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1093
+msgid "The human-readable node name that is reported to assistive apps."
+msgstr ""
+
+#: ../../classes/class_window.rst:1103
+msgid ":ref:`bool<class_bool>` **always_on_top** = ``false`` :ref:`🔗<class_Window_property_always_on_top>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1107
+#: ../../classes/class_window.rst:1143
+#: ../../classes/class_window.rst:1266
+#: ../../classes/class_window.rst:1306
+#: ../../classes/class_window.rst:1414
+#: ../../classes/class_window.rst:1454
+#: ../../classes/class_window.rst:1496
+#: ../../classes/class_window.rst:1588
+#: ../../classes/class_window.rst:1605
+#: ../../classes/class_window.rst:1643
+#: ../../classes/class_window.rst:1770
+#: ../../classes/class_window.rst:1791
+#: ../../classes/class_window.rst:1808
+msgid "|void| **set_flag**\\ (\\ flag\\: :ref:`Flags<enum_Window_Flags>`, enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1108
+#: ../../classes/class_window.rst:1144
+#: ../../classes/class_window.rst:1267
+#: ../../classes/class_window.rst:1307
+#: ../../classes/class_window.rst:1415
+#: ../../classes/class_window.rst:1455
+#: ../../classes/class_window.rst:1497
+#: ../../classes/class_window.rst:1589
+#: ../../classes/class_window.rst:1606
+#: ../../classes/class_window.rst:1644
+#: ../../classes/class_window.rst:1771
+#: ../../classes/class_window.rst:1792
+#: ../../classes/class_window.rst:1809
+msgid ":ref:`bool<class_bool>` **get_flag**\\ (\\ flag\\: :ref:`Flags<enum_Window_Flags>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_window.rst:1110
+msgid "If ``true``, the window will be on top of all other windows. Does not work if :ref:`transient<class_Window_property_transient>` is enabled."
+msgstr ""
+
+#: ../../classes/class_window.rst:1120
+msgid ":ref:`bool<class_bool>` **auto_translate** :ref:`🔗<class_Window_property_auto_translate>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1124
+msgid "|void| **set_auto_translate**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1125
+msgid ":ref:`bool<class_bool>` **is_auto_translating**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1127
+msgid "**Deprecated:** Use :ref:`Node.auto_translate_mode<class_Node_property_auto_translate_mode>` and :ref:`Node.can_auto_translate()<class_Node_method_can_auto_translate>` instead."
+msgstr ""
+
+#: ../../classes/class_window.rst:1129
+msgid "Toggles if any text should automatically change to its translated version depending on the current locale."
+msgstr ""
+
+#: ../../classes/class_window.rst:1139
+msgid ":ref:`bool<class_bool>` **borderless** = ``false`` :ref:`🔗<class_Window_property_borderless>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1146
+msgid "If ``true``, the window will have no borders."
+msgstr ""
+
+#: ../../classes/class_window.rst:1156
+msgid ":ref:`ContentScaleAspect<enum_Window_ContentScaleAspect>` **content_scale_aspect** = ``0`` :ref:`🔗<class_Window_property_content_scale_aspect>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1160
+msgid "|void| **set_content_scale_aspect**\\ (\\ value\\: :ref:`ContentScaleAspect<enum_Window_ContentScaleAspect>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1161
+msgid ":ref:`ContentScaleAspect<enum_Window_ContentScaleAspect>` **get_content_scale_aspect**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1163
+msgid "Specifies how the content's aspect behaves when the **Window** is resized. The base aspect is determined by :ref:`content_scale_size<class_Window_property_content_scale_size>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1173
+msgid ":ref:`float<class_float>` **content_scale_factor** = ``1.0`` :ref:`🔗<class_Window_property_content_scale_factor>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1177
+msgid "|void| **set_content_scale_factor**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1178
+msgid ":ref:`float<class_float>` **get_content_scale_factor**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1180
+msgid "Specifies the base scale of **Window**'s content when its :ref:`size<class_Window_property_size>` is equal to :ref:`content_scale_size<class_Window_property_content_scale_size>`. See also :ref:`Viewport.get_stretch_transform()<class_Viewport_method_get_stretch_transform>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1190
+msgid ":ref:`ContentScaleMode<enum_Window_ContentScaleMode>` **content_scale_mode** = ``0`` :ref:`🔗<class_Window_property_content_scale_mode>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1194
+msgid "|void| **set_content_scale_mode**\\ (\\ value\\: :ref:`ContentScaleMode<enum_Window_ContentScaleMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1195
+msgid ":ref:`ContentScaleMode<enum_Window_ContentScaleMode>` **get_content_scale_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1197
+msgid "Specifies how the content is scaled when the **Window** is resized."
+msgstr ""
+
+#: ../../classes/class_window.rst:1207
+msgid ":ref:`Vector2i<class_Vector2i>` **content_scale_size** = ``Vector2i(0, 0)`` :ref:`🔗<class_Window_property_content_scale_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1211
+msgid "|void| **set_content_scale_size**\\ (\\ value\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1212
+msgid ":ref:`Vector2i<class_Vector2i>` **get_content_scale_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1214
+msgid "The content's base size in \"virtual\" pixels. Not to be confused with :ref:`size<class_Window_property_size>`, which sets the actual window's physical size in pixels. If set to a value greater than ``0`` and :ref:`content_scale_mode<class_Window_property_content_scale_mode>` is set to a value other than :ref:`CONTENT_SCALE_MODE_DISABLED<class_Window_constant_CONTENT_SCALE_MODE_DISABLED>`, the **Window**'s content will be scaled when the window is resized to a different size. Higher values will make the content appear *smaller*, as it will be able to fit more of the project in view. On the root **Window**, this is set to match :ref:`ProjectSettings.display/window/size/viewport_width<class_ProjectSettings_property_display/window/size/viewport_width>` and :ref:`ProjectSettings.display/window/size/viewport_height<class_ProjectSettings_property_display/window/size/viewport_height>` by default."
+msgstr ""
+
+#: ../../classes/class_window.rst:1216
+msgid "For example, when using :ref:`CONTENT_SCALE_MODE_CANVAS_ITEMS<class_Window_constant_CONTENT_SCALE_MODE_CANVAS_ITEMS>` and :ref:`content_scale_size<class_Window_property_content_scale_size>` set to ``Vector2i(1280, 720)``, using a window size of ``2560×1440`` will make 2D elements appear at double their original size, as the content is scaled by a factor of ``2.0`` (``2560.0 / 1280.0 = 2.0``, ``1440.0 / 720.0 = 2.0``)."
+msgstr ""
+
+#: ../../classes/class_window.rst:1218
+msgid "See `the Base size section of the Multiple resolutions documentation <../tutorials/rendering/multiple_resolutions.html#base-size>`__ for details."
+msgstr ""
+
+#: ../../classes/class_window.rst:1228
+msgid ":ref:`ContentScaleStretch<enum_Window_ContentScaleStretch>` **content_scale_stretch** = ``0`` :ref:`🔗<class_Window_property_content_scale_stretch>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1232
+msgid "|void| **set_content_scale_stretch**\\ (\\ value\\: :ref:`ContentScaleStretch<enum_Window_ContentScaleStretch>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1233
+msgid ":ref:`ContentScaleStretch<enum_Window_ContentScaleStretch>` **get_content_scale_stretch**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1235
+msgid "The policy to use to determine the final scale factor for 2D elements. This affects how :ref:`content_scale_factor<class_Window_property_content_scale_factor>` is applied, in addition to the automatic scale factor determined by :ref:`content_scale_size<class_Window_property_content_scale_size>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1245
+msgid ":ref:`int<class_int>` **current_screen** :ref:`🔗<class_Window_property_current_screen>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1249
+msgid "|void| **set_current_screen**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1250
+msgid ":ref:`int<class_int>` **get_current_screen**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1252
+msgid "The screen the window is currently on."
+msgstr ""
+
+#: ../../classes/class_window.rst:1262
+msgid ":ref:`bool<class_bool>` **exclude_from_capture** = ``false`` :ref:`🔗<class_Window_property_exclude_from_capture>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1269
+msgid "If ``true``, the **Window** is excluded from screenshots taken by :ref:`DisplayServer.screen_get_image()<class_DisplayServer_method_screen_get_image>`, :ref:`DisplayServer.screen_get_image_rect()<class_DisplayServer_method_screen_get_image_rect>`, and :ref:`DisplayServer.screen_get_pixel()<class_DisplayServer_method_screen_get_pixel>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1271
+msgid "\\ **Note:** This property is implemented on macOS and Windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:1273
+msgid "\\ **Note:** Enabling this setting will prevent standard screenshot methods from capturing a window image, but does **NOT** guarantee that other apps won't be able to capture an image. It should not be used as a DRM or security measure."
+msgstr ""
+
+#: ../../classes/class_window.rst:1283
+msgid ":ref:`bool<class_bool>` **exclusive** = ``false`` :ref:`🔗<class_Window_property_exclusive>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1287
+msgid "|void| **set_exclusive**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1288
+msgid ":ref:`bool<class_bool>` **is_exclusive**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1290
+msgid "If ``true``, the **Window** will be in exclusive mode. Exclusive windows are always on top of their parent and will block all input going to the parent **Window**."
+msgstr ""
+
+#: ../../classes/class_window.rst:1292
+msgid "Needs :ref:`transient<class_Window_property_transient>` enabled to work."
+msgstr ""
+
+#: ../../classes/class_window.rst:1302
+msgid ":ref:`bool<class_bool>` **extend_to_title** = ``false`` :ref:`🔗<class_Window_property_extend_to_title>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1309
+msgid "If ``true``, the **Window** contents is expanded to the full size of the window, window title bar is transparent."
+msgstr ""
+
+#: ../../classes/class_window.rst:1311
+msgid "\\ **Note:** This property is implemented only on macOS."
+msgstr ""
+
+#: ../../classes/class_window.rst:1313
+#: ../../classes/class_window.rst:1503
+#: ../../classes/class_window.rst:1650
+msgid "\\ **Note:** This property only works with native windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:1323
+msgid ":ref:`bool<class_bool>` **force_native** = ``false`` :ref:`🔗<class_Window_property_force_native>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1327
+msgid "|void| **set_force_native**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1328
+msgid ":ref:`bool<class_bool>` **get_force_native**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1330
+msgid "If ``true``, native window will be used regardless of parent viewport and project settings."
+msgstr ""
+
+#: ../../classes/class_window.rst:1340
+msgid ":ref:`bool<class_bool>` **hdr_output_requested** = ``false`` :ref:`🔗<class_Window_property_hdr_output_requested>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1344
+msgid "|void| **set_hdr_output_requested**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1345
+msgid ":ref:`bool<class_bool>` **is_hdr_output_requested**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1347
+msgid "If ``true``, requests HDR output for the **Window**, falling back to SDR if not supported, and automatically switching between HDR and SDR as the window moves between screens, screen capabilities change, or system settings are modified. This will internally force :ref:`Viewport.use_hdr_2d<class_Viewport_property_use_hdr_2d>` to be enabled on the main :ref:`Viewport<class_Viewport>`. All other :ref:`SubViewport<class_SubViewport>` of this **Window** must have their :ref:`Viewport.use_hdr_2d<class_Viewport_property_use_hdr_2d>` property enabled to produce HDR output."
+msgstr ""
+
+#: ../../classes/class_window.rst:1357
+msgid ":ref:`WindowInitialPosition<enum_Window_WindowInitialPosition>` **initial_position** = ``0`` :ref:`🔗<class_Window_property_initial_position>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1361
+msgid "|void| **set_initial_position**\\ (\\ value\\: :ref:`WindowInitialPosition<enum_Window_WindowInitialPosition>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1362
+msgid ":ref:`WindowInitialPosition<enum_Window_WindowInitialPosition>` **get_initial_position**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1364
+msgid "Specifies the initial type of position for the **Window**."
+msgstr ""
+
+#: ../../classes/class_window.rst:1374
+msgid ":ref:`bool<class_bool>` **keep_title_visible** = ``false`` :ref:`🔗<class_Window_property_keep_title_visible>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1378
+msgid "|void| **set_keep_title_visible**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1379
+msgid ":ref:`bool<class_bool>` **get_keep_title_visible**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1381
+msgid "If ``true``, the **Window** width is expanded to keep the title bar text fully visible."
+msgstr ""
+
+#: ../../classes/class_window.rst:1391
+msgid ":ref:`Vector2i<class_Vector2i>` **max_size** = ``Vector2i(0, 0)`` :ref:`🔗<class_Window_property_max_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1395
+msgid "|void| **set_max_size**\\ (\\ value\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1396
+msgid ":ref:`Vector2i<class_Vector2i>` **get_max_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1398
+msgid "If non-zero, the **Window** can't be resized to be bigger than this size."
+msgstr ""
+
+#: ../../classes/class_window.rst:1400
+msgid "\\ **Note:** This property will be ignored if the value is lower than :ref:`min_size<class_Window_property_min_size>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1410
+msgid ":ref:`bool<class_bool>` **maximize_disabled** = ``false`` :ref:`🔗<class_Window_property_maximize_disabled>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1417
+msgid "If ``true``, the **Window**'s maximize button is disabled."
+msgstr ""
+
+#: ../../classes/class_window.rst:1419
+#: ../../classes/class_window.rst:1459
+msgid "\\ **Note:** If both minimize and maximize buttons are disabled, buttons are fully hidden, and only close button is visible."
+msgstr ""
+
+#: ../../classes/class_window.rst:1421
+#: ../../classes/class_window.rst:1461
+msgid "\\ **Note:** This property is implemented only on macOS and Windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:1431
+msgid ":ref:`Vector2i<class_Vector2i>` **min_size** = ``Vector2i(0, 0)`` :ref:`🔗<class_Window_property_min_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1435
+msgid "|void| **set_min_size**\\ (\\ value\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1436
+msgid ":ref:`Vector2i<class_Vector2i>` **get_min_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1438
+msgid "If non-zero, the **Window** can't be resized to be smaller than this size."
+msgstr ""
+
+#: ../../classes/class_window.rst:1440
+msgid "\\ **Note:** This property will be ignored in favor of :ref:`get_contents_minimum_size()<class_Window_method_get_contents_minimum_size>` if :ref:`wrap_controls<class_Window_property_wrap_controls>` is enabled and if its size is bigger."
+msgstr ""
+
+#: ../../classes/class_window.rst:1450
+msgid ":ref:`bool<class_bool>` **minimize_disabled** = ``false`` :ref:`🔗<class_Window_property_minimize_disabled>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1457
+msgid "If ``true``, the **Window**'s minimize button is disabled."
+msgstr ""
+
+#: ../../classes/class_window.rst:1471
+msgid ":ref:`Mode<enum_Window_Mode>` **mode** = ``0`` :ref:`🔗<class_Window_property_mode>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1475
+msgid "|void| **set_mode**\\ (\\ value\\: :ref:`Mode<enum_Window_Mode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1476
+msgid ":ref:`Mode<enum_Window_Mode>` **get_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1478
+msgid "Set's the window's current mode."
+msgstr ""
+
+#: ../../classes/class_window.rst:1480
+msgid "\\ **Note:** Fullscreen mode is not exclusive full screen on Windows and Linux."
+msgstr ""
+
+#: ../../classes/class_window.rst:1482
+msgid "\\ **Note:** This method only works with native windows, i.e. the main window and **Window**-derived nodes when :ref:`Viewport.gui_embed_subwindows<class_Viewport_property_gui_embed_subwindows>` is disabled in the main viewport."
+msgstr ""
+
+#: ../../classes/class_window.rst:1492
+msgid ":ref:`bool<class_bool>` **mouse_passthrough** = ``false`` :ref:`🔗<class_Window_property_mouse_passthrough>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1499
+msgid "If ``true``, all mouse events will be passed to the underlying window of the same application. See also :ref:`mouse_passthrough_polygon<class_Window_property_mouse_passthrough_polygon>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1501
+#: ../../classes/class_window.rst:1555
+msgid "\\ **Note:** This property is implemented on Linux (X11), macOS and Windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:1513
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>` **mouse_passthrough_polygon** = ``PackedVector2Array()`` :ref:`🔗<class_Window_property_mouse_passthrough_polygon>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1517
+msgid "|void| **set_mouse_passthrough_polygon**\\ (\\ value\\: :ref:`PackedVector2Array<class_PackedVector2Array>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1518
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>` **get_mouse_passthrough_polygon**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1520
+msgid "Sets a polygonal region of the window which accepts mouse events. Mouse events outside the region will be passed through."
+msgstr ""
+
+#: ../../classes/class_window.rst:1522
+msgid "Passing an empty array will disable passthrough support (all mouse events will be intercepted by the window, which is the default behavior)."
+msgstr ""
+
+#: ../../classes/class_window.rst:1551
+msgid "\\ **Note:** This property is ignored if :ref:`mouse_passthrough<class_Window_property_mouse_passthrough>` is set to ``true``."
+msgstr ""
+
+#: ../../classes/class_window.rst:1553
+msgid "\\ **Note:** On Windows, the portion of a window that lies outside the region is not drawn, while on Linux (X11) and macOS it is."
+msgstr ""
+
+#: ../../classes/class_window.rst:1557
+msgid "**Note:** The returned array is *copied* and any changes to it will not update the original property value. See :ref:`PackedVector2Array<class_PackedVector2Array>` for more details."
+msgstr ""
+
+#: ../../classes/class_window.rst:1567
+msgid ":ref:`Rect2i<class_Rect2i>` **nonclient_area** = ``Rect2i(0, 0, 0, 0)`` :ref:`🔗<class_Window_property_nonclient_area>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1571
+msgid "|void| **set_nonclient_area**\\ (\\ value\\: :ref:`Rect2i<class_Rect2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1572
+msgid ":ref:`Rect2i<class_Rect2i>` **get_nonclient_area**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1574
+msgid "If set, defines the window's custom decoration area which will receive mouse input, even if normal input to the window is blocked (such as when it has an exclusive child opened). See also :ref:`nonclient_window_input<class_Window_signal_nonclient_window_input>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1584
+msgid ":ref:`bool<class_bool>` **popup_window** = ``false`` :ref:`🔗<class_Window_property_popup_window>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1591
+msgid "If ``true``, the **Window** will be considered a popup. Popups are sub-windows that don't show as separate windows in system's window manager's window list and will send close request when anything is clicked outside of them (unless :ref:`exclusive<class_Window_property_exclusive>` is enabled)."
+msgstr ""
+
+#: ../../classes/class_window.rst:1601
+msgid ":ref:`bool<class_bool>` **popup_wm_hint** = ``false`` :ref:`🔗<class_Window_property_popup_wm_hint>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1608
+msgid "If ``true``, the **Window** will signal to the window manager that it is supposed to be an implementation-defined \"popup\" (usually a floating, borderless, untileable and immovable child window)."
+msgstr ""
+
+#: ../../classes/class_window.rst:1618
+msgid ":ref:`Vector2i<class_Vector2i>` **position** = ``Vector2i(0, 0)`` :ref:`🔗<class_Window_property_position>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1622
+msgid "|void| **set_position**\\ (\\ value\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1623
+msgid ":ref:`Vector2i<class_Vector2i>` **get_position**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1625
+msgid "The window's position in pixels."
+msgstr ""
+
+#: ../../classes/class_window.rst:1627
+msgid "If :ref:`ProjectSettings.display/window/subwindows/embed_subwindows<class_ProjectSettings_property_display/window/subwindows/embed_subwindows>` is ``false``, the position is in absolute screen coordinates. This typically applies to editor plugins. If the setting is ``true``, the window's position is in the coordinates of its parent :ref:`Viewport<class_Viewport>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1629
+msgid "\\ **Note:** This property only works if :ref:`initial_position<class_Window_property_initial_position>` is set to :ref:`WINDOW_INITIAL_POSITION_ABSOLUTE<class_Window_constant_WINDOW_INITIAL_POSITION_ABSOLUTE>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1639
+msgid ":ref:`bool<class_bool>` **sharp_corners** = ``false`` :ref:`🔗<class_Window_property_sharp_corners>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1646
+msgid "If ``true``, the **Window** will override the OS window style to display sharp corners."
+msgstr ""
+
+#: ../../classes/class_window.rst:1648
+msgid "\\ **Note:** This property is implemented only on Windows (11)."
+msgstr ""
+
+#: ../../classes/class_window.rst:1660
+msgid ":ref:`Vector2i<class_Vector2i>` **size** = ``Vector2i(100, 100)`` :ref:`🔗<class_Window_property_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1664
+msgid "|void| **set_size**\\ (\\ value\\: :ref:`Vector2i<class_Vector2i>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1665
+msgid ":ref:`Vector2i<class_Vector2i>` **get_size**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1667
+msgid "The window's size in pixels. See also :ref:`content_scale_size<class_Window_property_content_scale_size>`, which doesn't set the window's physical size but affects how scaling works relative to the current :ref:`content_scale_mode<class_Window_property_content_scale_mode>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1677
+msgid ":ref:`Theme<class_Theme>` **theme** :ref:`🔗<class_Window_property_theme>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1681
+msgid "|void| **set_theme**\\ (\\ value\\: :ref:`Theme<class_Theme>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1682
+msgid ":ref:`Theme<class_Theme>` **get_theme**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1684
+msgid "The :ref:`Theme<class_Theme>` resource this node and all its :ref:`Control<class_Control>` and **Window** children use. If a child node has its own :ref:`Theme<class_Theme>` resource set, theme items are merged with child's definitions having higher priority."
+msgstr ""
+
+#: ../../classes/class_window.rst:1686
+msgid "\\ **Note:** **Window** styles will have no effect unless the window is embedded."
+msgstr ""
+
+#: ../../classes/class_window.rst:1696
+msgid ":ref:`StringName<class_StringName>` **theme_type_variation** = ``&\"\"`` :ref:`🔗<class_Window_property_theme_type_variation>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1700
+msgid "|void| **set_theme_type_variation**\\ (\\ value\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1701
+msgid ":ref:`StringName<class_StringName>` **get_theme_type_variation**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1703
+msgid "The name of a theme type variation used by this **Window** to look up its own theme items. See :ref:`Control.theme_type_variation<class_Control_property_theme_type_variation>` for more details."
+msgstr ""
+
+#: ../../classes/class_window.rst:1713
+msgid ":ref:`String<class_String>` **title** = ``\"\"`` :ref:`🔗<class_Window_property_title>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1717
+msgid "|void| **set_title**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1718
+msgid ":ref:`String<class_String>` **get_title**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1720
+msgid "The window's title. If the **Window** is native, title styles set in :ref:`Theme<class_Theme>` will have no effect."
+msgstr ""
+
+#: ../../classes/class_window.rst:1730
+msgid ":ref:`bool<class_bool>` **transient** = ``false`` :ref:`🔗<class_Window_property_transient>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1734
+msgid "|void| **set_transient**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1735
+msgid ":ref:`bool<class_bool>` **is_transient**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1737
+msgid "If ``true``, the **Window** is transient, i.e. it's considered a child of another **Window**. The transient window will be destroyed with its transient parent and will return focus to their parent when closed. The transient window is displayed on top of a non-exclusive full-screen parent window. Transient windows can't enter full-screen mode."
+msgstr ""
+
+#: ../../classes/class_window.rst:1739
+msgid "Note that behavior might be different depending on the platform."
+msgstr ""
+
+#: ../../classes/class_window.rst:1749
+msgid ":ref:`bool<class_bool>` **transient_to_focused** = ``false`` :ref:`🔗<class_Window_property_transient_to_focused>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1753
+msgid "|void| **set_transient_to_focused**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1754
+msgid ":ref:`bool<class_bool>` **is_transient_to_focused**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1756
+msgid "If ``true``, and the **Window** is :ref:`transient<class_Window_property_transient>`, this window will (at the time of becoming visible) become transient to the currently focused window instead of the immediate parent window in the hierarchy. Note that the transient parent is assigned at the time this window becomes visible, so changing it afterwards has no effect until re-shown."
+msgstr ""
+
+#: ../../classes/class_window.rst:1766
+msgid ":ref:`bool<class_bool>` **transparent** = ``false`` :ref:`🔗<class_Window_property_transparent>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1773
+msgid "If ``true``, the **Window**'s background can be transparent. This is best used with embedded windows."
+msgstr ""
+
+#: ../../classes/class_window.rst:1775
+msgid "\\ **Note:** Transparency support is implemented on Linux, macOS and Windows, but availability might vary depending on GPU driver, display manager, and compositor capabilities."
+msgstr ""
+
+#: ../../classes/class_window.rst:1777
+msgid "\\ **Note:** This property has no effect if :ref:`ProjectSettings.display/window/per_pixel_transparency/allowed<class_ProjectSettings_property_display/window/per_pixel_transparency/allowed>` is set to ``false``."
+msgstr ""
+
+#: ../../classes/class_window.rst:1787
+msgid ":ref:`bool<class_bool>` **unfocusable** = ``false`` :ref:`🔗<class_Window_property_unfocusable>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1794
+msgid "If ``true``, the **Window** can't be focused nor interacted with. It can still be visible."
+msgstr ""
+
+#: ../../classes/class_window.rst:1804
+msgid ":ref:`bool<class_bool>` **unresizable** = ``false`` :ref:`🔗<class_Window_property_unresizable>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1811
+msgid "If ``true``, the window can't be resized."
+msgstr ""
+
+#: ../../classes/class_window.rst:1821
+msgid ":ref:`bool<class_bool>` **visible** = ``true`` :ref:`🔗<class_Window_property_visible>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1825
+msgid "|void| **set_visible**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1826
+msgid ":ref:`bool<class_bool>` **is_visible**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1828
+msgid "If ``true``, the window is visible."
+msgstr ""
+
+#: ../../classes/class_window.rst:1838
+msgid ":ref:`bool<class_bool>` **wrap_controls** = ``false`` :ref:`🔗<class_Window_property_wrap_controls>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1842
+msgid "|void| **set_wrap_controls**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1843
+msgid ":ref:`bool<class_bool>` **is_wrapping_controls**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_window.rst:1845
+msgid "If ``true``, the window's size will automatically update when a child node is added or removed, ignoring :ref:`min_size<class_Window_property_min_size>` if the new size is bigger."
+msgstr ""
+
+#: ../../classes/class_window.rst:1847
+msgid "If ``false``, you need to call :ref:`child_controls_changed()<class_Window_method_child_controls_changed>` manually."
+msgstr ""
+
+#: ../../classes/class_window.rst:1856
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_window.rst:1862
+msgid ":ref:`Vector2<class_Vector2>` **_get_contents_minimum_size**\\ (\\ ) |virtual| |const| :ref:`🔗<class_Window_private_method__get_contents_minimum_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1864
+msgid "Virtual method to be implemented by the user. Overrides the value returned by :ref:`get_contents_minimum_size()<class_Window_method_get_contents_minimum_size>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1874
+msgid "|void| **add_theme_color_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`, color\\: :ref:`Color<class_Color>`\\ ) :ref:`🔗<class_Window_method_add_theme_color_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1876
+msgid "Creates a local override for a theme :ref:`Color<class_Color>` with the specified ``name``. Local overrides always take precedence when fetching theme items for the control. An override can be removed with :ref:`remove_theme_color_override()<class_Window_method_remove_theme_color_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1878
+msgid "See also :ref:`get_theme_color()<class_Window_method_get_theme_color>` and :ref:`Control.add_theme_color_override()<class_Control_method_add_theme_color_override>` for more details."
+msgstr ""
+
+#: ../../classes/class_window.rst:1888
+msgid "|void| **add_theme_constant_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`, constant\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Window_method_add_theme_constant_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1890
+msgid "Creates a local override for a theme constant with the specified ``name``. Local overrides always take precedence when fetching theme items for the control. An override can be removed with :ref:`remove_theme_constant_override()<class_Window_method_remove_theme_constant_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1892
+msgid "See also :ref:`get_theme_constant()<class_Window_method_get_theme_constant>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1902
+msgid "|void| **add_theme_font_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`, font\\: :ref:`Font<class_Font>`\\ ) :ref:`🔗<class_Window_method_add_theme_font_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1904
+msgid "Creates a local override for a theme :ref:`Font<class_Font>` with the specified ``name``. Local overrides always take precedence when fetching theme items for the control. An override can be removed with :ref:`remove_theme_font_override()<class_Window_method_remove_theme_font_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1906
+msgid "See also :ref:`get_theme_font()<class_Window_method_get_theme_font>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1916
+msgid "|void| **add_theme_font_size_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`, font_size\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Window_method_add_theme_font_size_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1918
+msgid "Creates a local override for a theme font size with the specified ``name``. Local overrides always take precedence when fetching theme items for the control. An override can be removed with :ref:`remove_theme_font_size_override()<class_Window_method_remove_theme_font_size_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1920
+msgid "See also :ref:`get_theme_font_size()<class_Window_method_get_theme_font_size>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1930
+msgid "|void| **add_theme_icon_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`, texture\\: :ref:`Texture2D<class_Texture2D>`\\ ) :ref:`🔗<class_Window_method_add_theme_icon_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1932
+msgid "Creates a local override for a theme icon with the specified ``name``. Local overrides always take precedence when fetching theme items for the control. An override can be removed with :ref:`remove_theme_icon_override()<class_Window_method_remove_theme_icon_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1934
+msgid "See also :ref:`get_theme_icon()<class_Window_method_get_theme_icon>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1944
+msgid "|void| **add_theme_stylebox_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`, stylebox\\: :ref:`StyleBox<class_StyleBox>`\\ ) :ref:`🔗<class_Window_method_add_theme_stylebox_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1946
+msgid "Creates a local override for a theme :ref:`StyleBox<class_StyleBox>` with the specified ``name``. Local overrides always take precedence when fetching theme items for the control. An override can be removed with :ref:`remove_theme_stylebox_override()<class_Window_method_remove_theme_stylebox_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:1948
+msgid "See also :ref:`get_theme_stylebox()<class_Window_method_get_theme_stylebox>` and :ref:`Control.add_theme_stylebox_override()<class_Control_method_add_theme_stylebox_override>` for more details."
+msgstr ""
+
+#: ../../classes/class_window.rst:1958
+msgid "|void| **begin_bulk_theme_override**\\ (\\ ) :ref:`🔗<class_Window_method_begin_bulk_theme_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1960
+msgid "Prevents ``*_theme_*_override`` methods from emitting :ref:`NOTIFICATION_THEME_CHANGED<class_Window_constant_NOTIFICATION_THEME_CHANGED>` until :ref:`end_bulk_theme_override()<class_Window_method_end_bulk_theme_override>` is called."
+msgstr ""
+
+#: ../../classes/class_window.rst:1970
+msgid ":ref:`bool<class_bool>` **can_draw**\\ (\\ ) |const| :ref:`🔗<class_Window_method_can_draw>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1972
+msgid "Returns whether the window is being drawn to the screen."
+msgstr ""
+
+#: ../../classes/class_window.rst:1982
+msgid "|void| **child_controls_changed**\\ (\\ ) :ref:`🔗<class_Window_method_child_controls_changed>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1984
+msgid "Requests an update of the **Window** size to fit underlying :ref:`Control<class_Control>` nodes."
+msgstr ""
+
+#: ../../classes/class_window.rst:1994
+msgid "|void| **end_bulk_theme_override**\\ (\\ ) :ref:`🔗<class_Window_method_end_bulk_theme_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:1996
+msgid "Ends a bulk theme override update. See :ref:`begin_bulk_theme_override()<class_Window_method_begin_bulk_theme_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2006
+msgid ":ref:`Vector2<class_Vector2>` **get_contents_minimum_size**\\ (\\ ) |const| :ref:`🔗<class_Window_method_get_contents_minimum_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2008
+msgid "Returns the combined minimum size from the child :ref:`Control<class_Control>` nodes of the window. Use :ref:`child_controls_changed()<class_Window_method_child_controls_changed>` to update it when child nodes have changed."
+msgstr ""
+
+#: ../../classes/class_window.rst:2010
+msgid "The value returned by this method can be overridden with :ref:`_get_contents_minimum_size()<class_Window_private_method__get_contents_minimum_size>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2020
+msgid ":ref:`bool<class_bool>` **get_flag**\\ (\\ flag\\: :ref:`Flags<enum_Window_Flags>`\\ ) |const| :ref:`🔗<class_Window_method_get_flag>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2022
+msgid "Returns ``true`` if the ``flag`` is set."
+msgstr ""
+
+#: ../../classes/class_window.rst:2032
+msgid ":ref:`Window<class_Window>` **get_focused_window**\\ (\\ ) |static| :ref:`🔗<class_Window_method_get_focused_window>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2034
+msgid "Returns the focused window."
+msgstr ""
+
+#: ../../classes/class_window.rst:2044
+msgid ":ref:`LayoutDirection<enum_Window_LayoutDirection>` **get_layout_direction**\\ (\\ ) |const| :ref:`🔗<class_Window_method_get_layout_direction>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2046
+msgid "Returns layout direction and text writing direction."
+msgstr ""
+
+#: ../../classes/class_window.rst:2056
+msgid ":ref:`float<class_float>` **get_output_max_linear_value**\\ (\\ ) |const| :ref:`🔗<class_Window_method_get_output_max_linear_value>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2058
+msgid "Returns the maximum value for linear color components that can be displayed in this window, regardless of SDR or HDR output. Returns ``1.0`` if HDR is not enabled or not supported. The :ref:`output_max_linear_value_changed<class_Window_signal_output_max_linear_value_changed>` signal will be emitted whenever this value changes."
+msgstr ""
+
+#: ../../classes/class_window.rst:2060
+msgid "This value is used by tonemapping and other :ref:`Environment<class_Environment>` effects to ensure that bright colors are presented in the range that can be displayed by this window. When using this maximum linear value in your project, it should only be used to present colors directly to the screen without tonemapping and without influencing lighting, post-processing effects, or surrounding color. The following is an example that produces the brightest purple color that the screen can produce:"
+msgstr ""
+
+#: ../../classes/class_window.rst:2091
+msgid "\\ **Note:** You will need to convert sRGB colors to linear before multiplying by this value to get correct results."
+msgstr ""
+
+#: ../../classes/class_window.rst:2101
+msgid ":ref:`Vector2i<class_Vector2i>` **get_position_with_decorations**\\ (\\ ) |const| :ref:`🔗<class_Window_method_get_position_with_decorations>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2103
+msgid "Returns the window's position including its border."
+msgstr ""
+
+#: ../../classes/class_window.rst:2105
+msgid "\\ **Note:** If :ref:`visible<class_Window_property_visible>` is ``false``, this method returns the same value as :ref:`position<class_Window_property_position>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2115
+msgid ":ref:`Vector2i<class_Vector2i>` **get_size_with_decorations**\\ (\\ ) |const| :ref:`🔗<class_Window_method_get_size_with_decorations>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2117
+msgid "Returns the window's size including its border."
+msgstr ""
+
+#: ../../classes/class_window.rst:2119
+msgid "\\ **Note:** If :ref:`visible<class_Window_property_visible>` is ``false``, this method returns the same value as :ref:`size<class_Window_property_size>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2129
+msgid ":ref:`Color<class_Color>` **get_theme_color**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_get_theme_color>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2131
+msgid "Returns a :ref:`Color<class_Color>` from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a color item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2133
+#: ../../classes/class_window.rst:2147
+msgid "See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for more details."
+msgstr ""
+
+#: ../../classes/class_window.rst:2143
+msgid ":ref:`int<class_int>` **get_theme_constant**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_get_theme_constant>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2145
+msgid "Returns a constant from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a constant item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2157
+msgid ":ref:`float<class_float>` **get_theme_default_base_scale**\\ (\\ ) |const| :ref:`🔗<class_Window_method_get_theme_default_base_scale>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2159
+msgid "Returns the default base scale value from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a valid :ref:`Theme.default_base_scale<class_Theme_property_default_base_scale>` value."
+msgstr ""
+
+#: ../../classes/class_window.rst:2161
+#: ../../classes/class_window.rst:2175
+#: ../../classes/class_window.rst:2189
+#: ../../classes/class_window.rst:2203
+#: ../../classes/class_window.rst:2217
+#: ../../classes/class_window.rst:2231
+#: ../../classes/class_window.rst:2245
+#: ../../classes/class_window.rst:2295
+#: ../../classes/class_window.rst:2323
+#: ../../classes/class_window.rst:2351
+#: ../../classes/class_window.rst:2379
+#: ../../classes/class_window.rst:2407
+#: ../../classes/class_window.rst:2435
+msgid "See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for details."
+msgstr ""
+
+#: ../../classes/class_window.rst:2171
+msgid ":ref:`Font<class_Font>` **get_theme_default_font**\\ (\\ ) |const| :ref:`🔗<class_Window_method_get_theme_default_font>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2173
+msgid "Returns the default font from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a valid :ref:`Theme.default_font<class_Theme_property_default_font>` value."
+msgstr ""
+
+#: ../../classes/class_window.rst:2185
+msgid ":ref:`int<class_int>` **get_theme_default_font_size**\\ (\\ ) |const| :ref:`🔗<class_Window_method_get_theme_default_font_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2187
+msgid "Returns the default font size value from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a valid :ref:`Theme.default_font_size<class_Theme_property_default_font_size>` value."
+msgstr ""
+
+#: ../../classes/class_window.rst:2199
+msgid ":ref:`Font<class_Font>` **get_theme_font**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_get_theme_font>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2201
+msgid "Returns a :ref:`Font<class_Font>` from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a font item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2213
+msgid ":ref:`int<class_int>` **get_theme_font_size**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_get_theme_font_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2215
+msgid "Returns a font size from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a font size item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2227
+msgid ":ref:`Texture2D<class_Texture2D>` **get_theme_icon**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_get_theme_icon>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2229
+msgid "Returns an icon from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has an icon item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2241
+msgid ":ref:`StyleBox<class_StyleBox>` **get_theme_stylebox**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_get_theme_stylebox>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2243
+msgid "Returns a :ref:`StyleBox<class_StyleBox>` from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a stylebox item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2255
+msgid ":ref:`int<class_int>` **get_window_id**\\ (\\ ) |const| :ref:`🔗<class_Window_method_get_window_id>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2257
+msgid "Returns the ID of the window."
+msgstr ""
+
+#: ../../classes/class_window.rst:2267
+msgid "|void| **grab_focus**\\ (\\ ) :ref:`🔗<class_Window_method_grab_focus>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2269
+#: ../../classes/class_window.rst:2535
+msgid "Causes the window to grab focus, allowing it to receive user input."
+msgstr ""
+
+#: ../../classes/class_window.rst:2279
+msgid ":ref:`bool<class_bool>` **has_focus**\\ (\\ ) |const| :ref:`🔗<class_Window_method_has_focus>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2281
+msgid "Returns ``true`` if the window is focused."
+msgstr ""
+
+#: ../../classes/class_window.rst:2291
+msgid ":ref:`bool<class_bool>` **has_theme_color**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_has_theme_color>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2293
+msgid "Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a color item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2305
+msgid ":ref:`bool<class_bool>` **has_theme_color_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Window_method_has_theme_color_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2307
+msgid "Returns ``true`` if there is a local override for a theme :ref:`Color<class_Color>` with the specified ``name`` in this :ref:`Control<class_Control>` node."
+msgstr ""
+
+#: ../../classes/class_window.rst:2309
+msgid "See :ref:`add_theme_color_override()<class_Window_method_add_theme_color_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2319
+msgid ":ref:`bool<class_bool>` **has_theme_constant**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_has_theme_constant>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2321
+msgid "Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a constant item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2333
+msgid ":ref:`bool<class_bool>` **has_theme_constant_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Window_method_has_theme_constant_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2335
+msgid "Returns ``true`` if there is a local override for a theme constant with the specified ``name`` in this :ref:`Control<class_Control>` node."
+msgstr ""
+
+#: ../../classes/class_window.rst:2337
+msgid "See :ref:`add_theme_constant_override()<class_Window_method_add_theme_constant_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2347
+msgid ":ref:`bool<class_bool>` **has_theme_font**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_has_theme_font>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2349
+msgid "Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a font item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2361
+msgid ":ref:`bool<class_bool>` **has_theme_font_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Window_method_has_theme_font_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2363
+msgid "Returns ``true`` if there is a local override for a theme :ref:`Font<class_Font>` with the specified ``name`` in this :ref:`Control<class_Control>` node."
+msgstr ""
+
+#: ../../classes/class_window.rst:2365
+msgid "See :ref:`add_theme_font_override()<class_Window_method_add_theme_font_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2375
+msgid ":ref:`bool<class_bool>` **has_theme_font_size**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_has_theme_font_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2377
+msgid "Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a font size item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2389
+msgid ":ref:`bool<class_bool>` **has_theme_font_size_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Window_method_has_theme_font_size_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2391
+msgid "Returns ``true`` if there is a local override for a theme font size with the specified ``name`` in this :ref:`Control<class_Control>` node."
+msgstr ""
+
+#: ../../classes/class_window.rst:2393
+msgid "See :ref:`add_theme_font_size_override()<class_Window_method_add_theme_font_size_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2403
+msgid ":ref:`bool<class_bool>` **has_theme_icon**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_has_theme_icon>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2405
+msgid "Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has an icon item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2417
+msgid ":ref:`bool<class_bool>` **has_theme_icon_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Window_method_has_theme_icon_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2419
+msgid "Returns ``true`` if there is a local override for a theme icon with the specified ``name`` in this :ref:`Control<class_Control>` node."
+msgstr ""
+
+#: ../../classes/class_window.rst:2421
+msgid "See :ref:`add_theme_icon_override()<class_Window_method_add_theme_icon_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2431
+msgid ":ref:`bool<class_bool>` **has_theme_stylebox**\\ (\\ name\\: :ref:`StringName<class_StringName>`, theme_type\\: :ref:`StringName<class_StringName>` = &\"\"\\ ) |const| :ref:`🔗<class_Window_method_has_theme_stylebox>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2433
+msgid "Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a stylebox item with the specified ``name`` and ``theme_type``."
+msgstr ""
+
+#: ../../classes/class_window.rst:2445
+msgid ":ref:`bool<class_bool>` **has_theme_stylebox_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_Window_method_has_theme_stylebox_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2447
+msgid "Returns ``true`` if there is a local override for a theme :ref:`StyleBox<class_StyleBox>` with the specified ``name`` in this :ref:`Control<class_Control>` node."
+msgstr ""
+
+#: ../../classes/class_window.rst:2449
+msgid "See :ref:`add_theme_stylebox_override()<class_Window_method_add_theme_stylebox_override>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2459
+msgid "|void| **hide**\\ (\\ ) :ref:`🔗<class_Window_method_hide>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2461
+msgid "Hides the window. This is not the same as minimized state. Hidden window can't be interacted with and needs to be made visible with :ref:`show()<class_Window_method_show>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2471
+msgid ":ref:`bool<class_bool>` **is_embedded**\\ (\\ ) |const| :ref:`🔗<class_Window_method_is_embedded>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2473
+msgid "Returns ``true`` if the window is currently embedded in another window."
+msgstr ""
+
+#: ../../classes/class_window.rst:2483
+msgid ":ref:`bool<class_bool>` **is_layout_rtl**\\ (\\ ) |const| :ref:`🔗<class_Window_method_is_layout_rtl>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2485
+msgid "Returns ``true`` if the layout is right-to-left."
+msgstr ""
+
+#: ../../classes/class_window.rst:2495
+msgid ":ref:`bool<class_bool>` **is_maximize_allowed**\\ (\\ ) |const| :ref:`🔗<class_Window_method_is_maximize_allowed>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2497
+msgid "Returns ``true`` if the window can be maximized (the maximize button is enabled)."
+msgstr ""
+
+#: ../../classes/class_window.rst:2507
+msgid ":ref:`bool<class_bool>` **is_using_font_oversampling**\\ (\\ ) |const| :ref:`🔗<class_Window_method_is_using_font_oversampling>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2509
+msgid "Returns ``true`` if font oversampling is enabled. See :ref:`set_use_font_oversampling()<class_Window_method_set_use_font_oversampling>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2519
+msgid "|void| **move_to_center**\\ (\\ ) :ref:`🔗<class_Window_method_move_to_center>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2521
+msgid "Centers the window in the current screen. If the window is embedded, it is centered in the embedder :ref:`Viewport<class_Viewport>` instead."
+msgstr ""
+
+#: ../../classes/class_window.rst:2531
+msgid "|void| **move_to_foreground**\\ (\\ ) :ref:`🔗<class_Window_method_move_to_foreground>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2533
+msgid "**Deprecated:** Use :ref:`grab_focus()<class_Window_method_grab_focus>` instead."
+msgstr ""
+
+#: ../../classes/class_window.rst:2545
+msgid "|void| **popup**\\ (\\ rect\\: :ref:`Rect2i<class_Rect2i>` = Rect2i(0, 0, 0, 0)\\ ) :ref:`🔗<class_Window_method_popup>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2547
+msgid "Shows the **Window** and makes it transient (see :ref:`transient<class_Window_property_transient>`). If ``rect`` is provided, it will be set as the **Window**'s size. Fails if called on the main window."
+msgstr ""
+
+#: ../../classes/class_window.rst:2549
+msgid "If :ref:`ProjectSettings.display/window/subwindows/embed_subwindows<class_ProjectSettings_property_display/window/subwindows/embed_subwindows>` is ``true`` (single-window mode), ``rect``'s coordinates are global and relative to the main window's top-left corner (excluding window decorations). If ``rect``'s position coordinates are negative, the window will be located outside the main window and may not be visible as a result."
+msgstr ""
+
+#: ../../classes/class_window.rst:2551
+msgid "If :ref:`ProjectSettings.display/window/subwindows/embed_subwindows<class_ProjectSettings_property_display/window/subwindows/embed_subwindows>` is ``false`` (multi-window mode), ``rect``'s coordinates are global and relative to the top-left corner of the leftmost screen. If ``rect``'s position coordinates are negative, the window will be placed at the top-left corner of the screen."
+msgstr ""
+
+#: ../../classes/class_window.rst:2553
+msgid "\\ **Note:** ``rect`` must be in global coordinates if specified."
+msgstr ""
+
+#: ../../classes/class_window.rst:2563
+msgid "|void| **popup_centered**\\ (\\ minsize\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(0, 0)\\ ) :ref:`🔗<class_Window_method_popup_centered>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2565
+msgid "Popups the **Window** at the center of the current screen, with optionally given minimum size. If the **Window** is embedded, it will be centered in the parent :ref:`Viewport<class_Viewport>` instead."
+msgstr ""
+
+#: ../../classes/class_window.rst:2567
+#: ../../classes/class_window.rst:2581
+msgid "\\ **Note:** Calling it with the default value of ``minsize`` is equivalent to calling it with :ref:`size<class_Window_property_size>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2577
+msgid "|void| **popup_centered_clamped**\\ (\\ minsize\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(0, 0), fallback_ratio\\: :ref:`float<class_float>` = 0.75\\ ) :ref:`🔗<class_Window_method_popup_centered_clamped>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2579
+msgid "Popups the **Window** centered inside its parent **Window**. ``fallback_ratio`` determines the maximum size of the **Window**, in relation to its parent."
+msgstr ""
+
+#: ../../classes/class_window.rst:2591
+msgid "|void| **popup_centered_ratio**\\ (\\ ratio\\: :ref:`float<class_float>` = 0.8\\ ) :ref:`🔗<class_Window_method_popup_centered_ratio>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2593
+msgid "If **Window** is embedded, popups the **Window** centered inside its embedder and sets its size as a ``ratio`` of embedder's size."
+msgstr ""
+
+#: ../../classes/class_window.rst:2595
+msgid "If **Window** is a native window, popups the **Window** centered inside the screen of its parent **Window** and sets its size as a ``ratio`` of the screen size."
+msgstr ""
+
+#: ../../classes/class_window.rst:2605
+msgid "|void| **popup_exclusive**\\ (\\ from_node\\: :ref:`Node<class_Node>`, rect\\: :ref:`Rect2i<class_Rect2i>` = Rect2i(0, 0, 0, 0)\\ ) :ref:`🔗<class_Window_method_popup_exclusive>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2607
+msgid "Attempts to parent this dialog to the last exclusive window relative to ``from_node``, and then calls :ref:`popup()<class_Window_method_popup>` on it. The dialog must have no current parent, otherwise the method fails."
+msgstr ""
+
+#: ../../classes/class_window.rst:2609
+#: ../../classes/class_window.rst:2623
+#: ../../classes/class_window.rst:2637
+#: ../../classes/class_window.rst:2651
+#: ../../classes/class_window.rst:2665
+msgid "See also :ref:`set_unparent_when_invisible()<class_Window_method_set_unparent_when_invisible>` and :ref:`Node.get_last_exclusive_window()<class_Node_method_get_last_exclusive_window>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2619
+msgid "|void| **popup_exclusive_centered**\\ (\\ from_node\\: :ref:`Node<class_Node>`, minsize\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(0, 0)\\ ) :ref:`🔗<class_Window_method_popup_exclusive_centered>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2621
+msgid "Attempts to parent this dialog to the last exclusive window relative to ``from_node``, and then calls :ref:`popup_centered()<class_Window_method_popup_centered>` on it. The dialog must have no current parent, otherwise the method fails."
+msgstr ""
+
+#: ../../classes/class_window.rst:2633
+msgid "|void| **popup_exclusive_centered_clamped**\\ (\\ from_node\\: :ref:`Node<class_Node>`, minsize\\: :ref:`Vector2i<class_Vector2i>` = Vector2i(0, 0), fallback_ratio\\: :ref:`float<class_float>` = 0.75\\ ) :ref:`🔗<class_Window_method_popup_exclusive_centered_clamped>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2635
+msgid "Attempts to parent this dialog to the last exclusive window relative to ``from_node``, and then calls :ref:`popup_centered_clamped()<class_Window_method_popup_centered_clamped>` on it. The dialog must have no current parent, otherwise the method fails."
+msgstr ""
+
+#: ../../classes/class_window.rst:2647
+msgid "|void| **popup_exclusive_centered_ratio**\\ (\\ from_node\\: :ref:`Node<class_Node>`, ratio\\: :ref:`float<class_float>` = 0.8\\ ) :ref:`🔗<class_Window_method_popup_exclusive_centered_ratio>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2649
+msgid "Attempts to parent this dialog to the last exclusive window relative to ``from_node``, and then calls :ref:`popup_centered_ratio()<class_Window_method_popup_centered_ratio>` on it. The dialog must have no current parent, otherwise the method fails."
+msgstr ""
+
+#: ../../classes/class_window.rst:2661
+msgid "|void| **popup_exclusive_on_parent**\\ (\\ from_node\\: :ref:`Node<class_Node>`, parent_rect\\: :ref:`Rect2i<class_Rect2i>`\\ ) :ref:`🔗<class_Window_method_popup_exclusive_on_parent>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2663
+msgid "Attempts to parent this dialog to the last exclusive window relative to ``from_node``, and then calls :ref:`popup_on_parent()<class_Window_method_popup_on_parent>` on it. The dialog must have no current parent, otherwise the method fails."
+msgstr ""
+
+#: ../../classes/class_window.rst:2675
+msgid "|void| **popup_on_parent**\\ (\\ parent_rect\\: :ref:`Rect2i<class_Rect2i>`\\ ) :ref:`🔗<class_Window_method_popup_on_parent>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2677
+msgid "Popups the **Window** with a position shifted by parent **Window**'s position. If the **Window** is embedded, has the same effect as :ref:`popup()<class_Window_method_popup>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:2687
+msgid "|void| **remove_theme_color_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Window_method_remove_theme_color_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2689
+msgid "Removes a local override for a theme :ref:`Color<class_Color>` with the specified ``name`` previously added by :ref:`add_theme_color_override()<class_Window_method_add_theme_color_override>` or via the Inspector dock."
+msgstr ""
+
+#: ../../classes/class_window.rst:2699
+msgid "|void| **remove_theme_constant_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Window_method_remove_theme_constant_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2701
+msgid "Removes a local override for a theme constant with the specified ``name`` previously added by :ref:`add_theme_constant_override()<class_Window_method_add_theme_constant_override>` or via the Inspector dock."
+msgstr ""
+
+#: ../../classes/class_window.rst:2711
+msgid "|void| **remove_theme_font_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Window_method_remove_theme_font_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2713
+msgid "Removes a local override for a theme :ref:`Font<class_Font>` with the specified ``name`` previously added by :ref:`add_theme_font_override()<class_Window_method_add_theme_font_override>` or via the Inspector dock."
+msgstr ""
+
+#: ../../classes/class_window.rst:2723
+msgid "|void| **remove_theme_font_size_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Window_method_remove_theme_font_size_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2725
+msgid "Removes a local override for a theme font size with the specified ``name`` previously added by :ref:`add_theme_font_size_override()<class_Window_method_add_theme_font_size_override>` or via the Inspector dock."
+msgstr ""
+
+#: ../../classes/class_window.rst:2735
+msgid "|void| **remove_theme_icon_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Window_method_remove_theme_icon_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2737
+msgid "Removes a local override for a theme icon with the specified ``name`` previously added by :ref:`add_theme_icon_override()<class_Window_method_add_theme_icon_override>` or via the Inspector dock."
+msgstr ""
+
+#: ../../classes/class_window.rst:2747
+msgid "|void| **remove_theme_stylebox_override**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_Window_method_remove_theme_stylebox_override>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2749
+msgid "Removes a local override for a theme :ref:`StyleBox<class_StyleBox>` with the specified ``name`` previously added by :ref:`add_theme_stylebox_override()<class_Window_method_add_theme_stylebox_override>` or via the Inspector dock."
+msgstr ""
+
+#: ../../classes/class_window.rst:2759
+msgid "|void| **request_attention**\\ (\\ ) :ref:`🔗<class_Window_method_request_attention>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2761
+msgid "Tells the OS that the **Window** needs an attention. This makes the window stand out in some way depending on the system, e.g. it might blink on the task bar."
+msgstr ""
+
+#: ../../classes/class_window.rst:2771
+msgid "|void| **reset_size**\\ (\\ ) :ref:`🔗<class_Window_method_reset_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2773
+msgid "Resets the size to the minimum size, which is the max of :ref:`min_size<class_Window_property_min_size>` and (if :ref:`wrap_controls<class_Window_property_wrap_controls>` is enabled) :ref:`get_contents_minimum_size()<class_Window_method_get_contents_minimum_size>`. This is equivalent to calling ``set_size(Vector2i())`` (or any size below the minimum)."
+msgstr ""
+
+#: ../../classes/class_window.rst:2783
+msgid "|void| **set_flag**\\ (\\ flag\\: :ref:`Flags<enum_Window_Flags>`, enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Window_method_set_flag>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2785
+msgid "Sets a specified window flag."
+msgstr ""
+
+#: ../../classes/class_window.rst:2795
+msgid "|void| **set_ime_active**\\ (\\ active\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Window_method_set_ime_active>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2797
+msgid "If ``active`` is ``true``, enables system's native IME (Input Method Editor)."
+msgstr ""
+
+#: ../../classes/class_window.rst:2807
+msgid "|void| **set_ime_position**\\ (\\ position\\: :ref:`Vector2i<class_Vector2i>`\\ ) :ref:`🔗<class_Window_method_set_ime_position>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2809
+msgid "Moves IME to the given position."
+msgstr ""
+
+#: ../../classes/class_window.rst:2819
+msgid "|void| **set_layout_direction**\\ (\\ direction\\: :ref:`LayoutDirection<enum_Window_LayoutDirection>`\\ ) :ref:`🔗<class_Window_method_set_layout_direction>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2821
+msgid "Sets layout direction and text writing direction. Right-to-left layouts are necessary for certain languages (e.g. Arabic and Hebrew)."
+msgstr ""
+
+#: ../../classes/class_window.rst:2831
+msgid "|void| **set_taskbar_progress_state**\\ (\\ state\\: :ref:`ProgressState<enum_DisplayServer_ProgressState>`\\ ) :ref:`🔗<class_Window_method_set_taskbar_progress_state>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2833
+msgid "Sets the type and state of the progress bar on the taskbar/dock icon of the **Window**. See :ref:`ProgressState<enum_DisplayServer_ProgressState>` for possible values and how each mode behaves."
+msgstr ""
+
+#: ../../classes/class_window.rst:2835
+#: ../../classes/class_window.rst:2851
+msgid "\\ **Note:** This method is implemented only on Windows and macOS."
+msgstr ""
+
+#: ../../classes/class_window.rst:2845
+msgid "|void| **set_taskbar_progress_value**\\ (\\ value\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Window_method_set_taskbar_progress_value>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2847
+msgid "Creates a progress bar on the taskbar/dock icon of the **Window** if it does not exist, sets the progress of the icon."
+msgstr ""
+
+#: ../../classes/class_window.rst:2849
+msgid "\\ ``value`` acts as a relative percentage value, ranges from ``0.0`` (lowest) to ``1.0`` (highest)."
+msgstr ""
+
+#: ../../classes/class_window.rst:2861
+msgid "|void| **set_unparent_when_invisible**\\ (\\ unparent\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Window_method_set_unparent_when_invisible>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2863
+msgid "If ``unparent`` is ``true``, the window is automatically unparented when going invisible."
+msgstr ""
+
+#: ../../classes/class_window.rst:2865
+msgid "\\ **Note:** Make sure to keep a reference to the node, otherwise it will be orphaned. You also need to manually call :ref:`Node.queue_free()<class_Node_method_queue_free>` to free the window if it's not parented."
+msgstr ""
+
+#: ../../classes/class_window.rst:2875
+msgid "|void| **set_use_font_oversampling**\\ (\\ enable\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_Window_method_set_use_font_oversampling>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2877
+msgid "Enables font oversampling. This makes fonts look better when they are scaled up."
+msgstr ""
+
+#: ../../classes/class_window.rst:2887
+msgid "|void| **show**\\ (\\ ) :ref:`🔗<class_Window_method_show>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2889
+msgid "Makes the **Window** appear. This enables interactions with the **Window** and doesn't change any of its property other than visibility (unlike e.g. :ref:`popup()<class_Window_method_popup>`)."
+msgstr ""
+
+#: ../../classes/class_window.rst:2899
+msgid "|void| **start_drag**\\ (\\ ) :ref:`🔗<class_Window_method_start_drag>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2901
+msgid "Starts an interactive drag operation on the window, using the current mouse position. Call this method when handling a mouse button being pressed to simulate a pressed event on the window's title bar. Using this method allows the window to participate in space switching, tiling, and other system features."
+msgstr ""
+
+#: ../../classes/class_window.rst:2911
+msgid "|void| **start_resize**\\ (\\ edge\\: :ref:`WindowResizeEdge<enum_DisplayServer_WindowResizeEdge>`\\ ) :ref:`🔗<class_Window_method_start_resize>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2913
+msgid "Starts an interactive resize operation on the window, using the current mouse position. Call this method when handling a mouse button being pressed to simulate a pressed event on the window's edge."
+msgstr ""
+
+#: ../../classes/class_window.rst:2922
+msgid "Theme Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_window.rst:2928
+msgid ":ref:`Color<class_Color>` **title_color** = ``Color(0.875, 0.875, 0.875, 1)`` :ref:`🔗<class_Window_theme_color_title_color>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2930
+msgid "The color of the title's text."
+msgstr ""
+
+#: ../../classes/class_window.rst:2940
+msgid ":ref:`Color<class_Color>` **title_outline_modulate** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_Window_theme_color_title_outline_modulate>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2942
+msgid "The color of the title's text outline."
+msgstr ""
+
+#: ../../classes/class_window.rst:2952
+msgid ":ref:`int<class_int>` **close_h_offset** = ``18`` :ref:`🔗<class_Window_theme_constant_close_h_offset>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2954
+msgid "Horizontal position offset of the close button, relative to the end of the title bar, towards the beginning of the title bar."
+msgstr ""
+
+#: ../../classes/class_window.rst:2964
+msgid ":ref:`int<class_int>` **close_v_offset** = ``24`` :ref:`🔗<class_Window_theme_constant_close_v_offset>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2966
+msgid "Vertical position offset of the close button, relative to the bottom of the title bar, towards the top of the title bar."
+msgstr ""
+
+#: ../../classes/class_window.rst:2976
+msgid ":ref:`int<class_int>` **resize_margin** = ``4`` :ref:`🔗<class_Window_theme_constant_resize_margin>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2978
+msgid "Defines the outside margin at which the window border can be grabbed with mouse and resized."
+msgstr ""
+
+#: ../../classes/class_window.rst:2988
+msgid ":ref:`int<class_int>` **title_height** = ``36`` :ref:`🔗<class_Window_theme_constant_title_height>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:2990
+msgid "Height of the title bar."
+msgstr ""
+
+#: ../../classes/class_window.rst:3000
+msgid ":ref:`int<class_int>` **title_outline_size** = ``0`` :ref:`🔗<class_Window_theme_constant_title_outline_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:3002
+msgid "The size of the title outline."
+msgstr ""
+
+#: ../../classes/class_window.rst:3012
+msgid ":ref:`Font<class_Font>` **title_font** :ref:`🔗<class_Window_theme_font_title_font>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:3014
+msgid "The font used to draw the title."
+msgstr ""
+
+#: ../../classes/class_window.rst:3024
+msgid ":ref:`int<class_int>` **title_font_size** :ref:`🔗<class_Window_theme_font_size_title_font_size>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:3026
+msgid "The size of the title font."
+msgstr ""
+
+#: ../../classes/class_window.rst:3036
+msgid ":ref:`Texture2D<class_Texture2D>` **close** :ref:`🔗<class_Window_theme_icon_close>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:3038
+msgid "The icon for the close button."
+msgstr ""
+
+#: ../../classes/class_window.rst:3048
+msgid ":ref:`Texture2D<class_Texture2D>` **close_pressed** :ref:`🔗<class_Window_theme_icon_close_pressed>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:3050
+msgid "The icon for the close button when it's being pressed."
+msgstr ""
+
+#: ../../classes/class_window.rst:3060
+msgid ":ref:`StyleBox<class_StyleBox>` **embedded_border** :ref:`🔗<class_Window_theme_style_embedded_border>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:3062
+msgid "The background style used when the **Window** is embedded. Note that this is drawn only under the window's content, excluding the title. For proper borders and title bar style, you can use ``expand_margin_*`` properties of :ref:`StyleBoxFlat<class_StyleBoxFlat>`."
+msgstr ""
+
+#: ../../classes/class_window.rst:3064
+msgid "\\ **Note:** The content background will not be visible unless :ref:`transparent<class_Window_property_transparent>` is enabled."
+msgstr ""
+
+#: ../../classes/class_window.rst:3074
+msgid ":ref:`StyleBox<class_StyleBox>` **embedded_unfocused_border** :ref:`🔗<class_Window_theme_style_embedded_unfocused_border>`"
+msgstr ""
+
+#: ../../classes/class_window.rst:3076
+msgid "The background style used when the **Window** is embedded and unfocused."
+msgstr ""

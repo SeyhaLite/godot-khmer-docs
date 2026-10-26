@@ -1,0 +1,824 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_characterbody3d.rst:11
+msgid "CharacterBody3D"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:13
+msgid "**Inherits:** :ref:`PhysicsBody3D<class_PhysicsBody3D>` **<** :ref:`CollisionObject3D<class_CollisionObject3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:15
+msgid "A 3D physics body specialized for characters moved by script."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:22
+msgid "**CharacterBody3D** is a specialized class for physics bodies that are meant to be user-controlled. They are not affected by physics at all, but they affect other physics bodies in their path. They are mainly used to provide high-level API to move objects with wall and slope detection (:ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>` method) in addition to the general collision detection provided by :ref:`PhysicsBody3D.move_and_collide()<class_PhysicsBody3D_method_move_and_collide>`. This makes it useful for highly configurable physics bodies that must move in specific ways and collide with the world, as is often the case with user-controlled characters."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:24
+msgid "For game objects that don't require complex movement or collision detection, such as moving platforms, :ref:`AnimatableBody3D<class_AnimatableBody3D>` is simpler to configure."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:29
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:31
+msgid ":doc:`Physics introduction <../tutorials/physics/physics_introduction>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:33
+msgid ":doc:`Troubleshooting physics issues <../tutorials/physics/troubleshooting_physics_issues>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:35
+msgid ":doc:`Kinematic character (2D) <../tutorials/physics/kinematic_character_2d>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:37
+msgid "`3D Kinematic Character Demo <https://godotengine.org/asset-library/asset/2739>`__"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:39
+msgid "`3D Platformer Demo <https://godotengine.org/asset-library/asset/2748>`__"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:41
+msgid "`3D Voxel Demo <https://godotengine.org/asset-library/asset/2755>`__"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:43
+msgid "`Third Person Shooter (TPS) Demo <https://godotengine.org/asset-library/asset/2710>`__"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:48
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:54
+#: ../../classes/class_characterbody3d.rst:56
+#: ../../classes/class_characterbody3d.rst:62
+#: ../../classes/class_characterbody3d.rst:76
+#: ../../classes/class_characterbody3d.rst:118
+#: ../../classes/class_characterbody3d.rst:120
+#: ../../classes/class_characterbody3d.rst:122
+#: ../../classes/class_characterbody3d.rst:124
+#: ../../classes/class_characterbody3d.rst:126
+#: ../../classes/class_characterbody3d.rst:128
+#: ../../classes/class_characterbody3d.rst:130
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:54
+msgid ":ref:`floor_block_on_wall<class_CharacterBody3D_property_floor_block_on_wall>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:54
+#: ../../classes/class_characterbody3d.rst:62
+#: ../../classes/class_characterbody3d.rst:76
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:56
+msgid ":ref:`floor_constant_speed<class_CharacterBody3D_property_floor_constant_speed>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:56
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:58
+#: ../../classes/class_characterbody3d.rst:60
+#: ../../classes/class_characterbody3d.rst:74
+#: ../../classes/class_characterbody3d.rst:82
+#: ../../classes/class_characterbody3d.rst:96
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:58
+msgid ":ref:`floor_max_angle<class_CharacterBody3D_property_floor_max_angle>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:58
+msgid "``0.7853982``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:60
+msgid ":ref:`floor_snap_length<class_CharacterBody3D_property_floor_snap_length>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:60
+msgid "``0.1``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:62
+msgid ":ref:`floor_stop_on_slope<class_CharacterBody3D_property_floor_stop_on_slope>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:64
+#: ../../classes/class_characterbody3d.rst:68
+#: ../../classes/class_characterbody3d.rst:72
+#: ../../classes/class_characterbody3d.rst:114
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:64
+msgid ":ref:`max_slides<class_CharacterBody3D_property_max_slides>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:64
+msgid "``6``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:66
+msgid ":ref:`MotionMode<enum_CharacterBody3D_MotionMode>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:66
+msgid ":ref:`motion_mode<class_CharacterBody3D_property_motion_mode>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:66
+#: ../../classes/class_characterbody3d.rst:70
+#: ../../classes/class_characterbody3d.rst:72
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:68
+msgid ":ref:`platform_floor_layers<class_CharacterBody3D_property_platform_floor_layers>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:68
+msgid "``4294967295``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:70
+msgid ":ref:`PlatformOnLeave<enum_CharacterBody3D_PlatformOnLeave>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:70
+msgid ":ref:`platform_on_leave<class_CharacterBody3D_property_platform_on_leave>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:72
+msgid ":ref:`platform_wall_layers<class_CharacterBody3D_property_platform_wall_layers>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:74
+msgid ":ref:`safe_margin<class_CharacterBody3D_property_safe_margin>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:74
+msgid "``0.001``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:76
+msgid ":ref:`slide_on_ceiling<class_CharacterBody3D_property_slide_on_ceiling>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:78
+#: ../../classes/class_characterbody3d.rst:80
+#: ../../classes/class_characterbody3d.rst:98
+#: ../../classes/class_characterbody3d.rst:100
+#: ../../classes/class_characterbody3d.rst:104
+#: ../../classes/class_characterbody3d.rst:106
+#: ../../classes/class_characterbody3d.rst:108
+#: ../../classes/class_characterbody3d.rst:110
+#: ../../classes/class_characterbody3d.rst:116
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:78
+msgid ":ref:`up_direction<class_CharacterBody3D_property_up_direction>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:78
+msgid "``Vector3(0, 1, 0)``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:80
+msgid ":ref:`velocity<class_CharacterBody3D_property_velocity>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:80
+msgid "``Vector3(0, 0, 0)``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:82
+msgid ":ref:`wall_min_slide_angle<class_CharacterBody3D_property_wall_min_slide_angle>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:82
+msgid "``0.2617994``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:88
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:94
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:94
+msgid ":ref:`apply_floor_snap<class_CharacterBody3D_method_apply_floor_snap>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:96
+msgid ":ref:`get_floor_angle<class_CharacterBody3D_method_get_floor_angle>`\\ (\\ up_direction\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 1, 0)\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:98
+msgid ":ref:`get_floor_normal<class_CharacterBody3D_method_get_floor_normal>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:100
+msgid ":ref:`get_last_motion<class_CharacterBody3D_method_get_last_motion>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:102
+#: ../../classes/class_characterbody3d.rst:112
+msgid ":ref:`KinematicCollision3D<class_KinematicCollision3D>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:102
+msgid ":ref:`get_last_slide_collision<class_CharacterBody3D_method_get_last_slide_collision>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:104
+msgid ":ref:`get_platform_angular_velocity<class_CharacterBody3D_method_get_platform_angular_velocity>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:106
+msgid ":ref:`get_platform_velocity<class_CharacterBody3D_method_get_platform_velocity>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:108
+msgid ":ref:`get_position_delta<class_CharacterBody3D_method_get_position_delta>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:110
+msgid ":ref:`get_real_velocity<class_CharacterBody3D_method_get_real_velocity>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:112
+msgid ":ref:`get_slide_collision<class_CharacterBody3D_method_get_slide_collision>`\\ (\\ slide_idx\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:114
+msgid ":ref:`get_slide_collision_count<class_CharacterBody3D_method_get_slide_collision_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:116
+msgid ":ref:`get_wall_normal<class_CharacterBody3D_method_get_wall_normal>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:118
+msgid ":ref:`is_on_ceiling<class_CharacterBody3D_method_is_on_ceiling>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:120
+msgid ":ref:`is_on_ceiling_only<class_CharacterBody3D_method_is_on_ceiling_only>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:122
+msgid ":ref:`is_on_floor<class_CharacterBody3D_method_is_on_floor>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:124
+msgid ":ref:`is_on_floor_only<class_CharacterBody3D_method_is_on_floor_only>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:126
+msgid ":ref:`is_on_wall<class_CharacterBody3D_method_is_on_wall>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:128
+msgid ":ref:`is_on_wall_only<class_CharacterBody3D_method_is_on_wall_only>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:130
+msgid ":ref:`move_and_slide<class_CharacterBody3D_method_move_and_slide>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:140
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:146
+msgid "enum **MotionMode**: :ref:`🔗<enum_CharacterBody3D_MotionMode>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:152
+msgid ":ref:`MotionMode<enum_CharacterBody3D_MotionMode>` **MOTION_MODE_GROUNDED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:154
+msgid "Apply when notions of walls, ceiling and floor are relevant. In this mode the body motion will react to slopes (acceleration/slowdown). This mode is suitable for grounded games like platformers."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:160
+msgid ":ref:`MotionMode<enum_CharacterBody3D_MotionMode>` **MOTION_MODE_FLOATING** = ``1``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:162
+msgid "Apply when there is no notion of floor or ceiling. All collisions will be reported as ``on_wall``. In this mode, when you slide, the speed will always be constant. This mode is suitable for games without ground like space games."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:172
+msgid "enum **PlatformOnLeave**: :ref:`🔗<enum_CharacterBody3D_PlatformOnLeave>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:178
+msgid ":ref:`PlatformOnLeave<enum_CharacterBody3D_PlatformOnLeave>` **PLATFORM_ON_LEAVE_ADD_VELOCITY** = ``0``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:180
+msgid "Add the last platform velocity to the :ref:`velocity<class_CharacterBody3D_property_velocity>` when you leave a moving platform."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:186
+msgid ":ref:`PlatformOnLeave<enum_CharacterBody3D_PlatformOnLeave>` **PLATFORM_ON_LEAVE_ADD_UPWARD_VELOCITY** = ``1``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:188
+msgid "Add the last platform velocity to the :ref:`velocity<class_CharacterBody3D_property_velocity>` when you leave a moving platform, but any downward motion is ignored. It's useful to keep full jump height even when the platform is moving down."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:194
+msgid ":ref:`PlatformOnLeave<enum_CharacterBody3D_PlatformOnLeave>` **PLATFORM_ON_LEAVE_DO_NOTHING** = ``2``"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:196
+msgid "Do nothing when leaving a platform."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:205
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:211
+msgid ":ref:`bool<class_bool>` **floor_block_on_wall** = ``true`` :ref:`🔗<class_CharacterBody3D_property_floor_block_on_wall>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:215
+msgid "|void| **set_floor_block_on_wall_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:216
+msgid ":ref:`bool<class_bool>` **is_floor_block_on_wall_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:218
+msgid "If ``true``, the body will be able to move on the floor only. This option avoids to be able to walk on walls, it will however allow to slide down along them."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:228
+msgid ":ref:`bool<class_bool>` **floor_constant_speed** = ``false`` :ref:`🔗<class_CharacterBody3D_property_floor_constant_speed>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:232
+msgid "|void| **set_floor_constant_speed_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:233
+msgid ":ref:`bool<class_bool>` **is_floor_constant_speed_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:235
+msgid "If ``false`` (by default), the body will move faster on downward slopes and slower on upward slopes."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:237
+msgid "If ``true``, the body will always move at the same speed on the ground no matter the slope. Note that you need to use :ref:`floor_snap_length<class_CharacterBody3D_property_floor_snap_length>` to stick along a downward slope at constant speed."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:247
+msgid ":ref:`float<class_float>` **floor_max_angle** = ``0.7853982`` :ref:`🔗<class_CharacterBody3D_property_floor_max_angle>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:251
+msgid "|void| **set_floor_max_angle**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:252
+msgid ":ref:`float<class_float>` **get_floor_max_angle**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:254
+msgid "Maximum angle (in radians) where a slope is still considered a floor (or a ceiling), rather than a wall, when calling :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. The default value equals 45 degrees."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:264
+msgid ":ref:`float<class_float>` **floor_snap_length** = ``0.1`` :ref:`🔗<class_CharacterBody3D_property_floor_snap_length>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:268
+msgid "|void| **set_floor_snap_length**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:269
+msgid ":ref:`float<class_float>` **get_floor_snap_length**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:271
+msgid "Sets a snapping distance. When set to a value different from ``0.0``, the body is kept attached to slopes when calling :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. The snapping vector is determined by the given distance along the opposite direction of the :ref:`up_direction<class_CharacterBody3D_property_up_direction>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:273
+msgid "As long as the snapping vector is in contact with the ground and the body moves against :ref:`up_direction<class_CharacterBody3D_property_up_direction>`, the body will remain attached to the surface. Snapping is not applied if the body moves along :ref:`up_direction<class_CharacterBody3D_property_up_direction>`, meaning it contains vertical rising velocity, so it will be able to detach from the ground when jumping or when the body is pushed up by something. If you want to apply a snap without taking into account the velocity, use :ref:`apply_floor_snap()<class_CharacterBody3D_method_apply_floor_snap>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:283
+msgid ":ref:`bool<class_bool>` **floor_stop_on_slope** = ``true`` :ref:`🔗<class_CharacterBody3D_property_floor_stop_on_slope>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:287
+msgid "|void| **set_floor_stop_on_slope_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:288
+msgid ":ref:`bool<class_bool>` **is_floor_stop_on_slope_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:290
+msgid "If ``true``, the body will not slide on slopes when calling :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>` when the body is standing still."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:292
+msgid "If ``false``, the body will slide on floor's slopes when :ref:`velocity<class_CharacterBody3D_property_velocity>` applies a downward force."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:302
+msgid ":ref:`int<class_int>` **max_slides** = ``6`` :ref:`🔗<class_CharacterBody3D_property_max_slides>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:306
+msgid "|void| **set_max_slides**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:307
+msgid ":ref:`int<class_int>` **get_max_slides**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:309
+msgid "Maximum number of times the body can change direction before it stops when calling :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. Must be greater than zero."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:319
+msgid ":ref:`MotionMode<enum_CharacterBody3D_MotionMode>` **motion_mode** = ``0`` :ref:`🔗<class_CharacterBody3D_property_motion_mode>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:323
+msgid "|void| **set_motion_mode**\\ (\\ value\\: :ref:`MotionMode<enum_CharacterBody3D_MotionMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:324
+msgid ":ref:`MotionMode<enum_CharacterBody3D_MotionMode>` **get_motion_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:326
+msgid "Sets the motion mode which defines the behavior of :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:336
+msgid ":ref:`int<class_int>` **platform_floor_layers** = ``4294967295`` :ref:`🔗<class_CharacterBody3D_property_platform_floor_layers>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:340
+msgid "|void| **set_platform_floor_layers**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:341
+msgid ":ref:`int<class_int>` **get_platform_floor_layers**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:343
+msgid "Collision layers that will be included for detecting floor bodies that will act as moving platforms to be followed by the **CharacterBody3D**. By default, all floor bodies are detected and propagate their velocity."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:353
+msgid ":ref:`PlatformOnLeave<enum_CharacterBody3D_PlatformOnLeave>` **platform_on_leave** = ``0`` :ref:`🔗<class_CharacterBody3D_property_platform_on_leave>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:357
+msgid "|void| **set_platform_on_leave**\\ (\\ value\\: :ref:`PlatformOnLeave<enum_CharacterBody3D_PlatformOnLeave>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:358
+msgid ":ref:`PlatformOnLeave<enum_CharacterBody3D_PlatformOnLeave>` **get_platform_on_leave**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:360
+msgid "Sets the behavior to apply when you leave a moving platform. By default, to be physically accurate, when you leave the last platform velocity is applied."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:370
+msgid ":ref:`int<class_int>` **platform_wall_layers** = ``0`` :ref:`🔗<class_CharacterBody3D_property_platform_wall_layers>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:374
+msgid "|void| **set_platform_wall_layers**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:375
+msgid ":ref:`int<class_int>` **get_platform_wall_layers**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:377
+msgid "Collision layers that will be included for detecting wall bodies that will act as moving platforms to be followed by the **CharacterBody3D**. By default, all wall bodies are ignored."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:387
+msgid ":ref:`float<class_float>` **safe_margin** = ``0.001`` :ref:`🔗<class_CharacterBody3D_property_safe_margin>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:391
+msgid "|void| **set_safe_margin**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:392
+msgid ":ref:`float<class_float>` **get_safe_margin**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:394
+msgid "Extra margin used for collision recovery when calling :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:396
+msgid "If the body is at least this close to another body, it will consider them to be colliding and will be pushed away before performing the actual motion."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:398
+msgid "A higher value means it's more flexible for detecting collision, which helps with consistently detecting walls and floors."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:400
+msgid "A lower value forces the collision algorithm to use more exact detection, so it can be used in cases that specifically require precision, e.g at very low scale to avoid visible jittering, or for stability with a stack of character bodies."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:410
+msgid ":ref:`bool<class_bool>` **slide_on_ceiling** = ``true`` :ref:`🔗<class_CharacterBody3D_property_slide_on_ceiling>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:414
+msgid "|void| **set_slide_on_ceiling_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:415
+msgid ":ref:`bool<class_bool>` **is_slide_on_ceiling_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:417
+msgid "If ``true``, during a jump against the ceiling, the body will slide, if ``false`` it will be stopped and will fall vertically."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:427
+msgid ":ref:`Vector3<class_Vector3>` **up_direction** = ``Vector3(0, 1, 0)`` :ref:`🔗<class_CharacterBody3D_property_up_direction>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:431
+msgid "|void| **set_up_direction**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:432
+msgid ":ref:`Vector3<class_Vector3>` **get_up_direction**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:434
+msgid "Vector pointing upwards, used to determine what is a wall and what is a floor (or a ceiling) when calling :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. Defaults to :ref:`Vector3.UP<class_Vector3_constant_UP>`. As the vector will be normalized it can't be equal to :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`, if you want all collisions to be reported as walls, consider using :ref:`MOTION_MODE_FLOATING<class_CharacterBody3D_constant_MOTION_MODE_FLOATING>` as :ref:`motion_mode<class_CharacterBody3D_property_motion_mode>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:444
+msgid ":ref:`Vector3<class_Vector3>` **velocity** = ``Vector3(0, 0, 0)`` :ref:`🔗<class_CharacterBody3D_property_velocity>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:448
+msgid "|void| **set_velocity**\\ (\\ value\\: :ref:`Vector3<class_Vector3>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:449
+msgid ":ref:`Vector3<class_Vector3>` **get_velocity**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:451
+msgid "Current velocity vector (typically meters per second), used and modified during calls to :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:453
+msgid "\\ **Note:** A common mistake is setting this property to the desired velocity multiplied by ``delta``, which produces a motion vector (typically in meters)."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:463
+msgid ":ref:`float<class_float>` **wall_min_slide_angle** = ``0.2617994`` :ref:`🔗<class_CharacterBody3D_property_wall_min_slide_angle>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:467
+msgid "|void| **set_wall_min_slide_angle**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:468
+msgid ":ref:`float<class_float>` **get_wall_min_slide_angle**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:470
+msgid "Minimum angle (in radians) where the body is allowed to slide when it encounters a wall. The default value equals 15 degrees. When :ref:`motion_mode<class_CharacterBody3D_property_motion_mode>` is :ref:`MOTION_MODE_GROUNDED<class_CharacterBody3D_constant_MOTION_MODE_GROUNDED>`, it only affects movement if :ref:`floor_block_on_wall<class_CharacterBody3D_property_floor_block_on_wall>` is ``true``."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:479
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:485
+msgid "|void| **apply_floor_snap**\\ (\\ ) :ref:`🔗<class_CharacterBody3D_method_apply_floor_snap>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:487
+msgid "Allows to manually apply a snap to the floor regardless of the body's velocity. This function does nothing when :ref:`is_on_floor()<class_CharacterBody3D_method_is_on_floor>` returns ``true``."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:497
+msgid ":ref:`float<class_float>` **get_floor_angle**\\ (\\ up_direction\\: :ref:`Vector3<class_Vector3>` = Vector3(0, 1, 0)\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_get_floor_angle>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:499
+msgid "Returns the floor's collision angle at the last collision point according to ``up_direction``, which is :ref:`Vector3.UP<class_Vector3_constant_UP>` by default. This value is always positive and only valid after calling :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>` and when :ref:`is_on_floor()<class_CharacterBody3D_method_is_on_floor>` returns ``true``."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:509
+msgid ":ref:`Vector3<class_Vector3>` **get_floor_normal**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_get_floor_normal>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:511
+msgid "Returns the collision normal of the floor at the last collision point. Only valid after calling :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>` and when :ref:`is_on_floor()<class_CharacterBody3D_method_is_on_floor>` returns ``true``."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:513
+#: ../../classes/class_characterbody3d.rst:623
+msgid "\\ **Warning:** The collision normal is not always the same as the surface normal."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:523
+msgid ":ref:`Vector3<class_Vector3>` **get_last_motion**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_get_last_motion>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:525
+msgid "Returns the last motion applied to the **CharacterBody3D** during the last call to :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. The movement can be split into multiple motions when sliding occurs, and this method return the last one, which is useful to retrieve the current direction of the movement."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:535
+msgid ":ref:`KinematicCollision3D<class_KinematicCollision3D>` **get_last_slide_collision**\\ (\\ ) :ref:`🔗<class_CharacterBody3D_method_get_last_slide_collision>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:537
+msgid "Returns a :ref:`KinematicCollision3D<class_KinematicCollision3D>` if a collision occurred. The returned value contains information about the latest collision that occurred during the last call to :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. Returns ``null`` if no collision occurred. See also :ref:`get_slide_collision()<class_CharacterBody3D_method_get_slide_collision>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:547
+msgid ":ref:`Vector3<class_Vector3>` **get_platform_angular_velocity**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_get_platform_angular_velocity>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:549
+msgid "Returns the angular velocity of the platform at the last collision point. Only valid after calling :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:559
+msgid ":ref:`Vector3<class_Vector3>` **get_platform_velocity**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_get_platform_velocity>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:561
+msgid "Returns the linear velocity of the platform at the last collision point. Only valid after calling :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:571
+msgid ":ref:`Vector3<class_Vector3>` **get_position_delta**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_get_position_delta>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:573
+msgid "Returns the travel (position delta) that occurred during the last call to :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:583
+msgid ":ref:`Vector3<class_Vector3>` **get_real_velocity**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_get_real_velocity>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:585
+msgid "Returns the current real velocity since the last call to :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. For example, when you climb a slope, you will move diagonally even though the velocity is horizontal. This method returns the diagonal movement, as opposed to :ref:`velocity<class_CharacterBody3D_property_velocity>` which returns the requested velocity."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:595
+msgid ":ref:`KinematicCollision3D<class_KinematicCollision3D>` **get_slide_collision**\\ (\\ slide_idx\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_CharacterBody3D_method_get_slide_collision>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:597
+msgid "Returns a :ref:`KinematicCollision3D<class_KinematicCollision3D>`, which contains information about a collision that occurred during the last call to :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. Since the body can collide several times in a single call to :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`, you must specify the index of the collision in the range 0 to (:ref:`get_slide_collision_count()<class_CharacterBody3D_method_get_slide_collision_count>` - 1). See also :ref:`get_last_slide_collision()<class_CharacterBody3D_method_get_last_slide_collision>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:607
+msgid ":ref:`int<class_int>` **get_slide_collision_count**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_get_slide_collision_count>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:609
+msgid "Returns the number of times the body collided and changed direction during the last call to :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:619
+msgid ":ref:`Vector3<class_Vector3>` **get_wall_normal**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_get_wall_normal>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:621
+msgid "Returns the collision normal of the wall at the last collision point. Only valid after calling :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>` and when :ref:`is_on_wall()<class_CharacterBody3D_method_is_on_wall>` returns ``true``."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:633
+msgid ":ref:`bool<class_bool>` **is_on_ceiling**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_is_on_ceiling>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:635
+msgid "Returns ``true`` if the body collided with the ceiling on the last call of :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. Otherwise, returns ``false``. The :ref:`up_direction<class_CharacterBody3D_property_up_direction>` and :ref:`floor_max_angle<class_CharacterBody3D_property_floor_max_angle>` are used to determine whether a surface is \"ceiling\" or not."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:645
+msgid ":ref:`bool<class_bool>` **is_on_ceiling_only**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_is_on_ceiling_only>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:647
+msgid "Returns ``true`` if the body collided only with the ceiling on the last call of :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. Otherwise, returns ``false``. The :ref:`up_direction<class_CharacterBody3D_property_up_direction>` and :ref:`floor_max_angle<class_CharacterBody3D_property_floor_max_angle>` are used to determine whether a surface is \"ceiling\" or not."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:657
+msgid ":ref:`bool<class_bool>` **is_on_floor**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_is_on_floor>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:659
+msgid "Returns ``true`` if the body collided with the floor on the last call of :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. Otherwise, returns ``false``. The :ref:`up_direction<class_CharacterBody3D_property_up_direction>` and :ref:`floor_max_angle<class_CharacterBody3D_property_floor_max_angle>` are used to determine whether a surface is \"floor\" or not."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:669
+msgid ":ref:`bool<class_bool>` **is_on_floor_only**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_is_on_floor_only>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:671
+msgid "Returns ``true`` if the body collided only with the floor on the last call of :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. Otherwise, returns ``false``. The :ref:`up_direction<class_CharacterBody3D_property_up_direction>` and :ref:`floor_max_angle<class_CharacterBody3D_property_floor_max_angle>` are used to determine whether a surface is \"floor\" or not."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:681
+msgid ":ref:`bool<class_bool>` **is_on_wall**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_is_on_wall>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:683
+msgid "Returns ``true`` if the body collided with a wall on the last call of :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. Otherwise, returns ``false``. The :ref:`up_direction<class_CharacterBody3D_property_up_direction>` and :ref:`floor_max_angle<class_CharacterBody3D_property_floor_max_angle>` are used to determine whether a surface is \"wall\" or not."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:693
+msgid ":ref:`bool<class_bool>` **is_on_wall_only**\\ (\\ ) |const| :ref:`🔗<class_CharacterBody3D_method_is_on_wall_only>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:695
+msgid "Returns ``true`` if the body collided only with a wall on the last call of :ref:`move_and_slide()<class_CharacterBody3D_method_move_and_slide>`. Otherwise, returns ``false``. The :ref:`up_direction<class_CharacterBody3D_property_up_direction>` and :ref:`floor_max_angle<class_CharacterBody3D_property_floor_max_angle>` are used to determine whether a surface is \"wall\" or not."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:705
+msgid ":ref:`bool<class_bool>` **move_and_slide**\\ (\\ ) :ref:`🔗<class_CharacterBody3D_method_move_and_slide>`"
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:707
+msgid "Moves the body based on :ref:`velocity<class_CharacterBody3D_property_velocity>`. If the body collides with another, it will slide along the other body rather than stop immediately. If the other body is a **CharacterBody3D** or :ref:`RigidBody3D<class_RigidBody3D>`, it will also be affected by the motion of the other body. You can use this to make moving and rotating platforms, or to make nodes push other nodes."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:709
+msgid "This method should be used in :ref:`Node._physics_process()<class_Node_private_method__physics_process>` (or in a method called by :ref:`Node._physics_process()<class_Node_private_method__physics_process>`), as it uses the physics step's ``delta`` value automatically in calculations. Otherwise, the simulation will run at an incorrect speed."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:711
+msgid "Modifies :ref:`velocity<class_CharacterBody3D_property_velocity>` if a slide collision occurred. To get the latest collision call :ref:`get_last_slide_collision()<class_CharacterBody3D_method_get_last_slide_collision>`, for more detailed information about collisions that occurred, use :ref:`get_slide_collision()<class_CharacterBody3D_method_get_slide_collision>`."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:713
+msgid "When the body touches a moving platform, the platform's velocity is automatically added to the body motion. If a collision occurs due to the platform's motion, it will always be first in the slide collisions."
+msgstr ""
+
+#: ../../classes/class_characterbody3d.rst:715
+msgid "Returns ``true`` if the body collided, otherwise, returns ``false``."
+msgstr ""

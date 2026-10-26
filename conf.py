@@ -90,6 +90,8 @@ supported_languages = {
     "fi": "Godot Engine %s dokumentaatio suomeksi",
     "it": "Godot Engine %s documentazione in italiano",
     "ja": "Godot Engine %sの日本語のドキュメント",
+    # FORK(godot-khmer-docs): Khmer language support added by this fork.
+    "km": "ឯកសារ Godot Engine %s ជាភាសាខ្មែរ",
     "ko": "Godot Engine %s 문서 (한국어)",
     "pl": "Dokumentacja Godot Engine %s w języku polskim",
     "pt_BR": "Documentação da Godot Engine %s em Português Brasileiro",
@@ -189,6 +191,11 @@ html_css_files = [
 if not on_rtd:
     html_css_files.append("css/dev.css")
 
+# FORK(godot-khmer-docs): the default theme fonts (Lato/Roboto) do not cover
+# Khmer script, so load a Khmer-capable webfont stack for km builds.
+if language == "km":
+    html_css_files.append("css/km_fonts.css")
+
 html_js_files = [
     "js/custom.js",
     ('https://plausible.godot.foundation/js/script.file-downloads.outbound-links.js',
@@ -247,8 +254,14 @@ rst_prolog = """
 # Godot localization is handled via https://github.com/godotengine/godot-docs-l10n
 # where the main docs repo is a submodule. Therefore the translated material is
 # actually in the parent folder of this conf.py, hence the "../".
-
-locale_dirs = ["../sphinx/po/"]
+#
+# FORK(godot-khmer-docs): this fork is self-contained (no sibling l10n repo).
+# Translation catalogs live inside the repository under `locales/`:
+#   locales/km/LC_MESSAGES/**/*.po   (Khmer translations)
+#   locales/pot/**/*.pot             (message templates, inventory for syncs)
+#   locales/images/**                (localized images, same layout as img/)
+#   locales/classes/km/              (localized class reference, optional)
+locale_dirs = ["locales/"]
 gettext_compact = False
 
 # We want to host the localized images in godot-docs-l10n, but Sphinx does not provide
@@ -275,7 +288,8 @@ def godot_get_image_filename_for_language(filename, env):
     resolve it when trying to concatenate with the original doc folder.
     """
     path = sphinx_original_get_image_filename_for_language(filename, env)
-    path = os.path.abspath(os.path.join("../images/", os.path.relpath(path, cwd)))
+    # FORK(godot-khmer-docs): localized images live in-repo under locales/images/.
+    path = os.path.abspath(os.path.join("locales/images/", os.path.relpath(path, cwd)))
     return path
 
 sphinx.util.i18n.get_image_filename_for_language = godot_get_image_filename_for_language
@@ -283,7 +297,9 @@ sphinx.util.i18n.get_image_filename_for_language = godot_get_image_filename_for_
 # Similar story for the localized class reference, it's out of tree and there doesn't
 # seem to be an easy way for us to tweak the toctree to take this into account.
 # So we're deleting the existing class reference and adding a symlink instead...
-if is_i18n and os.path.exists("../classes/" + language):
+# FORK(godot-khmer-docs): localized class reference (if any) lives in-repo
+# under locales/classes/<language>/ instead of the sibling l10n repository.
+if is_i18n and os.path.exists("locales/classes/" + language):
     import shutil
 
     if os.path.islink("classes"):  # Previously made symlink.
@@ -291,12 +307,16 @@ if is_i18n and os.path.exists("../classes/" + language):
     else:
         shutil.rmtree("classes")
 
-    os.symlink("../classes/" + language, "classes")
+    os.symlink("locales/classes/" + language, "classes")
 
 # Couldn't find a way to retrieve variables nor do advanced string
 # concat from reST, so had to hardcode this in the "epilog" added to
 # all pages. This is used in index.rst to display the Weblate badge.
 # On English pages, the badge points to the language-neutral engage page.
+# FORK(godot-khmer-docs): Khmer is not (yet) an official Weblate component for
+# godot-docs, so the badge would 404 for km. Treat km like en and point the
+# widget at the language-neutral engage page until an official component exists.
+neutral_badge_languages = ("en", "km")
 rst_epilog = """
 .. |weblate_widget| image:: https://hosted.weblate.org/widgets/godot-engine/{image_locale}/godot-docs/287x66-white.png
     :alt: Translation status
@@ -304,8 +324,8 @@ rst_epilog = """
     :width: 287
     :height: 66
 """.format(
-    image_locale="-" if language == "en" else language,
-    target_locale="" if language == "en" else "/" + language,
+    image_locale="-" if language in neutral_badge_languages else language,
+    target_locale="" if language in neutral_badge_languages else "/" + language,
 )
 
 # Needed so the table of contents is created for EPUB

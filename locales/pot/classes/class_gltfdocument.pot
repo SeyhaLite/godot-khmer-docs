@@ -1,0 +1,601 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_gltfdocument.rst:11
+msgid "GLTFDocument"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:13
+msgid "**Inherits:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:15
+msgid "**Inherited By:** :ref:`FBXDocument<class_FBXDocument>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:17
+msgid "Class for importing and exporting glTF files in and out of Godot."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:24
+msgid "GLTFDocument supports reading data from a glTF file, buffer, or Godot scene. This data can then be written to the filesystem, buffer, or used to create a Godot scene."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:26
+msgid "All of the data in a glTF scene is stored in the :ref:`GLTFState<class_GLTFState>` class. GLTFDocument processes state objects, but does not contain any scene data itself. GLTFDocument has member variables to store export configuration settings such as the image format, but is otherwise stateless. Multiple scenes can be processed with the same settings using the same GLTFDocument object and different :ref:`GLTFState<class_GLTFState>` objects."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:28
+msgid "GLTFDocument can be extended with arbitrary functionality by extending the :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>` class and registering it with GLTFDocument via :ref:`register_gltf_document_extension()<class_GLTFDocument_method_register_gltf_document_extension>`. This allows for custom data to be imported and exported."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:33
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:35
+msgid ":doc:`Runtime file loading and saving <../tutorials/io/runtime_file_loading_and_saving>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:37
+msgid "`glTF 'What the duck?' guide <https://www.khronos.org/files/gltf20-reference-guide.pdf>`__"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:39
+msgid "`Khronos glTF specification <https://registry.khronos.org/glTF/>`__"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:44
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:50
+#: ../../classes/class_gltfdocument.rst:54
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:50
+msgid ":ref:`fallback_image_format<class_GLTFDocument_property_fallback_image_format>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:50
+msgid "``\"None\"``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:52
+#: ../../classes/class_gltfdocument.rst:56
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:52
+msgid ":ref:`fallback_image_quality<class_GLTFDocument_property_fallback_image_quality>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:52
+msgid "``0.25``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:54
+msgid ":ref:`image_format<class_GLTFDocument_property_image_format>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:54
+msgid "``\"PNG\"``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:56
+msgid ":ref:`lossy_quality<class_GLTFDocument_property_lossy_quality>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:56
+msgid "``0.75``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:58
+msgid ":ref:`RootNodeMode<enum_GLTFDocument_RootNodeMode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:58
+msgid ":ref:`root_node_mode<class_GLTFDocument_property_root_node_mode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:58
+#: ../../classes/class_gltfdocument.rst:62
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:60
+msgid ":ref:`TextureMapMode<enum_GLTFDocument_TextureMapMode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:60
+msgid ":ref:`texture_map_mode<class_GLTFDocument_property_texture_map_mode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:60
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:62
+msgid ":ref:`VisibilityMode<enum_GLTFDocument_VisibilityMode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:62
+msgid ":ref:`visibility_mode<class_GLTFDocument_property_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:68
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:74
+#: ../../classes/class_gltfdocument.rst:76
+#: ../../classes/class_gltfdocument.rst:78
+#: ../../classes/class_gltfdocument.rst:94
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:74
+msgid ":ref:`append_from_buffer<class_GLTFDocument_method_append_from_buffer>`\\ (\\ bytes\\: :ref:`PackedByteArray<class_PackedByteArray>`, base_path\\: :ref:`String<class_String>`, state\\: :ref:`GLTFState<class_GLTFState>`, flags\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:76
+msgid ":ref:`append_from_file<class_GLTFDocument_method_append_from_file>`\\ (\\ path\\: :ref:`String<class_String>`, state\\: :ref:`GLTFState<class_GLTFState>`, flags\\: :ref:`int<class_int>` = 0, base_path\\: :ref:`String<class_String>` = \"\"\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:78
+msgid ":ref:`append_from_scene<class_GLTFDocument_method_append_from_scene>`\\ (\\ node\\: :ref:`Node<class_Node>`, state\\: :ref:`GLTFState<class_GLTFState>`, flags\\: :ref:`int<class_int>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:80
+#: ../../classes/class_gltfdocument.rst:88
+msgid ":ref:`GLTFObjectModelProperty<class_GLTFObjectModelProperty>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:80
+msgid ":ref:`export_object_model_property<class_GLTFDocument_method_export_object_model_property>`\\ (\\ state\\: :ref:`GLTFState<class_GLTFState>`, node_path\\: :ref:`NodePath<class_NodePath>`, godot_node\\: :ref:`Node<class_Node>`, gltf_node_index\\: :ref:`int<class_int>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:82
+msgid ":ref:`PackedByteArray<class_PackedByteArray>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:82
+msgid ":ref:`generate_buffer<class_GLTFDocument_method_generate_buffer>`\\ (\\ state\\: :ref:`GLTFState<class_GLTFState>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:84
+msgid ":ref:`Node<class_Node>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:84
+msgid ":ref:`generate_scene<class_GLTFDocument_method_generate_scene>`\\ (\\ state\\: :ref:`GLTFState<class_GLTFState>`, bake_fps\\: :ref:`float<class_float>` = 30, trimming\\: :ref:`bool<class_bool>` = false, remove_immutable_tracks\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:86
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:86
+msgid ":ref:`get_supported_gltf_extensions<class_GLTFDocument_method_get_supported_gltf_extensions>`\\ (\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:88
+msgid ":ref:`import_object_model_property<class_GLTFDocument_method_import_object_model_property>`\\ (\\ state\\: :ref:`GLTFState<class_GLTFState>`, json_pointer\\: :ref:`String<class_String>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:90
+#: ../../classes/class_gltfdocument.rst:92
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:90
+msgid ":ref:`register_gltf_document_extension<class_GLTFDocument_method_register_gltf_document_extension>`\\ (\\ extension\\: :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>`, first_priority\\: :ref:`bool<class_bool>` = false\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:92
+msgid ":ref:`unregister_gltf_document_extension<class_GLTFDocument_method_unregister_gltf_document_extension>`\\ (\\ extension\\: :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>`\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:94
+msgid ":ref:`write_to_filesystem<class_GLTFDocument_method_write_to_filesystem>`\\ (\\ state\\: :ref:`GLTFState<class_GLTFState>`, path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:104
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:110
+msgid "enum **RootNodeMode**: :ref:`🔗<enum_GLTFDocument_RootNodeMode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:116
+msgid ":ref:`RootNodeMode<enum_GLTFDocument_RootNodeMode>` **ROOT_NODE_MODE_SINGLE_ROOT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:118
+msgid "Treat the Godot scene's root node as the root node of the glTF file, and mark it as the single root node via the ``GODOT_single_root`` glTF extension. This will be parsed the same as :ref:`ROOT_NODE_MODE_KEEP_ROOT<class_GLTFDocument_constant_ROOT_NODE_MODE_KEEP_ROOT>` if the implementation does not support ``GODOT_single_root``."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:124
+msgid ":ref:`RootNodeMode<enum_GLTFDocument_RootNodeMode>` **ROOT_NODE_MODE_KEEP_ROOT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:126
+msgid "Treat the Godot scene's root node as the root node of the glTF file, but do not mark it as anything special. An extra root node will be generated when importing into Godot. This uses only vanilla glTF features. This is equivalent to the behavior in Godot 4.1 and earlier."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:132
+msgid ":ref:`RootNodeMode<enum_GLTFDocument_RootNodeMode>` **ROOT_NODE_MODE_MULTI_ROOT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:134
+msgid "Treat the Godot scene's root node as the name of the glTF scene, and add all of its children as root nodes of the glTF file. This uses only vanilla glTF features. This avoids an extra root node, but only the name of the Godot scene's root node will be preserved, as it will not be saved as a node."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:144
+msgid "enum **TextureMapMode**: :ref:`🔗<enum_GLTFDocument_TextureMapMode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:150
+msgid ":ref:`TextureMapMode<enum_GLTFDocument_TextureMapMode>` **TEXTURE_MAP_MODE_DO_NOT_REMAP** = ``0``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:152
+msgid "Import the texture maps in the glTF file as they are, without trying to fit them into specific texture slots suitable for Godot's built-in materials. This may be desirable if using the glTF file with custom shaders, but may not display correctly with Godot's built-in materials. This is equivalent to the behavior in Godot 4.6 and earlier."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:158
+msgid ":ref:`TextureMapMode<enum_GLTFDocument_TextureMapMode>` **TEXTURE_MAP_MODE_REMAP_TO_STANDARD_MATERIAL** = ``1``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:160
+msgid "Import the texture maps in the glTF file remapped to the most suitable texture slots based on Godot's :ref:`StandardMaterial3D<class_StandardMaterial3D>` class. This is the default behavior."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:170
+msgid "enum **VisibilityMode**: :ref:`🔗<enum_GLTFDocument_VisibilityMode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:176
+msgid ":ref:`VisibilityMode<enum_GLTFDocument_VisibilityMode>` **VISIBILITY_MODE_INCLUDE_REQUIRED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:178
+msgid "If the scene contains any non-visible nodes, include them, mark them as non-visible with ``KHR_node_visibility``, and require that importers respect their non-visibility. Downside: If the importer does not support ``KHR_node_visibility``, the file cannot be imported."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:184
+msgid ":ref:`VisibilityMode<enum_GLTFDocument_VisibilityMode>` **VISIBILITY_MODE_INCLUDE_OPTIONAL** = ``1``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:186
+msgid "If the scene contains any non-visible nodes, include them, mark them as non-visible with ``KHR_node_visibility``, and do not impose any requirements on importers. Downside: If the importer does not support ``KHR_node_visibility``, invisible objects will be visible."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:192
+msgid ":ref:`VisibilityMode<enum_GLTFDocument_VisibilityMode>` **VISIBILITY_MODE_EXCLUDE** = ``2``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:194
+msgid "If the scene contains any non-visible nodes, do not include them in the export. This is the same as the behavior in Godot 4.4 and earlier. Downside: Invisible nodes will not exist in the exported file."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:204
+msgid "flags **ImportFlags**: :ref:`🔗<enum_GLTFDocument_ImportFlags>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:210
+msgid ":ref:`ImportFlags<enum_GLTFDocument_ImportFlags>` **IMPORT_FLAG_GENERATE_TANGENT_ARRAYS** = ``8``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:212
+msgid "If ``true``, generate vertex tangents using `Mikktspace <http://www.mikktspace.com/>`__ if the input meshes don't have tangent data. When possible, it's recommended to let the 3D modeling software generate tangents on export instead of relying on this option. Tangents are required for correct display of normal and height maps, along with any material/shader features that require tangents."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:214
+msgid "If you don't need material features that require tangents, disabling this can reduce output file size and speed up importing if the source 3D file doesn't contain tangents."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:220
+msgid ":ref:`ImportFlags<enum_GLTFDocument_ImportFlags>` **IMPORT_FLAG_USE_NAMED_SKIN_BINDS** = ``16``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:222
+msgid "If checked, use named :ref:`Skin<class_Skin>`\\ s for animation. The :ref:`MeshInstance3D<class_MeshInstance3D>` node contains 3 properties of relevance here: a skeleton :ref:`NodePath<class_NodePath>` pointing to the :ref:`Skeleton3D<class_Skeleton3D>` node (usually ``..``), a mesh, and a skin:"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:224
+msgid "The :ref:`Skeleton3D<class_Skeleton3D>` node contains a list of bones with names, their pose and rest, a name, and a parent bone."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:226
+msgid "The mesh is all of the raw vertex data needed to display a mesh. In terms of the mesh, it knows how vertices are weight-painted and uses some internal numbering often imported from 3D modeling software."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:228
+msgid "The skin contains the information necessary to bind this mesh onto this Skeleton3D. For each of the internal bone IDs chosen by the 3D modeling software, it contains two things. Firstly, a matrix known as the Bind Pose Matrix, Inverse Bind Matrix, or IBM for short. Secondly, the :ref:`Skin<class_Skin>` contains each bone's name (if this flag is enabled), or the bone's index within the :ref:`Skeleton3D<class_Skeleton3D>` list (if this flag is disabled)."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:230
+msgid "Together, this information is enough to tell Godot how to use the bone poses in the :ref:`Skeleton3D<class_Skeleton3D>` node to render the mesh from each :ref:`MeshInstance3D<class_MeshInstance3D>`. Note that each :ref:`MeshInstance3D<class_MeshInstance3D>` may share binds, as is common in models exported from Blender, or each :ref:`MeshInstance3D<class_MeshInstance3D>` may use a separate :ref:`Skin<class_Skin>` object, as is common in models exported from other tools such as Maya."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:236
+msgid ":ref:`ImportFlags<enum_GLTFDocument_ImportFlags>` **IMPORT_FLAG_DISCARD_MESHES_AND_MATERIALS** = ``32``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:238
+msgid "Ignore meshes and materials on import. When importing a scene as an :ref:`AnimationLibrary<class_AnimationLibrary>`, this flag is always enabled."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:244
+msgid ":ref:`ImportFlags<enum_GLTFDocument_ImportFlags>` **IMPORT_FLAG_FORCE_DISABLE_MESH_COMPRESSION** = ``64``"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:246
+msgid "If ``true``, mesh compression will not be used. Consider enabling if you notice blocky artifacts in your mesh normals or UVs, or if you have meshes that are larger than a few thousand meters in each direction."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:255
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:261
+msgid ":ref:`String<class_String>` **fallback_image_format** = ``\"None\"`` :ref:`🔗<class_GLTFDocument_property_fallback_image_format>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:265
+msgid "|void| **set_fallback_image_format**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:266
+msgid ":ref:`String<class_String>` **get_fallback_image_format**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:268
+msgid "The user-friendly name of the fallback image format. This is used when exporting the glTF file, including writing to a file and writing to a byte array."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:270
+msgid "This property may only be one of \"None\", \"PNG\", or \"JPEG\", and is only used when the :ref:`image_format<class_GLTFDocument_property_image_format>` is not one of \"None\", \"PNG\", or \"JPEG\". If having multiple extension image formats is desired, that can be done using a :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>` class - this property only covers the use case of providing a base glTF fallback image when using a custom image format."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:280
+msgid ":ref:`float<class_float>` **fallback_image_quality** = ``0.25`` :ref:`🔗<class_GLTFDocument_property_fallback_image_quality>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:284
+msgid "|void| **set_fallback_image_quality**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:285
+msgid ":ref:`float<class_float>` **get_fallback_image_quality**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:287
+msgid "The quality of the fallback image, if any. For PNG files, this downscales the image on both dimensions by this factor. For JPEG files, this is the lossy quality of the image. A low value is recommended, since including multiple high quality images in a glTF file defeats the file size gains of using a more efficient image format."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:297
+msgid ":ref:`String<class_String>` **image_format** = ``\"PNG\"`` :ref:`🔗<class_GLTFDocument_property_image_format>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:301
+msgid "|void| **set_image_format**\\ (\\ value\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:302
+msgid ":ref:`String<class_String>` **get_image_format**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:304
+msgid "The user-friendly name of the export image format. This is used when exporting the glTF file, including writing to a file and writing to a byte array."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:306
+msgid "By default, Godot allows the following options: \"None\", \"PNG\", \"JPEG\", \"Lossless WebP\", and \"Lossy WebP\". Support for more image formats can be added in :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>` classes. A single extension class can provide multiple options for the specific format to use, or even an option that uses multiple formats at once."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:316
+msgid ":ref:`float<class_float>` **lossy_quality** = ``0.75`` :ref:`🔗<class_GLTFDocument_property_lossy_quality>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:320
+msgid "|void| **set_lossy_quality**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:321
+msgid ":ref:`float<class_float>` **get_lossy_quality**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:323
+msgid "If :ref:`image_format<class_GLTFDocument_property_image_format>` is a lossy image format, this determines the lossy quality of the image. On a range of ``0.0`` to ``1.0``, where ``0.0`` is the lowest quality and ``1.0`` is the highest quality. A lossy quality of ``1.0`` is not the same as lossless."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:333
+msgid ":ref:`RootNodeMode<enum_GLTFDocument_RootNodeMode>` **root_node_mode** = ``0`` :ref:`🔗<class_GLTFDocument_property_root_node_mode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:337
+msgid "|void| **set_root_node_mode**\\ (\\ value\\: :ref:`RootNodeMode<enum_GLTFDocument_RootNodeMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:338
+msgid ":ref:`RootNodeMode<enum_GLTFDocument_RootNodeMode>` **get_root_node_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:340
+msgid "How to process the root node during export. The default and recommended value is :ref:`ROOT_NODE_MODE_SINGLE_ROOT<class_GLTFDocument_constant_ROOT_NODE_MODE_SINGLE_ROOT>`."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:342
+msgid "\\ **Note:** Regardless of how the glTF file is exported, when importing, the root node type and name can be overridden in the scene import settings tab."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:352
+msgid ":ref:`TextureMapMode<enum_GLTFDocument_TextureMapMode>` **texture_map_mode** = ``1`` :ref:`🔗<class_GLTFDocument_property_texture_map_mode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:356
+msgid "|void| **set_texture_map_mode**\\ (\\ value\\: :ref:`TextureMapMode<enum_GLTFDocument_TextureMapMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:357
+msgid ":ref:`TextureMapMode<enum_GLTFDocument_TextureMapMode>` **get_texture_map_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:359
+msgid "How to handle texture maps during import. The default and recommended value is :ref:`TEXTURE_MAP_MODE_REMAP_TO_STANDARD_MATERIAL<class_GLTFDocument_constant_TEXTURE_MAP_MODE_REMAP_TO_STANDARD_MATERIAL>`, which automatically remaps from glTF's flexible texture map system to the more specific texture map slots in Godot's :ref:`StandardMaterial3D<class_StandardMaterial3D>` class. Alternatively, :ref:`TEXTURE_MAP_MODE_DO_NOT_REMAP<class_GLTFDocument_constant_TEXTURE_MAP_MODE_DO_NOT_REMAP>` can be used to preserve the original texture maps from the glTF file, which may be desirable if using the glTF file with custom shaders, but may not display correctly with Godot's built-in materials."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:369
+msgid ":ref:`VisibilityMode<enum_GLTFDocument_VisibilityMode>` **visibility_mode** = ``0`` :ref:`🔗<class_GLTFDocument_property_visibility_mode>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:373
+msgid "|void| **set_visibility_mode**\\ (\\ value\\: :ref:`VisibilityMode<enum_GLTFDocument_VisibilityMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:374
+msgid ":ref:`VisibilityMode<enum_GLTFDocument_VisibilityMode>` **get_visibility_mode**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:376
+msgid "How to deal with node visibility during export. This setting does nothing if all nodes are visible. The default and recommended value is :ref:`VISIBILITY_MODE_INCLUDE_REQUIRED<class_GLTFDocument_constant_VISIBILITY_MODE_INCLUDE_REQUIRED>`, which uses the ``KHR_node_visibility`` extension."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:385
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:391
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **append_from_buffer**\\ (\\ bytes\\: :ref:`PackedByteArray<class_PackedByteArray>`, base_path\\: :ref:`String<class_String>`, state\\: :ref:`GLTFState<class_GLTFState>`, flags\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_GLTFDocument_method_append_from_buffer>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:393
+msgid "Takes a :ref:`PackedByteArray<class_PackedByteArray>` defining a glTF and imports the data to the given :ref:`GLTFState<class_GLTFState>` object through the ``state`` parameter."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:395
+msgid "\\ **Note:** The ``base_path`` tells :ref:`append_from_buffer()<class_GLTFDocument_method_append_from_buffer>` where to find dependencies and can be empty."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:405
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **append_from_file**\\ (\\ path\\: :ref:`String<class_String>`, state\\: :ref:`GLTFState<class_GLTFState>`, flags\\: :ref:`int<class_int>` = 0, base_path\\: :ref:`String<class_String>` = \"\"\\ ) :ref:`🔗<class_GLTFDocument_method_append_from_file>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:407
+msgid "Takes a path to a glTF file and imports the data at that file path to the given :ref:`GLTFState<class_GLTFState>` object through the ``state`` parameter."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:409
+msgid "\\ **Note:** The ``base_path`` tells :ref:`append_from_file()<class_GLTFDocument_method_append_from_file>` where to find dependencies and can be empty."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:419
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **append_from_scene**\\ (\\ node\\: :ref:`Node<class_Node>`, state\\: :ref:`GLTFState<class_GLTFState>`, flags\\: :ref:`int<class_int>` = 0\\ ) :ref:`🔗<class_GLTFDocument_method_append_from_scene>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:421
+msgid "Takes a Godot Engine scene node and exports it and its descendants to the given :ref:`GLTFState<class_GLTFState>` object through the ``state`` parameter."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:431
+msgid ":ref:`GLTFObjectModelProperty<class_GLTFObjectModelProperty>` **export_object_model_property**\\ (\\ state\\: :ref:`GLTFState<class_GLTFState>`, node_path\\: :ref:`NodePath<class_NodePath>`, godot_node\\: :ref:`Node<class_Node>`, gltf_node_index\\: :ref:`int<class_int>`\\ ) |static| :ref:`🔗<class_GLTFDocument_method_export_object_model_property>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:433
+msgid "Determines a mapping between the given Godot ``node_path`` and the corresponding glTF Object Model JSON pointer(s) in the generated glTF file. The details of this mapping are returned in a :ref:`GLTFObjectModelProperty<class_GLTFObjectModelProperty>` object. Additional mappings can be supplied via the :ref:`GLTFDocumentExtension._import_object_model_property()<class_GLTFDocumentExtension_private_method__import_object_model_property>` callback method."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:443
+msgid ":ref:`PackedByteArray<class_PackedByteArray>` **generate_buffer**\\ (\\ state\\: :ref:`GLTFState<class_GLTFState>`\\ ) :ref:`🔗<class_GLTFDocument_method_generate_buffer>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:445
+msgid "Takes a :ref:`GLTFState<class_GLTFState>` object through the ``state`` parameter and returns a glTF :ref:`PackedByteArray<class_PackedByteArray>`."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:455
+msgid ":ref:`Node<class_Node>` **generate_scene**\\ (\\ state\\: :ref:`GLTFState<class_GLTFState>`, bake_fps\\: :ref:`float<class_float>` = 30, trimming\\: :ref:`bool<class_bool>` = false, remove_immutable_tracks\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_GLTFDocument_method_generate_scene>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:457
+msgid "Takes a :ref:`GLTFState<class_GLTFState>` object through the ``state`` parameter and returns a Godot Engine scene node."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:459
+msgid "The ``bake_fps`` parameter overrides the bake_fps in ``state``."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:469
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_supported_gltf_extensions**\\ (\\ ) |static| :ref:`🔗<class_GLTFDocument_method_get_supported_gltf_extensions>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:471
+msgid "Returns a list of all support glTF extensions, including extensions supported directly by the engine, and extensions supported by user plugins registering :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>` classes."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:473
+msgid "\\ **Note:** If this method is run before a GLTFDocumentExtension is registered, its extensions won't be included in the list. Be sure to only run this method after all extensions are registered. If you run this when the engine starts, consider waiting a frame before calling this method to ensure all extensions are registered."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:483
+msgid ":ref:`GLTFObjectModelProperty<class_GLTFObjectModelProperty>` **import_object_model_property**\\ (\\ state\\: :ref:`GLTFState<class_GLTFState>`, json_pointer\\: :ref:`String<class_String>`\\ ) |static| :ref:`🔗<class_GLTFDocument_method_import_object_model_property>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:485
+msgid "Determines a mapping between the given glTF Object Model ``json_pointer`` and the corresponding Godot node path(s) in the generated Godot scene. The details of this mapping are returned in a :ref:`GLTFObjectModelProperty<class_GLTFObjectModelProperty>` object. Additional mappings can be supplied via the :ref:`GLTFDocumentExtension._export_object_model_property()<class_GLTFDocumentExtension_private_method__export_object_model_property>` callback method."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:495
+msgid "|void| **register_gltf_document_extension**\\ (\\ extension\\: :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>`, first_priority\\: :ref:`bool<class_bool>` = false\\ ) |static| :ref:`🔗<class_GLTFDocument_method_register_gltf_document_extension>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:497
+msgid "Registers the given :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>` instance with GLTFDocument. If ``first_priority`` is ``true``, this extension will be run first. Otherwise, it will be run last."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:499
+msgid "\\ **Note:** Like GLTFDocument itself, all GLTFDocumentExtension classes must be stateless in order to function properly. If you need to store data, use the ``set_additional_data`` and ``get_additional_data`` methods in :ref:`GLTFState<class_GLTFState>` or :ref:`GLTFNode<class_GLTFNode>`."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:509
+msgid "|void| **unregister_gltf_document_extension**\\ (\\ extension\\: :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>`\\ ) |static| :ref:`🔗<class_GLTFDocument_method_unregister_gltf_document_extension>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:511
+msgid "Unregisters the given :ref:`GLTFDocumentExtension<class_GLTFDocumentExtension>` instance."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:521
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **write_to_filesystem**\\ (\\ state\\: :ref:`GLTFState<class_GLTFState>`, path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_GLTFDocument_method_write_to_filesystem>`"
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:523
+msgid "Takes a :ref:`GLTFState<class_GLTFState>` object through the ``state`` parameter and writes a glTF file to the filesystem."
+msgstr ""
+
+#: ../../classes/class_gltfdocument.rst:525
+msgid "\\ **Note:** The extension of the glTF file determines if it is a .glb binary file or a .gltf text file."
+msgstr ""

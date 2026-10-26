@@ -1,0 +1,121 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorials/scripting/pausing_games.rst:4
+msgid "Pausing games and process mode"
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:7
+msgid "Introduction"
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:9
+msgid "In most games it is desirable to, at some point, interrupt the game to do something else, such as taking a break or changing options. Implementing a fine-grained control for what can be paused (and what cannot) is a lot of work, so a simple framework for pausing is provided in Godot."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:16
+msgid "How pausing works"
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:18
+msgid "To pause the game the pause state must be set. This is done by assigning ``true`` to the :ref:`SceneTree.paused <class_SceneTree_property_paused>` property:"
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:30
+msgid "Doing this will cause two things. First, 2D and 3D physics will be stopped for all nodes. Second, the behavior of certain nodes will stop or start depending on their process mode."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:34
+msgid "The physics servers can be made active while the game is paused by using their ``set_active`` methods."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:38
+msgid "Process Modes"
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:40
+msgid "Each node in Godot has a \"Process Mode\" that defines when it processes. It can be found and changed under a node's :ref:`Node <class_Node>` properties in the inspector."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:45
+msgid "You can also alter the property with code:"
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:60
+msgid "This is what each mode tells a node to do:"
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:62
+msgid "**Inherit**: Process depending on the state of the parent, grandparent, etc. The first parent that has a non-Inherit state."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:64
+msgid "**Pausable**: Process the node (and its children in Inherit mode) only when the game is not paused."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:66
+msgid "**WhenPaused**: Process the node (and its children in Inherit mode) *only* when the game is paused."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:68
+msgid "**Always**: Process the node (and its children in Inherit mode) no matter what. Paused or not, this node will process."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:70
+msgid "**Disabled**: The node (and its children in Inherit mode) will not process at all."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:73
+msgid "By default, all nodes have this property in the \"Inherit\" state. If the parent is set to \"Inherit\", then the grandparent will be checked and so on. If a state can't be found in any of the grandparents, the pause state in SceneTree is used. This means that, by default, when the game is paused every node will be paused. Several things happen when a node stops processing."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:79
+msgid "The ``_process``, ``_physics_process``, ``_input``, and ``_input_event`` functions will not be called. However signals still work and cause their connected function to run, even if that function's script is attached to a node that is not currently being processed."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:83
+msgid "Animation nodes will pause their current animation, audio nodes will pause their current audio stream, and particles will pause. These resume automatically when the game is no longer paused."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:87
+msgid "It is important to note that even if a node is processing while the game is paused physics will **NOT** work for it by default. As stated earlier this is because the physics servers are turned off. The physics servers can be made active while the game is paused by using their ``set_active`` methods."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:93
+msgid "Pause menu example"
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:95
+msgid "Start by creating a button that will be used to pause the game."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:97
+msgid "Create a menu containing a close button, set the **Process Mode** of the menu's root node to **When Paused**, then hide the menu. Since the process mode is set to **When Paused** on the root node, all its children and grandchildren will inherit that process mode. This way, all the nodes in the menu will start processing when the game is paused."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:102
+msgid "Attach a script to the menu's root node, connect the pause button created earlier to a new method in the script, and inside that method pause the game and show the pause menu."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:120
+msgid "Finally, connect the menu's close button to a new method in the script. Inside that method, unpause the game and hide the pause menu."
+msgstr ""
+
+#: ../../tutorials/scripting/pausing_games.rst:138
+msgid "You should now have a working pause menu."
+msgstr ""

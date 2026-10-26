@@ -1,0 +1,172 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_audioeffectlimiter.rst:11
+msgid "AudioEffectLimiter"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:13
+msgid "**Deprecated:** Use :ref:`AudioEffectHardLimiter<class_AudioEffectHardLimiter>` instead."
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:15
+msgid "**Inherits:** :ref:`AudioEffect<class_AudioEffect>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:17
+msgid "Adds a soft-clip limiter audio effect to an audio bus."
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:24
+msgid "A \"limiter\" is an audio effect designed to stop audio signals from exceeding a specified volume threshold level, and usually works by decreasing the volume or soft-clipping the audio. Adding one in the Master bus is always recommended to prevent clipping when the volume goes above 0 dB."
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:26
+msgid "Soft clipping starts to decrease the peaks a little below the volume threshold level and progressively increases its effect as the input volume increases such that the threshold level is never exceeded."
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:28
+msgid "If hard clipping is desired, consider :ref:`AudioEffectDistortion.MODE_CLIP<class_AudioEffectDistortion_constant_MODE_CLIP>`."
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:33
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:35
+msgid ":doc:`Audio buses <../tutorials/audio/audio_buses>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:37
+msgid ":doc:`Audio effects <../tutorials/audio/audio_effects>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:42
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:48
+#: ../../classes/class_audioeffectlimiter.rst:50
+#: ../../classes/class_audioeffectlimiter.rst:52
+#: ../../classes/class_audioeffectlimiter.rst:54
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:48
+msgid ":ref:`ceiling_db<class_AudioEffectLimiter_property_ceiling_db>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:48
+msgid "``-0.1``"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:50
+msgid ":ref:`soft_clip_db<class_AudioEffectLimiter_property_soft_clip_db>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:50
+msgid "``2.0``"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:52
+msgid ":ref:`soft_clip_ratio<class_AudioEffectLimiter_property_soft_clip_ratio>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:52
+msgid "``10.0``"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:54
+msgid ":ref:`threshold_db<class_AudioEffectLimiter_property_threshold_db>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:54
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:64
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:70
+msgid ":ref:`float<class_float>` **ceiling_db** = ``-0.1`` :ref:`🔗<class_AudioEffectLimiter_property_ceiling_db>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:74
+msgid "|void| **set_ceiling_db**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:75
+msgid ":ref:`float<class_float>` **get_ceiling_db**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:77
+msgid "The waveform's maximum allowed value, in dB. Value can range from -20 to -0.1."
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:87
+msgid ":ref:`float<class_float>` **soft_clip_db** = ``2.0`` :ref:`🔗<class_AudioEffectLimiter_property_soft_clip_db>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:91
+msgid "|void| **set_soft_clip_db**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:92
+msgid ":ref:`float<class_float>` **get_soft_clip_db**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:94
+msgid "Modifies the volume of the limited waves, in dB. Value can range from 0 to 6."
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:104
+msgid ":ref:`float<class_float>` **soft_clip_ratio** = ``10.0`` :ref:`🔗<class_AudioEffectLimiter_property_soft_clip_ratio>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:108
+msgid "|void| **set_soft_clip_ratio**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:109
+msgid ":ref:`float<class_float>` **get_soft_clip_ratio**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:111
+msgid "This property has no effect on the audio. Use :ref:`AudioEffectHardLimiter<class_AudioEffectHardLimiter>` instead, as this Limiter effect is deprecated."
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:121
+msgid ":ref:`float<class_float>` **threshold_db** = ``0.0`` :ref:`🔗<class_AudioEffectLimiter_property_threshold_db>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:125
+msgid "|void| **set_threshold_db**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:126
+msgid ":ref:`float<class_float>` **get_threshold_db**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectlimiter.rst:128
+msgid "The volume threshold level from which the limiter begins to be active, in dB. Value can range from -30 to 0."
+msgstr ""

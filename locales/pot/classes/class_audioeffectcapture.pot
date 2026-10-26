@@ -1,0 +1,216 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_audioeffectcapture.rst:11
+msgid "AudioEffectCapture"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:13
+msgid "**Inherits:** :ref:`AudioEffect<class_AudioEffect>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:15
+msgid "Exposes audio samples from an audio bus in real-time, such that it can be accessed as data."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:22
+msgid "Copies all audio frames, also known as \"samples\" or \"audio samples\", from the attached audio bus into its internal ring buffer. This effect does not alter the audio. Can be used for storing real-time audio data for playback, and for creating real-time audio visualizations, like an oscilloscope."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:24
+msgid "Application code should consume these audio frames from this ring buffer using :ref:`get_buffer()<class_AudioEffectCapture_method_get_buffer>` and process it as needed, for example to capture data from an :ref:`AudioStreamMicrophone<class_AudioStreamMicrophone>`, implement application-defined effects, or to transmit audio over the network. When capturing audio data from a microphone, the format of the samples will be stereo 32-bit floating-point PCM."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:26
+msgid "Unlike :ref:`AudioEffectRecord<class_AudioEffectRecord>`, this effect only returns the raw audio samples instead of encoding them into an :ref:`AudioStream<class_AudioStream>`."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:33
+msgid ":doc:`Audio buses <../tutorials/audio/audio_buses>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:38
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:44
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:44
+msgid ":ref:`buffer_length<class_AudioEffectCapture_property_buffer_length>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:44
+msgid "``0.1``"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:50
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:56
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:56
+msgid ":ref:`can_get_buffer<class_AudioEffectCapture_method_can_get_buffer>`\\ (\\ frames\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:58
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:58
+msgid ":ref:`clear_buffer<class_AudioEffectCapture_method_clear_buffer>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:60
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:60
+msgid ":ref:`get_buffer<class_AudioEffectCapture_method_get_buffer>`\\ (\\ frames\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:62
+#: ../../classes/class_audioeffectcapture.rst:64
+#: ../../classes/class_audioeffectcapture.rst:66
+#: ../../classes/class_audioeffectcapture.rst:68
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:62
+msgid ":ref:`get_buffer_length_frames<class_AudioEffectCapture_method_get_buffer_length_frames>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:64
+msgid ":ref:`get_discarded_frames<class_AudioEffectCapture_method_get_discarded_frames>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:66
+msgid ":ref:`get_frames_available<class_AudioEffectCapture_method_get_frames_available>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:68
+msgid ":ref:`get_pushed_frames<class_AudioEffectCapture_method_get_pushed_frames>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:78
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:84
+msgid ":ref:`float<class_float>` **buffer_length** = ``0.1`` :ref:`🔗<class_AudioEffectCapture_property_buffer_length>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:88
+msgid "|void| **set_buffer_length**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:89
+msgid ":ref:`float<class_float>` **get_buffer_length**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:91
+msgid "Length of the internal ring buffer, in seconds. Higher values keep data around for longer, but require more memory. Value can range from 0.01 to 10."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:93
+msgid "\\ **Note:** Setting the buffer length will have no effect if already initialized."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:102
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:108
+msgid ":ref:`bool<class_bool>` **can_get_buffer**\\ (\\ frames\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_AudioEffectCapture_method_can_get_buffer>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:110
+msgid "Returns ``true`` if at least ``frames`` samples are available to read in the internal ring buffer."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:120
+msgid "|void| **clear_buffer**\\ (\\ ) :ref:`🔗<class_AudioEffectCapture_method_clear_buffer>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:122
+msgid "Clears the internal ring buffer."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:124
+msgid "\\ **Note:** Calling this during a capture can cause the loss of samples which causes popping in the playback."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:134
+msgid ":ref:`PackedVector2Array<class_PackedVector2Array>` **get_buffer**\\ (\\ frames\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_AudioEffectCapture_method_get_buffer>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:136
+msgid "Gets the next ``frames`` samples from the internal ring buffer."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:138
+msgid "Returns a :ref:`PackedVector2Array<class_PackedVector2Array>` containing exactly ``frames`` samples if available, or an empty :ref:`PackedVector2Array<class_PackedVector2Array>` if insufficient data was available."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:140
+msgid "The samples are signed floating-point PCM between ``-1`` and ``1``. You will have to scale them if you want to use them as 8 or 16-bit integer samples. (``v = 0x7fff * samples[0].x``)"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:150
+msgid ":ref:`int<class_int>` **get_buffer_length_frames**\\ (\\ ) |const| :ref:`🔗<class_AudioEffectCapture_method_get_buffer_length_frames>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:152
+msgid "Returns the total size of the internal ring buffer in number of samples."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:162
+msgid ":ref:`int<class_int>` **get_discarded_frames**\\ (\\ ) |const| :ref:`🔗<class_AudioEffectCapture_method_get_discarded_frames>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:164
+msgid "Returns the number of samples discarded from the audio bus due to full buffer."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:174
+msgid ":ref:`int<class_int>` **get_frames_available**\\ (\\ ) |const| :ref:`🔗<class_AudioEffectCapture_method_get_frames_available>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:176
+msgid "Returns the number of samples available to read using :ref:`get_buffer()<class_AudioEffectCapture_method_get_buffer>`."
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:186
+msgid ":ref:`int<class_int>` **get_pushed_frames**\\ (\\ ) |const| :ref:`🔗<class_AudioEffectCapture_method_get_pushed_frames>`"
+msgstr ""
+
+#: ../../classes/class_audioeffectcapture.rst:188
+msgid "Returns the number of samples inserted from the audio bus."
+msgstr ""

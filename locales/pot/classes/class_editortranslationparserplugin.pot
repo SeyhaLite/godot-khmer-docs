@@ -1,0 +1,118 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editortranslationparserplugin.rst:11
+msgid "EditorTranslationParserPlugin"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:15
+msgid "Plugin for adding custom parsers to extract strings that are to be translated from custom files (.csv, .json etc.)."
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:22
+msgid "**EditorTranslationParserPlugin** is invoked when a file is being parsed to extract strings that require translation. To define the parsing and string extraction logic, override the :ref:`_parse_file()<class_EditorTranslationParserPlugin_private_method__parse_file>` method in script."
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:24
+msgid "The return value should be an :ref:`Array<class_Array>` of :ref:`PackedStringArray<class_PackedStringArray>`\\ s, one for each extracted translatable string. Each entry should contain ``[msgid, msgctxt, msgid_plural, comment, source_line]``, where all except ``msgid`` are optional. Empty strings will be ignored."
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:26
+msgid "The extracted strings will be written into a translation template file selected by user under \"Template Generation\" in \"Localization\" tab in \"Project Settings\" menu."
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:28
+msgid "Below shows an example of a custom parser that extracts strings from a CSV file to write into a template."
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:81
+msgid "To add a translatable string associated with a context, plural, comment, or source line:"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:106
+msgid "\\ **Note:** If you override parsing logic for standard script types (GDScript, C#, etc.), it would be better to load the ``path`` argument using :ref:`ResourceLoader.load()<class_ResourceLoader_method_load>`. This is because built-in scripts are loaded as :ref:`Resource<class_Resource>` type, not :ref:`FileAccess<class_FileAccess>` type. For example:"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:137
+msgid "Alternatively, the plugin can directly modify the final list of strings, by implementing :ref:`_customize_strings()<class_EditorTranslationParserPlugin_private_method__customize_strings>`."
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:139
+msgid "To use **EditorTranslationParserPlugin**, register it using the :ref:`EditorPlugin.add_translation_parser_plugin()<class_EditorPlugin_method_add_translation_parser_plugin>` method first."
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:144
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:150
+#: ../../classes/class_editortranslationparserplugin.rst:154
+msgid ":ref:`Array<class_Array>`\\[:ref:`PackedStringArray<class_PackedStringArray>`\\]"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:150
+msgid ":ref:`_customize_strings<class_EditorTranslationParserPlugin_private_method__customize_strings>`\\ (\\ strings\\: :ref:`Array<class_Array>`\\[:ref:`PackedStringArray<class_PackedStringArray>`\\]\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:152
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:152
+msgid ":ref:`_get_recognized_extensions<class_EditorTranslationParserPlugin_private_method__get_recognized_extensions>`\\ (\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:154
+msgid ":ref:`_parse_file<class_EditorTranslationParserPlugin_private_method__parse_file>`\\ (\\ path\\: :ref:`String<class_String>`\\ ) |virtual|"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:164
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:170
+msgid ":ref:`Array<class_Array>`\\[:ref:`PackedStringArray<class_PackedStringArray>`\\] **_customize_strings**\\ (\\ strings\\: :ref:`Array<class_Array>`\\[:ref:`PackedStringArray<class_PackedStringArray>`\\]\\ ) |virtual| |const| :ref:`🔗<class_EditorTranslationParserPlugin_private_method__customize_strings>`"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:172
+msgid "Called after parsing all files. You can modify the ``strings`` array to add or remove entries from the final list of strings, then return it after modifications. Each entry is a :ref:`PackedStringArray<class_PackedStringArray>` like explained in the **EditorTranslationParserPlugin**'s description."
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:196
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **_get_recognized_extensions**\\ (\\ ) |virtual| |const| :ref:`🔗<class_EditorTranslationParserPlugin_private_method__get_recognized_extensions>`"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:198
+msgid "Gets the list of file extensions to associate with this parser, e.g. ``[\"csv\"]``."
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:208
+msgid ":ref:`Array<class_Array>`\\[:ref:`PackedStringArray<class_PackedStringArray>`\\] **_parse_file**\\ (\\ path\\: :ref:`String<class_String>`\\ ) |virtual| :ref:`🔗<class_EditorTranslationParserPlugin_private_method__parse_file>`"
+msgstr ""
+
+#: ../../classes/class_editortranslationparserplugin.rst:210
+msgid "Override this method to define a custom parsing logic to extract the translatable strings."
+msgstr ""

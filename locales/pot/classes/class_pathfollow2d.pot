@@ -1,0 +1,227 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_pathfollow2d.rst:11
+msgid "PathFollow2D"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:13
+msgid "**Inherits:** :ref:`Node2D<class_Node2D>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:15
+msgid "Point sampler for a :ref:`Path2D<class_Path2D>`."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:22
+msgid "This node takes its parent :ref:`Path2D<class_Path2D>`, and returns the coordinates of a point within it, given a distance from the first vertex."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:24
+msgid "It is useful for making other nodes follow a path, without coding the movement pattern. For that, the nodes must be children of this node. The descendant nodes will then move accordingly when setting the :ref:`progress<class_PathFollow2D_property_progress>` in this node."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:29
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:35
+#: ../../classes/class_pathfollow2d.rst:39
+#: ../../classes/class_pathfollow2d.rst:45
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:35
+msgid ":ref:`cubic_interp<class_PathFollow2D_property_cubic_interp>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:35
+#: ../../classes/class_pathfollow2d.rst:39
+#: ../../classes/class_pathfollow2d.rst:45
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:37
+#: ../../classes/class_pathfollow2d.rst:41
+#: ../../classes/class_pathfollow2d.rst:43
+#: ../../classes/class_pathfollow2d.rst:47
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:37
+msgid ":ref:`h_offset<class_PathFollow2D_property_h_offset>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:37
+#: ../../classes/class_pathfollow2d.rst:41
+#: ../../classes/class_pathfollow2d.rst:43
+#: ../../classes/class_pathfollow2d.rst:47
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:39
+msgid ":ref:`loop<class_PathFollow2D_property_loop>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:41
+msgid ":ref:`progress<class_PathFollow2D_property_progress>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:43
+msgid ":ref:`progress_ratio<class_PathFollow2D_property_progress_ratio>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:45
+msgid ":ref:`rotates<class_PathFollow2D_property_rotates>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:47
+msgid ":ref:`v_offset<class_PathFollow2D_property_v_offset>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:57
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:63
+msgid ":ref:`bool<class_bool>` **cubic_interp** = ``true`` :ref:`🔗<class_PathFollow2D_property_cubic_interp>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:67
+msgid "|void| **set_cubic_interpolation**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:68
+msgid ":ref:`bool<class_bool>` **get_cubic_interpolation**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:70
+msgid "If ``true``, the position between two cached points is interpolated cubically, and linearly otherwise."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:72
+msgid "The points along the :ref:`Curve2D<class_Curve2D>` of the :ref:`Path2D<class_Path2D>` are precomputed before use, for faster calculations. The point at the requested offset is then calculated interpolating between two adjacent cached points. This may present a problem if the curve makes sharp turns, as the cached points may not follow the curve closely enough."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:74
+msgid "There are two answers to this problem: either increase the number of cached points and increase memory consumption, or make a cubic interpolation between two points at the cost of (slightly) slower calculations."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:84
+msgid ":ref:`float<class_float>` **h_offset** = ``0.0`` :ref:`🔗<class_PathFollow2D_property_h_offset>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:88
+msgid "|void| **set_h_offset**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:89
+msgid ":ref:`float<class_float>` **get_h_offset**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:91
+msgid "The node's offset along the curve."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:101
+msgid ":ref:`bool<class_bool>` **loop** = ``true`` :ref:`🔗<class_PathFollow2D_property_loop>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:105
+msgid "|void| **set_loop**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:106
+msgid ":ref:`bool<class_bool>` **has_loop**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:108
+msgid "If ``true``, any offset outside the path's length will wrap around, instead of stopping at the ends. Use it for cyclic paths."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:118
+msgid ":ref:`float<class_float>` **progress** = ``0.0`` :ref:`🔗<class_PathFollow2D_property_progress>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:122
+msgid "|void| **set_progress**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:123
+msgid ":ref:`float<class_float>` **get_progress**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:125
+msgid "The distance along the path, in pixels. Changing this value sets this node's position to a point within the path."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:135
+msgid ":ref:`float<class_float>` **progress_ratio** = ``0.0`` :ref:`🔗<class_PathFollow2D_property_progress_ratio>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:139
+msgid "|void| **set_progress_ratio**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:140
+msgid ":ref:`float<class_float>` **get_progress_ratio**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:142
+msgid "The distance along the path as a number in the range 0.0 (for the first vertex) to 1.0 (for the last). This is just another way of expressing the progress within the path, as the offset supplied is multiplied internally by the path's length."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:144
+msgid "It can be set or get only if the **PathFollow2D** is the child of a :ref:`Path2D<class_Path2D>` which is part of the scene tree, and that this :ref:`Path2D<class_Path2D>` has a :ref:`Curve2D<class_Curve2D>` with a non-zero length. Otherwise, trying to set this field will print an error, and getting this field will return ``0.0``."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:154
+msgid ":ref:`bool<class_bool>` **rotates** = ``true`` :ref:`🔗<class_PathFollow2D_property_rotates>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:158
+msgid "|void| **set_rotates**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:159
+msgid ":ref:`bool<class_bool>` **is_rotating**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:161
+msgid "If ``true``, this node rotates to follow the path, with the +X direction facing forward on the path."
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:171
+msgid ":ref:`float<class_float>` **v_offset** = ``0.0`` :ref:`🔗<class_PathFollow2D_property_v_offset>`"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:175
+msgid "|void| **set_v_offset**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:176
+msgid ":ref:`float<class_float>` **get_v_offset**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_pathfollow2d.rst:178
+msgid "The node's offset perpendicular to the curve."
+msgstr ""

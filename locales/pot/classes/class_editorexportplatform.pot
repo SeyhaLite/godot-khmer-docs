@@ -1,0 +1,536 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_editorexportplatform.rst:11
+msgid "EditorExportPlatform"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:13
+msgid "**Inherits:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:15
+msgid "**Inherited By:** :ref:`EditorExportPlatformAndroid<class_EditorExportPlatformAndroid>`, :ref:`EditorExportPlatformAppleEmbedded<class_EditorExportPlatformAppleEmbedded>`, :ref:`EditorExportPlatformExtension<class_EditorExportPlatformExtension>`, :ref:`EditorExportPlatformMacOS<class_EditorExportPlatformMacOS>`, :ref:`EditorExportPlatformPC<class_EditorExportPlatformPC>`, :ref:`EditorExportPlatformWeb<class_EditorExportPlatformWeb>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:17
+msgid "Identifies a supported export platform, and internally provides the functionality of exporting to that platform."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:24
+msgid "Base resource that provides the functionality of exporting a release build of a project to a platform, from the editor. Stores platform-specific metadata such as the name and supported features of the platform, and performs the exporting of projects, PCK files, and ZIP files. Uses an export template for the platform provided at the time of project exporting."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:26
+msgid "Used in scripting by :ref:`EditorExportPlugin<class_EditorExportPlugin>` to configure platform-specific customization of scenes and resources. See :ref:`EditorExportPlugin._begin_customize_scenes()<class_EditorExportPlugin_private_method__begin_customize_scenes>` and :ref:`EditorExportPlugin._begin_customize_resources()<class_EditorExportPlugin_private_method__begin_customize_resources>` for more details."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:31
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:37
+#: ../../classes/class_editorexportplatform.rst:39
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:37
+msgid ":ref:`add_message<class_EditorExportPlatform_method_add_message>`\\ (\\ type\\: :ref:`ExportMessageType<enum_EditorExportPlatform_ExportMessageType>`, category\\: :ref:`String<class_String>`, message\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:39
+msgid ":ref:`clear_messages<class_EditorExportPlatform_method_clear_messages>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:41
+msgid ":ref:`EditorExportPreset<class_EditorExportPreset>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:41
+msgid ":ref:`create_preset<class_EditorExportPlatform_method_create_preset>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:43
+#: ../../classes/class_editorexportplatform.rst:45
+#: ../../classes/class_editorexportplatform.rst:47
+#: ../../classes/class_editorexportplatform.rst:49
+#: ../../classes/class_editorexportplatform.rst:51
+#: ../../classes/class_editorexportplatform.rst:53
+#: ../../classes/class_editorexportplatform.rst:85
+#: ../../classes/class_editorexportplatform.rst:87
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:43
+msgid ":ref:`export_pack<class_EditorExportPlatform_method_export_pack>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\] = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:45
+msgid ":ref:`export_pack_patch<class_EditorExportPlatform_method_export_pack_patch>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, patches\\: :ref:`PackedStringArray<class_PackedStringArray>` = PackedStringArray(), flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\] = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:47
+msgid ":ref:`export_project<class_EditorExportPlatform_method_export_project>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\] = 0, notify\\: :ref:`bool<class_bool>` = true\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:49
+msgid ":ref:`export_project_files<class_EditorExportPlatform_method_export_project_files>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, save_cb\\: :ref:`Callable<class_Callable>`, shared_cb\\: :ref:`Callable<class_Callable>` = Callable()\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:51
+msgid ":ref:`export_zip<class_EditorExportPlatform_method_export_zip>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\] = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:53
+msgid ":ref:`export_zip_patch<class_EditorExportPlatform_method_export_zip_patch>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, patches\\: :ref:`PackedStringArray<class_PackedStringArray>` = PackedStringArray(), flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\] = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:55
+#: ../../classes/class_editorexportplatform.rst:63
+#: ../../classes/class_editorexportplatform.rst:77
+#: ../../classes/class_editorexportplatform.rst:79
+#: ../../classes/class_editorexportplatform.rst:81
+#: ../../classes/class_editorexportplatform.rst:83
+msgid ":ref:`Dictionary<class_Dictionary>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:55
+msgid ":ref:`find_export_template<class_EditorExportPlatform_method_find_export_template>`\\ (\\ template_file_name\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:57
+#: ../../classes/class_editorexportplatform.rst:61
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:57
+msgid ":ref:`gen_export_flags<class_EditorExportPlatform_method_gen_export_flags>`\\ (\\ flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\]\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:59
+msgid ":ref:`Array<class_Array>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:59
+msgid ":ref:`get_current_presets<class_EditorExportPlatform_method_get_current_presets>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:61
+msgid ":ref:`get_forced_export_files<class_EditorExportPlatform_method_get_forced_export_files>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>` = null\\ ) |static|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:63
+msgid ":ref:`get_internal_export_files<class_EditorExportPlatform_method_get_internal_export_files>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:65
+#: ../../classes/class_editorexportplatform.rst:69
+#: ../../classes/class_editorexportplatform.rst:73
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:65
+msgid ":ref:`get_message_category<class_EditorExportPlatform_method_get_message_category>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:67
+#: ../../classes/class_editorexportplatform.rst:89
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:67
+msgid ":ref:`get_message_count<class_EditorExportPlatform_method_get_message_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:69
+msgid ":ref:`get_message_text<class_EditorExportPlatform_method_get_message_text>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:71
+#: ../../classes/class_editorexportplatform.rst:75
+msgid ":ref:`ExportMessageType<enum_EditorExportPlatform_ExportMessageType>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:71
+msgid ":ref:`get_message_type<class_EditorExportPlatform_method_get_message_type>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:73
+msgid ":ref:`get_os_name<class_EditorExportPlatform_method_get_os_name>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:75
+msgid ":ref:`get_worst_message_type<class_EditorExportPlatform_method_get_worst_message_type>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:77
+msgid ":ref:`save_pack<class_EditorExportPlatform_method_save_pack>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, embed\\: :ref:`bool<class_bool>` = false\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:79
+msgid ":ref:`save_pack_patch<class_EditorExportPlatform_method_save_pack_patch>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:81
+msgid ":ref:`save_zip<class_EditorExportPlatform_method_save_zip>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:83
+msgid ":ref:`save_zip_patch<class_EditorExportPlatform_method_save_zip_patch>`\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`\\ )"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:85
+msgid ":ref:`ssh_push_to_remote<class_EditorExportPlatform_method_ssh_push_to_remote>`\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`String<class_String>`, scp_args\\: :ref:`PackedStringArray<class_PackedStringArray>`, src_file\\: :ref:`String<class_String>`, dst_file\\: :ref:`String<class_String>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:87
+msgid ":ref:`ssh_run_on_remote<class_EditorExportPlatform_method_ssh_run_on_remote>`\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`String<class_String>`, ssh_arg\\: :ref:`PackedStringArray<class_PackedStringArray>`, cmd_args\\: :ref:`String<class_String>`, output\\: :ref:`Array<class_Array>` = [], port_fwd\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:89
+msgid ":ref:`ssh_run_on_remote_no_wait<class_EditorExportPlatform_method_ssh_run_on_remote_no_wait>`\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`String<class_String>`, ssh_args\\: :ref:`PackedStringArray<class_PackedStringArray>`, cmd_args\\: :ref:`String<class_String>`, port_fwd\\: :ref:`int<class_int>` = -1\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:99
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:105
+msgid "enum **ExportMessageType**: :ref:`🔗<enum_EditorExportPlatform_ExportMessageType>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:111
+msgid ":ref:`ExportMessageType<enum_EditorExportPlatform_ExportMessageType>` **EXPORT_MESSAGE_NONE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:113
+msgid "Invalid message type used as the default value when no type is specified."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:119
+msgid ":ref:`ExportMessageType<enum_EditorExportPlatform_ExportMessageType>` **EXPORT_MESSAGE_INFO** = ``1``"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:121
+msgid "Message type for informational messages that have no effect on the export."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:127
+msgid ":ref:`ExportMessageType<enum_EditorExportPlatform_ExportMessageType>` **EXPORT_MESSAGE_WARNING** = ``2``"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:129
+msgid "Message type for warning messages that should be addressed but still allow to complete the export."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:135
+msgid ":ref:`ExportMessageType<enum_EditorExportPlatform_ExportMessageType>` **EXPORT_MESSAGE_ERROR** = ``3``"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:137
+msgid "Message type for error messages that must be addressed and fail the export."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:147
+msgid "flags **DebugFlags**: :ref:`🔗<enum_EditorExportPlatform_DebugFlags>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:153
+msgid ":ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>` **DEBUG_FLAG_DUMB_CLIENT** = ``1``"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:155
+msgid "Flag is set if the remotely debugged project is expected to use the remote file system. If set, :ref:`gen_export_flags()<class_EditorExportPlatform_method_gen_export_flags>` will append ``--remote-fs`` and ``--remote-fs-password`` (if :ref:`EditorSettings.filesystem/file_server/password<class_EditorSettings_property_filesystem/file_server/password>` is defined) command line arguments to the returned list."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:161
+msgid ":ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>` **DEBUG_FLAG_REMOTE_DEBUG** = ``2``"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:163
+msgid "Flag is set if remote debug is enabled. If set, :ref:`gen_export_flags()<class_EditorExportPlatform_method_gen_export_flags>` will append ``--remote-debug`` and ``--breakpoints`` (if breakpoints are selected in the script editor or added by the plugin) command line arguments to the returned list."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:169
+msgid ":ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>` **DEBUG_FLAG_REMOTE_DEBUG_LOCALHOST** = ``4``"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:171
+msgid "Flag is set if remotely debugged project is running on the localhost. If set, :ref:`gen_export_flags()<class_EditorExportPlatform_method_gen_export_flags>` will use ``localhost`` instead of :ref:`EditorSettings.network/debug/remote_host<class_EditorSettings_property_network/debug/remote_host>` as remote debugger host."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:177
+msgid ":ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>` **DEBUG_FLAG_VIEW_COLLISIONS** = ``8``"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:179
+msgid "Flag is set if the \"Visible Collision Shapes\" remote debug option is enabled. If set, :ref:`gen_export_flags()<class_EditorExportPlatform_method_gen_export_flags>` will append the ``--debug-collisions`` command line argument to the returned list."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:185
+msgid ":ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>` **DEBUG_FLAG_VIEW_NAVIGATION** = ``16``"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:187
+msgid "Flag is set if the \"Visible Navigation\" remote debug option is enabled. If set, :ref:`gen_export_flags()<class_EditorExportPlatform_method_gen_export_flags>` will append the ``--debug-navigation`` command line argument to the returned list."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:196
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:202
+msgid "|void| **add_message**\\ (\\ type\\: :ref:`ExportMessageType<enum_EditorExportPlatform_ExportMessageType>`, category\\: :ref:`String<class_String>`, message\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorExportPlatform_method_add_message>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:204
+msgid "Adds a message to the export log that will be displayed when exporting ends."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:214
+msgid "|void| **clear_messages**\\ (\\ ) :ref:`🔗<class_EditorExportPlatform_method_clear_messages>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:216
+msgid "Clears the export log."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:226
+msgid ":ref:`EditorExportPreset<class_EditorExportPreset>` **create_preset**\\ (\\ ) :ref:`🔗<class_EditorExportPlatform_method_create_preset>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:228
+msgid "Create a new preset for this platform."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:238
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **export_pack**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\] = 0\\ ) :ref:`🔗<class_EditorExportPlatform_method_export_pack>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:240
+msgid "Creates a PCK archive at ``path`` for the specified ``preset``."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:250
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **export_pack_patch**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, patches\\: :ref:`PackedStringArray<class_PackedStringArray>` = PackedStringArray(), flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\] = 0\\ ) :ref:`🔗<class_EditorExportPlatform_method_export_pack_patch>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:252
+msgid "Creates a patch PCK archive at ``path`` for the specified ``preset``, containing only the files that have changed since the last patch."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:254
+#: ../../classes/class_editorexportplatform.rst:310
+msgid "\\ **Note:** ``patches`` is an optional override of the set of patches defined in the export preset. When empty the patches defined in the export preset will be used instead."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:264
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **export_project**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\] = 0, notify\\: :ref:`bool<class_bool>` = true\\ ) :ref:`🔗<class_EditorExportPlatform_method_export_project>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:266
+msgid "Creates a full project at ``path`` for the specified ``preset``. If ``notify`` is ``true``, plugins using :ref:`EditorExportPlugin._export_begin()<class_EditorExportPlugin_private_method__export_begin>` will be called during the process."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:276
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **export_project_files**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, save_cb\\: :ref:`Callable<class_Callable>`, shared_cb\\: :ref:`Callable<class_Callable>` = Callable()\\ ) :ref:`🔗<class_EditorExportPlatform_method_export_project_files>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:278
+msgid "Exports project files for the specified preset. This method can be used to implement custom export format, other than PCK and ZIP. One of the callbacks is called for each exported file."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:280
+msgid "\\ ``save_cb`` is called for all exported files and have the following arguments: ``file_path: String``, ``file_data: PackedByteArray``, ``file_index: int``, ``file_count: int``, ``encryption_include_filters: PackedStringArray``, ``encryption_exclude_filters: PackedStringArray``, ``encryption_key: PackedByteArray``."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:282
+msgid "\\ ``shared_cb`` is called for exported native shared/static libraries and have the following arguments: ``file_path: String``, ``tags: PackedStringArray``, ``target_folder: String``."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:284
+msgid "\\ **Note:** ``file_index`` and ``file_count`` are intended for progress tracking only and aren't necessarily unique and precise."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:294
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **export_zip**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\] = 0\\ ) :ref:`🔗<class_EditorExportPlatform_method_export_zip>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:296
+msgid "Create a ZIP archive at ``path`` for the specified ``preset``."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:306
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **export_zip_patch**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, patches\\: :ref:`PackedStringArray<class_PackedStringArray>` = PackedStringArray(), flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\] = 0\\ ) :ref:`🔗<class_EditorExportPlatform_method_export_zip_patch>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:308
+msgid "Create a patch ZIP archive at ``path`` for the specified ``preset``, containing only the files that have changed since the last patch."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:320
+msgid ":ref:`Dictionary<class_Dictionary>` **find_export_template**\\ (\\ template_file_name\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_EditorExportPlatform_method_find_export_template>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:322
+msgid "Locates export template for the platform, and returns :ref:`Dictionary<class_Dictionary>` with the following keys: ``path: String`` and ``error: String``. This method is provided for convenience and custom export platforms aren't required to use it or keep export templates stored in the same way official templates are."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:332
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **gen_export_flags**\\ (\\ flags\\: |bitfield|\\[:ref:`DebugFlags<enum_EditorExportPlatform_DebugFlags>`\\]\\ ) :ref:`🔗<class_EditorExportPlatform_method_gen_export_flags>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:334
+msgid "Generates array of command line arguments for the default export templates for the debug flags and editor settings."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:344
+msgid ":ref:`Array<class_Array>` **get_current_presets**\\ (\\ ) |const| :ref:`🔗<class_EditorExportPlatform_method_get_current_presets>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:346
+msgid "Returns array of :ref:`EditorExportPreset<class_EditorExportPreset>`\\ s for this platform."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:356
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_forced_export_files**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>` = null\\ ) |static| :ref:`🔗<class_EditorExportPlatform_method_get_forced_export_files>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:358
+msgid "Returns array of core file names that always should be exported regardless of preset config."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:368
+msgid ":ref:`Dictionary<class_Dictionary>` **get_internal_export_files**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_EditorExportPlatform_method_get_internal_export_files>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:370
+msgid "Returns additional files that should always be exported regardless of preset configuration, and are not part of the project source. The returned :ref:`Dictionary<class_Dictionary>` contains filename keys (:ref:`String<class_String>`) and their corresponding raw data (:ref:`PackedByteArray<class_PackedByteArray>`)."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:380
+msgid ":ref:`String<class_String>` **get_message_category**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_EditorExportPlatform_method_get_message_category>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:382
+msgid "Returns the message category for the message with the given ``index``."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:392
+msgid ":ref:`int<class_int>` **get_message_count**\\ (\\ ) |const| :ref:`🔗<class_EditorExportPlatform_method_get_message_count>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:394
+msgid "Returns the number of messages in the export log."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:404
+msgid ":ref:`String<class_String>` **get_message_text**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_EditorExportPlatform_method_get_message_text>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:406
+msgid "Returns the text for the message with the given ``index``."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:416
+msgid ":ref:`ExportMessageType<enum_EditorExportPlatform_ExportMessageType>` **get_message_type**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_EditorExportPlatform_method_get_message_type>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:418
+msgid "Returns the type for the message with the given ``index``."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:428
+msgid ":ref:`String<class_String>` **get_os_name**\\ (\\ ) |const| :ref:`🔗<class_EditorExportPlatform_method_get_os_name>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:430
+msgid "Returns the name of the export operating system handled by this **EditorExportPlatform** class, as a friendly string. Possible return values are ``Windows``, ``Linux``, ``macOS``, ``Android``, ``iOS``, and ``Web``."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:440
+msgid ":ref:`ExportMessageType<enum_EditorExportPlatform_ExportMessageType>` **get_worst_message_type**\\ (\\ ) |const| :ref:`🔗<class_EditorExportPlatform_method_get_worst_message_type>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:442
+msgid "Returns most severe message type currently present in the export log."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:452
+msgid ":ref:`Dictionary<class_Dictionary>` **save_pack**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`, embed\\: :ref:`bool<class_bool>` = false\\ ) :ref:`🔗<class_EditorExportPlatform_method_save_pack>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:454
+msgid "Saves PCK archive and returns :ref:`Dictionary<class_Dictionary>` with the following keys: ``result: Error``, ``so_files: Array`` (array of the shared/static objects which contains dictionaries with the following keys: ``path: String``, ``tags: PackedStringArray``, and ``target_folder: String``)."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:456
+msgid "If ``embed`` is ``true``, PCK content is appended to the end of ``path`` file and return :ref:`Dictionary<class_Dictionary>` additionally include following keys: ``embedded_start: int`` (embedded PCK offset) and ``embedded_size: int`` (embedded PCK size)."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:466
+msgid ":ref:`Dictionary<class_Dictionary>` **save_pack_patch**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorExportPlatform_method_save_pack_patch>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:468
+msgid "Saves patch PCK archive and returns :ref:`Dictionary<class_Dictionary>` with the following keys: ``result: Error``, ``so_files: Array`` (array of the shared/static objects which contains dictionaries with the following keys: ``path: String``, ``tags: PackedStringArray``, and ``target_folder: String``)."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:478
+msgid ":ref:`Dictionary<class_Dictionary>` **save_zip**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorExportPlatform_method_save_zip>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:480
+msgid "Saves ZIP archive and returns :ref:`Dictionary<class_Dictionary>` with the following keys: ``result: Error``, ``so_files: Array`` (array of the shared/static objects which contains dictionaries with the following keys: ``path: String``, ``tags: PackedStringArray``, and ``target_folder: String``)."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:490
+msgid ":ref:`Dictionary<class_Dictionary>` **save_zip_patch**\\ (\\ preset\\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\\: :ref:`bool<class_bool>`, path\\: :ref:`String<class_String>`\\ ) :ref:`🔗<class_EditorExportPlatform_method_save_zip_patch>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:492
+msgid "Saves patch ZIP archive and returns :ref:`Dictionary<class_Dictionary>` with the following keys: ``result: Error``, ``so_files: Array`` (array of the shared/static objects which contains dictionaries with the following keys: ``path: String``, ``tags: PackedStringArray``, and ``target_folder: String``)."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:502
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **ssh_push_to_remote**\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`String<class_String>`, scp_args\\: :ref:`PackedStringArray<class_PackedStringArray>`, src_file\\: :ref:`String<class_String>`, dst_file\\: :ref:`String<class_String>`\\ ) |const| :ref:`🔗<class_EditorExportPlatform_method_ssh_push_to_remote>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:504
+msgid "Uploads specified file over SCP protocol to the remote host."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:514
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **ssh_run_on_remote**\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`String<class_String>`, ssh_arg\\: :ref:`PackedStringArray<class_PackedStringArray>`, cmd_args\\: :ref:`String<class_String>`, output\\: :ref:`Array<class_Array>` = [], port_fwd\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_EditorExportPlatform_method_ssh_run_on_remote>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:516
+msgid "Executes specified command on the remote host via SSH protocol and returns command output in the ``output``."
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:526
+msgid ":ref:`int<class_int>` **ssh_run_on_remote_no_wait**\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`String<class_String>`, ssh_args\\: :ref:`PackedStringArray<class_PackedStringArray>`, cmd_args\\: :ref:`String<class_String>`, port_fwd\\: :ref:`int<class_int>` = -1\\ ) |const| :ref:`🔗<class_EditorExportPlatform_method_ssh_run_on_remote_no_wait>`"
+msgstr ""
+
+#: ../../classes/class_editorexportplatform.rst:528
+msgid "Executes specified command on the remote host via SSH protocol and returns process ID (on the remote host) without waiting for command to finish."
+msgstr ""

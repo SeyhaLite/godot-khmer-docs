@@ -1,0 +1,573 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../engine_details/class_reference/index.rst:4
+msgid "Class reference primer"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:6
+msgid "This page explains how to write the class reference. You will learn where to write new descriptions for the classes, methods, and properties for Godot's built-in node types."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:12
+msgid "To learn to submit your changes to the Godot project using the Git version control system, see `Class reference contribution documentation <https://contributing.godotengine.org/en/latest/documentation/class_reference.html>`__."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:15
+msgid "The reference for each class is contained in an XML file like the one below:"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:65
+msgid "It starts with brief and long descriptions. In the generated docs, the brief description is always at the top of the page, while the long description lies below the list of methods, variables, and constants. You can find methods, member variables, constants, and signals in separate XML nodes."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:70
+msgid "For each, you want to learn how they work in Godot's source code. Then, fill their documentation by completing or improving the text in these tags:"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:73
+msgid "`<brief_description>`"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:74
+msgid "`<description>`"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:75
+#: ../../engine_details/class_reference/index.rst:80
+msgid "`<constant>`"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:76
+msgid "`<method>` (in its `<description>` tag; return types and arguments don't take separate documentation strings)"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:78
+msgid "`<member>`"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:79
+msgid "`<signal>` (in its `<description>` tag; arguments don't take separate documentation strings)"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:82
+msgid "Write in a clear and simple language. Always follow the `writing guidelines <https://contributing.godotengine.org/en/latest/documentation/guidelines/docs_writing_guidelines.html>`__ to keep your descriptions short and easy to read. **Do not leave empty lines** in the descriptions: each line in the XML file will result in a new paragraph, even if it is empty."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:91
+msgid "How to edit class XML"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:93
+msgid "Edit the file for your chosen class in ``doc/classes/`` to update the class reference. The folder contains an XML file for each class. The XML lists the constants and methods you will find in the class reference. Godot generates and updates the XML automatically."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:98
+msgid "For some modules in the engine's source code, you'll find the XML files in the ``modules/<module_name>/doc_classes/`` directory instead."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:101
+msgid "Edit it using your favorite text editor. If you use a code editor, make sure that tabs are used for the indentation."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:104
+msgid "To check that the modifications you've made are correct in the generated documentation, navigate to the ``doc/`` folder and run the command ``make rst``. This will convert the XML files to the online documentation's format and output errors if anything's wrong."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:109
+msgid "Alternatively, you can build Godot and open the modified page in the built-in code reference. To learn how to compile the engine, read the :ref:`compilation guide <toc-devel-compiling>`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:113
+msgid "We recommend using a code editor that supports XML files like Vim, Atom, Visual Studio Code, Notepad++, or another to comfortably edit the file. You can also use their search feature to find classes and properties quickly."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:119
+msgid "If you use Visual Studio Code, you can install the `vscode-xml extension <https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml>`__ to get linting for class reference XML files."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:126
+msgid "Improve formatting with BBCode style tags"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:128
+msgid "Godot's XML class reference supports BBCode-like tags for linking as well as formatting text and code. In the tables below you can find the available tags, usage examples and the results after conversion to reStructuredText."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:132
+msgid "Linking"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:134
+msgid "Whenever you link to a member of another class, you need to specify the class name. For links to the same class, the class name is optional and can be omitted."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:138
+#: ../../engine_details/class_reference/index.rst:182
+msgid "Tag and Description"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:138
+#: ../../engine_details/class_reference/index.rst:182
+msgid "Example"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:138
+#: ../../engine_details/class_reference/index.rst:182
+msgid "Result"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[Class]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Link to class"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:140
+msgid "``Move the [Sprite2D].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:140
+msgid "Move the :ref:`class_Sprite2D`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[annotation Class.name]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Link to annotation"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:143
+msgid "``See [annotation @GDScript.@rpc].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:143
+msgid "See :ref:`@GDScript.@rpc <class_@GDScript_annotation_@rpc>`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[constant Class.name]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Link to constant"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:146
+msgid "``See [constant Color.RED].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:146
+msgid "See :ref:`Color.RED <class_Color_constant_RED>`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[enum Class.name]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Link to enum"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:149
+msgid "``See [enum Mesh.ArrayType].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:149
+msgid "See :ref:`Mesh.ArrayType <enum_Mesh_ArrayType>`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[member Class.name]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Link to member"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:152
+msgid "``Get [member Node2D.scale].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:152
+msgid "Get :ref:`Node2D.scale <class_Node2D_property_scale>`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[method Class.name]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Link to method"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:155
+msgid "``Call [method Node3D.hide].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:155
+msgid "Call :ref:`Node3D.hide() <class_Node3D_method_hide>`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[constructor Class.name]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Link to built-in constructor"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:158
+msgid "``Use [constructor Color.Color].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:158
+msgid "Use :ref:`Color.Color <class_Color_constructor_Color>`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[operator Class.name]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Link to built-in operator"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:161
+msgid "``Use [operator Color.operator *].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:161
+msgid "Use :ref:`Color.operator * <class_Color_operator_mul_int>`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[signal Class.name]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Link to signal"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:164
+msgid "``Emit [signal Node.renamed].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:164
+msgid "Emit :ref:`Node.renamed <class_Node_signal_renamed>`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[theme_item Class.name]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Link to theme item"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:167
+msgid "``See [theme_item Label.font].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:167
+msgid "See :ref:`Label.font <class_Label_theme_font_font>`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[param name]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Parameter name (as code)"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:170
+msgid "``Takes [param size] for the size.``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:170
+msgid "Takes ``size`` for the size."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:176
+msgid "Currently only :ref:`class_@GDScript` has annotations."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:179
+msgid "Formatting text"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[br]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Line break"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``Line 1.[br]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``Line 2.``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Line 1."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Line 2."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[lb]`` ``[rb]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[`` and ``]`` respectively"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:187
+msgid "``[lb]b[rb]text[lb]/b[rb]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:187
+msgid "[b]text[/b]"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[b]`` ``[/b]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Bold"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:190
+msgid "``Do [b]not[/b] call this method.``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:190
+msgid "Do **not** call this method."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[i]`` ``[/i]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Italic"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:193
+msgid "``Returns the [i]global[/i] position.``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:193
+msgid "Returns the *global* position."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[u]`` ``[/u]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Underline"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:196
+msgid "``[u]Always[/u] use this method.``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[s]`` ``[/s]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Strikethrough"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:200
+msgid "``[s]Outdated information.[/s]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[url]`` ``[/url]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Hyperlink"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[url]https://example.com[/url]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[url=https://example.com]Website[/url]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "https://example.com"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "`Website <https://example.com>`_"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[center]`` ``[/center]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Horizontal centering"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:207
+msgid "``[center]2 + 2 = 4[/center]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[kbd]`` ``[/kbd]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Keyboard/mouse shortcut"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:211
+msgid "``Press [kbd]Ctrl + C[/kbd].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:211
+msgid "Press :kbd:`Ctrl + C`."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "``[code]`` ``[/code]``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:0
+msgid "Inline code fragment"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:214
+msgid "``Returns [code]true[/code].``"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:214
+msgid "Returns ``true``."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:220
+msgid "Some supported tags like ``[color]`` and ``[font]`` are not listed here because they are not recommended in the engine documentation."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:221
+msgid "``[kbd]`` disables BBCode until the parser encounters ``[/kbd]``."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:222
+msgid "``[code]`` disables BBCode until the parser encounters ``[/code]``."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:225
+msgid "Formatting code blocks"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:227
+msgid "There are two options for formatting code blocks:"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:229
+msgid "Use ``[codeblock]`` if you want to add an example for a specific language."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:230
+msgid "Use ``[codeblocks]``, ``[gdscript]``, and ``[csharp]`` if you want to add the same example for both languages, GDScript and C#."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:232
+msgid "By default, ``[codeblock]`` highlights GDScript syntax. You can change it using the ``lang`` attribute. Currently supported options are:"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:235
+msgid "``[codeblock lang=text]`` disables syntax highlighting;"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:236
+msgid "``[codeblock lang=gdscript]`` highlights GDScript syntax;"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:237
+msgid "``[codeblock lang=csharp]`` highlights C# syntax (only in .NET version)."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:241
+msgid "``[codeblock]`` disables BBCode until the parser encounters ``[/codeblock]``."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:243
+msgid "For example:"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:253
+msgid "Will display as:"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:261
+msgid "If you need to have different code version in GDScript and C#, use ``[codeblocks]`` instead. If you use ``[codeblocks]``, you also need to have at least one of the language-specific tags, ``[gdscript]`` and ``[csharp]``."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:265
+msgid "Always write GDScript code examples first! You can use this `experimental code translation tool <https://github.com/HaSa1002/codetranslator>`_ to speed up your workflow."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:286
+msgid "The above will display as:"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:304
+msgid "Formatting notes and warnings"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:306
+msgid "To denote important information, add a paragraph starting with \"[b]Note:[/b]\" at the end of the description:"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:313
+msgid "To denote crucial information that could cause security issues or loss of data if not followed carefully, add a paragraph starting with \"[b]Warning:[/b]\" at the end of the description:"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:321
+msgid "In all the paragraphs described above, make sure the punctuation is part of the BBCode tags for consistency."
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:325
+msgid "Marking API as deprecated/experimental"
+msgstr ""
+
+#: ../../engine_details/class_reference/index.rst:327
+msgid "To mark an API as deprecated or experimental, you need to add the corresponding XML attribute. The attribute value must be a message explaining why the API is not recommended (BBCode markup is supported) or an empty string (the default message will be used). If an API element is marked as deprecated/experimental, then it is considered documented even if the description is empty."
+msgstr ""

@@ -1,0 +1,147 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_streampeertcp.rst:11
+msgid "StreamPeerTCP"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:13
+msgid "**Inherits:** :ref:`StreamPeerSocket<class_StreamPeerSocket>` **<** :ref:`StreamPeer<class_StreamPeer>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:15
+msgid "A stream peer that handles TCP connections."
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:22
+msgid "A stream peer that handles TCP connections. This object can be used to connect to TCP servers, or also is returned by a TCP server."
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:24
+msgid "\\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using one-click deploy. Otherwise, network communication of any kind will be blocked by Android."
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:29
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:35
+#: ../../classes/class_streampeertcp.rst:37
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:35
+msgid ":ref:`bind<class_StreamPeerTCP_method_bind>`\\ (\\ port\\: :ref:`int<class_int>`, host\\: :ref:`String<class_String>` = \"*\"\\ )"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:37
+msgid ":ref:`connect_to_host<class_StreamPeerTCP_method_connect_to_host>`\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:39
+msgid ":ref:`String<class_String>`"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:39
+msgid ":ref:`get_connected_host<class_StreamPeerTCP_method_get_connected_host>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:41
+#: ../../classes/class_streampeertcp.rst:43
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:41
+msgid ":ref:`get_connected_port<class_StreamPeerTCP_method_get_connected_port>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:43
+msgid ":ref:`get_local_port<class_StreamPeerTCP_method_get_local_port>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:45
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:45
+msgid ":ref:`set_no_delay<class_StreamPeerTCP_method_set_no_delay>`\\ (\\ enabled\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:55
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:61
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **bind**\\ (\\ port\\: :ref:`int<class_int>`, host\\: :ref:`String<class_String>` = \"*\"\\ ) :ref:`🔗<class_StreamPeerTCP_method_bind>`"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:63
+msgid "Opens the TCP socket, and binds it to the specified local address."
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:65
+msgid "This method is generally not needed, and only used to force the subsequent call to :ref:`connect_to_host()<class_StreamPeerTCP_method_connect_to_host>` to use the specified ``host`` and ``port`` as source address. This can be desired in some NAT punchthrough techniques, or when forcing the source network interface."
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:75
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **connect_to_host**\\ (\\ host\\: :ref:`String<class_String>`, port\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_StreamPeerTCP_method_connect_to_host>`"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:77
+msgid "Connects to the specified ``host:port`` pair. A hostname will be resolved if valid. Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` on success."
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:87
+msgid ":ref:`String<class_String>` **get_connected_host**\\ (\\ ) |const| :ref:`🔗<class_StreamPeerTCP_method_get_connected_host>`"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:89
+msgid "Returns the IP of this peer."
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:99
+msgid ":ref:`int<class_int>` **get_connected_port**\\ (\\ ) |const| :ref:`🔗<class_StreamPeerTCP_method_get_connected_port>`"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:101
+msgid "Returns the port of this peer."
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:111
+msgid ":ref:`int<class_int>` **get_local_port**\\ (\\ ) |const| :ref:`🔗<class_StreamPeerTCP_method_get_local_port>`"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:113
+msgid "Returns the local port to which this peer is bound."
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:123
+msgid "|void| **set_no_delay**\\ (\\ enabled\\: :ref:`bool<class_bool>`\\ ) :ref:`🔗<class_StreamPeerTCP_method_set_no_delay>`"
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:125
+msgid "If ``enabled`` is ``true``, packets will be sent immediately. If ``enabled`` is ``false`` (the default), packet transfers will be delayed and combined using `Nagle's algorithm <https://en.wikipedia.org/wiki/Nagle%27s_algorithm>`__."
+msgstr ""
+
+#: ../../classes/class_streampeertcp.rst:127
+msgid "\\ **Note:** It's recommended to leave this disabled for applications that send large packets or need to transfer a lot of data, as enabling this can decrease the total available bandwidth."
+msgstr ""

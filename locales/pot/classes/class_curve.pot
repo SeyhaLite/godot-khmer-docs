@@ -1,0 +1,609 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_curve.rst:11
+msgid "Curve"
+msgstr ""
+
+#: ../../classes/class_curve.rst:13
+msgid "**Inherits:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:15
+msgid "A mathematical curve."
+msgstr ""
+
+#: ../../classes/class_curve.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_curve.rst:22
+msgid "This resource describes a mathematical curve by defining a set of points and tangents at each point. By default, it ranges between ``0`` and ``1`` on the X and Y axes, but these ranges can be changed."
+msgstr ""
+
+#: ../../classes/class_curve.rst:24
+msgid "Please note that many resources and nodes assume they are given *unit curves*. A unit curve is a curve whose domain (the X axis) is between ``0`` and ``1``. Some examples of unit curve usage are :ref:`CPUParticles2D.angle_curve<class_CPUParticles2D_property_angle_curve>` and :ref:`Line2D.width_curve<class_Line2D_property_width_curve>`."
+msgstr ""
+
+#: ../../classes/class_curve.rst:29
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_curve.rst:35
+#: ../../classes/class_curve.rst:45
+#: ../../classes/class_curve.rst:47
+#: ../../classes/class_curve.rst:53
+#: ../../classes/class_curve.rst:67
+#: ../../classes/class_curve.rst:99
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:35
+msgid ":ref:`bake_resolution<class_Curve_property_bake_resolution>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:35
+msgid "``100``"
+msgstr ""
+
+#: ../../classes/class_curve.rst:37
+#: ../../classes/class_curve.rst:39
+#: ../../classes/class_curve.rst:41
+#: ../../classes/class_curve.rst:43
+#: ../../classes/class_curve.rst:49
+#: ../../classes/class_curve.rst:55
+#: ../../classes/class_curve.rst:75
+#: ../../classes/class_curve.rst:79
+#: ../../classes/class_curve.rst:85
+#: ../../classes/class_curve.rst:87
+#: ../../classes/class_curve.rst:91
+#: ../../classes/class_curve.rst:93
+msgid ":ref:`float<class_float>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:37
+msgid ":ref:`max_domain<class_Curve_property_max_domain>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:37
+#: ../../classes/class_curve.rst:39
+msgid "``1.0``"
+msgstr ""
+
+#: ../../classes/class_curve.rst:39
+msgid ":ref:`max_value<class_Curve_property_max_value>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:41
+msgid ":ref:`min_domain<class_Curve_property_min_domain>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:41
+#: ../../classes/class_curve.rst:43
+#: ../../classes/class_curve.rst:49
+#: ../../classes/class_curve.rst:55
+msgid "``0.0``"
+msgstr ""
+
+#: ../../classes/class_curve.rst:43
+msgid ":ref:`min_value<class_Curve_property_min_value>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:45
+msgid ":ref:`point_count<class_Curve_property_point_count>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:45
+#: ../../classes/class_curve.rst:47
+#: ../../classes/class_curve.rst:53
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_curve.rst:47
+msgid ":ref:`point_{index}/left_mode<class_Curve_property_point_{index}/left_mode>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:49
+msgid ":ref:`point_{index}/left_tangent<class_Curve_property_point_{index}/left_tangent>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:51
+#: ../../classes/class_curve.rst:81
+msgid ":ref:`Vector2<class_Vector2>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:51
+msgid ":ref:`point_{index}/position<class_Curve_property_point_{index}/position>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:51
+msgid "``Vector2(0, 0)``"
+msgstr ""
+
+#: ../../classes/class_curve.rst:53
+msgid ":ref:`point_{index}/right_mode<class_Curve_property_point_{index}/right_mode>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:55
+msgid ":ref:`point_{index}/right_tangent<class_Curve_property_point_{index}/right_tangent>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:61
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_curve.rst:67
+msgid ":ref:`add_point<class_Curve_method_add_point>`\\ (\\ position\\: :ref:`Vector2<class_Vector2>`, left_tangent\\: :ref:`float<class_float>` = 0, right_tangent\\: :ref:`float<class_float>` = 0, left_mode\\: :ref:`TangentMode<enum_Curve_TangentMode>` = 0, right_mode\\: :ref:`TangentMode<enum_Curve_TangentMode>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:69
+#: ../../classes/class_curve.rst:71
+#: ../../classes/class_curve.rst:73
+#: ../../classes/class_curve.rst:89
+#: ../../classes/class_curve.rst:95
+#: ../../classes/class_curve.rst:97
+#: ../../classes/class_curve.rst:101
+#: ../../classes/class_curve.rst:103
+#: ../../classes/class_curve.rst:105
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_curve.rst:69
+msgid ":ref:`bake<class_Curve_method_bake>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:71
+msgid ":ref:`clean_dupes<class_Curve_method_clean_dupes>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:73
+msgid ":ref:`clear_points<class_Curve_method_clear_points>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:75
+msgid ":ref:`get_domain_range<class_Curve_method_get_domain_range>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve.rst:77
+#: ../../classes/class_curve.rst:83
+msgid ":ref:`TangentMode<enum_Curve_TangentMode>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:77
+msgid ":ref:`get_point_left_mode<class_Curve_method_get_point_left_mode>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve.rst:79
+msgid ":ref:`get_point_left_tangent<class_Curve_method_get_point_left_tangent>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve.rst:81
+msgid ":ref:`get_point_position<class_Curve_method_get_point_position>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve.rst:83
+msgid ":ref:`get_point_right_mode<class_Curve_method_get_point_right_mode>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve.rst:85
+msgid ":ref:`get_point_right_tangent<class_Curve_method_get_point_right_tangent>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve.rst:87
+msgid ":ref:`get_value_range<class_Curve_method_get_value_range>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve.rst:89
+msgid ":ref:`remove_point<class_Curve_method_remove_point>`\\ (\\ index\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:91
+msgid ":ref:`sample<class_Curve_method_sample>`\\ (\\ offset\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve.rst:93
+msgid ":ref:`sample_baked<class_Curve_method_sample_baked>`\\ (\\ offset\\: :ref:`float<class_float>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_curve.rst:95
+msgid ":ref:`set_point_left_mode<class_Curve_method_set_point_left_mode>`\\ (\\ index\\: :ref:`int<class_int>`, mode\\: :ref:`TangentMode<enum_Curve_TangentMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:97
+msgid ":ref:`set_point_left_tangent<class_Curve_method_set_point_left_tangent>`\\ (\\ index\\: :ref:`int<class_int>`, tangent\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:99
+msgid ":ref:`set_point_offset<class_Curve_method_set_point_offset>`\\ (\\ index\\: :ref:`int<class_int>`, offset\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:101
+msgid ":ref:`set_point_right_mode<class_Curve_method_set_point_right_mode>`\\ (\\ index\\: :ref:`int<class_int>`, mode\\: :ref:`TangentMode<enum_Curve_TangentMode>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:103
+msgid ":ref:`set_point_right_tangent<class_Curve_method_set_point_right_tangent>`\\ (\\ index\\: :ref:`int<class_int>`, tangent\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:105
+msgid ":ref:`set_point_value<class_Curve_method_set_point_value>`\\ (\\ index\\: :ref:`int<class_int>`, y\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:115
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_curve.rst:121
+msgid "**domain_changed**\\ (\\ ) :ref:`🔗<class_Curve_signal_domain_changed>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:123
+msgid "Emitted when :ref:`max_domain<class_Curve_property_max_domain>` or :ref:`min_domain<class_Curve_property_min_domain>` is changed."
+msgstr ""
+
+#: ../../classes/class_curve.rst:133
+msgid "**range_changed**\\ (\\ ) :ref:`🔗<class_Curve_signal_range_changed>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:135
+msgid "Emitted when :ref:`max_value<class_Curve_property_max_value>` or :ref:`min_value<class_Curve_property_min_value>` is changed."
+msgstr ""
+
+#: ../../classes/class_curve.rst:144
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_curve.rst:150
+msgid "enum **TangentMode**: :ref:`🔗<enum_Curve_TangentMode>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:156
+msgid ":ref:`TangentMode<enum_Curve_TangentMode>` **TANGENT_FREE** = ``0``"
+msgstr ""
+
+#: ../../classes/class_curve.rst:158
+msgid "The tangent on this side of the point is user-defined."
+msgstr ""
+
+#: ../../classes/class_curve.rst:164
+msgid ":ref:`TangentMode<enum_Curve_TangentMode>` **TANGENT_LINEAR** = ``1``"
+msgstr ""
+
+#: ../../classes/class_curve.rst:166
+msgid "The curve calculates the tangent on this side of the point as the slope halfway towards the adjacent point."
+msgstr ""
+
+#: ../../classes/class_curve.rst:172
+msgid ":ref:`TangentMode<enum_Curve_TangentMode>` **TANGENT_MODE_COUNT** = ``2``"
+msgstr ""
+
+#: ../../classes/class_curve.rst:174
+msgid "The total number of available tangent modes."
+msgstr ""
+
+#: ../../classes/class_curve.rst:183
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_curve.rst:189
+msgid ":ref:`int<class_int>` **bake_resolution** = ``100`` :ref:`🔗<class_Curve_property_bake_resolution>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:193
+msgid "|void| **set_bake_resolution**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:194
+msgid ":ref:`int<class_int>` **get_bake_resolution**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:196
+msgid "The number of points to include in the baked (i.e. cached) curve data."
+msgstr ""
+
+#: ../../classes/class_curve.rst:206
+msgid ":ref:`float<class_float>` **max_domain** = ``1.0`` :ref:`🔗<class_Curve_property_max_domain>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:210
+msgid "|void| **set_max_domain**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:211
+msgid ":ref:`float<class_float>` **get_max_domain**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:213
+msgid "The maximum domain (x-coordinate) that points can have."
+msgstr ""
+
+#: ../../classes/class_curve.rst:223
+msgid ":ref:`float<class_float>` **max_value** = ``1.0`` :ref:`🔗<class_Curve_property_max_value>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:227
+msgid "|void| **set_max_value**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:228
+msgid ":ref:`float<class_float>` **get_max_value**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:230
+msgid "The maximum value (y-coordinate) that points can have. Tangents can cause higher values between points."
+msgstr ""
+
+#: ../../classes/class_curve.rst:240
+msgid ":ref:`float<class_float>` **min_domain** = ``0.0`` :ref:`🔗<class_Curve_property_min_domain>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:244
+msgid "|void| **set_min_domain**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:245
+msgid ":ref:`float<class_float>` **get_min_domain**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:247
+msgid "The minimum domain (x-coordinate) that points can have."
+msgstr ""
+
+#: ../../classes/class_curve.rst:257
+msgid ":ref:`float<class_float>` **min_value** = ``0.0`` :ref:`🔗<class_Curve_property_min_value>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:261
+msgid "|void| **set_min_value**\\ (\\ value\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:262
+msgid ":ref:`float<class_float>` **get_min_value**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:264
+msgid "The minimum value (y-coordinate) that points can have. Tangents can cause lower values between points."
+msgstr ""
+
+#: ../../classes/class_curve.rst:274
+msgid ":ref:`int<class_int>` **point_count** = ``0`` :ref:`🔗<class_Curve_property_point_count>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:278
+msgid "|void| **set_point_count**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:279
+msgid ":ref:`int<class_int>` **get_point_count**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_curve.rst:281
+msgid "The number of points describing the curve."
+msgstr ""
+
+#: ../../classes/class_curve.rst:291
+msgid ":ref:`int<class_int>` **point_{index}/left_mode** = ``0`` :ref:`🔗<class_Curve_property_point_{index}/left_mode>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:293
+msgid "The left :ref:`TangentMode<enum_Curve_TangentMode>` for the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:295
+#: ../../classes/class_curve.rst:309
+#: ../../classes/class_curve.rst:323
+#: ../../classes/class_curve.rst:337
+#: ../../classes/class_curve.rst:351
+msgid "\\ **Note:** ``index`` is a value in the ``0 .. point_count - 1`` range."
+msgstr ""
+
+#: ../../classes/class_curve.rst:305
+msgid ":ref:`float<class_float>` **point_{index}/left_tangent** = ``0.0`` :ref:`🔗<class_Curve_property_point_{index}/left_tangent>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:307
+msgid "The left tangent angle (in degrees) for the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:319
+msgid ":ref:`Vector2<class_Vector2>` **point_{index}/position** = ``Vector2(0, 0)`` :ref:`🔗<class_Curve_property_point_{index}/position>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:321
+msgid "The position of the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:333
+msgid ":ref:`int<class_int>` **point_{index}/right_mode** = ``0`` :ref:`🔗<class_Curve_property_point_{index}/right_mode>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:335
+msgid "The right :ref:`TangentMode<enum_Curve_TangentMode>` for the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:347
+msgid ":ref:`float<class_float>` **point_{index}/right_tangent** = ``0.0`` :ref:`🔗<class_Curve_property_point_{index}/right_tangent>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:349
+msgid "The right tangent angle (in degrees) for the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:360
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_curve.rst:366
+msgid ":ref:`int<class_int>` **add_point**\\ (\\ position\\: :ref:`Vector2<class_Vector2>`, left_tangent\\: :ref:`float<class_float>` = 0, right_tangent\\: :ref:`float<class_float>` = 0, left_mode\\: :ref:`TangentMode<enum_Curve_TangentMode>` = 0, right_mode\\: :ref:`TangentMode<enum_Curve_TangentMode>` = 0\\ ) :ref:`🔗<class_Curve_method_add_point>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:368
+msgid "Adds a point to the curve. For each side, if the ``*_mode`` is :ref:`TANGENT_LINEAR<class_Curve_constant_TANGENT_LINEAR>`, the ``*_tangent`` angle (in degrees) uses the slope of the curve halfway to the adjacent point. Allows custom assignments to the ``*_tangent`` angle if ``*_mode`` is set to :ref:`TANGENT_FREE<class_Curve_constant_TANGENT_FREE>`."
+msgstr ""
+
+#: ../../classes/class_curve.rst:378
+msgid "|void| **bake**\\ (\\ ) :ref:`🔗<class_Curve_method_bake>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:380
+msgid "Recomputes the baked cache of points for the curve."
+msgstr ""
+
+#: ../../classes/class_curve.rst:390
+msgid "|void| **clean_dupes**\\ (\\ ) :ref:`🔗<class_Curve_method_clean_dupes>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:392
+msgid "Removes duplicate points, i.e. points that are less than 0.00001 units (engine epsilon value) away from their neighbor on the curve."
+msgstr ""
+
+#: ../../classes/class_curve.rst:402
+msgid "|void| **clear_points**\\ (\\ ) :ref:`🔗<class_Curve_method_clear_points>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:404
+msgid "Removes all points from the curve."
+msgstr ""
+
+#: ../../classes/class_curve.rst:414
+msgid ":ref:`float<class_float>` **get_domain_range**\\ (\\ ) |const| :ref:`🔗<class_Curve_method_get_domain_range>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:416
+msgid "Returns the difference between :ref:`min_domain<class_Curve_property_min_domain>` and :ref:`max_domain<class_Curve_property_max_domain>`."
+msgstr ""
+
+#: ../../classes/class_curve.rst:426
+msgid ":ref:`TangentMode<enum_Curve_TangentMode>` **get_point_left_mode**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Curve_method_get_point_left_mode>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:428
+msgid "Returns the left :ref:`TangentMode<enum_Curve_TangentMode>` for the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:438
+msgid ":ref:`float<class_float>` **get_point_left_tangent**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Curve_method_get_point_left_tangent>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:440
+msgid "Returns the left tangent angle (in degrees) for the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:450
+msgid ":ref:`Vector2<class_Vector2>` **get_point_position**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Curve_method_get_point_position>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:452
+msgid "Returns the curve coordinates for the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:462
+msgid ":ref:`TangentMode<enum_Curve_TangentMode>` **get_point_right_mode**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Curve_method_get_point_right_mode>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:464
+msgid "Returns the right :ref:`TangentMode<enum_Curve_TangentMode>` for the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:474
+msgid ":ref:`float<class_float>` **get_point_right_tangent**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_Curve_method_get_point_right_tangent>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:476
+msgid "Returns the right tangent angle (in degrees) for the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:486
+msgid ":ref:`float<class_float>` **get_value_range**\\ (\\ ) |const| :ref:`🔗<class_Curve_method_get_value_range>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:488
+msgid "Returns the difference between :ref:`min_value<class_Curve_property_min_value>` and :ref:`max_value<class_Curve_property_max_value>`."
+msgstr ""
+
+#: ../../classes/class_curve.rst:498
+msgid "|void| **remove_point**\\ (\\ index\\: :ref:`int<class_int>`\\ ) :ref:`🔗<class_Curve_method_remove_point>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:500
+msgid "Removes the point at ``index`` from the curve."
+msgstr ""
+
+#: ../../classes/class_curve.rst:510
+msgid ":ref:`float<class_float>` **sample**\\ (\\ offset\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Curve_method_sample>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:512
+msgid "Returns the Y value for the point that would exist at the X position ``offset`` along the curve."
+msgstr ""
+
+#: ../../classes/class_curve.rst:522
+msgid ":ref:`float<class_float>` **sample_baked**\\ (\\ offset\\: :ref:`float<class_float>`\\ ) |const| :ref:`🔗<class_Curve_method_sample_baked>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:524
+msgid "Returns the Y value for the point that would exist at the X position ``offset`` along the curve using the baked cache. Bakes the curve's points if not already baked."
+msgstr ""
+
+#: ../../classes/class_curve.rst:534
+msgid "|void| **set_point_left_mode**\\ (\\ index\\: :ref:`int<class_int>`, mode\\: :ref:`TangentMode<enum_Curve_TangentMode>`\\ ) :ref:`🔗<class_Curve_method_set_point_left_mode>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:536
+msgid "Sets the left :ref:`TangentMode<enum_Curve_TangentMode>` for the point at ``index`` to ``mode``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:546
+msgid "|void| **set_point_left_tangent**\\ (\\ index\\: :ref:`int<class_int>`, tangent\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Curve_method_set_point_left_tangent>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:548
+msgid "Sets the left tangent angle for the point at ``index`` to ``tangent``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:558
+msgid ":ref:`int<class_int>` **set_point_offset**\\ (\\ index\\: :ref:`int<class_int>`, offset\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Curve_method_set_point_offset>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:560
+msgid "Assigns the horizontal position ``offset`` to the point at ``index``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:570
+msgid "|void| **set_point_right_mode**\\ (\\ index\\: :ref:`int<class_int>`, mode\\: :ref:`TangentMode<enum_Curve_TangentMode>`\\ ) :ref:`🔗<class_Curve_method_set_point_right_mode>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:572
+msgid "Sets the right :ref:`TangentMode<enum_Curve_TangentMode>` for the point at ``index`` to ``mode``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:582
+msgid "|void| **set_point_right_tangent**\\ (\\ index\\: :ref:`int<class_int>`, tangent\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Curve_method_set_point_right_tangent>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:584
+msgid "Sets the right tangent angle for the point at ``index`` to ``tangent``."
+msgstr ""
+
+#: ../../classes/class_curve.rst:594
+msgid "|void| **set_point_value**\\ (\\ index\\: :ref:`int<class_int>`, y\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_Curve_method_set_point_value>`"
+msgstr ""
+
+#: ../../classes/class_curve.rst:596
+msgid "Assigns the vertical position ``y`` to the point at ``index``."
+msgstr ""

@@ -1,0 +1,117 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_viewporttexture.rst:11
+msgid "ViewportTexture"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:13
+msgid "**Inherits:** :ref:`Texture2D<class_Texture2D>` **<** :ref:`Texture<class_Texture>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:15
+msgid "Provides the content of a :ref:`Viewport<class_Viewport>` as a dynamic texture."
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:20
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:22
+msgid "A **ViewportTexture** provides the content of a :ref:`Viewport<class_Viewport>` as a dynamic :ref:`Texture2D<class_Texture2D>`. This can be used to combine the rendering of :ref:`Control<class_Control>`, :ref:`Node2D<class_Node2D>` and :ref:`Node3D<class_Node3D>` nodes. For example, you can use this texture to display a 3D scene inside a :ref:`TextureRect<class_TextureRect>`, or a 2D overlay in a :ref:`Sprite3D<class_Sprite3D>`."
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:24
+msgid "To get a **ViewportTexture** in code, use the :ref:`Viewport.get_texture()<class_Viewport_method_get_texture>` method on the target viewport."
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:26
+msgid "\\ **Note:** A **ViewportTexture** is always local to its scene (see :ref:`Resource.resource_local_to_scene<class_Resource_property_resource_local_to_scene>`). If the scene root is not ready, it may return incorrect data (see :ref:`Node.ready<class_Node_signal_ready>`)."
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:28
+msgid "\\ **Note:** Instantiating scenes containing a high-resolution **ViewportTexture** may cause noticeable stutter."
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:30
+msgid "\\ **Note:** When using a :ref:`Viewport<class_Viewport>` with :ref:`Viewport.use_hdr_2d<class_Viewport_property_use_hdr_2d>` set to ``true``, the returned texture will be an HDR image that uses linear encoding. This may look darker than normal when displayed directly on screen. To convert to nonlinear sRGB encoding, you can do the following:"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:37
+msgid "\\ **Note:** Some nodes such as :ref:`Decal<class_Decal>`, :ref:`Light3D<class_Light3D>`, and :ref:`PointLight2D<class_PointLight2D>` do not support using **ViewportTexture** directly. To use texture data from a **ViewportTexture** in these nodes, you need to create an :ref:`ImageTexture<class_ImageTexture>` by calling :ref:`Texture2D.get_image()<class_Texture2D_method_get_image>` on the **ViewportTexture** and passing the result to :ref:`ImageTexture.create_from_image()<class_ImageTexture_method_create_from_image>`. This conversion is a slow operation, so it should not be performed every frame."
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:42
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:44
+msgid "`GUI in 3D Viewport Demo <https://godotengine.org/asset-library/asset/2807>`__"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:46
+msgid "`3D in 2D Viewport Demo <https://godotengine.org/asset-library/asset/2804>`__"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:48
+msgid "`2D in 3D Viewport Demo <https://godotengine.org/asset-library/asset/2803>`__"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:50
+msgid "`3D Resolution Scaling Demo <https://godotengine.org/asset-library/asset/2805>`__"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:55
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:61
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:61
+msgid ":ref:`viewport_path<class_ViewportTexture_property_viewport_path>`"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:61
+msgid "``NodePath(\"\")``"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:71
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:77
+msgid ":ref:`NodePath<class_NodePath>` **viewport_path** = ``NodePath(\"\")`` :ref:`🔗<class_ViewportTexture_property_viewport_path>`"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:81
+msgid "|void| **set_viewport_path_in_scene**\\ (\\ value\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:82
+msgid ":ref:`NodePath<class_NodePath>` **get_viewport_path_in_scene**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:84
+msgid "The path to the :ref:`Viewport<class_Viewport>` node to display. This is relative to the local scene root (see :ref:`Resource.get_local_scene()<class_Resource_method_get_local_scene>`), **not** to the nodes that use this texture."
+msgstr ""
+
+#: ../../classes/class_viewporttexture.rst:86
+msgid "\\ **Note:** In the editor, this path is automatically updated when the target viewport or one of its ancestors is renamed or moved. At runtime, this path may not automatically update if the scene root cannot be found."
+msgstr ""

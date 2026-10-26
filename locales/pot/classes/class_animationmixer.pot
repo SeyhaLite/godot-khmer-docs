@@ -1,0 +1,956 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_animationmixer.rst:11
+msgid "AnimationMixer"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:13
+msgid "**Inherits:** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:15
+msgid "**Inherited By:** :ref:`AnimationPlayer<class_AnimationPlayer>`, :ref:`AnimationTree<class_AnimationTree>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:17
+msgid "Base class for :ref:`AnimationPlayer<class_AnimationPlayer>` and :ref:`AnimationTree<class_AnimationTree>`."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:24
+msgid "Base class for :ref:`AnimationPlayer<class_AnimationPlayer>` and :ref:`AnimationTree<class_AnimationTree>` to manage animation lists. It also has general properties and methods for playback and blending."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:26
+msgid "After instantiating the playback information data within the extended class, the blending is processed by the **AnimationMixer**."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:31
+msgid "Tutorials"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:33
+msgid "`Migrating Animations from Godot 4.0 to 4.3 <https://godotengine.org/article/migrating-animations-from-godot-4-0-to-4-3/>`__"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:38
+msgid "Properties"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:44
+#: ../../classes/class_animationmixer.rst:54
+#: ../../classes/class_animationmixer.rst:56
+#: ../../classes/class_animationmixer.rst:58
+#: ../../classes/class_animationmixer.rst:108
+#: ../../classes/class_animationmixer.rst:110
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:44
+msgid ":ref:`active<class_AnimationMixer_property_active>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:44
+#: ../../classes/class_animationmixer.rst:56
+msgid "``true``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:46
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:46
+msgid ":ref:`audio_max_polyphony<class_AnimationMixer_property_audio_max_polyphony>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:46
+msgid "``32``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:48
+msgid ":ref:`AnimationCallbackModeDiscrete<enum_AnimationMixer_AnimationCallbackModeDiscrete>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:48
+msgid ":ref:`callback_mode_discrete<class_AnimationMixer_property_callback_mode_discrete>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:48
+#: ../../classes/class_animationmixer.rst:52
+msgid "``1``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:50
+msgid ":ref:`AnimationCallbackModeMethod<enum_AnimationMixer_AnimationCallbackModeMethod>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:50
+msgid ":ref:`callback_mode_method<class_AnimationMixer_property_callback_mode_method>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:50
+msgid "``0``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:52
+msgid ":ref:`AnimationCallbackModeProcess<enum_AnimationMixer_AnimationCallbackModeProcess>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:52
+msgid ":ref:`callback_mode_process<class_AnimationMixer_property_callback_mode_process>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:54
+msgid ":ref:`deterministic<class_AnimationMixer_property_deterministic>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:54
+#: ../../classes/class_animationmixer.rst:58
+msgid "``false``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:56
+msgid ":ref:`reset_on_save<class_AnimationMixer_property_reset_on_save>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:58
+msgid ":ref:`root_motion_local<class_AnimationMixer_property_root_motion_local>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:60
+#: ../../classes/class_animationmixer.rst:62
+msgid ":ref:`NodePath<class_NodePath>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:60
+msgid ":ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:60
+msgid "``NodePath(\"\")``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:62
+msgid ":ref:`root_node<class_AnimationMixer_property_root_node>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:62
+msgid "``NodePath(\"..\")``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:68
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:74
+msgid ":ref:`Variant<class_Variant>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:74
+msgid ":ref:`_post_process_key_value<class_AnimationMixer_private_method__post_process_key_value>`\\ (\\ animation\\: :ref:`Animation<class_Animation>`, track\\: :ref:`int<class_int>`, value\\: :ref:`Variant<class_Variant>`, object_id\\: :ref:`int<class_int>`, object_sub_idx\\: :ref:`int<class_int>`\\ ) |virtual| |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:76
+msgid ":ref:`Error<enum_@GlobalScope_Error>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:76
+msgid ":ref:`add_animation_library<class_AnimationMixer_method_add_animation_library>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, library\\: :ref:`AnimationLibrary<class_AnimationLibrary>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:78
+#: ../../classes/class_animationmixer.rst:80
+#: ../../classes/class_animationmixer.rst:82
+#: ../../classes/class_animationmixer.rst:112
+#: ../../classes/class_animationmixer.rst:114
+msgid "|void|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:78
+msgid ":ref:`advance<class_AnimationMixer_method_advance>`\\ (\\ delta\\: :ref:`float<class_float>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:80
+msgid ":ref:`capture<class_AnimationMixer_method_capture>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, duration\\: :ref:`float<class_float>`, trans_type\\: :ref:`TransitionType<enum_Tween_TransitionType>` = 0, ease_type\\: :ref:`EaseType<enum_Tween_EaseType>` = 0\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:82
+msgid ":ref:`clear_caches<class_AnimationMixer_method_clear_caches>`\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:84
+#: ../../classes/class_animationmixer.rst:86
+msgid ":ref:`StringName<class_StringName>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:84
+msgid ":ref:`find_animation<class_AnimationMixer_method_find_animation>`\\ (\\ animation\\: :ref:`Animation<class_Animation>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:86
+msgid ":ref:`find_animation_library<class_AnimationMixer_method_find_animation_library>`\\ (\\ animation\\: :ref:`Animation<class_Animation>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:88
+msgid ":ref:`Animation<class_Animation>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:88
+msgid ":ref:`get_animation<class_AnimationMixer_method_get_animation>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:90
+msgid ":ref:`AnimationLibrary<class_AnimationLibrary>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:90
+msgid ":ref:`get_animation_library<class_AnimationMixer_method_get_animation_library>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:92
+msgid ":ref:`Array<class_Array>`\\[:ref:`StringName<class_StringName>`\\]"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:92
+msgid ":ref:`get_animation_library_list<class_AnimationMixer_method_get_animation_library_list>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:94
+msgid ":ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:94
+msgid ":ref:`get_animation_list<class_AnimationMixer_method_get_animation_list>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:96
+#: ../../classes/class_animationmixer.rst:98
+#: ../../classes/class_animationmixer.rst:104
+#: ../../classes/class_animationmixer.rst:106
+msgid ":ref:`Vector3<class_Vector3>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:96
+msgid ":ref:`get_root_motion_position<class_AnimationMixer_method_get_root_motion_position>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:98
+msgid ":ref:`get_root_motion_position_accumulator<class_AnimationMixer_method_get_root_motion_position_accumulator>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:100
+#: ../../classes/class_animationmixer.rst:102
+msgid ":ref:`Quaternion<class_Quaternion>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:100
+msgid ":ref:`get_root_motion_rotation<class_AnimationMixer_method_get_root_motion_rotation>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:102
+msgid ":ref:`get_root_motion_rotation_accumulator<class_AnimationMixer_method_get_root_motion_rotation_accumulator>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:104
+msgid ":ref:`get_root_motion_scale<class_AnimationMixer_method_get_root_motion_scale>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:106
+msgid ":ref:`get_root_motion_scale_accumulator<class_AnimationMixer_method_get_root_motion_scale_accumulator>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:108
+msgid ":ref:`has_animation<class_AnimationMixer_method_has_animation>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:110
+msgid ":ref:`has_animation_library<class_AnimationMixer_method_has_animation_library>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:112
+msgid ":ref:`remove_animation_library<class_AnimationMixer_method_remove_animation_library>`\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:114
+msgid ":ref:`rename_animation_library<class_AnimationMixer_method_rename_animation_library>`\\ (\\ name\\: :ref:`StringName<class_StringName>`, newname\\: :ref:`StringName<class_StringName>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:124
+msgid "Signals"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:130
+msgid "**animation_finished**\\ (\\ anim_name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_AnimationMixer_signal_animation_finished>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:132
+msgid "Notifies when an animation finished playing."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:134
+#: ../../classes/class_animationmixer.rst:172
+msgid "\\ **Note:** This signal is not emitted if an animation is looping."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:144
+msgid "**animation_libraries_updated**\\ (\\ ) :ref:`🔗<class_AnimationMixer_signal_animation_libraries_updated>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:146
+msgid "Notifies when the animation libraries have changed."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:156
+msgid "**animation_list_changed**\\ (\\ ) :ref:`🔗<class_AnimationMixer_signal_animation_list_changed>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:158
+msgid "Notifies when an animation list is changed."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:168
+msgid "**animation_started**\\ (\\ anim_name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_AnimationMixer_signal_animation_started>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:170
+msgid "Notifies when an animation starts playing."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:182
+msgid "**caches_cleared**\\ (\\ ) :ref:`🔗<class_AnimationMixer_signal_caches_cleared>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:184
+msgid "Notifies when the caches have been cleared, either automatically, or manually via :ref:`clear_caches()<class_AnimationMixer_method_clear_caches>`."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:194
+msgid "**mixer_applied**\\ (\\ ) :ref:`🔗<class_AnimationMixer_signal_mixer_applied>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:196
+msgid "Notifies when the blending result related have been applied to the target objects."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:206
+msgid "**mixer_updated**\\ (\\ ) :ref:`🔗<class_AnimationMixer_signal_mixer_updated>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:208
+msgid "Notifies when the property related process have been updated."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:217
+msgid "Enumerations"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:223
+msgid "enum **AnimationCallbackModeProcess**: :ref:`🔗<enum_AnimationMixer_AnimationCallbackModeProcess>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:229
+msgid ":ref:`AnimationCallbackModeProcess<enum_AnimationMixer_AnimationCallbackModeProcess>` **ANIMATION_CALLBACK_MODE_PROCESS_PHYSICS** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:231
+msgid "Process animation during physics frames (see :ref:`Node.NOTIFICATION_INTERNAL_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_INTERNAL_PHYSICS_PROCESS>`). This is especially useful when animating physics bodies."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:237
+msgid ":ref:`AnimationCallbackModeProcess<enum_AnimationMixer_AnimationCallbackModeProcess>` **ANIMATION_CALLBACK_MODE_PROCESS_IDLE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:239
+msgid "Process animation during process frames (see :ref:`Node.NOTIFICATION_INTERNAL_PROCESS<class_Node_constant_NOTIFICATION_INTERNAL_PROCESS>`)."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:245
+msgid ":ref:`AnimationCallbackModeProcess<enum_AnimationMixer_AnimationCallbackModeProcess>` **ANIMATION_CALLBACK_MODE_PROCESS_MANUAL** = ``2``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:247
+msgid "Do not process animation. Use :ref:`advance()<class_AnimationMixer_method_advance>` to process the animation manually."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:257
+msgid "enum **AnimationCallbackModeMethod**: :ref:`🔗<enum_AnimationMixer_AnimationCallbackModeMethod>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:263
+msgid ":ref:`AnimationCallbackModeMethod<enum_AnimationMixer_AnimationCallbackModeMethod>` **ANIMATION_CALLBACK_MODE_METHOD_DEFERRED** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:265
+msgid "Batch method calls during the animation process, then do the calls after events are processed. This avoids bugs involving deleting nodes or modifying the AnimationPlayer while playing."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:271
+msgid ":ref:`AnimationCallbackModeMethod<enum_AnimationMixer_AnimationCallbackModeMethod>` **ANIMATION_CALLBACK_MODE_METHOD_IMMEDIATE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:273
+msgid "Make method calls immediately when reached in the animation."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:283
+msgid "enum **AnimationCallbackModeDiscrete**: :ref:`🔗<enum_AnimationMixer_AnimationCallbackModeDiscrete>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:289
+msgid ":ref:`AnimationCallbackModeDiscrete<enum_AnimationMixer_AnimationCallbackModeDiscrete>` **ANIMATION_CALLBACK_MODE_DISCRETE_DOMINANT** = ``0``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:291
+msgid "An :ref:`Animation.UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` track value takes precedence when blending :ref:`Animation.UPDATE_CONTINUOUS<class_Animation_constant_UPDATE_CONTINUOUS>` or :ref:`Animation.UPDATE_CAPTURE<class_Animation_constant_UPDATE_CAPTURE>` track values and :ref:`Animation.UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` track values."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:297
+msgid ":ref:`AnimationCallbackModeDiscrete<enum_AnimationMixer_AnimationCallbackModeDiscrete>` **ANIMATION_CALLBACK_MODE_DISCRETE_RECESSIVE** = ``1``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:299
+msgid "An :ref:`Animation.UPDATE_CONTINUOUS<class_Animation_constant_UPDATE_CONTINUOUS>` or :ref:`Animation.UPDATE_CAPTURE<class_Animation_constant_UPDATE_CAPTURE>` track value takes precedence when blending the :ref:`Animation.UPDATE_CONTINUOUS<class_Animation_constant_UPDATE_CONTINUOUS>` or :ref:`Animation.UPDATE_CAPTURE<class_Animation_constant_UPDATE_CAPTURE>` track values and the :ref:`Animation.UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` track values. This is the default behavior for :ref:`AnimationPlayer<class_AnimationPlayer>`."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:305
+msgid ":ref:`AnimationCallbackModeDiscrete<enum_AnimationMixer_AnimationCallbackModeDiscrete>` **ANIMATION_CALLBACK_MODE_DISCRETE_FORCE_CONTINUOUS** = ``2``"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:307
+msgid "Always treat the :ref:`Animation.UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` track value as :ref:`Animation.UPDATE_CONTINUOUS<class_Animation_constant_UPDATE_CONTINUOUS>` with :ref:`Animation.INTERPOLATION_NEAREST<class_Animation_constant_INTERPOLATION_NEAREST>`. This is the default behavior for :ref:`AnimationTree<class_AnimationTree>`."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:309
+msgid "If a value track has un-interpolatable type key values, it is internally converted to use :ref:`ANIMATION_CALLBACK_MODE_DISCRETE_RECESSIVE<class_AnimationMixer_constant_ANIMATION_CALLBACK_MODE_DISCRETE_RECESSIVE>` with :ref:`Animation.UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>`."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:311
+msgid "Un-interpolatable type list:"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:313
+msgid ":ref:`@GlobalScope.TYPE_NIL<class_@GlobalScope_constant_TYPE_NIL>`\\"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:315
+msgid ":ref:`@GlobalScope.TYPE_NODE_PATH<class_@GlobalScope_constant_TYPE_NODE_PATH>`\\"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:317
+msgid ":ref:`@GlobalScope.TYPE_RID<class_@GlobalScope_constant_TYPE_RID>`\\"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:319
+msgid ":ref:`@GlobalScope.TYPE_OBJECT<class_@GlobalScope_constant_TYPE_OBJECT>`\\"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:321
+msgid ":ref:`@GlobalScope.TYPE_CALLABLE<class_@GlobalScope_constant_TYPE_CALLABLE>`\\"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:323
+msgid ":ref:`@GlobalScope.TYPE_SIGNAL<class_@GlobalScope_constant_TYPE_SIGNAL>`\\"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:325
+msgid ":ref:`@GlobalScope.TYPE_DICTIONARY<class_@GlobalScope_constant_TYPE_DICTIONARY>`\\"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:327
+msgid ":ref:`@GlobalScope.TYPE_PACKED_BYTE_ARRAY<class_@GlobalScope_constant_TYPE_PACKED_BYTE_ARRAY>`\\"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:329
+msgid "\\ :ref:`@GlobalScope.TYPE_BOOL<class_@GlobalScope_constant_TYPE_BOOL>` and :ref:`@GlobalScope.TYPE_INT<class_@GlobalScope_constant_TYPE_INT>` are treated as :ref:`@GlobalScope.TYPE_FLOAT<class_@GlobalScope_constant_TYPE_FLOAT>` during blending and rounded when the result is retrieved."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:331
+msgid "It is same for arrays and vectors with them such as :ref:`@GlobalScope.TYPE_PACKED_INT32_ARRAY<class_@GlobalScope_constant_TYPE_PACKED_INT32_ARRAY>` or :ref:`@GlobalScope.TYPE_VECTOR2I<class_@GlobalScope_constant_TYPE_VECTOR2I>`, they are treated as :ref:`@GlobalScope.TYPE_PACKED_FLOAT32_ARRAY<class_@GlobalScope_constant_TYPE_PACKED_FLOAT32_ARRAY>` or :ref:`@GlobalScope.TYPE_VECTOR2<class_@GlobalScope_constant_TYPE_VECTOR2>`. Also note that for arrays, the size is also interpolated."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:333
+msgid "\\ :ref:`@GlobalScope.TYPE_STRING<class_@GlobalScope_constant_TYPE_STRING>` and :ref:`@GlobalScope.TYPE_STRING_NAME<class_@GlobalScope_constant_TYPE_STRING_NAME>` are interpolated between character codes and lengths, but note that there is a difference in algorithm between interpolation between keys and interpolation by blending."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:342
+msgid "Property Descriptions"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:348
+msgid ":ref:`bool<class_bool>` **active** = ``true`` :ref:`🔗<class_AnimationMixer_property_active>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:352
+msgid "|void| **set_active**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:353
+msgid ":ref:`bool<class_bool>` **is_active**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:355
+msgid "If ``true``, the **AnimationMixer** will be processing."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:365
+msgid ":ref:`int<class_int>` **audio_max_polyphony** = ``32`` :ref:`🔗<class_AnimationMixer_property_audio_max_polyphony>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:369
+msgid "|void| **set_audio_max_polyphony**\\ (\\ value\\: :ref:`int<class_int>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:370
+msgid ":ref:`int<class_int>` **get_audio_max_polyphony**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:372
+msgid "The number of possible simultaneous sounds for each of the assigned AudioStreamPlayers."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:374
+msgid "For example, if this value is ``32`` and the animation has two audio tracks, the two :ref:`AudioStreamPlayer<class_AudioStreamPlayer>`\\ s assigned can play simultaneously up to ``32`` voices each."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:384
+msgid ":ref:`AnimationCallbackModeDiscrete<enum_AnimationMixer_AnimationCallbackModeDiscrete>` **callback_mode_discrete** = ``1`` :ref:`🔗<class_AnimationMixer_property_callback_mode_discrete>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:388
+msgid "|void| **set_callback_mode_discrete**\\ (\\ value\\: :ref:`AnimationCallbackModeDiscrete<enum_AnimationMixer_AnimationCallbackModeDiscrete>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:389
+msgid ":ref:`AnimationCallbackModeDiscrete<enum_AnimationMixer_AnimationCallbackModeDiscrete>` **get_callback_mode_discrete**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:391
+msgid "Ordinarily, tracks can be set to :ref:`Animation.UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` to update infrequently, usually when using nearest interpolation."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:393
+msgid "However, when blending with :ref:`Animation.UPDATE_CONTINUOUS<class_Animation_constant_UPDATE_CONTINUOUS>` several results are considered. The :ref:`callback_mode_discrete<class_AnimationMixer_property_callback_mode_discrete>` specify it explicitly. See also :ref:`AnimationCallbackModeDiscrete<enum_AnimationMixer_AnimationCallbackModeDiscrete>`."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:395
+msgid "To make the blended results look good, it is recommended to set this to :ref:`ANIMATION_CALLBACK_MODE_DISCRETE_FORCE_CONTINUOUS<class_AnimationMixer_constant_ANIMATION_CALLBACK_MODE_DISCRETE_FORCE_CONTINUOUS>` to update every frame during blending. Other values exist for compatibility and they are fine if there is no blending, but not so, may produce artifacts."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:405
+msgid ":ref:`AnimationCallbackModeMethod<enum_AnimationMixer_AnimationCallbackModeMethod>` **callback_mode_method** = ``0`` :ref:`🔗<class_AnimationMixer_property_callback_mode_method>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:409
+msgid "|void| **set_callback_mode_method**\\ (\\ value\\: :ref:`AnimationCallbackModeMethod<enum_AnimationMixer_AnimationCallbackModeMethod>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:410
+msgid ":ref:`AnimationCallbackModeMethod<enum_AnimationMixer_AnimationCallbackModeMethod>` **get_callback_mode_method**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:412
+msgid "The call mode used for \"Call Method\" tracks."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:422
+msgid ":ref:`AnimationCallbackModeProcess<enum_AnimationMixer_AnimationCallbackModeProcess>` **callback_mode_process** = ``1`` :ref:`🔗<class_AnimationMixer_property_callback_mode_process>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:426
+msgid "|void| **set_callback_mode_process**\\ (\\ value\\: :ref:`AnimationCallbackModeProcess<enum_AnimationMixer_AnimationCallbackModeProcess>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:427
+msgid ":ref:`AnimationCallbackModeProcess<enum_AnimationMixer_AnimationCallbackModeProcess>` **get_callback_mode_process**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:429
+msgid "The process notification in which to update animations."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:439
+msgid ":ref:`bool<class_bool>` **deterministic** = ``false`` :ref:`🔗<class_AnimationMixer_property_deterministic>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:443
+msgid "|void| **set_deterministic**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:444
+msgid ":ref:`bool<class_bool>` **is_deterministic**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:446
+msgid "If ``true``, the blending uses the deterministic algorithm. The total weight is not normalized and the result is accumulated with an initial value (``0`` or a ``\"RESET\"`` animation if present)."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:448
+msgid "This means that if the total amount of blending is ``0.0``, the result is equal to the ``\"RESET\"`` animation."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:450
+msgid "If the number of tracks between the blended animations is different, the animation with the missing track is treated as if it had the initial value."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:452
+msgid "If ``false``, The blend does not use the deterministic algorithm. The total weight is normalized and always ``1.0``. If the number of tracks between the blended animations is different, nothing is done about the animation that is missing a track."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:454
+msgid "\\ **Note:** In :ref:`AnimationTree<class_AnimationTree>`, the blending with :ref:`AnimationNodeAdd2<class_AnimationNodeAdd2>`, :ref:`AnimationNodeAdd3<class_AnimationNodeAdd3>`, :ref:`AnimationNodeSub2<class_AnimationNodeSub2>` or the weight greater than ``1.0`` may produce unexpected results."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:456
+msgid "For example, if :ref:`AnimationNodeAdd2<class_AnimationNodeAdd2>` blends two nodes with the amount ``1.0``, then total weight is ``2.0`` but it will be normalized to make the total amount ``1.0`` and the result will be equal to :ref:`AnimationNodeBlend2<class_AnimationNodeBlend2>` with the amount ``0.5``."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:466
+msgid ":ref:`bool<class_bool>` **reset_on_save** = ``true`` :ref:`🔗<class_AnimationMixer_property_reset_on_save>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:470
+msgid "|void| **set_reset_on_save_enabled**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:471
+msgid ":ref:`bool<class_bool>` **is_reset_on_save_enabled**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:473
+msgid "This is used by the editor. If set to ``true``, the scene will be saved with the effects of the reset animation (the animation with the key ``\"RESET\"``) applied as if it had been seeked to time 0, with the editor keeping the values that the scene had before saving."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:475
+msgid "This makes it more convenient to preview and edit animations in the editor, as changes to the scene will not be saved as long as they are set in the reset animation."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:485
+msgid ":ref:`bool<class_bool>` **root_motion_local** = ``false`` :ref:`🔗<class_AnimationMixer_property_root_motion_local>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:489
+msgid "|void| **set_root_motion_local**\\ (\\ value\\: :ref:`bool<class_bool>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:490
+msgid ":ref:`bool<class_bool>` **is_root_motion_local**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:492
+msgid "If ``true``, :ref:`get_root_motion_position()<class_AnimationMixer_method_get_root_motion_position>` value is extracted as a local translation value before blending. In other words, it is treated like the translation is done after the rotation."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:502
+msgid ":ref:`NodePath<class_NodePath>` **root_motion_track** = ``NodePath(\"\")`` :ref:`🔗<class_AnimationMixer_property_root_motion_track>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:506
+msgid "|void| **set_root_motion_track**\\ (\\ value\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:507
+msgid ":ref:`NodePath<class_NodePath>` **get_root_motion_track**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:509
+msgid "The path to the Animation track used for root motion. Paths must be valid scene-tree paths to a node, and must be specified starting from the parent node of the node that will reproduce the animation. The :ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>` uses the same format as :ref:`Animation.track_set_path()<class_Animation_method_track_set_path>`, but note that a bone must be specified."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:511
+msgid "If the track has type :ref:`Animation.TYPE_POSITION_3D<class_Animation_constant_TYPE_POSITION_3D>`, :ref:`Animation.TYPE_ROTATION_3D<class_Animation_constant_TYPE_ROTATION_3D>`, or :ref:`Animation.TYPE_SCALE_3D<class_Animation_constant_TYPE_SCALE_3D>` the transformation will be canceled visually, and the animation will appear to stay in place. See also :ref:`get_root_motion_position()<class_AnimationMixer_method_get_root_motion_position>`, :ref:`get_root_motion_rotation()<class_AnimationMixer_method_get_root_motion_rotation>`, :ref:`get_root_motion_scale()<class_AnimationMixer_method_get_root_motion_scale>`, and :ref:`RootMotionView<class_RootMotionView>`."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:521
+msgid ":ref:`NodePath<class_NodePath>` **root_node** = ``NodePath(\"..\")`` :ref:`🔗<class_AnimationMixer_property_root_node>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:525
+msgid "|void| **set_root_node**\\ (\\ value\\: :ref:`NodePath<class_NodePath>`\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:526
+msgid ":ref:`NodePath<class_NodePath>` **get_root_node**\\ (\\ )"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:528
+msgid "The node which node path references will travel from."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:537
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:543
+msgid ":ref:`Variant<class_Variant>` **_post_process_key_value**\\ (\\ animation\\: :ref:`Animation<class_Animation>`, track\\: :ref:`int<class_int>`, value\\: :ref:`Variant<class_Variant>`, object_id\\: :ref:`int<class_int>`, object_sub_idx\\: :ref:`int<class_int>`\\ ) |virtual| |const| :ref:`🔗<class_AnimationMixer_private_method__post_process_key_value>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:545
+msgid "A virtual function for processing after getting a key during playback."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:555
+msgid ":ref:`Error<enum_@GlobalScope_Error>` **add_animation_library**\\ (\\ name\\: :ref:`StringName<class_StringName>`, library\\: :ref:`AnimationLibrary<class_AnimationLibrary>`\\ ) :ref:`🔗<class_AnimationMixer_method_add_animation_library>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:557
+msgid "Adds ``library`` to the animation player, under the key ``name``."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:559
+msgid "AnimationMixer has a global library by default with an empty string as key. For adding an animation to the global library:"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:579
+msgid "|void| **advance**\\ (\\ delta\\: :ref:`float<class_float>`\\ ) :ref:`🔗<class_AnimationMixer_method_advance>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:581
+msgid "Manually advance the animations by the specified time (in seconds)."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:591
+msgid "|void| **capture**\\ (\\ name\\: :ref:`StringName<class_StringName>`, duration\\: :ref:`float<class_float>`, trans_type\\: :ref:`TransitionType<enum_Tween_TransitionType>` = 0, ease_type\\: :ref:`EaseType<enum_Tween_EaseType>` = 0\\ ) :ref:`🔗<class_AnimationMixer_method_capture>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:593
+msgid "If the animation track specified by ``name`` has an option :ref:`Animation.UPDATE_CAPTURE<class_Animation_constant_UPDATE_CAPTURE>`, stores current values of the objects indicated by the track path as a cache. If there is already a captured cache, the old cache is discarded."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:595
+msgid "After this it will interpolate with current animation blending result during the playback process for the time specified by ``duration``, working like a crossfade."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:597
+msgid "You can specify ``trans_type`` as the curve for the interpolation. For better results, it may be appropriate to specify :ref:`Tween.TRANS_LINEAR<class_Tween_constant_TRANS_LINEAR>` for cases where the first key of the track begins with a non-zero value or where the key value does not change, and :ref:`Tween.TRANS_QUAD<class_Tween_constant_TRANS_QUAD>` for cases where the key value changes linearly."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:607
+msgid "|void| **clear_caches**\\ (\\ ) :ref:`🔗<class_AnimationMixer_method_clear_caches>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:609
+msgid "**AnimationMixer** caches animated nodes. It may not notice if a node disappears; :ref:`clear_caches()<class_AnimationMixer_method_clear_caches>` forces it to update the cache again."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:619
+msgid ":ref:`StringName<class_StringName>` **find_animation**\\ (\\ animation\\: :ref:`Animation<class_Animation>`\\ ) |const| :ref:`🔗<class_AnimationMixer_method_find_animation>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:621
+msgid "Returns the key of ``animation`` or an empty :ref:`StringName<class_StringName>` if not found."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:631
+msgid ":ref:`StringName<class_StringName>` **find_animation_library**\\ (\\ animation\\: :ref:`Animation<class_Animation>`\\ ) |const| :ref:`🔗<class_AnimationMixer_method_find_animation_library>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:633
+msgid "Returns the key for the :ref:`AnimationLibrary<class_AnimationLibrary>` that contains ``animation`` or an empty :ref:`StringName<class_StringName>` if not found."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:643
+msgid ":ref:`Animation<class_Animation>` **get_animation**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_AnimationMixer_method_get_animation>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:645
+msgid "Returns the :ref:`Animation<class_Animation>` with the key ``name``. If the animation does not exist, ``null`` is returned and an error is logged."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:655
+msgid ":ref:`AnimationLibrary<class_AnimationLibrary>` **get_animation_library**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_AnimationMixer_method_get_animation_library>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:657
+msgid "Returns the first :ref:`AnimationLibrary<class_AnimationLibrary>` with key ``name`` or ``null`` if not found."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:659
+msgid "To get the **AnimationMixer**'s global animation library, use ``get_animation_library(\"\")``."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:669
+msgid ":ref:`Array<class_Array>`\\[:ref:`StringName<class_StringName>`\\] **get_animation_library_list**\\ (\\ ) |const| :ref:`🔗<class_AnimationMixer_method_get_animation_library_list>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:671
+msgid "Returns the list of stored library keys."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:681
+msgid ":ref:`PackedStringArray<class_PackedStringArray>` **get_animation_list**\\ (\\ ) |const| :ref:`🔗<class_AnimationMixer_method_get_animation_list>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:683
+msgid "Returns the list of stored animation keys."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:693
+msgid ":ref:`Vector3<class_Vector3>` **get_root_motion_position**\\ (\\ ) |const| :ref:`🔗<class_AnimationMixer_method_get_root_motion_position>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:695
+msgid "Retrieve the motion delta of position with the :ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>` as a :ref:`Vector3<class_Vector3>` that can be used elsewhere."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:697
+msgid "If :ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>` is not a path to a track of type :ref:`Animation.TYPE_POSITION_3D<class_Animation_constant_TYPE_POSITION_3D>`, returns ``Vector3(0, 0, 0)``."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:699
+#: ../../classes/class_animationmixer.rst:805
+#: ../../classes/class_animationmixer.rst:872
+msgid "See also :ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>` and :ref:`RootMotionView<class_RootMotionView>`."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:701
+msgid "The most basic example is applying position to :ref:`CharacterBody3D<class_CharacterBody3D>`:"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:720
+msgid "By using this in combination with :ref:`get_root_motion_rotation_accumulator()<class_AnimationMixer_method_get_root_motion_rotation_accumulator>`, you can apply the root motion position more correctly to account for the rotation of the node."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:737
+msgid "If :ref:`root_motion_local<class_AnimationMixer_property_root_motion_local>` is ``true``, returns the pre-multiplied translation value with the inverted rotation."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:739
+msgid "In this case, the code can be written as follows:"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:764
+msgid ":ref:`Vector3<class_Vector3>` **get_root_motion_position_accumulator**\\ (\\ ) |const| :ref:`🔗<class_AnimationMixer_method_get_root_motion_position_accumulator>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:766
+msgid "Retrieve the blended value of the position tracks with the :ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>` as a :ref:`Vector3<class_Vector3>` that can be used elsewhere."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:768
+msgid "This is useful in cases where you want to respect the initial key values of the animation."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:770
+msgid "For example, if an animation with only one key ``Vector3(0, 0, 0)`` is played in the previous frame and then an animation with only one key ``Vector3(1, 0, 1)`` is played in the next frame, the difference can be calculated as follows:"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:789
+#: ../../classes/class_animationmixer.rst:856
+#: ../../classes/class_animationmixer.rst:925
+msgid "However, if the animation loops, an unintended discrete change may occur, so this is only useful for some simple use cases."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:799
+msgid ":ref:`Quaternion<class_Quaternion>` **get_root_motion_rotation**\\ (\\ ) |const| :ref:`🔗<class_AnimationMixer_method_get_root_motion_rotation>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:801
+msgid "Retrieve the motion delta of rotation with the :ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>` as a :ref:`Quaternion<class_Quaternion>` that can be used elsewhere."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:803
+msgid "If :ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>` is not a path to a track of type :ref:`Animation.TYPE_ROTATION_3D<class_Animation_constant_TYPE_ROTATION_3D>`, returns ``Quaternion(0, 0, 0, 1)``."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:807
+msgid "The most basic example is applying rotation to :ref:`CharacterBody3D<class_CharacterBody3D>`:"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:829
+msgid ":ref:`Quaternion<class_Quaternion>` **get_root_motion_rotation_accumulator**\\ (\\ ) |const| :ref:`🔗<class_AnimationMixer_method_get_root_motion_rotation_accumulator>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:831
+msgid "Retrieve the blended value of the rotation tracks with the :ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>` as a :ref:`Quaternion<class_Quaternion>` that can be used elsewhere."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:833
+msgid "This is necessary to apply the root motion position correctly, taking rotation into account. See also :ref:`get_root_motion_position()<class_AnimationMixer_method_get_root_motion_position>`."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:835
+msgid "Also, this is useful in cases where you want to respect the initial key values of the animation."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:837
+msgid "For example, if an animation with only one key ``Quaternion(0, 0, 0, 1)`` is played in the previous frame and then an animation with only one key ``Quaternion(0, 0.707, 0, 0.707)`` is played in the next frame, the difference can be calculated as follows:"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:866
+msgid ":ref:`Vector3<class_Vector3>` **get_root_motion_scale**\\ (\\ ) |const| :ref:`🔗<class_AnimationMixer_method_get_root_motion_scale>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:868
+msgid "Retrieve the motion delta of scale with the :ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>` as a :ref:`Vector3<class_Vector3>` that can be used elsewhere."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:870
+msgid "If :ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>` is not a path to a track of type :ref:`Animation.TYPE_SCALE_3D<class_Animation_constant_TYPE_SCALE_3D>`, returns ``Vector3(0, 0, 0)``."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:874
+msgid "The most basic example is applying scale to :ref:`CharacterBody3D<class_CharacterBody3D>`:"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:902
+msgid ":ref:`Vector3<class_Vector3>` **get_root_motion_scale_accumulator**\\ (\\ ) |const| :ref:`🔗<class_AnimationMixer_method_get_root_motion_scale_accumulator>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:904
+msgid "Retrieve the blended value of the scale tracks with the :ref:`root_motion_track<class_AnimationMixer_property_root_motion_track>` as a :ref:`Vector3<class_Vector3>` that can be used elsewhere."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:906
+msgid "For example, if an animation with only one key ``Vector3(1, 1, 1)`` is played in the previous frame and then an animation with only one key ``Vector3(2, 2, 2)`` is played in the next frame, the difference can be calculated as follows:"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:935
+msgid ":ref:`bool<class_bool>` **has_animation**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_AnimationMixer_method_has_animation>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:937
+msgid "Returns ``true`` if the **AnimationMixer** stores an :ref:`Animation<class_Animation>` with key ``name``."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:947
+msgid ":ref:`bool<class_bool>` **has_animation_library**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) |const| :ref:`🔗<class_AnimationMixer_method_has_animation_library>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:949
+msgid "Returns ``true`` if the **AnimationMixer** stores an :ref:`AnimationLibrary<class_AnimationLibrary>` with key ``name``."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:959
+msgid "|void| **remove_animation_library**\\ (\\ name\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_AnimationMixer_method_remove_animation_library>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:961
+msgid "Removes the :ref:`AnimationLibrary<class_AnimationLibrary>` associated with the key ``name``."
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:971
+msgid "|void| **rename_animation_library**\\ (\\ name\\: :ref:`StringName<class_StringName>`, newname\\: :ref:`StringName<class_StringName>`\\ ) :ref:`🔗<class_AnimationMixer_method_rename_animation_library>`"
+msgstr ""
+
+#: ../../classes/class_animationmixer.rst:973
+msgid "Moves the :ref:`AnimationLibrary<class_AnimationLibrary>` associated with the key ``name`` to the key ``newname``."
+msgstr ""

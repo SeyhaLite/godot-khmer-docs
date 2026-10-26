@@ -1,0 +1,157 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine 4.7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 04:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../classes/class_tilesetsource.rst:11
+msgid "TileSetSource"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:13
+msgid "**Inherits:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:15
+msgid "**Inherited By:** :ref:`TileSetAtlasSource<class_TileSetAtlasSource>`, :ref:`TileSetScenesCollectionSource<class_TileSetScenesCollectionSource>`"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:17
+#: ../../classes/class_tilesetsource.rst:24
+msgid "Exposes a set of tiles for a :ref:`TileSet<class_TileSet>` resource."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:22
+msgid "Description"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:26
+msgid "Tiles in a source are indexed with two IDs, coordinates ID (of type Vector2i) and an alternative ID (of type int), named according to their use in the :ref:`TileSetAtlasSource<class_TileSetAtlasSource>` class."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:28
+msgid "Depending on the TileSet source type, those IDs might have restrictions on their values, this is why the base **TileSetSource** class only exposes getters for them."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:30
+msgid "You can iterate over all tiles exposed by a TileSetSource by first iterating over coordinates IDs using :ref:`get_tiles_count()<class_TileSetSource_method_get_tiles_count>` and :ref:`get_tile_id()<class_TileSetSource_method_get_tile_id>`, then over alternative IDs using :ref:`get_alternative_tiles_count()<class_TileSetSource_method_get_alternative_tiles_count>` and :ref:`get_alternative_tile_id()<class_TileSetSource_method_get_alternative_tile_id>`."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:32
+msgid "\\ **Warning:** **TileSetSource** can only be added to one TileSet at the same time. Calling :ref:`TileSet.add_source()<class_TileSet_method_add_source>` on a second :ref:`TileSet<class_TileSet>` will remove the source from the first one."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:37
+msgid "Methods"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:43
+#: ../../classes/class_tilesetsource.rst:45
+#: ../../classes/class_tilesetsource.rst:49
+msgid ":ref:`int<class_int>`"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:43
+msgid ":ref:`get_alternative_tile_id<class_TileSetSource_method_get_alternative_tile_id>`\\ (\\ atlas_coords\\: :ref:`Vector2i<class_Vector2i>`, index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:45
+msgid ":ref:`get_alternative_tiles_count<class_TileSetSource_method_get_alternative_tiles_count>`\\ (\\ atlas_coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:47
+msgid ":ref:`Vector2i<class_Vector2i>`"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:47
+msgid ":ref:`get_tile_id<class_TileSetSource_method_get_tile_id>`\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:49
+msgid ":ref:`get_tiles_count<class_TileSetSource_method_get_tiles_count>`\\ (\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:51
+#: ../../classes/class_tilesetsource.rst:53
+msgid ":ref:`bool<class_bool>`"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:51
+msgid ":ref:`has_alternative_tile<class_TileSetSource_method_has_alternative_tile>`\\ (\\ atlas_coords\\: :ref:`Vector2i<class_Vector2i>`, alternative_tile\\: :ref:`int<class_int>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:53
+msgid ":ref:`has_tile<class_TileSetSource_method_has_tile>`\\ (\\ atlas_coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const|"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:63
+msgid "Method Descriptions"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:69
+msgid ":ref:`int<class_int>` **get_alternative_tile_id**\\ (\\ atlas_coords\\: :ref:`Vector2i<class_Vector2i>`, index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileSetSource_method_get_alternative_tile_id>`"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:71
+msgid "Returns the alternative ID for the tile with coordinates ID ``atlas_coords`` at index ``index``."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:81
+msgid ":ref:`int<class_int>` **get_alternative_tiles_count**\\ (\\ atlas_coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TileSetSource_method_get_alternative_tiles_count>`"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:83
+msgid "Returns the number of alternatives tiles for the coordinates ID ``atlas_coords``."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:85
+msgid "For :ref:`TileSetAtlasSource<class_TileSetAtlasSource>`, this always return at least 1, as the base tile with ID 0 is always part of the alternatives list."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:87
+msgid "Returns -1 if there is not tile at the given coords."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:97
+msgid ":ref:`Vector2i<class_Vector2i>` **get_tile_id**\\ (\\ index\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileSetSource_method_get_tile_id>`"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:99
+msgid "Returns the tile coordinates ID of the tile with index ``index``."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:109
+msgid ":ref:`int<class_int>` **get_tiles_count**\\ (\\ ) |const| :ref:`🔗<class_TileSetSource_method_get_tiles_count>`"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:111
+msgid "Returns how many tiles this atlas source defines (not including alternative tiles)."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:121
+msgid ":ref:`bool<class_bool>` **has_alternative_tile**\\ (\\ atlas_coords\\: :ref:`Vector2i<class_Vector2i>`, alternative_tile\\: :ref:`int<class_int>`\\ ) |const| :ref:`🔗<class_TileSetSource_method_has_alternative_tile>`"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:123
+msgid "Returns if the base tile at coordinates ``atlas_coords`` has an alternative with ID ``alternative_tile``."
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:133
+msgid ":ref:`bool<class_bool>` **has_tile**\\ (\\ atlas_coords\\: :ref:`Vector2i<class_Vector2i>`\\ ) |const| :ref:`🔗<class_TileSetSource_method_has_tile>`"
+msgstr ""
+
+#: ../../classes/class_tilesetsource.rst:135
+msgid "Returns if this atlas has a tile with coordinates ID ``atlas_coords``."
+msgstr ""
