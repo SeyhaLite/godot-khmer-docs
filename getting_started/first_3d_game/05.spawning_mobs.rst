@@ -1,0 +1,359 @@
+.. _doc_first_3d_game_spawning_monsters:
+
+ការបង្កើតបិសាច (Spawning monsters)
+===================================
+
+នៅក្នុងផ្នែកនេះ យើងនឹងបង្កើតបិសាចដោយចៃដន្យតាមបណ្តោយផ្លូវ (path) មួយ។ នៅចុងបញ្ចប់
+អ្នកនឹងមានបិសាចដើរជុំវិញតារាងហ្គេម។
+
+|image0|
+
+ចុចពីរដងលើ ``main.tscn`` នៅក្នុង *FileSystem* dock ដើម្បីបើក scene ``Main``។
+
+មុនពេលគូរផ្លូវ យើងនឹងផ្លាស់ប្តូរគុណភាពបង្ហាញ (resolution) របស់ហ្គេម។ ហ្គេមរបស់យើងមាន
+ទំហំបង្អួចលំនាំដើម ``1152x648``។ យើងនឹងកំណត់វាទៅជា ``720x540`` ដែលជាប្រអប់តូចស្អាតមួយ។
+
+ចូលទៅកាន់ *Project -> Project Settings*។
+
+|image1|
+
+ប្រសិនបើអ្នកនៅតែបើក *Input Map* នៅឡើយ សូមប្តូរទៅផ្ទាំង *General*។
+
+នៅក្នុងម៉ឺនុយខាងឆ្វេង សូមរុករកចុះទៅកាន់ *Display -> Window*។ នៅខាងស្តាំ កំណត់
+*Viewport Width* ទៅជា ``720`` និង *Viewport Height* ទៅជា ``540``។
+
+|image2|
+
+ការបង្កើតផ្លូវបង្កើតបិសាច (Spawn Path)
+---------------------------------------
+
+ដូចដែលអ្នកបានធ្វើនៅក្នុងមេរៀនហ្គេម 2D ដែរ អ្នកនឹងរចនាផ្លូវមួយ ហើយប្រើ
+:ref:`PathFollow3D <class_PathFollow3D>` node ដើម្បីជ្រើសរើសទីតាំងចៃដន្យនៅលើវា។
+
+ទោះជាយ៉ាងណាក៏ដោយ នៅក្នុង 3D វារាងស្មុគស្មាញបន្តិចក្នុងការគូរផ្លូវ។ យើងចង់ឱ្យវាស្ថិតនៅ
+ជុំវិញទិដ្ឋភាពហ្គេម ដើម្បីឱ្យបិសាចបង្ហាញខ្លួននៅខាងក្រៅអេក្រង់បន្តិច។ ប៉ុន្តែប្រសិនបើយើងគូរផ្លូវ
+យើងនឹងមិនឃើញវាពី camera preview នោះទេ។
+
+ដើម្បីស្វែងរកដែនកំណត់នៃទិដ្ឋភាព យើងអាចប្រើ placeholder meshes មួយចំនួន។ Viewport របស់អ្នក
+គួរតែនៅតែត្រូវបានបំបែកជាពីរផ្នែក ដោយមាន camera preview នៅផ្នែកខាងក្រោម។ ប្រសិនបើមិនមែនដូច្នោះទេ
+សូមចុច :kbd:`Ctrl + 2` (:kbd:`Cmd + 2` នៅលើ macOS) ដើម្បីបំបែកទិដ្ឋភាពជាពីរ។
+ជ្រើសរើស node :ref:`Camera3D <class_Camera3D>` ហើយចុចប្រអប់ធីក *Preview* នៅក្នុង viewport ខាងក្រោម។
+
+|image3|
+
+ការបន្ថែម placeholder cylinders
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+តោះបន្ថែម placeholder meshes។ បន្ថែម :ref:`Node3D <class_Node3D>` ថ្មីមួយជា child របស់
+node ``Main`` ហើយដាក់ឈ្មោះវាថា ``Cylinders``។ យើងនឹងប្រើវាដើម្បីដាក់ cylinders ជាក្រុម។ ជ្រើសរើស ``Cylinders`` ហើយបន្ថែម child node :ref:`MeshInstance3D <class_MeshInstance3D>`
+
+|image4|
+
+នៅក្នុង *Inspector* សូមកំណត់ *CylinderMesh* ទៅឱ្យលក្ខណៈសម្បត្តិ *Mesh*។
+
+|image5|
+
+កំណត់ viewport ខាងលើទៅជាទិដ្ឋភាព orthogonal ពីលើ (top orthogonal view) ដោយប្រើម៉ឺនុយនៅជ្រុងខាងលើខាងឆ្វេងនៃ viewport។
+ម៉្យាងទៀត អ្នកអាចចុចគ្រាប់ចុចលេខ 7 នៅលើ keypad។
+
+|image6|
+
+ក្រឡាចត្រង្គ (grid) អាចរំខានភ្នែក។ អ្នកអាចបិទបើកវាដោយចូលទៅកាន់ម៉ឺនុយ *View*
+នៅក្នុងរបារឧបករណ៍ ហើយចុច *View Grid*។
+
+|image7|
+
+ឥឡូវនេះ អ្នកត្រូវរំកិលស៊ីឡាំងតាមប្លង់ដី ដោយសម្លឹងមើល camera
+preview នៅក្នុង viewport ខាងក្រោម។ ខ្ញុំសូមណែនាំឱ្យប្រើ grid snap ដើម្បីធ្វើដូចនេះ។ អ្នកអាច
+បិទបើកវាដោយចុចរូបតំណាងមេដែកនៅក្នុងរបារឧបករណ៍ ឬចុច Y។
+
+|image8|
+
+រំកិលស៊ីឡាំងដើម្បីឱ្យវានៅខាងក្រៅទិដ្ឋភាពកាមេរ៉ាបន្តិច នៅជ្រុងខាងលើខាងឆ្វេង។
+
+|image9|
+
+យើងនឹងបង្កើតច្បាប់ចម្លងនៃ mesh ហើយដាក់ពួកវានៅជុំវិញតំបន់ហ្គេម។
+ចុច :kbd:`Ctrl + D` (:kbd:`Cmd + D` នៅលើ macOS) ដើម្បីចម្លង (duplicate) node។ អ្នកក៏អាចចុចកណ្ដុរស្តាំ
+លើ node នៅក្នុង *Scene* dock ហើយជ្រើសរើស *Duplicate*។ រំកិលច្បាប់ចម្លងចុះក្រោមតាមបណ្តោយ
+អ័ក្ស Z ពណ៌ខៀវ រហូតដល់វានៅខាងក្រៅ camera preview បន្តិច។
+
+ជ្រើសរើសស៊ីឡាំងទាំងពីរដោយចុចគ្រាប់ចុច :kbd:`Shift` ឱ្យជាប់ ហើយចុចលើស៊ីឡាំងដែលមិនទាន់បានជ្រើសរើស
+រួចចម្លងពួកវា។
+
+|image10|
+
+រំកិលពួកវាទៅខាងស្តាំដោយទាញអ័ក្ស X ពណ៌ក្រហម។
+
+|image11|
+
+ពួកវារាងពិបាកមើលបន្តិចក្នុងពណ៌ស មែនទេ? តោះធ្វើឱ្យពួកវាលេចធ្លោដោយផ្តល់ឱ្យពួកវានូវ material ថ្មីមួយ។
+
+នៅក្នុង 3D, materials កំណត់លក្ខណៈសម្បត្តិមើលឃើញនៃផ្ទៃ ដូចជាពណ៌របស់វា របៀបដែលវា
+ចាំងពន្លឺ និងច្រើនទៀត។ យើងអាចប្រើពួកវាដើម្បីប្តូរពណ៌របស់ mesh។
+
+យើងអាចធ្វើបច្ចុប្បន្នភាពស៊ីឡាំងទាំងបួនក្នុងពេលតែមួយ។ ជ្រើសរើស mesh instances ទាំងអស់នៅក្នុង
+*Scene* dock។ ដើម្បីធ្វើដូចនេះ អ្នកអាចចុចលើមួយដំបូង ហើយចុច Shift រួចចុចលើមួយចុងក្រោយ។
+
+|image12|
+
+នៅក្នុង *Inspector* សូមពង្រីកផ្នែក *Material* ហើយកំណត់ :ref:`StandardMaterial3D <class_StandardMaterial3D>` ទៅឱ្យ slot *0*។
+
+|image13|
+
+ចុចលើរូបតំណាងស្វ៊ែរដើម្បីបើក material resource។ អ្នកនឹងទទួលបានការមើលជាមុននៃ
+material និងបញ្ជីវែងនៃផ្នែកដែលពោរពេញទៅដោយលក្ខណៈសម្បត្តិ។ អ្នកអាចប្រើរបស់ទាំងនេះ
+ដើម្បីបង្កើតផ្ទៃគ្រប់ប្រភេទ ចាប់ពីលោហៈ រហូតដល់ថ្ម ឬទឹក។
+
+ពង្រីកផ្នែក *Albedo*។
+
+.. image:: img/05.spawning_mobs/albedo_section.webp
+
+កំណត់ពណ៌ទៅជាពណ៌អ្វីមួយដែលផ្ទុយនឹងផ្ទៃខាងក្រោយ ដូចជាពណ៌ទឹកក្រូចភ្លឺ។
+
+|image14|
+
+ឥឡូវនេះ យើងអាចប្រើស៊ីឡាំងជាមគ្គុទ្ទេសក៍បានហើយ។ បត់ពួកវាទុកនៅក្នុង *Scene* dock ដោយ
+ចុចព្រួញពណ៌ប្រផេះនៅជាប់នឹងពួកវា។ ទៅមុខទៀត អ្នកក៏អាចបិទបើកការមើលឃើញរបស់ពួកវាដោយចុចរូបតំណាងភ្នែកនៅជាប់នឹង *Cylinders*។
+
+|image15|
+
+បន្ថែម child node :ref:`Path3D <class_Path3D>` ទៅឱ្យ node ``Main``។ នៅក្នុងរបារឧបករណ៍ រូបតំណាងចំនួនបួននឹងបង្ហាញឡើង។
+ចុចលើឧបករណ៍ *Add Point* ដែលជារូបតំណាងមានសញ្ញា "+" ពណ៌បៃតង។
+
+|image16|
+
+.. note:: អ្នកអាចដាក់ព្រួញកណ្ដុរលើរូបតំណាងណាមួយ ដើម្បីមើល tooltip ដែលពិពណ៌នាអំពីឧបករណ៍នោះ។
+
+ចុចនៅចំកណ្តាលនៃស៊ីឡាំងនីមួយៗដើម្បីបង្កើតចំណុចមួយ។ បន្ទាប់មក ចុចរូបតំណាង *Close
+Curve* នៅក្នុងរបារឧបករណ៍ដើម្បីបិទផ្លូវ។ ប្រសិនបើចំណុចណាមួយខុសទីតាំងបន្តិច អ្នកអាច
+ចុច និងទាញលើវាដើម្បីកែសម្រួលទីតាំងឡើងវិញ។
+
+|image17|
+
+ផ្លូវរបស់អ្នកគួរតែមានរូបរាងដូចនេះ។
+
+|image18|
+
+ដើម្បីជ្រើសរើសទីតាំងចៃដន្យនៅលើវា យើងត្រូវការ :ref:`PathFollow3D <class_PathFollow3D>` node។ បន្ថែម
+:ref:`PathFollow3D <class_PathFollow3D>` ជា child របស់ ``Path3D``។ ប្តូរឈ្មោះ nodes ទាំងពីរទៅជា ``SpawnLocation`` និង
+``SpawnPath`` រៀងគ្នា។ វាបង្ហាញន័យច្បាស់ជាងអំពីអ្វីដែលយើងនឹងប្រើពួកវាសម្រាប់។
+
+|image19|
+
+ជាមួយនឹងចំណុចនោះ យើងរួចរាល់ក្នុងការសរសេរកូដយន្តការបង្កើតបិសាចហើយ។
+
+ការបង្កើតបិសាចដោយចៃដន្យ
+-------------------------
+
+ចុចកណ្ដុរស្តាំលើ node ``Main`` ហើយភ្ជាប់ script ថ្មីមួយទៅឱ្យវា។
+
+ដំបូង យើង export អថេរមួយទៅកាន់ *Inspector* ដើម្បីឱ្យយើងអាចកំណត់ ``mob.tscn``
+ឬបិសាចផ្សេងទៀតទៅឱ្យវា។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   extends Node
+
+   @export var mob_scene: PackedScene
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Main : Node
+    {
+        // Don't forget to rebuild the project so the editor knows about the new export variable.
+
+        [Export]
+        public PackedScene MobScene { get; set; }
+    }
+
+យើងចង់បង្កើត mobs តាមចន្លោះពេលទៀងទាត់។ ដើម្បីធ្វើដូចនេះ យើងត្រូវត្រឡប់ទៅ scene វិញ ហើយបន្ថែម timer មួយ។
+ទោះជាយ៉ាងណាក៏ដោយ មុននោះ យើងត្រូវកំណត់ឯកសារ ``mob.tscn`` ទៅឱ្យលក្ខណៈសម្បត្តិ ``mob_scene`` ខាងលើ (បើមិនដូច្នោះទេវានឹង null!)
+
+ត្រឡប់ទៅអេក្រង់ 3D វិញ ហើយជ្រើសរើស node ``Main``។ អូស ``mob.tscn`` ពី
+*FileSystem* dock ទៅកាន់ប្រអប់ *Mob Scene* នៅក្នុង *Inspector*។
+
+|image20|
+
+បន្ថែម :ref:`Timer <class_Timer>` node ថ្មីមួយជា child របស់ ``Main``។ ដាក់ឈ្មោះវាថា ``MobTimer``។
+
+|image21|
+
+នៅក្នុង *Inspector* សូមកំណត់ *Wait Time* របស់វាទៅជា ``0.5`` វិនាទី ហើយបើក
+*Autostart* ដើម្បីឱ្យវាចាប់ផ្តើមដោយស្វ័យប្រវត្តិនៅពេលយើងដំណើរការហ្គេម។
+
+|image22|
+
+Timers បញ្ចេញ signal ``timeout`` រាល់ពេលដែលពួកវាឈានដល់ចុងបញ្ចប់នៃ *Wait
+Time* របស់ពួកវា។ តាមលំនាំដើម ពួកវាចាប់ផ្តើមឡើងវិញដោយស្វ័យប្រវត្តិ ដោយបញ្ចេញ signal ជាវដ្ត។
+យើងអាចភ្ជាប់ទៅនឹង signal នេះពី node *Main* ដើម្បីបង្កើតបិសាចរៀងរាល់ ``0.5`` វិនាទី។
+
+ដោយជ្រើសរើស *MobTimer* នៅឡើយ សូមចូលទៅកាន់ *Signals* dock នៅខាងស្តាំ ហើយ
+ចុចពីរដងលើ signal ``timeout``។
+
+|image23|
+
+ភ្ជាប់វាទៅនឹង node *Main*។
+
+|image24|
+
+វានឹងនាំអ្នកត្រឡប់ទៅ script វិញ ជាមួយនឹង function ទទេថ្មីមួយគឺ
+``_on_mob_timer_timeout()``។
+
+តោះសរសេរកូដតក្កវិជ្ជាបង្កើត mob។ យើងនឹង៖
+
+1. បង្កើត instance នៃ mob scene។
+2. ជ្រើសរើសទីតាំងចៃដន្យនៅលើ spawn path។
+3. ទទួលយកទីតាំងរបស់អ្នកលេង។
+4. ហៅ method ``initialize()`` របស់ mob ដោយបញ្ជូនទីតាំងចៃដន្យ និងទីតាំងរបស់អ្នកលេងទៅឱ្យវា។
+5. បន្ថែម mob ជា child របស់ node *Main*។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _on_mob_timer_timeout():
+        # Create a new instance of the Mob scene.
+        var mob = mob_scene.instantiate()
+
+        # Choose a random location on the SpawnPath.
+        # We store the reference to the SpawnLocation node.
+        var mob_spawn_location = get_node("SpawnPath/SpawnLocation")
+        # And give it a random offset.
+        mob_spawn_location.progress_ratio = randf()
+
+        var player_position = $Player.position
+        mob.initialize(mob_spawn_location.position, player_position)
+
+        # Spawn the mob by adding it to the Main scene.
+        add_child(mob)
+
+ .. code-tab:: csharp
+
+    // We also specified this function name in PascalCase in the editor's connection window.
+    private void OnMobTimerTimeout()
+    {
+        // Create a new instance of the Mob scene.
+        Mob mob = MobScene.Instantiate<Mob>();
+
+        // Choose a random location on the SpawnPath.
+        // We store the reference to the SpawnLocation node.
+        var mobSpawnLocation = GetNode<PathFollow3D>("SpawnPath/SpawnLocation");
+        // And give it a random offset.
+        mobSpawnLocation.ProgressRatio = GD.Randf();
+
+        Vector3 playerPosition = GetNode<Player>("Player").Position;
+        mob.Initialize(mobSpawnLocation.Position, playerPosition);
+
+        // Spawn the mob by adding it to the Main scene.
+        AddChild(mob);
+    }
+
+ខាងលើ ``randf()`` បង្កើតតម្លៃចៃដន្យរវាង ``0`` និង ``1`` ដែលជាអ្វីដែល ``progress_ratio`` របស់ node *PathFollow* រំពឹងទុក៖
+0 គឺជាចំណុចចាប់ផ្តើមនៃផ្លូវ 1 គឺជាចំណុចបញ្ចប់នៃផ្លូវ។
+ផ្លូវដែលយើងបានកំណត់គឺនៅជុំវិញ viewport របស់កាមេរ៉ា ដូច្នេះតម្លៃចៃដន្យណាមួយរវាង 0 និង 1
+គឺជាទីតាំងចៃដន្យនៅតាមគែមនៃ viewport!
+
+សម្គាល់ថា ប្រសិនបើអ្នកលុប ``Player`` ចេញពី main scene បន្ទាត់ខាងក្រោម
+
+.. tabs::
+   .. code-tab:: gdscript GDScript
+
+    var player_position = $Player.position
+
+   .. code-tab:: csharp
+
+    Vector3 playerPosition = GetNode<Player>("Player").Position;
+
+
+នឹងផ្តល់កំហុស ព្រោះមិនមាន $Player ទេ!
+
+នេះគឺជា script ``main.gd`` ពេញលេញរហូតមកដល់ពេលនេះ សម្រាប់ជាឯកសារយោង។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends Node
+
+    @export var mob_scene: PackedScene
+
+
+    func _on_mob_timer_timeout():
+        # Create a new instance of the Mob scene.
+        var mob = mob_scene.instantiate()
+
+        # Choose a random location on the SpawnPath.
+        # We store the reference to the SpawnLocation node.
+        var mob_spawn_location = get_node("SpawnPath/SpawnLocation")
+        # And give it a random offset.
+        mob_spawn_location.progress_ratio = randf()
+
+        var player_position = $Player.position
+        mob.initialize(mob_spawn_location.position, player_position)
+
+        # Spawn the mob by adding it to the Main scene.
+        add_child(mob)
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Main : Node
+    {
+        [Export]
+        public PackedScene MobScene { get; set; }
+
+        private void OnMobTimerTimeout()
+        {
+            // Create a new instance of the Mob scene.
+            Mob mob = MobScene.Instantiate<Mob>();
+
+            // Choose a random location on the SpawnPath.
+            // We store the reference to the SpawnLocation node.
+            var mobSpawnLocation = GetNode<PathFollow3D>("SpawnPath/SpawnLocation");
+            // And give it a random offset.
+            mobSpawnLocation.ProgressRatio = GD.Randf();
+
+            Vector3 playerPosition = GetNode<Player>("Player").Position;
+            mob.Initialize(mobSpawnLocation.Position, playerPosition);
+
+            // Spawn the mob by adding it to the Main scene.
+            AddChild(mob);
+        }
+    }
+
+អ្នកអាចសាកល្បង scene ដោយចុច :kbd:`F6` (:kbd:`Cmd + R` នៅលើ macOS)។ អ្នកគួរតែឃើញ
+បិសាចកើតឡើង និងផ្លាស់ទីក្នុងបន្ទាត់ត្រង់។
+
+|image25|
+
+សម្រាប់ពេលនេះ ពួកវាបុក និងរអិលទល់នឹងគ្នាទៅវិញទៅមកនៅពេលផ្លូវរបស់ពួកវាខ្វែងគ្នា។ យើងនឹងដោះស្រាយបញ្ហានេះនៅក្នុងផ្នែកបន្ទាប់។
+
+.. |image0| image:: img/05.spawning_mobs/01.monsters_path_preview.png
+.. |image1| image:: img/05.spawning_mobs/02.project_settings.webp
+.. |image2| image:: img/05.spawning_mobs/03.window_settings.webp
+.. |image3| image:: img/05.spawning_mobs/04.camera_preview.png
+.. |image4| image:: img/05.spawning_mobs/05.cylinders_node.webp
+.. |image5| image:: img/05.spawning_mobs/06.cylinder_mesh.webp
+.. |image6| image:: img/05.spawning_mobs/07.top_view.webp
+.. |image7| image:: img/05.spawning_mobs/08.toggle_view_grid.webp
+.. |image8| image:: img/05.spawning_mobs/09.toggle_grid_snap.webp
+.. |image9| image:: img/05.spawning_mobs/10.place_first_cylinder.png
+.. |image10| image:: img/05.spawning_mobs/11.both_cylinders_selected.png
+.. |image11| image:: img/05.spawning_mobs/12.four_cylinders.png
+.. |image12| image:: img/05.spawning_mobs/13.selecting_all_cylinders.webp
+.. |image13| image:: img/05.spawning_mobs/14.multi_material_selection.webp
+.. |image14| image:: img/05.spawning_mobs/15.bright-cylinders.webp
+.. |image15| image:: img/05.spawning_mobs/16.cylinders_fold.webp
+.. |image16| image:: img/05.spawning_mobs/17.points_options.webp
+.. |image17| image:: img/05.spawning_mobs/18.close_path.webp
+.. |image18| image:: img/05.spawning_mobs/19.path_result.png
+.. |image19| image:: img/05.spawning_mobs/20.spawn_nodes.webp
+.. |image20| image:: img/05.spawning_mobs/20.mob_scene_property.webp
+.. |image21| image:: img/05.spawning_mobs/21.mob_timer.webp
+.. |image22| image:: img/05.spawning_mobs/22.mob_timer_properties.webp
+.. |image23| image:: img/05.spawning_mobs/23.timeout_signal.webp
+.. |image24| image:: img/05.spawning_mobs/24.connect_timer_to_main.webp
+.. |image25| image:: img/05.spawning_mobs/25.spawn_result.png

@@ -1,0 +1,67 @@
+:github_url: hide
+:allow_comments: False
+
+រកមិនឃើញទំព័រ
+==============
+
+.. https://github.com/readthedocs/sphinx-notfound-page
+
+.. raw:: html
+
+    <p>
+        សូមអភ័យទោស យើងមិនអាចរកឃើញទំព័រនោះទេ។ វាប្រហែលជាត្រូវបានប្តូរឈ្មោះ ឬលុបចេញ
+        នៅក្នុងកំណែឯកសារដែលអ្នកកំពុងមើលបច្ចុប្បន្ន។
+    </p>
+    <p>
+        ប្រសិនបើអ្នកកំពុងមើលកំណែ <em>latest</em> នៃឯកសារ សូមសាកល្បងមើល
+        <a href="/en/stable/">កំណែ <em>stable</em> នៃឯកសារ</a>។
+    </p>
+    <p>
+        ម្យ៉ាងវិញទៀត អ្នកអាចប្រើប្រអប់
+        <a href="#" onclick="$('#rtd-search-form [name=\\'q\\']').focus()">ស្វែងរកឯកសារ</a>
+        នៅផ្នែកខាងឆ្វេង ឬ <a href="/">ទៅកាន់ទំព័រដើម</a>។
+    </p>
+
+    <script>
+    // If we were redirected to `/en/4.x/` as a result of the RTD language selector,
+    // redirect to `/en/stable/` instead, as English does not have a `4.x` branch.
+    // (For maintenance reasons, non-English languages have a single `4.x` branch
+    // that is the counterpart of `4.3`, `4.4`, `4.5`, and so on.)
+    if (window.location.pathname.includes('/en/4.x/')) {
+      const newUrl = window.location.pathname.replace('/en/4.x/', '/en/stable/');
+      window.location.replace(newUrl);
+    }
+
+    // Check for redirects if on a currently invalid page.
+    // This is done in JavaScript, as we exceed Read the Docs' limit for the amount of redirects configurable.
+
+    const currentPathSegments = window.location.pathname.split('/').filter(segment => segment !== '');
+    // Use the base path (e.g. "/en/latest") when available.
+    const currentBasePath = (currentPathSegments.length >= 2) ? ("/" + currentPathSegments.slice(0, 2).join("/")) : "";
+
+    fetch(currentBasePath + "/_static/redirects.csv")
+      .then(response => response.text())
+      .then(csvText => {
+        const lines = csvText.trim().split('\n');
+        for (const line of lines) {
+          if (!line.trim()) {
+            continue;
+          }
+          const [from, to] = line.split(',').map(s => s.trim());
+          if (from && to) {
+            if (window.location.pathname.endsWith(from)) {
+              if (to.startsWith('https://')) {
+                window.location.replace(to);
+              } else {
+                const newUrl = window.location.href.replace(window.location.pathname, currentBasePath + to);
+                window.location.replace(newUrl);
+              }
+              break;
+            }
+          }
+        }
+      })
+      .catch(err => {
+        console.error("Couldn't fetch redirects list:", err);
+      });
+    </script>

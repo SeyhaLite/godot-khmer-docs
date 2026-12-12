@@ -1,0 +1,44 @@
+GD0111: ប៊ូតុង tool ដែលបាន export ត្រូវតែជា expression-bodied property
+==========================================================================
+
+===============================================  ======================================
+                                                 តម្លៃ
+===============================================  ======================================
+**លេខសម្គាល់វិធាន**                              GD0111
+**ប្រភេទ**                                       ការប្រើប្រាស់
+**ការកែប្រែជា Breaking ឬ Non-breaking**          Non-breaking
+**បើកដំណើរការជាលំនាំដើម**                        បាទ/ចាស
+===============================================  ======================================
+
+មូលហេតុ
+-------
+
+property មួយត្រូវបានភ្ជាប់ជាមួយ attribute ``[ExportToolButton]`` ប៉ុន្តែវាមិនមែនជា `expression-bodied property`_ ទេ។
+
+ការពិពណ៌នាអំពីវិធាន
+--------------------
+
+នៅពេលផ្ទុក .NET assembly ឡើងវិញ Godot នឹងព្យាយាម serialize សមាជិកដែលបាន export ដើម្បីរក្សាតម្លៃរបស់ពួកវា។ field ឬ property ដែលមាន backing field ដែលផ្ទុក ``Callable`` អាចរារាំងការ unload នៃ assembly បាន។
+
+expression-bodied property មិនមាន backing field ទេ ហើយនឹងមិនផ្ទុក ``Callable`` ឡើយ ដូច្នេះ Godot នឹងមិនព្យាយាម serialize វាទេ ដែលគួរតែនាំឱ្យការផ្ទុក .NET assembly ឡើងវិញទទួលបានជោគជ័យ។
+
+.. code-block:: csharp
+
+    [ExportToolButton("Click me!")]
+    public Callable ValidClickMeButton => Callable.From(ClickMe);
+
+    // Invalid because the Callable will be stored in the property's backing field.
+    [ExportToolButton("Click me!")]
+    public Callable InvalidClickMeButton { get; } = Callable.From(ClickMe);
+
+របៀបដោះស្រាយការបំពានវិធាន
+---------------------------
+
+ដើម្បីដោះស្រាយការបំពានវិធាននេះ សូមជំនួសការអនុវត្ត property ដោយ `expression-bodied property`_។
+
+ពេលណាគួរបិទការព្រមាន
+--------------------
+
+កុំបិទការព្រមានពីវិធាននេះ។ ``Callable`` instances អាចរារាំង .NET assembly ពីការ unload។
+
+.. _expression-bodied property: https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/statements-expressions-operators/expression-bodied-members#properties

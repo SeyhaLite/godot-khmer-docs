@@ -1,0 +1,53 @@
+GD0202: ប៉ារ៉ាម៉ែត្រនៃ delegate signature របស់ signal មិនត្រូវបានគាំទ្រទេ
+===========================================================================
+
+===============================================  =======================================================
+                                                 តម្លៃ
+===============================================  =======================================================
+**លេខសម្គាល់វិធាន**                              GD0202
+**ប្រភេទ**                                       ការប្រើប្រាស់
+**ការកែប្រែជា Breaking ឬ Non-breaking**          Breaking - ប្រសិនបើផ្លាស់ប្តូរប្រភេទរបស់ប៉ារ៉ាម៉ែត្រ
+
+                                                 Non-breaking - ប្រសិនបើដក attribute ``[Signal]`` ចេញ
+**បើកដំណើរការជាលំនាំដើម**                        បាទ/ចាស
+===============================================  =======================================================
+
+មូលហេតុ
+-------
+
+ប្រភេទដែលមិនត្រូវបានគាំទ្រត្រូវបានកំណត់សម្រាប់ប៉ារ៉ាម៉ែត្រនៃ delegate ដែលភ្ជាប់ជាមួយ attribute ``[Signal]`` នៅពេលដែល
+:ref:`ប្រភេទដែលឆបគ្នាជាមួយ Variant <c_sharp_variant_compatible_types>` ត្រូវបានរំពឹងទុក។
+
+ការពិពណ៌នាអំពីវិធាន
+--------------------
+
+ប៉ារ៉ាម៉ែត្រ signal នីមួយៗត្រូវតែឆបគ្នាជាមួយ Variant ដើម្បីឱ្យវាអាចបំប្លែងទិន្នន័យ (marshal) បាននៅពេលបញ្ចេញ signal (emit) និងហៅ callbacks។
+
+.. code-block:: csharp
+
+    class SomeType { }
+
+    // SomeType is not a valid parameter type because it doesn't derive from GodotObject,
+    // so it's not compatible with Variant.
+    public void InvalidSignalEventHandler(SomeType someType);
+
+    // System.Int32 is a valid type because it's compatible with Variant.
+    public void ValidSignalEventHandler(int someInt);
+
+សូមមើលឯកសារ :ref:`សញ្ញា C# <doc_c_sharp_signals>` សម្រាប់ព័ត៌មានបន្ថែមអំពីរបៀបប្រកាស និងប្រើប្រាស់ signals។
+
+របៀបដោះស្រាយការបំពានវិធាន
+---------------------------
+
+ដើម្បីដោះស្រាយការបំពានវិធាននេះ សូមផ្លាស់ប្តូរប្រភេទប៉ារ៉ាម៉ែត្រឱ្យឆបគ្នាជាមួយ Variant ឬដក attribute ``[Signal]`` ចេញពី delegate។ សូមចំណាំថា ការដក attribute នេះចេញមានន័យថា signal នឹងមិនត្រូវបានចុះឈ្មោះឡើយ។
+
+.. tip::
+
+    ប្រសិនបើ signal មិនចាំបាច់ធ្វើអន្តរកម្មជាមួយ Godot ទេ សូមពិចារណាប្រើ
+    `C# events <https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/>`_
+    ដោយផ្ទាល់។ C# events សុទ្ធអនុញ្ញាតឱ្យអ្នកប្រើប្រភេទ C# ណាមួយសម្រាប់ប៉ារ៉ាម៉ែត្ររបស់វា។
+
+ពេលណាគួរបិទការព្រមាន
+--------------------
+
+កុំបិទការព្រមានពីវិធាននេះ។ signal delegates ដែលមានប៉ារ៉ាម៉ែត្រមិនអាច marshal បាន នឹងបណ្តាលឱ្យមានកំហុសពេលដំណើរការ (runtime errors) នៅពេលបញ្ចេញ signal ឬហៅ callbacks។

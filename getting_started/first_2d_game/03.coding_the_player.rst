@@ -1,0 +1,367 @@
+.. _doc_your_first_2d_game_coding_the_player:
+
+ការសរសេរកូដសម្រាប់អ្នកលេង
+=========================
+
+នៅក្នុងមេរៀននេះ យើងនឹងបន្ថែមចលនារបស់អ្នកលេង ចលនា animation និងរៀបចំវាដើម្បីរកមើលការប៉ះទង្គិច។
+
+ដើម្បីធ្វើដូច្នេះ យើងត្រូវបន្ថែមមុខងារមួយចំនួនដែលយើងមិនអាចទទួលបានពី node ដែលមានស្រាប់នោះទេ ដូច្នេះយើងនឹងបន្ថែមស្គ្រីបមួយ។ ចុចលើ node ``Player`` ហើយចុចប៊ូតុង "Attach Script"៖
+
+.. image:: img/add_script_button.webp
+
+នៅក្នុងបង្អួចការកំណត់ស្គ្រីប អ្នកអាចទុកការកំណត់លំនាំដើមឱ្យនៅដដែលបាន។ គ្រាន់តែចុច "Create"៖
+
+.. note::
+
+    ប្រសិនបើអ្នកកំពុងបង្កើតស្គ្រីប C# ឬភាសាផ្សេងទៀត សូមជ្រើសរើសភាសាពីម៉ឺនុយទម្លាក់ចុះ :menu:`Language` មុនពេលចុច create។
+
+.. image:: img/attach_node_window.webp
+
+.. note:: ប្រសិនបើនេះជាលើកដំបូងដែលអ្នកជួប GDScript សូមអាន :ref:`doc_scripting` មុនពេលបន្ត។
+
+ចាប់ផ្តើមដោយប្រកាសអថេរសមាជិក (member variables) ដែលវត្ថុនេះនឹងត្រូវការ៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends Area2D
+
+    @export var speed = 400 # How fast the player will move (pixels/sec).
+    var screen_size # Size of the game window.
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Player : Area2D
+    {
+        [Export]
+        public int Speed { get; set; } = 400; // How fast the player will move (pixels/sec).
+
+        public Vector2 ScreenSize; // Size of the game window.
+    }
+
+ការប្រើប្រាស់ពាក្យគន្លឹះ ``export`` លើអថេរដំបូង ``speed`` អនុញ្ញាតឱ្យយើងកំណត់តម្លៃរបស់វានៅក្នុង Inspector។ វាអាចមានប្រយោជន៍សម្រាប់តម្លៃដែលអ្នកចង់កែសម្រួលបានដូចគ្នានឹងលក្ខណៈសម្បត្តិស្រាប់របស់ node ដែរ។ ចុចលើ node ``Player`` នោះអ្នកនឹងឃើញលក្ខណៈសម្បត្តិនេះលេចឡើងនៅក្នុង Inspector ក្នុងផ្នែកថ្មីមួយដែលមានឈ្មោះរបស់ស្គ្រីប។ សូមចងចាំថា ប្រសិនបើអ្នកផ្លាស់ប្តូរតម្លៃនៅទីនេះ វានឹងជំនួសតម្លៃលំនាំដើមដែលបានកំណត់ក្នុងស្គ្រីប (ស្គ្រីបនឹងមិនត្រូវបានកែប្រែទេ)។
+
+.. warning::
+
+    ប្រសិនបើអ្នកកំពុងប្រើ C# អ្នកត្រូវតែ (re)build project assemblies រាល់ពេលដែលអ្នកចង់ឃើញ export variables ឬ signals ថ្មីៗ។ ការ build នេះអាចត្រូវបានដំណើរការដោយដៃដោយចុចប៊ូតុង **Build** នៅផ្នែកខាងលើខាងស្តាំនៃកម្មវិធីកែសម្រួល។
+
+    .. image:: img/build_dotnet.webp
+
+.. image:: img/export_variable.webp
+
+ស្គ្រីប ``player.gd`` របស់អ្នកគួរតែមានអនុគមន៍ ``_ready()`` និង ``_process()`` រួចជាស្រេច។
+ប្រសិនបើអ្នកមិនបានជ្រើសរើសទម្រង់គំរូលំនាំដើមដែលបង្ហាញខាងលើទេ
+សូមបង្កើតអនុគមន៍ទាំងនេះខណៈពេលអនុវត្តតាមមេរៀន។
+
+អនុគមន៍ ``_ready()`` ត្រូវបានហៅនៅពេល node ចូលទៅក្នុង scene tree ដែលជាពេលវេលាល្អដើម្បីរកទំហំបង្អួចហ្គេម៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _ready():
+        screen_size = get_viewport_rect().size
+
+ .. code-tab:: csharp
+
+    public override void _Ready()
+    {
+        ScreenSize = GetViewportRect().Size;
+    }
+
+ឥឡូវនេះ យើងអាចប្រើអនុគមន៍ ``_process()`` ដើម្បីកំណត់អ្វីដែលអ្នកលេងនឹងធ្វើ។
+``_process()`` ត្រូវបានហៅរៀងរាល់ frame ដូច្នេះយើងនឹងប្រើវាដើម្បីធ្វើបច្ចុប្បន្នភាពធាតុផ្សំនៃហ្គេមរបស់យើង ដែលយើងរំពឹងថានឹងផ្លាស់ប្តូរញឹកញាប់។ សម្រាប់អ្នកលេង យើងត្រូវធ្វើដូចខាងក្រោម៖
+
+- ពិនិត្យមើលការបញ្ចូល (input)។
+- ផ្លាស់ទីទៅតាមទិសដៅដែលបានកំណត់។
+- ចាក់ចលនា (animation) ដែលសមស្រប។
+
+ដំបូង យើងត្រូវពិនិត្យមើលការបញ្ចូល — តើអ្នកលេងកំពុងចុចគ្រាប់ចុចដែរឬទេ? សម្រាប់ហ្គេមនេះ យើងមានការបញ្ចូលទិសដៅចំនួន 4 ដែលត្រូវពិនិត្យ។ សកម្មភាពបញ្ចូល (Input actions) ត្រូវបានកំណត់នៅក្នុង Project Settings ក្រោម "Input Map"។ នៅទីនេះ អ្នកអាចកំណត់ព្រឹត្តិការណ៍ផ្ទាល់ខ្លួន និងភ្ជាប់គ្រាប់ចុច ព្រឹត្តិការណ៍កណ្ដុរ ឬការបញ្ចូលផ្សេងទៀតទៅពួកវា។ សម្រាប់ហ្គេមនេះ យើងនឹងភ្ជាប់គ្រាប់ចុចព្រួញទៅនឹងទិសដៅទាំងបួន។
+
+ចុចលើ *Project -> Project Settings* ដើម្បីបើកបង្អួចការកំណត់គម្រោង ហើយចុចលើផ្ទាំង *Input Map* នៅផ្នែកខាងលើ។ វាយពាក្យ "move_right" នៅក្នុងរបារខាងលើ ហើយចុចប៊ូតុង "Add" ដើម្បីបន្ថែមសកម្មភាព ``move_right`` ។
+
+.. image:: img/input-mapping-add-action.webp
+
+យើងត្រូវភ្ជាប់គ្រាប់ចុចទៅនឹងសកម្មភាពនេះ។ ចុចរូបតំណាង "+" នៅខាងស្តាំ ដើម្បីបើកបង្អួចគ្រប់គ្រងព្រឹត្តិការណ៍។
+
+.. image:: img/input-mapping-add-key.webp
+
+ប្រអប់ "Listening for Input..." គួរតែត្រូវបានជ្រើសរើសដោយស្វ័យប្រវត្តិ។
+ចុចគ្រាប់ចុច "right" (ព្រួញស្តាំ) នៅលើក្តារចុចរបស់អ្នក នោះម៉ឺនុយគួរតែមើលទៅដូចនេះឥឡូវនេះ។
+
+.. image:: img/input-mapping-event-configuration.webp
+
+ជ្រើសរើសប៊ូតុង "ok" ។ គ្រាប់ចុច "right" ឥឡូវនេះត្រូវបានភ្ជាប់ជាមួយសកម្មភាព ``move_right`` ហើយ។
+
+ធ្វើជំហានទាំងនេះម្តងទៀតដើម្បីបន្ថែមការភ្ជាប់ចំនួនបីទៀត៖
+
+1. ``move_left`` ភ្ជាប់ទៅគ្រាប់ចុចព្រួញឆ្វេង។
+2. ``move_up`` ភ្ជាប់ទៅគ្រាប់ចុចព្រួញឡើងលើ។
+3. និង ``move_down`` ភ្ជាប់ទៅគ្រាប់ចុចព្រួញចុះក្រោម។
+
+ផ្ទាំង input map របស់អ្នកគួរតែមើលទៅដូចនេះ៖
+
+.. image:: img/input-mapping-completed.webp
+
+ចុចប៊ូតុង "Close" ដើម្បីបិទការកំណត់គម្រោង។
+
+.. note::
+
+   យើងបានភ្ជាប់គ្រាប់ចុចតែមួយប៉ុណ្ណោះទៅនឹងសកម្មភាពបញ្ចូលនីមួយៗ ប៉ុន្តែអ្នកអាចភ្ជាប់គ្រាប់ចុចច្រើន ប៊ូតុង joystick ឬប៊ូតុងកណ្ដុរទៅនឹងសកម្មភាពបញ្ចូលដូចគ្នាបាន។
+
+អ្នកអាចរកមើលថាតើគ្រាប់ចុចត្រូវបានចុចឬអត់ ដោយប្រើ ``Input.is_action_pressed()`` ដែលត្រឡប់តម្លៃ ``true`` ប្រសិនបើវាត្រូវបានចុច ឬ ``false`` ប្រសិនបើមិនត្រូវបានចុច។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _process(delta):
+        var velocity = Vector2.ZERO # The player's movement vector.
+        if Input.is_action_pressed("move_right"):
+            velocity.x += 1
+        if Input.is_action_pressed("move_left"):
+            velocity.x -= 1
+        if Input.is_action_pressed("move_down"):
+            velocity.y += 1
+        if Input.is_action_pressed("move_up"):
+            velocity.y -= 1
+
+        if velocity.length() > 0:
+            velocity = velocity.normalized() * speed
+            $AnimatedSprite2D.play()
+        else:
+            $AnimatedSprite2D.stop()
+
+ .. code-tab:: csharp
+
+    public override void _Process(double delta)
+    {
+        var velocity = Vector2.Zero; // The player's movement vector.
+
+        if (Input.IsActionPressed("move_right"))
+        {
+            velocity.X += 1;
+        }
+
+        if (Input.IsActionPressed("move_left"))
+        {
+            velocity.X -= 1;
+        }
+
+        if (Input.IsActionPressed("move_down"))
+        {
+            velocity.Y += 1;
+        }
+
+        if (Input.IsActionPressed("move_up"))
+        {
+            velocity.Y -= 1;
+        }
+
+        var animatedSprite2D = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
+
+        if (velocity.Length() > 0)
+        {
+            velocity = velocity.Normalized() * Speed;
+            animatedSprite2D.Play();
+        }
+        else
+        {
+            animatedSprite2D.Stop();
+        }
+    }
+
+យើងចាប់ផ្តើមដោយកំណត់ ``velocity`` ទៅជា ``(0, 0)`` — តាមលំនាំដើម អ្នកលេងមិនគួរផ្លាស់ទីទេ។ បន្ទាប់មក យើងពិនិត្យមើលការបញ្ចូលនីមួយៗ ហើយបូក/ដកពី ``velocity`` ដើម្បីទទួលបានទិសដៅសរុប។ ឧទាហរណ៍ ប្រសិនបើអ្នកចុច ``right`` និង ``down`` ឱ្យជាប់ក្នុងពេលតែមួយ វ៉ិចទ័រ ``velocity`` ដែលទទួលបាននឹងមានតម្លៃ ``(1, 1)`` ។
+ក្នុងករណីនេះ ដោយសារយើងកំពុងបូកចលនាផ្ដេក និងចលនាបញ្ឈរចូលគ្នា អ្នកលេងនឹងផ្លាស់ទី *លឿនជាង* តាមទិសអង្កត់ទ្រូង (diagonally) បើធៀបនឹងការផ្លាស់ទីផ្ដេកតែមួយមុខ។
+
+យើងអាចការពារបញ្ហានោះបាន ប្រសិនបើយើង *normalize* ល្បឿន (velocity) ដែលមានន័យថាយើងកំណត់ *ប្រវែង (length)* របស់វាទៅជា ``1`` បន្ទាប់មកគុណនឹងល្បឿនដែលចង់បាន។ វិធីនេះនឹងមិនធ្វើឱ្យមានចលនាអង្កត់ទ្រូងលឿនជ្រុលទៀតទេ។
+
+.. tip:: ប្រសិនបើអ្នកមិនធ្លាប់ប្រើគណិតវិទ្យាវ៉ិចទ័រពីមុនមក ឬត្រូវការរំលឹកឡើងវិញ អ្នកអាចមើលការពន្យល់អំពីការប្រើប្រាស់វ៉ិចទ័រក្នុង Godot នៅ :ref:`doc_vector_math` ។ វាជាចំណេះដឹងល្អសម្រាប់ដឹង ប៉ុន្តែនឹងមិនចាំបាច់សម្រាប់ផ្នែកដែលនៅសល់នៃមេរៀននេះទេ។
+
+យើងក៏ពិនិត្យមើលថាតើអ្នកលេងកំពុងផ្លាស់ទីឬអត់ ដើម្បីឱ្យយើងអាចហៅ ``play()`` ឬ ``stop()`` នៅលើ AnimatedSprite2D។
+
+.. tip:: ``$`` គឺជាទម្រង់ខ្លីសម្រាប់ ``get_node()`` ។ ដូច្នេះនៅក្នុងកូដខាងលើ ``$AnimatedSprite2D.play()`` គឺដូចគ្នាទៅនឹង ``get_node("AnimatedSprite2D").play()`` ។
+
+         នៅក្នុង GDScript សញ្ញា ``$`` ត្រឡប់ node នៅតាមផ្លូវទាក់ទង (relative path) ពី node បច្ចុប្បន្ន ឬត្រឡប់ ``null`` ប្រសិនបើរកមិនឃើញ node។ ដោយសារ AnimatedSprite2D គឺជា child របស់ node បច្ចុប្បន្ន យើងអាចប្រើ ``$AnimatedSprite2D`` បាន។
+
+ឥឡូវនេះ ដោយសារយើងមានទិសដៅចលនាហើយ យើងអាចធ្វើបច្ចុប្បន្នភាពទីតាំងរបស់អ្នកលេងបាន។ យើងក៏អាចប្រើ ``clamp()`` ដើម្បីការពារវាពីការចាកចេញក្រៅអេក្រង់ផងដែរ។ *Clamping* តម្លៃមួយមានន័យថាដាក់កម្រិតវាឱ្យស្ថិតក្នុងចន្លោះដែលបានកំណត់។ បន្ថែមកូដខាងក្រោមទៅផ្នែកខាងក្រោមនៃអនុគមន៍ ``_process`` (សូមប្រាកដថាវាមិនត្រូវបានចូលបន្ទាត់នៅក្រោម `else` ទេ)៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+        position += velocity * delta
+        position = position.clamp(Vector2.ZERO, screen_size)
+
+ .. code-tab:: csharp
+
+        Position += velocity * (float)delta;
+        Position = new Vector2(
+            x: Mathf.Clamp(Position.X, 0, ScreenSize.X),
+            y: Mathf.Clamp(Position.Y, 0, ScreenSize.Y)
+        );
+
+.. tip::
+
+    ប៉ារ៉ាម៉ែត្រ ``delta`` នៅក្នុងអនុគមន៍ ``_process()`` សំដៅទៅលើ *ប្រវែង frame (frame length)* ដែលជាចំនួនពេលវេលាដែល frame មុនបានចំណាយដើម្បីបញ្ចប់។ ការប្រើតម្លៃនេះធានាថាចលនារបស់អ្នកនឹងនៅតែមានភាពស៊ីសង្វាក់គ្នា ទោះបីជាអត្រា frame (frame rate) ផ្លាស់ប្តូរក៏ដោយ។
+
+ចុច "Run Current Scene" (:kbd:`F6`, :kbd:`Cmd + R` នៅលើ macOS) ហើយបញ្ជាក់ថាអ្នកអាចផ្លាស់ទីអ្នកលេងជុំវិញអេក្រង់គ្រប់ទិសដៅបាន។
+
+.. warning:: ប្រសិនបើអ្នកទទួលបានកំហុសនៅក្នុងផ្ទាំង "Debugger" ដែលសរសេរថា
+
+            ``Attempt to call function 'play' in base 'null instance' on a null instance``
+
+            នេះទំនងជាមានន័យថាអ្នកបានសរសេរឈ្មោះ node AnimatedSprite2D ខុស។ ឈ្មោះ node ប្រកាន់អក្សរធំ-តូច (case-sensitive) ហើយ ``$NodeName`` ត្រូវតែត្រូវគ្នានឹងឈ្មោះដែលអ្នកឃើញនៅក្នុង scene tree។
+
+ការជ្រើសរើសចលនា (Choosing animations)
+----------------------------------------
+
+ឥឡូវនេះ ដោយសារអ្នកលេងអាចផ្លាស់ទីបានហើយ យើងត្រូវផ្លាស់ប្តូរចលនាណាដែល AnimatedSprite2D កំពុងចាក់ដោយផ្អែកលើទិសដៅរបស់វា។ យើងមានចលនា "walk" ដែលបង្ហាញអ្នកលេងកំពុងដើរទៅខាងស្តាំ។ ចលនានេះគួរតែត្រូវបានត្រឡប់ផ្ដេក (flipped horizontally) ដោយប្រើលក្ខណៈសម្បត្តិ ``flip_h`` សម្រាប់ចលនាទៅខាងឆ្វេង។ យើងក៏មានចលនា "up" ដែលគួរតែត្រូវបានត្រឡប់បញ្ឈរជាមួយ ``flip_v`` សម្រាប់ចលនាចុះក្រោម។ សូមដាក់កូដនេះនៅចុងបញ្ចប់នៃអនុគមន៍ ``_process()`` ៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+        if velocity.x != 0:
+            $AnimatedSprite2D.animation = "walk"
+            $AnimatedSprite2D.flip_v = false
+            # See the note below about the following boolean assignment.
+            $AnimatedSprite2D.flip_h = velocity.x < 0
+        elif velocity.y != 0:
+            $AnimatedSprite2D.animation = "up"
+            $AnimatedSprite2D.flip_v = velocity.y > 0
+
+ .. code-tab:: csharp
+
+        if (velocity.X != 0)
+        {
+            animatedSprite2D.Animation = "walk";
+            animatedSprite2D.FlipV = false;
+            // See the note below about the following boolean assignment.
+            animatedSprite2D.FlipH = velocity.X < 0;
+        }
+        else if (velocity.Y != 0)
+        {
+            animatedSprite2D.Animation = "up";
+            animatedSprite2D.FlipV = velocity.Y > 0;
+        }
+
+.. Note:: ការកំណត់តម្លៃ boolean នៅក្នុងកូដខាងលើគឺជាទម្រង់ខ្លីទូទៅមួយសម្រាប់អ្នកសរសេរកម្មវិធី។ ដោយសារយើងកំពុងធ្វើការប្រៀបធៀប (boolean) ហើយក៏ *កំណត់* តម្លៃ boolean ផងដែរ យើងអាចធ្វើទាំងពីរក្នុងពេលតែមួយបាន។ សូមពិចារណាកូដនេះធៀបនឹងការកំណត់តម្លៃ boolean មួយបន្ទាត់ខាងលើ៖
+
+          .. tabs::
+           .. code-tab :: gdscript GDScript
+
+             if velocity.x < 0:
+                 $AnimatedSprite2D.flip_h = true
+             else:
+                 $AnimatedSprite2D.flip_h = false
+
+           .. code-tab:: csharp
+
+             if (velocity.X < 0)
+             {
+                 animatedSprite2D.FlipH = true;
+             }
+             else
+             {
+                 animatedSprite2D.FlipH = false;
+             }
+
+ចាក់ scene ម្តងទៀត ហើយពិនិត្យមើលថាចលនាត្រឹមត្រូវនៅក្នុងទិសដៅនីមួយៗ។
+
+.. tip:: កំហុសទូទៅមួយនៅទីនេះគឺការវាយឈ្មោះចលនាខុស។ ឈ្មោះចលនានៅក្នុងផ្ទាំង SpriteFrames ត្រូវតែត្រូវគ្នានឹងអ្វីដែលអ្នកវាយក្នុងកូដ។ ប្រសិនបើអ្នកដាក់ឈ្មោះចលនាថា ``"Walk"`` អ្នកក៏ត្រូវតែប្រើអក្សរ "W" ធំក្នុងកូដដែរ។
+
+នៅពេលអ្នកប្រាកដថាចលនាកំពុងដំណើរការបានត្រឹមត្រូវហើយ សូមបន្ថែមបន្ទាត់នេះទៅក្នុង ``_ready()`` ដើម្បីឱ្យអ្នកលេងត្រូវបានលាក់នៅពេលហ្គេមចាប់ផ្តើម៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    hide()
+
+ .. code-tab:: csharp
+
+    Hide();
+
+ការរៀបចំសម្រាប់ការប៉ះទង្គិច
+----------------------------
+
+យើងចង់ឱ្យ ``Player`` រកមើលថាតើវាត្រូវបានប៉ះដោយសត្រូវនៅពេលណា ប៉ុន្តែយើងមិនទាន់បានបង្កើតសត្រូវនៅឡើយទេ! មិនអីទេ ព្រោះយើងនឹងប្រើមុខងារ *signal* របស់ Godot ដើម្បីធ្វើឱ្យវាដំណើរការ។
+
+បន្ថែមកូដខាងក្រោមនៅផ្នែកខាងលើនៃស្គ្រីប។ ប្រសិនបើអ្នកប្រើ GDScript សូមបន្ថែមវាបន្ទាប់ពី ``extends Area2D`` ។ ប្រសិនបើអ្នកប្រើ C# សូមបន្ថែមវាបន្ទាប់ពី ``public partial class Player : Area2D`` ៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    signal hit
+
+ .. code-tab:: csharp
+
+    // Don't forget to rebuild the project so the editor knows about the new signal.
+
+    [Signal]
+    public delegate void HitEventHandler();
+
+កូដនេះកំណត់ signal ផ្ទាល់ខ្លួនមួយឈ្មោះថា "hit" ដែលយើងនឹងឱ្យអ្នកលេងរបស់យើងបញ្ចេញ (បញ្ជូនចេញ) នៅពេលវាប៉ះទង្គិចជាមួយសត្រូវ។ យើងនឹងប្រើ ``Area2D`` ដើម្បីរកមើលការប៉ះទង្គិច។ ជ្រើសរើស node ``Player`` ហើយចុចផ្ទាំង :ui:`Signals` នៅជាប់ផ្ទាំង Inspector ដើម្បីមើលបញ្ជីនៃ signals ដែលអ្នកលេងអាចបញ្ចេញបាន៖
+
+.. image:: img/player_signals.webp
+
+សូមកត់សម្គាល់ថា signal "hit" ផ្ទាល់ខ្លួនរបស់យើងក៏នៅទីនោះដែរ! ដោយសារសត្រូវរបស់យើងនឹងជា node ``RigidBody2D`` យើងត្រូវការ signal ``body_entered(body: Node2D)`` ។ signal នេះនឹងត្រូវបានបញ្ចេញនៅពេល body មួយប៉ះអ្នកលេង។ ចុច :button:`Connect...` នោះបង្អួច :ui:`Connect a Signal` នឹងលេចឡើង។
+
+Godot នឹងបង្កើតអនុគមន៍ដែលមានឈ្មោះដូចគ្នាបេះបិទនៅក្នុងស្គ្រីបសម្រាប់អ្នកដោយផ្ទាល់។ អ្នកមិនចាំបាច់ផ្លាស់ប្តូរការកំណត់លំនាំដើមនៅពេលនេះទេ។
+
+.. warning::
+
+    .. The issue for this bug is #41283
+
+    ប្រសិនបើអ្នកកំពុងប្រើកម្មវិធីកែសម្រួលអត្ថបទខាងក្រៅ (ឧទាហរណ៍ Visual Studio Code) បច្ចុប្បន្នមានបញ្ហា (bug) មួយដែលរារាំង Godot ពីការធ្វើបែបនោះ។ អ្នកនឹងត្រូវបានបញ្ជូនទៅកម្មវិធីកែសម្រួលខាងក្រៅរបស់អ្នក ប៉ុន្តែអនុគមន៍ថ្មីនឹងមិននៅទីនោះទេ។
+
+    ក្នុងករណីនេះ អ្នកនឹងត្រូវសរសេរអនុគមន៍នោះដោយខ្លួនឯងចូលទៅក្នុងឯកសារស្គ្រីបរបស់ Player។
+
+.. image:: img/player_signal_connection.webp
+
+សូមកត់សម្គាល់រូបតំណាងពណ៌បៃតងដែលបង្ហាញថា signal ត្រូវបានភ្ជាប់ទៅអនុគមន៍នេះ; នេះមិនមែនមានន័យថាអនុគមន៍មានស្រាប់នោះទេ វាគ្រាន់តែមានន័យថា signal នឹងព្យាយាមភ្ជាប់ទៅអនុគមន៍ដែលមានឈ្មោះនោះប៉ុណ្ណោះ ដូច្នេះសូមពិនិត្យមើលឱ្យច្បាស់ថាអក្ខរាវិរុទ្ធនៃអនុគមន៍ត្រូវគ្នាបេះបិទ!
+
+បន្ទាប់មក បន្ថែមកូដនេះទៅក្នុងអនុគមន៍៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _on_body_entered(_body):
+        hide() # Player disappears after being hit.
+        hit.emit()
+        # Must be deferred as we can't change physics properties on a physics callback.
+        $CollisionShape2D.set_deferred("disabled", true)
+
+ .. code-tab:: csharp
+
+    // We also specified this function name in PascalCase in the editor's connection window.
+    private void OnBodyEntered(Node2D body)
+    {
+        Hide(); // Player disappears after being hit.
+        EmitSignal(SignalName.Hit);
+        // Must be deferred as we can't change physics properties on a physics callback.
+        GetNode<CollisionShape2D>("CollisionShape2D").SetDeferred(CollisionShape2D.PropertyName.Disabled, true);
+    }
+
+រាល់ពេលដែលសត្រូវប៉ះអ្នកលេង signal នឹងត្រូវបានបញ្ចេញ។ យើងត្រូវបិទ (disable) ការប៉ះទង្គិចរបស់អ្នកលេង ដើម្បីកុំឱ្យយើងបង្ក signal ``hit`` លើសពីម្តង។
+
+.. Note:: ការបិទ collision shape របស់ area អាចបណ្តាលឱ្យមានកំហុស ប្រសិនបើវាកើតឡើងនៅកណ្តាលដំណើរការប៉ះទង្គិចរបស់ម៉ាស៊ីនហ្គេម។ ការប្រើ ``set_deferred()`` ប្រាប់ Godot ឱ្យរង់ចាំបិទរូបរាងរហូតដល់មានសុវត្ថិភាពក្នុងការធ្វើដូច្នេះ។
+
+ផ្នែកចុងក្រោយគឺការបន្ថែមអនុគមន៍មួយដែលយើងអាចហៅដើម្បីកំណត់អ្នកលេងឡើងវិញ (reset) នៅពេលចាប់ផ្តើមហ្គេមថ្មី។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func start(pos):
+        position = pos
+        show()
+        $CollisionShape2D.disabled = false
+
+ .. code-tab:: csharp
+
+    public void Start(Vector2 position)
+    {
+        Position = position;
+        Show();
+        GetNode<CollisionShape2D>("CollisionShape2D").Disabled = false;
+    }
+
+ពេលអ្នកលេងដំណើរការហើយ យើងនឹងធ្វើការលើសត្រូវនៅក្នុងមេរៀនបន្ទាប់។

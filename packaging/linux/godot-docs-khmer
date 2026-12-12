@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Offline launcher for Godot Engine Documentation (Khmer).
+
+Serves the static Sphinx HTML build on 127.0.0.1 with an OS-assigned free port
+and opens it in the user's default browser via xdg-open.
+"""
+
+from __future__ import annotations
+
+import argparse
+from functools import partial
+import http.server
+import mimetypes
+import os
+from pathlib import Path
+import shutil
+import signal
+import subprocess
+import sys
+import threading
+import webbrowser
+
+DEFAULT_DOCS_DIR = "/opt/godot-docs-khmer/html"
+
+
+class QuietHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
+    """Static file handler with explicit font/web MIME types."""
+
+    extensions_map = {
+        **http.server.SimpleHTTPRequestHandler.extensions_map,
+        ".woff": "font/woff",
+        ".woff2": "font/woff2",
+        ".ttf": "font/ttf",
+        ".otf": "font/otf",
+        ".svg": "image/svg+xml",
+        ".webp": "image/webp",
+        ".wasm": "application/wasm",
+        ".json": "application/json",
+        ".js": "application/javascript; charset=utf-8",
+        ".css": "text/css; charset=utf-8",
+    }
+
+    def log_message(self, format: str, *args: object) -> None:
+        # Keep terminal output clean unless verbose mode is enabled.
+        if os.environ.get("GODOT_DOCS_VERBOSE") == "1":
+            super().log_message(format, *args)
+
+
+def open_browser(url: str) -> None:
+    """Open URL using xdg-open when available, falling back to webbrowser."""
+    xdg_open = shutil.which("xdg-open")
+    if xdg_open:
+        try:
+            subprocess.Popen(
+                [xdg_open, url],
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+                start_new_session=True,
+            )
+            return
+        except OSError:
+            pass
+    webbrowser.open(url)
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Serve offline Godot Engine Documentation (Khmer) locally."
+    )
+    parser.add_argument(
+        "--dir",
+        default=os.environ.get("GODOT_DOCS_DIR", DEFAULT_DOCS_DIR),
+        help=f"Path to HTML docs directory (default: {DEFAULT_DOCS_DIR})",
+    )
+    parser.add_argument(
+        "--port",
+        type=int,
+        default=0,
+        help="Port to bind on 127.0.0.1 (default: 0 for a random free port)",
+    )
+    parser.add_argument(
+        "--no-open",
+        action="store_true",
+        help="Start the server without opening a browser tab",
+    )
+    return parser.parse_args()
+
+
+def main() -> int:
+    args = parse_args()
+    docs_dir = Path(args.dir).resolve()
+
+    if not docs_dir.is_dir():
+        print(
+            f"Error: Documentation directory not found: {docs_dir}",
+            file=sys.stderr,
+        )
+        return 1
+
+    mimetypes.init()
+    handler = partial(QuietHTTPRequestHandler, directory=str(docs_dir))
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", args.port), handler)
+    host, port = server.server_address[:2]
+    url = f"http://{host}:{port}/"
+
+    def handle_signal(_signum: int, _frame: object) -> None:
+        threading.Thread(target=server.shutdown, daemon=True).start()
+
+    signal.signal(signal.SIGINT, handle_signal)
+    signal.signal(signal.SIGTERM, handle_signal)
+
+    print(f"Serving Godot Docs (Khmer) from {docs_dir}")
+    print(f"Open in browser: {url}")
+    print("Press Ctrl+C to stop the server.")
+    sys.stdout.flush()
+
+    if not args.no_open:
+        threading.Timer(0.25, open_browser, args=(url,)).start()
+
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,327 @@
+.. _doc_first_3d_game_designing_the_mob_scene:
+
+ការរចនា scene របស់បិសាច (Mob)
+=============================
+
+នៅក្នុងផ្នែកនេះ អ្នកនឹងសរសេរកូដពពួកបិសាច ដែលយើងនឹងហៅថា mobs។ នៅក្នុងមេរៀនបន្ទាប់
+យើងនឹងបង្កើតពួកវាដោយចៃដន្យនៅជុំវិញតំបន់ដែលអាចលេងបាន។
+
+តោះរចនាពពួកបិសាចនៅក្នុង scene ថ្មីមួយ។ រចនាសម្ព័ន្ធ node នឹងស្រដៀងទៅនឹង scene ``player.tscn`` ដែរ។
+
+បង្កើត scene មួយជាមួយនឹង :ref:`CharacterBody3D <class_CharacterBody3D>` node ជា root របស់វាម្តងទៀត។
+ដាក់ឈ្មោះវាថា ``Mob``។ បន្ថែម child node :ref:`Node3D <class_Node3D>` ហើយដាក់ឈ្មោះវាថា ``Pivot``។
+បន្ទាប់មក អូស និងទម្លាក់ឯកសារ ``mob.glb`` ពីផ្ទាំង *FileSystem* dock ទៅលើ ``Pivot``
+ដើម្បីបន្ថែមម៉ូដែល 3D របស់បិសាចទៅក្នុង scene។
+
+.. image:: img/04.mob_scene/drag_drop_mob.webp
+
+អ្នកអាចប្តូរឈ្មោះ node ``mob`` ដែលទើបបង្កើតថ្មីទៅជា ``Character``។
+
+|image0|
+
+យើងត្រូវការរូបរាងប៉ះទង្គិច (collision shape) ដើម្បីឱ្យ body របស់យើងដំណើរការ។ ចុចកណ្ដុរស្តាំលើ node ``Mob``
+ដែលជា root របស់ scene ហើយចុច *Add Child Node*។
+
+|image1|
+
+បន្ថែម :ref:`CollisionShape3D <class_CollisionShape3D>`។
+
+|image2|
+
+
+នៅក្នុង *Inspector* សូមកំណត់ *BoxShape3D* ទៅឱ្យលក្ខណៈសម្បត្តិ *Shape*។
+
+.. image:: img/01.game_setup/08.create_box_shape3D.webp
+
+យើងគួរតែផ្លាស់ប្តូរទំហំរបស់វាឱ្យសមនឹងម៉ូដែល 3D កាន់តែប្រសើរ។ អ្នកអាចធ្វើដូចនេះដោយផ្ទាល់
+ដោយចុច និងទាញលើចំណុចពណ៌ទឹកក្រូច។
+
+ប្រអប់គួរតែប៉ះកម្រាលឥដ្ឋ ហើយស្តើងជាងម៉ូដែលបន្តិច។ ម៉ាស៊ីនរូបវិទ្យាដំណើរការតាមរបៀបដែលថា
+ប្រសិនបើស្វ៊ែររបស់អ្នកលេងប៉ះសូម្បីតែជ្រុងរបស់ប្រអប់ ការប៉ះទង្គិចនឹងកើតឡើង។ ប្រសិនបើប្រអប់ធំពេកបន្តិច
+បើធៀបនឹងម៉ូដែល 3D អ្នកអាចស្លាប់នៅចម្ងាយឆ្ងាយពីបិសាច ហើយហ្គេមនឹងមានអារម្មណ៍ថាមិនយុត្តិធម៌ចំពោះអ្នកលេង។
+
+|image4|
+
+សម្គាល់ថាប្រអប់របស់ខ្ញុំខ្ពស់ជាងបិសាច។ វាមិនអីទេនៅក្នុងហ្គេមនេះ ព្រោះយើងកំពុងមើល scene ពីខាងលើ
+និងប្រើទិដ្ឋភាពថេរ។ រូបរាងប៉ះទង្គិចមិនចាំបាច់ត្រូវគ្នាទាំងស្រុងជាមួយម៉ូដែលនោះទេ។
+អារម្មណ៍នៃការលេងហ្គេមនៅពេលអ្នកសាកល្បងវា គួរតែជាអ្នកកំណត់រូបរាង និងទំហំរបស់ពួកវា។
+
+ការលុបបិសាចនៅក្រៅអេក្រង់
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+យើងនឹងបង្កើតបិសាចតាមចន្លោះពេលទៀងទាត់នៅក្នុងកម្រិតហ្គេម។ ប្រសិនបើយើងមិនប្រុងប្រយ័ត្នទេ
+ចំនួនរបស់ពួកវាអាចកើនឡើងដល់អនន្ត ហើយយើងមិនចង់ឱ្យរឿងនោះកើតឡើងទេ។ Mob instance នីមួយៗ
+មានទាំងតម្លៃអង្គចងចាំ (memory) និងការដំណើរការ (processing cost) ហើយយើងមិនចង់ចំណាយលើវាទេនៅពេលដែល mob នៅក្រៅអេក្រង់។
+
+នៅពេលដែលបិសាចចាកចេញពីអេក្រង់ យើងមិនត្រូវការវាទៀតទេ ដូច្នេះយើងគួរតែលុបវាចោល។
+Godot មាន node មួយដែលរកមើលពេលវត្ថុចាកចេញពីអេក្រង់គឺ
+:ref:`VisibleOnScreenNotifier3D <class_VisibleOnScreenNotifier3D>` ហើយយើងនឹងប្រើវាដើម្បីបំផ្លាញ mobs របស់យើង។
+
+.. note::
+
+    នៅពេលអ្នកបង្កើត instance នៃវត្ថុមួយជារឿយៗ មានបច្ចេកទេសមួយដែលអ្នកអាចប្រើ
+    ដើម្បីជៀសវាងការចំណាយលើការបង្កើត និងបំផ្លាញ instances គ្រប់ពេលវេលា
+    ដែលហៅថា pooling។ វារួមមានការបង្កើត array នៃវត្ថុជាមុន ហើយប្រើប្រាស់ពួកវាឡើងវិញម្តងហើយម្តងទៀត។
+
+    នៅពេលធ្វើការជាមួយ GDScript ជាធម្មតាវាមិនចាំបាច់ទេ។ មូលហេតុចម្បងដើម្បីប្រើ pools
+    គឺដើម្បីជៀសវាងការគាំង (freezes) ជាមួយភាសាដែលប្រើ garbage-collected ដូចជា C# ឬ Lua។
+    GDScript ប្រើបច្ចេកទេសផ្សេងទៀតដើម្បីគ្រប់គ្រងអង្គចងចាំគឺ reference counting
+    ដែលមិនមានគុណវិបត្តិនោះទេ។ អ្នកអាចស្វែងយល់បន្ថែមអំពីរឿងនោះនៅទីនេះ៖ :ref:`doc_gdscript_basics_memory_management`។
+
+ជ្រើសរើស node ``Mob`` ហើយបន្ថែម child node :ref:`VisibleOnScreenNotifier3D <class_VisibleOnScreenNotifier3D>`។
+ប្រអប់មួយទៀត ដែលលើកនេះមានពណ៌ផ្កាឈូក នឹងបង្ហាញឡើង។ នៅពេលប្រអប់នេះចាកចេញពីអេក្រង់ទាំងស្រុង
+node នឹងបញ្ចេញ signal មួយ។
+
+|image5|
+
+ផ្លាស់ប្តូរទំហំវាដោយប្រើចំណុចពណ៌ទឹកក្រូច រហូតដល់វាគ្របដណ្តប់ម៉ូដែល 3D ទាំងមូល។
+
+|image6|
+
+ការសរសេរកូដចលនារបស់ mob
+------------------------
+
+តោះអនុវត្តចលនារបស់បិសាច។ យើងនឹងធ្វើដូចនេះជាពីរជំហាន។
+ដំបូង យើងនឹងសរសេរ script នៅលើ ``Mob`` ដែលកំណត់ function មួយដើម្បីចាប់ផ្តើម (initialize)
+បិសាច។ បន្ទាប់មក យើងនឹងសរសេរកូដយន្តការបង្កើតដោយចៃដន្យ (randomized spawn) នៅក្នុង scene ``main.tscn``
+ហើយហៅ function នោះពីទីនោះ។
+
+ភ្ជាប់ script មួយទៅនឹង ``Mob``។
+
+|image7|
+
+នេះគឺជាកូដចលនាដើម្បីចាប់ផ្តើម។ យើងកំណត់ properties ចំនួនពីរគឺ ``min_speed``
+និង ``max_speed`` ដើម្បីកំណត់ជួរល្បឿនចៃដន្យ ដែលយើងនឹងប្រើនៅពេលក្រោយដើម្បីកំណត់ ``CharacterBody3D.velocity``។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends CharacterBody3D
+
+    # Minimum speed of the mob in meters per second.
+    @export var min_speed = 10.0
+    # Maximum speed of the mob in meters per second.
+    @export var max_speed = 18.0
+
+
+    func _physics_process(_delta):
+        move_and_slide()
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Mob : CharacterBody3D
+    {
+        // Don't forget to rebuild the project so the editor knows about the new export variable.
+
+        // Minimum speed of the mob in meters per second
+        [Export]
+        public float MinSpeed { get; set; } = 10.0f;
+        // Maximum speed of the mob in meters per second
+        [Export]
+        public float MaxSpeed { get; set; } = 18.0f;
+
+        public override void _PhysicsProcess(double delta)
+        {
+            MoveAndSlide();
+        }
+    }
+
+ស្រដៀងគ្នាទៅនឹងអ្នកលេងដែរ យើងផ្លាស់ទី mob នៅរៀងរាល់ frame ដោយហៅ function
+``CharacterBody3D.move_and_slide()``។ លើកនេះ យើងមិនធ្វើបច្ចុប្បន្នភាព
+``velocity`` នៅរៀងរាល់ frame នោះទេ យើងចង់ឱ្យបិសាចផ្លាស់ទីក្នុងល្បឿនថេរ
+ហើយចាកចេញពីអេក្រង់ សូម្បីតែវាប៉ះនឹងឧបសគ្គក៏ដោយ។
+
+យើងត្រូវកំណត់ function មួយទៀតដើម្បីគណនា ``CharacterBody3D.velocity``។
+Function នេះនឹងបង្វិលបិសាចទៅរកអ្នកលេង ហើយកំណត់ដោយចៃដន្យទាំងមុំផ្លាស់ទី និងល្បឿនទិសរបស់វា។
+
+Function នេះនឹងទទួលយក ``start_position`` ដែលជាទីតាំងកើតរបស់ mob និង
+``player_position`` ជា arguments របស់វា។
+
+យើងដាក់ mob នៅត្រង់ ``start_position`` ហើយបង្វិលវាទៅរកអ្នកលេងដោយប្រើ
+method ``look_at_from_position()`` និងកំណត់មុំដោយចៃដន្យដោយបង្វិលចំនួនចៃដន្យមួយជុំវិញអ័ក្ស Y។
+ខាងក្រោម ``randf_range()`` បញ្ចេញតម្លៃចៃដន្យរវាង ``-PI / 4`` radians និង ``PI / 4`` radians។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    # This function will be called from the Main scene.
+    func initialize(start_position, player_position):
+        # We position the mob by placing it at start_position
+        # and rotate it towards player_position, so it looks at the player.
+        look_at_from_position(start_position, player_position, Vector3.UP)
+        # Rotate this mob randomly within range of -45 and +45 degrees,
+        # so that it doesn't move directly towards the player.
+        rotate_y(randf_range(-PI / 4, PI / 4))
+
+ .. code-tab:: csharp
+
+    // This function will be called from the Main scene.
+    public void Initialize(Vector3 startPosition, Vector3 playerPosition)
+    {
+        // We position the mob by placing it at startPosition
+        // and rotate it towards playerPosition, so it looks at the player.
+        LookAtFromPosition(startPosition, playerPosition, Vector3.Up);
+        // Rotate this mob randomly within range of -45 and +45 degrees,
+        // so that it doesn't move directly towards the player.
+        RotateY((float)GD.RandRange(-Mathf.Pi / 4.0, Mathf.Pi / 4.0));
+    }
+
+យើងទទួលបានទីតាំងចៃដន្យហើយ ឥឡូវនេះយើងត្រូវការ ``random_speed``។ ``randf_range()`` នឹងមានប្រយោជន៍ព្រោះវាផ្តល់តម្លៃ float ចៃដន្យ ហើយយើងនឹងប្រើ ``min_speed`` និង ``max_speed``។
+``random_speed`` គ្រាន់តែជា float មួយប៉ុណ្ណោះ ហើយយើងគ្រាន់តែប្រើវាដើម្បីគុណនឹង ``CharacterBody3D.velocity`` របស់យើង។ បន្ទាប់ពីអនុវត្ត ``random_speed`` រួច យើងបង្វិល ``CharacterBody3D.velocity`` Vector3 ទៅរកអ្នកលេង។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   func initialize(start_position, player_position):
+       # ...
+
+       # We calculate a random speed (float)
+       var random_speed = randf_range(min_speed, max_speed)
+       # We calculate a forward velocity that represents the speed.
+       velocity = Vector3.FORWARD * random_speed
+       # We then rotate the velocity vector based on the mob's Y rotation
+       # in order to move in the direction the mob is looking.
+       velocity = velocity.rotated(Vector3.UP, rotation.y)
+
+ .. code-tab:: csharp
+
+    public void Initialize(Vector3 startPosition, Vector3 playerPosition)
+    {
+        // ...
+
+        // We calculate a random speed (float).
+        float randomSpeed = GD.RandRange(MinSpeed, MaxSpeed);
+        // We calculate a forward velocity that represents the speed.
+        Velocity = Vector3.Forward * randomSpeed;
+        // We then rotate the velocity vector based on the mob's Y rotation
+        // in order to move in the direction the mob is looking.
+        Velocity = Velocity.Rotated(Vector3.Up, Rotation.Y);
+    }
+
+ការចាកចេញពីអេក្រង់
+------------------
+
+យើងនៅតែត្រូវបំផ្លាញ mobs នៅពេលដែលពួកវាចាកចេញពីអេក្រង់។ ដើម្បីធ្វើដូចនេះ យើងនឹង
+ភ្ជាប់ signal ``screen_exited`` នៃ node :ref:`VisibleOnScreenNotifier3D <class_VisibleOnScreenNotifier3D>` របស់យើងទៅនឹង ``Mob``។
+
+ជ្រើសរើស node :ref:`VisibleOnScreenNotifier3D <class_VisibleOnScreenNotifier3D>` ហើយនៅផ្នែកខាងស្តាំនៃផ្ទាំងប្រើប្រាស់
+ចូលទៅកាន់ *Signals* dock។ ចុចពីរដងលើ signal ``screen_exited()``។
+
+|image9|
+
+ភ្ជាប់ signal ទៅនឹង ``Mob``
+
+|image10|
+
+វានឹងបន្ថែម function ថ្មីមួយសម្រាប់អ្នកនៅក្នុង mob script របស់អ្នកគឺ
+``_on_visible_on_screen_notifier_3d_screen_exited()``។ ពីក្នុងវា សូមហៅ method ``queue_free()``។
+Function នេះបំផ្លាញ instance ដែលវាត្រូវបានហៅនៅលើ។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   func _on_visible_on_screen_notifier_3d_screen_exited():
+       queue_free()
+
+ .. code-tab:: csharp
+
+    // We also specified this function name in PascalCase in the editor's connection window.
+    private void OnVisibilityNotifierScreenExited()
+    {
+        QueueFree();
+    }
+
+
+បិសាចរបស់យើងរួចរាល់ដើម្បីចូលទៅក្នុងហ្គេមហើយ! នៅក្នុងផ្នែកបន្ទាប់ អ្នកនឹងបង្កើត
+បិសាចនៅក្នុងកម្រិតហ្គេម។
+
+នេះគឺជា script ``mob.gd`` ពេញលេញសម្រាប់ជាឯកសារយោង។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends CharacterBody3D
+
+    # Minimum speed of the mob in meters per second.
+    @export var min_speed = 10.0
+    # Maximum speed of the mob in meters per second.
+    @export var max_speed = 18.0
+
+    func _physics_process(_delta):
+        move_and_slide()
+
+    # This function will be called from the Main scene.
+    func initialize(start_position, player_position):
+        # We position the mob by placing it at start_position
+        # and rotate it towards player_position, so it looks at the player.
+        look_at_from_position(start_position, player_position, Vector3.UP)
+        # Rotate this mob randomly within range of -45 and +45 degrees,
+        # so that it doesn't move directly towards the player.
+        rotate_y(randf_range(-PI / 4, PI / 4))
+
+        # We calculate a random speed (float)
+        var random_speed = randf_range(min_speed, max_speed)
+        # We calculate a forward velocity that represents the speed.
+        velocity = Vector3.FORWARD * random_speed
+        # We then rotate the velocity vector based on the mob's Y rotation
+        # in order to move in the direction the mob is looking.
+        velocity = velocity.rotated(Vector3.UP, rotation.y)
+
+    func _on_visible_on_screen_notifier_3d_screen_exited():
+        queue_free()
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Mob : CharacterBody3D
+    {
+        // Minimum speed of the mob in meters per second.
+        [Export]
+        public float MinSpeed { get; set; } = 10.0f;
+        // Maximum speed of the mob in meters per second.
+        [Export]
+        public float MaxSpeed { get; set; } = 18.0f;
+
+        public override void _PhysicsProcess(double delta)
+        {
+            MoveAndSlide();
+        }
+
+        // This function will be called from the Main scene.
+        public void Initialize(Vector3 startPosition, Vector3 playerPosition)
+        {
+            // We position the mob by placing it at startPosition
+            // and rotate it towards playerPosition, so it looks at the player.
+            LookAtFromPosition(startPosition, playerPosition, Vector3.Up);
+            // Rotate this mob randomly within range of -45 and +45 degrees,
+            // so that it doesn't move directly towards the player.
+            RotateY((float)GD.RandRange(-Mathf.Pi / 4.0, Mathf.Pi / 4.0));
+
+            // We calculate a random speed (float).
+            float randomSpeed = GD.RandRange(MinSpeed, MaxSpeed);
+            // We calculate a forward velocity that represents the speed.
+            Velocity = Vector3.Forward * randomSpeed;
+            // We then rotate the velocity vector based on the mob's Y rotation
+            // in order to move in the direction the mob is looking.
+            Velocity = Velocity.Rotated(Vector3.Up, Rotation.Y);
+        }
+
+        // We also specified this function name in PascalCase in the editor's connection window.
+        private void OnVisibilityNotifierScreenExited()
+        {
+            QueueFree();
+        }
+    }
+
+.. |image0| image:: img/04.mob_scene/01.initial_three_nodes.webp
+.. |image1| image:: img/04.mob_scene/02.add_child_node.webp
+.. |image2| image:: img/04.mob_scene/03.scene_with_collision_shape.webp
+.. |image4| image:: img/04.mob_scene/05.box_final_size.png
+.. |image5| image:: img/04.mob_scene/06.visibility_notifier.webp
+.. |image6| image:: img/04.mob_scene/07.visibility_notifier_bbox_resized.png
+.. |image7| image:: img/04.mob_scene/08.mob_attach_script.webp
+.. |image9| image:: img/04.mob_scene/10.node_dock.webp
+.. |image10| image:: img/04.mob_scene/11.connect_signal.webp

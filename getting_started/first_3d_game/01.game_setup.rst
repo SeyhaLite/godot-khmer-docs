@@ -1,0 +1,155 @@
+.. _doc_first_3d_game_game_area:
+
+ការរៀបចំតំបន់លេងហ្គេម
+========================
+
+នៅក្នុងផ្នែកដំបូងនេះ យើងនឹងរៀបចំតំបន់លេងហ្គេម។ សូមចាប់ផ្តើមដោយការនាំចូល (import) ធនធានចាប់ផ្តើម
+និងរៀបចំ scene របស់ហ្គេម។
+
+យើងបានរៀបចំគម្រោង Godot ដែលមានម៉ូដែល 3D និងសំឡេងដែលយើងនឹងប្រើសម្រាប់មេរៀននេះ
+ដែលមានភ្ជាប់តំណនៅក្នុងទំព័រមាតិកា។ ប្រសិនបើអ្នកមិនទាន់បានទាញយកទេ អ្នកអាចទាញយកឯកសារបណ្ណសារនៅទីនេះ៖
+`ធនធាន Squash the Creeps <https://github.com/godotengine/godot-docs-project-starters/releases/download/latest-4.x/3d_squash_the_creeps_starter.zip>`_។
+
+នៅពេលដែលអ្នកបានទាញយកវាហើយ សូមពន្លា (extract) ឯកសារ .zip នៅលើកុំព្យូទ័ររបស់អ្នក។
+បើក Godot Project Manager ហើយចុចប៊ូតុង *Import*។
+
+.. image:: img/01.game_setup/01.import_button.webp
+
+នៅក្នុងផ្ទាំងនាំចូល (import popup) សូមបញ្ចូលផ្លូវពេញលេញទៅកាន់ថតដែលទើបបង្កើតថ្មី
+``3d_squash_the_creeps_starter/``។ អ្នកអាចចុចប៊ូតុង *Browse* នៅខាងស្តាំ
+ដើម្បីបើកកម្មវិធីរុករកឯកសារ ហើយរុករកទៅកាន់ឯកសារ ``project.godot`` ដែលមាននៅក្នុងថតនោះ។
+
+.. image:: img/01.game_setup/02.browse_to_project_folder.webp
+
+ចុច *Import* ដើម្បីបើកគម្រោងនៅក្នុងកម្មវិធីកែសម្រួល (editor)។
+
+.. image:: img/01.game_setup/03.import_and_edit.webp
+
+ផ្ទាំងជូនដំណឹងដែលប្រាប់អ្នកថាគម្រោងនេះត្រូវបានបង្កើតឡើងដោយកំណែ Godot ចាស់ជាងនេះអាចនឹងបង្ហាញឡើង។
+ចុច *OK* ដើម្បីបំប្លែងគម្រោងទៅកាន់កំណែ Godot បច្ចុប្បន្នរបស់អ្នក។
+
+.. image:: img/01.game_setup/import_project_to_4.x_prompt.webp
+
+ប្រសិនបើវាមិនបើកភ្លាមៗទេ សូមបើកគម្រោងពីបញ្ជីគម្រោងរបស់អ្នក។
+
+គម្រោងចាប់ផ្តើមមានរូបតំណាង (icon) មួយ និងថតចំនួនពីរ៖ ``art/`` និង ``fonts/``។
+នៅទីនោះ អ្នកនឹងឃើញធនធានសិល្បៈ និងតន្ត្រីដែលយើងនឹងប្រើនៅក្នុងហ្គេម។
+
+.. image:: img/01.game_setup/04.start_assets.webp
+
+មានម៉ូដែល 3D ចំនួនពីរគឺ ``player.glb`` និង ``mob.glb`` ព្រមទាំង materials មួយចំនួន
+ដែលជាកម្មសិទ្ធិរបស់ម៉ូដែលទាំងនេះ និងបទភ្លេងមួយផងដែរ។
+
+ការរៀបចំតំបន់ដែលអាចលេងបាន
+----------------------------
+
+យើងនឹងបង្កើត scene មេ (main scene) របស់យើងជាមួយនឹង :ref:`Node <class_Node>` ធម្មតាមួយជា root របស់វា។
+នៅក្នុងផ្ទាំង *Scene* dock សូមចុចប៊ូតុង *Add Child Node* ដែលតំណាងដោយរូបតំណាង "+" នៅផ្នែកខាងលើខាងឆ្វេង
+ហើយចុចពីរដងលើ *Node*។ ដាក់ឈ្មោះ node នោះថា ``Main``។ វិធីមួយទៀតដើម្បីប្តូរឈ្មោះ node គឺចុចកណ្ដុរស្តាំលើ *Node*
+ហើយជ្រើសរើស *Rename* (ឬចុច :kbd:`F2`)។ ម៉្យាងទៀត ដើម្បីបន្ថែម node ទៅក្នុង scene អ្នកអាចចុច
+:kbd:`Ctrl + A` (:kbd:`Cmd + A` នៅលើ macOS)។
+
+.. image:: img/01.game_setup/05.main_node.webp
+
+រក្សាទុក scene ជា ``main.tscn`` ដោយចុច :kbd:`Ctrl + S` (:kbd:`Cmd + S` នៅលើ macOS)។
+
+យើងនឹងចាប់ផ្តើមដោយការបន្ថែមកម្រាលឥដ្ឋ (floor) ដែលនឹងការពារតួអង្គកុំឱ្យធ្លាក់ចុះក្រោម។
+ដើម្បីបង្កើត static colliders ដូចជាកម្រាលឥដ្ឋ ជញ្ជាំង ឬពិដាន អ្នកអាចប្រើ :ref:`StaticBody3D <class_StaticBody3D>` nodes។
+ពួកវាត្រូវការ :ref:`CollisionShape3D <class_CollisionShape3D>` child nodes ដើម្បីកំណត់តំបន់ប៉ះទង្គិច (collision area)។
+ដោយជ្រើសរើស node ``Main`` សូមបន្ថែម :ref:`StaticBody3D <class_StaticBody3D>` node មួយ
+បន្ទាប់មកបន្ថែម :ref:`CollisionShape3D <class_CollisionShape3D>`។ ប្តូរឈ្មោះ :ref:`StaticBody3D <class_StaticBody3D>` ទៅជា ``Ground``។
+
+.. image:: img/01.game_setup/adding_static_body3D.webp
+
+scene tree របស់អ្នកគួរតែមានរូបរាងដូចនេះ
+
+.. image:: img/01.game_setup/06.staticbody_node.webp
+
+សញ្ញាព្រមានមួយនៅជាប់នឹង :ref:`CollisionShape3D <class_CollisionShape3D>` នឹងបង្ហាញឡើង ព្រោះយើងមិនទាន់បានកំណត់រូបរាង (shape) របស់វានៅឡើយទេ។
+ប្រសិនបើអ្នកចុចលើរូបតំណាងនោះ ផ្ទាំងព័ត៌មានមួយនឹងលេចឡើងដើម្បីផ្តល់ព័ត៌មានបន្ថែមដល់អ្នក។
+
+.. image:: img/01.game_setup/07.collision_shape_warning.webp
+
+ដើម្បីបង្កើតរូបរាង សូមជ្រើសរើស node :ref:`CollisionShape3D <class_CollisionShape3D>` រួចចូលទៅកាន់ *Inspector*
+ហើយចុចលើប្រអប់ *<empty>* នៅជាប់នឹងលក្ខណៈសម្បត្តិ *Shape*។ បង្កើត *BoxShape3D* ថ្មីមួយ។
+
+.. image:: img/01.game_setup/08.create_box_shape3D.webp
+
+រូបរាងប្រអប់ (box shape) គឺល្អឥតខ្ចោះសម្រាប់កម្រាលរាបស្មើ និងជញ្ជាំង។ កម្រាស់របស់វាធ្វើឱ្យវាអាចទប់ស្កាត់សូម្បីតែវត្ថុដែលផ្លាស់ទីលឿនក៏ដោយ។
+
+ខ្សែស៊ុម (wireframe) របស់ប្រអប់បង្ហាញនៅក្នុង viewport ជាមួយនឹងចំណុចពណ៌ទឹកក្រូចនៅចំកណ្តាលនៃផ្ទៃនីមួយៗ។
+អ្នកអាចចុច និងទាញចំណុចទាំងនេះដើម្បីកែសម្រួលទំហំរូបរាងដោយផ្ទាល់។ យើងក៏អាចកំណត់ទំហំឱ្យជាក់លាក់នៅក្នុង inspector ផងដែរ។
+ចុចលើ :ref:`BoxShape3D <class_BoxShape3D>` ដើម្បីពង្រីក resource។
+កំណត់ *Size* របស់វាទៅជា ``60`` នៅលើអ័ក្ស X, ``2`` សម្រាប់អ័ក្ស Y និង ``60`` សម្រាប់អ័ក្ស Z។
+
+.. image:: img/01.game_setup/09.box_size.webp
+
+
+រូបរាងប៉ះទង្គិច (collision shapes) គឺមើលមិនឃើញទេ។ យើងត្រូវបន្ថែមកម្រាលឥដ្ឋដែលមើលឃើញដើម្បីដាក់ជាមួយវា។
+ជ្រើសរើស node ``Ground`` ហើយបន្ថែម :ref:`MeshInstance3D <class_MeshInstance3D>` ជា child របស់វា។
+
+.. image:: img/01.game_setup/10.mesh_instance3d.webp
+
+នៅក្នុង *Inspector* សូមចុចលើប្រអប់នៅជាប់នឹង *Mesh* ហើយបង្កើត :ref:`BoxMesh <class_BoxMesh>` resource មួយ
+ដើម្បីបង្កើតប្រអប់ដែលមើលឃើញ។
+
+.. image:: img/01.game_setup/11.box_mesh.webp
+
+ម្តងទៀត វាតូចពេកតាមលំនាំដើម។ ចុចលើរូបតំណាងប្រអប់ដើម្បីពង្រីក resource ហើយកំណត់ *Size* របស់វាទៅជា ``60``, ``2`` និង ``60``។
+
+.. image:: img/01.game_setup/12.cube_resized.webp
+
+អ្នកគួរតែឃើញបន្ទះពណ៌ប្រផេះធំទូលាយមួយដែលគ្របដណ្តប់លើក្រឡាចត្រង្គ (grid)
+ក៏ដូចជាអ័ក្សពណ៌ខៀវ និងក្រហមនៅក្នុង viewport។
+
+យើងនឹងរំកិលកម្រាលដីចុះក្រោម ដើម្បីឱ្យយើងអាចមើលឃើញក្រឡាចត្រង្គកម្រាលឥដ្ឋ។ ដើម្បីធ្វើដូចនេះ មុខងារ grid snapping អាចត្រូវបានប្រើ។
+Grid snapping អាចត្រូវបានបើកដំណើរការតាម 2 វិធីនៅក្នុងកម្មវិធីកែសម្រួល 3D។
+វិធីទីមួយគឺចុចប៊ូតុង *Use Snap* (ឬចុចគ្រាប់ចុច :kbd:`Y`)។
+វិធីទីពីរគឺជ្រើសរើស node ទាញដៃចាប់នៅលើ gizmo **រួចហើយ** សង្កត់ :kbd:`Ctrl` (:kbd:`Cmd` នៅលើ macOS) ខណៈពេលកំពុងចាប់ node ដែលបានជ្រើសរើស។
+
+.. image:: img/01.game_setup/use_snap.webp
+
+ចាប់ផ្តើមដោយកំណត់ snapping តាមវិធីដែលអ្នកពេញចិត្ត។ បន្ទាប់មករំកិល node ``Ground`` ដោយប្រើអ័ក្ស Y (ព្រួញពណ៌បៃតងនៅលើ gizmo)។
+
+.. image:: img/01.game_setup/move_gizmo_y_axis.webp
+
+.. note::
+
+    ប្រសិនបើអ្នកមិនអាចមើលឃើញឧបករណ៍គ្រប់គ្រងវត្ថុ 3D ដូចនៅក្នុងរូបភាពខាងលើទេ
+    សូមប្រាកដថា *Transform Mode* ត្រូវបានបើកដំណើរការនៅក្នុងរបារឧបករណ៍ខាងលើទិដ្ឋភាព។
+
+.. image:: img/01.game_setup/14.select_mode_icon.webp
+
+រំកិលដីចុះក្រោម ``1`` ម៉ែត្រ ដើម្បីឱ្យមានក្រឡាចត្រង្គកែសម្រួលដែលមើលឃើញ។ ស្លាកនៅជ្រុងខាងក្រោមខាងឆ្វេងនៃ
+viewport ប្រាប់អ្នកថាតើអ្នកកំពុងផ្លាស់ទី node បានប៉ុន្មាន។
+
+.. image:: img/01.game_setup/15.translation_amount.png
+
+.. note::
+
+    ការរំកិល node *Ground* ចុះក្រោមនឹងរំកិល child ទាំងពីរទៅជាមួយវាផងដែរ។
+    សូមប្រាកដថាអ្នករំកិល node *Ground* **មិនមែន** *MeshInstance3D* ឬ
+    *CollisionShape3D* នោះទេ។
+
+ជាចុងក្រោយ ទីតាំង Y របស់ ``Ground`` គួរតែស្មើនឹង ``-1``។
+
+.. image:: img/01.game_setup/ground_down1meter.webp
+
+សូមបន្ថែមពន្លឺតម្រង់ទិស (directional light) ដើម្បីកុំឱ្យ scene របស់យើងមានពណ៌ប្រផេះទាំងអស់។
+ជ្រើសរើស node ``Main`` ហើយបន្ថែម child node :ref:`DirectionalLight3D <class_DirectionalLight3D>`។
+
+.. image:: img/01.game_setup/create_directional_light3d.webp
+
+យើងត្រូវផ្លាស់ទី និងបង្វិល node :ref:`DirectionalLight3D <class_DirectionalLight3D>`។
+រំកិលវាឡើងលើដោយចុច និងទាញលើព្រួញពណ៌បៃតងរបស់ឧបករណ៍គ្រប់គ្រង
+ហើយចុច និងទាញលើធ្នូពណ៌ក្រហមដើម្បីបង្វិលវាជុំវិញអ័ក្ស X រហូតដល់ដីមានពន្លឺភ្លឺ។
+
+នៅក្នុង *Inspector* សូមបើក *Shadow* ដោយចុចលើប្រអប់ធីក។
+
+.. image:: img/01.game_setup/16.turn_on_shadows.webp
+
+មកដល់ចំណុចនេះ គម្រោងរបស់អ្នកគួរតែមានរូបរាងដូចនេះ។
+
+.. image:: img/01.game_setup/17.project_with_light.webp
+
+នោះគឺជាចំណុចចាប់ផ្តើមរបស់យើង។ នៅក្នុងផ្នែកបន្ទាប់ យើងនឹងធ្វើការលើ scene របស់អ្នកលេង និងចលនាមូលដ្ឋាន។

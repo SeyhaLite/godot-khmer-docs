@@ -1,0 +1,446 @@
+.. _doc_first_3d_game_player_movement:
+
+ការផ្លាស់ទីអ្នកលេងដោយប្រើកូដ
+============================
+
+ដល់ពេលសរសេរកូដហើយ! យើងនឹងប្រើសកម្មភាពបញ្ចូល (input actions) ដែលយើងបានបង្កើតនៅក្នុងផ្នែកមុន ដើម្បីផ្លាស់ទីតួអង្គ។
+
+.. note:: សម្រាប់គម្រោងនេះ យើងនឹងអនុវត្តតាមគោលការណ៍ដាក់ឈ្មោះរបស់ Godot (naming conventions)។
+
+          - **GDScript**: Classes (nodes) ប្រើ PascalCase, variables និង
+            functions ប្រើ snake_case, ហើយ constants ប្រើ ALL_CAPS (សូមមើល
+            :ref:`doc_gdscript_styleguide`)។
+
+          - **C#**: Classes, export variables និង methods ប្រើ PascalCase,
+            private fields ប្រើ _camelCase, local variables និង parameters ប្រើ
+            camelCase (សូមមើល :ref:`doc_c_sharp_styleguide`)។ សូមប្រុងប្រយ័ត្នក្នុងការវាយ
+            ឈ្មោះ method ឱ្យបានត្រឹមត្រូវនៅពេលភ្ជាប់ signals។
+
+ចុចកណ្ដុរស្តាំលើ node ``Player`` ហើយជ្រើសរើស *Attach Script* ដើម្បីបន្ថែម script ថ្មីទៅឱ្យវា។
+នៅក្នុងផ្ទាំង popup សូមកំណត់ *Template* ទៅជា *Empty* មុនពេលចុចប៊ូតុង *Create*។
+យើងកំណត់វាទៅជា *Empty* ព្រោះយើងចង់សរសេរកូដផ្ទាល់ខ្លួនសម្រាប់ចលនារបស់អ្នកលេង។
+
+|image0|
+
+ចូរចាប់ផ្តើមជាមួយនឹងលក្ខណៈសម្បត្តិ (properties) របស់ class។ យើងនឹងកំណត់ល្បឿនផ្លាស់ទី
+សំទុះធ្លាក់ដែលតំណាងឱ្យទំនាញផែនដី និងល្បឿនទិស (velocity) ដែលយើងនឹងប្រើដើម្បីផ្លាស់ទីតួអង្គ។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   extends CharacterBody3D
+
+   # How fast the player moves in meters per second.
+   @export var speed = 14
+   # The downward acceleration when in the air, in meters per second squared.
+   @export var fall_acceleration = 75
+
+   var target_velocity = Vector3.ZERO
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Player : CharacterBody3D
+    {
+        // Don't forget to rebuild the project so the editor knows about the new export variable.
+
+        // How fast the player moves in meters per second.
+        [Export]
+        public int Speed { get; set; } = 14;
+        // The downward acceleration when in the air, in meters per second squared.
+        [Export]
+        public int FallAcceleration { get; set; } = 75;
+
+        private Vector3 _targetVelocity = Vector3.Zero;
+    }
+
+
+ទាំងនេះគឺជាលក្ខណៈសម្បត្តិទូទៅសម្រាប់ body ដែលផ្លាស់ទី។ ``target_velocity`` គឺជា :ref:`វ៉ិចទ័រ 3D <class_Vector3>`
+ដែលផ្សំរវាងល្បឿន និងទិសដៅ។ នៅទីនេះ យើងកំណត់វាជា property មួយ ព្រោះយើងចង់ធ្វើបច្ចុប្បន្នភាព និងប្រើប្រាស់តម្លៃរបស់វាឡើងវិញឆ្លងកាត់ frames។
+
+.. note::
+
+    តម្លៃទាំងនេះគឺខុសគ្នាឆ្ងាយពីកូដ 2D ព្រោះចម្ងាយត្រូវបានគិតជាម៉ែត្រ។
+    ខណៈពេលដែលនៅក្នុង 2D មួយពាន់ឯកតា (pixels) អាចត្រូវនឹងត្រឹមតែពាក់កណ្តាលនៃទទឹងអេក្រង់របស់អ្នកប៉ុណ្ណោះ
+    នៅក្នុង 3D វាស្មើនឹងមួយគីឡូម៉ែត្រឯណោះ។
+
+តោះសរសេរកូដចលនា។ យើងចាប់ផ្តើមដោយការគណនាវ៉ិចទ័រទិសដៅបញ្ចូល (input direction vector)
+ដោយប្រើ global ``Input`` object នៅក្នុង ``_physics_process()``។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   func _physics_process(delta):
+       # We create a local variable to store the input direction.
+       var direction = Vector3.ZERO
+
+       # We check for each move input and update the direction accordingly.
+       if Input.is_action_pressed("move_right"):
+           direction.x += 1
+       if Input.is_action_pressed("move_left"):
+           direction.x -= 1
+       if Input.is_action_pressed("move_back"):
+           # Notice how we are working with the vector's x and z axes.
+           # In 3D, the XZ plane is the ground plane.
+           direction.z += 1
+       if Input.is_action_pressed("move_forward"):
+           direction.z -= 1
+
+ .. code-tab:: csharp
+
+    public override void _PhysicsProcess(double delta)
+    {
+        // We create a local variable to store the input direction.
+        var direction = Vector3.Zero;
+
+        // We check for each move input and update the direction accordingly.
+        if (Input.IsActionPressed("move_right"))
+        {
+            direction.X += 1.0f;
+        }
+        if (Input.IsActionPressed("move_left"))
+        {
+            direction.X -= 1.0f;
+        }
+        if (Input.IsActionPressed("move_back"))
+        {
+            // Notice how we are working with the vector's X and Z axes.
+            // In 3D, the XZ plane is the ground plane.
+            direction.Z += 1.0f;
+        }
+        if (Input.IsActionPressed("move_forward"))
+        {
+            direction.Z -= 1.0f;
+        }
+    }
+
+នៅទីនេះ ជំនួសឱ្យ ``_process()`` យើងនឹងធ្វើការគណនាទាំងអស់ដោយប្រើ virtual function ``_physics_process()``។
+វាត្រូវបានរចនាឡើងជាពិសេសសម្រាប់កូដទាក់ទងនឹងរូបវិទ្យា ដូចជាការផ្លាស់ទី kinematic ឬ rigid body។
+វាធ្វើបច្ចុប្បន្នភាព node ដោយប្រើចន្លោះពេលថេរ (fixed time intervals)។
+
+.. seealso::
+
+    ដើម្បីស្វែងយល់បន្ថែមអំពីភាពខុសគ្នារវាង ``_process()`` និង
+    ``_physics_process()`` សូមមើល :ref:`doc_idle_and_physics_processing`។
+
+យើងចាប់ផ្តើមដោយកំណត់តម្លៃដំបូងឱ្យអថេរ ``direction`` ទៅជា ``Vector3.ZERO``។ បន្ទាប់មក
+យើងពិនិត្យមើលថាតើអ្នកលេងកំពុងចុចការបញ្ចូល ``move_*`` មួយ ឬច្រើនឬទេ ហើយធ្វើបច្ចុប្បន្នភាពធាតុ ``x`` និង ``z`` របស់វ៉ិចទ័រទៅតាមនោះ។
+ទាំងនេះត្រូវនឹងអ័ក្សនៃប្លង់ដី (ground plane)។
+
+លក្ខខណ្ឌទាំងបួននេះផ្តល់ឱ្យយើងនូវលទ្ធភាពប្រាំបី និងទិសដៅដែលអាចទៅរួចចំនួនប្រាំបី។
+
+ក្នុងករណីអ្នកលេងចុច ឧទាហរណ៍ ទាំង W និង D ក្នុងពេលតែមួយ វ៉ិចទ័រនឹងមានប្រវែងប្រហែល ``1.4``។
+ប៉ុន្តែប្រសិនបើពួកគេចុចគ្រាប់ចុចតែមួយ វានឹងមានប្រវែង ``1``។ យើងចង់ឱ្យប្រវែងរបស់វ៉ិចទ័រមានភាពស៊ីសង្វាក់គ្នា
+ហើយមិនផ្លាស់ទីលឿនជាងមុននៅពេលដើរបញ្ឆៀង។ ដើម្បីធ្វើដូចនេះ យើងអាចហៅ method ``normalized()`` របស់វា។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   func _physics_process(delta):
+       #...
+
+       if direction != Vector3.ZERO:
+           direction = direction.normalized()
+           # Setting the basis property will affect the rotation of the node.
+           $Pivot.basis = Basis.looking_at(direction)
+
+ .. code-tab:: csharp
+
+    public override void _PhysicsProcess(double delta)
+    {
+        // ...
+
+        if (direction != Vector3.Zero)
+        {
+            direction = direction.Normalized();
+            // Setting the basis property will affect the rotation of the node.
+            GetNode<Node3D>("Pivot").Basis = Basis.LookingAt(direction);
+        }
+    }
+
+នៅទីនេះ យើង normalize វ៉ិចទ័រតែនៅពេលដែលទិសដៅមានប្រវែងធំជាងសូន្យប៉ុណ្ណោះ
+ដែលមានន័យថាអ្នកលេងកំពុងចុចគ្រាប់ចុចទិសដៅ។
+
+យើងគណនាទិសដៅដែល ``$Pivot`` កំពុងសម្លឹងមើល ដោយបង្កើត :ref:`Basis <class_Basis>`
+ដែលសម្លឹងទៅទិស ``direction``។
+
+បន្ទាប់មក យើងធ្វើបច្ចុប្បន្នភាពល្បឿនទិស (velocity)។ យើងត្រូវគណនាល្បឿនលើដី និងល្បឿនធ្លាក់ដាច់ដោយឡែកពីគ្នា។
+សូមប្រាកដថាអ្នកថយចូលបន្ទាត់មួយ tab មកវិញ ដើម្បីឱ្យបន្ទាត់កូដស្ថិតនៅក្នុង function ``_physics_process()``
+ប៉ុន្តែនៅខាងក្រៅលក្ខខណ្ឌដែលយើងទើបតែសរសេរខាងលើ។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _physics_process(delta):
+        #...
+        if direction != Vector3.ZERO:
+            #...
+
+        # Ground Velocity
+        target_velocity.x = direction.x * speed
+        target_velocity.z = direction.z * speed
+
+        # Vertical Velocity
+        if not is_on_floor(): # If in the air, fall towards the floor. Literally gravity
+            target_velocity.y = target_velocity.y - (fall_acceleration * delta)
+
+        # Moving the Character
+        velocity = target_velocity
+        move_and_slide()
+
+ .. code-tab:: csharp
+
+    public override void _PhysicsProcess(double delta)
+    {
+        // ...
+        if (direction != Vector3.Zero)
+        {
+            // ...
+        }
+
+        // Ground velocity
+        _targetVelocity.X = direction.X * Speed;
+        _targetVelocity.Z = direction.Z * Speed;
+
+        // Vertical velocity
+        if (!IsOnFloor()) // If in the air, fall towards the floor. Literally gravity
+        {
+            _targetVelocity.Y -= FallAcceleration * (float)delta;
+        }
+
+        // Moving the character
+        Velocity = _targetVelocity;
+        MoveAndSlide();
+    }
+
+Function ``CharacterBody3D.is_on_floor()`` ត្រឡប់តម្លៃ ``true`` ប្រសិនបើ body បានប៉ះទង្គិចជាមួយកម្រាលឥដ្ឋនៅក្នុង frame នេះ។
+នោះហើយជាមូលហេតុដែលយើងអនុវត្តទំនាញផែនដីទៅលើ ``Player`` តែនៅពេលដែលវានៅលើអាកាសប៉ុណ្ណោះ។
+
+សម្រាប់ល្បឿនបញ្ឈរ (vertical velocity) យើងដកសំទុះធ្លាក់គុណនឹង delta time នៅរៀងរាល់ frame។
+បន្ទាត់កូដនេះនឹងធ្វើឱ្យតួអង្គរបស់យើងធ្លាក់ចុះនៅរៀងរាល់ frame ដរាបណាវាមិននៅលើ ឬមិនប៉ះទង្គិចជាមួយកម្រាលឥដ្ឋ។
+
+ម៉ាស៊ីនរូបវិទ្យាអាចរកឃើញអន្តរកម្មជាមួយជញ្ជាំង កម្រាលឥដ្ឋ ឬ bodies ផ្សេងទៀតក្នុងអំឡុងពេល frame មួយ
+បានលុះត្រាតែមានចលនា និងការប៉ះទង្គិចកើតឡើង។ យើងនឹងប្រើលក្ខណៈសម្បត្តិនេះនៅពេលក្រោយដើម្បីសរសេរកូដលោត។
+
+នៅបន្ទាត់ចុងក្រោយ យើងហៅ ``CharacterBody3D.move_and_slide()`` ដែលជា method ដ៏មានឥទ្ធិពលនៃ class ``CharacterBody3D``
+ដែលអនុញ្ញាតឱ្យអ្នកផ្លាស់ទីតួអង្គដោយរលូន។ ប្រសិនបើវាប៉ះជញ្ជាំងនៅពាក់កណ្តាលចលនា ម៉ាស៊ីននឹងព្យាយាមសម្រួលវាឱ្យអ្នក។
+វាប្រើប្រាស់តម្លៃ *velocity* ដែលមានស្រាប់នៅក្នុង :ref:`CharacterBody3D <class_CharacterBody3D>`។
+
+.. OLD TEXT: The function takes two parameters: our velocity and the up direction. It moves
+.. the character and returns a leftover velocity after applying collisions. When
+.. hitting the floor or a wall, the function will reduce or reset the speed in that
+.. direction from you. In our case, storing the function's returned value prevents
+.. the character from accumulating vertical momentum, which could otherwise get so
+.. big the character would move through the ground slab after a while.
+
+ហើយនោះគឺជាកូដទាំងអស់ដែលអ្នកត្រូវការដើម្បីផ្លាស់ទីតួអង្គនៅលើកម្រាលឥដ្ឋ។
+
+នេះគឺជាកូដ ``player.gd`` ពេញលេញសម្រាប់ជាឯកសារយោង។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends CharacterBody3D
+
+    # How fast the player moves in meters per second.
+    @export var speed = 14
+    # The downward acceleration when in the air, in meters per second squared.
+    @export var fall_acceleration = 75
+
+    var target_velocity = Vector3.ZERO
+
+
+    func _physics_process(delta):
+        var direction = Vector3.ZERO
+
+        if Input.is_action_pressed("move_right"):
+            direction.x += 1
+        if Input.is_action_pressed("move_left"):
+            direction.x -= 1
+        if Input.is_action_pressed("move_back"):
+            direction.z += 1
+        if Input.is_action_pressed("move_forward"):
+            direction.z -= 1
+
+        if direction != Vector3.ZERO:
+            direction = direction.normalized()
+            # Setting the basis property will affect the rotation of the node.
+            $Pivot.basis = Basis.looking_at(direction)
+
+        # Ground Velocity
+        target_velocity.x = direction.x * speed
+        target_velocity.z = direction.z * speed
+
+        # Vertical Velocity
+        if not is_on_floor(): # If in the air, fall towards the floor. Literally gravity
+            target_velocity.y = target_velocity.y - (fall_acceleration * delta)
+
+        # Moving the Character
+        velocity = target_velocity
+        move_and_slide()
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Player : CharacterBody3D
+    {
+        // How fast the player moves in meters per second.
+        [Export]
+        public int Speed { get; set; } = 14;
+        // The downward acceleration when in the air, in meters per second squared.
+        [Export]
+        public int FallAcceleration { get; set; } = 75;
+
+        private Vector3 _targetVelocity = Vector3.Zero;
+
+        public override void _PhysicsProcess(double delta)
+        {
+            var direction = Vector3.Zero;
+
+            if (Input.IsActionPressed("move_right"))
+            {
+                direction.X += 1.0f;
+            }
+            if (Input.IsActionPressed("move_left"))
+            {
+                direction.X -= 1.0f;
+            }
+            if (Input.IsActionPressed("move_back"))
+            {
+                direction.Z += 1.0f;
+            }
+            if (Input.IsActionPressed("move_forward"))
+            {
+                direction.Z -= 1.0f;
+            }
+
+            if (direction != Vector3.Zero)
+            {
+                direction = direction.Normalized();
+                // Setting the basis property will affect the rotation of the node.
+                GetNode<Node3D>("Pivot").Basis = Basis.LookingAt(direction);
+            }
+
+            // Ground velocity
+            _targetVelocity.X = direction.X * Speed;
+            _targetVelocity.Z = direction.Z * Speed;
+
+            // Vertical velocity
+            if (!IsOnFloor()) // If in the air, fall towards the floor. Literally gravity
+            {
+                _targetVelocity.Y -= FallAcceleration * (float)delta;
+            }
+
+            // Moving the character
+            Velocity = _targetVelocity;
+            MoveAndSlide();
+        }
+    }
+
+ការសាកល្បងចលនារបស់អ្នកលេង
+--------------------------
+
+យើងនឹងដាក់អ្នកលេងរបស់យើងនៅក្នុង scene ``Main`` ដើម្បីសាកល្បងវា។ ដើម្បីធ្វើដូចនេះ យើងត្រូវ
+បង្កើត instance របស់អ្នកលេង ហើយបន្ទាប់មកបន្ថែមកាមេរ៉ា។ មិនដូចនៅក្នុង 2D ទេ នៅក្នុង 3D
+អ្នកនឹងមិនឃើញអ្វីទាំងអស់ ប្រសិនបើ viewport របស់អ្នកមិនមានកាមេរ៉ាដែលសម្លឹងទៅរកអ្វីមួយ។
+
+រក្សាទុក scene ``Player`` របស់អ្នក ហើយបើក scene ``Main``។ អ្នកអាចចុចលើផ្ទាំង *Main*
+នៅផ្នែកខាងលើនៃកម្មវិធីកែសម្រួលដើម្បីធ្វើដូចនេះ។
+
+|image1|
+
+ប្រសិនបើអ្នកបានបិទ scene មុននោះ សូមចូលទៅកាន់ផ្ទាំង *FileSystem* dock ហើយចុចពីរដងលើ
+``main.tscn`` ដើម្បីបើកវាម្តងទៀត។
+
+ដើម្បីបង្កើត instance របស់ ``Player`` សូមចុចកណ្ដុរស្តាំលើ node ``Main`` ហើយជ្រើសរើស *Instantiate
+Child Scene*។
+
+|image2|
+
+នៅក្នុងផ្ទាំង popup សូមចុចពីរដងលើ ``player.tscn``។ តួអង្គគួរតែបង្ហាញនៅចំកណ្តាល viewport។
+
+ការបន្ថែមកាមេរ៉ា
+~~~~~~~~~~~~~~~~
+
+បន្ទាប់មក ចូរយើងបន្ថែមកាមេរ៉ា។ ដូចដែលយើងបានធ្វើជាមួយ *Pivot* របស់ *Player* ដែរ
+យើងនឹងបង្កើតគ្រោងមូលដ្ឋានមួយ។ ចុចកណ្ដុរស្តាំលើ node ``Main`` ម្តងទៀត ហើយជ្រើសរើស
+*Add Child Node*។ បង្កើត :ref:`Marker3D <class_Marker3D>` ថ្មីមួយ ហើយដាក់ឈ្មោះវាថា ``CameraPivot``។
+ជ្រើសរើស ``CameraPivot`` ហើយបន្ថែម child node :ref:`Camera3D <class_Camera3D>` ទៅឱ្យវា។
+scene tree របស់អ្នកគួរតែមានរូបរាងស្រដៀងនឹងរូបនេះ។
+
+|image3|
+
+សម្គាល់ប្រអប់ធីក *Preview* ដែលបង្ហាញនៅផ្នែកខាងលើខាងឆ្វេងនៃទិដ្ឋភាព 3D នៅពេលអ្នក
+ជ្រើសរើស *Camera*។ អ្នកអាចចុចវាដើម្បីមើលជាមុននូវទិដ្ឋភាពកាមេរ៉ាក្នុងហ្គេម។
+
+|image4|
+
+យើងនឹងប្រើ *Pivot* ដើម្បីបង្វិលកាមេរ៉ាដូចជាវានៅលើដងស្ទូច (crane)។
+ដំបូង ចូរយើងបំបែកទិដ្ឋភាព 3D ដើម្បីអាចរុករក scene ដោយសេរី និងមើលឃើញអ្វីដែលកាមេរ៉ាកំពុងមើល។
+
+នៅក្នុងរបារឧបករណ៍ខាងលើ viewport សូមចុចលើ *View* បន្ទាប់មក *2 Viewports*។
+អ្នកក៏អាចចុច :kbd:`Ctrl + 2` (:kbd:`Cmd + 2` នៅលើ macOS) ផងដែរ។
+
+|image11|
+
+|image5|
+
+នៅលើទិដ្ឋភាពខាងក្រោម សូមជ្រើសរើស :ref:`Camera3D <class_Camera3D>` របស់អ្នក ហើយបើក camera
+Preview ដោយចុចលើប្រអប់ធីក។
+
+|image6|
+
+នៅលើទិដ្ឋភាពខាងលើ សូមប្រាកដថា *Camera3D* របស់អ្នកត្រូវបានជ្រើសរើស ហើយរំកិលកាមេរ៉ាប្រហែល
+``19`` ឯកតានៅលើអ័ក្ស Z (ទាញព្រួញពណ៌ខៀវ)។
+
+|image7|
+
+នេះគឺជាកន្លែងដែលភាពអស្ចារ្យកើតឡើង។ ជ្រើសរើស *CameraPivot* ហើយបង្វិលវា ``-45``
+ដឺក្រេជុំវិញអ័ក្ស X (ដោយប្រើរង្វង់ពណ៌ក្រហម)។ អ្នកនឹងឃើញកាមេរ៉ាផ្លាស់ទីដូចជាវាត្រូវបានភ្ជាប់ទៅនឹងដងស្ទូច។
+
+|image8|
+
+អ្នកអាចដំណើរការ scene ដោយចុច :kbd:`F6` (:kbd:`Cmd + R` នៅលើ macOS) ហើយ
+ចុចគ្រាប់ចុចព្រួញដើម្បីផ្លាស់ទីតួអង្គ។
+
+|image9|
+
+យើងអាចមើលឃើញកន្លែងទំនេរខ្លះនៅជុំវិញតួអង្គ ដោយសារតែ perspective projection។
+នៅក្នុងហ្គេមនេះ យើងនឹងប្រើ orthographic projection ជំនួសវិញ ដើម្បីដាក់ស៊ុមតំបន់លេងឱ្យកាន់តែប្រសើរ
+និងធ្វើឱ្យអ្នកលេងងាយស្រួលប៉ាន់ស្មានចម្ងាយ។
+
+ជ្រើសរើស *Camera* ម្តងទៀត ហើយនៅក្នុង *Inspector* សូមកំណត់ *Projection* ទៅជា
+*Orthogonal* និង *Size* ទៅជា ``19``។ តួអង្គឥឡូវនេះគួរតែមើលទៅរាបស្មើជាងមុន
+ហើយដីគួរតែបំពេញផ្ទៃខាងក្រោយ។
+
+.. note::
+
+    នៅពេលប្រើ orthogonal camera នៅក្នុង Godot 4 គុណភាពនៃ directional shadow គឺ
+    អាស្រ័យលើតម្លៃ *Far* របស់កាមេរ៉ា។ តម្លៃ *Far* កាន់តែខ្ពស់ កាមេរ៉ានឹងអាចមើលឃើញកាន់តែឆ្ងាយ។
+    ទោះជាយ៉ាងណាក៏ដោយ តម្លៃ *Far* កាន់តែខ្ពស់ក៏ធ្វើឱ្យគុណភាពស្រមោលថយចុះផងដែរ
+    ដោយសារការបង្ហាញស្រមោលត្រូវគ្របដណ្តប់ចម្ងាយកាន់តែធំ។
+
+    ប្រសិនបើ directional shadows មើលទៅព្រិលពេកបន្ទាប់ពីប្តូរទៅ orthogonal camera
+    សូមបន្ថយលក្ខណៈសម្បត្តិ *Far* របស់កាមេរ៉ាទៅតម្លៃទាបជាងដូចជា ``100``។
+    កុំបន្ថយលក្ខណៈសម្បត្តិ *Far* នេះច្រើនពេក បើមិនដូច្នោះទេវត្ថុនៅឆ្ងាយនឹងចាប់ផ្តើមបាត់ខ្លួន។
+
+|image10|
+
+សាកល្បង scene របស់អ្នក ហើយអ្នកគួរតែអាចផ្លាស់ទីក្នុងទិសដៅទាំង 8 និងមិនធ្លាក់ទម្លុះកម្រាលឥដ្ឋឡើយ!
+
+ជាចុងក្រោយ យើងមានទាំងចលនារបស់អ្នកលេង និងទិដ្ឋភាពរួចរាល់ហើយ។ បន្ទាប់ យើងនឹងធ្វើការលើពពួកបិសាច។
+
+.. |image0| image:: img/03.player_movement_code/01.attach_script_to_player.webp
+.. |image1| image:: img/03.player_movement_code/02.clicking_main_tab.webp
+.. |image2| image:: img/03.player_movement_code/03.instance_child_scene.webp
+.. |image3| image:: img/03.player_movement_code/04.scene_tree_with_camera.webp
+.. |image4| image:: img/03.player_movement_code/05.camera_preview_checkbox.webp
+.. |image5| image:: img/03.player_movement_code/06.two_viewports.webp
+.. |image6| image:: img/03.player_movement_code/07.camera_preview_checkbox.webp
+.. |image7| image:: img/03.player_movement_code/08.camera_moved.png
+.. |image8| image:: img/03.player_movement_code/09.camera_rotated.png
+.. |image9| image:: img/03.player_movement_code/10.camera_perspective.png
+.. |image10| image:: img/03.player_movement_code/13.camera3d_values.webp
+.. |image11| image:: img/03.player_movement_code/12.viewport_change.webp

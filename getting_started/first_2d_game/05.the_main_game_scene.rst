@@ -1,0 +1,248 @@
+.. _doc_your_first_2d_game_the_main_game_scene:
+
+scene ហ្គេមមេ (The main game scene)
+====================================
+
+ឥឡូវនេះដល់ពេលនាំយកអ្វីៗគ្រប់យ៉ាងដែលយើងបានធ្វើមកបញ្ចូលគ្នាទៅក្នុង scene ហ្គេមដែលអាចលេងបានហើយ។
+
+បង្កើត scene ថ្មីមួយ ហើយបន្ថែម :ref:`Node <class_Node>` មួយឈ្មោះ ``Main`` ។
+(មូលហេតុដែលយើងប្រើ Node ជំនួសឱ្យ Node2D គឺដោយសារ node នេះនឹងធ្វើជាកន្លែងផ្ទុកសម្រាប់គ្រប់គ្រងតក្កវិជ្ជាហ្គេម។ វាមិនត្រូវការមុខងារ 2D ដោយខ្លួនឯងទេ។)
+
+ចុចប៊ូតុង **Instantiate** (តំណាងដោយរូបតំណាងខ្សែច្រវាក់) ហើយជ្រើសរើស ``player.tscn`` ដែលអ្នកបានរក្សាទុក។
+
+.. image:: img/instance_scene.webp
+
+ឥឡូវនេះ បន្ថែម nodes ខាងក្រោមជា children របស់ ``Main`` ហើយដាក់ឈ្មោះពួកវាដូចដែលបានបង្ហាញ៖
+
+- :ref:`Timer <class_Timer>` (ឈ្មោះ ``MobTimer`` ) - ដើម្បីគ្រប់គ្រងថាតើ mobs កើតឡើងញឹកញាប់ប៉ុណ្ណា
+- :ref:`Timer <class_Timer>` (ឈ្មោះ ``ScoreTimer`` ) - ដើម្បីបង្កើនពិន្ទុរៀងរាល់វិនាទី
+- :ref:`Timer <class_Timer>` (ឈ្មោះ ``StartTimer`` ) - ដើម្បីផ្តល់ការពន្យារពេលមុនពេលចាប់ផ្តើម
+- :ref:`Marker2D <class_Marker2D>` (ឈ្មោះ ``StartPosition`` ) - ដើម្បីបង្ហាញទីតាំងចាប់ផ្តើមរបស់អ្នកលេង
+
+កំណត់លក្ខណៈសម្បត្តិ ``Wait Time`` នៃ node ``Timer`` នីមួយៗដូចខាងក្រោម (តម្លៃគិតជាវិនាទី)៖
+
+- ``MobTimer``: ``0.5``
+- ``ScoreTimer``: ``1``
+- ``StartTimer``: ``2``
+
+លើសពីនេះ កំណត់លក្ខណៈសម្បត្តិ ``One Shot`` របស់ ``StartTimer`` ទៅជា "On" ហើយកំណត់ ``Position`` របស់ node ``StartPosition`` ទៅជា ``(240, 450)`` ។
+
+ការបង្កើត mobs (Spawning mobs)
+-------------------------------
+
+Node Main នឹងបង្កើត mobs ថ្មីៗ ហើយយើងចង់ឱ្យពួកវាលេចឡើងនៅទីតាំងចៃដន្យនៅគែមអេក្រង់។ ចុចលើ node ``Main`` នៅក្នុង Scene dock បន្ទាប់មកបន្ថែម child node :ref:`Path2D <class_Path2D>` ឈ្មោះ ``MobPath`` ។ នៅពេលអ្នកជ្រើសរើស ``Path2D`` អ្នកនឹងឃើញប៊ូតុងថ្មីមួយចំនួននៅផ្នែកខាងលើនៃកម្មវិធីកែសម្រួល៖
+
+.. image:: img/path2d_buttons.webp
+
+ជ្រើសរើសប៊ូតុងកណ្តាល ("Add Point") ហើយគូរផ្លូវដោយចុចដើម្បីបន្ថែមចំណុចនៅជ្រុងទាំងឡាយដូចដែលបានបង្ហាញ។ ដើម្បីឱ្យចំណុចទាំងនោះចាប់ជាប់នឹងក្រឡាចត្រង្គ (grid) សូមប្រាកដថា "Use Grid Snap" និង "Use Smart Snap" ត្រូវបានជ្រើសរើសទាំងពីរ។ ជម្រើសទាំងនេះអាចរកឃើញនៅខាងឆ្វេងប៊ូតុង "Lock" ដែលលេចឡើងជារូបមេដែកនៅជាប់ចំណុចមួយចំនួន និងបន្ទាត់កាត់គ្នា រៀងៗខ្លួន។
+
+.. image:: img/grid_snap_button.webp
+
+.. important:: គូរផ្លូវតាមទិស *ទ្រនិចនាឡិកា (clockwise)* បើមិនដូច្នេះទេ mobs របស់អ្នកនឹងកើតឡើងដោយបែរមុខ *ចេញក្រៅ* ជំនួសឱ្យការបែរ *ចូលក្នុង* វិញ!
+
+.. image:: img/draw_path2d.gif
+
+បន្ទាប់ពីដាក់ចំណុច ``4`` ក្នុងរូបភាពរួច ចុចប៊ូតុង "Close Curve" នោះខ្សែកោងរបស់អ្នកនឹងពេញលេញ។
+
+ឥឡូវនេះ ដោយសារផ្លូវត្រូវបានកំណត់ហើយ សូមបន្ថែម node :ref:`PathFollow2D <class_PathFollow2D>` ជា child របស់ ``MobPath`` ហើយដាក់ឈ្មោះវាថា ``MobSpawnLocation`` ។ node នេះនឹងបង្វិលដោយស្វ័យប្រវត្តិ និងដើរតាមផ្លូវនៅពេលវាផ្លាស់ទី ដូច្នេះយើងអាចប្រើវាដើម្បីជ្រើសរើសទីតាំង និងទិសដៅចៃដន្យតាមបណ្តោយផ្លូវ។
+
+scene របស់អ្នកគួរតែមើលទៅដូចនេះ៖
+
+.. image:: img/main_scene_nodes.webp
+
+ស្គ្រីប Main
+------------
+
+បន្ថែមស្គ្រីបទៅ ``Main`` ។ នៅផ្នែកខាងលើនៃស្គ្រីប យើងប្រើ ``@export var mob_scene: PackedScene`` ដើម្បីអនុញ្ញាតឱ្យយើងជ្រើសរើស scene Mob ដែលយើងចង់ instantiate។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends Node
+
+    @export var mob_scene: PackedScene
+    var score
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Main : Node
+    {
+        // Don't forget to rebuild the project so the editor knows about the new export variable.
+
+        [Export]
+        public PackedScene MobScene { get; set; }
+
+        private int _score;
+    }
+
+ចុចលើ node ``Main`` នោះអ្នកនឹងឃើញលក្ខណៈសម្បត្តិ ``Mob Scene`` នៅក្នុង Inspector ក្រោម "Main.gd"។
+
+អ្នកអាចកំណត់តម្លៃលក្ខណៈសម្បត្តិនេះបានតាមពីរវិធី៖
+
+- អូស ``mob.tscn`` ពី "FileSystem" dock ហើយទម្លាក់វានៅក្នុងលក្ខណៈសម្បត្តិ **Mob Scene** ។
+- ចុចព្រួញចុះក្រោមនៅជាប់ "[empty]" ហើយជ្រើសរើស "Load"។ ជ្រើសរើស ``mob.tscn`` ។
+
+បន្ទាប់មក ជ្រើសរើស instance នៃ scene ``Player`` ក្រោម node ``Main`` នៅក្នុង Scene dock ហើយចូលទៅកាន់ Signals dock នៅលើរបារចំហៀង។
+
+អ្នកគួរតែឃើញបញ្ជីនៃ signals សម្រាប់ node ``Player`` ។ រកមើល ហើយចុចពីរដងលើ signal ``hit`` ក្នុងបញ្ជី (ឬចុចកណ្ដុរស្តាំលើវា ហើយជ្រើសរើស "Connect...")។ វានឹងបើកប្រអប់សន្ទនាភ្ជាប់ signal។ យើងចង់បង្កើតអនុគមន៍ថ្មីមួយឈ្មោះ ``game_over`` ដែលនឹងគ្រប់គ្រងអ្វីដែលត្រូវកើតឡើងនៅពេលហ្គេមចប់។ វាយពាក្យ "game_over" ក្នុងប្រអប់ "Receiver Method" នៅផ្នែកខាងក្រោមនៃប្រអប់សន្ទនាភ្ជាប់ signal ហើយចុច "Connect"។ គោលដៅរបស់អ្នកគឺឱ្យ signal ``hit`` ត្រូវបានបញ្ចេញពី ``Player`` និងត្រូវបានដោះស្រាយនៅក្នុងស្គ្រីប ``Main`` ។ បន្ថែមកូដខាងក្រោមទៅក្នុងអនុគមន៍ថ្មី ក៏ដូចជាអនុគមន៍ ``new_game`` ដែលនឹងរៀបចំអ្វីៗគ្រប់យ៉ាងសម្រាប់ហ្គេមថ្មី៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func game_over():
+        $ScoreTimer.stop()
+        $MobTimer.stop()
+
+    func new_game():
+        score = 0
+        $Player.start($StartPosition.position)
+        $StartTimer.start()
+
+ .. code-tab:: csharp
+
+    public void GameOver()
+    {
+        GetNode<Timer>("MobTimer").Stop();
+        GetNode<Timer>("ScoreTimer").Stop();
+    }
+
+    public void NewGame()
+    {
+        _score = 0;
+
+        var player = GetNode<Player>("Player");
+        var startPosition = GetNode<Marker2D>("StartPosition");
+        player.Start(startPosition.Position);
+
+        GetNode<Timer>("StartTimer").Start();
+    }
+
+ឥឡូវនេះ យើងនឹងភ្ជាប់ signal ``timeout()`` របស់ node Timer នីមួយៗ ( ``StartTimer`` , ``ScoreTimer`` និង ``MobTimer`` ) ទៅនឹងស្គ្រីប main។ សម្រាប់ timer នីមួយៗក្នុងចំណោមទាំងបី សូមជ្រើសរើស timer នៅក្នុង Scene dock បើកផ្ទាំង Signals នៃ Node dock បន្ទាប់មកចុចពីរដងលើ signal ``timeout()`` ក្នុងបញ្ជី។ វានឹងបើកប្រអប់សន្ទនាភ្ជាប់ signal ថ្មីមួយ។ ការកំណត់លំនាំដើមនៅក្នុងប្រអប់សន្ទនានេះគួរតែល្អហើយ ដូច្នេះសូមជ្រើសរើស **Connect** ដើម្បីបង្កើតការភ្ជាប់ signal ថ្មី។
+
+នៅពេល timers ទាំងបីមានការរៀបចំនេះរួចរាល់ អ្នកគួរតែអាចមើលឃើញថា timer នីមួយៗមានការភ្ជាប់ Signal សម្រាប់ signal ``timeout()`` រៀងៗខ្លួន បង្ហាញជាពណ៌បៃតង នៅក្នុងផ្ទាំង Signals រៀងៗខ្លួនរបស់ពួកវា៖
+
+- (សម្រាប់ MobTimer): ``_on_mob_timer_timeout()``
+- (សម្រាប់ ScoreTimer): ``_on_score_timer_timeout()``
+- (សម្រាប់ StartTimer): ``_on_start_timer_timeout()``
+
+ឥឡូវនេះ យើងកំណត់ពីរបៀបដែល timers នីមួយៗទាំងនេះដំណើរការដោយបន្ថែមកូដខាងក្រោម។ សូមកត់សម្គាល់ថា ``StartTimer`` នឹងចាប់ផ្តើម timers ពីរផ្សេងទៀត ហើយ ``ScoreTimer`` នឹងបង្កើនពិន្ទុចំនួន 1។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _on_score_timer_timeout():
+        score += 1
+
+    func _on_start_timer_timeout():
+        $MobTimer.start()
+        $ScoreTimer.start()
+
+ .. code-tab:: csharp
+
+    // We also specified this function name in PascalCase in the editor's connection window.
+    private void OnScoreTimerTimeout()
+    {
+        _score++;
+    }
+
+    // We also specified this function name in PascalCase in the editor's connection window.
+    private void OnStartTimerTimeout()
+    {
+        GetNode<Timer>("MobTimer").Start();
+        GetNode<Timer>("ScoreTimer").Start();
+    }
+
+នៅក្នុង ``_on_mob_timer_timeout()`` យើងនឹងបង្កើត mob instance មួយ ជ្រើសរើសទីតាំងចាប់ផ្តើមចៃដន្យតាមបណ្តោយ ``Path2D`` ហើយដាក់ឱ្យ mob ផ្លាស់ទី។ node ``PathFollow2D`` នឹងបង្វិលដោយស្វ័យប្រវត្តិនៅពេលវាដើរតាមផ្លូវ ដូច្នេះយើងនឹងប្រើវាដើម្បីជ្រើសរើសទិសដៅរបស់ mob ក៏ដូចជាទីតាំងរបស់វាផងដែរ។
+នៅពេលយើង spawn mob យើងនឹងជ្រើសរើសតម្លៃចៃដន្យរវាង ``150.0`` និង ``250.0`` សម្រាប់ល្បឿនដែល mob នីមួយៗនឹងផ្លាស់ទី (វានឹងគួរឱ្យធុញប្រសិនបើពួកវាទាំងអស់ផ្លាស់ទីក្នុងល្បឿនដូចគ្នា)។
+
+សូមកត់សម្គាល់ថា instance ថ្មីត្រូវតែបន្ថែមទៅក្នុង scene ដោយប្រើ ``add_child()`` ។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _on_mob_timer_timeout():
+        # Create a new instance of the Mob scene.
+        var mob = mob_scene.instantiate()
+
+        # Choose a random location on Path2D.
+        var mob_spawn_location = $MobPath/MobSpawnLocation
+        mob_spawn_location.progress_ratio = randf()
+
+        # Set the mob's position to the random location.
+        mob.position = mob_spawn_location.position
+
+        # Set the mob's direction perpendicular to the path direction.
+        var direction = mob_spawn_location.rotation + PI / 2
+
+        # Add some randomness to the direction.
+        direction += randf_range(-PI / 4, PI / 4)
+        mob.rotation = direction
+
+        # Choose the velocity for the mob.
+        var velocity = Vector2(randf_range(150.0, 250.0), 0.0)
+        mob.linear_velocity = velocity.rotated(direction)
+
+        # Spawn the mob by adding it to the Main scene.
+        add_child(mob)
+
+ .. code-tab:: csharp
+
+    // We also specified this function name in PascalCase in the editor's connection window.
+    private void OnMobTimerTimeout()
+    {
+        // Create a new instance of the Mob scene.
+        Mob mob = MobScene.Instantiate<Mob>();
+
+        // Choose a random location on Path2D.
+        var mobSpawnLocation = GetNode<PathFollow2D>("MobPath/MobSpawnLocation");
+        mobSpawnLocation.ProgressRatio = GD.Randf();
+
+        // Set the mob's direction perpendicular to the path direction.
+        float direction = mobSpawnLocation.Rotation + Mathf.Pi / 2;
+
+        // Set the mob's position to a random location.
+        mob.Position = mobSpawnLocation.Position;
+
+        // Add some randomness to the direction.
+        direction += (float)GD.RandRange(-Mathf.Pi / 4, Mathf.Pi / 4);
+        mob.Rotation = direction;
+
+        // Choose the velocity.
+        var velocity = new Vector2((float)GD.RandRange(150.0, 250.0), 0);
+        mob.LinearVelocity = velocity.Rotated(direction);
+
+        // Spawn the mob by adding it to the Main scene.
+        AddChild(mob);
+    }
+
+.. important:: ហេតុអ្វីត្រូវប្រើ ``PI`` ? នៅក្នុងអនុគមន៍ដែលត្រូវការមុំ Godot ប្រើ *រ៉ាដ្យង់ (radians)* មិនមែនដឺក្រេ (degrees) ទេ។ Pi តំណាងឱ្យកន្លះជុំក្នុងរ៉ាដ្យង់ គឺប្រហែល ``3.1415`` (ក៏មាន ``TAU`` ដែលស្មើនឹង ``2 * PI`` ផងដែរ)។ ប្រសិនបើអ្នកស្រួលធ្វើការជាមួយដឺក្រេជាង អ្នកនឹងត្រូវប្រើអនុគមន៍ ``deg_to_rad()`` និង ``rad_to_deg()`` ដើម្បីបម្លែងរវាងខ្នាតទាំងពីរ។
+
+ការសាកល្បង scene
+----------------
+
+តោះសាកល្បង scene ដើម្បីប្រាកដថាអ្វីៗគ្រប់យ៉ាងដំណើរការល្អ។ បន្ថែមការហៅ ``new_game`` នេះទៅក្នុង ``_ready()`` ៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _ready():
+        new_game()
+
+ .. code-tab:: csharp
+
+    public override void _Ready()
+    {
+        NewGame();
+    }
+
+តោះកំណត់ ``Main`` ជា "Main Scene" របស់យើងផងដែរ — គឺ scene ដែលដំណើរការដោយស្វ័យប្រវត្តិនៅពេលហ្គេមចាប់ផ្តើម។ ចុចប៊ូតុង "Play" ហើយជ្រើសរើស ``main.tscn`` នៅពេលត្រូវបានសួរ។
+
+.. tip:: ប្រសិនបើអ្នកបានកំណត់ scene ផ្សេងទៀតជា "Main Scene" រួចហើយ អ្នកអាចចុចកណ្ដុរស្តាំលើ ``main.tscn`` នៅក្នុង FileSystem dock ហើយជ្រើសរើស "Set As Main Scene"។
+
+អ្នកគួរតែអាចផ្លាស់ទីអ្នកលេងជុំវិញ មើលឃើញ mobs កើតឡើង និងមើលឃើញអ្នកលេងបាត់ខ្លួននៅពេលត្រូវ mob បុក។
+
+នៅពេលអ្នកប្រាកដថាអ្វីៗគ្រប់យ៉ាងដំណើរការហើយ សូមលុបការហៅ ``new_game()`` ចេញពី ``_ready()`` ហើយជំនួសវាដោយ ``pass`` ។
+
+តើហ្គេមរបស់យើងនៅខ្វះអ្វី? ចំណុចប្រទាក់អ្នកប្រើប្រាស់ (user interface) មួយចំនួន។ នៅក្នុងមេរៀនបន្ទាប់ យើងនឹងបន្ថែមអេក្រង់ចំណងជើង និងបង្ហាញពិន្ទុរបស់អ្នកលេង។

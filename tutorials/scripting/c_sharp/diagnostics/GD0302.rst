@@ -1,0 +1,47 @@
+GD0302: generic type parameter ត្រូវតែភ្ជាប់ជាមួយ attribute '[MustBeVariant]'
+=================================================================================
+
+===============================================  ======================================
+                                                 តម្លៃ
+===============================================  ======================================
+**លេខសម្គាល់វិធាន**                              GD0302
+**ប្រភេទ**                                       ការប្រើប្រាស់
+**ការកែប្រែជា Breaking ឬ Non-breaking**          Breaking
+**បើកដំណើរការជាលំនាំដើម**                        បាទ/ចាស
+===============================================  ======================================
+
+មូលហេតុ
+-------
+
+generic type មួយត្រូវបានកំណត់សម្រាប់ generic type argument នៅពេលដែល
+:ref:`ប្រភេទដែលឆបគ្នាជាមួយ Variant <c_sharp_variant_compatible_types>` ត្រូវបានរំពឹងទុក ប៉ុន្តែ generic type ដែលបានកំណត់មិនត្រូវបានភ្ជាប់ជាមួយ attribute ``[MustBeVariant]`` ទេ។
+
+ការពិពណ៌នាអំពីវិធាន
+--------------------
+
+នៅពេល generic type parameter ត្រូវបានភ្ជាប់ជាមួយ attribute ``[MustBeVariant]`` នោះ generic type ត្រូវតែជាប្រភេទដែលឆបគ្នាជាមួយ Variant។ នៅពេលប្រភេទដែលប្រើក៏ជា generic type ដែរ generic type នេះត្រូវតែភ្ជាប់ជាមួយ attribute ``[MustBeVariant]`` ផងដែរ។ ឧទាហរណ៍ ប្រភេទ generic ``Godot.Collections.Array<T>`` គាំទ្រតែធាតុនៃប្រភេទដែលអាចបំប្លែងទៅជា Variant ប៉ុណ្ណោះ ហើយ generic type អាចត្រូវបានកំណត់ ប្រសិនបើវាត្រូវបានភ្ជាប់ attribute ត្រឹមត្រូវ។
+
+.. code-block:: csharp
+
+    public void Method1<T>()
+    {
+        // T is not valid here because it may not a Variant-compatible type.
+        var invalidArray = new Godot.Collections.Array<T>();
+    }
+
+    public void Method2<[MustBeVariant] T>()
+    {
+        // T is guaranteed to be a Variant-compatible type because it's annotated
+        // with the [MustBeVariant] attribute, so it can be used here.
+        var validArray = new Godot.Collections.Array<T>();
+    }
+
+របៀបដោះស្រាយការបំពានវិធាន
+---------------------------
+
+ដើម្បីដោះស្រាយការបំពានវិធាននេះ សូមបន្ថែម attribute ``[MustBeVariant]`` ទៅលើ generic type ដែលត្រូវបានប្រើជា generic type argument ដែលត្រូវតែឆបគ្នាជាមួយ Variant។
+
+ពេលណាគួរបិទការព្រមាន
+--------------------
+
+កុំបិទការព្រមានពីវិធាននេះ។ API ដែលមាន generic type arguments ភ្ជាប់ជាមួយ attribute ``[MustBeVariant]`` ជាធម្មតាមានតម្រូវការនេះ ដោយសារតម្លៃនឹងត្រូវបានបញ្ជូនទៅកាន់ engine ហើយប្រសិនបើប្រភេទនោះមិនអាច marshal បានទេ វានឹងបណ្តាលឱ្យមានកំហុសពេលដំណើរការ (runtime errors)។

@@ -1,0 +1,444 @@
+.. _doc_first_3d_game_score_and_replay:
+
+ពិន្ទុ និងការលេងម្តងទៀត
+=======================
+
+នៅក្នុងផ្នែកនេះ យើងនឹងបន្ថែមពិន្ទុ ការចាក់តន្ត្រី និងសមត្ថភាពក្នុងការចាប់ផ្តើមហ្គេមឡើងវិញ។
+
+យើងត្រូវតាមដានពិន្ទុបច្ចុប្បន្ននៅក្នុងអថេរ (variable) មួយ ហើយបង្ហាញវានៅលើអេក្រង់ដោយប្រើចំណុចប្រទាក់សាមញ្ញ។
+យើងនឹងប្រើ text label ដើម្បីធ្វើដូច្នេះ។
+
+នៅក្នុងឈុតឆាកមេ សូមបន្ថែម child node ថ្មីមួយគឺ :ref:`Control <class_Control>` ទៅឱ្យ ``Main`` ហើយដាក់ឈ្មោះវាថា
+``UserInterface``។ សូមប្រាកដថាអ្នកនៅលើអេក្រង់ 2D ដែលជាកន្លែងអ្នកអាចកែសម្រួល User Interface (UI) របស់អ្នក។
+
+បន្ថែម node :ref:`Label <class_Label>` ហើយដាក់ឈ្មោះវាថា ``ScoreLabel``
+
+|image1|
+
+នៅក្នុង *Inspector* សូមកំណត់ *Text* របស់ *Label* ទៅជាអក្សរបណ្តោះអាសន្នដូចជា "Score: 0"។
+
+|image2|
+
+ម្យ៉ាងទៀត អក្សរមានពណ៌សតាមលំនាំដើម ដូចគ្នានឹងផ្ទៃខាងក្រោយហ្គេមរបស់យើងដែរ។
+យើងត្រូវផ្លាស់ប្តូរពណ៌របស់វាដើម្បីមើលឃើញនៅពេលដំណើរការហ្គេម។
+
+រំកិលចុះក្រោមទៅកាន់ *Theme Overrides* ហើយពង្រីក *Colors*
+និងបើក *Font Color* ដើម្បីប្តូរពណ៌អក្សរទៅជាពណ៌ខ្មៅ
+(ដែលមើលទៅច្បាស់លើឈុតឆាក 3D ពណ៌ស)
+
+|image3|
+
+ជាចុងក្រោយ ចុចហើយអូសអក្សរនៅក្នុង viewport ដើម្បីរំកិលវាចេញពីជ្រុងខាងឆ្វេងផ្នែកខាងលើ។
+
+|image4|
+
+Node ``UserInterface`` អនុញ្ញាតឱ្យយើងដាក់ UI របស់យើងជាក្រុមនៅក្នុងមែកធាងនៃ scene tree
+ហើយប្រើធនធាន theme ដែលនឹងអនុវត្តទៅគ្រប់ children ទាំងអស់របស់វា។ យើងនឹងប្រើវាដើម្បីកំណត់ពុម្ពអក្សរ (font) របស់ហ្គេម។
+
+ការបង្កើត UI theme
+------------------
+
+ម្តងទៀត សូមជ្រើសរើស node ``UserInterface``។ នៅក្នុង *Inspector* សូមបង្កើតធនធាន theme ថ្មីមួយនៅក្នុង *Theme -> Theme*។
+
+|image5|
+
+ចុចលើវាដើម្បីបើកកម្មវិធីកែសម្រួល theme នៅក្នុងបន្ទះខាងក្រោម។
+វាផ្តល់ឱ្យអ្នកនូវការមើលជាមុនអំពីរបៀបដែលធាតុក្រាហ្វិក UI ដែលភ្ជាប់មកជាមួយទាំងអស់នឹងបង្ហាញជាមួយធនធាន theme របស់អ្នក។
+
+|image6|
+
+តាមលំនាំដើម theme មានលក្ខណៈសម្បត្តិតែពីរបីប៉ុណ្ណោះគឺ៖ *Default Base Scale*, *Default Font*
+និង *Default Font Size*។
+
+.. seealso::
+
+    អ្នកអាចបន្ថែមលក្ខណៈសម្បត្តិជាច្រើនទៀតទៅក្នុងធនធាន theme ដើម្បីរចនា user interfaces ដែលស្មុគស្មាញ
+    ប៉ុន្តែវាហួសពីវិសាលភាពនៃកម្រងមេរៀននេះ។ ដើម្បីស្វែងយល់បន្ថែមអំពីការបង្កើត និងការកែសម្រួល themes សូមមើល :ref:`doc_gui_skinning`។
+
+*Default Font* រំពឹងទុកឯកសារពុម្ពអក្សរដូចឯកសារដែលអ្នកមាននៅលើកុំព្យូទ័ររបស់អ្នក។
+ទម្រង់ឯកសារពុម្ពអក្សរទូទៅពីរគឺ TrueType Font (TTF) និង OpenType Font (OTF)។
+
+នៅក្នុង *FileSystem* dock សូមពង្រីកថត ``fonts`` ហើយចុចអូសឯកសារ
+``Montserrat-Medium.ttf`` ដែលយើងបានបញ្ចូលក្នុងគម្រោង ទៅដាក់លើ *Default Font*។
+អក្សរនឹងលេចឡើងម្តងទៀតនៅក្នុងការមើល theme ជាមុន។
+
+អក្សរមានទំហំតូចបន្តិច។ កំណត់ *Default Font Size* ទៅ ``22`` ភីកសែលដើម្បីបង្កើនទំហំអក្សរ។
+
+|image7|
+
+ការតាមដានពិន្ទុ
+----------------
+
+តោះធ្វើការលើពិន្ទុបន្ទាប់។ ភ្ជាប់ស្គ្រីបថ្មីមួយទៅនឹង ``ScoreLabel`` ហើយកំណត់អថេរ ``score``។
+
+.. tabs::
+  .. code-tab:: gdscript GDScript
+
+    extends Label
+
+    var score = 0
+
+  .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class ScoreLabel : Label
+    {
+        private int _score = 0;
+    }
+
+ពិន្ទុគួរតែកើនឡើង ``1`` រាល់ពេលដែលយើងជាន់កម្ទេចសត្វចម្លែកមួយ។
+យើងអាចប្រើ signal ``squashed`` របស់ពួកវាដើម្បីដឹងថានៅពេលណាវាកើតឡើង។
+ទោះជាយ៉ាងណាក៏ដោយ ដោយសារយើងបង្កើតសត្វចម្លែកចេញពីកូដ (instantiate) យើងមិនអាចភ្ជាប់ mob signal ទៅនឹង ``ScoreLabel`` តាមរយៈ editor បានទេ។
+
+ផ្ទុយទៅវិញ យើងត្រូវធ្វើការភ្ជាប់ពីក្នុងកូដរាល់ពេលដែលយើងបង្កើតសត្វចម្លែកមួយ។
+
+បើកស្គ្រីប ``main.gd``។ ប្រសិនបើវានៅបើកនៅឡើយ អ្នកអាចចុចលើឈ្មោះរបស់វានៅក្នុងជួរឈរខាងឆ្វេងនៃកម្មវិធីកែសម្រួលស្គ្រីប។
+
+|image8|
+
+ជាជម្រើសផ្សេងទៀត អ្នកអាចចុចពីរដងលើឯកសារ ``main.gd`` នៅក្នុង *FileSystem* dock។
+
+នៅផ្នែកខាងក្រោមនៃមុខងារ ``_on_mob_timer_timeout()`` សូមបន្ថែមជួរខាងក្រោម៖
+
+.. tabs::
+  .. code-tab:: gdscript GDScript
+
+    func _on_mob_timer_timeout():
+        #...
+        # We connect the mob to the score label to update the score upon squashing one.
+        mob.squashed.connect($UserInterface/ScoreLabel._on_mob_squashed.bind())
+
+  .. code-tab:: csharp
+
+    private void OnMobTimerTimeout()
+    {
+        // ...
+        // We connect the mob to the score label to update the score upon squashing one.
+        mob.Squashed += GetNode<ScoreLabel>("UserInterface/ScoreLabel").OnMobSquashed;
+    }
+
+ជួរនេះមានន័យថានៅពេល mob បញ្ចេញ signal ``squashed`` node ``ScoreLabel`` នឹងទទួលវា
+ហើយហៅមុខងារ ``_on_mob_squashed()``។
+
+ត្រឡប់ទៅស្គ្រីប ``score_label.gd`` វិញដើម្បីកំណត់មុខងារ callback ``_on_mob_squashed()``។
+
+នៅទីនោះ យើងបង្កើនពិន្ទុ និងធ្វើបច្ចុប្បន្នភាពអក្សរដែលបង្ហាញ។
+
+.. tabs::
+  .. code-tab:: gdscript GDScript
+
+    func _on_mob_squashed():
+        score += 1
+        text = "Score: %s" % score
+
+  .. code-tab:: csharp
+
+    public void OnMobSquashed()
+    {
+        _score += 1;
+        Text = $"Score: {_score}";
+    }
+
+ជួរទីពីរប្រើតម្លៃនៃអថេរ ``score`` ដើម្បីជំនួសកន្លែង ``%s``។
+នៅពេលប្រើមុខងារនេះ Godot បំប្លែងតម្លៃទៅជាអក្សរ (string text) ដោយស្វ័យប្រវត្តិ
+ដែលងាយស្រួលនៅពេលបង្ហាញអក្សរនៅក្នុង labels ឬនៅពេលប្រើមុខងារ ``print()``។
+
+.. seealso::
+
+    អ្នកអាចស្វែងយល់បន្ថែមអំពីការរៀបចំទម្រង់អក្សរនៅទីនេះ៖ :ref:`doc_gdscript_printf`។
+    នៅក្នុង C# សូមពិចារណាប្រើ `string interpolation ជាមួយ "$" <https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated>`_។
+
+ឥឡូវនេះ អ្នកអាចលេងហ្គេម ហើយជាន់កម្ទេចសត្រូវពីរបីដើម្បីមើលពិន្ទុកើនឡើង។
+
+|image9|
+
+.. note::
+
+    នៅក្នុងហ្គេមដែលស្មុគស្មាញ អ្នកប្រហែលជាចង់បំបែក user interface របស់អ្នកឱ្យដាច់ស្រឡះពីពិភពហ្គេម។
+    ក្នុងករណីនោះ អ្នកនឹងមិនរក្សាទុកពិន្ទុនៅលើ label នោះទេ។ ផ្ទុយទៅវិញ អ្នកប្រហែលជាចង់រក្សាទុកវានៅក្នុងវត្ថុដាច់ដោយឡែកមួយ។
+    ប៉ុន្តែនៅពេលបង្កើតគំរូ (prototyping) ឬនៅពេលគម្រោងរបស់អ្នកសាមញ្ញ ការរក្សាកូដរបស់អ្នកឱ្យសាមញ្ញគឺជារឿងល្អ។
+    ការសរសេរកម្មវិធីតែងតែជាការថ្លឹងថ្លែងរវាងភាពងាយស្រួល និងរចនាសម្ព័ន្ធ។
+
+ការលេងហ្គេមម្តងទៀត
+-------------------
+
+ឥឡូវនេះ យើងនឹងបន្ថែមសមត្ថភាពក្នុងការលេងម្តងទៀតបន្ទាប់ពីស្លាប់។
+នៅពេលអ្នកលេងស្លាប់ យើងនឹងបង្ហាញសារនៅលើអេក្រង់ ហើយរង់ចាំការបញ្ចូលពីអ្នកលេង។
+
+ត្រឡប់ទៅឈុតឆាក ``main.tscn`` វិញ ជ្រើសរើស node ``UserInterface`` បន្ថែម
+child node :ref:`ColorRect <class_ColorRect>` ហើយដាក់ឈ្មោះវាថា ``Retry``។
+Node នេះបំពេញរាងចតុកោណកែងដោយពណ៌តែមួយ ហើយនឹងបម្រើជាផ្ទៃស្រអាប់ដើម្បីធ្វើឱ្យអេក្រង់ងងឹត។
+
+ដើម្បីធ្វើឱ្យវាលាតសន្ធឹងពេញ viewport ទាំងមូល អ្នកអាចប្រើម៉ឺនុយ *Anchor Preset* នៅក្នុងរបារឧបករណ៍។
+
+|image10|
+
+បើកវា ហើយអនុវត្តពាក្យបញ្ជា *Full Rect*។
+
+|image11|
+
+គ្មានអ្វីកើតឡើងទេ។ អឺ ស្ទើរតែគ្មានអ្វីកើតឡើងទេ; មានតែម្ជុលពណ៌បៃតងទាំងបួនប៉ុណ្ណោះដែលរំកិលទៅជ្រុងនៃប្រអប់ជ្រើសរើស។
+
+|image12|
+
+នេះគឺដោយសារតែ UI nodes (ទាំងអស់ដែលមានរូបតំណាងពណ៌បៃតង) ដំណើរការជាមួយ anchors និង margins ធៀបនឹងប្រអប់ព្រំដែនរបស់ parent ពួកវា។
+នៅទីនេះ node ``UserInterface`` មានទំហំតូច ហើយ ``Retry`` ត្រូវបានកំណត់ព្រំដែនដោយវា។
+
+ជ្រើសរើស ``UserInterface`` ហើយអនុវត្ត *Anchor Preset -> Full Rect* ទៅឱ្យវាផងដែរ។
+ឥឡូវនេះ node ``Retry`` គួរតែលាតសន្ធឹងពេញ viewport ទាំងមូលហើយ។
+
+តោះប្តូរពណ៌របស់វាដើម្បីឱ្យវាធ្វើឱ្យផ្ទៃហ្គេមងងឹតបន្តិច។ ជ្រើសរើស ``Retry`` ហើយនៅក្នុង *Inspector*
+កំណត់ *Color* របស់វាទៅជាពណ៌ដែលងងឹត និងថ្លា (transparent)។
+ដើម្បីធ្វើដូច្នេះ នៅក្នុង color picker សូមអូសគ្រាប់រំកិល *A* ទៅខាងឆ្វេង។
+វាគ្រប់គ្រងឆានែល Alpha នៃពណ៌ ពោលគឺភាពស្រអាប់/ភាពថ្លារបស់វា។
+
+|image13|
+
+បន្ទាប់មក បន្ថែម :ref:`Label <class_Label>` ជា child នៃ ``Retry`` ហើយផ្តល់ឱ្យវានូវ *Text*
+"Press Enter to retry."
+ដើម្បីរំកិលវា និងបោះយុថ្កាវានៅចំកណ្តាលអេក្រង់ សូមអនុវត្ត *Anchor Preset -> Center* ទៅឱ្យវា។
+
+|image14|
+
+ការសរសេរកូដជម្រើសលេងម្តងទៀត
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ឥឡូវនេះ យើងអាចចូលទៅកាន់កូដដើម្បីបង្ហាញ និងលាក់ node ``Retry`` នៅពេលអ្នកលេងស្លាប់ និងលេងម្តងទៀត។
+
+បើកស្គ្រីប ``main.gd``។ ជាដំបូង យើងចង់លាក់ផ្ទៃស្រអាប់នេះនៅពេលចាប់ផ្តើមហ្គេម។
+បន្ថែមជួរនេះទៅក្នុងមុខងារ ``_ready()``។
+
+.. tabs::
+  .. code-tab:: gdscript GDScript
+
+   func _ready():
+       $UserInterface/Retry.hide()
+
+  .. code-tab:: csharp
+
+    public override void _Ready()
+    {
+        GetNode<Control>("UserInterface/Retry").Hide();
+    }
+
+បន្ទាប់មក នៅពេលអ្នកលេងត្រូវបានបុក យើងបង្ហាញផ្ទៃស្រអាប់នេះ។
+
+.. tabs::
+  .. code-tab:: gdscript GDScript
+
+    func _on_player_hit():
+        #...
+        $UserInterface/Retry.show()
+
+  .. code-tab:: csharp
+
+    private void OnPlayerHit()
+    {
+        //...
+        GetNode<Control>("UserInterface/Retry").Show();
+    }
+
+ជាចុងក្រោយ នៅពេល node ``Retry`` អាចមើលឃើញ យើងត្រូវស្តាប់ការបញ្ចូលរបស់អ្នកលេង
+ហើយចាប់ផ្តើមហ្គេមឡើងវិញប្រសិនបើពួកគេចុច Enter។ ដើម្បីធ្វើដូច្នេះ យើងប្រើ callback ដែលភ្ជាប់មកជាមួយគឺ
+``_unhandled_input()`` ដែលត្រូវបានហៅនៅពេលមានការបញ្ចូលណាមួយ។
+
+ប្រសិនបើអ្នកលេងបានចុចសកម្មភាពបញ្ចូលដែលបានកំណត់ជាមុន ``ui_accept`` ហើយ ``Retry`` កំពុងបង្ហាញ
+យើងផ្ទុកឈុតឆាកបច្ចុប្បន្នឡើងវិញ។
+
+.. tabs::
+  .. code-tab:: gdscript GDScript
+
+    func _unhandled_input(event):
+        if event.is_action_pressed("ui_accept") and $UserInterface/Retry.visible:
+            # This restarts the current scene.
+            get_tree().reload_current_scene()
+
+  .. code-tab:: csharp
+
+    public override void _UnhandledInput(InputEvent @event)
+    {
+        if (@event.IsActionPressed("ui_accept") && GetNode<Control>("UserInterface/Retry").Visible)
+        {
+            // This restarts the current scene.
+            GetTree().ReloadCurrentScene();
+        }
+    }
+
+មុខងារ ``get_tree()`` ផ្តល់ឱ្យយើងនូវការចូលប្រើវត្ថុសកល :ref:`SceneTree <class_SceneTree>`
+ដែលអនុញ្ញាតឱ្យយើងផ្ទុកឡើងវិញ និងចាប់ផ្តើមឈុតឆាកបច្ចុប្បន្នឡើងវិញ។
+
+ការបន្ថែមតន្ត្រី
+----------------
+
+ដើម្បីបន្ថែមតន្ត្រីដែលចាក់ជាបន្តបន្ទាប់នៅផ្ទៃខាងក្រោយ យើងនឹងប្រើមុខងារមួយទៀតនៅក្នុង Godot គឺ៖
+:ref:`autoloads <doc_singletons_autoload>`។
+
+ដើម្បីចាក់សំឡេង អ្វីទាំងអស់ដែលអ្នកត្រូវធ្វើគឺបន្ថែម node :ref:`AudioStreamPlayer <class_AudioStreamPlayer>` ទៅក្នុងឈុតឆាករបស់អ្នក
+ហើយភ្ជាប់ឯកសារសំឡេងទៅវា។ នៅពេលអ្នកចាប់ផ្តើមឈុតឆាក វាអាចចាក់ដោយស្វ័យប្រវត្តិ។
+ទោះជាយ៉ាងណាក៏ដោយ នៅពេលអ្នកផ្ទុកឈុតឆាកឡើងវិញ ដូចដែលយើងធ្វើដើម្បីលេងម្តងទៀត nodes សំឡេងក៏ត្រូវបានកំណត់ឡើងវិញដែរ
+ហើយតន្ត្រីចាប់ផ្តើមចាក់ពីដើមឡើងវិញ។
+
+អ្នកអាចប្រើមុខងារ autoload ដើម្បីឱ្យ Godot ផ្ទុក node ឬឈុតឆាកមួយដោយស្វ័យប្រវត្តិនៅពេលចាប់ផ្តើមហ្គេម
+នៅខាងក្រៅឈុតឆាកបច្ចុប្បន្ន។ អ្នកក៏អាចប្រើវាដើម្បីបង្កើតវត្ថុដែលអាចចូលប្រើបានជាសកល (globally accessible objects) ផងដែរ។
+
+បង្កើតឈុតឆាកថ្មីមួយដោយចូលទៅកាន់ម៉ឺនុយ *Scene* ហើយចុច *New Scene*
+ឬដោយប្រើរូបតំណាង *+* នៅជាប់នឹងឈុតឆាកដែលកំពុងបើករបស់អ្នក។
+
+|image15|
+
+ចុចប៊ូតុង *Other Node* ដើម្បីបង្កើត :ref:`AudioStreamPlayer <class_AudioStreamPlayer>` ហើយប្តូរឈ្មោះវាទៅជា
+``MusicPlayer``។
+
+|image16|
+
+យើងបានបញ្ចូលបទភ្លេងមួយនៅក្នុងថត ``art/`` គឺ ``House In a Forest Loop.ogg``។
+ចុចហើយអូសវាទៅដាក់លើលក្ខណៈសម្បត្តិ *Stream* នៅក្នុង *Inspector*។
+ម្យ៉ាងទៀត សូមបើក *Autoplay* ដើម្បីឱ្យតន្ត្រីចាក់ដោយស្វ័យប្រវត្តិនៅពេលចាប់ផ្តើមហ្គេម។
+
+|image17|
+
+រក្សាទុកឈុតឆាកជា ``music_player.tscn``។
+
+យើងត្រូវចុះឈ្មោះវាជា autoload។ ចូលទៅកាន់ម៉ឺនុយ *Project -> Project Settings…*
+ហើយចុចលើផ្ទាំង *Globals -> Autoload*។
+
+នៅក្នុងប្រអប់ *Path* អ្នកត្រូវបញ្ចូលផ្លូវទៅកាន់ឈុតឆាករបស់អ្នក។
+ចុចរូបតំណាងថតឯកសារដើម្បីបើកកម្មវិធីរុករកឯកសារ ហើយចុចពីរដងលើ ``music_player.tscn``។
+បន្ទាប់មក ចុចប៊ូតុង *Add* នៅខាងស្តាំដើម្បីចុះឈ្មោះ node នេះ។
+
+|image18|
+
+ឥឡូវនេះ ``music_player.tscn`` ផ្ទុកចូលទៅក្នុងឈុតឆាកណាមួយដែលអ្នកបើក ឬលេង។
+ដូច្នេះប្រសិនបើអ្នកដំណើរការហ្គេមឥឡូវនេះ តន្ត្រីនឹងចាក់ដោយស្វ័យប្រវត្តិនៅក្នុងឈុតឆាកណាមួយ។
+
+មុនពេលយើងបញ្ចប់មេរៀននេះ នេះគឺជាការមើលរហ័សអំពីរបៀបដែលវាដំណើរការនៅពីក្រោយឆាក។
+នៅពេលអ្នកដំណើរការហ្គេម *Scene* dock របស់អ្នកផ្លាស់ប្តូរដើម្បីផ្តល់ឱ្យអ្នកនូវផ្ទាំងពីរគឺ៖
+*Remote* និង *Local*។
+
+|image19|
+
+ផ្ទាំង *Remote* អនុញ្ញាតឱ្យអ្នកមើលឃើញ node tree នៃហ្គេមដែលកំពុងដំណើរការរបស់អ្នក។
+នៅទីនោះ អ្នកនឹងឃើញ node *Main* និងអ្វីៗទាំងអស់ដែលឈុតឆាកមាន ព្រមទាំង
+mobs ដែលបានបង្កើតថ្មីនៅផ្នែកខាងក្រោម។
+
+|image20|
+
+នៅផ្នែកខាងលើគឺ ``MusicPlayer`` ដែលបាន autoload និង node *root* ដែលជា viewport នៃហ្គេមរបស់អ្នក។
+
+ហើយនោះជាការបញ្ចប់សម្រាប់មេរៀននេះ។ នៅក្នុងផ្នែកបន្ទាប់ យើងនឹងបន្ថែមចលនា (animation)
+ដើម្បីធ្វើឱ្យហ្គេមមើលទៅស្អាត និងមានអារម្មណ៍លេងកាន់តែប្រសើរ។
+
+ខាងក្រោមនេះគឺជាស្គ្រីប ``main.gd`` ពេញលេញសម្រាប់ជាឯកសារយោង។
+
+.. tabs::
+  .. code-tab:: gdscript GDScript
+
+    extends Node
+
+    @export var mob_scene: PackedScene
+
+    func _ready():
+        $UserInterface/Retry.hide()
+
+
+    func _on_mob_timer_timeout():
+        # Create a new instance of the Mob scene.
+        var mob = mob_scene.instantiate()
+
+        # Choose a random location on the SpawnPath.
+        # We store the reference to the SpawnLocation node.
+        var mob_spawn_location = get_node("SpawnPath/SpawnLocation")
+        # And give it a random offset.
+        mob_spawn_location.progress_ratio = randf()
+
+        var player_position = $Player.position
+        mob.initialize(mob_spawn_location.position, player_position)
+
+        # Spawn the mob by adding it to the Main scene.
+        add_child(mob)
+
+        # We connect the mob to the score label to update the score upon squashing one.
+        mob.squashed.connect($UserInterface/ScoreLabel._on_mob_squashed.bind())
+
+    func _on_player_hit():
+        $MobTimer.stop()
+        $UserInterface/Retry.show()
+
+    func _unhandled_input(event):
+        if event.is_action_pressed("ui_accept") and $UserInterface/Retry.visible:
+            # This restarts the current scene.
+            get_tree().reload_current_scene()
+
+  .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Main : Node
+    {
+        [Export]
+        public PackedScene MobScene { get; set; }
+
+        public override void _Ready()
+        {
+            GetNode<Control>("UserInterface/Retry").Hide();
+        }
+
+        public override void _UnhandledInput(InputEvent @event)
+        {
+            if (@event.IsActionPressed("ui_accept") && GetNode<Control>("UserInterface/Retry").Visible)
+            {
+                // This restarts the current scene.
+                GetTree().ReloadCurrentScene();
+            }
+        }
+
+        private void OnMobTimerTimeout()
+        {
+            // Create a new instance of the Mob scene.
+            Mob mob = MobScene.Instantiate<Mob>();
+
+            // Choose a random location on the SpawnPath.
+            // We store the reference to the SpawnLocation node.
+            var mobSpawnLocation = GetNode<PathFollow3D>("SpawnPath/SpawnLocation");
+            // And give it a random offset.
+            mobSpawnLocation.ProgressRatio = GD.Randf();
+
+            Vector3 playerPosition = GetNode<Player>("Player").position;
+            mob.Initialize(mobSpawnLocation.Position, playerPosition);
+
+            // Spawn the mob by adding it to the Main scene.
+            AddChild(mob);
+
+            // We connect the mob to the score label to update the score upon squashing one.
+            mob.Squashed += GetNode<ScoreLabel>("UserInterface/ScoreLabel").OnMobSquashed;
+        }
+
+        private void OnPlayerHit()
+        {
+            GetNode<Timer>("MobTimer").Stop();
+            GetNode<Control>("UserInterface/Retry").Show();
+        }
+    }
+
+
+.. |image1| image:: img/08.score_and_replay/01_label_node.webp
+.. |image2| image:: img/08.score_and_replay/02_score_placeholder.webp
+.. |image3| image:: img/08.score_and_replay/03_score_font_color.webp
+.. |image4| image:: img/08.score_and_replay/04_score_label_moved.webp
+.. |image5| image:: img/08.score_and_replay/05_creating_theme.webp
+.. |image6| image:: img/08.score_and_replay/06_theme_preview.webp
+.. |image7| image:: img/08.score_and_replay/07_font_size.webp
+.. |image8| image:: img/08.score_and_replay/08_open_main_script.webp
+.. |image9| image:: img/08.score_and_replay/09_score_in_game.png
+.. |image10| image:: img/08.score_and_replay/10_anchor_preset.webp
+.. |image11| image:: img/08.score_and_replay/11_full_rect_option.webp
+.. |image12| image:: img/08.score_and_replay/12_anchors_updated.webp
+.. |image13| image:: img/08.score_and_replay/13_retry_color_picker.webp
+.. |image14| image:: img/08.score_and_replay/14_center_option.webp
+.. |image15| image:: img/08.score_and_replay/15_new_scene.webp
+.. |image16| image:: img/08.score_and_replay/16_music_player_node.webp
+.. |image17| image:: img/08.score_and_replay/17_music_node_properties.webp
+.. |image18| image:: img/08.score_and_replay/18_register_autoload.webp
+.. |image19| image:: img/08.score_and_replay/19_scene_dock_tabs.webp
+.. |image20| image:: img/08.score_and_replay/20_remote_scene_tree.webp

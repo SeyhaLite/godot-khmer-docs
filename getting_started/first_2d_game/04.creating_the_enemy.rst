@@ -1,0 +1,112 @@
+.. _doc_your_first_2d_game_creating_the_enemy:
+
+ការបង្កើតសត្រូវ
+===============
+
+ឥឡូវនេះដល់ពេលបង្កើតសត្រូវដែលអ្នកលេងរបស់យើងត្រូវគេចហើយ។ ឥរិយាបថរបស់ពួកវានឹងមិនស្មុគស្មាញពេកទេ៖ mobs នឹងកើតឡើងដោយចៃដន្យនៅតាមគែមអេក្រង់ ជ្រើសរើសទិសដៅចៃដន្យមួយ ហើយផ្លាស់ទីតាមបន្ទាត់ត្រង់។
+
+យើងនឹងបង្កើត scene ``Mob`` មួយ ដែលបន្ទាប់មកយើងអាច *instantiate* (បង្កើតច្បាប់ចម្លង) ដើម្បីបង្កើត mob ឯករាជ្យចំនួនប៉ុន្មានក៏បាននៅក្នុងហ្គេម។
+
+ការរៀបចំ Node
+-------------
+
+ចុច Scene -> New Scene ពីម៉ឺនុយខាងលើ ហើយបន្ថែម nodes ខាងក្រោម៖
+
+- :ref:`RigidBody2D <class_RigidBody2D>` (ដាក់ឈ្មោះ ``Mob`` )
+
+   - :ref:`AnimatedSprite2D <class_AnimatedSprite2D>`
+   - :ref:`CollisionShape2D <class_CollisionShape2D>`
+   - :ref:`VisibleOnScreenNotifier2D <class_VisibleOnScreenNotifier2D>`
+
+កុំភ្លេចកំណត់ children កុំឱ្យអាចជ្រើសរើសបាន ដូចដែលអ្នកបានធ្វើជាមួយ scene Player ដែរ។ ការធ្វើបែបនេះគឺដោយជ្រើសរើស parent node ( ``RigidBody2D`` ) នៅក្នុង Scene tree dock បន្ទាប់មកប្រើប៊ូតុង :button:`Group` នៅផ្នែកខាងលើនៃកម្មវិធីកែសម្រួល 2D (:kbd:`Ctrl + G` ឬ :kbd:`Cmd + G` នៅលើ macOS)។
+
+ជ្រើសរើស node ``Mob`` ហើយកំណត់លក្ខណៈសម្បត្តិ ``Gravity Scale`` នៅក្នុងផ្នែក :ref:`RigidBody2D <class_RigidBody2D>` នៃ inspector ទៅជា ``0`` ។
+ការធ្វើបែបនេះនឹងការពារ mob ពីការធ្លាក់ចុះក្រោម។
+
+លើសពីនេះ នៅក្នុង inspector របស់ node ``Mob`` ក្រោមផ្នែក :ref:`CollisionObject2D <class_CollisionObject2D>` សូមពង្រីកក្រុម **Collision** ហើយដកធីក ``1`` នៅខាងក្នុងលក្ខណៈសម្បត្តិ ``Mask`` ។
+ការធ្វើបែបនេះនឹងធានាថា mobs មិនប៉ះទង្គិចជាមួយគ្នាទៅវិញទៅមកទេ។
+
+.. image:: img/set_collision_mask.webp
+
+រៀបចំ :ref:`AnimatedSprite2D <class_AnimatedSprite2D>` ដូចដែលអ្នកបានធ្វើសម្រាប់អ្នកលេង។ លើកនេះ យើងមានចលនាចំនួន 3 គឺ៖ ``fly`` , ``swim`` និង ``walk`` ។ មានរូបភាពពីរសម្រាប់ចលនានីមួយៗនៅក្នុងថត art។
+
+លក្ខណៈសម្បត្តិ ``Animation Speed`` ត្រូវតែកំណត់សម្រាប់ចលនានីមួយៗដោយឡែកពីគ្នា។ កែសម្រួលវាទៅជា ``3`` សម្រាប់ចលនាទាំង 3។
+
+.. image:: img/mob_animations.webp
+
+អ្នកអាចប្រើប៊ូតុង "Play Animation" នៅខាងស្តាំប្រអប់បញ្ចូល ``Animation Speed`` ដើម្បីមើលចលនារបស់អ្នកជាមុន។
+
+យើងនឹងជ្រើសរើសចលនាមួយក្នុងចំណោមចលនាទាំងនេះដោយចៃដន្យ ដើម្បីឱ្យ mobs មានភាពចម្រុះគ្នាខ្លះ។
+
+ដូចរូបភាពអ្នកលេងដែរ រូបភាព mob ទាំងនេះត្រូវបង្រួមទំហំចុះ។ កំណត់លក្ខណៈសម្បត្តិ ``Scale`` របស់ ``AnimatedSprite2D`` ទៅជា ``(0.75, 0.75)`` ។
+
+ដូចនៅក្នុង scene ``Player`` ដែរ សូមបន្ថែម ``CapsuleShape2D`` សម្រាប់ការប៉ះទង្គិច។ ដើម្បីតម្រឹមរូបរាងឱ្យត្រូវគ្នានឹងរូបភាព អ្នកនឹងត្រូវកំណត់លក្ខណៈសម្បត្តិ ``Rotation`` ទៅជា ``90`` (ក្រោម "Transform" ក្នុង Inspector)។
+
+រក្សាទុក scene។
+
+ស្គ្រីបរបស់សត្រូវ
+-----------------
+
+ភ្ជាប់ស្គ្រីបមួយទៅ node ``Mob`` ដូចនេះ៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends RigidBody2D
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Mob : RigidBody2D
+    {
+        // Don't forget to rebuild the project.
+    }
+
+ឥឡូវសូមមើលផ្នែកដែលនៅសល់នៃស្គ្រីប។ នៅក្នុង ``_ready()`` យើងចាក់ចលនា និងជ្រើសរើសប្រភេទចលនាមួយក្នុងចំណោមទាំងបីដោយចៃដន្យ៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _ready():
+        var mob_types = Array($AnimatedSprite2D.sprite_frames.get_animation_names())
+        $AnimatedSprite2D.animation = mob_types.pick_random()
+        $AnimatedSprite2D.play()
+
+ .. code-tab:: csharp
+
+    public override void _Ready()
+    {
+        var animatedSprite2D = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
+        string[] mobTypes = animatedSprite2D.SpriteFrames.GetAnimationNames();
+        animatedSprite2D.Play(mobTypes[GD.Randi() % mobTypes.Length]);
+    }
+
+ដំបូង យើងទទួលយកបញ្ជីឈ្មោះចលនាពីលក្ខណៈសម្បត្តិ ``sprite_frames`` របស់ AnimatedSprite2D។ វាត្រឡប់ Array មួយដែលមានឈ្មោះចលនាទាំងបី៖ ``["walk", "swim", "fly"]`` ។
+
+នៅក្នុងកូដ GDScript យើងប្រើវិធីសាស្ត្រ :ref:`Array.pick_random <class_Array_method_pick_random>` ដើម្បីជ្រើសរើសឈ្មោះចលនាមួយក្នុងចំណោមនេះដោយចៃដន្យ។ ចំណែកនៅក្នុងកូដ C# វិញ យើងជ្រើសរើសលេខចៃដន្យរវាង ``0`` និង ``2`` ដើម្បីជ្រើសរើសឈ្មោះមួយក្នុងចំណោមឈ្មោះទាំងនេះពីបញ្ជី (លិបិក្រម array ចាប់ផ្តើមពី ``0`` )។ កន្សោម ``GD.Randi() % n`` ជ្រើសរើសចំនួនគត់ចៃដន្យរវាង ``0`` និង ``n-1`` ។
+
+ជាចុងក្រោយ យើងហៅ ``play()`` ដើម្បីចាប់ផ្តើមចាក់ចលនាដែលបានជ្រើសរើស។
+
+ផ្នែកចុងក្រោយគឺធ្វើឱ្យ mobs លុបខ្លួនឯងនៅពេលពួកវាចាកចេញពីអេក្រង់។
+ភ្ជាប់ signal ``screen_exited()`` របស់ node ``VisibleOnScreenNotifier2D`` ទៅនឹង ``Mob`` ហើយបន្ថែមកូដនេះ៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _on_visible_on_screen_notifier_2d_screen_exited():
+        queue_free()
+
+ .. code-tab:: csharp
+
+    // We also specified this function name in PascalCase in the editor's connection window.
+    private void OnVisibleOnScreenNotifier2DScreenExited()
+    {
+        QueueFree();
+    }
+
+``queue_free()`` គឺជាអនុគមន៍ដែលជាមូលដ្ឋាន 'រំដោះ (frees)' ឬលុប node នៅចុងបញ្ចប់នៃ frame។
+
+ការធ្វើបែបនេះគឺបញ្ចប់ scene ``Mob`` ហើយ។
+
+ពេលអ្នកលេង និងសត្រូវរួចរាល់ហើយ នៅក្នុងផ្នែកបន្ទាប់ យើងនឹងនាំពួកវាមកបញ្ចូលគ្នានៅក្នុង scene ថ្មីមួយ។ យើងនឹងធ្វើឱ្យសត្រូវកើតឡើងដោយចៃដន្យជុំវិញក្តារហ្គេម ហើយផ្លាស់ទីទៅមុខ ដែលប្រែក្លាយគម្រោងរបស់យើងទៅជាហ្គេមដែលអាចលេងបាន។

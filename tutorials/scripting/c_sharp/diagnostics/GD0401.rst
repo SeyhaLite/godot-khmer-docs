@@ -1,0 +1,49 @@
+GD0401: ថ្នាក់ត្រូវតែទាញយកមរតកពី Godot.GodotObject ឬថ្នាក់ដែលទាញយកមរតកពីវា
+==============================================================================
+
+===============================================  =======================================================
+                                                 តម្លៃ
+===============================================  =======================================================
+**លេខសម្គាល់វិធាន**                              GD0401
+**ប្រភេទ**                                       ការប្រើប្រាស់
+**ការកែប្រែជា Breaking ឬ Non-breaking**          Breaking - ប្រសិនបើផ្លាស់ប្តូរខ្សែសង្វាក់មរតក (inheritance chain)
+
+                                                 Non-breaking - ប្រសិនបើដក attribute ``[GlobalClass]`` ចេញ
+**បើកដំណើរការជាលំនាំដើម**                        បាទ/ចាស
+===============================================  =======================================================
+
+មូលហេតុ
+-------
+
+ប្រភេទដែលភ្ជាប់ជាមួយ attribute ``[GlobalClass]`` មិនទាញយកមរតកពី ``GodotObject`` ទេ។
+
+ការពិពណ៌នាអំពីវិធាន
+--------------------
+
+``[GlobalClass]`` មិនមានប្រសិទ្ធភាពសម្រាប់ប្រភេទដែលមិនទាញយកមរតកពី ``GodotObject`` ទេ។ រាល់ :ref:`global class <doc_c_sharp_global_classes>` ត្រូវតែទាញយកមរតកពី ``GodotObject`` ជាចុងក្រោយ ដើម្បីឱ្យវាអាច marshal បាន។
+
+.. code-block:: csharp
+
+    // This type is not registered as a global class because it doesn't derive from GodotObject.
+    [GlobalClass]
+    class SomeType { }
+
+    // This type is a global class because it derives from Godot.Node
+    // which ultimately derives from GodotObject.
+    [GlobalClass]
+    class MyNode : Node { }
+
+    // This type is a global class because it derives from Godot.Resource
+    // which ultimately derives from GodotObject.
+    [GlobalClass]
+    class MyResource : Resource { }
+
+របៀបដោះស្រាយការបំពានវិធាន
+---------------------------
+
+ដើម្បីដោះស្រាយការបំពានវិធាននេះ សូមផ្លាស់ប្តូរប្រភេទឱ្យទាញយកមរតកពី ``GodotObject`` ឬដក attribute ``[GlobalClass]`` ចេញ។
+
+ពេលណាគួរបិទការព្រមាន
+--------------------
+
+កុំបិទការព្រមានពីវិធាននេះ។ ការបន្ថែម ``[GlobalClass]`` ទៅលើប្រភេទដែលមិនទាញយកមរតកពី ``GodotObject`` គឺជាកំហុសដែលងាយកើតឡើង ហើយការព្រមាននេះជួយអ្នកប្រើប្រាស់ឱ្យដឹងថាវាអាចបណ្តាលឱ្យមានកំហុសដោយមិនរំពឹងទុក។
