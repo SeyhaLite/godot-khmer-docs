@@ -6,7 +6,7 @@ They are meant to be parsed with the [Sphinx](https://www.sphinx-doc.org/) docum
 
 ## Khmer documentation website
 
-The documentation is published to [GitHub Pages](https://seyhalite.github.io/godot-khmer-docs/) after changes are pushed to `main`. The site is built from the full documentation source; the [latest incremental update ZIP](https://github.com/SeyhaLite/godot-khmer-docs/releases/latest/download/godot-docs-khmer-update.zip) contains only changed files.
+Enable GitHub Pages in the repository settings and select **GitHub Actions** as the build and deployment source. After that one-time setup, changes pushed to `main` are published to [GitHub Pages](https://seyhalite.github.io/godot-khmer-docs/). The site is built from the full documentation source; the [latest incremental update ZIP](https://github.com/SeyhaLite/godot-khmer-docs/releases/latest/download/godot-docs-khmer-update.zip) contains only changed files.
 
 ## Download for offline use
 
