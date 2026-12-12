@@ -1,0 +1,45 @@
+GD0201: ឈ្មោះរបស់ delegate ត្រូវតែបញ្ចប់ដោយ 'EventHandler'
+============================================================
+
+===============================================  ======================================
+                                                 តម្លៃ
+===============================================  ======================================
+**លេខសម្គាល់វិធាន**                              GD0201
+**ប្រភេទ**                                       ការប្រើប្រាស់
+**ការកែប្រែជា Breaking ឬ Non-breaking**          Breaking
+**បើកដំណើរការជាលំនាំដើម**                        បាទ/ចាស
+===============================================  ======================================
+
+មូលហេតុ
+-------
+
+delegate ដែលភ្ជាប់ជាមួយ attribute ``[Signal]`` មានឈ្មោះដែលមិនបញ្ចប់ដោយ 'EventHandler'។
+
+ការពិពណ៌នាអំពីវិធាន
+--------------------
+
+កម្មវិធីបង្កើតកូដ (source generators) របស់ Godot នឹងបង្កើត C# events ដោយប្រើឈ្មោះរបស់ delegate ដោយដកពាក្យបន្ថែមចុងក្រោយ 'EventHandler' ចេញ។ ការបន្ថែមពាក្យ 'EventHandler' ទៅចុងឈ្មោះនៃ delegates ដែលប្រើក្នុង events គឺជា `អនុសញ្ញាដាក់ឈ្មោះ .NET <https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/names-of-classes-structs-and-interfaces#names-of-common-types>`_។
+
+ការប្រើពាក្យបន្ថែមចុងក្រោយសម្រាប់ delegate អនុញ្ញាតឱ្យ event ដែលបានបង្កើតប្រើឈ្មោះដោយគ្មានពាក្យបន្ថែមចុងក្រោយ ដើម្បីជៀសវាងជម្លោះឈ្មោះ។
+
+.. code-block:: csharp
+
+    // This delegate is invalid since the name doesn't end with 'EventHandler'.
+    [Signal]
+    public void InvalidSignal();
+
+    // This delegate is valid since the name ends with 'EventHandler'.
+    [Signal]
+    public void ValidSignalEventHandler();
+
+សូមមើលឯកសារ :ref:`សញ្ញា C# <doc_c_sharp_signals>` សម្រាប់ព័ត៌មានបន្ថែមអំពីរបៀបប្រកាស និងប្រើប្រាស់ signals។
+
+របៀបដោះស្រាយការបំពានវិធាន
+---------------------------
+
+ដើម្បីដោះស្រាយការបំពានវិធាននេះ សូមបន្ថែម 'EventHandler' ទៅចុងឈ្មោះរបស់ delegate។
+
+ពេលណាគួរបិទការព្រមាន
+--------------------
+
+កុំបិទការព្រមានពីវិធាននេះ។ signal delegates ដែលគ្មានពាក្យបន្ថែមចុងក្រោយនឹងត្រូវបានមិនអើពើដោយ source generator ដូច្នេះ signal នឹងមិនត្រូវបានចុះឈ្មោះឡើយ។

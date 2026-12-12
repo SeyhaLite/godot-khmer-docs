@@ -1,0 +1,52 @@
+GD0106: property ដែលបាន export គឺជាការអនុវត្ត interface ដោយផ្ទាល់ (explicit interface implementation)
+=====================================================================================================
+
+===============================================  ======================================
+                                                 តម្លៃ
+===============================================  ======================================
+**លេខសម្គាល់វិធាន**                              GD0106
+**ប្រភេទ**                                       ការប្រើប្រាស់
+**ការកែប្រែជា Breaking ឬ Non-breaking**          Non-breaking
+**បើកដំណើរការជាលំនាំដើម**                        បាទ/ចាស
+===============================================  ======================================
+
+មូលហេតុ
+-------
+
+ការអនុវត្ត interface property ដោយផ្ទាល់ (explicit interface property implementation) ត្រូវបានភ្ជាប់ជាមួយ attribute ``[Export]``។ properties ដែលអនុវត្ត interface ដោយផ្ទាល់មិនអាច export បានទេ។
+
+ការពិពណ៌នាអំពីវិធាន
+--------------------
+
+Godot មិនអនុញ្ញាតឱ្យ export ការអនុវត្ត interface property ដោយផ្ទាល់ទេ។ នៅពេលសមាជិកនៃ interface ត្រូវបានអនុវត្តដោយផ្ទាល់ (explicitly) សមាជិកនោះត្រូវបានលាក់ ហើយអ្នកប្រើប្រាស់មិនអាចចូលប្រើពួកវាបានទេ លុះត្រាតែប្រភេទនោះត្រូវបានបំប្លែងទៅជា interface នោះជាមុនសិន។ សមាជិកដែលអនុវត្តដោយផ្ទាល់ក៏អាចប្រើឈ្មោះដូចគ្នានឹងសមាជិកផ្សេងទៀតនៅក្នុងប្រភេទផងដែរ ដូច្នេះវាអាចបង្កើតជម្លោះឈ្មោះជាមួយសមាជិកដែលបាន export ផ្សេងទៀត។
+
+.. code-block:: csharp
+
+    public interface MyInterface
+    {
+        public int MyProperty { get; set; }
+    }
+
+    public class MyNode1 : Node, MyInterface
+    {
+        // The property can be exported because it implements the interface implicitly.
+        [Export]
+        public int MyProperty { get; set; }
+    }
+
+    public class MyNode2 : Node, MyInterface
+    {
+        // The property can't be exported because it implements the interface explicitly.
+        [Export]
+        int MyInterface.MyProperty { get; set; }
+    }
+
+របៀបដោះស្រាយការបំពានវិធាន
+---------------------------
+
+ដើម្បីដោះស្រាយការបំពានវិធាននេះ សូមអនុវត្ត interface ដោយប្រយោល (implicitly) ឬដក attribute ``[Export]`` ចេញ។
+
+ពេលណាគួរបិទការព្រមាន
+--------------------
+
+កុំបិទការព្រមានពីវិធាននេះ។ ការអនុវត្ត interface property ដោយផ្ទាល់មិនអាច export បានទេ ដូច្នេះ Godot នឹងមិនអើពើពួកវាឡើយ ដែលបណ្តាលឱ្យមានកំហុសពេលដំណើរការ (runtime errors)។

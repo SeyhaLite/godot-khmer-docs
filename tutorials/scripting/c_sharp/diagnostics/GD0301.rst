@@ -1,0 +1,43 @@
+GD0301: generic type argument ត្រូវតែជាប្រភេទដែលឆបគ្នាជាមួយ Variant
+======================================================================
+
+===============================================  ======================================
+                                                 តម្លៃ
+===============================================  ======================================
+**លេខសម្គាល់វិធាន**                              GD0301
+**ប្រភេទ**                                       ការប្រើប្រាស់
+**ការកែប្រែជា Breaking ឬ Non-breaking**          Breaking
+**បើកដំណើរការជាលំនាំដើម**                        បាទ/ចាស
+===============================================  ======================================
+
+មូលហេតុ
+-------
+
+ប្រភេទដែលមិនត្រូវបានគាំទ្រត្រូវបានកំណត់សម្រាប់ generic type argument នៅពេលដែល
+:ref:`ប្រភេទដែលឆបគ្នាជាមួយ Variant <c_sharp_variant_compatible_types>` ត្រូវបានរំពឹងទុក។
+
+ការពិពណ៌នាអំពីវិធាន
+--------------------
+
+នៅពេល generic type parameter ត្រូវបានភ្ជាប់ជាមួយ attribute ``[MustBeVariant]`` នោះ generic type ត្រូវតែជាប្រភេទដែលឆបគ្នាជាមួយ Variant។ ឧទាហរណ៍ ប្រភេទ generic ``Godot.Collections.Array<T>`` គាំទ្រតែធាតុនៃប្រភេទដែលអាចបំប្លែងទៅជា Variant ប៉ុណ្ណោះ។
+
+.. code-block:: csharp
+
+    class SomeType { }
+
+    // SomeType is not a valid type because it doesn't derive from GodotObject,
+    // so it's not compatible with Variant.
+    var invalidArray = new Godot.Collections.Array<SomeType>();
+
+    // System.Int32 is a valid type because it's compatible with Variant.
+    var validArray = new Godot.Collections.Array<int>();
+
+របៀបដោះស្រាយការបំពានវិធាន
+---------------------------
+
+ដើម្បីដោះស្រាយការបំពានវិធាននេះ សូមផ្លាស់ប្តូរ generic type argument ទៅជាប្រភេទដែលឆបគ្នាជាមួយ Variant ឬប្រើ API ផ្សេងទៀតដែលមិនតម្រូវឱ្យ generic type argument ជាប្រភេទឆបគ្នាជាមួយ Variant។
+
+ពេលណាគួរបិទការព្រមាន
+--------------------
+
+កុំបិទការព្រមានពីវិធាននេះ។ API ដែលមាន generic type arguments ភ្ជាប់ជាមួយ attribute ``[MustBeVariant]`` ជាធម្មតាមានតម្រូវការនេះ ដោយសារតម្លៃនឹងត្រូវបានបញ្ជូនទៅកាន់ engine ហើយប្រសិនបើប្រភេទនោះមិនអាច marshal បានទេ វានឹងបណ្តាលឱ្យមានកំហុសពេលដំណើរការ (runtime errors)។

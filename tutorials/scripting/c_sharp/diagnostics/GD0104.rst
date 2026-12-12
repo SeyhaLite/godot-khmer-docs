@@ -1,0 +1,43 @@
+GD0104: property ដែលបាន export គឺសម្រាប់តែសរសេរ (write-only)
+============================================================
+
+===============================================  ======================================
+                                                 តម្លៃ
+===============================================  ======================================
+**លេខសម្គាល់វិធាន**                              GD0104
+**ប្រភេទ**                                       ការប្រើប្រាស់
+**ការកែប្រែជា Breaking ឬ Non-breaking**          Non-breaking
+**បើកដំណើរការជាលំនាំដើម**                        បាទ/ចាស
+===============================================  ======================================
+
+មូលហេតុ
+-------
+
+property ដែលសម្រាប់តែសរសេរ (write-only) ត្រូវបានភ្ជាប់ជាមួយ attribute ``[Export]``។ property ប្រភេទ write-only មិនអាច export បានទេ។
+
+ការពិពណ៌នាអំពីវិធាន
+--------------------
+
+Godot មិនអនុញ្ញាតឱ្យ export property ប្រភេទ write-only ទេ។
+
+.. code-block:: csharp
+
+    private int _backingField;
+
+    // Write-only properties can't be exported.
+    [Export]
+    public int InvalidProperty { set => _backingField = value; }
+
+    // This property can be exported because it has both a getter and a setter.
+    [Export]
+    public int ValidProperty { get; set; }
+
+របៀបដោះស្រាយការបំពានវិធាន
+---------------------------
+
+ដើម្បីដោះស្រាយការបំពានវិធាននេះ សូមប្រាកដថា property ប្រកាសទាំង getter និង setter ឬដក attribute ``[Export]`` ចេញ។
+
+ពេលណាគួរបិទការព្រមាន
+--------------------
+
+កុំបិទការព្រមានពីវិធាននេះ។ សមាជិក write-only មិនអាច export បានទេ ដូច្នេះ Godot នឹងមិនអើពើពួកវាឡើយ ដែលបណ្តាលឱ្យមានកំហុសពេលដំណើរការ (runtime errors)។

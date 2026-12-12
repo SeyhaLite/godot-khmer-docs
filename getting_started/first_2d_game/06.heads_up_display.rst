@@ -1,0 +1,276 @@
+.. _doc_your_first_2d_game_heads_up_display:
+
+អេក្រង់បង្ហាញព័ត៌មាន (Heads up display)
+=======================================
+
+ផ្នែកចុងក្រោយដែលហ្គេមរបស់យើងត្រូវការគឺ ចំណុចប្រទាក់អ្នកប្រើប្រាស់ (UI) ដើម្បីបង្ហាញអ្វីៗដូចជា ពិន្ទុ សារ "game over" និងប៊ូតុងចាប់ផ្តើមឡើងវិញ។
+
+បង្កើត scene ថ្មីមួយ ចុចប៊ូតុង "Other Node" ហើយបន្ថែម node :ref:`CanvasLayer <class_CanvasLayer>` ឈ្មោះ ``HUD`` ។ "HUD" មកពីពាក្យថា "heads-up display" ដែលជាការបង្ហាញព័ត៌មានដែលលេចឡើងនៅស្រទាប់ខាងលើនៃទិដ្ឋភាពហ្គេម។
+
+Node :ref:`CanvasLayer <class_CanvasLayer>` អនុញ្ញាតឱ្យយើងគូរធាតុ UI របស់យើងនៅលើស្រទាប់ខាងលើនៃផ្នែកដែលនៅសល់នៃហ្គេម ដើម្បីកុំឱ្យព័ត៌មានដែលវាបង្ហាញត្រូវបានបិទបាំងដោយធាតុហ្គេមណាមួយដូចជាអ្នកលេង ឬ mobs ឡើយ។
+
+HUD ត្រូវការបង្ហាញព័ត៌មានខាងក្រោម៖
+
+- ពិន្ទុ ដែលផ្លាស់ប្តូរដោយ ``ScoreTimer`` ។
+- សារមួយ ដូចជា "Game Over" ឬ "Get Ready!"
+- ប៊ូតុង "Start" ដើម្បីចាប់ផ្តើមហ្គេម។
+
+node មូលដ្ឋានសម្រាប់ធាតុ UI គឺ :ref:`Control <class_Control>` ។ ដើម្បីបង្កើត UI របស់យើង យើងនឹងប្រើប្រាស់ nodes :ref:`Control <class_Control>` ពីរប្រភេទគឺ៖ :ref:`Label <class_Label>` និង :ref:`Button <class_Button>` ។
+
+បង្កើត nodes ខាងក្រោមជា children របស់ node ``HUD`` ៖
+
+- :ref:`Label <class_Label>` ឈ្មោះ ``ScoreLabel`` ។
+- :ref:`Label <class_Label>` ឈ្មោះ ``Message`` ។
+- :ref:`Button <class_Button>` ឈ្មោះ ``StartButton`` ។
+- :ref:`Timer <class_Timer>` ឈ្មោះ ``MessageTimer`` ។
+
+ចុចលើ ``ScoreLabel`` ហើយវាយលេខមួយចូលក្នុងប្រអប់ ``Text`` នៅក្នុង Inspector។ ពុម្ពអក្សរលំនាំដើមសម្រាប់ nodes ``Control`` មានទំហំតូច ហើយមិនពង្រីកបង្រួមបានល្អទេ។ មានឯកសារពុម្ពអក្សរមួយដែលបានរួមបញ្ចូលនៅក្នុងធនធានហ្គេមដែលមានឈ្មោះថា "Xolonium-Regular.ttf"។ ដើម្បីប្រើពុម្ពអក្សរនេះ សូមធ្វើដូចខាងក្រោម៖
+
+ក្រោម "Theme Overrides > Fonts" សូមជ្រើសរើស "Load" ហើយជ្រើសរើសឯកសារ "Xolonium-Regular.ttf"។
+
+.. image:: img/custom_font_load_font.webp
+
+ទំហំពុម្ពអក្សរនៅតែតូចពេក សូមបង្កើនវាទៅ ``64`` ក្រោម "Theme Overrides > Font Sizes"។
+បន្ទាប់ពីអ្នកបានធ្វើការផ្លាស់ប្តូរនេះជាមួយ ``ScoreLabel`` រួច សូមធ្វើការផ្លាស់ប្តូរដូចគ្នានេះសម្រាប់ nodes ``Message`` និង ``StartButton`` ។
+
+.. image:: img/custom_font_size.webp
+
+.. note:: **Anchors:** nodes ``Control`` មានទីតាំង និងទំហំ ប៉ុន្តែពួកវាក៏មាន anchors ផងដែរ។ Anchors កំណត់ចំណុចដើម (origin) — ដែលជាចំណុចយោងសម្រាប់គែមទាំងឡាយនៃ node។
+
+រៀបចំ nodes ដូចដែលបានបង្ហាញខាងក្រោម។
+អ្នកអាចអូស nodes ដើម្បីដាក់ពួកវាដោយដៃ ឬដើម្បីកំណត់ទីតាំងឱ្យបានច្បាស់លាស់ជាងមុន សូមប្រើ "Anchor Presets"។
+
+.. image:: img/ui_anchor.webp
+
+ScoreLabel
+----------
+
+1. បន្ថែមអត្ថបទ ``0`` ។
+2. កំណត់ "Horizontal Alignment" និង "Vertical Alignment" ទៅជា ``Center`` ។
+3. ជ្រើសរើស "Anchor Preset" ``Center Top`` ។
+
+Message
+-------
+
+1. បន្ថែមអត្ថបទ ``Dodge the Creeps!`` ។
+2. កំណត់ "Horizontal Alignment" និង "Vertical Alignment" ទៅជា ``Center`` ។
+3. កំណត់ "Autowrap Mode" ទៅជា ``Word`` បើមិនដូច្នេះទេ label នឹងស្ថិតនៅលើបន្ទាត់តែមួយ។
+4. ក្រោម "Control - Layout/Transform" កំណត់ "Size X" ទៅជា ``480`` ដើម្បីប្រើទទឹងទាំងមូលនៃអេក្រង់។
+5. ជ្រើសរើស "Anchor Preset" ``Center`` ។
+
+StartButton
+-----------
+
+1. បន្ថែមអត្ថបទ ``Start`` ។
+2. ក្រោម "Control - Layout/Transform" កំណត់ "Size X" ទៅជា ``200`` និង "Size Y" ទៅជា ``100`` ដើម្បីបន្ថែមគម្លាតខាងក្នុង (padding) បន្តិចរវាងស៊ុម និងអត្ថបទ។
+3. ជ្រើសរើស "Anchor Preset" ``Center Bottom`` ។
+4. ក្រោម "Control - Layout/Transform" កំណត់ "Position Y" ទៅជា ``580`` ។
+
+នៅលើ ``MessageTimer`` សូមកំណត់ ``Wait Time`` ទៅជា ``2`` ហើយកំណត់លក្ខណៈសម្បត្តិ ``One Shot`` ទៅជា "On"។
+
+ឥឡូវនេះបន្ថែមស្គ្រីបនេះទៅ ``HUD`` ៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends CanvasLayer
+
+    # Notifies `Main` node that the button has been pressed
+    signal start_game
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class HUD : CanvasLayer
+    {
+        // Don't forget to rebuild the project so the editor knows about the new signal.
+
+        [Signal]
+        public delegate void StartGameEventHandler();
+    }
+
+ឥឡូវនេះយើងចង់បង្ហាញសារជាបណ្តោះអាសន្ន ដូចជា "Get Ready" ដូច្នេះយើងបន្ថែមកូដខាងក្រោម
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func show_message(text):
+        $Message.text = text
+        $Message.show()
+        $MessageTimer.start()
+
+ .. code-tab:: csharp
+
+    public void ShowMessage(string text)
+    {
+        var message = GetNode<Label>("Message");
+        message.Text = text;
+        message.Show();
+
+        GetNode<Timer>("MessageTimer").Start();
+    }
+
+យើងក៏ត្រូវដំណើរការអ្វីដែលកើតឡើងនៅពេលអ្នកលេងចាញ់ផងដែរ។ កូដខាងក្រោមនឹងបង្ហាញ "Game Over" រយៈពេល 2 វិនាទី បន្ទាប់មកត្រឡប់ទៅអេក្រង់ចំណងជើងវិញ ហើយបន្ទាប់ពីផ្អាកមួយភ្លែត នឹងបង្ហាញប៊ូតុង "Start"។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func show_game_over():
+        show_message("Game Over")
+        # Wait until the MessageTimer has counted down.
+        await $MessageTimer.timeout
+
+        $Message.text = "Dodge the Creeps!"
+        $Message.show()
+        # Make a one-shot timer and wait for it to finish.
+        await get_tree().create_timer(1.0).timeout
+        $StartButton.show()
+
+ .. code-tab:: csharp
+
+    async public void ShowGameOver()
+    {
+        ShowMessage("Game Over");
+
+        var messageTimer = GetNode<Timer>("MessageTimer");
+        await ToSignal(messageTimer, Timer.SignalName.Timeout);
+
+        var message = GetNode<Label>("Message");
+        message.Text = "Dodge the Creeps!";
+        message.Show();
+
+        await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
+        GetNode<Button>("StartButton").Show();
+    }
+
+.. note:: នៅពេលអ្នកត្រូវការផ្អាករយៈពេលខ្លី ជម្រើសមួយទៀតជំនួសឱ្យការប្រើ node Timer គឺការប្រើអនុគមន៍ ``create_timer()`` របស់ SceneTree។ វាអាចមានប្រយោជន៍ខ្លាំងណាស់ដើម្បីបន្ថែមការពន្យារពេលដូចជានៅក្នុងកូដខាងលើ ដែលយើងចង់រង់ចាំមួយភ្លែតមុនពេលបង្ហាញប៊ូតុង "Start"។
+
+បន្ថែមកូដខាងក្រោមទៅ ``HUD`` ដើម្បីធ្វើបច្ចុប្បន្នភាពពិន្ទុ
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func update_score(score):
+        $ScoreLabel.text = str(score)
+
+ .. code-tab:: csharp
+
+    public void UpdateScore(int score)
+    {
+        GetNode<Label>("ScoreLabel").Text = score.ToString();
+    }
+
+ភ្ជាប់ signal ``pressed()`` របស់ ``StartButton`` និង signal ``timeout()`` របស់ ``MessageTimer`` ទៅនឹង node ``HUD`` ហើយបន្ថែមកូដខាងក្រោមទៅក្នុងអនុគមន៍ថ្មីៗ៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _on_start_button_pressed():
+        $StartButton.hide()
+        start_game.emit()
+
+    func _on_message_timer_timeout():
+        $Message.hide()
+
+ .. code-tab:: csharp
+
+    // We also specified this function name in PascalCase in the editor's connection window.
+    private void OnStartButtonPressed()
+    {
+        GetNode<Button>("StartButton").Hide();
+        EmitSignal(SignalName.StartGame);
+    }
+
+    // We also specified this function name in PascalCase in the editor's connection window.
+    private void OnMessageTimerTimeout()
+    {
+        GetNode<Label>("Message").Hide();
+    }
+
+ការភ្ជាប់ HUD ទៅ Main
+---------------------
+
+ឥឡូវនេះ ដោយសារយើងបានបង្កើត scene ``HUD`` រួចរាល់ហើយ សូមត្រឡប់ទៅ ``Main`` វិញ។ Instantiate scene ``HUD`` នៅក្នុង ``Main`` ដូចដែលអ្នកបានធ្វើជាមួយ scene ``Player`` ដែរ។ scene tree គួរតែមើលទៅដូចនេះ ដូច្នេះសូមប្រាកដថាអ្នកមិនបានខកខានអ្វីឡើយ៖
+
+.. image:: img/completed_main_scene.webp
+
+ឥឡូវនេះយើងត្រូវភ្ជាប់មុខងារ ``HUD`` ទៅនឹងស្គ្រីប ``Main`` របស់យើង។ ការធ្វើបែបនេះតម្រូវឱ្យមានការបន្ថែមមួយចំនួនទៅក្នុង scene ``Main`` ៖
+
+នៅក្នុងផ្ទាំង Signals សូមភ្ជាប់ signal ``start_game`` របស់ HUD ទៅនឹងអនុគមន៍ ``new_game()`` នៃ node Main ដោយចុចប៊ូតុង "Pick" នៅក្នុងបង្អួច "Connect a Signal" ហើយជ្រើសរើសវិធីសាស្ត្រ ``new_game()`` ឬវាយពាក្យ "new_game" នៅខាងក្រោម "Receiver Method" ក្នុងបង្អួច។ ផ្ទៀងផ្ទាត់ថារូបតំណាងភ្ជាប់ពណ៌បៃតងឥឡូវនេះលេចឡើងនៅជាប់ ``func new_game()`` នៅក្នុងស្គ្រីប។
+
+នៅក្នុង ``new_game()`` សូមធ្វើបច្ចុប្បន្នភាពការបង្ហាញពិន្ទុ និងបង្ហាញសារ "Get Ready"៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+        $HUD.update_score(score)
+        $HUD.show_message("Get Ready")
+
+ .. code-tab:: csharp
+
+        var hud = GetNode<HUD>("HUD");
+        hud.UpdateScore(_score);
+        hud.ShowMessage("Get Ready!");
+
+នៅក្នុង ``game_over()`` យើងត្រូវហៅអនុគមន៍ ``HUD`` ដែលត្រូវគ្នា៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+        $HUD.show_game_over()
+
+ .. code-tab:: csharp
+
+        GetNode<HUD>("HUD").ShowGameOver();
+
+ជាចុងក្រោយ បន្ថែមកូដនេះទៅក្នុង ``_on_score_timer_timeout()`` ដើម្បីរក្សាការបង្ហាញឱ្យស៊ីសង្វាក់គ្នាជាមួយនឹងពិន្ទុដែលកំពុងផ្លាស់ប្តូរ៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+        $HUD.update_score(score)
+
+ .. code-tab:: csharp
+
+        GetNode<HUD>("HUD").UpdateScore(_score);
+
+.. warning::
+
+    សូមចងចាំថាត្រូវលុបការហៅ ``new_game()`` ចេញពី ``_ready()`` ប្រសិនបើអ្នកមិនទាន់បានលុបនៅឡើយទេ បើមិនដូច្នេះទេ ហ្គេមរបស់អ្នកនឹងចាប់ផ្តើមដោយស្វ័យប្រវត្តិ។
+
+ឥឡូវនេះអ្នកត្រៀមខ្លួនរួចជាស្រេចដើម្បីលេងហើយ! ចុចប៊ូតុង "Play the Project"។
+
+ការលុប creeps ចាស់ៗ
+-------------------
+
+ប្រសិនបើអ្នកលេងរហូតដល់ "Game Over" ហើយបន្ទាប់មកចាប់ផ្តើមហ្គេមថ្មីភ្លាមៗ creeps ពីហ្គេមមុនអាចនៅតែស្ថិតនៅលើអេក្រង់នៅឡើយ។ វានឹងប្រសើរជាងប្រសិនបើពួកវាទាំងអស់បាត់ខ្លួននៅពេលចាប់ផ្តើមហ្គេមថ្មី។ យើងគ្រាន់តែត្រូវការវិធីមួយដើម្បីប្រាប់ mobs *ទាំងអស់* ឱ្យលុបខ្លួនឯងចោល។ យើងអាចធ្វើដូចនេះបានជាមួយមុខងារ "group"។
+
+នៅក្នុង scene ``Mob`` សូមជ្រើសរើស root node ហើយចុចផ្ទាំង :ui:`Groups` នៅជាប់ផ្ទាំង :ui:`Signals` និងប៊ូតុង "+" ដើម្បីបើកប្រអប់សន្ទនា "Create New Group"។
+
+.. image:: img/group_tab.webp
+
+ដាក់ឈ្មោះក្រុមថា ``mobs`` ហើយចុច "ok" ដើម្បីបន្ថែម scene group ថ្មីមួយ។
+
+.. image:: img/add_group_dialog.webp
+
+ឥឡូវនេះ mobs ទាំងអស់នឹងស្ថិតនៅក្នុងក្រុម "mobs" ហើយ។
+
+.. image:: img/scene_group_mobs.webp
+
+បន្ទាប់មក យើងអាចបន្ថែមបន្ទាត់ខាងក្រោមទៅក្នុងអនុគមន៍ ``new_game()`` នៅក្នុង ``Main`` ៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+        get_tree().call_group("mobs", "queue_free")
+
+ .. code-tab:: csharp
+
+        // Note that for calling Godot-provided methods with strings,
+        // we have to use the original Godot snake_case name.
+        GetTree().CallGroup("mobs", Node.MethodName.QueueFree);
+
+អនុគមន៍ ``call_group()`` ហៅអនុគមន៍ដែលបានដាក់ឈ្មោះនៅលើរាល់ node ក្នុងក្រុមមួយ — ក្នុងករណីនេះ យើងកំពុងប្រាប់ mob នីមួយៗឱ្យលុបខ្លួនឯងចោល។
+
+ហ្គេមស្ទើរតែរួចរាល់ហើយនៅត្រង់ចំណុចនេះ។ នៅក្នុងផ្នែកបន្ទាប់ និងជាផ្នែកចុងក្រោយ យើងនឹងកែលម្អវាបន្ថែមបន្តិចទៀត ដោយបន្ថែមផ្ទៃខាងក្រោយ ភ្លេងចាក់ឡើងវិញជាប់រហូត និងផ្លូវកាត់ក្តារចុចមួយចំនួន។

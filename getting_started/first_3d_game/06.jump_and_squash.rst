@@ -1,0 +1,350 @@
+.. _doc_first_3d_game_jumping_and_squashing_monsters:
+
+ការលោត និងការជាន់កម្ទេចសត្វចម្លែក
+===================================
+
+នៅក្នុងផ្នែកនេះ យើងនឹងបន្ថែមសមត្ថភាពក្នុងការលោត និងជាន់កម្ទេចសត្វចម្លែក។
+នៅក្នុងមេរៀនបន្ទាប់ យើងនឹងធ្វើឱ្យអ្នកលេងស្លាប់នៅពេលសត្វចម្លែកបុកពួកគេនៅលើដី។
+
+ជាដំបូង យើងត្រូវផ្លាស់ប្តូរការកំណត់មួយចំនួនដែលទាក់ទងនឹងអន្តរកម្មរូបវិទ្យា (physics interactions)។
+សូមស្វែងយល់អំពី :ref:`ស្រទាប់រូបវិទ្យា (physics layers) <doc_physics_introduction_collision_layers_and_masks>`។
+
+ការគ្រប់គ្រងអន្តរកម្មរូបវិទ្យា
+-------------------------------
+
+តួអង្គរូបវិទ្យា (physics bodies) មានលក្ខណៈសម្បត្តិបំពេញបន្ថែមគ្នាចំនួនពីរគឺ៖ layers (ស្រទាប់) និង masks (របាំង)។
+Layers កំណត់ថាតើវត្ថុមួយស្ថិតនៅលើស្រទាប់រូបវិទ្យាណាខ្លះ។
+
+Masks គ្រប់គ្រងស្រទាប់ដែលតួអង្គមួយនឹងចាប់សញ្ញា និងរកឃើញ។ វាប៉ះពាល់ដល់ការរកឃើញការប៉ះទង្គិច (collision detection)។
+នៅពេលអ្នកចង់ឱ្យតួអង្គពីរមានអន្តរកម្មជាមួយគ្នា អ្នកត្រូវមានតួអង្គយ៉ាងហោចណាស់មួយដែលមាន mask ត្រូវគ្នានឹង layer របស់តួអង្គមួយទៀត។
+
+ប្រសិនបើវាស្តាប់ទៅស្មុគស្មាញ កុំបារម្ភ យើងនឹងឃើញឧទាហរណ៍ចំនួនបីក្នុងពេលបន្តិចទៀតនេះ។
+
+ចំណុចសំខាន់គឺអ្នកអាចប្រើ layers និង masks ដើម្បីច្រោះអន្តរកម្មរូបវិទ្យា
+គ្រប់គ្រងដំណើរការ (performance) និងកាត់បន្ថយលក្ខខណ្ឌបន្ថែមនៅក្នុងកូដរបស់អ្នក។
+
+តាមលំនាំដើម តួអង្គរូបវិទ្យា និង areas ទាំងអស់ត្រូវបានកំណត់ទាំង layer និង mask ទៅលេខ ``1``។
+នេះមានន័យថាពួកវាទាំងអស់ប៉ះទង្គិចជាមួយគ្នាទៅវិញទៅមក។
+
+ស្រទាប់រូបវិទ្យាត្រូវបានតំណាងដោយលេខ ប៉ុន្តែយើងអាចដាក់ឈ្មោះឱ្យពួកវាដើម្បីងាយស្រួលចំណាំ។
+
+ការកំណត់ឈ្មោះស្រទាប់
+~~~~~~~~~~~~~~~~~~~~~
+
+តោះដាក់ឈ្មោះឱ្យស្រទាប់រូបវិទ្យារបស់យើង។ សូមចូលទៅកាន់ *Project -> Project Settings*។
+
+|image0|
+
+នៅក្នុងម៉ឺនុយខាងឆ្វេង រំកិលចុះក្រោមទៅកាន់ *Layer Names -> 3D Physics*។
+អ្នកនឹងឃើញបញ្ជីនៃស្រទាប់ដែលមានប្រអប់បញ្ចូលនៅជាប់នឹងពួកវានៅខាងស្តាំ។ អ្នកអាចកំណត់ឈ្មោះរបស់ពួកវានៅទីនោះ។
+ដាក់ឈ្មោះស្រទាប់ទាំងបីដំបូងថា *player*, *enemies*, និង *world* រៀងគ្នា។
+
+|image1|
+
+ឥឡូវនេះ យើងអាចកំណត់ពួកវាទៅឱ្យ nodes រូបវិទ្យារបស់យើងបានហើយ។
+
+ការកំណត់ layers និង masks
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+នៅក្នុងឈុតឆាក *Main* សូមជ្រើសរើស node ``Ground``។ នៅក្នុង *Inspector* សូមពង្រីកផ្នែក *Collision*។
+នៅទីនោះ អ្នកអាចឃើញ layers និង masks របស់ node ជាក្រឡាប៊ូតុង។
+
+|image2|
+
+ដី (ground) គឺជាផ្នែកមួយនៃពិភពហ្គេម ដូច្នេះយើងចង់ឱ្យវាជាផ្នែកនៃស្រទាប់ទីបី។
+ចុចលើប៊ូតុងដែលភ្លឺដើម្បី **បិទ** *Layer* ទីមួយ ហើយចុច **បើក** ស្រទាប់ទីបី។
+បន្ទាប់មក **បិទ** *Mask* ដោយចុចលើវា។
+
+|image3|
+
+ដូចដែលបានរៀបរាប់ពីមុន លក្ខណៈសម្បត្តិ *Mask* អនុញ្ញាតឱ្យ node ចាប់យកអន្តរកម្មជាមួយវត្ថុរូបវិទ្យាផ្សេងទៀត
+ប៉ុន្តែយើងមិនត្រូវការឱ្យវាមានការប៉ះទង្គិចនោះទេ។ ``Ground`` មិនចាំបាច់ចាប់សញ្ញាអ្វីទាំងអស់; វាគ្រាន់តែនៅទីនោះដើម្បីការពារកុំឱ្យតួអង្គធ្លាក់ចុះក្រោមប៉ុណ្ណោះ។
+
+សូមចំណាំថាអ្នកអាចចុចប៊ូតុង "..." នៅខាងស្តាំនៃលក្ខណៈសម្បត្តិដើម្បីមើលបញ្ជីប្រអប់ធីកដែលមានឈ្មោះ។
+
+|image4|
+
+បន្ទាប់គឺ ``Player`` និង ``Mob``។ បើក ``player.tscn`` ដោយចុចពីរដងលើឯកសារក្នុង *FileSystem* dock។
+
+ជ្រើសរើស node *Player* ហើយកំណត់ *Collision -> Mask* របស់វាទៅទាំង "enemies" និង "world"។
+អ្នកអាចទុកលក្ខណៈសម្បត្តិ *Layer* លំនាំដើមដដែល ពីព្រោះស្រទាប់ទីមួយគឺជាស្រទាប់ "player"។
+
+|image5|
+
+បន្ទាប់មក បើកឈុតឆាក *Mob* ដោយចុចពីរដងលើ ``mob.tscn`` ហើយជ្រើសរើស node ``Mob``។
+
+កំណត់ *Collision -> Layer* របស់វាទៅ "enemies" ហើយដក *Collision -> Mask* ចេញដោយទុកឱ្យ mask ទទេ។
+
+|image6|
+
+ការកំណត់ទាំងនេះមានន័យថាសត្វចម្លែកនឹងដើរឆ្លងកាត់គ្នាទៅវិញទៅមកបាន។
+ប្រសិនបើអ្នកចង់ឱ្យសត្វចម្លែកប៉ះទង្គិច និងរអិលទល់នឹងគ្នា សូម **បើក** mask "enemies"។
+
+.. note::
+
+    សត្វចម្លែក (mobs) មិនចាំបាច់មាន mask សម្រាប់ស្រទាប់ "world" ទេ ពីព្រោះពួកវាផ្លាស់ទីតែនៅលើប្លង់ XZ ប៉ុណ្ណោះ។
+    យើងមិនបានដាក់ទំនាញផែនដី (gravity) លើពួកវាដោយចេតនា។
+
+ការលោត
+-------
+
+មេកានិចលោតខ្លួនឯងត្រូវការកូដតែពីរជួរប៉ុណ្ណោះ។ បើកស្គ្រីប *Player*។
+យើងត្រូវការតម្លៃមួយដើម្បីគ្រប់គ្រងកម្លាំងលោត និងធ្វើបច្ចុប្បន្នភាព ``_physics_process()`` ដើម្បីសរសេរកូដលោត។
+
+បន្ទាប់ពីជួរដែលកំណត់ ``fall_acceleration`` នៅផ្នែកខាងលើនៃស្គ្រីប សូមបន្ថែម ``jump_impulse``។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   #...
+   # Vertical impulse applied to the character upon jumping in meters per second.
+   @export var jump_impulse = 20
+
+ .. code-tab:: csharp
+
+    // Don't forget to rebuild the project so the editor knows about the new export variable.
+
+    // ...
+    // Vertical impulse applied to the character upon jumping in meters per second.
+    [Export]
+    public int JumpImpulse { get; set; } = 20;
+
+នៅខាងក្នុង ``_physics_process()`` សូមបន្ថែមកូដខាងក្រោមនៅមុនប្លុកកូដ ``move_and_slide()``។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   func _physics_process(delta):
+       #...
+
+       # Jumping.
+       if is_on_floor() and Input.is_action_just_pressed("jump"):
+           target_velocity.y = jump_impulse
+
+       #...
+
+ .. code-tab:: csharp
+
+    public override void _PhysicsProcess(double delta)
+    {
+        // ...
+
+        // Jumping.
+        if (IsOnFloor() && Input.IsActionJustPressed("jump"))
+        {
+            _targetVelocity.Y = JumpImpulse;
+        }
+
+        // ...
+    }
+
+នោះហើយជាអ្វីទាំងអស់ដែលអ្នកត្រូវការដើម្បីលោត!
+
+វិធីសាស្ត្រ ``is_on_floor()`` គឺជាឧបករណ៍មកពី class ``CharacterBody3D``។
+វាត្រឡប់តម្លៃ ``true`` ប្រសិនបើតួអង្គបានប៉ះទង្គិចជាមួយដីនៅក្នុង frame នេះ។
+នោះហើយជាមូលហេតុដែលយើងដាក់ទំនាញផែនដីទៅឱ្យ *Player*៖ ដើម្បីឱ្យយើងប៉ះទង្គិចជាមួយដីជំនួសឱ្យការអណ្តែតពីលើវាដូចសត្វចម្លែក។
+
+ប្រសិនបើតួអង្គនៅលើដី ហើយអ្នកលេងចុច "jump" យើងផ្តល់ល្បឿនបញ្ឈរឱ្យពួកគេភ្លាមៗ។
+នៅក្នុងហ្គេម អ្នកពិតជាចង់ឱ្យការបញ្ជាឆ្លើយតបបានរហ័ស ហើយការផ្តល់ល្បឿនភ្លាមៗបែបនេះ ទោះបីជាមិនប្រាកដនិយមក៏ដោយ ក៏វាផ្តល់អារម្មណ៍ល្អពេលលេង។
+
+សូមចំណាំថាអ័ក្ស Y មានតម្លៃវិជ្ជមានឡើងលើ។ វាខុសពី 2D ដែលអ័ក្ស Y មានតម្លៃវិជ្ជមានចុះក្រោម។
+
+ការជាន់កម្ទេចសត្វចម្លែក
+-----------------------
+
+តោះបន្ថែមមេកានិចជាន់កម្ទេច (squash) ជាបន្ត។ យើងនឹងធ្វើឱ្យតួអង្គលោតផ្លោងពីលើសត្វចម្លែក ហើយសម្លាប់ពួកវាក្នុងពេលតែមួយ។
+
+យើងត្រូវរកឱ្យឃើញការប៉ះទង្គិចជាមួយសត្វចម្លែក និងបែងចែកវាឱ្យដាច់ពីការប៉ះទង្គិចជាមួយដី។
+ដើម្បីធ្វើដូច្នេះ យើងអាចប្រើមុខងារដាក់ស្លាក :ref:`ក្រុម (group) <doc_groups>` របស់ Godot។
+
+បើកឈុតឆាក ``mob.tscn`` ម្តងទៀត ហើយជ្រើសរើស node *Mob*។ ចូលទៅកាន់ *Groups* dock នៅខាងស្តាំដើម្បីមើលបញ្ជីក្រុម ដែលអនុញ្ញាតឱ្យអ្នកកំណត់ស្លាកទៅឱ្យ nodes។
+ចុចលើប៊ូតុង *+* ដើម្បីបើកប្រអប់ *Create new Group*។
+
+|image7|
+
+បញ្ចូលពាក្យ "mob" នៅក្នុងប្រអប់ *Name* ហើយចុចប៊ូតុង *Ok*។
+
+|image8|
+
+ក្រុម "mob" ឥឡូវនេះត្រូវបានបង្ហាញនៅក្រោមផ្នែក *Scene Groups*។
+
+|image9|
+
+រូបតំណាងមួយលេចឡើងនៅក្នុង *Scene* dock ដើម្បីបង្ហាញថា node នេះគឺជាផ្នែកមួយនៃក្រុមយ៉ាងហោចណាស់មួយ។
+
+|image10|
+
+ឥឡូវនេះ យើងអាចប្រើក្រុមនេះពីក្នុងកូដដើម្បីបែងចែកការប៉ះទង្គិចជាមួយសត្វចម្លែកពីការប៉ះទង្គិចជាមួយដី។
+
+ការសរសេរកូដមេកានិចជាន់កម្ទេច
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ត្រឡប់ទៅស្គ្រីប *Player* វិញដើម្បីសរសេរកូដជាន់កម្ទេច និងលោតផ្លោង។
+
+នៅផ្នែកខាងលើនៃស្គ្រីប យើងត្រូវការលក្ខណៈសម្បត្តិមួយទៀតគឺ ``bounce_impulse``។
+នៅពេលជាន់កម្ទេចសត្រូវ យើងមិនចាំបាច់ចង់ឱ្យតួអង្គលោតឡើងខ្ពស់ដូចពេលលោតធម្មតានោះទេ។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   # Vertical impulse applied to the character upon bouncing over a mob in
+   # meters per second.
+   @export var bounce_impulse = 16
+
+ .. code-tab:: csharp
+
+    // Don't forget to rebuild the project so the editor knows about the new export variable.
+
+    // Vertical impulse applied to the character upon bouncing over a mob in meters per second.
+    [Export]
+    public int BounceImpulse { get; set; } = 16;
+
+បន្ទាប់មក នៅក្រោយប្លុកកូដ **Jumping** ដែលយើងបានបន្ថែមខាងលើក្នុង ``_physics_process()`` សូមបន្ថែម loop ខាងក្រោម។
+ជាមួយ ``move_and_slide()`` Godot ធ្វើឱ្យតួអង្គផ្លាស់ទីជួនកាលច្រើនដងជាប់ៗគ្នាដើម្បីឱ្យចលនារបស់តួអង្គរលូន។
+ដូច្នេះយើងត្រូវ loop លើរាល់ការប៉ះទង្គិចទាំងអស់ដែលអាចកើតឡើង។
+
+នៅក្នុងរាល់ជុំនៃ loop យើងពិនិត្យមើលថាតើយើងបានធ្លាក់ពីលើ mob ឬអត់។ ប្រសិនបើដូច្នោះមែន យើងសម្លាប់វាហើយលោតផ្លោងឡើងវិញ។
+
+ជាមួយកូដនេះ ប្រសិនបើគ្មានការប៉ះទង្គិចកើតឡើងនៅក្នុង frame ណាមួយទេ loop នឹងមិនដំណើរការឡើយ។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    func _physics_process(delta):
+        #...
+
+        # Iterate through all collisions that occurred this frame
+        for index in range(get_slide_collision_count()):
+            # We get one of the collisions with the player
+            var collision = get_slide_collision(index)
+
+            # If there are duplicate collisions with a mob in a single frame
+            # the mob will be deleted after the first collision, and a second call to
+            # get_collider will return null, leading to a null pointer when calling
+            # collision.get_collider().is_in_group("mob").
+            # This block of code prevents processing duplicate collisions.
+            if collision.get_collider() == null:
+                continue
+
+            # If the collider is with a mob
+            if collision.get_collider().is_in_group("mob"):
+                var mob = collision.get_collider()
+                # we check that we are hitting it from above.
+                if Vector3.UP.dot(collision.get_normal()) > 0.1:
+                    # If so, we squash it and bounce.
+                    mob.squash()
+                    target_velocity.y = bounce_impulse
+                    # Prevent further duplicate calls.
+                    break
+
+ .. code-tab:: csharp
+
+    public override void _PhysicsProcess(double delta)
+    {
+        // ...
+
+        // Iterate through all collisions that occurred this frame.
+        for (int index = 0; index < GetSlideCollisionCount(); index++)
+        {
+            // We get one of the collisions with the player.
+            KinematicCollision3D collision = GetSlideCollision(index);
+
+            // If the collision is with a mob.
+            // With C# we leverage typing and pattern-matching
+            // instead of checking for the group we created.
+            if (collision.GetCollider() is Mob mob)
+            {
+                // We check that we are hitting it from above.
+                if (Vector3.Up.Dot(collision.GetNormal()) > 0.1f)
+                {
+                    // If so, we squash it and bounce.
+                    mob.Squash();
+                    _targetVelocity.Y = BounceImpulse;
+                    // Prevent further duplicate calls.
+                    break;
+                }
+            }
+        }
+    }
+
+នោះគឺជាមុខងារថ្មីៗជាច្រើន។ ខាងក្រោមនេះគឺជាព័ត៌មានបន្ថែមអំពីពួកវា។
+
+មុខងារ ``get_slide_collision_count()`` និង ``get_slide_collision()`` ទាំងពីរមកពី class
+:ref:`CharacterBody3D <class_CharacterBody3D>` ហើយទាក់ទងនឹង ``move_and_slide()``។
+
+``get_slide_collision()`` ត្រឡប់វត្ថុ :ref:`KinematicCollision3D <class_KinematicCollision3D>`
+ដែលផ្ទុកព័ត៌មានអំពីទីតាំង និងរបៀបដែលការប៉ះទង្គិចបានកើតឡើង។ ឧទាហរណ៍ យើងប្រើលក្ខណៈសម្បត្តិ ``get_collider`` របស់វា
+ដើម្បីពិនិត្យមើលថាតើយើងបានប៉ះទង្គិចជាមួយ "mob" ឬអត់ ដោយហៅ ``is_in_group()`` លើវា៖ ``collision.get_collider().is_in_group("mob")``។
+
+.. note::
+
+    វិធីសាស្ត្រ ``is_in_group()`` មាននៅលើគ្រប់ :ref:`Node <class_Node>` ទាំងអស់។
+
+ដើម្បីពិនិត្យមើលថាយើងកំពុងធ្លាក់ចុះពីលើសត្វចម្លែក យើងប្រើ vector dot product៖
+``Vector3.UP.dot(collision.get_normal()) > 0.1``។ collision normal គឺជា 3D vector
+ដែលកែងទៅនឹងប្លង់ដែលការប៉ះទង្គិចបានកើតឡើង។ dot product អនុញ្ញាតឱ្យយើងប្រៀបធៀបវាទៅនឹងទិសដៅឡើងលើ។
+
+ជាមួយ dot products នៅពេលលទ្ធផលធំជាង ``0`` វ៉ិចទ័រទាំងពីរស្ថិតនៅមុំតិចជាង 90 ដឺក្រេ។
+តម្លៃខ្ពស់ជាង ``0.1`` ប្រាប់យើងថាយើងនៅខាងលើសត្វចម្លែកដោយប្រហែល។
+
+បន្ទាប់ពីដោះស្រាយតក្កវិជ្ជាជាន់កម្ទេច និងលោតផ្លោងហើយ យើងបញ្ឈប់ loop មុនកំណត់តាមរយៈឃ្លា ``break``
+ដើម្បីការពារការហៅ ``mob.squash()`` ស្ទួនគ្នា ដែលអាចបណ្តាលឱ្យមានកំហុសដែលមិនចង់បាន
+ដូចជាការរាប់ពិន្ទុច្រើនដងសម្រាប់ការសម្លាប់មួយ។
+
+យើងកំពុងហៅមុខងារមួយដែលមិនទាន់បានកំណត់គឺ ``mob.squash()`` ដូច្នេះយើងត្រូវបន្ថែមវាទៅក្នុង class Mob។
+
+បើកស្គ្រីប ``mob.gd`` ដោយចុចពីរដងលើវានៅក្នុង *FileSystem* dock។
+នៅផ្នែកខាងលើនៃស្គ្រីប យើងចង់កំណត់ signal ថ្មីមួយឈ្មោះថា ``squashed``។
+ហើយនៅផ្នែកខាងក្រោម អ្នកអាចបន្ថែមមុខងារ squash ដែលយើងបញ្ចេញ signal និងបំផ្លាញ mob។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   # Emitted when the player jumped on the mob.
+   signal squashed
+
+   # ...
+
+
+   func squash():
+       squashed.emit()
+       queue_free()
+
+ .. code-tab:: csharp
+
+    // Don't forget to rebuild the project so the editor knows about the new signal.
+
+    // Emitted when the player jumped on the mob.
+    [Signal]
+    public delegate void SquashedEventHandler();
+
+    // ...
+
+    public void Squash()
+    {
+        EmitSignal(SignalName.Squashed);
+        QueueFree();
+    }
+
+.. note::
+
+    នៅពេលប្រើ C# Godot នឹងបង្កើត events សមស្របដោយស្វ័យប្រវត្តិសម្រាប់ Signals ទាំងអស់ដែលបញ្ចប់ដោយ ``EventHandler`` សូមមើល :ref:`C# Signals <doc_c_sharp_signals>`។
+
+យើងនឹងប្រើ signal នេះដើម្បីបន្ថែមពិន្ទុនៅក្នុងមេរៀនបន្ទាប់។
+
+ជាមួយនឹងការងារនោះ អ្នកគួរតែអាចសម្លាប់សត្វចម្លែកដោយលោតពីលើពួកវាបានហើយ។
+អ្នកអាចចុច :kbd:`F5` ដើម្បីសាកល្បងហ្គេម ហើយកំណត់ ``main.tscn`` ជាឈុតឆាកមេនៃគម្រោងរបស់អ្នក។
+
+ទោះជាយ៉ាងណាក៏ដោយ អ្នកលេងនឹងមិនទាន់ស្លាប់នៅឡើយទេ។ យើងនឹងធ្វើវានៅក្នុងផ្នែកបន្ទាប់។
+
+.. |image0| image:: img/06.jump_and_squash/02.project_settings.webp
+.. |image1| image:: img/06.jump_and_squash/03.physics_layers.webp
+.. |image2| image:: img/06.jump_and_squash/04.default_physics_properties.webp
+.. |image3| image:: img/06.jump_and_squash/05.toggle_layer_and_mask.webp
+.. |image4| image:: img/06.jump_and_squash/06.named_checkboxes.webp
+.. |image5| image:: img/06.jump_and_squash/07.player_physics_mask.webp
+.. |image6| image:: img/06.jump_and_squash/08.mob_physics_mask.webp
+.. |image7| image:: img/06.jump_and_squash/09.groups_tab.webp
+.. |image8| image:: img/06.jump_and_squash/10.group_create_new.webp
+.. |image9| image:: img/06.jump_and_squash/11.group_scene_groups.webp
+.. |image10| image:: img/06.jump_and_squash/12.group_scene_icon.webp

@@ -1,0 +1,509 @@
+.. _doc_first_3d_game_killing_the_player:
+
+ការសម្លាប់អ្នកលេង
+=================
+
+យើងអាចសម្លាប់សត្រូវដោយលោតពីលើពួកវាបានហើយ ប៉ុន្តែអ្នកលេងនៅតែមិនអាចស្លាប់បាននៅឡើយ។
+តោះដោះស្រាយបញ្ហានេះ។
+
+យើងចង់រកឱ្យឃើញការត្រូវសត្រូវបុក ខុសពីការជាន់កម្ទេចពួកវា។
+យើងចង់ឱ្យអ្នកលេងស្លាប់នៅពេលពួកគេផ្លាស់ទីនៅលើដី ប៉ុន្តែមិនស្លាប់ទេប្រសិនបើពួកគេនៅលើអាកាស។
+យើងអាចប្រើគណិតវិទ្យាវ៉ិចទ័រ (vector math) ដើម្បីបែងចែកការប៉ះទង្គិចទាំងពីរប្រភេទនេះ។
+ប៉ុន្តែជំនួសមកវិញ យើងនឹងប្រើ node :ref:`Area3D <class_Area3D>` ដែលដំណើរការបានល្អសម្រាប់ hitboxes។
+
+Hitbox ជាមួយ Area node
+----------------------
+
+ត្រឡប់ទៅឈុតឆាក ``player.tscn`` វិញ ហើយបន្ថែម child node ថ្មីមួយគឺ :ref:`Area3D <class_Area3D>`។
+ដាក់ឈ្មោះវាថា ``MobDetector``
+បន្ថែម node :ref:`CollisionShape3D <class_CollisionShape3D>` ជា child របស់វា។
+
+|image0|
+
+នៅក្នុង *Inspector* សូមកំណត់រាងស៊ីឡាំង (cylinder shape) ទៅឱ្យវា។
+
+|image1|
+
+នេះគឺជាគន្លឹះមួយដែលអ្នកអាចប្រើដើម្បីធ្វើឱ្យការប៉ះទង្គិចកើតឡើងតែនៅពេលអ្នកលេងនៅលើដី ឬជិតដីប៉ុណ្ណោះ។
+អ្នកអាចបន្ថយកម្ពស់របស់ស៊ីឡាំង ហើយរំកិលវាឡើងទៅផ្នែកខាងលើនៃតួអង្គ។
+វិធីនេះ នៅពេលអ្នកលេងលោត រាងនេះនឹងនៅខ្ពស់ពេកដែលសត្រូវមិនអាចប៉ះទង្គិចជាមួយវាបានទេ។
+
+|image2|
+
+អ្នកក៏ចង់ឱ្យស៊ីឡាំងមានទទឹងធំជាងរាងស្វ៊ែរផងដែរ។ វិធីនេះ អ្នកលេងនឹងត្រូវបានបុកមុនពេលប៉ះទង្គិច
+ហើយត្រូវបានរុញឡើងលើប្រអប់ប៉ះទង្គិច (collision box) របស់សត្វចម្លែក។
+
+ស៊ីឡាំងកាន់តែធំ អ្នកលេងកាន់តែងាយស្លាប់។
+
+បន្ទាប់មក ជ្រើសរើស node ``MobDetector`` ម្តងទៀត ហើយនៅក្នុង *Inspector* សូម **បិទ**
+លក្ខណៈសម្បត្តិ *Monitorable* របស់វា។ នេះធ្វើឱ្យ nodes រូបវិទ្យាផ្សេងទៀតមិនអាចរកឃើញ area នេះបានទេ។
+លក្ខណៈសម្បត្តិបំពេញបន្ថែម *Monitoring* អនុញ្ញាតឱ្យវារកឃើញការប៉ះទង្គិច។
+បន្ទាប់មក ដក *Collision -> Layer* ចេញ ហើយកំណត់ mask ទៅស្រទាប់ "enemies"។
+
+|image3|
+
+នៅពេល areas រកឃើញការប៉ះទង្គិច ពួកវាបញ្ចេញ signals។ យើងនឹងភ្ជាប់មួយទៅនឹង node ``Player``។
+ជ្រើសរើស ``MobDetector`` ហើយចូលទៅកាន់ Signals dock ចុចពីរដងលើ signal
+``body_entered`` ហើយភ្ជាប់វាទៅនឹង ``Player``
+
+|image4|
+
+*MobDetector* នឹងបញ្ចេញ ``body_entered`` នៅពេល node :ref:`CharacterBody3D <class_CharacterBody3D>` ឬ
+:ref:`RigidBody3D <class_RigidBody3D>` ចូលក្នុងវា។ ដោយសារវាគ្រាន់តែ mask ស្រទាប់រូបវិទ្យា "enemies"
+វានឹងរកឃើញតែ nodes ``Mob`` ប៉ុណ្ណោះ។
+
+នៅក្នុងកូដ យើងនឹងធ្វើរឿងពីរយ៉ាង៖ បញ្ចេញ signal ដែលយើងនឹងប្រើនៅពេលក្រោយដើម្បីបញ្ចប់ហ្គេម និងបំផ្លាញអ្នកលេង។
+យើងអាចរុំប្រតិបត្តិការទាំងនេះនៅក្នុងមុខងារ ``die()`` ដែលជួយឱ្យយើងដាក់ស្លាកពន្យល់ច្បាស់លាស់លើកូដ។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   # Emitted when the player was hit by a mob.
+   # Put this at the top of the script.
+   signal hit
+
+
+   # And this function at the bottom.
+   func die():
+       hit.emit()
+       queue_free()
+
+
+   func _on_mob_detector_body_entered(body):
+       die()
+
+ .. code-tab:: csharp
+
+    // Don't forget to rebuild the project so the editor knows about the new signal.
+
+    // Emitted when the player was hit by a mob.
+    [Signal]
+    public delegate void HitEventHandler();
+
+    // ...
+
+    private void Die()
+    {
+        EmitSignal(SignalName.Hit);
+        QueueFree();
+    }
+
+    // We also specified this function name in PascalCase in the editor's connection window.
+    private void OnMobDetectorBodyEntered(Node3D body)
+    {
+        Die();
+    }
+
+ការបញ្ចប់ហ្គេម
+--------------
+
+យើងអាចប្រើ signal ``hit`` របស់ ``Player`` ដើម្បីបញ្ចប់ហ្គេម។
+អ្វីទាំងអស់ដែលយើងត្រូវធ្វើគឺភ្ជាប់វាទៅនឹង node ``Main`` ហើយបញ្ឈប់ ``MobTimer`` ជាការឆ្លើយតប។
+
+បើក ``main.tscn`` ជ្រើសរើស node ``Player`` ហើយនៅក្នុង *Signals* dock
+ភ្ជាប់ signal ``hit`` របស់វាទៅនឹង node ``Main``។
+
+|image5|
+
+យក timer មកប្រើ ហើយបញ្ឈប់វា នៅក្នុងមុខងារ ``_on_player_hit()``។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   func _on_player_hit():
+       $MobTimer.stop()
+
+ .. code-tab:: csharp
+
+    // We also specified this function name in PascalCase in the editor's connection window.
+    private void OnPlayerHit()
+    {
+        GetNode<Timer>("MobTimer").Stop();
+    }
+
+ប្រសិនបើអ្នកសាកល្បងលេងហ្គេមឥឡូវនេះ សត្វចម្លែកនឹងឈប់បង្កើតថ្មីនៅពេលអ្នកស្លាប់
+ហើយសត្វចម្លែកដែលនៅសល់នឹងចាកចេញពីអេក្រង់។
+
+សូមចំណាំផងដែរថាហ្គេមលែងគាំង ឬបង្ហាញកំហុសទៀតហើយនៅពេលអ្នកលេងស្លាប់។
+ពីព្រោះយើងកំពុងបញ្ឈប់ MobTimer វាលែងហៅមុខងារ ``_on_mob_timer_timeout()`` ទៀតហើយ។
+
+សូមចំណាំផងដែរថាការដែលសត្រូវប៉ះទង្គិចជាមួយអ្នកលេង និងការស្លាប់ អាស្រ័យលើទំហំ និងទីតាំងនៃរាងប៉ះទង្គិច (collision shapes) របស់ ``Player`` និង ``Mob``។
+អ្នកអាចត្រូវការរំកិល និងផ្លាស់ប្តូរទំហំពួកវាដើម្បីទទួលបានអារម្មណ៍លេងហ្គេមដែលរលូនល្អ។
+
+អ្នកអាចអបអរសាទរខ្លួនឯងបាន៖ អ្នកបានបង្កើតគំរូហ្គេម 3D ពេញលេញមួយហើយ
+ទោះបីជាវានៅមានលក្ខណៈសាមញ្ញបន្តិចក៏ដោយ។
+
+ចាប់ពីចំណុចនេះ យើងនឹងបន្ថែមពិន្ទុ ជម្រើសក្នុងការលេងម្តងទៀត ហើយអ្នកនឹងឃើញពីរបៀបដែលអ្នកអាចធ្វើឱ្យហ្គេមមើលទៅរស់រវើកជាងមុនជាមួយនឹងចលនា (animations) បែបសាមញ្ញ។
+
+ចំណុចផ្ទៀងផ្ទាត់កូដ
+-------------------
+
+ខាងក្រោមនេះគឺជាស្គ្រីបពេញលេញសម្រាប់ nodes ``Main``, ``Mob``, និង ``Player`` សម្រាប់ជាឯកសារយោង។
+អ្នកអាចប្រើពួកវាដើម្បីប្រៀបធៀប និងពិនិត្យមើលកូដរបស់អ្នក។
+
+ចាប់ផ្តើមជាមួយ ``main.gd``។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends Node
+
+    @export var mob_scene: PackedScene
+
+
+    func _on_mob_timer_timeout():
+        # Create a new instance of the Mob scene.
+        var mob = mob_scene.instantiate()
+
+        # Choose a random location on the SpawnPath.
+        # We store the reference to the SpawnLocation node.
+        var mob_spawn_location = get_node("SpawnPath/SpawnLocation")
+        # And give it a random offset.
+        mob_spawn_location.progress_ratio = randf()
+
+        var player_position = $Player.position
+        mob.initialize(mob_spawn_location.position, player_position)
+
+        # Spawn the mob by adding it to the Main scene.
+        add_child(mob)
+
+    func _on_player_hit():
+        $MobTimer.stop()
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Main : Node
+    {
+        [Export]
+        public PackedScene MobScene { get; set; }
+
+        private void OnMobTimerTimeout()
+        {
+            // Create a new instance of the Mob scene.
+            Mob mob = MobScene.Instantiate<Mob>();
+
+            // Choose a random location on the SpawnPath.
+            // We store the reference to the SpawnLocation node.
+            var mobSpawnLocation = GetNode<PathFollow3D>("SpawnPath/SpawnLocation");
+            // And give it a random offset.
+            mobSpawnLocation.ProgressRatio = GD.Randf();
+
+            Vector3 playerPosition = GetNode<Player>("Player").Position;
+            mob.Initialize(mobSpawnLocation.Position, playerPosition);
+
+            // Spawn the mob by adding it to the Main scene.
+            AddChild(mob);
+        }
+
+        private void OnPlayerHit()
+        {
+            GetNode<Timer>("MobTimer").Stop();
+        }
+    }
+
+បន្ទាប់គឺ ``mob.gd``។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends CharacterBody3D
+
+    # Minimum speed of the mob in meters per second.
+    @export var min_speed = 10.0
+    # Maximum speed of the mob in meters per second.
+    @export var max_speed = 18.0
+
+    # Emitted when the player jumped on the mob
+    signal squashed
+
+    func _physics_process(_delta):
+        move_and_slide()
+
+    # This function will be called from the Main scene.
+    func initialize(start_position, player_position):
+        # We position the mob by placing it at start_position
+        # and rotate it towards player_position, so it looks at the player.
+        look_at_from_position(start_position, player_position, Vector3.UP)
+        # Rotate this mob randomly within range of -45 and +45 degrees,
+        # so that it doesn't move directly towards the player.
+        rotate_y(randf_range(-PI / 4, PI / 4))
+
+        # We calculate a random speed (float)
+        var random_speed = randf_range(min_speed, max_speed)
+        # We calculate a forward velocity that represents the speed.
+        velocity = Vector3.FORWARD * random_speed
+        # We then rotate the velocity vector based on the mob's Y rotation
+        # in order to move in the direction the mob is looking.
+        velocity = velocity.rotated(Vector3.UP, rotation.y)
+
+    func _on_visible_on_screen_notifier_3d_screen_exited():
+        queue_free()
+
+    func squash():
+        squashed.emit()
+        queue_free() # Destroy this node
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Mob : CharacterBody3D
+    {
+        // Emitted when the played jumped on the mob.
+        [Signal]
+        public delegate void SquashedEventHandler();
+
+        // Minimum speed of the mob in meters per second
+        [Export]
+        public float MinSpeed { get; set; } = 10.0f;
+        // Maximum speed of the mob in meters per second
+        [Export]
+        public float MaxSpeed { get; set; } = 18.0f;
+
+        public override void _PhysicsProcess(double delta)
+        {
+            MoveAndSlide();
+        }
+
+        // This function will be called from the Main scene.
+        public void Initialize(Vector3 startPosition, Vector3 playerPosition)
+        {
+            // We position the mob by placing it at startPosition
+            // and rotate it towards playerPosition, so it looks at the player.
+            LookAtFromPosition(startPosition, playerPosition, Vector3.Up);
+            // Rotate this mob randomly within range of -45 and +45 degrees,
+            // so that it doesn't move directly towards the player.
+            RotateY((float)GD.RandRange(-Mathf.Pi / 4.0, Mathf.Pi / 4.0));
+
+            // We calculate a random speed (float)
+            float randomSpeed = GD.RandRange(MinSpeed, MaxSpeed);
+            // We calculate a forward velocity that represents the speed.
+            Velocity = Vector3.Forward * randomSpeed;
+            // We then rotate the velocity vector based on the mob's Y rotation
+            // in order to move in the direction the mob is looking.
+            Velocity = Velocity.Rotated(Vector3.Up, Rotation.Y);
+        }
+
+        public void Squash()
+        {
+            EmitSignal(SignalName.Squashed);
+            QueueFree(); // Destroy this node
+        }
+
+        private void OnVisibilityNotifierScreenExited()
+        {
+            QueueFree();
+        }
+    }
+
+ជាចុងក្រោយ ស្គ្រីបដែលវែងជាងគេគឺ ``player.gd``៖
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends CharacterBody3D
+
+    signal hit
+
+    # How fast the player moves in meters per second
+    @export var speed = 14
+    # The downward acceleration while in the air, in meters per second squared.
+    @export var fall_acceleration = 75
+    # Vertical impulse applied to the character upon jumping in meters per second.
+    @export var jump_impulse = 20
+    # Vertical impulse applied to the character upon bouncing over a mob
+    # in meters per second.
+    @export var bounce_impulse = 16
+
+    var target_velocity = Vector3.ZERO
+
+
+    func _physics_process(delta):
+        # We create a local variable to store the input direction
+        var direction = Vector3.ZERO
+
+        # We check for each move input and update the direction accordingly
+        if Input.is_action_pressed("move_right"):
+            direction.x = direction.x + 1
+        if Input.is_action_pressed("move_left"):
+            direction.x = direction.x - 1
+        if Input.is_action_pressed("move_back"):
+            # Notice how we are working with the vector's x and z axes.
+            # In 3D, the XZ plane is the ground plane.
+            direction.z = direction.z + 1
+        if Input.is_action_pressed("move_forward"):
+            direction.z = direction.z - 1
+
+        # Prevent diagonal moving fast af
+        if direction != Vector3.ZERO:
+            direction = direction.normalized()
+            # Setting the basis property will affect the rotation of the node.
+            $Pivot.basis = Basis.looking_at(direction)
+
+        # Ground Velocity
+        target_velocity.x = direction.x * speed
+        target_velocity.z = direction.z * speed
+
+        # Vertical Velocity
+        if not is_on_floor(): # If in the air, fall towards the floor. Literally gravity
+            target_velocity.y = target_velocity.y - (fall_acceleration * delta)
+
+        # Jumping.
+        if is_on_floor() and Input.is_action_just_pressed("jump"):
+            target_velocity.y = jump_impulse
+
+        # Iterate through all collisions that occurred this frame
+        # in C this would be for(int i = 0; i < collisions.Count; i++)
+        for index in range(get_slide_collision_count()):
+            # We get one of the collisions with the player
+            var collision = get_slide_collision(index)
+
+            # If the collision is with ground
+            if collision.get_collider() == null:
+                continue
+
+            # If the collider is with a mob
+            if collision.get_collider().is_in_group("mob"):
+                var mob = collision.get_collider()
+                # we check that we are hitting it from above.
+                if Vector3.UP.dot(collision.get_normal()) > 0.1:
+                    # If so, we squash it and bounce.
+                    mob.squash()
+                    target_velocity.y = bounce_impulse
+                    # Prevent further duplicate calls.
+                    break
+
+        # Moving the Character
+        velocity = target_velocity
+        move_and_slide()
+
+    # And this function at the bottom.
+    func die():
+        hit.emit()
+        queue_free()
+
+    func _on_mob_detector_body_entered(body):
+        die()
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Player : CharacterBody3D
+    {
+        // Emitted when the player was hit by a mob.
+        [Signal]
+        public delegate void HitEventHandler();
+
+        // How fast the player moves in meters per second.
+        [Export]
+        public int Speed { get; set; } = 14;
+        // The downward acceleration when in the air, in meters per second squared.
+        [Export]
+        public int FallAcceleration { get; set; } = 75;
+        // Vertical impulse applied to the character upon jumping in meters per second.
+        [Export]
+        public int JumpImpulse { get; set; } = 20;
+        // Vertical impulse applied to the character upon bouncing over a mob in meters per second.
+        [Export]
+        public int BounceImpulse { get; set; } = 16;
+
+        private Vector3 _targetVelocity = Vector3.Zero;
+
+        public override void _PhysicsProcess(double delta)
+        {
+            // We create a local variable to store the input direction.
+            var direction = Vector3.Zero;
+
+            // We check for each move input and update the direction accordingly.
+            if (Input.IsActionPressed("move_right"))
+            {
+                direction.X += 1.0f;
+            }
+            if (Input.IsActionPressed("move_left"))
+            {
+                direction.X -= 1.0f;
+            }
+            if (Input.IsActionPressed("move_back"))
+            {
+                // Notice how we are working with the vector's X and Z axes.
+                // In 3D, the XZ plane is the ground plane.
+                direction.Z += 1.0f;
+            }
+            if (Input.IsActionPressed("move_forward"))
+            {
+                direction.Z -= 1.0f;
+            }
+
+            // Prevent diagonal moving fast af
+            if (direction != Vector3.Zero)
+            {
+                direction = direction.Normalized();
+                // Setting the basis property will affect the rotation of the node.
+                GetNode<Node3D>("Pivot").Basis = Basis.LookingAt(direction);
+            }
+
+            // Ground Velocity
+            _targetVelocity.X = direction.X * Speed;
+            _targetVelocity.Z = direction.Z * Speed;
+
+            // Vertical Velocity
+            if (!IsOnFloor()) // If in the air, fall towards the floor. Literally gravity
+            {
+                _targetVelocity.Y -= FallAcceleration * (float)delta;
+            }
+
+            // Jumping.
+            if (IsOnFloor() && Input.IsActionJustPressed("jump"))
+            {
+                _targetVelocity.Y = JumpImpulse;
+            }
+
+            // Iterate through all collisions that occurred this frame.
+            for (int index = 0; index < GetSlideCollisionCount(); index++)
+            {
+                // We get one of the collisions with the player.
+                KinematicCollision3D collision = GetSlideCollision(index);
+
+                // If the collision is with a mob.
+                if (collision.GetCollider() is Mob mob)
+                {
+                    // We check that we are hitting it from above.
+                    if (Vector3.Up.Dot(collision.GetNormal()) > 0.1f)
+                    {
+                        // If so, we squash it and bounce.
+                        mob.Squash();
+                        _targetVelocity.Y = BounceImpulse;
+                        // Prevent further duplicate calls.
+                        break;
+                    }
+                }
+            }
+
+            // Moving the Character
+            Velocity = _targetVelocity;
+            MoveAndSlide();
+        }
+
+        private void Die()
+        {
+            EmitSignal(SignalName.Hit);
+            QueueFree();
+        }
+
+        private void OnMobDetectorBodyEntered(Node3D body)
+        {
+            Die();
+        }
+    }
+
+ជួបគ្នានៅមេរៀនបន្ទាប់ដើម្បីបន្ថែមពិន្ទុ និងជម្រើសលេងម្តងទៀត។
+
+.. |image0| image:: img/07.killing_player/01.adding_area_node.webp
+.. |image1| image:: img/07.killing_player/02.cylinder_shape.webp
+.. |image2| image:: img/07.killing_player/03.cylinder_in_editor.png
+.. |image3| image:: img/07.killing_player/04.mob_detector_properties.webp
+.. |image4| image:: img/07.killing_player/05.body_entered_signal.webp
+.. |image5| image:: img/07.killing_player/06.player_hit_signal.webp

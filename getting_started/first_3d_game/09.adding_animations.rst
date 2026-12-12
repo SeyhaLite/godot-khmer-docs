@@ -1,0 +1,624 @@
+.. _doc_first_3d_game_character_animation:
+
+ចលនាតួអង្គ (Character animation)
+=================================
+
+នៅក្នុងមេរៀនចុងក្រោយនេះ យើងនឹងប្រើឧបករណ៍បង្កើតចលនាដែលភ្ជាប់មកជាមួយ Godot ដើម្បីធ្វើឱ្យតួអង្គរបស់យើងអណ្តែត និងទទះស្លាប។
+អ្នកនឹងរៀនរចនាចលនានៅក្នុង editor ហើយប្រើកូដដើម្បីធ្វើឱ្យហ្គេមរបស់អ្នកមើលទៅរស់រវើក។
+
+|image0|
+
+យើងនឹងចាប់ផ្តើមជាមួយនឹងការណែនាំអំពីការប្រើប្រាស់កម្មវិធីកែសម្រួលចលនា (animation editor)។
+
+ការប្រើប្រាស់កម្មវិធីកែសម្រួលចលនា
+---------------------------------
+
+Engine នេះភ្ជាប់មកជាមួយឧបករណ៍សម្រាប់បង្កើតចលនានៅក្នុង editor។
+បន្ទាប់មក អ្នកអាចប្រើកូដដើម្បីចាក់ និងគ្រប់គ្រងពួកវានៅពេលដំណើរការហ្គេម (runtime)។
+
+បើកឈុតឆាកអ្នកលេង ជ្រើសរើស node ``Player`` ហើយបន្ថែម node :ref:`AnimationPlayer <class_AnimationPlayer>` មួយ។
+
+*Animation* dock នឹងលេចឡើងនៅក្នុងបន្ទះខាងក្រោម។
+
+|image1|
+
+វាមានរបារឧបករណ៍ និងម៉ឺនុយទម្លាក់ចុះនៃចលនានៅផ្នែកខាងលើ
+កម្មវិធីកែសម្រួល track នៅកណ្តាលដែលបច្ចុប្បន្នទទេ និងជម្រើស filter, snap, និង zoom នៅផ្នែកខាងក្រោម។
+
+តោះបង្កើតចលនាមួយ។ ចុចលើ *Animation -> New*។
+
+|image2|
+
+ដាក់ឈ្មោះចលនាថា "float"។
+
+|image3|
+
+នៅពេលអ្នកបង្កើតចលនារួចហើយ បន្ទាត់ពេលវេលា (timeline) នឹងលេចឡើងជាមួយនឹងលេខដែលតំណាងឱ្យពេលវេលាគិតជាវិនាទី។
+
+|image4|
+
+យើងចង់ឱ្យចលនាចាប់ផ្តើមចាក់ដោយស្វ័យប្រវត្តិនៅពេលចាប់ផ្តើមហ្គេម។
+ម្យ៉ាងទៀត វាគួរតែចាក់ឡើងវិញជាបន្តបន្ទាប់ (loop)។
+
+ដើម្បីធ្វើដូច្នេះ អ្នកអាចចុចប៊ូតុង autoplay (|Autoplay|) នៅក្នុងរបារឧបករណ៍ចលនា
+និងព្រួញបង្វិលជុំ (looping arrows) រៀងគ្នា។
+
+|image5|
+
+អ្នកក៏អាចខ្ទាស់ (pin) កម្មវិធីកែសម្រួលចលនាដោយចុចលើរូបតំណាងម្ជុលនៅជ្រុងខាងស្តាំផ្នែកខាងលើ។
+នេះការពារកុំឱ្យវាបិទនៅពេលអ្នកចុចលើ viewport ហើយដកការជ្រើសរើស nodes។
+
+|image6|
+
+កំណត់រយៈពេលចលនាទៅ ``1.2`` វិនាទីនៅជ្រុងខាងស្តាំផ្នែកខាងលើនៃ dock។
+
+អ្នកគួរតែឃើញខ្សែបូពណ៌ប្រផេះរីកធំបន្តិច។
+វាបង្ហាញអ្នកពីការចាប់ផ្តើម និងការបញ្ចប់នៃចលនារបស់អ្នក ហើយបន្ទាត់បញ្ឈរពណ៌ខៀវគឺជាទស្សន៍ទ្រនិចពេលវេលា (time cursor) របស់អ្នក។
+
+|image7|
+
+អ្នកអាចចុចហើយអូសគ្រាប់រំកិលនៅជ្រុងខាងស្តាំផ្នែកខាងក្រោមដើម្បីពង្រីក និងបង្រួមបន្ទាត់ពេលវេលា។
+
+|image8|
+
+ចលនាអណ្តែត (float animation)
+------------------------------
+
+ជាមួយនឹង node animation player អ្នកអាចធ្វើចលនាលក្ខណៈសម្បត្តិភាគច្រើននៅលើ nodes ច្រើនតាមដែលអ្នកត្រូវការ។
+សូមកត់សម្គាល់រូបតំណាងកូនសោនៅជាប់នឹងលក្ខណៈសម្បត្តិនៅក្នុង *Inspector*។
+អ្នកអាចចុចលើពួកវាណាមួយដើម្បីបង្កើត keyframe ដែលជាគូពេលវេលា និងតម្លៃសម្រាប់លក្ខណៈសម្បត្តិដែលត្រូវគ្នា។
+Keyframe ត្រូវបានបញ្ចូលនៅកន្លែងដែលទស្សន៍ទ្រនិចពេលវេលារបស់អ្នកស្ថិតនៅក្នុងបន្ទាត់ពេលវេលា។
+
+តោះបញ្ចូល keys ដំបូងរបស់យើង។ នៅទីនេះ យើងនឹងធ្វើចលនាទាំងទីតាំង (position) និងការបង្វិល (rotation) នៃ node ``Character``។
+
+ជ្រើសរើស ``Character`` ហើយនៅក្នុង *Inspector* សូមពង្រីកផ្នែក *Transform*។
+ចុចរូបតំណាងកូនសោនៅជាប់នឹង *Position* និង *Rotation*។
+
+|image9|
+
+.. image:: img/09.adding_animations/curves.webp
+
+សម្រាប់មេរៀននេះ គ្រាន់តែបង្កើត RESET Track(s) ដែលជាជម្រើសលំនាំដើម។
+
+Tracks ចំនួនពីរលេចឡើងនៅក្នុង editor ជាមួយនឹងរូបតំណាងពេជ្រដែលតំណាងឱ្យ keyframe នីមួយៗ។
+
+|image10|
+
+អ្នកអាចចុចហើយអូសលើរូបពេជ្រដើម្បីរំកិលពួកវាតាមពេលវេលា។
+រំកិល position key ទៅ ``0.3`` វិនាទី និង rotation key ទៅ ``0.1`` វិនាទី។
+
+|image11|
+
+រំកិលទស្សន៍ទ្រនិចពេលវេលាទៅ ``0.5`` វិនាទីដោយចុចហើយអូសលើបន្ទាត់ពេលវេលាពណ៌ប្រផេះ
+ឬដោយបញ្ចូលវាទៅក្នុងប្រអប់បញ្ចូល។
+
+|timeline_05_click|
+
+នៅក្នុង *Inspector* កំណត់អ័ក្ស *Y* របស់ *Position* ទៅ ``0.65`` ម៉ែត្រ និងអ័ក្ស *X* របស់ *Rotation* ទៅ ``8``។
+
+ប្រសិនបើអ្នកមិនឃើញលក្ខណៈសម្បត្តិនៅក្នុងបន្ទះ *Inspector* ទេ ដំបូងសូមចុចលើ node ``Character`` ម្តងទៀតនៅក្នុង *Scene* dock។
+
+|image12|
+
+បង្កើត keyframe សម្រាប់លក្ខណៈសម្បត្តិទាំងពីរ
+
+|second_keys_both|
+
+ឥឡូវនេះ រំកិល position keyframe ទៅ ``0.7`` វិនាទីដោយអូសវានៅលើបន្ទាត់ពេលវេលា។
+
+|image13|
+
+.. note::
+
+    ការបង្រៀនលម្អិតអំពីគោលការណ៍នៃចលនាគឺហួសពីវិសាលភាពនៃមេរៀននេះ។
+    គ្រាន់តែចំណាំថាអ្នកមិនចង់កំណត់ពេលវេលា និងគម្លាតគ្រប់យ៉ាងឱ្យស្មើៗគ្នាពេកទេ។
+    ផ្ទុយទៅវិញ អ្នកបង្កើតចលនាលេងជាមួយពេលវេលា (timing) និងគម្លាត (spacing) ដែលជាគោលការណ៍ចលនាស្នូលពីរ។
+    អ្នកចង់ឱ្យមានការបង្វែរ និងភាពផ្ទុយគ្នាក្នុងចលនារបស់តួអង្គ ដើម្បីធ្វើឱ្យពួកគេមើលទៅរស់រវើក។
+
+រំកិលទស្សន៍ទ្រនិចពេលវេលាទៅចុងបញ្ចប់នៃចលនា នៅ ``1.2`` វិនាទី។
+កំណត់ទីតាំង Y ទៅប្រហែល ``0.35`` និងការបង្វិល X ទៅ ``-9`` ដឺក្រេ។
+ម្តងទៀត បង្កើត key សម្រាប់លក្ខណៈសម្បត្តិទាំងពីរ។
+
+|animation_final_keyframes|
+
+អ្នកអាចមើលលទ្ធផលជាមុនដោយចុចប៊ូតុង play ឬចុច :kbd:`Shift + D`។
+ចុចប៊ូតុង stop ឬចុច :kbd:`S` ដើម្បីបញ្ឈប់ការចាក់។
+
+|image14|
+
+អ្នកអាចឃើញថា engine ធ្វើការប៉ាន់ស្មានចន្លោះ keyframes របស់អ្នកដើម្បីបង្កើតចលនាជាប់គ្នា។
+ទោះជាយ៉ាងណាក៏ដោយ នៅពេលនេះ ចលនាមើលទៅដូចមនុស្សយន្តខ្លាំងណាស់។
+នេះគឺដោយសារតែការប៉ាន់ស្មានលំនាំដើមគឺជាលីនេអ៊ែរ (linear) ដែលបណ្តាលឱ្យមានការផ្លាស់ប្តូរថេរ
+ខុសពីរបៀបដែលភាវៈរស់ផ្លាស់ទីក្នុងពិភពពិត។
+
+យើងអាចគ្រប់គ្រងការផ្លាស់ប្តូររវាង keyframes ដោយប្រើខ្សែកោង easing (easing curves)។
+
+ចុចហើយអូសជុំវិញ keys ពីរដំបូងនៅក្នុងបន្ទាត់ពេលវេលាដើម្បីជ្រើសរើសពួកវាទាំងពីរ។
+
+|image15|
+
+អ្នកអាចកែសម្រួលលក្ខណៈសម្បត្តិនៃ keys ទាំងពីរក្នុងពេលដំណាលគ្នានៅក្នុង *Inspector*
+ដែលអ្នកអាចឃើញលក្ខណៈសម្បត្តិ *Easing*។
+
+|image16|
+
+ចុចហើយអូសលើខ្សែកោង ទាញវាទៅខាងឆ្វេង។ នេះនឹងធ្វើឱ្យវា ease-out
+ពោលគឺផ្លាស់ទីលឿននៅពេលចាប់ផ្តើម ហើយបន្ថយល្បឿននៅពេលទស្សន៍ទ្រនិចពេលវេលាឈានដល់ keyframe បន្ទាប់។
+
+|image17|
+
+ចាក់ចលនាម្តងទៀតដើម្បីមើលភាពខុសគ្នា។ ពាក់កណ្តាលដំបូងគួរតែមានអារម្មណ៍លោតផ្លោងជាងមុនបន្តិចហើយ។
+
+អនុវត្ត ease-out ទៅលើ keyframe ទីពីរនៅក្នុង rotation track។
+
+|image18|
+
+ធ្វើផ្ទុយពីនេះសម្រាប់ position keyframe ទីពីរ ដោយអូសវាទៅខាងស្តាំ។
+
+|image19|
+
+ចលនារបស់អ្នកគួរតែមើលទៅស្រដៀងនឹងរូបនេះ។
+
+|image20|
+
+.. note::
+
+    ចលនាធ្វើបច្ចុប្បន្នភាពលក្ខណៈសម្បត្តិនៃ nodes ដែលមានចលនារៀងរាល់ frame
+    ដោយជំនួសតម្លៃដំបូង។ ប្រសិនបើយើងធ្វើចលនា node *Player* ដោយផ្ទាល់ វានឹងរារាំងយើងមិនឱ្យរំកិលវាក្នុងកូដបានទេ។
+    នេះហើយជាកន្លែងដែល node *Pivot* មានប្រយោជន៍៖ ទោះបីជាយើងបានធ្វើចលនា *Character* ក៏ដោយ
+    យើងនៅតែអាចរំកិល និងបង្វិល *Pivot* ហើយដាក់ការផ្លាស់ប្តូរពីលើចលនានៅក្នុងស្គ្រីបបាន។
+
+ប្រសិនបើអ្នកលេងហ្គេម សត្វរបស់អ្នកលេងនឹងអណ្តែតហើយឥឡូវនេះ!
+
+ប្រសិនបើសត្វនៅជិតដីពេកបន្តិច អ្នកអាចរំកិល ``Pivot`` ឡើងលើដើម្បីកែសម្រួលគម្លាត។
+
+ការគ្រប់គ្រងចលនាក្នុងកូដ
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+យើងអាចប្រើកូដដើម្បីគ្រប់គ្រងការចាក់ចលនាដោយផ្អែកលើការបញ្ចូលរបស់អ្នកលេង។
+តោះប្តូរល្បឿនចលនានៅពេលតួអង្គកំពុងផ្លាស់ទី។
+
+បើកស្គ្រីបរបស់ ``Player`` ដោយចុចរូបតំណាងស្គ្រីបនៅជាប់វា។
+
+|image21|
+
+នៅក្នុង ``_physics_process()`` បន្ទាប់ពីជួរដែលយើងពិនិត្យវ៉ិចទ័រ ``direction``
+សូមបន្ថែមកូដខាងក្រោម។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   func _physics_process(delta):
+       #...
+       if direction != Vector3.ZERO:
+           #...
+           $AnimationPlayer.speed_scale = 4
+       else:
+           $AnimationPlayer.speed_scale = 1
+
+ .. code-tab:: csharp
+
+    public override void _PhysicsProcess(double delta)
+    {
+        // ...
+        if (direction != Vector3.Zero)
+        {
+            // ...
+            GetNode<AnimationPlayer>("AnimationPlayer").SpeedScale = 4;
+        }
+        else
+        {
+            GetNode<AnimationPlayer>("AnimationPlayer").SpeedScale = 1;
+        }
+    }
+
+កូដនេះធ្វើឱ្យនៅពេលអ្នកលេងផ្លាស់ទី យើងគុណល្បឿនចាក់នឹង ``4``។
+នៅពេលពួកគេឈប់ យើងកំណត់វាត្រឡប់ទៅធម្មតាវិញ។
+
+យើងបានលើកឡើងថា ``Pivot`` អាចដាក់ការបំប្លែង (transforms) ពីលើចលនាបាន។
+យើងអាចធ្វើឱ្យតួអង្គកោងខ្លួនពេលលោតដោយប្រើជួរកូដខាងក្រោម។
+បន្ថែមវានៅចុងបញ្ចប់នៃ ``_physics_process()``។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   func _physics_process(delta):
+       #...
+       $Pivot.rotation.x = PI / 6 * velocity.y / jump_impulse
+
+ .. code-tab:: csharp
+
+    public override void _PhysicsProcess(double delta)
+    {
+        // ...
+        var pivot = GetNode<Node3D>("Pivot");
+        pivot.Rotation = new Vector3(Mathf.Pi / 6.0f * Velocity.Y / JumpImpulse, pivot.Rotation.Y, pivot.Rotation.Z);
+    }
+
+ការធ្វើចលនាសត្វចម្លែក
+---------------------
+
+នេះគឺជាគន្លឹះល្អមួយទៀតជាមួយចលនានៅក្នុង Godot៖ ដរាបណាអ្នកប្រើរចនាសម្ព័ន្ធ node ស្រដៀងគ្នា
+អ្នកអាចចម្លងពួកវាទៅឈុតឆាកផ្សេងៗបាន។
+
+ឧទាហរណ៍ ទាំងឈុតឆាក ``Mob`` និង ``Player`` សុទ្ធតែមាន node ``Pivot`` និង ``Character``
+ដូច្នេះយើងអាចប្រើចលនាឡើងវិញរវាងពួកវាបាន។
+
+បើកឈុតឆាក *Player* ជ្រើសរើស node AnimationPlayer ហើយបន្ទាប់មកចុចលើ
+**Animation > Manage Animations...**។ ចុចប៊ូតុង *Copy animation to clipboard*
+(ការ៉េតូចពីរ) នៅជាប់នឹងចលនា *float*។ ចុច OK ដើម្បីបិទបង្អួច។
+
+បន្ទាប់មកបើក ``mob.tscn`` បង្កើត child node :ref:`AnimationPlayer <class_AnimationPlayer>` មួយ
+ហើយជ្រើសរើសវា។ ចុច **Animation > Manage Animations** បន្ទាប់មក **New Library**។
+អ្នកគួរតែឃើញសារ "Global library will be created."។ ទុកប្រអប់អក្សរឱ្យទទេ ហើយចុច OK។
+ចុចរូបតំណាង *Paste* (clipboard) ហើយវាគួរតែលេចឡើងនៅក្នុងបង្អួច។ ចុច OK ដើម្បីបិទបង្អួច។
+
+បន្ទាប់មក សូមប្រាកដថាប៊ូតុង autoplay (|Autoplay|) និងព្រួញបង្វិលជុំ (Animation looping)
+ត្រូវបានបើកផងដែរនៅក្នុងកម្មវិធីកែសម្រួលចលនានៅបន្ទះខាងក្រោម។
+នោះហើយជាការស្រេច; សត្វចម្លែកទាំងអស់ឥឡូវនេះនឹងចាក់ចលនាអណ្តែតហើយ។
+
+យើងអាចផ្លាស់ប្តូរល្បឿនចាក់ដោយផ្អែកលើ ``random_speed`` របស់សត្វ។
+បើកស្គ្រីបរបស់ *Mob* ហើយនៅចុងបញ្ចប់នៃមុខងារ ``initialize()`` សូមបន្ថែមជួរខាងក្រោម។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+   func initialize(start_position, player_position):
+       #...
+       $AnimationPlayer.speed_scale = random_speed / min_speed
+
+ .. code-tab:: csharp
+
+    public void Initialize(Vector3 startPosition, Vector3 playerPosition)
+    {
+        // ...
+        GetNode<AnimationPlayer>("AnimationPlayer").SpeedScale = randomSpeed / MinSpeed;
+    }
+
+ហើយជាមួយនោះ អ្នកបានបញ្ចប់ការសរសេរកូដហ្គេម 3D ពេញលេញដំបូងរបស់អ្នកហើយ។
+
+**សូមអបអរសាទរ**!
+
+នៅក្នុងផ្នែកបន្ទាប់ យើងនឹងសង្ខេបយ៉ាងរហ័សនូវអ្វីដែលអ្នកបានរៀន និងផ្តល់ឱ្យអ្នកនូវតំណភ្ជាប់មួយចំនួនដើម្បីបន្តរៀនបន្ថែម។
+ប៉ុន្តែសម្រាប់ពេលនេះ ខាងក្រោមនេះគឺជា ``player.gd`` និង ``mob.gd`` ពេញលេញ ដើម្បីឱ្យអ្នកអាចផ្ទៀងផ្ទាត់កូដរបស់អ្នកជាមួយពួកវា។
+
+នេះគឺជាស្គ្រីប *Player*។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends CharacterBody3D
+
+    signal hit
+
+    # How fast the player moves in meters per second.
+    @export var speed = 14
+    # The downward acceleration while in the air, in meters per second squared.
+    @export var fall_acceleration = 75
+    # Vertical impulse applied to the character upon jumping in meters per second.
+    @export var jump_impulse = 20
+    # Vertical impulse applied to the character upon bouncing over a mob
+    # in meters per second.
+    @export var bounce_impulse = 16
+
+    var target_velocity = Vector3.ZERO
+
+
+    func _physics_process(delta):
+        # We create a local variable to store the input direction
+        var direction = Vector3.ZERO
+
+        # We check for each move input and update the direction accordingly
+        if Input.is_action_pressed("move_right"):
+            direction.x = direction.x + 1
+        if Input.is_action_pressed("move_left"):
+            direction.x = direction.x - 1
+        if Input.is_action_pressed("move_back"):
+            # Notice how we are working with the vector's x and z axes.
+            # In 3D, the XZ plane is the ground plane.
+            direction.z = direction.z + 1
+        if Input.is_action_pressed("move_forward"):
+            direction.z = direction.z - 1
+
+        # Prevent diagonal movement being very fast
+        if direction != Vector3.ZERO:
+            direction = direction.normalized()
+            # Setting the basis property will affect the rotation of the node.
+            $Pivot.basis = Basis.looking_at(direction)
+            $AnimationPlayer.speed_scale = 4
+        else:
+            $AnimationPlayer.speed_scale = 1
+
+        # Ground Velocity
+        target_velocity.x = direction.x * speed
+        target_velocity.z = direction.z * speed
+
+        # Vertical Velocity
+        if not is_on_floor(): # If in the air, fall towards the floor
+            target_velocity.y = target_velocity.y - (fall_acceleration * delta)
+
+        # Jumping.
+        if is_on_floor() and Input.is_action_just_pressed("jump"):
+            target_velocity.y = jump_impulse
+
+        # Iterate through all collisions that occurred this frame
+        # in C this would be for(int i = 0; i < collisions.Count; i++)
+        for index in range(get_slide_collision_count()):
+            # We get one of the collisions with the player
+            var collision = get_slide_collision(index)
+
+            # If the collision is with ground
+            if collision.get_collider() == null:
+                continue
+
+            # If the collider is with a mob
+            if collision.get_collider().is_in_group("mob"):
+                var mob = collision.get_collider()
+                # we check that we are hitting it from above.
+                if Vector3.UP.dot(collision.get_normal()) > 0.1:
+                    # If so, we squash it and bounce.
+                    mob.squash()
+                    target_velocity.y = bounce_impulse
+                    # Prevent further duplicate calls.
+                    break
+
+        # Moving the Character
+        velocity = target_velocity
+        move_and_slide()
+
+        $Pivot.rotation.x = PI / 6 * velocity.y / jump_impulse
+
+    # And this function at the bottom.
+    func die():
+        hit.emit()
+        queue_free()
+
+    func _on_mob_detector_body_entered(body):
+        die()
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Player : CharacterBody3D
+    {
+        // Emitted when the player was hit by a mob.
+        [Signal]
+        public delegate void HitEventHandler();
+
+        // How fast the player moves in meters per second.
+        [Export]
+        public int Speed { get; set; } = 14;
+        // The downward acceleration when in the air, in meters per second squared.
+        [Export]
+        public int FallAcceleration { get; set; } = 75;
+        // Vertical impulse applied to the character upon jumping in meters per second.
+        [Export]
+        public int JumpImpulse { get; set; } = 20;
+        // Vertical impulse applied to the character upon bouncing over a mob in meters per second.
+        [Export]
+        public int BounceImpulse { get; set; } = 16;
+
+        private Vector3 _targetVelocity = Vector3.Zero;
+
+        public override void _PhysicsProcess(double delta)
+        {
+            // We create a local variable to store the input direction.
+            var direction = Vector3.Zero;
+
+            // We check for each move input and update the direction accordingly.
+            if (Input.IsActionPressed("move_right"))
+            {
+                direction.X += 1.0f;
+            }
+            if (Input.IsActionPressed("move_left"))
+            {
+                direction.X -= 1.0f;
+            }
+            if (Input.IsActionPressed("move_back"))
+            {
+                // Notice how we are working with the vector's X and Z axes.
+                // In 3D, the XZ plane is the ground plane.
+                direction.Z += 1.0f;
+            }
+            if (Input.IsActionPressed("move_forward"))
+            {
+                direction.Z -= 1.0f;
+            }
+
+            // Prevent diagonal movement being very fast.
+            if (direction != Vector3.Zero)
+            {
+                direction = direction.Normalized();
+                // Setting the basis property will affect the rotation of the node.
+                GetNode<Node3D>("Pivot").Basis = Basis.LookingAt(direction);
+                GetNode<AnimationPlayer>("AnimationPlayer").SpeedScale = 4;
+            }
+            else
+            {
+                GetNode<AnimationPlayer>("AnimationPlayer").SpeedScale = 1;
+            }
+
+            // Ground velocity
+            _targetVelocity.X = direction.X * Speed;
+            _targetVelocity.Z = direction.Z * Speed;
+
+            // Vertical velocity
+            if (!IsOnFloor())
+            {
+                _targetVelocity.Y -= FallAcceleration * (float)delta;
+            }
+
+            // Jumping.
+            if (IsOnFloor() && Input.IsActionJustPressed("jump"))
+            {
+                _targetVelocity.Y += JumpImpulse;
+            }
+
+            // Iterate through all collisions that occurred this frame.
+            for (int index = 0; index < GetSlideCollisionCount(); index++)
+            {
+                // We get one of the collisions with the player.
+                KinematicCollision3D collision = GetSlideCollision(index);
+
+                // If the collision is with a mob.
+                if (collision.GetCollider() is Mob mob)
+                {
+                    // We check that we are hitting it from above.
+                    if (Vector3.Up.Dot(collision.GetNormal()) > 0.1f)
+                    {
+                        // If so, we squash it and bounce.
+                        mob.Squash();
+                        _targetVelocity.Y = BounceImpulse;
+                        // Prevent further duplicate calls.
+                        break;
+                    }
+                }
+            }
+
+            // Moving the character
+            Velocity = _targetVelocity;
+            MoveAndSlide();
+
+            var pivot = GetNode<Node3D>("Pivot");
+            pivot.Rotation = new Vector3(Mathf.Pi / 6.0f * Velocity.Y / JumpImpulse, pivot.Rotation.Y, pivot.Rotation.Z);
+        }
+
+        private void Die()
+        {
+            EmitSignal(SignalName.Hit);
+            QueueFree();
+        }
+
+        private void OnMobDetectorBodyEntered(Node body)
+        {
+            Die();
+        }
+    }
+
+
+និងស្គ្រីបរបស់ *Mob*។
+
+.. tabs::
+ .. code-tab:: gdscript GDScript
+
+    extends CharacterBody3D
+
+    # Minimum speed of the mob in meters per second.
+    @export var min_speed = 10.0
+    # Maximum speed of the mob in meters per second.
+    @export var max_speed = 18.0
+
+    # Emitted when the player jumped on the mob
+    signal squashed
+
+    func _physics_process(_delta):
+        move_and_slide()
+
+    # This function will be called from the Main scene.
+    func initialize(start_position, player_position):
+        # We position the mob by placing it at start_position
+        # and rotate it towards player_position, so it looks at the player.
+        look_at_from_position(start_position, player_position, Vector3.UP)
+        # Rotate this mob randomly within range of -45 and +45 degrees,
+        # so that it doesn't move directly towards the player.
+        rotate_y(randf_range(-PI / 4, PI / 4))
+
+        # We calculate a random speed (float)
+        var random_speed = randf_range(min_speed, max_speed)
+        # We calculate a forward velocity that represents the speed.
+        velocity = Vector3.FORWARD * random_speed
+        # We then rotate the velocity vector based on the mob's Y rotation
+        # in order to move in the direction the mob is looking.
+        velocity = velocity.rotated(Vector3.UP, rotation.y)
+
+        $AnimationPlayer.speed_scale = random_speed / min_speed
+
+    func _on_visible_on_screen_notifier_3d_screen_exited():
+        queue_free()
+
+    func squash():
+        squashed.emit()
+        queue_free() # Destroy this node
+
+ .. code-tab:: csharp
+
+    using Godot;
+
+    public partial class Mob : CharacterBody3D
+    {
+        // Emitted when the played jumped on the mob.
+        [Signal]
+        public delegate void SquashedEventHandler();
+
+        // Minimum speed of the mob in meters per second
+        [Export]
+        public float MinSpeed { get; set; } = 10.0f;
+        // Maximum speed of the mob in meters per second
+        [Export]
+        public float MaxSpeed { get; set; } = 18.0f;
+
+        public override void _PhysicsProcess(double delta)
+        {
+            MoveAndSlide();
+        }
+
+        // This function will be called from the Main scene.
+        public void Initialize(Vector3 startPosition, Vector3 playerPosition)
+        {
+            // We position the mob by placing it at startPosition
+            // and rotate it towards playerPosition, so it looks at the player.
+            LookAtFromPosition(startPosition, playerPosition, Vector3.Up);
+            // Rotate this mob randomly within range of -45 and +45 degrees,
+            // so that it doesn't move directly towards the player.
+            RotateY((float)GD.RandRange(-Mathf.Pi / 4.0, Mathf.Pi / 4.0));
+
+            // We calculate a random speed (float).
+            float randomSpeed = GD.RandRange(MinSpeed, MaxSpeed);
+            // We calculate a forward velocity that represents the speed.
+            Velocity = Vector3.Forward * randomSpeed;
+            // We then rotate the velocity vector based on the mob's Y rotation
+            // in order to move in the direction the mob is looking.
+            Velocity = Velocity.Rotated(Vector3.Up, Rotation.Y);
+
+            GetNode<AnimationPlayer>("AnimationPlayer").SpeedScale = randomSpeed / MinSpeed;
+        }
+
+        public void Squash()
+        {
+            EmitSignal(SignalName.Squashed);
+            QueueFree(); // Destroy this node
+        }
+
+        private void OnVisibilityNotifierScreenExited()
+        {
+            QueueFree();
+        }
+    }
+
+.. |image0| image:: img/squash-the-creeps-final.gif
+.. |image1| image:: img/09.adding_animations/animation_player_dock.webp
+.. |image2| image:: img/09.adding_animations/02.new_animation.webp
+.. |image3| image:: img/09.adding_animations/03.float_name.webp
+.. |image4| image:: img/09.adding_animations/03.timeline.webp
+.. |image5| image:: img/09.adding_animations/04.autoplay_and_loop.webp
+.. |image6| image:: img/09.adding_animations/05.pin_icon.webp
+.. |image7| image:: img/09.adding_animations/06.animation_duration.webp
+.. |image8| image:: img/09.adding_animations/08.zoom_slider.webp
+.. |image9| image:: img/09.adding_animations/09.creating_first_keyframe.webp
+.. |image10| image:: img/09.adding_animations/10.initial_keys.webp
+.. |image11| image:: img/09.adding_animations/11.moving_keys.webp
+.. |image12| image:: img/09.adding_animations/12.second_keys_values.webp
+.. |image13| image:: img/09.adding_animations/13.second_keys.webp
+.. |image14| image:: img/09.adding_animations/14.play_button.webp
+.. |image15| image:: img/09.adding_animations/15.box_select.webp
+.. |image16| image:: img/09.adding_animations/16.easing_property.webp
+.. |image17| image:: img/09.adding_animations/17.ease_out.webp
+.. |image18| image:: img/09.adding_animations/18.ease_out_second_rotation_key.webp
+.. |image19| image:: img/09.adding_animations/19.ease_in_second_translation_key.webp
+.. |image20| image:: img/09.adding_animations/20.float_animation.gif
+.. |image21| image:: img/09.adding_animations/21.script_icon.webp
+.. |animation_final_keyframes| image:: img/09.adding_animations/animation_final_keyframes.webp
+.. |second_keys_both| image:: img/09.adding_animations/second_keys_both.webp
+.. |timeline_05_click| image:: img/09.adding_animations/timeline_05_click.webp
+.. |Autoplay| image:: img/09.adding_animations/autoplay_button.webp
