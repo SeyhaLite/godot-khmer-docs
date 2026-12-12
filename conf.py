@@ -42,6 +42,7 @@ sphinx_tabs_disable_tab_closing = True
 
 # on_rtd is whether we are on readthedocs.org, this line of code grabbed from docs.readthedocs.org
 on_rtd = os.environ.get("READTHEDOCS", None) == "True"
+on_github_pages = os.environ.get("GODOT_DOCS_GITHUB_PAGES", None) == "True"
 
 # Don't add `/en/latest` prefix during local development.
 # This makes it easier to test the custom 404 page by loading `/404.html`
@@ -157,7 +158,7 @@ html_context = {
     "godot_docs_suffix": ".html",
     # Distinguish local development website from production website.
     # This prevents people from looking for changes on the production website after making local changes :)
-    "godot_title_prefix": "" if on_rtd else "(DEV) ",
+    "godot_title_prefix": "" if on_rtd or on_github_pages else "(DEV) ",
     # Set this to `True` when in the `latest` branch to clearly indicate to the reader
     # that they are not reading the `stable` documentation.
     "godot_is_latest": True,
@@ -181,7 +182,7 @@ html_css_files = [
     "css/custom.css",
 ]
 
-if not on_rtd:
+if not on_rtd and not on_github_pages:
     html_css_files.append("css/dev.css")
 
 html_js_files = [

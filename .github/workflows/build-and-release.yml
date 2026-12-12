@@ -65,7 +65,7 @@ jobs:
 
       - name: Build HTML documentation
         env:
-          READTHEDOCS: 'True'
+          GODOT_DOCS_GITHUB_PAGES: 'True'
         run: |
           set -o pipefail
           make SPHINXOPTS='-j 4' html 2>&1 | tee -a logs/verify-docs.log
