@@ -4,6 +4,10 @@ This repository contains the source files of [Godot Engine](https://godotengine.
 
 They are meant to be parsed with the [Sphinx](https://www.sphinx-doc.org/) documentation builder to build the HTML documentation on [Godot's website](https://docs.godotengine.org).
 
+## Khmer documentation website
+
+The documentation is published to [GitHub Pages](https://seyhalite.github.io/godot-khmer-docs/) after changes are pushed to `main`. The site is built from the full documentation source; the [latest incremental update ZIP](https://github.com/SeyhaLite/godot-khmer-docs/releases/latest/download/godot-docs-khmer-update.zip) contains only changed files.
+
 ## Download for offline use
 
 To browse the documentation offline, you can download an HTML copy (updated every Monday):
