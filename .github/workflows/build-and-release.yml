@@ -31,6 +31,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -71,11 +73,52 @@ jobs:
           set -o pipefail
           python3 _tools/verify-khmer-docs.py --post-build _build/html 2>&1 | tee -a logs/verify-docs.log
 
+      - name: Create incremental update-only ZIP
+        run: |
+          mkdir -p dist/update
+          PREV_TAG=$(git describe --tags --abbrev=0 HEAD^ 2>/dev/null || true)
+          if [ -n "$PREV_TAG" ]; then
+            echo "Comparing HEAD against previous tag: $PREV_TAG"
+            git diff --name-only --diff-filter=ACMR "$PREV_TAG" HEAD > /tmp/changed_files.txt
+          elif git rev-parse --verify HEAD^ >/dev/null 2>&1; then
+            echo "Comparing HEAD against HEAD^"
+            git diff --name-only --diff-filter=ACMR HEAD^ HEAD > /tmp/changed_files.txt
+          else
+            echo "Initial commit: packaging changed files in HEAD"
+            git diff-tree --no-commit-id --name-only -r HEAD > /tmp/changed_files.txt
+          fi
+
+          mkdir -p /tmp/update-staging/source /tmp/update-staging/html
+          while IFS= read -r f; do
+            [ -n "$f" ] && [ -f "$f" ] || continue
+            cp --parents -a "$f" /tmp/update-staging/source/
+            if [[ "$f" == *.rst ]]; then
+              html_rel="${f%.rst}.html"
+              if [ -f "_build/html/$html_rel" ]; then
+                (cd _build/html && cp --parents -a "$html_rel" /tmp/update-staging/html/)
+              fi
+            fi
+          done < /tmp/changed_files.txt
+
+          cp /tmp/changed_files.txt /tmp/update-staging/CHANGED_FILES.txt
+          if [ ! -s /tmp/changed_files.txt ]; then
+            echo "No changed files detected since $PREV_TAG" > /tmp/update-staging/CHANGED_FILES.txt
+          fi
+          (cd /tmp/update-staging && zip -r "$GITHUB_WORKSPACE/dist/update/godot-docs-khmer-update.zip" .)
+          ls -lh dist/update/godot-docs-khmer-update.zip
+
       - name: Upload built HTML documentation
         uses: actions/upload-artifact@v4
         with:
           name: docs-html
           path: _build/html
+          retention-days: 14
+
+      - name: Upload incremental update ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: update-only-zip
+          path: dist/update/godot-docs-khmer-update.zip
           retention-days: 14
 
       - name: Upload docs verification log
@@ -287,13 +330,14 @@ jobs:
             zip -j release-assets/build-logs.zip logs-bundle/empty.log
           fi
 
-          # Collect all platform installers into release-assets/
+          # Collect all platform installers and incremental update ZIP into release-assets/
           find release-staging -type f \( \
             -name '*.apk' -o \
             -name '*.exe' -o \
             -name '*.msi' -o \
             -name '*.deb' -o \
-            -name '*.tar.gz' \
+            -name '*.tar.gz' -o \
+            -name 'godot-docs-khmer-update.zip' \
           \) -exec cp -v {} release-assets/ \;
 
           # Generate SHA256SUMS.txt for all release assets
@@ -355,6 +399,7 @@ jobs:
             release-assets/*.msi
             release-assets/*.deb
             release-assets/*.tar.gz
+            release-assets/godot-docs-khmer-update.zip
             release-assets/SHA256SUMS.txt
             release-assets/build-logs.zip
 
@@ -390,4 +435,3 @@ jobs:
               echo '```'
             done
           } >> "$GITHUB_STEP_SUMMARY"
-

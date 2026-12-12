@@ -1,0 +1,59 @@
+name: Auto Sync Upstream Godot Docs
+
+on:
+  schedule:
+    # Run every Monday at 09:00 AM Cambodia time (02:00 UTC)
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+    inputs:
+      upstream_branch:
+        description: 'Upstream branch to sync from'
+        required: false
+        type: string
+        default: 'stable'
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  sync-upstream:
+    name: Sync from godotengine/godot-docs
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Configure Git author (SeyhaLite)
+        run: |
+          git config user.name "SokSeyha"
+          git config user.email "seyhalite@gmail.com"
+
+      - name: Fetch and merge upstream changes
+        id: sync
+        run: |
+          BRANCH="${{ inputs.upstream_branch || 'stable' }}"
+          git remote add upstream https://github.com/godotengine/godot-docs.git || git remote set-url upstream https://github.com/godotengine/godot-docs.git
+          git fetch upstream "$BRANCH"
+
+          BEFORE_SHA=$(git rev-parse HEAD)
+          git merge "upstream/$BRANCH" --no-edit --allow-unrelated-histories -X ours
+          AFTER_SHA=$(git rev-parse HEAD)
+
+          if [ "$BEFORE_SHA" != "$AFTER_SHA" ]; then
+            echo "updated=true" >> "$GITHUB_OUTPUT"
+            git push origin main
+          else
+            echo "updated=false" >> "$GITHUB_OUTPUT"
+            echo "Already up to date with upstream/$BRANCH."
+          fi
+
+      - name: Trigger Build and Release workflow
+        if: steps.sync.outputs.updated == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run build-and-release.yml --ref main
