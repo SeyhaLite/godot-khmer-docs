@@ -110,14 +110,14 @@ jobs:
           ls -lh dist/update/godot-docs-khmer-update.zip
 
       - name: Upload built HTML documentation
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: docs-html
           path: _build/html
           retention-days: 14
 
       - name: Upload incremental update ZIP
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: update-only-zip
           path: dist/update/godot-docs-khmer-update.zip
@@ -125,7 +125,7 @@ jobs:
 
       - name: Upload docs verification log
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: verify-docs-log
           path: logs/verify-docs.log
@@ -213,7 +213,7 @@ jobs:
           } 2>&1 | tee logs/android-apk.log
 
       - name: Upload Android APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: android-apk
           path: |
@@ -224,7 +224,7 @@ jobs:
 
       - name: Upload Android build log
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: android-apk-log
           path: logs/android-apk.log
@@ -254,7 +254,7 @@ jobs:
           ./packaging/linux/build-linux.sh 2>&1 | tee logs/linux-ubuntu.log
 
       - name: Upload Linux packages
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: linux-packages
           path: |
@@ -266,7 +266,7 @@ jobs:
 
       - name: Upload Linux build log
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: linux-ubuntu-log
           path: logs/linux-ubuntu.log
@@ -318,7 +318,7 @@ jobs:
           }
 
       - name: Upload Windows installers
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: windows-installers
           path: |
@@ -329,7 +329,7 @@ jobs:
 
       - name: Upload Windows build log
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: windows-build-log
           path: logs/windows-build.log
@@ -381,7 +381,7 @@ jobs:
           cat SHA256SUMS.txt
 
       - name: Upload combined release artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: combined-release-artifacts
           path: release-assets/
